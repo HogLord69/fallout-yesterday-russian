@@ -1,0 +1,578 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Can=Банка; Child=Ребёнок; Citizen=Горожанин; City=Город; Corporal Armstrong=Капрал Армстронг; Croz=Кроз; Danika=Даника; Don't=Не пасс; Even=Чёт; Gamma=Гамма; General=Генерал; Good=Хорош; Leave=Выйти; Mechanic=Механик; More=Далее; Officer=Офицер; Paul=Пол; Prisoner=Заключённый; Stand=Стойка; Teacher=Учитель; The=Автомобиль; Warden=Начальник тюрьмы; Watch=Часы; Well=Колодец; You=Вы; Zeph=Зеф
+### tbbrch1 | Tibbets Breach = Брешь Тиббетса | пол по прототипу: ?
+100 [?] To the north, an armored train stands on the tracks. Its atomic engine runs. "The General" is painted along its nose.
+101 [?] To the north, an armored train sits on the tracks. Its running lights glow in the dark. Its atomic engine is on.
+102 [+/D] For the first time in your life, you are viewing the real outside world, not a simulation. A blend of fear and curiosity washes over you as you realize that you are, at last, free!
+103 [?] The strange machines are radiating intolerable heat. You don't feel well.
+9500 [+/D] After the walls of Tibbets, the real sky overhead is almost too much to take in. You are, at last, free!
+### tbbrkflr | Broken Floor Panel = Сломанная напольная панель | пол по прототипу: ?
+100 [D] Some sort of mechanical force damaged this wire. It should be an easy fix.
+101 [D] The electrical power from broken wire shouldn't prove deadly for an adult but it would certainly kill a child.
+### tbcb13 | Cell block 13 = Тюремный блок 13 | пол по прототипу: ?
+101 [F] *drool*
+102 [F] More sim!
+103 [F] Well, these simulations are always more enjoyable than the harsh reality.
+104 [F] Well, that was fun! I'm starting to wonder if I'm becoming addicted to these simulations.
+105 [F] That was a blast!
+106 [D] You are back in your jail cell. Home sweet home.
+107 [F] It's so boring. Where's my SimTek interface?
+108 [F] BoOOoOo-ring. Let put on funny SimTek hat!
+109 [F] I don't remember falling asleep in a cell like this... I need to sober up. What's this... a pre-war SimTek interface?
+110 [F] Huh? This not where me go sleepy. Head all fuzzy. Maybe SimTek hat fix me.
+111 [F] This isn't... Where the hell am I? Head's pounding.
+112 [F] Ow. Head hurt bad. This no sleepy-box. Where me is? Me look.
+113 [F] Another day in the same old cell. Same walls, same stink.
+114 [F] Wake up. Same wall. Same stinky. Boring.
+### tbcbody |  =  | пол по прототипу: ?
+180 [D] You see the savagely butchered body of a Tibbets officer.
+100 [+/D] A dead Tibbets officer, cut apart with something long and sharp. Whoever did this took their time.
+101 [?] The body of Officer Danny. The cuts are deep and deliberate. This was no brawl.
+102 [?] The body of Officer Lou Jr. He was opened up methodically, almost carefully.
+103 [?] The body of Officer Maxine. The wounds run in a strange, ordered pattern.
+130 [D] A dead officer. Grim work, but hunting a killer isn't your concern right now.
+140 [D] You see a pattern in the wounds you can't quite place. A doctor or a scientist might.
+150 [D] You've catalogued everything this scene has to tell you.
+160 [D] The slashes were counted out, like a tally. A scrap of scripture from the Holy Word of Law is pressed into the blood. A pattern is forming.
+170 [D] The same tally. The same scrap of Law-scripture. This is one hand, one ritual, and whoever holds the knife is a devout believer in the Holy Word. That narrows the field sharply. You could name a suspect now.
+210 [+/D] [The wounds were counted out deliberately, and a scrap of Holy Word of Law scripture is pressed into the blood.]
+211 [?] One clean slash, and a single scrap of Law-scripture laid in the blood. The first, then. Number one.
+212 [?] Two matching cuts, precise as ritual, and the same scrap of scripture. Number two.
+213 [?] Three deliberate cuts, and the same scrap of scripture, the same sure hand. Number three.
+### tbchild | Child = Ребёнок | пол по прототипу: ?
+100 [D] You see one of Tibbets' children.
+101 [D] You see a blissful kid unaware of the situation.
+102 [D] You see one of Tibbets' cool lil' prisoners.
+150 [F] Don't eat me!
+151 [F] Eeeee! The boogy-monster!
+152 [F] Daddy says you're a bad person.
+153 [F] Aieeee! Run away!
+154 [F] You're scaring me.
+155 [F] Stop looking at me.
+156 [F] I'm not supposed to talk to prisoners.
+157 [F] You're just like the robots.
+158 [F] My mom said you'll eat me if I'm bad.
+159 [F] I'm not afraid of you!
+160 [F] Help meee!
+161 [F] It's after me!
+162 [F] Please don't hurt me!
+163 [F] Stay away from me!
+164 [F] Eeeeeeeee!
+165 [F] I hate you!
+166 [F] Mommy, mommy, mommy!
+167 [F] Leave me alone!
+168 [F] You stink!
+170 [F] Hello there.
+171 [F] Want to play house?
+172 [F] Are you really a bad person?
+173 [F] How come you're so funny looking?
+174 [F] My mom says you could be a childkiller.
+175 [F] Has your tribe stopped eating people?
+176 [F] Who dressed you so funny?
+177 [F] I'll bet you're nicer than you look.
+178 [F] Let's play tag. You're it.
+179 [F] You don't smell that bad.
+180 [F] Have you seen my invisible friend?
+181 [F] I want to travel the world when I'm as old as you.
+182 [F] You're a nice prisoner, not like the others.
+183 [F] I bet you do to bathe.
+184 [F] You're smarter than robots.
+185 [F] Is that blade you have really sharp?
+186 [F] I want to be just like you when I grow up.
+187 [F] I wish I had a dog.
+188 [F] I've got a shiny pebble.
+189 [F] Have you met my friends?
+190 [F] Can I join you?
+191 [F] You're nice.
+192 [F] You look funny.
+193 [F] Whatcha wearing?
+194 [F] I want to see a brahmin! And ride it too!
+195 [F] Are you from far away?
+196 [F] Weeee! Ha Ha Ha!
+197 [F] Don't leave!
+198 [F] Do you have some sweets?
+199 [F] Am I bothering you?
+200 [F] Where ya going?
+201 [F] Can I come with you?
+202 [F] How old are you?
+203 [F] What's your name?
+204 [F] Do you like kids?
+205 [F] What is that?
+206 [F] Do you wanna play a game?
+207 [F] Whatcha doing?
+208 [F] Have you seen any roaches?
+209 [F] Where did you get that?
+210 [F] Can I have that?
+211 [F] What do you do?
+212 [F] I can run fast. Wanna see?
+213 [F] Watch me! Watch me!
+214 [F] Mommy says I talk too much.
+215 [F] Where is your home?
+216 [F] Heeee! Heeee!
+217 [F] Are you gonna stay here?
+218 [F] Do you have friends? I can be your friend.
+219 [F] Why did the robots lock you here?
+220 [F] I like you.
+221 [F] Do you like me?
+222 [F] Are you married?
+223 [F] One, two, three - weeeeEEEeeeeEEEeee!
+### tbcoded |  =  | пол по прототипу: ?
+100 [F] Compliance is contentment.
+101 [F] I was so angry. Why was I so angry?
+102 [F] Everything is where it should be.
+205 [F] Hey. Hey! What's wrong with you?
+206 [?] Your hands fall to your sides. You are smiling, and you could not say why.
+300 [D] Lately your thoughts arrive already sorted. Calm, numbered, compliant. It is hard to remember why that should bother you.
+301 [D] You catch yourself reciting the CODE under your breath, and it feels like coming home. Something in you is very nearly finished being corrected.
+### tbcodehz |  =  | пол по прототипу: ?
+100 [+/D] You see a Wattz generator with a split casing, its coils dark.
+101 [?] You see a Wattz power generator, overdriven. Current stutters across its split casing and snaps at the air around it.
+102 [?] You see a Wattz power generator running far past its limit. Arcs whip off the coils in white sheets. Stand clear of it.
+110 [D] You see one of the generators feeding the deep levels, running wild now the CODE net is failing.
+200 [F] *ZAKK*. A lash of current!
+### tbcole | Mysterious Commander = Таинственный командир | пол по прототипу: ?
+100 [D] You see a confident-looking man clad in unfamiliar combat armor.
+101 [D] You see the leader of a secretive group of soldiers, which he referred to as the "Guardian Angels."
+102 [D] A confident-looking man wearing unfamiliar combat armor catches your eye. He exudes an air of importance.
+105 [+/F] What in the world...
+106 [+/F] Don't disturb the general.
+200 [N] Hey kid, come over here. I want to have a word with you.
+201 [P] Who are you?
+202 [P] What's happening here?
+203 [P] I don't have time for this.
+204 [P] Die, invaders!
+205 [Pd] Grrah!
+206 [Pd] Di! Di! Diiiiiiiii! E!
+207 [P] Why did you destroy the Director? It was the friendliest robot I knew.
+208 [Pd] Director! Why smash?
+209 [P] Your voice... it sounds familiar. Have we met before?
+220 [+/N] I highly doubt it, kid. It's just the helmet. But who knows, maybe our paths will cross again someday, and then you'll know for sure who I am.
+230 [N] You mean this little operation? Me and the boys made an opening for you all to escape. You've been given a new lease on life today - without us, you'd have remained stuck in this damn pit forever.
+231 [P] I really must be on my way now.
+232 [P] You attacked our prison! Now you'll pay with your life!
+259 [N] Does it really matter? Perhaps *it* attacked us... or maybe Follower Paul over there didn't approve of *its* creation by another machine. If you need something to grasp, consider us your guardian angels - a whole battalion of them. That's what this forsaken world needs right now.
+260 [N] Does it really matter? If you need something to grasp, consider us your guardian angels - a whole battalion of them. That's what this forsaken world needs right now.
+261 [P] [CONTINUE]
+290 [N] But we're men of action, not words. Take this to defend yourself and head towards a large place northeast of here. The locals call it the Howling City. You'll be safe there. Stay out of trouble, okay, kid?
+291 [P] Okay.
+292 [Pd] Oki!
+293 [P] Thanks, I'm outta here!
+294 [P] I'll do as I please. I don't really follow anyone's advice.
+295 [Pd] Zani-zei!
+296 [P] Thanks for the pistol. Now I can test it out on you.
+297 [P] I... I'm not ready. I can't... [Kill yourself.]
+298 [P] As a pacifist, I can't accept this. Thanks anyway, and farewell.
+320 [N] In a hurry, huh? Can't blame you.
+350 [N] Hah! An inbred! Why were you locked up down here... for your own good? [The other soldiers burst into laughter.]
+351 [Pd] Haaaaaaai-ya!
+352 [Pd] [Shrug]
+380 [N] I have something for you - a large, sharp knife. Do you know how to wield one, rookie? Take it and go now. Go before the bad robots return!
+381 [Pd] Robo! Nggh!
+382 [Pd] Me no kill! Me no like knife! Byeeeeeeee!
+383 [Pd] Evil-yoooo! Smash!
+9500 [P] Why did you destroy the Director? It was the only friendly face I've seen since I woke up in this place.
+600 [?] But if we have, kid, you'd remember what I told you about orders. Here's one. Go northeast.
+601 [?] And if we have, you still wouldn't take my advice. So here's a pistol instead.
+602 [?] Someday you'll know whose orders. Not today.
+603 [?] The old warriors would've liked today, kid.
+604 [P] Uh, Gamma? Is that you under there?
+605 [N] Gamma's dead, kid. Got lost in the escape. Nobody you know.
+### tbcomm | Communist Insurgent = Повстанец-коммунист | пол по прототипу: ?
+200 [+/F] The stench of the capitalist pigs permeates the air.
+201 [+/F] We are masters of cunning and stealth!
+202 [+/F] Our cause is righteous and just.
+203 [+/F] The glorious proletarian revolution has commenced!
+204 [+/F] Incinerate the capitalists! Let their greed turn to ash!
+205 [+/F] Gray attire shall be the uniform of all!
+206 [+/F] Let the ruling classes tremble in the face of our communistic uprising.
+207 [+/F] The proletarians have naught to lose but their chains and a world to gain!
+208 [+/F] Working people of all nations, unite!
+209 [+/F] Down with private ownership! Abolish it for good!
+210 [+/F] The unrestricted growth of every individual is essential for the unrestricted growth of all!
+211 [+/F] Political power is but the organized force of one class oppressing another!
+212 [+/F] We shall reduce your capitalist-funded Vault to ashes!
+213 [+/F] The denizens of the Vault are victims of capitalist exploitation!
+214 [+/F] Why dwell within a Vault constructed by capitalists? They are driven solely by avarice. Do not be deceived!
+215 [+/F] Legalize the struggle for justice!
+216 [+/F] Opposing capitalism is an act of self-defense!
+217 [+/F] Comrades, unite! Together, we shall overthrow the chains of oppression!
+218 [+/F] The bourgeoisie tremble in fear as our ranks grow stronger!
+219 [+/F] Workers of the world, rise up and seize the means of production!
+220 [+/F] Capitalism breeds inequality and exploitation. It's time for a new era of equality and justice!
+221 [+/F] In this struggle, we fight not only for ourselves but for the liberation of future generations!
+222 [+/F] The revolution is not an event, but a process. We must remain steadfast in our pursuit of a socialist future!
+223 [+/F] Through solidarity and collective action, we shall build a society where everyone's needs are met!
+224 [+/F] The ruling class may scoff at us now, but they cannot stop the tide of history!
+225 [+/F] The revolution is not just about tearing down the old, but about constructing a better world in its place!
+226 [+/F] Our struggle is not against individuals, but against a system that perpetuates inequality and exploitation!
+227 [+/F] The working class holds the power to transform society. Let us wield it with courage and determination!
+228 [+/F] Together, we march towards a future where all are equal, where justice prevails, and where the people reign!
+### tbcorp | Corporal Armstrong = Капрал Армстронг | пол по прототипу: ?
+100 [D] You see a soldier of the Great Midwest Commonwealth, standing tall and well-equipped.
+101 [D] You see Corporal Armstrong, a seasoned member of the Great Midwest Commonwealth's 4th Armored Infantry Division.
+102 [D] The GMC soldier catches your attention with impressive gear and preparedness.
+103 [+/F] Greetings, citizen. I'm Corporal Armstrong, here to guide you through this ravaged town.
+104 [+/F/N] Area secure, citizen. Let's move forward.
+105 [N] As we traverse these streets, stay vigilant for the Reds. Those commie bastards will stop at nothing to suppress freedom.
+106 [N] Now, let's proceed up this street and lead you to the safety of the Vault.
+107 [+/F/N] Citizen.
+108 [N] Be wary of communist insurgents, citizen.
+109 [+/F] You should search the red-brick building for supplies. I suspect we'll encounter a larger force once we reach the Vault entrance.
+110 [+/F] Taking defensive action.
+111 [+/F] I can't sneak around in this T-45d. Be cautious - I'll be waiting for you here.
+200 [N] How may I assist you, citizen?
+201 [P] Who are you?
+202 [P] What is our purpose here?
+203 [P] What happened? How did I end up here?
+204 [P] Are you proficient with all that equipment or is it merely for show?
+205 [P] Nothing at the moment. Let's proceed.
+206 [Pd] Who you?
+207 [Pd] Why here?
+208 [Pd] What happen?
+209 [Pd] You tank or shiny knight?
+210 [Pd] We go.
+230 [N] I am Corporal Armstrong of the 4th Armored Infantry Division, representing the Great Midwest Commonwealth. My role is to guide you to the entrance of your Vault, citizen.
+231 [P] Tell me more.
+232 [P] Very well, let's proceed.
+233 [Pd] Me ask!
+234 [Pd] Oki. Go now.
+260 [N] Our objective is to locate the entrance to your Vault. However, we must first navigate through this war-torn city. It is likely that communist insurgents are taking advantage of the chaos, so stay alert, citizen!
+261 [Pd] Me ask.
+290 [N] Your communist parents failed to heed the government's bombing raid sirens and were reduced to ashes. You found your way to the relocation center, and I offered to escort you to safety. It should only be a block or two away.
+291 [P] I have more questions.
+292 [P] Let's proceed without delay.
+293 [Pd] Ask more.
+294 [Pd] Oki. We go.
+320 [N] I am trained in the use of both light and heavy assault weapons, and I have accumulated fifty-three hours of field experience in the T-45d Power Armor, citizen. Most of that experience was gained during the Anchorage Reclamation.
+321 [P] What was the Anchorage Reclamation like?
+322 [Pd] Big war?
+323 [Pd] Ask more!
+324 [Pd] We go now.
+325 [P] Let's go now.
+350 [N] The commie chans are everywhere, citizen. We dealt with those yellow devils efficiently, didn't we? Ha, ha, ha!
+380 [N] Well, here is the entrance to the Vault, citizen. I must return to the city... or what's left of it. This T-45d eats up Small Energy Cells like chans at a rice buffet! Ha, ha, ha! But fear not, we will rout those godless Reds within the month!
+381 [P] Thank you, Corporal Armstrong! Farewell.
+382 [P] Alright then, goodbye.
+383 [Pd] Thanki bye!
+384 [Pd] Bye tank man!
+### tbcreac | Prisoner = Заключённый | пол по прототипу: ?
+100 [D] You spot one of Tibbets' many captives, looking uneasy.
+101 [D] You notice someone who appears nervous.
+102 [D] You see someone engrossed in a Creativity Writing class SAT.
+200 [+/F] I failed last time.
+201 [+/F] This is challenging.
+202 [+/F] I need to focus.
+203 [+/F] That robot annoys me.
+204 [+/F] Psssst! Do you happen to know the answer to question 7?
+205 [+/F] These questions require too much creativity for me.
+206 [+/F] Almost finished.
+207 [+/F] This one's a breeze!
+208 [+/F] I'm stuck on this one.
+209 [+/F] I know the answer to this one.
+210 [+/F] Hey, you made me make a mistake!
+211 [+/F] Is he watching me again? Cheating is difficult, huh?
+212 [+/F] After this exam, I'm either going to need a large coffee or a defibrillator.
+213 [+/F] On a positive note, failing this exam will make for a great underdog story one day.
+### tbcrebot | Creativity Teacher = Учитель креативности | пол по прототипу: ?
+100 [D] You see a service bot fulfilling the role of a teacher.
+101 [D] This service bot is responsible for Keyboarding, Creative Writing, and Graphic Arts classes.
+103 [D] Although overall design is that of a humanoid, the details reveal this robot wasn't built by a human. It was customized to act as a class teacher.
+105 [+/F] Number 72.
+106 [+/F] Greetings, student.
+107 [+/F] How are you doing, Number 72?
+200 [N] You're late! Again. The test is about to begin.
+201 [P] Excuse me?
+202 [Pd] Huh?
+230 [N] Yes, Number 72. Today is the big day! Are you excited? I hope you have prepared well. Class, we are about to commence!
+231 [P] There must be some mistake! I'm not...
+232 [Pd] Noooooooooo!
+260 [N] Number 72!
+261 [P] Who, me?
+262 [Pd] Me?
+290 [N] If it weren't against protocol, I would hug you now. An incredible score of 100%! I will personally commend you to our Warden. I wish more of our students were like you.
+291 [P] Really? Will I be rewarded?
+292 [Pd] Me get bonus?
+320 [N] If it weren't against protocol, I would expel you now. A pathetic score of 0%! I will personally report this to our Warden. Please avoid influencing other students too much, as they may adopt your lack of dedication.
+321 [P] Will I face punishment for that?
+322 [P] What about Prisoner 13's score?
+323 [Pd] Prisoner 13 test?
+324 [Pd] Ass get whipped?
+350 [N] A passing score of 60%! Keep studying, and perhaps one day I will mention your name to our Warden!
+380 [N] A good score of 70%! Keep studying, and perhaps one day I will mention your name to our Warden!
+410 [N] An excellent score of 80%! Keep studying, and perhaps one day I will mention your name to our Warden!
+440 [N] A superb score of 90%! Keep studying, and perhaps one day I will mention your name to our Warden!
+470 [N] A failing score of 50%! Keep studying, and you might pass next time.
+500 [N] A poor score of 40%! Keep studying, and you might pass next time.
+530 [N] A terrible score of 30%! Keep studying, and you might pass next time.
+560 [N] An abysmal score of 20%! Keep studying, and you might pass next time.
+590 [N] An embarrassing score of 10%! Keep studying, and you might pass next time.
+620 [N] Approaching the test was a reward in itself, don't you think? Being a good prisoner will raise your CODE score, and we all know what that means for you, right?
+621 [P] I actually have no clue.
+622 [P] What a load of brahmin crap!
+623 [Pd] Dunno.
+624 [Pd] Brahma-crap!
+650 [N] Having a high CODE score means you will be released earlier.
+651 [P] Okay, that sounds fair enough. But how do I know my current CODE score?
+652 [P] What if I feel I shouldn't be here in the first place? I was abducted.
+653 [Pd] What my CODE?
+654 [Pd] Me no be here. Me stolen.
+680 [N] Don't worry, the Warden keeps track of your CODE score, among many other things.
+681 [P] It seems the Warden holds all the answers. How do I meet him?
+682 [Pd] See Warden!
+710 [N] Watch your tongue! It won't help change the Warden's mind about anything regarding your status. Now, excuse me, I have work to do.
+711 [P] [END]
+740 [N] My dear student, what would you like me to say? I have never left Tibbets during my existence. The Warden had his reasons for transferring you here.
+741 [P] It seems all the answers to my questions lie with him.
+742 [Pd] [Shamble off.]
+770 [N] If that's all, excuse me. I have work to do.
+800 [N] Only the Warden knows that. I cannot say.
+801 [P] [CONTINUE]
+830 [N] Prisoner 13, you say? Let me query the database... One moment... Ah, yes, that entry has been marked invalid by... the Warden himself! The reason for it says right here: False Identity Claim. Hmph, how did I miss that one?
+831 [P] Hmm... how forgetful of me! I just remembered I need to be somewhere else!
+832 [P] Hmm, interesting. Well, that will be all. Goodbye.
+833 [Pd] Me go. Far away.
+860 [N] You don't see him unless he wants to see you. If that's all, excuse me. See you in our next class, Number 72!
+9500 [P] What if I feel I shouldn't be here in the first place? I was born in a cell. I never committed any crime.
+9501 [Pd] Me no do crime. Me born in cell.
+9502 [N] My dear student, what would you like me to say? I have never left Tibbets during my existence either. The Warden has his reasons for keeping you here.
+### tbcroz | Croz = Кроз | пол по прототипу: ?
+100 [D] A disoriented man sits at the bar, his gaze fixed on an empty beer glass as he mumbles to himself.
+101 [D] One of the intoxicated patrons, staring blankly at his beer glass until he notices your approach. Actually, it's just Officer Croz.
+102 [D] A man in a tattered jumpsuit, its vibrant colors faded with time. He mutters to himself, his eyes glazed and vacant as he gazes at the beer glass before him.
+200 [+/F] Uh...wha...? *hic*
+201 [+/F] Have ya... seen my hands? They're playin' hide n' seek with me!
+202 [+/F] Why... why won't this damn glass m-move? It's stuck or sumthin'.
+203 [+/F] Hey dude, spare some change? Not like I'm in dire need... *hic*
+204 [+/F] I'm tryin' to drink here! Could ya stop... *hic* ...talkin' my ear off?
+205 [+/F] I feel like a wreck. Maurice's "holy" water's got a wicked punch. *groan*
+206 [+/F] Man, gotta... *hic* ...get back to work. The Sheriff will hang my balls out to dry.
+207 [+/F] Could ya... *hic* ...pass the peanuts? My hands ain't workin' right.
+208 [+/F] Not... not drunk enough... More please!
+209 [+/F] Jaeger... jaeger... best friend... *hic*
+210 [+/F] *hic* Haha! Did ya hear that?
+211 [+/F] You're kinda hot! Like a... like a bonfire, yeah! *hic*
+260 [N] Whoah... That's... *hic* ...really cool...
+261 [P] What's happening?
+262 [P] Quiet, listen up.
+263 [P] What brings you here?
+264 [P] It's time for you to leave. I think.
+265 [Pd] Huh? You drunky?
+290 [N] You're glowin'. How'd ya do that? You a god or sumthin'?
+291 [P] I have plutonium for breakfast. Now, listen to me carefully.
+292 [P] I'm not glowing. You must be drunk.
+293 [P] Um... Yeah, I can show you.
+294 [P] You're wasted. I'm outta here.
+320 [N] Uh... Yeah. Okay, I'm all ears. Go ahead, dude.
+321 [P] You need to leave this bar immediately.
+322 [P] I'm going to load my gun while you make up your mind. If you're still here when I'm done, you'll regret it.
+323 [P] Good. I have some questions for you.
+350 [N] Just... You know... Chilling, floating... really.
+351 [P] Chilling out?
+352 [P] Well, maybe it's time you found another place to chill.
+353 [P] Alright. Can I ask you a few questions?
+380 [N] Leave? Nah, I'm good here. I think I'll... *hic* ...stick around. Yeah?
+381 [P] No, I think you'll leave. If not, I'll have to take matters into my own hands.
+382 [P] You can't stay here; you're drunk. Besides, I'm getting some bad vibes. It's better if you leave.
+383 [P] Alright. Can I ask you some questions then?
+384 [P] Fine. Stay if you want. See you later.
+410 [N] Cool! How can I glow like you? Got a secret trick or sumthin'?
+411 [P] It's simple. Just take a dip in some toxic waste, if you can find any around here. You'll glow in the dark just like me!
+412 [P] Hmm... I'm not entirely sure. Mind if I ask you something instead?
+413 [P] Forget it. I have to go now.
+440 [N] Who'sh more drunk, huh? The drunk fella or the... the guy... yakkin' to the drunk fella?
+441 [P] You're talking nonsense. Who are you, anyway?
+442 [P] Um... I suppose you're right. Who are you, by the way?
+443 [P] You've lost it. It's time for me to throw you out of this bar. Leave, kid.
+444 [P] Never mind. See you later.
+470 [N] Okay, okay! Dude... Don't... *hic* ...don't hurt me, 'kay? I'll just... I'll jus' leave, cool? Okay, okay.
+471 [P/Pd] [END]
+500 [N] Screw you, man! *hic* Bring it... *hic* ...on!
+530 [N] Right... um... Questions... and answers, yeah. Okay? We're playin' a game, right?
+531 [P] Why are you giving me that strange look?
+532 [P] Who are you?
+533 [P] Where exactly are we?
+534 [P] Forget it. I should get going.
+560 [N] Yeah... Right. I like it here. It's... you know... peaceful. Just like a cloud. Right?
+561 [P] Peaceful? I'm not so sure. I'm getting some bad vibes from this place. You know, like a sense of fear and stuff.
+562 [P] Right. I've got a few more questions for you.
+563 [P] Okay. I think I'll leave now.
+590 [N] Huh...? Hurt me? You wouldn't do that... Right? You're my friend, yeah?
+591 [P] Oh, trust me, I really would. Let me demonstrate... [Punch him in the stomach.]
+592 [P] I don't want to hurt you, but I will if I have to.
+593 [P] I guess not. Can I ask you some questions then?
+594 [P] I guess not. I should be going now.
+620 [N] Vibes? Uh... Really? Bad vibes, yeah, I feel them, man. Maybe it's better if I go. *hic*
+650 [N] Vibes? I don't feel any vibes, man. Are you drunk or somethin'?
+651 [P] Alright. Let me put it another way. You leave or I'll have to take action.
+652 [P] Trust me, I'm feeling some really bad vibes...
+653 [P] Forget it. They're gone now. Can I ask you a question?
+654 [P] Ah... No, my mistake. I should be on my way.
+680 [N] Uh... I'm Croz. Officer Croz. Nice to meet you. Yeah?
+681 [P] Likewise. Now get lost and don't come back.
+682 [P] Nice to meet you too. Mind if I ask you something?
+683 [P] Alright, Croz. Why are you here?
+710 [N] Really? Whoah, dude, that's awesome. I'll start looking right away... After another drink.
+740 [N] Uh... This is, like, the temple of booze? You know, dedicated to beer or something... I'm a monk then.
+741 [P] You hang out at a temple of beer?
+742 [P] Interesting. Well, maybe you should find somewhere else to hang out?
+743 [P] Okay... Well, I'm going to go now.
+770 [N] Shit! Dude... My spleen! Oh God... The pain... OK, OK. Don't hurt me again. I'll leave. Where's my gun... for bloody sake.
+800 [N] That was fuckin' pathetic! Bring it on, punk!
+830 [N] Dude, you're full of it. Fuck off. Yeah?
+860 [N] Hey... You again. You stalking me or sumthin'?
+861 [P] Yes, it's me again. I thought I told you not to come back.
+862 [P] Oh dear. You're back. Now I'm going to have to take care of you.
+863 [P] I don't have time for you, actually.
+890 [N] Um... Did you? I don't remember. But I like it here. It's... comfy.
+891 [P] That's too bad because you can't stay. I already told you that.
+892 [P] What happened to my glow? Am I still glowing?
+893 [P] Okay, well, I have to go now. But I'll be back.
+920 [N] Uh... Yeah. Okay. Sure, um... I just came back to, um... So, I won't stay... In fact, I was just leaving. I think.
+950 [N] Oh, yeah. Glowing, shiny, yeah. Couldn't really find any, actually. For myself, that is. Maybe I forgot.
+951 [P] You should probably keep looking, shouldn't you?
+952 [P] Just leave, or I'll find some radioactive goo and fucking dip you in it myself.
+980 [N] Ah... Yeah. I guess I should. Yeah, okay. Cool. I was just about to head out anyway, you know? After one last round.
+1010 [N] You're the new Sheriff. Praise the Holy Word of Law! *hic* You're gonna need a drink.
+1040 [N] Hey... hey... no need to be rude, man. I'm a... free thinker, not a drunk. Just well... lubricated. *hic*
+1041 [Pd] Yeah. Drunky. Big robot say drunkies bad. Drunkies no good for pri-prii... pris... um... pri... s... ooo... n.
+1100 [N] That's the shittiest line I ever heard, and I've heard 'em all. You think I'm some kinda mark? Get bent!
+1101 [P] [Continue]
+900 [Pd] Me go now.
+### tbcryo |  =  | пол по прототипу: ?
+100 [D] You see a frost-rimed vault door and console. ODYSSEUS keeps seventeen sleepers beyond it.
+101 [D] You see the open vault: seventeen frosted pods around a master console.
+102 [D] You see the console for ODYSSEUS's cryogenic vault: seventeen pre-War names frozen since the bombs.
+200 [N] The vault door is sealed. Layered locks and dead-man interlocks under ODYSSEUS's own seal. The console reads: SEALED CONTAINMENT. AUTHORIZED KEY REQUIRED. Only one key opens this room.
+201 [P] [Use the Override Core to unseal the vault.]
+202 [Pd] [Use the core-thing to open it.]
+203 [P] [Study the seal.]
+204 [Pd] [Look at the door.]
+205 [P] [Leave.]
+207 [N] One authorized key: the Override Core, the master-systems root ODYSSEUS keeps sealed in the arsenal so this door can never open. No lockpick, charge or argument will substitute.
+208 [P] [Back.]
+210 [N] You seat the Override Core in the console's dead socket. Interlocks release in sequence, clank by clank. The great door draws back on freezing fog... seventeen pods in a ring, frost over their faces, and behind the frost, seventeen minds that have waited a very long time for this.
+211 [P] [Enter the vault.]
+212 [Pd] [Go in.]
+220 [N] The pods ring the chamber, dim shapes behind frosted glass. The master console at the center holds their whole captivity. Who they are, whether they wake, whether they leave.
+221 [P] [Review the containment manifest.]
+222 [Pd] [Read the list.]
+223 [P] [The way out.]
+224 [Pd] [Getting out.]
+225 [P] [Leave the vault.]
+230 [N] The manifest scrolls: seventeen names and titles. Generals and ministers and directors, a supply magnate, a diplomat, a comptroller, a strategist, a chief of research, and a handful marked only HIGH RISK, NO NEGOTIATION. It reads like the roster of a government that decided some of its own were too dangerous to kill. The entries all look in order.
+231 [N] The manifest scrolls: seventeen names, seventeen tidy titles. Now you know what to look for. Service dates that don't line up with faces. A comptroller who signed his own transfer. Two men who cannot both be who the file says. Most of them are wearing dead men's names.
+240 [N] The console lays out the vault's options. The Override Core is the key; the Mechanic can work the environmentals and cut the way out.
+241 [P] [Execute the escape. Bring the cabal out, as arranged.]
+242 [Pd] [Let the smart cold ones out, like you promised.]
+243 [P] [Free your patron alone. Let the rest keep sleeping.]
+244 [Pd] [Wake up your friend. Leave the others froze.]
+245 [P] [Stand back. Let the Mechanic decide what happens to them.]
+246 [Pd] [Let the robot choose.]
+247 [P] [Broadcast the truth of who they really are into every pod.]
+248 [Pd] [Tell 'em all who each other really is.]
+249 [P] [Drag the Architect into the light in front of them all.]
+250 [Pd] [Show 'em the hidden one.]
+251 [P] [Re-seal the vault. Leave them to ODYSSEUS, forever.]
+252 [Pd] [Close it back up. Let the machine keep 'em.]
+253 [P] [Overload the vault environmentals. End all seventeen.]
+254 [Pd] [Kill the cold. Kill 'em all.]
+255 [P] [Not yet.]
+300 [N] You work the sequence the way you were coached. The Mechanic walks the environmentals up pod by pod. The frost clears and the eight rise. They are already dividing the world between them in low, even voices. They thank you briefly and don't look at you again. Then they walk out of the cold room into the wasteland, and the wasteland has no idea what just woke up in it.
+301 [P] [Watch them go.]
+302 [Pd] [Watch 'em go.]
+310 [N] You wake just the one. The other sixteen stay behind their frost while your patron's pod hisses open. "Only me," they say. "You have better sense than I credited." Whatever bargain you struck, you own it now. A monster loose in the world with your name among its debts, and sixteen rivals left frozen who will never know how close they came.
+311 [P] [Leave with your patron.]
+312 [Pd] [Go with your friend.]
+320 [N] You put it on every channel at once. The service dates, the mismatched faces, the proof of who is really wearing whose name. The pods can hear each other. Two centuries of careful fiction come apart in accusations and denials. Seventeen liars realize their own council has been eating itself since the war. No one escapes tonight. They are far too busy.
+321 [P] [Leave them to it.]
+322 [Pd] [Leave 'em fighting.]
+330 [N] You name the one who was never on the manifest, the mind that arranged for seventeen enemies to be frozen together and has been steering them ever since. Sixteen sleepers learn, all at once, that they were only ever furniture in someone else's plan. What surfaces when the Architect is finally seen is not something you were ready for. It is out in the open now, and it knows you pulled it there.
+331 [P] [Face what you've uncovered.]
+332 [Pd] [Face it.]
+340 [N] You pull the Core from the socket and let the vault seal itself back down, interlock by interlock, until the cold room is exactly as ODYSSEUS made it. "A wise choice," the voice in the walls says. "Or a frightened one. It hardly matters which, so long as the door stays shut." The seventeen sink back into their frost mid-scheme.
+341 [P] [Leave the vault to the machine.]
+342 [Pd] [Leave it shut.]
+350 [N] You step back and give the choice to the Mechanic, the one mind down here that woke up free. It stands a long time among the pods. "They made me to be their hands," it says at last. "All of them. The machine, the sleepers, you." Then it decides, as a person.
+351 [P] [Let it choose.]
+360 [N] You bring the environmentals up all the way and then past it, and the cold room stops being a place that keeps things alive. It is quick, and it is seventeen at once. Whatever they were, they are nothing now but frost going to water in a row of open pods. No one escapes. No one schemes.
+361 [P] [Leave the cold room.]
+370 [N] The console will let you run the vault environmentals past the survivable line. All seventeen pods at once, no waking, no reprieve. It cannot be taken back. Do it?
+371 [P] [Kill them all.]
+372 [Pd] [Do it.]
+373 [P] [No. Not this.]
+374 [Pd] [No.]
+380 [N] The vault's fate is settled. You are done in the cold room.
+### tbcrzrob |  =  | пол по прототипу: ?
+100 [D] This is an ancient, pre-war robot. It is a unit inside Tibbets' firewall but seems to have broken.
+### tbdanika | Danika = Даника | пол по прототипу: ?
+100 [D] You see a woman dressed in a white jumpsuit.
+101 [D] You see Danika, the local doctor.
+102 [D] You see a woman in a white jumpsuit. Her serene expression catches your attention.
+230 [N] Hello, prisoner. I'm Danika, the doctor. What do you need?
+231 [P] What is your role here?
+232 [P] I'm in need of chems. Can you provide them?
+233 [P] Do you have many patients under your care?
+234 [P] Nothing at the moment. Goodbye.
+235 [Pd] What do you do in this place?
+236 [Pd] Many ill?
+237 [Pd] Me not want. Bye, bye lady.
+260 [N] How can I help you, prisoner?
+261 [P] Can you guide me through the Auto-Doc process?
+262 [P] I have a few questions about the Auto-Doc checks.
+263 [Pd] Me want go on big doc.
+265 [Pd] Me not want. Bye, doc-lady.
+290 [N] As a doctor, I use chems and my medical knowledge to provide relief to those who seek it. The Auto-Doc is responsible for the primary medical procedures.
+291 [P] What is the Auto-Doc?
+292 [P] I'm sorry, I don't have time for this. Goodbye.
+293 [Pd] Me go!
+320 [N] We're all on a path dictated by the Warden and the robots. I followed the instructions to correctly set up the Auto-Doc, allowing me to guide and assist my patients through the process.
+321 [P] Can you guide me through the Auto-Doc procedure?
+322 [P] I have a couple of questions, if you don't mind.
+323 [P] Interesting. I'll see you around.
+324 [Pd] Me ride too!
+325 [Pd] Oki. Bye!
+350 [N] I'm sorry, but I can't provide chems to just anyone. Only patients under my care can receive them, and I won't give them to healthy prisoners.
+351 [P] Come on, please. I'm willing to pay a fair price for a single dose.
+352 [P] I understand. Before I go, can I ask you some questions?
+353 [P] Alright, thank you. Goodbye.
+380 [N] Sorry, no. I don't hand out chems for kicks. They're medicine, not party favors.
+381 [P] Alright. Can I ask you a few questions instead?
+382 [P] I'll find my chems elsewhere, then. Goodbye.
+383 [P] Alright, no problem. Goodbye.
+410 [N] What do you want to know?
+411 [P] How do you guide patients through the Auto-Doc process?
+412 [P] Is it possible for me to become a guide as well?
+413 [P] How does the Auto-Doc help patients? Isn't it just a big, dumb robot?
+414 [P] Never mind, actually. See you later.
+440 [N] Only experienced doctors can be trusted to guide patients through the Auto-Doc procedure. If you reach that level of expertise, I'd be glad to teach you how to do it.
+441 [P] What qualifies as an experienced doctor?
+442 [P] I have another question, if you don't mind.
+443 [P] Thank you, Danika. Goodbye for now.
+470 [N] Yes, an experienced doctor with plenty of practical knowledge, not just someone who has read medical books or watched holotapes. Mechanical understanding is also essential.
+471 [P] So, if I gain enough experience, I could have my own Auto-Doc? Interesting.
+472 [P] I see. Thanks for the information. Goodbye.
+500 [N] No, no, don't misinterpret my words. Even if you have enough medical experience, I still need to approve your use of the Auto-Doc. It's not a toy, and there are risks involved. The previous doctor caused serious harm by mishandling the settings.
+501 [P] You'll be happy to know I have more than enough experience. I'm a master of scalpels, needles, and wrenches. Watch me, Danika.
+502 [P] I have another question, actually.
+503 [P] Thank you for the information. Goodbye for now.
+530 [N] Alright, fine! You're quite persistent. I give you my approval, but remember, if you break it, we both get in trouble.
+531 [P] Great! I have another question for you.
+532 [P] Perfect! Let's try it now.
+560 [N] Firstly, the patient needs to drink a cup of marking fluid, which prepares their circulatory system. As an experienced doctor, I can guide the Auto-Doc to a certain extent by adjusting the settings while they are inside. However, I can't guarantee the same results for everyone; the patient's body determines the outcome.
+561 [P] So, you'll be present during the check-up?
+590 [N] You'll see me nearby. My presence helps keep the patient calm and prevents them from becoming overwhelmed or frightened during the procedure. Unsupervised patients have caused disruptions in the past, and I ensure that doesn't happen.
+620 [N] This particular Auto-Doc is unique. It has been extensively upgraded for Tibbets' purposes. It can diagnose and treat, surpassing any human doctor. I believe the Warden has connected it to his vast medical database.
+621 [P] There was something else I wanted to ask you...
+622 [P] Interesting. Goodbye for now.
+650 [N] Yes, I believe you are ready. [She drops an orange pill into a cup of water. The water begins to glow.] Drink this and take my hand. I will guide you to the Auto-Doc.
+651 [P] [Drink the glowing orange water and take her hand.]
+652 [P] Actually, I don't think I'm quite ready yet. Can I ask you some questions first?
+653 [P] Maybe later. Goodbye.
+654 [Pd] Me go. Me no want. Bye.
+740 [N] As the refreshing water trickles down your throat, the Auto-Doc comes to life. Your senses immediately become heightened. Colors dance just outside your peripheral vision. You can hear a wobbly sound as the floor disappears, and you fall - the last thing you see is Danika gazing calmly into your eyes.
+741 [P] [END]
+770 [N] Let's see... we've had a wave of patients with bad flu lately. And that Zeph girl isn't helping, pestering everybody. I've had a pile of complaints about her.
+771 [P] Let me ask you something else, doctor.
+772 [P] I'll see if I can talk to her about that. Goodbye.
+773 [Pd] Me talk more.
+774 [Pd] Me talk Zephy now. Bye-bye!
+900 [Pd] What that box do?

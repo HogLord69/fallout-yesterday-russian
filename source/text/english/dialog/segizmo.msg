@@ -1,0 +1,1 @@
+{100}{}{You discover a fun and lively place in the middle of nowhere.}

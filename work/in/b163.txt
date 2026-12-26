@@ -1,0 +1,459 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Angela=Анджела; Back=Назад; Black=Чёрное; Blood=Кровь; Bouncer=Вышибала; Can=Банка; Carmichael=Кармайкл; Croz=Кроз; Danika=Даника; Deal=Сдать; Don't=Не пасс; Done=Готово; Father Maurice=Отец Морис; Friend=Друг; Gabrielle=Габриэль; Good=Хорош; Grandmother Spider=Бабушка Паучиха; Leave=Выйти; Level=Уровень; Magik=Мэджик; Maurice=Морис; Officer=Офицер; Red=Красное; Robb=Робб; Salem Leitzer=Салем Лейцер; Salem=Салем; Sandy Fats=Сэнди Фэтс; Sign=Указатель; Sol=Сол; Still=Самогонный аппарат; Supercell=Суперселл; The=Автомобиль; Warden=Начальник тюрьмы; Watch=Часы; Well=Колодец; You=Вы
+### tbsalem | Salem = Салем | пол по прототипу: ?
+100 [D] You see a tired, tense-looking man.
+101 [D] You see Salem Leitzer, the Undersheriff.
+102 [D] You notice a fatigued man scrutinizing you intently.
+200 [F] I'm swamped right now.
+201 [F] Quit obstructing me.
+202 [F] Let me do my job in peace.
+203 [F] Know where I can find some newmugs?
+204 [F] Where's my damn ammo...
+230 [F] Back for more, huh?
+231 [F] Don't you have anything better to do than ride these goddamn elevators all day?
+232 [F] Damn clueless newmugs.
+233 [F] I could do my job better if everyone stayed out of my way.
+234 [F] Those deaths weren't a coincidence. I'm certain of it.
+260 [N] So, what brings *you* here, huh? Don't act so surprised. We all know about your little SimTek addiction. Word spreads like wildfire in this joint. I'm Salem Leitzer, the Undersheriff, in case you've forgotten. I don't know why you're away from your precious SimTek, but I ain't too fond of it. Your behavioral pattern changed.
+261 [P] Why's that?
+262 [P] What exactly does an Undersheriff do?
+263 [P] If you want to coexist peacefully, adjust that attitude of yours.
+264 [Pd] Hughn.
+265 [P] I'll stay out of your way then.
+266 [Pd] [Leave him alone]
+290 [N] Within days, Officers Danny, Lou Jr., and Maxine all bite the dust. I've got my eyes on you simheads and especially any newmugs. Something fishy's going on, and it doesn't take a genius to figure it out. But hey, it's all talk for now. Can't prove a damn thing. Yet.
+291 [P] Right. How about you fill me in on the situation?
+292 [P] I don't appreciate your tone. Watch yourself.
+320 [N] Shut your trap. I'm the last one who knows how this place ticks. I can tell the seasoned from the greenhorns. You push me aside, and this whole damn place crumbles. Riots, chaos, the end, buddy. Now, listen up. I know you're just some drifter who stumbled in here by chance. And like many, you're looking for a way out. That's fine by me, as long as you don't get in my way or stir up trouble.
+321 [P] Go on.
+350 [N] Here's the deal. If you witness any shady business, you report it to me. I'll have a hundred caps waiting for you. That's what the others get, and that's what you can expect.
+351 [P] Sounds good to me.
+352 [P] How do I know you won't cheat me?
+380 [N] Let's set aside the fact that you're in no position to argue. You won't be doing a damn thing. It's easy money. Take it and let the rest of us handle the lawbreakers.
+381 [P] Still not interested. See ya.
+382 [P] I suppose I can't refuse. I'll be back when I find something.
+409 [N] Sol?! Are you kidding me?? Well, damn, I'll have to handle this myself. [He hands you 100 caps and enters the elevator]
+413 [?] Sol?! Are you kidding me?? Well, well, I'm gonna have to handle this myself. And whatever else you've dug up on this block, out with it now. I don't know when I'll be back. [He hears out the rest of your reports, pays you for every one, and enters the elevator]
+414 [N] Sol?! Are you kidding me?? Well, well, I'll have to handle this myself. And whatever else you've dug up on this block, out with it now. I don't know when I'll be back.
+415 [N] Noted. Anything else, before I go?
+416 [P] Well, that's all I've got.
+410 [N] Thanks, consider this little problem taken care of. Here's a reward for your tip. [He hands you 100 caps]
+411 [P] Pleasure doing business, Salem.
+412 [P] Until next time.
+440 [N] Back again. What the hell do you want?
+29130 [N] Back again, and word around Tibbets says you're one of the good ones. A lawman always has time for a straight citizen. What do you want?
+29131 [N] Back again. I've got an eye on you, friend. Folk in this town don't speak well of you, and after what I've heard, neither do I. State your business, and keep it clean.
+441 [P] I spotted some unsavory characters in the hallway!
+442 [P] How are things going?
+443 [P] I have a tip for you.
+444 [P] Nothing at the moment. Goodbye.
+445 [Pd] Nuthin.
+470 [N] Good. Anything else you want?
+471 [P] Yeah, I want to report a crime and make some profit.
+472 [P] Nothing right now. See you around.
+500 [N] Look, I need more goddamn details than that. Most folks here are bad because they're criminals. Leave me alone and let me do my job. Come back when you have solid information.
+501 [P] Fine. I'll be back soon, then.
+530 [N] Now, some of us have reformed, redeemed ourselves. The Warden grants us more freedom in exchange for keeping an eye on troublemakers and maintaining order if needed.
+531 [P] You said you don't like me. Why?
+532 [P] Is that a threat? You'll have to try harder.
+560 [N] Let's keep this simple. I'm the one calling the shots here. When I say jump, you damn well jump. Got it?
+561 [Pd] Got it.
+562 [Pd] Me no like. Me fist in charge. Me punch. Me throw junk in the black pit.
+590 [N] Good. Now move along.
+620 [N] You do? Let's hear it.
+621 [P] There's a smuggler outside the Atom bar peddling stolen goods from a factory.
+622 [P] There's a lunatic in cell block 16 brandishing a massive shiv!
+623 [P] Actually, I have nothing. See you later.
+624 [P] I've discovered who's been killing the cops! It's Sol! Officer Sol!
+625 [P] Magik is harassing people! He won't take no for an answer!
+626 [P] Father Maurice is selling "holy" water to junkies, but it's turning them into addicts.
+627 [P] Croz killed Angela!
+628 [P] Gabrielle killed Angela!
+629 [P] Magik killed Angela!
+630 [P] Robb killed Angela! He killed his own daughter!
+700 [P] Let me be the one to find your cop-killer. Point me at what you've got.
+710 [N] A newmug volunteerin' to do my job. Either you're straight or you're stupid, and I can't tell which yet. All right. Three officers in three days. Danny, Lou Jr., Maxine. All three scenes wiped clean but for the same scrawl of law-scripture left in the blood. That's no grudge. That's ritual. Bring me proof of who's holdin' the knife and I'll bury 'em. Without it, my hands are tied.
+711 [P] I'll bring you your killer.
+900 [N] Your goddamn paperwork's a mess, newmug. Had you flagged for somethin' the record don't support, wrong charge, maybe wrong man. Happens more'n it should in a hole like this. I put a note on it. Don't expect thanks. Just don't make me regret it.
+901 [N] Slaver. I've got no patience for sons of bitches who deal in collars. Somebody oughta fit you with one. You keep well clear of me, newmug, and maybe we don't have a problem.
+902 [N] Ate a man. In here, with the company you'll keep, that ain't even the worst thing on the wall, but it's the one that turns my stomach. Keep your distance. And your teeth to yourself.
+903 [N] Blood on your sheet: assault, and worse if half of this is true. I've had men in here with a file like yours. Give me one reason, just one, and I'll add the last line to it myself!
+904 [N] Light fingers, says your file. I've got exactly nothin' worth liftin', and eyes that don't blink. Keep your hands where I can see 'em and we'll get on fine.
+905 [N] Chems. 'Course. Newmugs come through that door chasin' a high. I don't much care what you were holdin' on the outside, but you cook trouble in my halls and I'll dry you out in a cell with no window.
+906 [N] I read your file. You're no saint. Damn few in here are. What you did on the outside is the outside's problem. In here you keep your nose clean and your head down, or you answer to me.
+910 [P/Pd] And now?
+911 [P] Then make it official. Strike the record.
+912 [N] [He pulls your file, draws a line through the charge, and initials it.] There. Far as any lawman's paper reads now, you walked in clean. Won't buy you a drink, but it'll keep the next badge off your back. Now get gone, before I remember I'm busy.
+913 [P] Obliged.
+907 [Pd] Okay. Bye.
+908 [Pd] Me go now.
+3000 [P] Any work on the security detail? I can handle the blocks.
+3010 [N] You? We're always short of hands that can keep order without starting a bloodbath. Sign on as a Bouncer - work the blocks, put the troublemakers down and haul them out, get paid. The Undersheriff vouches for his crew. Interested?
+3011 [P] Sign me on.
+3012 [P] Hmm. Thanks, but not now.
+3013 [N] Done. You're enforcement now. Knock the troublemakers cold and drag them out of the block - I'll see you're paid. Show some spine and there's a whole detail you could run one day.
+3014 [P] Understood.
+3020 [N] Blocks holding up on your watch?
+3022 [?] Set me up to run the security detail.
+3023 [P] Oh, just passing through.
+3040 [?] [With the Undersheriff's blessing you stand up a security detail: your own crew working the blocks, a share of the take coming to you.]
+3041 [?] Good.
+3050 [N] Tibbets is a hard post, but the law still means something to those of us who wear it straight. I can swear you in as a deputy, honest work, honest pay, whoever's warming the sheriff's chair this week. Interested?
+3051 [P] Swear me in.
+3052 [P] Hmm. Maybe later, thanks.
+3053 [N] Raise your hand. ...Good. You're a Tibbets deputy now, MY deputy. You keep it clean no matter what goes on upstairs. Come to me when you want a shift.
+3054 [N] Deputy. There's always a watch to walk and cells to run. What'll it be?
+3055 [P] That's all.
+3056 [P] [About a deputy's post.]
+29120 [P] [Pull a deputy shift: run the cells, walk the watch.]
+29121 [N] Hell of a shift, newmug! Whole block's yappin' about the new deputy already. [He pays you, with a bonus.]
+29122 [N] Quiet blocks, full cells. That'll do. [He pays you out.]
+29123 [N] Slow day. Nothin' doin', but the peace held. [A few caps for your trouble.]
+29124 [N] That was a damn mess. A prisoner slipped his cuffs and half the block saw it. Costs you some standing, deputy.
+29125 [N] That's your paid rounds done. Come back tomorrow.
+29126 [P] Haggle the day's rate first.
+29127 [+/N] Fine. Extra
+29128 [+/N] percent on the day. Don't make me regret it.
+29129 [N] You're too green to name your price, newmug. Work some shifts first.
+9500 [N] So, what brings *you* here, huh? Don't look so lost. I know a fresh transfer when I see one. The robots hauled you in under sedation, intake logged you like freight, and your file hit my desk before you ever woke up. I'm Salem Leitzer, the Undersheriff. Learn the name. I ain't too fond of you. Nothin' personal. It's the timing.
+9501 [N] Been meanin' to look at this again. Your sheet's had that damn mark since you were a kid runnin' these blocks, wrong charge, maybe wrong inmate. Happens more'n it should in a hole like this. I put a note on it. Don't expect thanks. Just don't make me regret it.
+9502 [N] Slaver. Grew up in these blocks, same as the folks you sold. I've got no patience for any son of a bitch who deals in collars. Somebody oughta fit you with one. You keep well clear of me, and maybe we don't have a problem.
+9503 [N] Years I've had this file, and it still turns my stomach. Ate a man, in here, where everybody knows everybody. That ain't even the worst thing on the wall, but it's the one I can't forget. Keep your distance. And your teeth to yourself.
+9504 [N] Blood on your sheet: assault, and worse if half of this is true. I've watched you come up through these blocks, and I know where a file like yours ends up. Give me one reason, just one, and I'll add the last line to it myself.
+9505 [N] Light fingers, says your file, been sayin' it since you were tall enough to reach a pocket. I've got exactly nothin' worth liftin', and eyes that don't blink. Keep your hands where I can see 'em and we'll get on fine.
+9506 [N] Chems. 'Course. Grow up in this hole and plenty of you end up chasin' a high. I know where it comes into my halls, and I know who's been buyin'. You cook trouble in here and I'll dry you out in a cell with no window.
+9507 [N] I know your file. Known it for years. You're no saint. Damn few in here are. What you did in these blocks is on the record, and I don't forget a line of it. From here on you keep your nose clean and your head down, or you answer to me.
+9508 [N] Within days, Officers Danny, Lou Jr., and Maxine all bite the dust. I've got my eyes on you simheads, and on anybody whose habits change overnight. Yours did. Something fishy's going on, and it doesn't take a genius to figure it out. But hey, it's all talk for now. Can't prove a damn thing. Yet.
+9509 [N] Shut your trap. I'm the last one who knows how this place ticks. I can tell the seasoned from the greenhorns. You push me aside, and this damn place crumbles. Riots, chaos, the end, buddy. Now, listen up. I've known you since you were knee-high to a Mr. Handy. Born in here, raised in here, and like many, you're looking for a way out. That's fine by me, as long as you don't get in my way or stir up trouble.
+9510 [N] A simhead volunteerin' to do my job. I've known you for years, and I still can't tell if you're straight or stupid. All right. Three officers in three days. Danny, Lou Jr., Maxine. All three scenes wiped clean but for the same scrawl of law-scripture left in the blood. That's no grudge. That's ritual. Bring me proof of who's holdin' the knife and I'll bury 'em. Without it, my hands are tied.
+9511 [N] [He pulls your file, draws a line through the charge, and initials it.] There. Far as any lawman's paper reads now, your sheet's clean, clean as the day you were born in here. Won't buy you a drink, but it'll keep the next badge off your back. Now get gone, before I remember I'm busy.
+### tbsally | Tall-Sally = Длинная Салли | пол по прототипу: ?
+100 [D] You see a middle-aged tribal woman.
+101 [D] You see Tall-Sally.
+102 [D] You see a middle-aged tribal woman with greying hair.
+200 [F] I'll never forgive you for this.
+201 [F] Go away.
+202 [F] You sold away Joe's life's work to that monster.
+203 [F] To think I trusted you...
+230 [F] My poor Sonny Black...
+231 [F] *sob*
+232 [F] Such a senseless thing to happen...
+260 [F] Sonny Red... why?
+261 [F] *sniff*
+262 [F] I miss him.
+290 [F] There's no one left.
+291 [F] My whole family, gone...
+292 [F] My darling Joe...
+320 [F] I hope you are doing well.
+321 [F] Remember to treat other officers properly.
+322 [F] Please, make Joe proud.
+380 [N] Oh... hello. You're new in Tibbets, right? I'm Tall-Sally. [She offers her hand for a handshake]
+381 [+/P] [Shake her hand]
+382 [+/P] . What do you do here?
+383 [P] Good to meet you, Tall-Sally. See you around.
+384 [Pd] Hello Tall! Me friend.
+385 [Pd] Hello - bye bye.
+410 [N] Hello again. Can I help you with something?
+411 [P] What do you do here?
+412 [P] Who runs things around here?
+413 [P] Tell me about your family.
+414 [P] Nothing right now. Goodbye.
+415 [Pd] No - me not need anything. Me go now.
+440 [N] Oh... hello. What... what can I do for you?
+441 [P] What's the matter?
+442 [P] Nothing at the moment. Goodbye.
+470 [N] Well, my husband, Joe Carmichael, is the Sheriff, and my two sons, Sonny Red and Sonny Black, both work with him. I help too, but mostly just keeping our cell block nice, you know.
+471 [P] That doesn't sound very fulfilling.
+472 [P] What can you tell me about your husband's operation?
+473 [P] Tell me more about your family.
+474 [P] I have to be going - goodbye.
+500 [N] Joe has been the second generation of prisoners enforcing the Law. We have a group of prisoners who follow the Holy Word of Law and make sure life here is easier. Since we took over, it's been going from strength to strength.
+501 [P] I see. Tell me about your family.
+502 [P] Thanks for the information. Goodbye.
+530 [N] Joe and I have been married for 22 years now. We've done as well as most people can in this place. We have two wonderful sons, Sonny Red and Sonny Black, who've been a great help, especially since they became old enough to join us.
+531 [P] Tell me more about Joe.
+532 [P] Tell me more about Sonny Black.
+533 [P] Tell me more about Sonny Red.
+534 [P] Let's change the subject. What can you tell me about your husband's operation?
+535 [P] Thanks for the information, Tall-Sally. Goodbye.
+560 [N] Who would you like to know about?
+561 [P] Tell me about Joe.
+562 [P] Tell me about Sonny Black.
+563 [P] Tell me about Sonny Red.
+565 [P] Actually, forget it. Goodbye.
+590 [N] He's our younger son. Sonny Red has always taken after his father. He's turned out to be an excellent salesman. When Joe... passes on, he'll be the next Sheriff.
+591 [P] Joe is dying?
+593 [P] I have to go - goodbye.
+620 [N] He's in charge of our armory. Such a handsome young man he's turned out to be, just like his father. He's very popular with the young ladies in Tibbets, although none of them are really good enough for him. He's 26 this year and should be settling down.
+621 [P] What can you tell me about Carmichael's operation?
+650 [N] He's always been there for me, ever since the day we met. He always deals fairly with prisoners. I know that he's got some rough edges, but who doesn't? Ever since we found out that he hasn't got long left, I treasure every day he's here.
+651 [P] He's dying?
+652 [P] Rough edges? Tell me about them.
+653 [P] How did you meet Joe?
+654 [P] Tell me about someone else.
+656 [P] Thanks, Tall-Sally. Goodbye.
+680 [N] I don't think that's any business of yours, really. Go gossip somewhere else.
+681 [P] Fine, fine. How did you meet Joe, anyway?
+682 [P] Okay. Tell me about someone else.
+683 [P] Just making conversation. See you around.
+710 [N] Well... he's hard on the boys sometimes, but he's just trying to toughen them up for Tibbets. And he's fond of a drink, and sometimes it makes him angry, but he's never laid a finger on any of us.
+711 [P] Anything else you can tell me?
+712 [P] Right. Tell me about someone else.
+740 [N] He... there were a couple of incidents with other prisoners. Evil people. But those got resolved with "trials by dynamite." He really is a good man, despite his flaws. He'd never do anything to hurt me or the boys. We'll all miss him terribly when he's gone.
+741 [P] Interesting. Tell me more about your family.
+742 [P] How did you meet Joe, anyway?
+743 [P] Trials by dynamite?
+770 [N] Oh, but it is. Joe's a wonderful man, and he and the boys go out and maintain law and order. They really make a difference. A robot can never have that human approach. It's the least I can do to make sure that they have a nice place to come home to after work.
+771 [P] If you say so. Tell me about Carmichael's operation.
+772 [P] Can you tell me some more about your family?
+773 [P] I'll take your word for it. See you around.
+800 [N] Well... after my first husband died, I had no idea what to do or where to go. Magik, you know, that salesman, told me he'd take care of me. He said that he loved me. He didn't, of course... he treated me like a dog. Eventually, I ran away.
+801 [P] Magik sounds like a real asshole.
+802 [P] What happened next?
+803 [P] Let me ask you about someone else.
+804 [P] Tell me more about your husband's operation.
+805 [P] That's rough. I have to go - goodbye.
+830 [N] I try not to hate people, but Magik is just... a terrible man. I can never forgive him for what he did to me. I think he's also picking on the Wirys, but they're too scared to talk. Honest, humble souls those two.
+831 [P] So what happened after you left Magik?
+832 [P] How unfortunate. Well, I have to go now - goodbye.
+860 [N] I try not to hate people, but Magik was just... a terrible man. I can never forgive him for what he did to me - I'm glad he's dead. I hope he burns in hell.
+890 [N] I was hopeless. If I hadn't been pregnant, I probably would have thrown myself down the elevator shaft. But one night, I met Joe. We just... fell in love straight away. He told me I'd never have to worry about anything ever again.
+891 [P] And you lived happily ever after, huh? The guy must have some faults.
+892 [P] Magik drove you to this? What a jerk.
+893 [P] Thanks for the story - goodbye.
+920 [N] It's liver failure. Both Doctor Danika and Grandmother Spider, our shaman, say there's nothing more they can do. I just don't know what I'll do after he's gone.
+921 [P] I'm sorry. How did you meet Joe, anyway?
+922 [P] Sorry to hear that. Goodbye.
+950 [+/N] , I was hoping you'd stop by. I wanted to thank you for persuading my husband that Sonny Black was still part of our family. This is just how it should be, and I'm glad it was settled before Joe passed on.
+951 [P] My pleasure. See you around.
+952 [P] Well, you know, I generally charge a fee for smoothing out these sorts of problems.
+980 [N] There... there's no one left for me. Joe passed away recently... and my two boys are both gone, killed over such a stupid, petty argument. All I have left in the world is the Holy Word of Law, and I've got no idea how to enforce it. *sob*
+981 [P] Can't you hand it over to someone else?
+982 [P] Oh. That's rough. I'm sorry - I hope it all works out. Goodbye.
+983 [P] That's life, I guess. See you around.
+1010 [N] I don't know anyone who'd want to take over. Joe always said Sonia is too much of a priestess, and Salem is too much of a loner. It feels like everything is in vain now. I don't have much to live for anymore.
+1011 [P] I guess Magik has the money. Can't you sell it to him?
+1012 [P] I could take it off your hands.
+1013 [P] Perhaps it's time to let the robots run the show alone from now on.
+1014 [P] I wish I could help. Good luck.
+1040 [N] I'm grateful for the offer, but you don't seem like much of a Sheriff. Do you have any knowledge of law or experience with guns?
+1041 [P] I'm willing to learn. I believe I could do a pretty good job as a Sheriff.
+1042 [P] Seems to me like you don't have a lot of choices.
+1043 [P] There's always Magik. I imagine he'd want to expand his "business" under the guise of law enforcement.
+1044 [P] On second thought, that's probably a bad idea. Goodbye.
+1070 [N] No, absolutely not. How could I give the ideas that Joe spent so many years building up to that... that monster?! I'd rather see it all destroyed than let him have it.
+1071 [P] What if I took over the company?
+1072 [P] What about ending it all and letting the robots maintain order alone once again?
+1073 [P] Well, I can't think of a better option than that. Good luck anyway.
+1100 [N] Well, I'm sure that you deserve some sort of reward. But I don't handle the rewards. You'll have to ask one of the boys about that.
+1101 [P] Uh, I'm just kidding. I'll see you around.
+1102 [P] Don't worry; I will.
+1130 [N] Well, if you insist... the Sheriff's position is usually earned through birthright or the Sheriff's personal wishes. Since those don't apply to you, I'm willing to sell you the position for 30,000 bottlecaps. That seems like a fair price to me.
+1131 [P] That's all right with me. Here's your payment.
+1132 [P] That's too much. Can't you sell it for less?
+1133 [P] On second thought, I'm not sure I want to be a Sheriff anyway. Goodbye.
+1160 [N] I see. Well, I have no dependents now... and I doubt that I'll live for much longer. 20,000 caps will be enough, I suppose.
+1161 [P] That's fair. Here's your money.
+1162 [P] That's still too much. Make a lower offer.
+1163 [P] Actually, I'm not sure I want the position anymore. Goodbye.
+1190 [N] Anyone would think that you were Joe's son, the way you chase a bargain. Very well - 15,000 caps, and that's my final offer. Make sure it's in good hands.
+1191 [N] Anyone would think that you were Joe's daughter, the way you chase a bargain. Very well - 15,000 caps, and that's my final offer. Make sure it's in good hands.
+1192 [P] All right. Here's your money.
+1193 [P] That's still too much. I've got better things to spend my money on. Goodbye.
+1194 [P] Actually, I'm not sure I want that responsibility after all. See you around.
+1220 [+/N] I'm afraid I can't sell for any less,
+1221 [+/N] . Joe would be turning in his grave if he ever knew I sold the Sheriff's position for less than what it was worth to me.
+1222 [P] Deal. Here's 30,000 caps.
+1223 [P] Then I don't think we can make a deal. Goodbye.
+1250 [N] No. I'm sorry, but I just can't let you take advantage of my situation. Joe never let anyone walk over him, and neither will I, from now on.
+1251 [P] That's understandable. Here's 20,000 caps.
+1252 [P] In that case, I don't think we can make a deal. See you around.
+1280 [+/N] Well, here is the badge. I will inform the Warden about this. I genuinely wish you the best of luck,
+1281 [+/N] . Salem and others will be able to help you. Please, be honorable, fair, firm, and just. I'd like to think that Joe would approve of what you do as the new Sheriff.
+1282 [P] Absolutely. Thank you. Good luck.
+1283 [P] Yeah, we'll see.
+1310 [N] Well, hello to you too. I have to ask you to leave, dear. I'm very busy. But I hope you're having a nice day.
+1311 [Pd] Me help with busy work?
+1312 [Pd] Yes, me have nice day. Bye bye.
+1340 [N] No, I'm afraid there's nothing you can help me with. Thank you so much for asking, though.
+1341 [Pd] Okay, me go.
+1370 [N] That... that was Joe's idea. Instead of sentencing someone to death for the most serious crimes, he or she would be given many ticking dynamites. If a criminal managed to defuse them all, their freedom was earned. Otherwise... well, I had to scrape them off the floor and walls, if you understand me.
+1371 [P] That's cool!
+1372 [P] That's sick!
+1400 [N] Thanks, I guess. Now excuse me, we can talk later.
+1401 [P] [END]
+1430 [N] You're not the only one who thinks like that. Now excuse me, we can talk later.
+1460 [N] No, absolutely not. This is what my family lived for. This is what Tibbets needs, in the present and in the future.
+1461 [P] As you wish. Goodbye.
+1462 [P] What about me? I could be a Sheriff.
+1463 [P] You could earn some nice bottlecaps by handing over everything to Magik.
+1500 [N] I see exactly what you're doing. Running Pete down to get a rise out of me. It won't work, and it's ugly besides. I'll thank you to keep your poison to yourself.
+1501 [P] [Continue]
+1510 [N] My husband died building that company. You have just stood in his house and told me what you think it was worth, and I want you to know I heard you clearly. No. Not at that price, not at any price you would call a bargain.
+900 [Pd] Okay. Bye.
+9500 [N] Oh... hello. I don't believe we've met. You must be from one of the other cell blocks. I'm Tall-Sally. [She offers her hand for a handshake]
+### tbsandy | Sandy Fats = Толстяк Сэнди | пол по прототипу: ?
+100 [D] You see a young, bearded man with a blissful smile on his face.
+101 [D] You see Sandy Fats.
+102 [D] His jumpsuit is frayed and patched, but he doesn't seem to care.
+230 [N] Greetings, brother! Another glorious day, blessed by the Troposphere!
+231 [N] Greetings, sister! Another glorious day, blessed by the Troposphere!
+232 [P] Certainly! I'm here to ask you some questions.
+233 [P] Brother? What does that mean?
+234 [P] Sister? What does that mean?
+235 [P] Alright, take care. Goodbye.
+260 [N] Of course. What would you like to know?
+261 [P] Tell me about your religion's beliefs.
+262 [P] What's your story?
+263 [P] What do you do around here?
+264 [P] How can I join the Rainmakers?
+265 [P] Some of the prisoners are upset that robots won't let them leave. What are your thoughts on this?
+266 [P] Actually, never mind. Goodbye.
+290 [N] Welcome, friend. I am Sandy Fats, a proud member of the Rainmakers. How can I assist you?
+291 [P] Sandy Fats? What kind of name is that?
+292 [P] I have some questions for you.
+293 [P] Nothing for now. Goodbye.
+294 [Pd] Hello!
+320 [N] Welcome back, friend. How can I assist you?
+321 [P] Nothing for now.
+350 [N] I heard the wonderful news that you have joined our religion, friend. You are now part of our family, along with all of Troposphere's children.
+351 [P] Troposphere's children?
+352 [P] That's great. I have some questions for you.
+353 [P] I'm not sure I want to be part of your family.
+354 [P] Good to know. Take care.
+380 [N] We, the Enlightened, also known as the Washed Ones, believe that all the prisoners here are disciples of the great Troposphere. They are members of our church just like us. Let the Troposphere's rain of grace wash over us!
+381 [P] So, I'm part of an exclusive club with all the nutcases in Tibbets?
+382 [P] I'm glad I chose this religion. I have some questions for you.
+383 [P] That's unsettling. Can I stop being a disciple of the great Troposphere?
+410 [N] It is the name I adopted upon joining the Rainmakers. In the language of our religion, it means "open door."
+411 [P] What does an open door have to do with anything? Your name sounds more like "fat sand" to me.
+412 [P] Tell me about your religion.
+413 [P] I want to know about something else.
+440 [N] It will become clear when you hear the tale of how I found the grace and love of Troposphere. It's a story of tragedy, loss, and eventual redemption.
+441 [P] I'm intrigued. Please, continue.
+442 [P] Let me ask you about something else first.
+443 [P] Maybe some other time. Goodbye.
+470 [N] Yes. You seem like an independent man. But even if you choose to leave, remember that the prayers of Troposphere's faithful go with you. Whether you accept it or not, you are our brother.
+471 [N] Yes. You seem like an independent woman. But even if you choose to leave, remember that the prayers of Troposphere's faithful go with you. Whether you accept it or not, you are our sister.
+472 [P] That's unsettling. I'm not sure I want to stay in this group.
+473 [P] I appreciate it. I have some questions for you.
+474 [P] Alright then. Goodbye.
+500 [N] Friend, I am truly saddened by your excommunication. I believed you could spread Troposphere's word to the rest of the wasteland. It's a pity, a pity.
+501 [P] Yeah, it turned out I had a couple of brain cells left after all. Maybe you should use yours sometime.
+502 [P] The rest of the wasteland has enough challenges without having to deal with your crazy religion.
+503 [P] I'm sorry for disappointing you. Take care.
+530 [N] I can't understand why anyone who has found true Enlightenment would want to turn away from it.
+531 [P] But let's say someone did. How would they go about leaving?
+532 [P] You're right. I don't know why anyone would want to do that. I have other questions.
+560 [N] If someone were to harm one of Troposphere's children, we would be forced to cast them out. But such an act would be unthinkable and impossible for a person of true faith!
+561 [P] That sounds fair. I have other questions.
+562 [P] I'll make sure not to harm anyone. Goodbye.
+590 [N] You may mock me now, but when you perish and are denied a Second Life in the service of Troposphere, you will see the folly of your blasphemy. I will pray for you to see the light and return to the fold someday.
+591 [P] I wouldn't hold my breath.
+620 [N] *Sigh* Perhaps another missionary will appear one day to convince the masses of the True Faith. Nonetheless, I wish you good luck in your travels, despite your blasphemy. Maybe you will one day return to the embrace of Troposphere.
+621 [P] Maybe. Goodbye.
+622 [P] Yeah, right after my lobotomy. Farewell.
+650 [N] I was born in this very prison, in a cold cell. I have never ventured far from this place. My destiny, guided by the great Troposphere, is tied to Tibbets.
+651 [P] Go on.
+652 [P] That explains a lot. Spending decades here would drive anyone crazy.
+653 [P] Tell me more about Troposphere.
+654 [P] I have other questions.
+680 [N] Perhaps it is you who has been driven insane by the relentless bleakness of these wastes. I was lost, but when I found faith, the fog cleared, and I saw the truth.
+681 [P] It's possible. Continue with your story.
+682 [P] Spare me the sermon. I want to ask about something else now.
+710 [N] Growing up here was challenging, with many trials and hardships along the way. My father, a troubled man, left when I was just nine years old, and I had to work for Magik, the trader.
+711 [P] That's tough. You must hold some resentment toward your father.
+712 [P] Tell me more about working for Magik.
+713 [P] I want to know about something else now.
+740 [N] That's true. Until I joined the Rainmakers, I harbored anger towards my father for abandoning me. But doesn't Supercell teach us, "Do not carry the fires of anger in your heart towards anyone, lest the rain extinguishes your being like a flame?"
+741 [P] That is true. Preach on.
+742 [P] But didn't he also say, "Do not allow anyone to deny you the drops of heaven on your forehead?"
+743 [P] If you say so.
+770 [N] I confess, that is not a quote I am familiar with, and I consider myself a student of Troposphere. I think you might be mistaken, my friend.
+771 [P] You're right, I'm not sure where that came from. Please continue with your story.
+772 [P] You're clearly not as advanced within the religion as I am. I happen to hold a Level 8 Doctorate in Theology, so please show some respect.
+800 [N] Ah, I see you're attempting to taunt me. This is common among unbelievers. I suggest you learn more about our religion, and perhaps you'll see the light.
+801 [P] Sorry. Please continue the story you were telling.
+802 [P] Alright, tell me about your religion.
+803 [P] Not likely. Goodbye.
+830 [N] For seven years, I worked in the filth of these corridors, cleaning cells, carrying bags of junk, and scrubbing floors. It was a series of humble and demeaning tasks. Magik is a profane man, and I doubt he will ever accept Troposphere as his Savior. He treated his employees poorly, and I've heard he still does.
+831 [P] So, that's why you left?
+832 [P] I have other questions now.
+860 [N] Indeed, it was. But one day, Magik tripped over a bag I placed on the floor and injured himself. Despite my apologies, he refused to listen and cast me out from the job I had faithfully performed for all those years.
+861 [P] That's tough. I have another question for you.
+890 [N] It was a truly dark time for me. I had no friends and no purpose. I spent my nights drowning in cheap alcohol, a helpless, drunken wretch, lying in the filth of my cell. Then they transferred me to a special place in Tibbets, the only spot where you can see the clear sky. And there... who did I see?!
+891 [P] Troposphere!
+892 [P] The Welcoming Committee Director!
+893 [P] I don't know!
+920 [N] Exactly! The great Troposphere Himself appeared to me in all His glory! Descending from the sky, unfolding His majestic wings, surrounded by radiant light. A chorus of raindrops resounded as if lightning bolts sang His praises.
+921 [P] Praise Troposphere! What happened next?
+922 [P] Right. Sounds like a regular thunderstorm. And how much did you say you drank?
+923 [P] That's terrifying. I don't want to hear any more. Tell me about something else.
+950 [N] No! It was the great Troposphere Himself who appeared to me in all His glory! Descending from the sky, unfolding His majestic wings, surrounded by radiant light. A chorus of raindrops resounded as if lightning bolts sang His praises.
+980 [N] I shall tell you! It was the great Troposphere Himself who appeared to me in all His glory! Descending from the sky, unfolding His majestic wings, surrounded by radiant light. A chorus of raindrops resounded as if lightning bolts sang His praises.
+1010 [N] I assure you, this was not a drunken hallucination. The Lord was as real to me as you are now.
+1011 [P] Oh, sorry. Please continue with what happened next.
+1012 [P] Alright. I'm tired of this story. Tell me about something else.
+1040 [N] Troposphere landed before me and spoke with a solemn voice. "Follow Me," He said. The door to my hospital room suddenly raised, and Lord Troposphere disappeared. After my initial fear subsided, I obeyed His commandment and joined the Rainmakers. I was given the name Sandy Fats, which means "open door," in honor of my divine vision.
+1041 [P] That's an incredible story. A lost soul saved by Troposphere's grace. How can I join? I have sins that need cleansing.
+1042 [P] Interesting. I have some other questions now.
+1043 [P] What a load of crap. You're all clearly deranged. Goodbye.
+1070 [N] I am an acolyte here at Tibbets - this is my fifth month. I work as a counselor, providing support to those who have departed the First Life. I also assist the robots in burying the deceased prisoners.
+1071 [P] Why do you believe that life is only the "First Life"?
+1072 [P] That sounds like a pretty crummy job.
+1100 [N] Not at all! It allows me to be close to the prisoners and show them the respect they deserve as they pass into Troposphere's embrace. I find fulfillment in serving the Rainmakers while doing what I love. If only everyone could be as blessed.
+1101 [P] If you say so. Let's talk about something else now.
+1102 [P] Sounds great. Goodbye.
+1130 [N] I am here to spread the glad tidings of Troposphere, may His coat remain sleek and shiny. Feel free to ask your questions, and I will do my best to answer them.
+1131 [P] Who is Troposphere?
+1132 [P] What are the main beliefs of the religion?
+1133 [P] How do you worship Troposphere?
+1134 [P] Actually, I have another question.
+1160 [N] Troposphere is the great Sky Lord, praised be His name. He holds dominion over all water in the world and offers humanity a chance to be reborn into better lives, following His commandments, just like Supercell.
+1161 [P] What makes Supercell so special?
+1162 [P] I have another question about the religion.
+1163 [P] Let's talk about something else.
+1190 [N] Supercell was on the brink of death, and Troposphere saved him, granting him another chance at life. Supercell was recreated in the image of Troposphere and freed from the trials and worries that burden us humans. He embodies the ideals of our earthly kingdom, and we aspire to live as he does.
+1191 [P] Okay. I have another question about the religion.
+1192 [P] Supercell is locked up in the asylum for a reason. He's considered one of the craziest individuals in the wasteland. You're all deluded. Goodbye.
+1220 [N] Our main belief is that there are four stages of existence. The first is the current life, the one you and I are living now. It is a time filled with challenges, but we can transcend it by following Troposphere's commandments.
+1221 [P] [CONTINUE]
+1250 [N] Upon death, Troposphere will reincarnate us into new lives. These lives will be far more fulfilling as we take on the image of the Great One. Once this life comes to an end, we enter the Third Life, known as the Shapeless Cloud.
+1280 [N] During the Shapeless Cloud, we will exist in harmony, seated at the right hand of our Lord. It is a time of anticipation, as we await the fulfillment of the prophecy of Paradise. Once the fourth and final life begins, the Embodied Cloud, Troposphere will walk the earth in a corporeal form, and all of humanity will be reborn as radiant divine beings. The world will be eternaly immersed in Troposphere's love.
+1310 [N] However, there is one condition that must be met before Troposphere's glorious return. We must perfect our respect for nature so that one born in it can truly communicate with our Lord and declare that His time has come. We strive to achieve this ultimate connection, even if it takes generations to accomplish.
+1311 [P] Thank you. I have another question about the religion.
+1312 [P] I want to discuss something else.
+1313 [P] This is all nonsense. I don't have time to talk to you fanatics anymore.
+1340 [N] We worship by venerating and respecting all clouds and rainfall, as instructed in the Holy Weather Channel TV Guide. We also partake in joyful dances and organize festivals in the open, which allow us to hear and understand Troposphere's commandments more clearly.
+1341 [P] Festivals? Holy Weather Channel TV Guide? Where can I obtain those?
+1370 [N] I believe that robots and prisoners will eventually come to see the light and recognize Troposphere as their Savior. On the rare days when it rains, that is the Lord hastening this joyous day.
+1371 [P] Right. I had another question in mind...
+1372 [P] This is absurd. Goodbye.
+1400 [N] You must go to see Supercell, the founder, inside the asylum. He will guide you on what needs to be done to join our ranks. I eagerly await the day I can call you my brother.
+1401 [N] You must go to see Supercell, the founder, inside the asylum. He will guide you on what needs to be done to join our ranks. I eagerly await the day I can call you my sister.
+1402 [P] Thank you. Goodbye.
+1430 [N] Supercell, the founder, is the one who organizes our festivals and possesses the Holy Weather Channel TV Guide. However, one must become an acolyte of the Rainmakers to be deemed worthy of reading it.
+1460 [N] And you are truly blessed because of it! However, we must ensure that our religion remains inclusive. The love of Troposphere should be accessible to all who seek it.
+1461 [P] Yes, I had some more questions for you...
+1462 [P] You're a rather intimidating person. Goodbye.
+1490 [N] Well, greetings to you too!
+1491 [Pd] You help me? Me lost.
+1492 [Pd] Nope. Me fine.
+1520 [N] I am not the one who can help you, my friend. It is a humongous benefactor in the sky named Troposphere. If He becomes your friend, when you die, you can become a cloud! Would you like that?
+1521 [Pd] Cloud nice. Yeah, me cloud! Hehe!
+1522 [Pd] No! Cloud stupid, boring, far away! Me hate clouds.
+1523 [Pd] You stupid. Go now.
+1550 [N] Hahaha! You've got the right idea, my friend, but you must first die. Then, you can become a cloud.
+1551 [Pd] You kill me? Then me die, be cloud.
+1552 [Pd] Woooo, wooo! Wooo woo! Wo.
+1580 [N] Oh, no! Troposphere will come for you in due time. But when it happens, it will indeed be a joyous occasion.
+1581 [Pd] Okay. Bye-bye.
+1610 [N] Come on now, clouds aren't that bad! Clouds provide us with water and wash away the dirt, don't they?
+1611 [Pd] You right. Me forget, me like clouds really.
+1612 [Pd] They bad. One shot big sparks at me. That very bad.
+1640 [N] Well, just remember, Troposphere is now your friend. Keep that in mind.
+1670 [N] Hahaha! My friend, that was just a cleansing storm. Troposphere and His clouds love you and want to be your friends.
+1671 [Pd] No! Cloud was mean. Me not talk now. Stupid clouds.
+1672 [Pd] Okay. Troposphere good. Clouds good too.
+900 [Pd] Okay. Bye.
+1641 [Pd] Me got a friend now. Good.
+9000 [?] Door to door, huh? I did that for two years. Tip. Never lead with the coat.

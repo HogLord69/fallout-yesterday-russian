@@ -1,0 +1,424 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Bear=Медведь; Caesar=Цезарь; Can=Банка; Centurion=Центурион; Clean=Чист; Cruz=Круз; Daniel=Дэниел; Don't=Не пасс; Done=Готово; Draw=Замена; Gate=Ворота; Good=Хорош; Guard=Охранник; Hardin=Хардин; Hospital=Больница; Ivory=Айвори; Jim=Джим; Leave=Выйти; Long=Долгое; May=Май; Melee Weapons=Холодное оружие; Men=Мужчины; More=Далее; None=Нет; Porter=Портер; Runner=Скороход; Slow Joe=Тормоз Джо; Spear=Копьё; Spineless Stu=Бесхребетный Стю; Stranger=Незнакомец; Stu=Стю; Tala=Тала; Terrence=Терренс; The=Автомобиль; Throwing=Метание; Thunderfoot=Громотоп; Train=Поезд; Unarmed=Без оружия; Uncle Jim=Дядя Джим; Victor=Виктор; Watch=Часы; Water=Вода; Well=Колодец; Wierzbowski=Вежбовски; You=Вы; Zarla=Зарла
+### dtscent |  =  | пол по прототипу: ?
+100 [D] The canister cracks open with a wet hiss, and a reek like a slaughterhouse floor rolls out. For a moment, nothing. Then the barking begins, rushing closer.
+101 [D] There's no reason to set it off here and fill your own lungs with that stench. Save it for where it's meant to go.
+### dtscoby |  =  | пол по прототипу: м
+101 [D] A quiet salvager. He notices you noticing him and nods.
+151 [N] Scoby nods at you. That appears to be the whole conversation.
+199 [P] Bye-bye.
+300 [N] Hey.
+301 [P] Don't talk much, do you?
+302 [P] Who do you run with?
+310 [N] Used to mop floors in the prison. Guards there had their fun with me, when the shifts ran slow. You learn to be small and say nothing. It sticks.
+311 [N] Joe says do a thing, I do the thing. Simpler that way. Joe does the thinking, mostly. Some of the thinking.
+399 [P] Take it easy.
+7100 [P] Speak up, mouse.
+7101 [N] That's what the guards called me.
+7102 [P] Whatever.
+### dtshine |  =  | пол по прототипу: ?
+101 [D] This salvager is the color of old brahmin cheese. He's keeping a can close.
+200 [N] Hooo boy. Don't stand downwind. And don't ever... hurk... don't ever drink anything Bean's proud of.
+201 [P] What happened to you?
+202 [P] [Treat him] Hold still.
+203 [P] Let me try to help.
+204 [N] Back from the dead, more or less. I'm swearing off Bean's brew forever. Or at least till payday.
+205 [N] Right as rain! And you know the crazy part? Bean's *new* batch is smooth as pre-War silk. Whoever fixed that still deserves a statue.
+206 [N] Two cups of Bean's latest batch, same as everybody. Everyone else kept it down. Me? My luck, my guts. The drinking's fine. It's the surviving it.
+207 [D/N] You work the poison out of him with fluids, the right counteragent, and an unsympathetic lecture. The green fades from his face by degrees. "Okay," he croaks. "Okay. Water. Just water."
+208 [N] Without proper medicine or an antidote there's nothing you can do except hold the can and say encouraging things. He appreciates neither.
+220 [P] Take care of yourself.
+221 [P] Goodbye.
+222 [P] Stick to water till somebody fixes Bean's still.
+230 [Pd] Me got medicine. You drink.
+231 [Pd] No more Bean drink. Okay?
+232 [Pd] Ew. Me go.
+7100 [P] Two cups? Lightweight.
+7101 [N] Lightweight. Ha. You try Bean's batch, then we'll see who keeps it down. Hurk.
+7102 [P] All right, all right.
+### dtsick |  =  | пол по прототипу: ?
+100 [D] You see a salvager doubled over, holding his gut. He looks grey.
+110 [N] Don't mind me. Gut's just... doing its thing again. Hooo. Give it a minute.
+111 [P] What's wrong with you?
+112 [P] Let me have a look at you. Sit up.
+113 [P] Let me have a look at you.
+114 [N] Hey. Easier today. Whatever you did, it took. First morning in a month I kept breakfast where it belongs.
+115 [N] Gut's been knotting up on me for a week. Cramps like a fist. It's the water, or the meat, or the everything. Seems like everybody's got some version of it. I just got the deluxe.
+116 [D/N] You work through it properly. Clean water only, salt, and heat on the gut. By the time you finish, he's breathing easier and sitting straight. "Huh," he says. "Huh."
+117 [N] No offense, but the last digger who 'had a look' at somebody nearly killed him. Jimmy or a real doc, or nobody.
+120 [P] Oh, glad to hear it. Take care.
+121 [P] Goodbye.
+122 [P] Keep your food cooked through and your hands washed. Doctor's orders.
+130 [Pd] Me go. You get better.
+7100 [P] Fine. Suffer, then.
+### dtsjoe |  =  | пол по прототипу: ?
+100 [D] You see a big, grinning, unwashed man with a sledgehammer.
+101 [D] You see Slow Joe.
+102 [D] You see a big, grinning slab of a man with a sledgehammer. He reeks of booze.
+10 [N] Hey there, stranger! You come to dig with us, huh? Always room for another pair of hands. Long as they don't mind gettin' 'em dirty. Heh.
+11 [N] Weeeell. Hello. We don't get many like *you* comin' through, sweetheart. No sir. You stayin' the night?
+12 [N] Back again, huh? Heh. What can ol' Joe do for ya.
+30 [N] Slow Joe, folks call me, on accounta I take my time doin' things. Do 'em right, though. I salvage, same as everybody. But mostly? Mostly I'm here for the gold. Ain't we all.
+31 [N] There's a fortune buried under all this dead Old World, friend. A *fortune*. And ol' Joe aims to dig up his share, and then some. Don't much matter to me who's standin' on it when I do. Hardin, now... Hardin understands that. Hardin's got *plans*.
+32 [N] Dogbody's mutts? Ha! Yeah, that was me. Caved their fool heads in with a crowbar, one, two, easy as splittin' kindlin'. And you shoulda *heard* that half-wit bawl over 'em. Cried like a little baby, snot an' all. Funniest damn thing I seen all year. ...What're you lookin' at me like that for? They was just *dogs*.
+33 [N] Me an' Bean, we drink together. He's all right, Bean, long as the bottle holds out. An' me an' Hardin, well. Hardin knows where the real money's gonna be when the dust settles. Uncle Jim an' Scoby too. We look after each other, us. Mostly. Long as it pays.
+40 [N] Aw, now. Ol' Joe's gonna enjoy this. Heh, heh.
+50 [N] (You come awake to his stink and his weight, and a hand clamped hard over your mouth in the dark.) Shhh, shhh. You're gonna be real quiet, an' you're gonna be real friendly to ol' Joe. Or I make this hurt somethin' awful, and I tell 'em you started it. Your call, sweetheart.
+53 [N] (You come awake to a cold blade pressed against your throat and a reek of liquor.) Quiet, now. Real quiet. You just empty out them damn pockets for ol' Joe, nice an' slow, an' maybe you keep all your teeth come mornin'. Heh.
+54 [N] This ain't over. You hear me? This ain't over, bitch. (He slinks back among the tents. For tonight, at least.)
+55 [N] (He looms up out of the dark, then freezes as, a few feet off, the big mutie medic stirs and lifts his head. Joe mutters something foul and slinks away.)
+20 [P] Who are you?
+21 [P] What are you really after here?
+22 [P] I heard you killed Dogbody's dogs.
+23 [P] You seem to have plenty of friends in this camp.
+24 [P] I've heard enough. See you around.
+51 [P] Touch me, and Porter finds you gutted in your own bedroll come sunup. That's not a threat, Joe. That's a promise.
+52 [P] [Fight him off.]
+500 [P] [Continue]
+560 [Pd] Me SMASH you, bad man! SMASH!
+561 [Pd] Big man scare bad man away. Good. Me sleep now.
+562 [N] Heh... heh heh. Well now. *Ain'tchoo* a sorry little sight. Slow in the head, huh? Me too, they say. Slow Joe. You an' me, we're gonna be *real* good friends. Ain't we.
+563 [N] Heh. You again, simple. What the hell is it.
+571 [N] Heh. What else, simple.
+564 [Pd] You dig gold?
+565 [Pd] You hurt doggies?
+566 [Pd] Bye.
+567 [N] Gold, yeah. Shiny yellow gold, buried allll over this dead city, and Slow Joe's gonna dig up his share and then some. You keep them dumb paws outta *my* digging spots, though, y'hear? Joe don't share. Joe don't share *nothin'*. Heh.
+568 [Pd] Oooh. Shiny gold.
+569 [N] The doggies? Heh heh. Yeah, that was Joe. Big ol' crowbar. One... two. Easy as splittin' wood. You shoulda heard them mutts *yelp*. ...What? You gonna blubber about it too, like that half-wit did? They was just *dogs*, simple.
+570 [Pd] You BAD man! Doggies NICE! You BAD!
+950 [N] Hey there! Ol' Joe likes the new place. Thick walls, nobody gets ate. Heh. You stayin' a while?
+951 [P] [Leave.]
+7100 [P] Dig yourself a hole, Joe. Lie in it.
+7101 [P] You're a sick bastard, Joe.
+7102 [N] Heh. Sick? Ol' Joe's healthy as a mule. You keep sweet-talkin' me like that, an' I'll remember your face. Heh, heh.
+### dtstill |  =  | пол по прототипу: ?
+105 [D] Bean's still smells like paint thinner with ambitions. Drinking this is an act of courage.
+350 [D] You look the still over. The coils are crude and the mash scorched. The foreshots aren't cut. No wonder the stuff strips paint and poisons the occasional digger.
+351 [D] You rework the condenser run and teach the still to throw away its poisons. What drips out now is clean, strong liquor, and by Bean's lights a miracle. As a side effect, the camp's Molotov cocktails just got a lot more convincing. You pocket the first two.
+352 [D] You can tell the coils are wrong, but redesigning a still takes more science than you've got.
+353 [D] The improved still drips away. The camp drinks better, throws better firebombs, and nobody's gone blind lately.
+### dtstu |  =  | пол по прототипу: ?
+100 [D] You see a thin man in a back brace beside a battered bus.
+101 [D] You see Spineless Stu, the camp's bus driver.
+102 [D] He's a jumpy man in a filthy neck brace with a fixed, eager-to-please smile.
+110 [N] Oh, hello! Need a lift somewhere? The bus runs on time, always on time, I make sure of it. Anything you need, anything at all, you just ask Stu. I'm helpful. Everybody says so.
+111 [N] Back again? What can I do for you? Anything, just name it.
+112 [P] Who are you?
+113 [P] You drive that bus?
+114 [P] Uh, that's a nasty brace. What happened to your back?
+115 [P] You must see a lot from that bus. Anything worth knowing?
+119 [P] Thanks. Take care of yourself, Stu.
+120 [N] Uh, they call me Spineless Stu, on account of the brace, mostly. I drove trucks, before all this. Long hauls, cross-country. Now I drive the camp bus, keep folk moving between the claims. It's honest work and I'm *good* at it, so nobody's got any cause to cut me loose. Right? ...Right.
+121 [N] Oh, old wreck, but she runs. I keep her running. Up and down the safe routes, dawn to dark. I know the damn ruts and blind corners in this dead city, I have to. I can't walk far, so I'd best be worth my seat. So I don't miss a run. Not one.
+122 [N] I... I fell. Off one of the high floors. That's all. Slipped. Folk slip up there all the time, it's the dust on the tiles, it's nothing, it's... it's nothing. Please, let's just leave it, alright? I've said too much already. I always say too much. That's my trouble.
+123 [N] See a lot? No. No, I keep my eyes on the road, that's all, on the road, where they belong. Why would you ask me a thing like that? Did somebody put you up to it? I don't want any trouble, I can't *afford* any trouble, please...
+124 [P] Easy. I already know about Hardin and Lowery. I just need you to confirm what you saw.
+125 [P] [Reassure him] Easy, Stu. Nobody's listening but me, and I'm on your side. Whatever you saw, it stays with me.
+126 [N] Alright. Alright. It's Hardin. I've seen him and Lowery together, up in the empty floors where nobody goes. Hardin handing him something, papers I think, and Lowery looking like a man staring into his own grave. 'Drops', like a dead-letter box. // More than the once, too. Whatever's in them, it's got Lowery by the throat. And after I saw the last one... that's the week I 'fell'. You understand me? So you didn't hear a word of this from Stu. You *never* heard it from me.
+150 [N] Oh, hello there, friend! You need a ride? Stu'll take you. Safe routes only, nice and slow, no dogs, no trouble. You just stick close to Stu, you'll be alright. You will.
+151 [N] Back again? You stick close to the bus. It's safe here. Safe as anywhere.
+159 [N] Anything else? You stick close, now.
+152 [Pd] You drive?
+153 [Pd] Stu scared?
+154 [Pd] Bye.
+155 [N] I drive the big bus, yep. Up and down, dawn to dark, all the safe roads. Best driver this camp's got. You want to ride, you ride with Stu, and I'll keep you well away from the dogs and the mean ones. Vroom, heh. Vroom.
+156 [Pd] Big bus! Vroom vroom!
+157 [N] Scared? ...No, no. A fella's just gotta be careful in this city, is all. 'Specially up high. The high places... they're not safe, friend. Folk fall. You stay down low where it's safe, and you don't go climbing where you shouldn't. Promise Stu that? Please?
+158 [Pd] Me no climb high. Promise.
+90 [P] Let me ask you something else.
+7100 [P] Spineless suits you.
+7101 [N] Yeah. Yeah, it does, doesn't it? Everybody says so. ...You, uh, still need a lift, or...?
+7102 [P] Stop sniveling, Stu. It's pathetic.
+### dttala |  =  | пол по прототипу: ж
+100 [D] You see a collared slave who will not meet your gaze.
+101 [D] You see a freed slave, blinking in the open light like it's new.
+102 [D] You see a thin slave in rags and an iron collar. The eyes keep flicking to the exits.
+10 [N] Don't... don't let them see you talking to me, it's my back that pays for it. What do you want?
+11 [N] You again. Careful. Marco's rats are always watching, and they're always hungry.
+63 [P] Is your name Tala? Do you know a man called Victor?
+60 [N] Victor? You said... Victor? They told me he burned. When the NCR took him and the raiders came for me, they said he was *dead*. All these years they let me believe it. He's alive? Get me out. Please. Get me *out* of here.
+65 [P] I'll buy your papers, Tala. [800 caps]
+66 [P] Break this camp and the collars come off on their own. Hold on, Tala. I'm coming back for you.
+61 [N] (The collar comes off in the slaver's hands.) Which way? Just tell me which way to him. I'll walk all night. No. Don't tell him. Don't you dare tell him. I want to see his face when it's *my* face he sees. Go. I'm right behind you.
+64 [N] Victor. My Victor, alive, and me free in the same hour. I'm going to him tonight. Bless you, stranger.
+29001 [D] You freed Tala from the Legion and brought her home to Victor.
+17 [P] [Strike the collar off, here and now, and tell her to run.]
+15 [P] Go to him, Tala.
+36 [N] *The pin gives and the collar drops into the dirt.* "Victor," *she says, once, and then she is gone between the pens, running for the east road and the fort. Behind you a shout goes up. A struck collar is a stolen thing, and they will be hunting you now.*
+103 [D] You see Tala, staying within arm's length of Victor.
+104 [D] You see a thin woman in borrowed clothes, with a pale band where the collar was.
+70 [N] You. I lived on one picture all those years in the pens. His face, the moment he saw mine. You made it real. I've got nothing to pay you with. But I'll say your name every night before I sleep, and I'll mean it.
+71 [N] He's teaching me the fort. Down to the bad boards in the wall. Takes him a while to say it all. I've got time now. All the time there is.
+72 [N] The medic. She kept him talking all the years I wasn't here to do it. I won't hate her for that. Some days it takes work.
+73 [N] Happy. Yes. I think that's the word. I'd forgotten what it felt like.
+80 [P] What about Zarla?
+81 [P] Look after each other, Tala.
+82 [Pd] You happy now?
+83 [Pd] Bye.
+37 [N] *You strike the collar off. On any other night it would bring the camp down on you, but Mars' Glory is drunk on Saturnalia wine.* "Victor," *she whispers, and slips away into the reveling dark toward the east road. No alarm. No one saw.*
+### dttcrew |  =  | пол по прототипу: м
+100 [D] He postures a lot for a man with a broken arm. He smells like his own product.
+150 [N] Bean squints at you, decides you're not a customer, and goes back to his drink.
+199 [P] Bye-bye.
+200 [N] Well now. New blood. You buying or selling? 'Cause if you're buying, Bean's got the only pour in Dogtown worth the caps. One arm's plenty for pouring.
+201 [P] Er, what happened to the arm?
+202 [P] Tell me about the still.
+210 [N] NCR happened. Their interrogators wanted names I didn't have, and they asked with a pry bar. Arm's been wrong since. The drink keeps it quiet, most nights, anyway. Some nights nothing does.
+211 [N] The *still* is a military asset. Molotov fuel. You tell Porter that, he gets on me about it again. Molotovs. The drinking part is just, whaddyacallit, quality control.
+212 [N] Huh. Somebody blessed that still of mine. New coils, clean run, no more paint-thinner bite. Best batch of my life. If that was you, you drink free at Bean's. Forever. Well. Tonight.
+299 [P] See you around, Bean.
+7100 [P] I'm not drinking your paint thinner.
+7101 [N] Ha! Paint thinner's last season's batch, friend. But keep that mouth up and Bean's price just doubled. For you. Special.
+### dtterenc |  =  | пол по прототипу: ?
+100 [D] You see a short, barrel-chested man in Legion red screaming at a slave.
+101 [D] You see Terrence, the Legion slaver.
+102 [D] He's got a chip on his shoulder the size of Caesar's ego, and an eye for the slave women.
+1 [?] Hey, you better watch it, scum-sucker. In here, Caesar's word is law... and since he ain't round to speak it, *my* word is law!
+29 [N] My apologies, I'll speak more slowly so that you may comprehend better. ME TERRENCE. THESE ARE MY LEGIONAIRES. YOU FUCK SOMETHING UP? YOU DIE!
+31 [N] Well, well. One of Chagas's lot, are you, or you run your own string of collars? Shoulda led with that, friend. The Blackfoots keep our coffles full and Caesar's pens fat; a friend of theirs is near enough a friend of the Legion. So what can I do for a fellow trader?
+4 [?] Oh, I beg your pardon. I'll try to make myself understood. See that bitch over there? That's how you'll end up if you don't watch your mouth around me.
+11 [N] Yeah, I reckon that'd do the trick, smart ass.
+14 [N] That's it! Now you die!
+15 [N] Hold it... I think we have a problem here. Men! At your ready!
+30 [N] I don't like your tone, waster! I'm gonna slap you around like my first wife.
+8 [?] Well, we've been graced by Caesar with the good fortune of being tasked with the recruitment of new slaves! Found a couple promising ones, too. And some pathetic-looking, religious-type man. The more the merrier! Speaking of which, how'd you like to join the Legion?
+711 [?] I know what you are, degenerate. You're a slave-thief, an enemy of the Eagle. Give me the excuse, and I'll nail you to a cross myself! ...Now. What the hell do you want, before I change my mind?
+33 [N] Well, the ranks work like so. On the lowest rung, you've got the Legionaires... and eight Legionaires make up a contubernia, led by... yours truly... a decanus. Now, eight contubernia make up a centuria of eighty men, led by a centurion. And six centuriae form a cohort of four hundred and eighty men...
+36 [N] Legionaires are drawn into service one of three ways. Either you're born into it; your tribe is assimilated; or you're a physically fit slave lucky enough to enter training. But... no women are allowed into combat.
+37 [N] I didn't bother to get his name. If that's your buddy, then feel free to join him as a slave!
+16 [N] These are the finest slaves in Dogtown! I may be willing to part with one, but it'll cost you.
+41 [N] Ya know, you do make a good point. Here's the key to his cell. Why don't you do me a favor and let him the fuck out of my sight.
+42 [N] Ho ho, no way, jose! That piece of man-meat is staying right where he's at.
+43 [N] Look, I'd have to get at least 500 caps for him. He may be scrawny, but slaves is slaves.
+50 [N] Right, here's the key to his cell. Pleasure doing business with you.
+51 [N] Is that really all he's worth? Fine, take the key and get out of my sight.
+52 [N] I certainly don't think so! That's an offensive offer, my friend. Do a little better!
+49 [N] Hmm, maybe you should get back to scrapping then, waster!
+58 [N] Ha! Now *there's* a buyer who knows quality. All right, all right. The scrawny one *and* the big one, package rate. Keys are yours. Don't say Terrence never did you a kindness.
+23 [N] Good riddance.
+2 [?] Who are you, and why are you yelling?
+3 [?] Your word is law? I think I'd better be going, then.
+5 [?] That's fascinating. But what are you doing here?
+6 [?] Oh, watch my mouth... so you mean, like, if I were to spit in your face right now, that'd probably be bad.
+7 [?] I'm interested in your slaves, in fact. However, as you pointed out, they do look a little worse for wear. Perhaps we can negotiate a fair price.
+9 [?] Eehh, no thanks. I think I have to get going. Lots of places to go, people to see.
+10 [P] All right, I've had enough of you, sexist pig! [Attack.]
+12 [P] Let's see. I'll have to squat down to get to eye level first.
+17 [P] Look, that one slave you got, the religious nut, he ain't worth his weight in shit. If I were you, I'd be embarrassed to choose him as one of the top slaves I could find. You catch my drift?
+18 [P] Hmm. How much for that scrawny, religious one?
+24 [P] Religious type? His name wouldn't happen to be Daniel, would it?
+25 [P] Just fuckin' draw your weapon... [Attack.]
+26 [P] Oh, well, don't worry. I would never do that. Not to such a strong and capable leader such as yourself.
+27 [P] I think I've changed my mind.
+32 [P] Truly *fascinating*. Please tell me more about the Legion.
+34 [P] Sheesh. I'm sorry I asked.
+35 [P] Sounds great. How does one join the Legion?
+38 [P] Nope, nevermind. I don't know him.
+39 [P] Actually, I'd like to buy him.
+40 [P] Yeah, he is my buddy, actually. What are you gonna do about it? [Attack.]
+44 [P] Okay, here's the caps.
+45 [P] I'll give you 300, and not a penny more.
+46 [P] I'll give you 300, but really, that's all I can afford.
+47 [P] Here's 300. It's too much, but just take it and let's get this over with.
+48 [P] No good, I can't pay that.
+57 [P] Hmm. Maybe I'd take that scrawny one off your hands... if you could throw in that big one over there as part of a package deal.
+500 [P] [Continue]
+59 [P] The Hangdog woman in your pens. I want her freed.
+60 [N] The Hangdog woman? Ha! Everybody wants that one lately. Hell, everything in this camp is for sale, waster, flesh included. Five hundred caps and she's yours. Or make me a better offer, if you've got the tongue for it.
+61 [P] Here's your caps.
+62 [P] Between us, she's half-starved, she bites, and she cries at night. More trouble than she's worth. Do yourself a favor and let her go.
+63 [N] *he tosses you a heavy iron key* Pen's at the back. Take the mangy thing and get her out of my goddamn sight. Pleasure doing business, waster.
+64 [P] I'll take her myself, slaver. (Draw.)
+65 [N] Bah. Take her, then, damn you. Key's on the post by the pens. Don't ever say Terrence never gave you nothing for free.
+66 [N] Ha! You're the one keeping the tribute flowing to Caesar's men, aren't you? Yeah, word gets around, waster. For you, the friend price. What'll it be?
+510 [P] [He hasn't stopped sizing you up.] Something to say, little man?
+511 [?] An' would you look at *this* one. Walkin' around loose. Uncollared. In the Legion a body like yours has a *number*, woman. A price. A master. Wasted on the profligate. It offends me.
+512 [N] Two hundred denarii. No. For the hair, two-fifty, an' another fifty if your teeth are as good as they look. Open. That's what you'd *fetch*, waster, on the block at the Fort. An' Caesar would make a mouthy little scrap like you *useful*. Grateful, in time.
+513 [P] Save the sales pitch, Centurion. I don't wear collars, and men who reach for me tend to keep the stumps.
+514 [P] Look at me like that again and it's the last thing you ever look at.
+515 [P] [Say nothing. Let it pass.]
+516 [N] Ha! Teeth *and* spirit! The lash loves the spirited ones best. They break so *pretty*. Go on, go on. But the Legion's coming east someday, waster. An' it never forgets a face it's already priced.
+517 [N] Big words, from a thing that bleeds. Enjoy your little freedom. Caesar is patient, an' the coffles are always hungry. We'll speak again, woman. On *my* terms.
+518 [?] The waster with the full coffles is back again! Every string you walk through my gate, Caesar's pens grow fatter. Word travels up the line. The Legion keeps sweet anyone who *delivers*. You keep the friend price, always. So, what'll it be this time?
+519 [?] You. I know your face. A drive left the tribes with your name on it and my gate stayed shut; Caesar's pens went hungry that day, waster. Spin whatever tale you like, the count came up fuckin' *short*. Bring me a full string or keep out of my plaza. There's no friend price for a waster who spills cargo.
+700 [N] A whole coffle? For the wire-heads up north, in that dome? Ha! Caesar's got no use for the damn weak backs anyway. May as well have their brains do the work their arms won't. It'll cost you, mind.
+701 [N] Done. Take the chain. They're yours to walk north. What the science-men carve out of them, that's your business and their bad luck. Pleasure, waster.
+702 [N] Caps first, waster. The Legion doesn't run a damn tab, and I don't hand out coffles on a promise.
+703 [P] A whole coffle, for the science-men up north.
+704 [P] A coffle it is. [Pay 800 caps]
+705 [P] [You don't have the caps.] Uh, another time.
+710 [D] The Legion camp is stripped bare. The gates hang open, the slave pens are empty and the cookfires are days cold. Terrence and his slavers have gone east to Caesar, and took everything that walked with them.
+720 [P] One of your boys is planning to run. The one on the gate - Ivory.
+721 [N] Ivory. The Platte boy. Caesar thanks you, waster. The cross goes up at dusk. You're welcome to watch. Most profligates find it... educational. [He tosses you a few coins.] For your trouble.
+723 [P] One of your storm runners. He's been drinking rotgut on the sly.
+724 [N] Cruz. My best runner, and a damn drunk. Ten lashes, and he'll be dry till the day he dies, one way or the other. You have a good nose, waster.
+725 [P] [Leave.]
+726 [P] Your drill-master. He sold his issued revolver.
+727 [N] Thunderfoot. He was the best of them. The law is the law, waster. Caesar's weapons are Caesar's. He goes up on the cross at dusk, and the boys he trained can hold the nails. [He tosses you a pouch.] For your loyalty.
+728 [P] Someone's buying Legion weapons. The Dome's watchmen - they mean to plant them on dead NCR soldiers and set you and the Republic at each other's throats.
+729 [N] Spies. In *my* goddamn city. Every man's kit gets turned out at dawn, and any man short one issued weapon learns what Caesar does to traitors. Caesar thanks you, waster.
+730 [P] Where's the rest of your Legion camped?
+731 [N] Mars' Glory, east of here. Used to be a kennel for a mangy dog tribe. Hangdogs, they called themselves. We broke them in a week and ran them off to the Blackfoots with their tails between their legs. Now it's a proper Legion camp. Go take a look, waster. Just don't count on walking back out.
+732 [P] Do the Hangdogs ever try to take it back?
+733 [N] Take it back? Ha! They can't so much as sneeze up there without Caesar hearing it. One of their own curs sings to us, regular as a sundial. They'll never even see us coming.
+7500 [Pd] Me buy skinny praying man.
+7501 [Pd] Me buy Hangdog lady. She go free.
+7502 [Pd] Gate boy Ivory want run away.
+7503 [Pd] Runner man drink booze.
+7504 [Pd] Drill man sell his gun.
+7505 [Pd] Watch men buy Legion guns. Bad.
+7506 [Pd] Me go now.
+7507 [Pd] You mean little man! Me fight! [Attack.]
+7508 [Pd] Okay. Me pay.
+7509 [Pd] Too much. Me go.
+7510 [N] The Hangdog woman? Ha! Everything in this camp is for sale, waster. Pay me the caps and she walks.
+7100 [P] Big words for such a short man.
+7101 [N] *Short?* Say that again, waster, an' I'll have you strung up by the ankles. Then we'll see who's lookin' up at who.
+7102 [P] All right. Who are you?
+7103 [P] Riveting. Wake me when you're done counting.
+736 [P] I hear the Legion holds Fort Damnation's diesel now. You selling?
+737 [+/N] Ha! Word gets around. The fort's pumps belong to Caesar, and some of the juice comes down the line to us. For a friend of the Legion, a canister's
+738 [+/N] caps. Heavy as a sow, mind.
+739 [+/N] Diesel from the fort? Yeah, sure, we got it. It'll cost you, waster. Friends of the Legion pay half. For you, a canister's
+740 [+/P] One canister. [Pay
+741 [+/P] caps.]
+742 [P] Something else.
+743 [N] There. Caesar's diesel. Don't say I never did nothing for you!
+744 [N] No caps, no diesel! Get lost!
+746 [+/N] Train juice? One can,
+747 [+/N] caps. You got caps?
+7511 [Pd] Me buy train drink?
+7512 [Pd] Me pay.
+7513 [Pd] No.
+### dttestp |  =  | пол по прототипу: ?
+100 [D] You see a wide-eyed wastelander carrying a dog-eared sheaf of pages.
+102 [D] They grip their Testament like a relic. Their lips move over the lines.
+210 [F] "The Seer wrote of two gauntlets in the north, and lo, the Steel turned upon itself!"
+211 [F] "'The thing that is hid, He bringeth to light'... it's all coming to pass, brother, all of it..."
+212 [F] "They laughed at the pages. They aren't laughing now."
+213 [F] "Repent. The Testament says the reckoning's already written!"
+202 [F] "A new page came up the road last night! The Seer speaks again. Gather, gather!"
+203 [F] "Every word comes true in its season. EVERY word. You'll see."
+200 [F] "No new pages in weeks... the Seer's gone quiet. Something's coming, and nobody will warn us."
+201 [F] "The Testament's turned its eye on ONE now. The Seer has named an enemy. God help whoever it is."
+300 [N] You've read the Testament, surely? The banned pages? The Seer sees it all. The sins of the old world *and* the ones being written today. He foretold the Steel would eat itself, and it did! He's never wrong. Well... never wrong about the things that matter.
+301 [N] These are the days the Testament spoke of! New pages come faster than we can copy them. The faithful gather in town after town now. Didn't you hear?
+302 [N] ...you haven't heard? No new pages. Weeks now. The Seer's fallen silent. They say a prophet only goes quiet before the worst of it. What did we do? What did we *do* to be left without a word?
+303 [N] Have you read the newest pages? The Seer's stopped seeing everything and started seeing *one* thing. One enemy, over and over. When a prophet points like that... you get out of the way of the finger.
+310 [P] Who writes the Testament?
+311 [P] It's gossip and guesswork dressed up in scripture.
+312 [P] Well, good luck with that.
+320 [N] Nobody knows! The pages just... appear. On doorsteps, in caravan packs, tucked in a Bible nobody remembers owning. Some say he's a ghost of the old world. Some say an angel. Some say the last honest judge left alive.
+321 [P] It's a robot. A broken little police robot from Dogtown, reciting corrupted files. I've met it.
+322 [N] A machine. You poor thing. A *machine* cannot prophesy. A machine tallies and files. It cannot *see*. The Seer speaks in the old measures, in tongues no calculator could dream. Whatever tin can you met, it was reading *his* words, same as us. You've got it backwards. It happens to the unfaithful.
+330 [N] Gossip? Then explain *this*. "The two-headed bear devours its young at the dam." Written months ago, and now the Bear and the Steel bleed each other by the water, exactly as foretold! You call that guesswork? The clearer a thing seems after, the truer the seeing was before!
+340 [P] [Say something else.]
+400 [N] Oh. Oh. Look at you. Touched, aren't you? Simple and pure. They say the Seer speaks clearest through the innocent. That the empty vessel carries the truest water. Tell me, blessed one, what do you *see*?
+401 [Pd] Me see... doggie!
+403 [N] A dog. A *dog*. Of course: the dog-tribe, the war-hounds, the beast in the Legion's cage, the omen the Seer foretold! The blessed fool has *seen* it! (They hand you a small pile of caps.) Bless you, oracle. THE SIMPLE ONE HAS SPOKEN!
+402 [Pd] Bye.
+404 [Pd] Ha ha! Silly man. Bye!
+7100 [P] Your Seer's a fraud and so are you.
+7101 [N] Call us what you like. It's already written, friend. Every word. Maybe your name's on the next page.
+7102 [P] Whatever helps you sleep, crackpot.
+### dtthund |  =  | пол по прототипу: ?
+100 [D] You see a barefoot tribal in Legion red drilling the men.
+101 [D] He drills the recruits with a blunted spear and a voice like a rockslide.
+102 [D] You see Thunderfoot, the squad's drill-master.
+103 [D] He carries spear and machete like a Legion drill-master, but his revolver holster is empty.
+200 [N] Stranger. Do you need something from me?
+201 [N] Woman. Do you need something from me?
+202 [P] Nothing.
+203 [P] Where's your sidearm, soldier?
+204 [P] Yes. Can you tell me what you're doing here?
+205 [N] Making soldiers out of farm boys, of course. Stranger.
+206 [N] Making soldiers out of farm boys, of course. Woman.
+207 [P] Here? In a motel parking lot? Looks like these boys hardly need drilling - they can't go anywhere until the storms break.
+208 [P] Oh. All right, then. Go back to what you were doing.
+209 [N] Yes. A dead city, storm-bound, drilling boys who won't see a real battle line until the dust settles... But I go where the vexillarius points, and he points here.
+210 [P] Hm, you must get quite bored sometimes...
+211 [P] Poor you. Goodbye.
+212 [N] A little, but it's not so bad. It's quiet, and some nights a few of the men come by and we shoot bottles off the ditch wall with my issue pistol. Keeps their eyes sharp.
+213 [P] Oh, can I see it?
+214 [N] What? The bottles? None with anything in them, sorry - the Legion is dry. But if you went down into Dogtown...
+215 [P] No, I mean your pistol...
+216 [N] Uh... I don't have it.
+217 [P] What do you mean, you don't have it? Every legionary is issued his arms, and he carries them day and night!
+218 [N] Well... I lost it.
+219 [P] There's something you're holding back from me. You didn't lose your gun - it's not a set of car keys, now, is it? Where is it?
+220 [P] Lost it? In the Legion, losing your issued weapon means the cross!
+221 [N] Uh...
+222 [P] Tell me now, or I'll shoot you and save the Legion the nails!
+223 [N] No! WAIT! I sold it to a man. It's in a rubble heap behind the old Lowry Hospital, where he told me to leave it.
+224 [P] Sold it? To whom?
+225 [P] Traitor! You'll regret selling your weapon when you've tasted mine!
+226 [N] I don't know the man. A note turned up in my bedroll one night, and we've traded notes through the ruins ever since. I have never seen his face.
+227 [P] Do you still have this note?
+228 [P] You must be mixed up in some plot against Caesar. Time to die, traitor!
+229 [N] Uh... No. I burned it.
+230 [P] I'll find out where that gun went, then. As for you - I'll keep my mouth shut. For now.
+231 [P] Whatever. I've got everything I needed from you. Rot in hell, traitor!
+232 [P] Why would a drill-master sell his own gun?
+233 [N] Caps. We lost four on the march out of the storms. Fever, and nothing to treat it with. The note offered enough caps for a trader's whole stock of antibiotics. The gun was dead weight to me. I kill with my hands and my spear. The medicine keeps boys out of the river.
+242 [P] Talk to me. I won't run to your officers.
+250 [N] Stranger. What the hell is it now?
+251 [N] You've kept quiet? Good. Keep it that way.
+252 [N] [He slaps the full holster on his belt.] Heavy as a brother's debt. The drill yard is yours whenever you want it.
+253 [N] You lost? The camp is that way. Don't touch the damn spears.
+254 [Pd] Me go.
+260 [P] [Give him a .44 revolver.] Here. Fill that holster before somebody notices it's empty.
+261 [N] A tribe remembers a debt, stranger. The drill yard is yours whenever you want it. No caps. Ever.
+262 [P] I know who bought your revolver. The Dome's watchmen - the men who spy on Dogtown from the ruins.
+263 [N] What would they want with... [You tell him what the logbook said: the gun is to be left beside a dead NCR soldier.] ...So the Republic finds a Legion gun on its dead, and the two squads tear each other apart, and my boys die here after all. I sold them to the river for a goddamn sack of pills.
+265 [P] I know where your revolver went. The Dome's watchmen bought it, through the rubble heap behind Lowry Hospital.
+266 [N] Keep your voice down. Yes. I sold it.
+270 [+/F] Again! Guard up!
+271 [?] Legs win the fight! Arms only finish it.
+272 [?] Wierzbowski! Stop showing off and hit something!
+273 [?] Ivory! Where the hell are your feet? Find your feet!
+274 [?] The storms don't care that you're tired. Neither do I.
+275 [?] Breathe out when you strike! Only dead men hold their breath.
+276 [?] Ten more. Then ten more after that.
+277 [?] In the line, the man beside you is your shield. Remember that!
+278 [?] Slow is smooth. Smooth is fast. Again!
+279 [?] Mars loves a sweating soldier. So do I.
+240 [P] I hear you drill the squad. Can you drill me?
+300 [+/N] What do you want drilled into you?
+301 [P] Spear and blade.
+302 [P] Fists and feet.
+303 [P] Throwing.
+304 [P] Nothing today, thanks.
+305 [+/N] The boys pay in sweat. You're no legionary - you pay in caps. Seventy-five a session.
+307 [P] Hmm. Too steep for me. Thanks anyway.
+308 [N] No caps, no drill.
+309 [N] I drill soldiers, woman. Caesar's women don't carry spears. Go on.
+310 [N] You can barely lift your arms. Tomorrow.
+311 [N] There's nothing left I can drill into you. You'd be teaching me.
+312 [N] You don't know which end of it to hold. Learn the basics somewhere else first.
+313 [N] I've given you all the damn yard time I can spare. The boys need it more.
+314 [P] [Leave.]
+320 [N] Guard up. Again. Again. *Again*.
+321 [D] Eight hours in the drill yard at the end of Thunderfoot's blunted spear. You are bruised all over.
+322 [N] Hands up. Chin down. Come at me.
+323 [D] Eight hours of Thunderfoot's grappling. You've been thrown into the ditch more times than you can count.
+324 [N] [He sets a row of cans along the ditch wall.] Knives, then spears, then rocks. Until you stop missing.
+325 [D] Twelve hours of throwing at cans on the ditch wall. Your shoulder is on fire.
+326 [N] Good! Go eat. Tomorrow you'll feel it.
+327 [?] Better than the boys.
+328 [P] [Continue.]
+330 [?] With practice, you improve your Melee Weapons skill by 4%.
+331 [?] With practice, you improve your Melee Weapons skill by 8%.
+332 [?] With practice, you improve your Unarmed skill by 4%.
+333 [?] With practice, you improve your Unarmed skill by 8%.
+334 [?] With practice, you improve your Throwing skill by 4%.
+335 [?] With practice, you improve your Throwing skill by 8%.
+900 [N] To arms! Profligate in the yard!
+29001 [D] Thunderfoot admitted he sold his issued revolver.
+29002 [D] You filled Thunderfoot's empty holster.
+7500 [Pd] Where your gun? Holster empty.
+7501 [Pd] Watch men got your gun. Me know.
+7502 [Pd] [Give him a .44 revolver.] Here. Gun for you.
+7503 [N] Uh... I lost it. Now get the hell away from me, before the vexillarius sees us.
+7504 [Pd] You lie. Tell, or me hit you!
+7505 [Pd] Tell me. Me no tell boss.
+7506 [Pd] Okay. Me keep quiet.

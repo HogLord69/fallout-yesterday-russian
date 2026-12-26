@@ -1,0 +1,165 @@
+{
+    "version": 1,
+    "substitution": {
+        "fromId": "circuitry",
+        "toId": "vacuum",
+        "ratio": 3,
+        "weightPenaltyPct": 25
+    },
+    "techs": [
+        {
+            "id": "brass",
+            "name": "Brass Tech",
+            "usedFor": "Used for making most ammunition.",
+            "pid": 1153,
+            "messageId": 115300
+        },
+        {
+            "id": "ceramics",
+            "name": "Ceramics Tech",
+            "usedFor": "Used for some body armor.",
+            "pid": 1154,
+            "messageId": 115400
+        },
+        {
+            "id": "chem",
+            "name": "Chem Tech",
+            "usedFor": "Used in some chems and other items.",
+            "pid": 1155,
+            "messageId": 115500
+        },
+        {
+            "id": "circuitry",
+            "name": "Circuitry Tech",
+            "usedFor": "Used in all sorts of electronics.",
+            "pid": 1156,
+            "messageId": 115600
+        },
+        {
+            "id": "combustion",
+            "name": "Combustion Tech",
+            "usedFor": "Used in some vehicles.",
+            "pid": 1157,
+            "messageId": 115700
+        },
+        {
+            "id": "fauna",
+            "name": "Fauna Tech",
+            "usedFor": "Используется в некоторой броне; может применяться в некоторых препаратах ТУ 5 в лагерях следопытов.",
+            "pid": 1158,
+            "messageId": 115800
+        },
+        {
+            "id": "flora",
+            "name": "Flora Tech",
+            "usedFor": "Используется в некоторых препаратах ТУ 5 в лагерях следопытов.",
+            "pid": 1159,
+            "messageId": 115900
+        },
+        {
+            "id": "fusion",
+            "name": "Fusion Tech",
+            "usedFor": "Used for energy weapons and a few other items.",
+            "pid": 1160,
+            "messageId": 116000
+        },
+        {
+            "id": "gear",
+            "name": "Gear Tech",
+            "usedFor": "Used in some items with gear-driven parts.",
+            "pid": 1161,
+            "messageId": 116100
+        },
+        {
+            "id": "hydraulic",
+            "name": "Hydraulic Tech",
+            "usedFor": "Used in some vehicles and power armor.",
+            "pid": 1162,
+            "messageId": 116200
+        },
+        {
+            "id": "medic",
+            "name": "Medic Tech",
+            "usedFor": "Used for special medical items like stims, doctor bags, and implants.",
+            "pid": 1163,
+            "messageId": 116300
+        },
+        {
+            "id": "metal",
+            "name": "Metal Tech",
+            "usedFor": "Used in a lot of items.",
+            "pid": 1164,
+            "messageId": 116400
+        },
+        {
+            "id": "motor",
+            "name": "Motor Tech",
+            "usedFor": "Small motors, used in things like miniguns, power armor, etc.",
+            "pid": 1165,
+            "messageId": 116500
+        },
+        {
+            "id": "optics",
+            "name": "Optics Tech",
+            "usedFor": "Used in laser items.",
+            "pid": 1166,
+            "messageId": 116600
+        },
+        {
+            "id": "plastic",
+            "name": "Plastic Tech",
+            "usedFor": "Used in a variety of items.",
+            "pid": 1167,
+            "messageId": 116700
+        },
+        {
+            "id": "propellant",
+            "name": "Propellant Tech",
+            "usedFor": "Used for making conventional ammo and explosives.",
+            "pid": 1168,
+            "messageId": 116800
+        },
+        {
+            "id": "pulley",
+            "name": "Pulley Tech",
+            "usedFor": "Used for bows, vehicles, and powered armor.",
+            "pid": 1169,
+            "messageId": 116900
+        },
+        {
+            "id": "screen",
+            "name": "Screen Tech",
+            "usedFor": "Used on anything with a monitor.",
+            "pid": 1170,
+            "messageId": 117000
+        },
+        {
+            "id": "spring",
+            "name": "Spring Tech",
+            "usedFor": "Small springs, used in a lot of guns and some other items.",
+            "pid": 1171,
+            "messageId": 117100
+        },
+        {
+            "id": "textile",
+            "name": "Textile Tech",
+            "usedFor": "General cloth, used in a lot of assorted items.",
+            "pid": 1172,
+            "messageId": 117200
+        },
+        {
+            "id": "vacuum",
+            "name": "Vacuum Tech",
+            "usedFor": "Любую микросхемную технологию можно заменить тройным количеством ламповой (для защиты от ЭМИ), но вес предмета вырастет на 25%.",
+            "pid": 1173,
+            "messageId": 117300
+        },
+        {
+            "id": "wood",
+            "name": "Wood Tech",
+            "usedFor": "Used mostly for gun stocks and a lot of melee weapons.",
+            "pid": 1174,
+            "messageId": 117400
+        }
+    ]
+}

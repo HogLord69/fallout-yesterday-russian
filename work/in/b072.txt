@@ -1,0 +1,330 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Bear=Медведь; Blood=Кровь; Bone=Кость; Caesar=Цезарь; Clean=Чист; Dogs=Собаки; Don't=Не пасс; Done=Готово; Fast=Быстро; Good=Хорош; Kelvo=Кельво; Leave=Выйти; Long=Долгое; Marcus=Маркус; Measles=Мизлс; Men=Мужчины; More=Далее; None=Нет; Post=Столбик; Rest=Отдых; Stand=Стойка; Still=Самогонный аппарат; Sulik=Сулик; The=Автомобиль; Water=Вода; Well=Колодец; You=Вы
+### hangdman | Hanged Man = Повешенный | пол по прототипу: м
+100 [D] You see an enigmatic man.
+101 [D] You see the Hanged Man.
+102 [D] A big part of his body has been burnt but he doesn't look like he's in pain.
+150 [+/F] Send my regards to Caesar!
+151 [+/F] Tribal degenerate!
+152 [N] You're uglier than me! Get lost.
+153 [N] Too crowded for my taste.
+154 [N] I'd like to live just long enough to be there when they cut off your head and stick it on a pike as a warning to the next ten generations that some favors come with too high a price. I would look up at your lifeless eyes and wave like this. [He gives a mockingly cheerful finger waggle.]
+155 [+/F/N] Judgment awaits.
+156 [F] Sure.
+200 [N] There's little to say at the moment, kind stranger. I seek vengeance, and I won't rest until Caesar meets his end. Any assistance is appreciated.
+201 [P] I wouldn't mind driving the Legionnaires out of this region. Welcome aboard, uh... what is your name, by the way?
+202 [P] Apologies, but I have more pressing matters to attend to.
+203 [Pd] Oki. What you name?
+204 [Pd] Sorry, no.
+230 [N] My name? I am known as... the Hanged Man.
+231 [P] Ah, of course, how fitting.
+232 [Pd] Hah!
+240 [N] No. I have broken bread with murderers and thieves and called them brothers, for they were still men. But you... you are what the poison makes when it mocks us. Rot that learned to stand upright, or a made thing that never should have. Come no nearer.
+241 [P] Then you'll die a bigot's death. Come on.
+242 [Pd] You bad man. Me smash you now.
+261 [P] How the hell did you survive?
+262 [Pd] How you live?
+290 [N] Am I a dream or a nightmare, perhaps? One lucky sonuvabitch mutant or the scourge of God?
+500 [N] The man hangs from the scaffold pole, toes scrabbling at the edge of the drop floor - the only thing between him and a snapped neck. A brahmin sack has scabbed onto his burned face. He can cough. He cannot plead. Above the sack, one eye watches you.
+501 [P] Cut him down.
+502 [P] [Kick the timber out from under him and watch.]
+503 [P] [Open him up where he swings. Quicker than the rope.]
+504 [P] [Leave him for the birds.]
+505 [Pd] Man stuck! Me help man.
+506 [Pd] Scary rope man. Me go.
+510 [N] The rope parts and he hits the dirt like a sack of hammers. For a while he lies there, coughing in long, tearing whoops. Then, slowly, he gets to his feet.
+511 [P] Let him catch his breath. Then you have questions.
+512 [P] [Step back and keep a weapon handy.]
+513 [Pd] You okay, rope man?
+520 [N] The timber goes over and so does he. He struggles longer than you'd think, out of pure spite. He kicks twice and goes still. The rope creaks in the wind.
+521 [N] No kinder than the rope, but quicker. The one eye above the sacking stays on you the whole time, and there is nothing in it that looks like surprise.
+522 [N] You turn your back on him. The creak of the rope follows you further across the courtyard than it should.
+507 [P] Cut the rope high and watch the drop.
+523 [N] The rope parts at the crossbeam and he goes down through the drop floor. A long fall, a flat sound, then nothing. When you climb down to look, there is rope and there is blood, but no body. No body anywhere.
+530 [N] Obliged, stranger. That's twice now a rope's had me and thought better of it. Judgment doesn't want me yet - it keeps sending amateurs.
+531 [P] What happened here? Who did this?
+532 [P] Who are you?
+533 [P] Catch your breath. I'm moving on.
+534 [Pd] Who break fort?
+535 [Pd] Bye, rope man.
+540 [N] Tribals, out of the west. They came over the walls at dusk with fire and those pretty feathered arrows, and they sowed seeds in the ashes when they were done - the Twin Mothers, they call themselves. Gardeners.
+541 [P] A masked figure? Go on.
+542 [P] Enough history. Who are you?
+543 [P] That's all I needed to know.
+544 [Pd] Mask man scary?
+555 [N] I hung where you found me the whole while. A man sees poorly through a brahmin sack. A mask. A voice that knew things. That's all I have - and you got it for free. *It comes out too easily, like a rehearsed line.*
+556 [P] Fine. So who are you, exactly?
+557 [P] I'll remember you said that.
+516 [F] *hhkk... hhkk...*
+517 [F] *wheeze*... *wheeze*...
+518 [F] *cough* *cough* [The rope creaks.]
+550 [F] They're lying. Whatever they say they came for - they're lying.
+551 [F] Hangdogs. I told their chief his slaves would own him someday. They don't forget, that lot.
+560 [D] Something moves at the top of the scaffold pole. It's a hanging man, and he's still alive.
+561 [D] You see a man hanging from the scaffold pole. He is, impossibly, still moving.
+562 [D] He hangs by the neck with a sack over his face, toes on the edge of the drop. He still has a pulse.
+600 [P] You watch everything. You correct my aim, my camps, my knots - like you're paying for something. Ever think about paying it back where it's owed?
+610 [P] [Hand him the mirrored shades.] Here. You've been drinking from still water with your eyes shut. Look.
+620 [P] You said once you wanted it remembered. So tell me. All of it.
+630 [P] We're here. Walk to the rope with me.
+650 [P] You've been quiet since the fever. Say what you're circling.
+660 [N] Paying it back. The ledger you're imagining doesn't balance. It doesn't even have a column for what I'd owe. Ask me something easier - ask me to teach you knots.
+661 [P] You keep a ledger, though. If you didn't keep accounts, you wouldn't correct a stranger's spear grip for free. You're already paying, one lesson at a time. I'm just asking if you know it.
+662 [P] You're right. Some things don't wash out. Forget I asked.
+663 [P] Knots it is, then.
+664 [N] Huh. The rope asks a question and then a stranger asks a better one. No promises, stranger. But keep walking. I'll keep teaching. We'll see what the arithmetic says.
+665 [P] That's all I'm asking.
+666 [N] Careful. You're fishing in water you can't see the bottom of. Teach yourself the knots tonight.
+667 [P] Fine.
+668 [N] Good. Keep your accounts the way I keep mine - closed. It's the only honest bookkeeping left.
+670 [N] Those are trade goods, stranger. Sell them to someone with a face.
+671 [P] [Say nothing. Hold them out.]
+672 [P] Another time, then.
+673 [N] *He takes them like a live grenade, and looks for a long time. He does not smash them. He folds them carefully into his coat.* ...A debt collector should know his own face. Obliged. Again. It's becoming a habit I can't afford.
+674 [P] Keep them. They're yours.
+676 [N] You take the water first. Always the water - a fort drinks before it fights. Then you pay a man inside to weep at the gate at dusk. I could draw you the first Fort Abandon from memory, because I sold it. The war party wore someone else's feathers and I held the ledger, and when the arithmetic was done, everyone who trusted the walls I priced was dead in a night. You asked. That's what happened. The count is worse.
+677 [P] I'm not going anywhere. Say the count. Someone should know it whole.
+678 [P] You were one man. The tribes, Caesar, the war - it would have happened without you.
+679 [P] Efficient. Water first - I'll remember that. I'd have done the same.
+680 [N] *And he says it - names where he knows them, numbers where he doesn't, until the fire is low and the count is done.* So it is remembered. Not to a god. To a witness. That's new.
+681 [P] [Let the fire burn down.]
+682 [N] Don't. You'd forgive me to make your own fire warmer, and absolution at that price keeps nobody warm. The men I sold had names. Buy me nothing, stranger - it's about all I can still afford.
+683 [N] Water first. Yes. You'd have made a fine student of the old me. Sleep well, stranger. One of us will.
+685 [N] They built this for me out of everything I taught them. Water first. Fear as arithmetic. A slow death as a message to the next town over. It's the only honest monument I'll ever get.
+686 [P] A monument says what the living decide it says. You stood up under it once. It can mean that, instead.
+687 [P] It fits you. Want a boost back up?
+688 [N] A ruined monument, standing between what's coming and what's left. All right, stranger. It can mean that. We'll see if it holds up.
+689 [P] [Leave him with it a moment.]
+691 [N] Ha-ha-ha! There. *There.* Honesty at last. Everyone else pretends the rope was a misunderstanding. Keep the boost. I climb fine.
+690 [F] [He goes down mid-stride, shaking. His old burns have turned the color of bad water.]
+700 [N] *The old burns have gone bad, and the fever has him. He doesn't know you're there. He's shouting at someone else, raw as a boy.* Was Caesar Your instrument?! Did You make me sharp so I could be *broken*?! If I'm to be a lesson - *cough* - then at least tell me the *moral*!
+701 [P] [Sit with him. Cut the dead tissue, cool the burns, ride it out. However long it takes.]
+702 [P] [Put the battered old book into his hands.]
+703 [P] He'll sweat it out or he won't. Post watch and keep your distance.
+704 [N] *Two days of changing dressings. On the third dawn the fever breaks, and the eye that opens is clear - and finds you still sitting there.* ...You stayed. Nobody stays.
+705 [N] *Your hands aren't a surgeon's, and the fever runs its full course. But when it breaks, the eye that opens finds you still sitting there.* ...You stayed. Nobody stays.
+706 [P] Somebody does now. Rest.
+707 [N] *He surfaces from the fever with the book open on his chest, at the story of the man who lost everything and demanded answers, and got questions back.* "Though He slay me..." ...I always read that as surrender. It isn't. It's a man choosing to keep his post *without* the answers. The moral was never coming, stranger. The post was the moral.
+708 [N] *He surfaces on the fourth day, hollowed out, to find the watch posted and the distance kept.* Sound doctrine. I'd have done the same.
+710 [N] Three men have been wearing this skin. A child who memorized scripture. A ledger-keeper who priced forts. A thing on a rope that wouldn't die. I've been letting them take turns at the wheel. No more. I've decided what they're *for*.
+711 [P] Say it.
+712 [N] The child keeps the compass. The ledger-keeper keeps the watch - he knows the tricks coming over the wall, because he sold most of them. And the thing on the rope stands where the rope stood... between. I am keeping watch, stranger. The night is long, and I have much to atone for. Let my vigilance be the first installment. *He hands you his fire-steel and shows you the tracker's trick he's been hoarding.*
+713 [P] Then keep it well. We've got ground to cover, watchman.
+714 [N] The child is dead - he died on the rope, late, but he died. The ledger-keeper... the ledger-keeper was the only one of the three who was ever *good* at his work. You showed me that, stranger - you kept the cold column and crossed out the rest. Sound doctrine. Folks out here need a lesson. Let's go teach them.
+715 [P] Okay, let's go, then.
+698 [F] We should talk, you and I. When the road's quiet.
+699 [F] [He's watching the fire, turning something over.]
+750 [N] Wait here? No, I don't believe I will. We've got a good thing going, you and I - and you owe me for my time. I'll settle up when *I'm* done.
+751 [F] *You catch his hand coming out of your bag. He puts the caps back.* Force of habit. Consider it a tax audit you passed.
+755 [F] Judgment doesn't want me yet. It keeps sending amateurs.
+720 [P] [Listen.]
+721 [N] That's what it was. You stood in it. The count is worse.
+722 [?] The street tilts. The light goes the color of old paper, and the ruin around you rebuilds itself. The walls stand whole and the windmill turns as dusk comes down. This is not now. This is his.
+723 [F] Dusk. We came at dusk, when people watch their suppers and not the road.
+724 [D] A war cry rises somewhere up the street, then a dozen more, far off and closing. Dogs bark under them.
+725 [F] Water first. Always the water. A fort drinks before it fights.
+726 [D] Torches come slowly down the street one at a time. Somewhere ahead of them, a gate is opening from the inside.
+727 [D] At the head of the line stands a figure that carries no torch and no spear. Slowly, across a whole year, the mask turns toward where you stand.
+728 [F] I priced every stone of it, stranger. Then I stood where you're standing, and I watched them collect.
+730 [?] You are in the fort again, but it's wrong. The light comes from nowhere, the color of old paper, and there is no wind at all. Fort Abandon is completely still.
+731 [D] They stand in a ring, the fort's dead, with arrows still in them and burns still on them. They are not screaming. They are not accusing. They are only watching.
+732 [F] I know your faces. I KEPT the ledger. Every name. Every price.
+733 [D] One by one, without moving, they stop looking at what he was and start looking at what he is. They look at the new, burned face. He makes a sound you haven't heard from him before.
+734 [F] Tell me the moral! If I'm the lesson - TELL ME THE MORAL!
+9750 [N] The path lies before us. Let's not waste any time.
+9900 [N] I'm good.
+9910 [N] I'll be OK.
+9915 [N] Ugh.
+9920 [N] Hmm.
+9930 [N] You'll come back. You know it.
+9940 [N] Whatever you'd like. It makes no difference to me.
+9950 [N] What have you to teach me of tactics?
+9995 [N] I'm good with firearms and cold weapons.
+760 [F] This is as far as I go. I'll not walk in there.
+761 [N] This is New Canaan. Do you understand what you've brought here? This congregation raised me, and named me missionary, and I repaid them by taking their God's name into Caesar's fires. I will not walk their streets and make them look at what I became. There's a thing I must see to, alone. It's a grave, an old debt. It doesn't matter to you. Go do what you came to do.
+762 [P] Then meet me at Burham Springs when you're done. I could still use you at my back.
+763 [P] Do what you have to. Farewell.
+764 [N] Burham Springs, then. That burning ruin suits me better than any town of the saved. I'll find you among the smoke. Go with... well. Just go.
+765 [P] Then go back to Fort Abandon and wait for me there. I'll come for you.
+766 [N] Fort Abandon, then. Fitting. That place and I are of a kind. Both of us hanged, and cut down, and still standing where we've no business standing. Take your time; the dead I owe aren't going anywhere.
+770 [N] You came. I half-thought you wouldn't. Whatever I had to bury out there is buried; the debt's as paid as it'll ever be. If you'll still have me, I'm ready to walk again.
+771 [P] Walk with me again.
+772 [P] Hmm. Not yet. Wait here for me.
+773 [F/N] You've no room for me. Your company's full up. I'll wait. God knows I'm good at waiting; I waited a long time on that rope.
+774 [F/N] Then lead on. The dead keep pace better than the living, and I've been half-dead longer than most. Wherever you're going, I'm at your back.
+800 [F] They know my face here. Keep your hands easy - word runs ahead of us now.
+801 [F] Let them stare. Fear is the only coin that never runs out.
+805 [F] Something has gone off. *He sniffs, then looks at the ghoul.* Oh. It is walking *upwind* of me again.
+806 [F] Hey, corpse. When you finally stop twitching, I get the teeth. Call it tradition.
+807 [F] Settled it back in the last town. I do the talking for this outfit now. You were there. Probably.
+808 [F] Told that beggar tailing us to clear off or lose the other eye. No, no - do not thank me.
+809 [F] Ever notice how smooth folk deal when one of you keeps counting their windows? That is me. I count.
+802 [D] Word gets around that the Hanged Man has been cutting deals in your name. Your welcome here cools.
+820 [P] You price everything we pass like a man saving up for something. What are you really after?
+821 [N] Now you talk sense. There is a stash out there worth more than this outfit - guns, caps, pre-War tins stacked to the beams. I know *of* it.
+822 [P] Fine. We find your man. If this goes sideways, it lands on your neck. Again.
+823 [P] I have heard better bait from brahmin traders. Not interested.
+824 [N] Partners, then. Kelvo. Circle Junction. You will not regret this more than most things.
+825 [P] Kelvo says the cache is *your* con. Three caravans worth of con. Talk fast.
+826 [N] Course it is a con. Was. Best I ever ran - a treasure everyone wants and nobody can check. But the little trader's tale. The Fort Abandon take. That one is *true*, or true enough to dig. I know those walls. I know where slavers bank what they will not trust each other with. Get me back to that fort and I will show you where the real thing sleeps.
+281 [P] There is no Kelvo cache. No pre-War tins stacked to the beams. You are running me, same as you run everyone in this yard - I can see the pleasure you are taking in it. Nice try, old man.
+282 [N] Not one in fifty catches it, and none of them that fast. Aye - it is a con, the best I ever ran. A treasure everyone wants and nobody can check. But that is the trouble with a partner who sees everything. You have earned my respect and lost my confidence in the same breath - so the real thing stays mine. Come find me the day you are willing to play along.
+283 [P] [Leave him to his games.] Nicely played, old man.
+827 [P] This had better be the last lie of yours I unwind. To the fort.
+830 [N] *Under the old cells, behind a stone only a man who lived in these walls would think to doubt, the ground gives way. A strongbox. Caps, stimpaks, a revolver wrapped in oilcloth.* Well. Look at that. First honest treasure of my life, and it took my oldest lie to find it.
+831 [N] *Under the old cells, behind a stone only a man who lived in these walls would think to doubt, the ground gives way. A strongbox. Caps, stimpaks, a revolver wrapped in oilcloth.* Everybody I ever ran that story on ended up dead or poorer. The one time it pays true... *He pockets nothing, and lets you divide the take.* Maybe honest work pays after all. Somebody's idea of a joke, that.
+832 [N] *Under the old cells, the ground gives way - a strongbox. Caps, stimpaks, a revolver in oilcloth.* Lies pay, friend. You just keep telling them till the ground gives up. *He counts out your share. His count starts with his.*
+834 [P] [Pocket the take and climb out of the hole.]
+835 [F] It is here. Old walls keep old money. Bring a strong back.
+840 [P] The fort's dead - you knew them. Anything you want done about it?
+841 [N] Eight bodies I counted before the rope went up. Twin Mothers arrows standing in them. So here is my arithmetic. Eight of *theirs*. Bring the count and I will know it. Call it the only prayer I know how to say.
+842 [P] Eight it is. The Twin Mothers will answer for the fort.
+843 [P] I do not massacre farmers to balance your books. Find another prayer.
+844 [N] Eight. I will keep the tally. I am good with the numbers that matter.
+845 [N] Soft. But it is your outfit. Do not come asking when the fort's dead start walking your dreams - they never bother mine.
+846 [N] Seven. Eight. Done. The fort's dead lie easy now - or they do not, and never could, and eight more graves bought nothing but quiet in my skull. Either way, *paid*. You are a rare kind, friend. The kind I would have hated to meet while I was working.
+847 [P] Do not ask me for arithmetic again.
+848 [N] That tally we spoke of. The eight. Strike it. Blood does not settle blood - I ran that ledger for years and it never balanced. The fort's dead get graves and a watchman standing over them. That has to buy more than arrows would.
+849 [P] Consider it struck.
+850 [N] Caesar. Come himself, to a free city of the very people his Legion tried to erase. I know that army, <DUDENAME>. I built half its doctrine with these hands. I will give you its shape, its habits, where it is brittle. And when it comes to the wall, I will stand on it. Not for my old wound. For the people behind it.
+851 [N] Caesar. Here. He walks his own throat into my reach. I know his Legion to the bone. I made much of it, and I will lay it open for you like scripture. Do not mistake me for the watchman today. I have wanted this since they threw me burning into the canyon, and I mean to have it. Point me at him.
+852 [N] Caesar. I have prayed to be delivered from wanting this, and the prayer was never answered, and now here it is anyway. I know his army better than any man living. I will give you everything I know. And I will fight. But I do not yet know, <DUDENAME>, whether I am walking to that wall as a shield for those people or as a blade for my own old hate. Ask me again when it is done.
+853 [P] Whatever your reason, I'm glad to have you. Rest until it's time.
+854 [N] So. The man who made me and unmade me is answered for. I have waited a long time to feel what I am feeling, and I do not have a name for it. You were beside me the whole road here. Tell me plainly, because I have lost the trick of telling myself. What did I just do?
+855 [P] You shielded a free people from the man who'd have erased them. That's all. Let it be the last blood you spend.
+856 [P] You took what he owed you, and he deserved a great deal worse. This isn't an ending. It's a start.
+857 [N] A shield. Yes. I will take that word and I will keep it. All my life I was a sword in another man's hand, and then a sword in my own, and it came to the same grave either way. But a shield... a man can set a shield down when the danger passes and still be a man. The watchman's done wandering, <DUDENAME>. He's found his wall. Thank you... for standing me at the right one.
+858 [N] A start. Yes. You see it too. Caesar was never the disease, only its first and finest symptom. There is so much of the wasteland that deserves exactly what he got, and now I know my hand has not forgotten how. Walk with me a while longer, <DUDENAME>. There is so much work, and so few with the stomach for it. The Legate is not dead. He was only sleeping, and you have gone and woken him.
+859 [P] Come on. There's a city to help rebuild.
+29001 [D] You saw the Hanged Man through to what he became.
+29002 [D] You found the Hanged Man's treasure cache.
+29003 [D] You brought the Hanged Man his eight Twin Mothers dead.
+29004 [D] You decided what to do with the man hanging in Fort Abandon.
+29005 [D] You learned who sacked Fort Abandon.
+810 [F] The ghoul thinks I don't watch him. I watch everything. Two centuries of rot held together by spite. I've priced corpses that smelled sweeter. Still. He's useful. For now.
+811 [F] They say a ghoul can't die of old age. Comforting, isn't it? Means there's always time to arrange an... accident. Sleep lightly, Measles.
+812 [F] [The Hanged Man watches Measles like a man reading a ledger.]
+813 [F] The mutant. Eight feet of appetite that learned to quote poetry. I've hanged bigger. ...Well. No. I haven't. But I've *thought* about it, and that's most of the work.
+814 [F] Bear and I understand each other. We are both things the world would rather were dead. The difference is he's ashamed of it. I sent mine a thank-you card.
+815 [F] [The Hanged Man looks Bear over from boots to brow, slowly, measuring.]
+816 [F] In your towns I keep my hands to myself. Do not take it for peace. Take it for you.
+817 [F] *A mutant shoulders past and he goes very still, watching it go.* For you I let it walk. Only ever for you. Ask me to like it, and we will fall out.
+818 [F] Look at that. The wasteland vomits these things up and you hand them a counter to lean on. One reason, rot. Give me one.
+819 [F] Borrowed time, made-thing, you and everything shaped like you. Let the street hear it.
+29010 [+/F] Same instrument, different hands. They only call it murder when we do it.
+29011 [?] I have walked beside preachers and thieves. I prefer your company. A killer, at least, does not lie about what his hands are for.
+29012 [?] They fear you. Good. Fear is the only sermon the living truly hear, and you preach it well.
+866 [P] Caesar's marching on Ouroboros. I need you on that wall.
+867 [P] It's over with Caesar. What did facing him leave of you?
+870 [P] This fort's mine now, and the games are running. Ever think about running the pit yourself?
+871 [N] Run your pit. You own the one attraction no other fort can hang a banner on. A man who steps into the sand, gets carried out, and walks back in the next night for more. They'll come from three towns over to watch me not die. I'll teach the challengers, keep the books straight, and skim nobody but the dead. Say the word.
+872 [P] Do it. The pit's yours.
+873 [P] Maybe later.
+874 [N] Then it's mine. Go run your fort, boss. I'll run your sand, and I'll make it the loudest corner of the Basin.
+875 [P] Make it so.
+887 [N] Then it's mine. And the sharp-dressed one who had it? She's already counting the door behind her. An operator knows when a thing she can't kill has walked in. Go run your fort, boss. The sand's in good hands. Such as they are.
+884 [N] House is yours. Full stands tonight. Word's out the dead man's fighting again. What do you need?
+885 [N] No blood on my sand these days, just your people, learning to keep their own throats. What do you need?
+876 [P] The house's cut. Hand it over.
+877 [N] *He sets a heavy purse in your palm.* Counted twice. The dead man keeps a clean ledger now. Spend it on walls.
+881 [P] Close the pit. Walk with me again.
+882 [N] The sand'll keep. It kept me. Lead on, boss. The dead keep better pace than the living, and I've been half-dead the longest of anyone here.
+886 [P] Carry on.
+10010 [N] That is a well-made argument, stranger. Better than well-made - practiced. I sold walls to men who talked like you. You want me to look at the column marked owed and feel the fire go out of my chest. Go teach your knots to somebody who has never been sold.
+900 [Pd] Okay. Bye, rope man.
+901 [Pd] (There is a pile of caps. Some of it is yours. You would like it.) Me take shinies now?
+902 [Pd] [You pat his shoulder and point at the road.] Come walk with me again! Me missed you.
+903 [Pd] You go to big broke fort. Me find you there.
+904 [Pd] Me go now.
+12240 [P] I want your thoughts on a few things.
+12241 [N] My thoughts? Free of charge, even. That's a first. Go on. I'll tell you the truth, give or take.
+12242 [P] The ones who travel with us.
+12243 [P] What do you think we're really doing out here?
+12244 [P] What do you make of this place?
+12245 [P] And what do you make of me?
+12246 [P] You never speak of your past.
+12247 [P] Never mind.
+12248 [N] Which one? I've got opinions on all of them, and most come cheap.
+12249 [Pd] You. Head got thoughts?
+12250 [Pd] Enough.
+12260 [P] The medic.
+12263 [P] The bounty hunter.
+12264 [P] The mutant.
+12081 [?] You had a throat under your knife and you let it walk. Now it knows your face. I'd have cut it on the spot. But it's your call.
+12082 [?] You don't scare and you don't preach. Best company in this outfit.
+12083 [?] Don't let it go to your head, stranger, but I've come to like you. You see things plain and you don't make speeches about it. We've got a good thing going. I'd be a fool to walk off from it, and I'm many things, but not that kind of fool.
+12113 [?] My past? That's a story with a price on it, and you can't afford it. Ask me something cheaper.
+12114 [?] Well, I had faith once. Believe that or don't. Then I learned what faith costs and what it sells for, and I went into the selling end. Better margins.
+12115 [?] Here's a story, stranger, and some of it's even true. I was a missionary once, if you'll credit it. Then I met a man who paid better than God, and I had a knack for the work. I drew maps. I kept the ledger. Every name, every price. Don't look at me like that. I sleep fine. ...Most nights. The others are nobody's business.
+13609 [?] You walk. I walk behind you, because sooner or later your road crosses Caesar's, and I mean to be standing there when it does. Until then, try walking faster.
+13610 [?] You broke out of a prison. Sensible. Then you went looking for more trouble, which isn't. I'd have kept running, stranger. Lead on.
+13611 [?] I've priced all the men I've travelled with. You're the first I can't settle on. Cheap as a runaway convict, dear as the hand that cut my rope. When we find Caesar I'll know which. Until then, I walk with you.
+12801 [?] Savages. Feathers, smoke and lice. Don't eat anything they hand you, stranger, and don't stand downwind.
+12802 [?] A healthy buck from a village like this fetched eighty caps at the pens. A girl, more. I'm not suggesting anything. I'm quoting a market.
+12803 [?] Their elder tried to bless me this morning. Smoke, a rattle, the whole performance. I let him. Cheaper than arguing, and the old fool looked so pleased with himself.
+12809 [?] Walls. Finally, somebody's thinking. Build them soft and you've just built a bigger grave.
+12810 [?] The Hangdogs come down that east road with their dogs and you think 'threat.' I think 'customers.' Charge them to pass the gate, stranger. They'll pay.
+12811 [?] I'll tell you what this place could be, if you've got the nerve. Not a home. Homes are where people go to die quietly. A going concern. Strong walls, a fat toll on the road. The forts that lasted were run by somebody people feared. You could be that somebody. And I'd be right at your elbow, keeping the books. I'm very good with books.
+13821 [?] Empty. Nothing to steal and nobody to sell it to. Keep walking, stranger. The wasteland's never stingy for long.
+13822 [?] Nothing out here. No trouble, not even a decent tree to sit under. Keep moving. Something'll turn up. It always does, and it's usually got teeth.
+13823 [?] Nothing but distance. Still, I'll say this for the empty stretches. Nobody's shooting at us, and the others get too winded to talk. Walk on. I'm nearly enjoying myself.
+12401 [?] The medic. Stitches up whatever the world's trying to throw away and calls it virtue. She looks at me like she's counting my sins. She's welcome to. She'll run out of fingers. We don't talk. Suits us both.
+12402 [?] Ashley. Kind. Convinced kindness is armor. She looks at me like a scorpion in her boot. Sharp of her, on that point at least. Keep her clear of any choice with teeth in it, stranger. She'll pick the soft one every time and get you killed.
+12403 [?] The medic's a story the rest of you tell yourselves. Proof that gentle folk can last out here. They can't. One day she'll bandage the wrong man, and I'll be sorry to see it. Mildly. Don't mistake that for a soft spot. It's just a waste of good stitching.
+12425 [?] Alexandra. Now there's somebody with her eyes open. She'd sell the lot of you by breakfast and sleep fine. I like her better than the soft ones.
+12426 [?] The slaver's the only other grown-up in this nursery. She doesn't pretend the world's kinder than it is, and neither do I. We don't like each other. We don't need to. When the others' good intentions get somebody killed, she and I'll be the two still standing, already dividing the gear.
+12427 [?] Alexandra? I'd trust her at my back. Not because she's loyal. Because she's predictable. She'll take the best offer on the table, every time, so make sure it's yours. The rest of them you have to guess at. Half of them would let us die over a principle. She'd only do it for cash.
+12433 [?] The mutant. Reads poetry, calls itself civilized. If you ask me, it was built to kill and spends its days pretending it picked otherwise, like a blade deciding to be a spoon. It disapproves of me. Best review I've had in years.
+12434 [?] Bear plants himself between you and me every time I clean my knife. Like a dog that's decided I'm the wolf. He tells people I haven't got a soul. From a vat-grown abomination, I'll take that as a compliment.
+12435 [?] You know he stops to mutter words over the mutants we put down, stranger? Vat-meat, getting a eulogy. Next time I'm joining in, loudly, with the filthiest verse I know. He'll hate it.
+12065 [?] Charity. Again. You had the advantage, stranger, and you gave it away for nothing. Did they even thank you? Don't make a habit of it.
+12066 [?] Generous. They'll be laughing about it until supper. Come on, stranger.
+12067 [?] A good deed, from you. You wear it better than I'd like to admit. Don't mistake me, stranger, I'd have walked past with my hands in my pockets. But the look on their faces was almost worth the delay. Almost.
+12070 [?] There. Done, no apology, no glance at the gallery. Efficient. First sensible thing you've done all week.
+12071 [?] Ah. Now you're getting somewhere. Somebody will call that a sin, stranger. Let them. They can say it from over there, where you can't reach them.
+12072 [?] Come here. That? No hesitation, no lie to make it go down easier. Most people shake after. They talk too much, or they're sick behind a wall. You just asked what's next. We've got a good thing going. Just don't stare at it too long afterward.
+12075 [?] They're dead and we're not. Clean work. See what they dropped before the flies do.
+12076 [?] Good fight. Fast, nothing wasted on what was already done for. Somebody will want to say words over them. I'll be over here counting what they dropped.
+12077 [?] You fought well, stranger. Quick, mean, and you didn't shout about it. Stand closer next time. I like having you between me and them.
+12208 [?] Unharmed. Judgment keeps sending amateurs. Spend your bandages on somebody with more to lose. I've been dying for years. Takes a great deal of practice.
+12209 [?] A scratch. Put the bandages away, stranger, and stop hovering. If I were dying I'd be a great deal louder about it.
+12210 [?] ...worse than I'd like to say out loud. Find us ground to hold and I'll stitch myself back together. Death's had plenty of chances at me, stranger. It can wait its turn.
+12211 [?] The limb's finished. We stop. I set it. And wipe that look off your face, stranger. Bind it, and try not to enjoy yourself.
+12321 [?] Men today. They always know what they're losing while you take it. No remorse here. None at all. I've a policy. ...It's a good policy. Ask anybody who's still alive to ask.
+12322 [?] Human dead. The world's not short of men, stranger, and it'll make more. Grief's a tax. I don't pay taxes. I note the score and move on. ...Somebody'll miss them. Not my department.
+12323 [?] Men are the only game that comes with pockets. Boots, caps, a letter home I can sell back to the widow. No beast ever paid me a coin. Bless the human race, I say.
+12326 [?] Mutants. Big, green, and terrible at bargaining. Killing them's honest work, nothing human to argue with. And there's one in particular I'd enjoy adding to the tally, stranger. You know the one. I'm joking.
+12327 [?] Super mutants, ghouls. Rot and muscle, and not a decent conversation between the lot of them. I've no use for either. When we put one down, I mark it off the list and sleep fine. Better than fine. ...Fine.
+12328 [?] What do I feel, killing mutants? Not much, stranger, and what I do feel isn't charitable. They're muscle with a grudge. Every time one drops, I picture the big hypocrite who travels with us. Kills like the rest of us and calls it civilization. One of these days I'll be a little slow with a warning.
+12336 [?] Beasts. Easy work. No conscience to argue with, no family coming after us. It wanted to eat us, we preferred not to be eaten. Everybody involved was perfectly honest about it.
+12337 [?] Deathclaws and the like. Now those I can admire. No lies, no haggling, top of their pile until something meaner turns up. Today that was us. Tomorrow it might not be. That's just the odds, stranger. The hide's worth something, by the way.
+12338 [?] Know what a hide like that fetches? More than you were paid for the last town you saved. Skin it. Charity's your hobby. Mine's commerce.
+13409 [?] Ah, the mutant. Too old to sell and too big to hang. I've got no use for him, stranger.
+13410 [?] Marcus wants a home for his kind, and as far as I know he's looking for it in a hole that cooks you. I wouldn't put a pig down there.
+13411 [?] Marcus will go down any pit after mutants he's never met, on account of they're his kind. Half of them would eat him if he were smaller. Stubborn old brute. I nearly like him.
+13417 [?] The tribal. Sulik. Pleasant enough fellow. Pleasant's how they all are, right before. Bone through the nose, prays to spirits, and they call *me* touched.
+13418 [?] Sulik. Combing the world for his kin, last I heard, when any sensible man would've lit a candle and gone home. Brave, I'll grant him. Waste of a perfectly fine grudge.
+13419 [?] Sulik? He's the life I didn't live. He lost his people and grew gentle. I lost mine and grew a price tag. I'd tell you I've owed nobody since, but you cut me off a rope, stranger, so that's a lie even I can't sell. Pity him if you like. I'd rather not look at him too long.
+13997 [?] No. You get my honest opinion when I like you better, stranger, and I don't yet. Walk with me a while longer. Till then you get the same lies everybody gets. They're good lies. I'm proud of them.
+13999 [?] Nothing on that worth the breath, stranger. Ask me who's lying to you, or who snores. On those I'm a bottomless well.
+12251 [P] About what happened back there.
+12252 [P] Are you still standing?
+12253 [P] Ever killed one of those before?
+12254 [P] That one back there: what did you see?
+12341 [?] Rats. Not worth the bullet, and I'm the one who'd be paying for it. Step on them and let's find something that carries caps.
+12342 [?] Rats, geckos, whatever crawled at us. No bounty, no loot, no story worth telling at a bar. Kill them if they bite. Otherwise they're a waste of ammunition, and ammunition's money.
+12343 [?] Vermin don't interest me. Nobody ever lost sleep over a dead rat, and a rat can't lie to you, cheat you, or sell you out. Men can. Give me men any day, stranger. The rest is just stepping on things.
+13617 [?] A plague in your veins, stranger. Wonderful. From today you drink last, you sleep downwind, and you keep your hands off my cup.
+13618 [?] So you're a walking epidemic. The others fret. I see a bodyguard nobody dares stand next to. Cough on the next man who draws on us. Whoever brewed this keeps a fat purse somewhere. I'd like to see it.
+13619 [?] Plague, then. The others keep back because you carry death in your veins. I don't. Breathe on whoever you like, stranger. But the man who brewed this, murdering nations from a clean chair and calling it a plan? I'd like to look him in the eye. Then I'd like to take my time.
+13625 [?] I'll grant you this much, stranger. It's the farthest anybody's ever dragged me. Don't expect me to like you for it.
+13626 [?] Hm. A station full of warheads and one man with his hand near the button. And we came all this way to make him nervous. Talk softly, stranger. I'd hate to die over your tone.
+13627 [?] I'll admit one thing, here. I took up with you to get at Caesar. Whatever's left of Caesar is a very long way below us now, and you are standing right here. I haven't thought about him all day. Let's cut Presper's throat.
+13633 [?] So you saved the world, stranger. I give them till winter to forget your name. Drink for free until then.
+13634 [?] Your name's worth something now. Towns will feed you for a story. I'd charge, if I were you. You won't. That's why I'd be rich and you're a legend.
+13635 [?] I've seen men get famous before. Somebody usually shoots them within the year. I'll stand where I can see your back. Don't make anything of it, stranger.
+12129 [?] What next? Find something that pays, and stop pretending you do any of this for a better reason. Your hand-wringing bores me. You asked my counsel. More caps, less sermon. There. Counsel. That'll be ten.
+12130 [?] Next is simple. Find the softest target in our path that's carrying the most, and take it. All the rest, the causes, the mercy, the rescued wretches, is decoration you drape over the profit so you can sleep. I sleep fine, stranger. Point me at the next payday.
+12131 [?] Here's my counsel. Stop hesitating. I've seen what you keep leashed, and when you let it off, grown men wet themselves and hand over the keys. Take what's offered, and some of what isn't. We've got a good thing going, you and me, and it could be a better thing. That's what's next.
+12225 [?] The road? Long, dull between paydays, and the company doesn't help. I put up with it for the cut. Nothing else out here interests me. Least of all this conversation.
+12226 [?] The road? No walls, no neighbors, and nobody holds a key to me. Trouble shows a long way off, and I can always walk the other way. My back hates it. The rest of me sleeps fine.
+12227 [?] I'll tell you how I find the road. Better than I let on. I've worked alone most of my years. Partners tire of me, or catch my hand in their pack. You haven't done either yet, stranger, and I keep waiting for it. Empty country, nobody to answer to, and somebody watching my back without being asked. Don't go changing on me.

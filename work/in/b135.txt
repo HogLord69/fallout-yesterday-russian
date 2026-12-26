@@ -1,0 +1,368 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Axle=Аксель; Back=Назад; Bad=Плох; Belle=Белль; Born Ghoul=Рождённый гуль; Brotherhood=Братство; Can=Банка; Children=Дети; Colonel Green=Полковник Грин; Deacon Cardan=Дьякон Кардан; Dog=Пёс; Don't=Не пасс; Draw=Замена; Earth=Земля; Fred=Фред; Good=Хорош; Green=Зелёное; Junk=Хлам; Leave=Выйти; Little Circle=Малый Круг; Long=Долгое; Machine=Машина; Marty=Марти; Measles=Мизлс; None=Нет; Repair=Ремонт; Roll=Бросок; Science=Наука; Sprue=Спру; The Reservation=Резервация; The=Автомобиль; Town=Город; Watch=Часы; Well=Колодец; West=Запад; You=Вы
+### resl2fur |  =  | пол по прототипу: ?
+100 [D] You see a cast-iron incinerator the size of a shed.
+101 [D] You see a cast-iron furnace pouring out heat. Its firebox door is barred and padlocked.
+102 [D] The incinerator's bar is out of its brackets, and the padlock hangs open.
+103 [D] You see the incinerator, its firebox door hanging open.
+104 [D] The firebox hangs open on white-hot coals. Whatever goes in there doesn't come out.
+110 [D] The door is barred, and the bar is padlocked to its bracket. You'd have to pick the lock.
+111 [D] The padlock gives with a gritty click. You slide the bar out of its brackets.
+112 [D] The padlock is caked with soot and rust. Your picks find nothing to catch on.
+113 [D] The padlock is already open.
+120 [D] You haul the door open and the fire lunges out at you.
+121 [D] You haul the door open and throw yourself back as the flame rolls out of the firebox.
+122 [D] You shove the door shut. It closes with a clang.
+### resl2inc |  =  | пол по прототипу: ?
+100 [D] You see a heap of ash at the foot of the incinerator door.
+101 [D] You see ash raked out under the incinerator door. Something gets fed in there twice a day.
+102 [D] You've already sifted this ash, and you know exactly what it is.
+110 [D] You've already sifted this ash and found what was in it. Once was enough.
+111 [D] You rake through the ash and grit. Warm and greasy, but you can't pick out anything you can read.
+112 [D] You kneel and sift the cinders slowly, and your fingers find what the fire didn't burn. A molar. The knob of a knuckle. A curved sliver that is clearly part of a human jaw. They're burning people down here. The slaves who wore out, and whatever the Green Room throws away.
+### resl2rng | Range Ghoul = Гуль со стрельбища | пол по прототипу: ?
+100 [D] You see a Reservation guard putting rounds downrange with a fresh rifle.
+200 [N] Fresh meat on my range. You any damn good with that thing, or is it just for show? Best of ten, far target, you and me. Loser buys the ammo. What d'you say, smoothskin, feel like embarrassing yourself?
+201 [P] You're on. Rack 'em up.
+202 [P] Not interested.
+210 [N] *Ten shots later, nine of yours are dead center.* Huh. Nine of ten. At that damn distance. Alright. *Alright.* Nobody on this level shoots like that. You got a name, or should I just call you "the one who beat me"?
+211 [P] [Take the win and go.]
+220 [N] Hah! Ten to your nine, smoothskin! Come back when you can actually shoot. That was almost embarrassing. For you.
+221 [P] [Let him have it.]
+230 [N] The one who beat me. Ammo's too dear to run that back, but you earned the walk-through, dead-eye.
+231 [N] Had your shot already, smoothskin. Once is all anybody gets. Ammo doesn't grow on the walls down here.
+900 [N] [The big guard at the range shoves a rifle at you butt-first.] Go on, then. [His mate grumbles about wasting ammunition.] No, no, look at him. He's not scared of us. [To you, slowly:] Ten shots. Down there. The furthest one. You hit more than me, you win. Understand? Point. Bang.
+901 [Pd] Me shoot! Me good at shoot!
+902 [Pd] No. Too loud. Bye.
+903 [Pd] Okay. Bye.
+232 [P] Once is enough.
+### resl2toi |  =  | пол по прототипу: ?
+100 [D] You see a filthy, backed-up commode.
+101 [D] You see a fouled commode. Its line is packed solid. The bathroom reeks.
+102 [D] The commode drains clean now, and the air is a little less like a grave.
+103 [D] Whatever clogged the commode is now spread across the room, ceiling included.
+110 [D] The line under the commode is packed solid. You could clear it properly with a Repair or Science hand... or you could send something explosive down it and let physics sort out the clog.
+111 [D] It drains fine now. Best to leave it be.
+112 [D] There is nothing more to be done here except find a room with breathable air. You may have overcorrected.
+120 [D] You strip the trap, ream out the line, and reset the sorry assembly. The commodes gurgle and start to drain. It won't win the slaves their freedom, but tonight the air down here is a shade less poisonous.
+121 [D] You work at the clog, but it's wedged in there like concrete. You can't clear it this pass.
+130 [D] You wedge the charge down the bowl, thumb the fuse, and walk very quickly to the far side of the room.
+131 [D] The commode ceases to exist in any recognizable form. A brown geyser slams the ceiling and comes down like weather. The clog, wherever it is now, is definitely no longer in the line. Somewhere a slave is going to have opinions about this, but hey, the pipes are clean.
+### resl3ff |  =  | пол по прототипу: ?
+100 [D] You see a shimmering wall of purple force buzzing across the corridor.
+101 [D] You see a dead emitter frame where a force field used to be.
+102 [D] You see a purple force field sealing the corridor. Its old military emitters could yield to a clever hand.
+103 [D] The emitter frame is switched off, and the field is gone.
+104 [D] The field is a solid wall of light and pressure. No forcing it. A talented mechanic could coax the emitters down, and the SL3 techs and guards carry keycards that drop it clean.
+105 [D] The field is down. Nothing here now but a dead frame to walk through.
+106 [D] You work at the emitter housing, but the field holds. Not this pass.
+110 [D] You bridge the emitter logic and the field stutters, thins, and dies with a falling whine. The corridor is open.
+### resl3gen |  =  | пол по прототипу: ?
+120 [D] You see the Reservation's main power generator, a heavy, shielded reactor housing.
+121 [D] You see the main generator, a shielded sub-reactor. If it blew, the blast would stay in this room.
+122 [D] A wrecked reactor housing, gone dark. Nothing more to do to it.
+123 [D] The generator is blown. Only the backup lights are on.
+124 [D] The housing is far too heavy to hurt with tools. If you meant to kill it, you'd need explosives.
+130 [D] You pack the charge against the reactor housing, set the fuse, and get behind something solid.
+131 [D] The generator lets go with a flat, contained WHUMP. The shielding does its job, and the blast stays in the room. The lights in the facility die at once. A breath later the backup generators sputter and catch, and a dimmer, redder light comes up. You've hurt them, but you haven't opened the door to the end of the world. By design.
+### resl3vat |  =  | пол по прототипу: ?
+100 [D] You see a green tank with a pale shape floating in the murk.
+101 [D] A wasted person floats alive in the green tank with a hose in the belly, screaming at you.
+102 [D] You see the gestation tank, burst and drained across the floor.
+103 [D] The tank is shattered. Its green fluid is spread wide. Whoever was inside is out of their misery.
+104 [D] You see the drained gestation tank with a body slumped at the bottom.
+105 [D] The tank is drained. The person inside is slumped against the glass with eyes shut, still on the hose.
+110 [D] The tank is already broken open. There is nothing left alive in here to help.
+111 [D] The tank is drained and still. There is nothing left alive in here to help.
+200 [N] You put your hand to the glass. The thing inside, the person inside, presses back toward it, the hose in its belly pulling taut as it strains. It cannot speak. There is no saving this, no lifting them out and walking them into daylight. There is only whether they keep suffering, and for how long.
+210 [P] [End it quickly.]
+211 [P] [Break the tank open and let them out of it.]
+219 [P] [You can't do this. Turn away.]
+220 [N] You find the feed line and the drain valve, and you do the one kind thing this room allows. The struggling slows, and stops. The eyes lose their terror by degrees, and then lose everything. They aren't screaming anymore.
+221 [P] [Continue]
+230 [N] You drive something hard through the glass. The tank splits with a sucking roar and empties itself across the tiles in a green flood, the poor ruined body with it. It is not gentle, but whatever this tank was made for, it is finished now.
+900 [N] [There is a person in the tank.] [You see a big glass tube of green water with somebody floating in it, a tube going into their tummy, and you go right up, put both hands on the glass and wave.] [The eyes move.] [They find you, and the mouth starts working, fast, and the hands press flat on the inside of the glass opposite yours.] [And they are not swimming.] [You do not have words for it, but you understand that this person is hurting and cannot get out.]
+901 [Pd] [You put your hand back on the glass where theirs is.] ...Me make it stop hurting. Me sorry.
+902 [Pd] GET OUT! GET OUT! [You look for something heavy.] Me break glass!
+903 [Pd] [You cannot. You run.]
+904 [Pd] Okay. Bye.
+### reslave |  =  | пол по прототипу: ?
+100 [D] You see a gaunt freed slave, shaking and sick from the radiation in the ground.
+101 [?] You see a twitchy, rag-wrapped figure who was a slave not long ago and is halfway to a Scaven-picker now.
+200 [N] You... you killed them, you set us loose, bless you, bless you... but... the collars are off and we're still going to die out here, aren't we? The slavers carried our Rad-X. Please. Do you have any? Anything? Without it we won't see the next town.
+201 [P] [Give them your Rad-X.]
+202 [P] You're free. What you do with that is your business, not mine.
+203 [P] [Say nothing, and leave them to it.]
+210 [N] Bless you again, stranger. We've got the pills you gave us. It's a long walk, but... maybe. Maybe we make it now.
+211 [N] You cut us loose to die slower. There's nothing to say to that.
+220 [N] [You press your Rad-X into their hands.] Oh... oh, thank you, thank you. This is our lives, right here in my hand. We'll ration it. We might actually *live*.
+221 [P] [Nod, and go.]
+222 [N] [You press what Rad-X you can spare into their hands, not a full course.] It's something. We'll stretch it as far as it goes and pray the rest of the walk. Thank you, stranger.
+230 [N] Right. Free. Free to walk into that with nothing. I suppose that's still better than the collar. I suppose.
+231 [P] [Leave.]
+240 [N] [The captive whispers.] Don't... don't let them catch you talking to us. If you mean to help, it's them or us. Put them down. Then come back. Then we can talk.
+241 [P] [Move on.]
+900 [N] [A woman with a raw ring worn through the skin of her neck looks you over.] Oh, no. No, no. Where did you come from, love? No... never mind, doesn't matter. [She turns you and points away from the smoke on the horizon.] *That* way. Not back there. Whatever's happened to you, whatever you are, back there they don't see a person, they see a pair of hands, and a pair of hands that can't argue is the very best kind. Go on. Go far.
+901 [Pd] Okay. Me walk that way. Bye.
+902 [N] [The sick people are not waiting for you any more.] [The woman with the raw neck looks back once and lifts a hand: go on. Go far.]
+903 [N] [Barely a breath.] Not now. Bad men first. Then come back.
+219 [P] Good luck to you.
+9800 [Pd] [They are sick. You have the medicine. Give them the medicine.]
+### reslavead |  =  | пол по прототипу: ?
+101 [D] You see a twitchy, rag-wrapped former slave halfway to becoming a Scaven-picker.
+300 [N] You! The one who... kzzt... who gave the pills, yes yes. We walked and walked and the picker-folk found us, took us in, gave us more of the good Rad-X, always more. We're theirs now. Klik's. It's... it's better. Fewer thoughts. Fewer masters. You did this. Thank you. I think. Yes. Thank you.
+301 [P] [Wish them well, and go.]
+### reslaver |  =  | пол по прототипу: ?
+100 [?] These will fetch a good price at market.
+101 [?] Try not to damage the merchandise.
+102 [?] You'll make a spirited slave.
+103 [?] This is not good.
+104 [?] Retreat!
+105 [?] Maybe I'll sell furniture instead.
+106 [?] Fellow slavers should not attack one another.
+107 [?] The guild will hear of this!
+108 [?] What are you doing?
+109 [?] Any luck?
+110 [?] Find any good slaves?
+111 [?] We're looking for new stock.
+112 [?] This is our territory.
+### resubl13 | Reservation Sub-Levels Map = Карта подуровней резервации | пол по прототипу: ?
+200 [D] You have been gone, and the sub-levels did not wait for you. Fresh loyalist guns hold corridors that were thinner before, and Green's people have kept dying to hold the pressure on Clark without you.
+### retechy |  =  | пол по прототипу: м
+100 [D] You see a lab tech.
+101 [D] You see a ghoul in a stained lab coat and long gloves, hauling a covered trash can.
+200 [F] [He tips the can into the firebox. Something heavy slides out.]
+210 [+/F] Out of the way.
+211 [?] Not now. This won't burn itself.
+### retgdoor |  =  | пол по прототипу: ?
+100 [?] The gate is barred from the town side, with no lock on this side.
+101 [?] The gate is barred from the town side. There's nothing to pry at.
+102 [+/D] can't get at the bar. It's on the town side.
+### retownnr |  =  | пол по прототипу: ?
+100 [?] The road ends at a one-storey office block, half caved in by an old blast. Ghouls live in the half that still stands. Past it is a squat concrete elevator head. It's the only thing on the surface that looks maintained.
+110 [?] The elevator doors stand open on a dark shaft. The office block is empty, and so is everything else. Whoever was left down below is not coming up.
+111 [?] Green's soldiers guard the elevator head now, for the surface, not for the Founder. The office ghouls have come out of their rooms to watch the road.
+112 [?] The elevator head has new guards, and they are Willem's. The office ghouls have gone back into their rooms and shut the doors.
+113 [?] The elevator head is under new guard. The guards are carefully polite. They fought a battle here, and they aren't sure which side you would have been on.
+120 [?] Gunfire cracks from the elevator head: a hi-powered rifle, answered by a dozen more. Colonel Green's men are already moving up the road. The Founder's loyalists have made their stand at the lift.
+130 [D] The elevator head bristles with more guns than when you left it. Green's men have taken losses holding out without you, and the loyalists have used the lull to fortify the lift. Your hesitation had a price, and other men paid it.
+### retownst |  =  | пол по прототипу: ?
+100 [?] Some things get better with time. The Reservation Town is not one of them. The cracked road north is lined with picked-over jeeps, finned cars and a tank or two. Beyond the wrecks, a shanty town of rank tents and ranker ghouls, with a big Army tent at its heart.
+110 [?] Nothing moves. The tents sag open on nobody, and the road is empty from the gate to the hangars. The Reservation is a ghost town now.
+111 [?] Colonel Green's men hold the town now, and the screens on the poles are dark. The ghouls in the tents look at you like someone who might have had something to do with that.
+112 [?] Green's tent is a black ring of ash. The ghouls on the road are all Willem's now. The ones who were not are walking the wasteland or feeding the incinerator.
+113 [?] Something happened here while you were gone. New faces hold the gate, and Green's tent has soldiers around it instead of petitioners. The town has changed hands.
+### rewalkm |  =  | пол по прототипу: ?
+100 [D] You see a sun-scorched walker.
+101 [?] You see what is left of Marty.
+102 [D] It's Marty, or it was: a naked, sun-burnt ghoul shambling your way. His mouth is stained with old smooch.
+200 [F] ...love... s'all about... the love, baby... yeaaa...
+201 [F] ...hhhungry...
+### rewaxle |  =  | пол по прототипу: м
+100 [D] You see a broad tribal wiping grease from his hands beside two ancient trucks.
+101 [D] You see Axle, the Reaver driver.
+102 [D] You see a burn-scarred driver leaning on his truck, eyeing you like a thief.
+9 [?] You want to fight a man who bends iron for a living? Bad idea. Come on then.
+10 [N] Slaver-road stink. Keep walking. Nothing here turns for your kind.
+11 [N] So the Deacon gave you an ear. Huh. Then I suppose I can spare you a word or two, long as you keep your hands off my rigs. What is it?
+13 [N] The Deacon says you sit at our fire, so I'll talk trucks with you. Don't mistake that for friendship. You've got the slaver-road on your boots, and I can smell it from here.
+12 [N] You're a stranger, and the trucks aren't a stranger's business. Go make your peace with Cardan first. Then maybe we talk.
+40 [N] These beauties? Pre-war haulers. Older than the bombs, and they still *roll*, because we never let them die. The Iron Rivers pray at their machines. We keep ours moving.
+41 [N] The road east? It's a killer. Dog-packs thick as fleas. Whole fields of dead men where the old wars ended.
+42 [N] Whoa, that's not my call to make. I turn the wheels. The Deacon says where they roll. You want the Reavers hauling for some western tribe? Take it up with Cardan. I just drive.
+43 [N] Hauling for Circle Junction? Cardan won't bless a haul for Iron Rivers while Long Walk's debt hangs over us. Square that first. Then come back and we'll talk load-plans and axle-weights like civilized men.
+44 [N] Now you're talking like kin! The breach is mended. The Deacon's satisfied. So here's how it goes. We roll the rigs to Circle Junction, load that twisted turntable scrap, and haul it east to the Blackfoot forge. // They cut and cast the new parts. We drag 'em home and set 'em on the table. Say the word and my rigs are yours.
+46 [N] The moment Circle Junction's scrap is ready to move, we roll. Been a long time since these rigs had a road worth the diesel.
+47 [N] Then it's the kin-road, and no other. Cardan'll call it the will of the Hum. Me, I just call it a damn fine haul. Tell Big Circle the Reavers are coming... with wheels.
+48 [N] Haul for Circle Junction? Word came in. The ring flies a Republic flag now, and their trucks beat mine to it. My rigs don't roll under another outfit's banner, kin.
+49 [N] Haul? To a ring with Caesar's men on it? Those are the bastards who put Iron Rivers in chains. My rigs don't carry loads for slavers. Not now, not ever.
+45 [N] The Steel-men? They'd take a rig that still runs and wall it up in a hole in the ground 'for preservation.' Preservation. A machine's alive when it's *working*, not when it's embalmed.
+424 [N] Back again, kin? Scrap out of Circle Junction, east to the Blackfoot forge for the new parts, then home to the table. Rigs are gassed and waiting. Say the word and we roll.
+60 [N] That there's the Deacon's prayer-engine. Blesses the camp, keeps the Hum alive at our fire. It *died* on us, two days east of here. Not one of us can wake it.
+61 [N] [You find the fault, and the engine catches.] It *lives*! Spirits below, it lives! You hear that, westerner? That's the Hum, back from the dead by the hand of the Iron Rivers' friend. Cardan'll know of this before you've wiped the grease off. The breach is *mended*, and the trucks are as good as rolling.
+63 [N] There's the one who bound two peoples together! Kin now, you and me. When the Iron Rivers roll east, I'll be driving the lead rig myself. Anything you need, cousin, it's yours.
+64 [N] The deal-maker returns. Rigs are fueled and the crews are ready. Say the word from Circle Junction and we roll. What can I do for you?
+62 [N] [The fault runs deeper than you can chase here.] No. She's beyond me today. Don't fret it. Come back with a surer hand, or square things with the Deacon some other road. She'll keep till then. She's kept two hundred years.
+51 [N] [He points at the dead engine.] This one's sick. The Deacon's god-box. Nobody here can wake her. You wake her, the Reavers trust you. Big trust. You good with a wrench, friend?
+50 [N] Big truck. Goes vroom. Very holy. You like truck? Everybody likes truck. Now mind your feet, they're not for climbing on.
+400 [+/F] [He tightens a bolt, satisfied.]
+401 [?] Keep 'em rolling, keep 'em holy.
+402 [?] Two hundred years and she still turns over first try. That's faith.
+403 [?] Sitting in camp. Bad for an engine. Bad for a man.
+404 [?] [He checks the tread with his thumb.]
+405 [?] Long road home to Newton. Longer every year.
+420 [+/F] We're done. Off the rigs.
+421 [?] Go bother the Deacon.
+422 [?] [He turns his back and pops the hood.]
+423 [?] Nothing here for you.
+200 [P] What can you tell me about these trucks?
+201 [P] What's the road east like?
+202 [P] Could the Reavers haul cargo for Circle Junction?
+203 [P] Ever have dealings with the Brotherhood of Steel?
+204 [P] Is there anything in this camp that needs fixing?
+220 [P] Let me get my hands on it.
+221 [P] Let me diagnose the fault first.
+230 [P] Then it's agreed. Roll the trucks for Circle Junction.
+231 [P] Hmm. Let me get the rest in order first. [back]
+210 [Pd] Big truck go vroom?
+211 [Pd] Sumting broke? Me fix!
+212 [Pd] Truck carry tribe stuff? Good!
+213 [Pd] Me hit it with wrench.
+214 [Pd] Me look inside it.
+398 [P] Then I've nothing to say to you either. [Leave, coldly]
+399 [P/Pd] [Leave]
+29001 [D] You mended the trust between the Iron Rivers and the Reavers.
+7100 [P] Just a couple of rusty old trucks.
+7101 [N] Rusty? These girls were rolling before your grandpa's grandpa could crawl. Mind your mouth around my rigs.
+7102 [P] All right. Tell me about them.
+7103 [P] Your god died? Ha! Bury it and get a new one.
+7300 [P] What's past the dead men?
+7301 [N] Past that? Up in the old dog-city, the glass ladders. Towers so tall they scratch the belly of the sky.
+7302 [P] How do you get through it?
+7303 [N] Alkaya's kin walked some of it on foot, they say, and lived to sing about it. Us? We do it on wheels, and it *still* costs us. Newton's a long, mean haul from here.
+7310 [P] Why does it matter so much?
+7311 [N] Cardan won't say it, but I reckon it shames the outfit. Machine-priests with a dead god on the flatbed. You know engines? Wake that one, and you'll have done more for our trust than any pretty speech.
+9000 [?] UNIT WAS A HAULER. UNIT APPROVES OF THIS ESTABLISHMENT.
+### rewcardan |  =  | пол по прототипу: м
+100 [D] You see a tribal hung with gears and spark-plugs like holy beads.
+101 [D] You see Deacon Cardan, the Reaver emissary.
+102 [D] You see a grey-templed road priest with spark-plug beads. The priest cleans a piston-head with great care.
+9 [?] The Hum forgives. I do not. Guns of the faithful, speak!
+10 [N] Hold! You reek of the slaver-road. Speak from there, and keep it short. The Reavers have no welcome for Caesar's kind.
+11 [N] Road's end for the curious. I am Cardan, Deacon of the Turning. This is as far west as the Reavers ride. Your business? Say it plainly. I've little time and less trust to spare a stranger.
+12 [N] Back among the faithful's fires, I see. Speak, then. You've a hearing here. Most westerners never earn one.
+13 [N] The breach is mended, kin. The Iron Rivers are welcome at our fire again, and Long Walk's shadow has lifted from between us. Sit. Speak freely.
+14 [N] You again. You left this fire cold, with the slaver-road still on you. It's off you now, I'll grant. The Hum hears what is mended. What have you come to say?
+30 [N] Iron Rivers blood, and the old initiation-scars true and deep. You vouch for this one, sister? [Alkaya nods.] Then the outriders lower their spears. // Her blood buys you my *ear*, nothing more. The last Iron River we welcomed betrayed our road. We will speak.
+31 [N] True Iron Rivers blood, walking beside a slaver's shadow. Do you know what you vouch for, sister? [Alkaya nods.] Then I won't shame your blood by turning it away. // Hear me. You sit at this fire on her word alone. One word of chains here, and my outriders end the talk.
+40 [N] Who are we? The Reavers of Newton. Our fathers' fathers walked out of the Great Circle chasing the same roaring machine the Iron Rivers still pray to. Where they knelt, we *caught* it.
+41 [N] The Iron Rivers hear the machine and kneel. We hear it and pick up a wrench. A dead engine is a dead god. We forge, we mend, we drive. *That* is our prayer!
+42 [N] Kin? Yes. And that is exactly why you found us cold. One of yours, Long Walk, was welcomed to Newton as a guest. He learned our road, our ways... and then *fled* west, spilling to campfires where Newton hides.
+43 [N] Kin? Once. Then a wanderer of yours, Long Walk, took our welcome and learned our road. He ran west and told every fire between here and the Circle where Newton lies. So no. We've little warmth to spare the Iron Rivers.
+44 [N] Aye, Big Circle's runners reached us, full of hope. We have the trucks and the hands to haul his twisted scrap to the Blackfoot forge and drag the new parts back.
+48 [N] Help? Gladly. The breach is healed, kin, so the trucks are yours to bargain for. Go to Axle. He keeps the rigs, and he's been itching for a road worth the diesel.
+66 [N] Kin, and kin again. Long Walk's shadow is lifted, and you lifted it. Ask what you will.
+73 [N] Already on the road? Then I'll not make them walk in doubt a single day longer. My outriders ride tonight to meet them. The land is theirs! Tell them so, when you see them.
+71 [N] Once. A war-party of them rode east some years back, looking for a lost bunker of theirs. Or so their scouts said, before we stopped talking and started shooting. // They found one of our forge-camps and demanded we hand over 'unsanctioned technology in unqualified hands.' We are the *only* qualified hands, westerner! We showed them so. They left fewer than they came, and they have not ridden east since.
+72 [N] You wear the old power. Steel-forged, most like. A machine is holy only while it *turns*. Wear it and keep it running till it dies in your hands. Then give its parts to the next, and you honor the Hum. // Lock it away and let it rust as a trophy... and you are no better than the bunker-priests. The Reavers will know which you are by how that gear looks a year from now. So will you.
+70 [N] You ask a great thing. Not a hauling now, but a *joining*. Your people and mine, one blood remembering itself. The Reavers would have you!
+54 [N] The ring wears another's flag now. The Hum turns no wheel for a table that isn't yours to set.
+49 [N] Axle has given his word, and a Reaver's word on a haul is iron. The trucks will roll for Circle Junction. Your tribe's turntable will turn again. The Hum works through strange hands. Yours, this time.
+45 [N] The bunker-priests? They *hoard* the sacred! They seal working machines in the dark to rust, and call it worship. If your Steel-men ever ride east to preach at us, they'll find the Reavers deeply unimpressed... and well armed.
+46 [N] Trade? Sprue keeps our stores. Go and see what he'll part with. Tell him Cardan sent you. He'll still overcharge you, but he'll smile doing it.
+47 [N] Then we grant it the last mercy. We strip it. The sound bolts and whole gears go into a machine that still lives, so its spirit turns on in another's engine. Only what cannot be reused, the true slag, is cast out and mourned.
+50 [N] I am Cardan. We are the Reavers. We keep the machines turning. That is a good thing. Do you understand 'machine', friend? The big iron that goes RRRRR. Yes? Good. Good.
+51 [N] You came back. The friend who listens to the iron. The machines are still turning. Nothing stopped while you were gone. Sit. I will talk slow, like before.
+52 [N] Machines are holy. When one gets sick, we fix it with our hands. That is how we pray. A machine that runs is a happy god. You see?
+53 [N] Shiny things? Sprue has them. Small man, by the crates. He trades. Bring caps.
+60 [N] A guest-oath, once broken, is not mended with a handshake. But it *can* be renewed. Three roads to it. Which will you walk?
+61 [N] You believe that. And perhaps a people who'd send us someone like you are worth the risk of a spilled secret. The oath is renewed through you.
+62 [N] Fine words. But I have heard fine words from your tribe before, and they cost us dear. No. Your tongue alone won't close this wound. Bring me deeds, or Long Walk's own contrition.
+65 [N] It is enough! The guest-oath is renewed. The Iron Rivers are kin to the Reavers once more, no shadow of Long Walk between us. You've done a rare thing here, westerner. Now go to Axle about the trucks.
+400 [+/F] [He says a litany over the piston-head.]
+401 [?] Keep the Hum, and the Hum keeps you.
+402 [?] West of Newton, and the engines here left to die. A pity. A sin!
+403 [?] [He wipes grease from a copper bead.]
+404 [?] The Turning does not wait on the doubtful.
+405 [?] Long Walk's road-debt. It sits in me still.
+406 [?] A running thing is a holy thing. Remember that.
+420 [+/F] We are done, westerner.
+421 [?] The fire's warmth is spent on you.
+422 [?] Go. The Hum has no ear for you today.
+423 [?] [He turns back to his work and does not look up.]
+200 [P] I'm no slaver. That smell's from travel, not the trade. Who are you people?
+201 [P] Who are the Reavers?
+202 [P] This faith of yours, explain it to me.
+203 [P] You and the Iron Rivers are kin, aren't you?
+204 [P] My friends, the Iron Rivers, need your trucks at Circle Junction. Will you help?
+205 [P] What do you make of the Brotherhood of Steel?
+206 [P] Can I trade here?
+207 [P] How can the Iron Rivers earn your trust?
+208 [P] Could our two peoples become one, the Iron Rivers and the Reavers?
+260 [P] Have the Reavers ever crossed the Brotherhood directly?
+261 [P] And this war-gear I'm carrying, what do you make of that?
+240 [P] Then hear me out. Let me make the tribe's case, here and now.
+241 [P] Long Walk sent this. A token of his contrition, and his words of regret.
+245 [P] Okay. Then it's settled.
+220 [P] And when a machine can't be saved?
+230 [Pd] Machine-talk pretty. Say more?
+232 [Pd] Long Walk say sorry. Here. [Hold out his token.]
+231 [Pd] Me want buy shiny thing.
+397 [P] [Draw your weapon]
+398 [P] Then I've nothing to say to you either. [Leave, coldly]
+399 [P] Well, I'll leave you to the Hum. [Leave]
+500 [N] No. An Iron River's tongue, oiled smooth, playing a man for what he wants. Long Walk sang me sweeter than this, and what did it buy us? Bring me deeds, westerner, or bring me nothing!
+29001 [D] You mended the trust between the Iron Rivers and the Reavers.
+900 [Pd] Me go now.
+233 [Pd] Two tribes be one tribe?
+7100 [P] Hum this: you're all nuts.
+7101 [P] That debt isn't mine to pay.
+7102 [N] No. It is your friends' debt. You may walk away from it, westerner. The Iron Rivers cannot.
+7103 [P] Fine. Those three roads, then.
+7104 [P] So the Brotherhood got the good toys and you got the junk. Boo hoo.
+7105 [N] Junk? They crawl into holes with stolen gods and call it victory. Mind your tongue at this fire!
+7300 [P] Where is Newton?
+7301 [N] Newton? Far east, past the edge of your maps. This is only our road-camp, sent to trade and to see what the west has become.
+7302 [P] So where does that leave me?
+7303 [N] Alkaya's blood buys you a hearing. It does not buy trust. Mend what Long Walk broke, and then we can speak of what your tribe needs.
+7304 [P] What would change your mind?
+7305 [N] Bring us one of their own who'll stand for you at our fire, and perhaps we'll talk further.
+7306 [P] Then what's stopping you?
+7307 [N] A hauling for *kin* is a matter of trust. Long Walk's debt still sits between our peoples like a seized bearing. Mend that first. Then take it to Axle. The trucks are his church.
+7310 [P] What if I spoke for them myself?
+7311 [P] What about the one who broke the oath?
+7312 [P] Well, is there some work I could do?
+7313 [N] You could plead the tribe's case to me yourself. But the words would have to be true enough to move a man who's been lied to by an Iron River before.
+7314 [N] Long Walk himself could send his contrition, some token of the debt owned and regretted. That would count for much.
+7315 [N] Work? Yes. You could prove the faith with your hands. My prayer-engine, the little generator that blesses this camp, died on the road east. None of my people can wake it.
+7316 [P] Maybe I can wake it. Where is it?
+7317 [N] Axle keeps it, by the trucks. Bring the Hum back to it, and I'll know the Iron Rivers send us a true friend.
+7320 [P] Where would they live?
+7321 [P] What has to happen first?
+7322 [Pd] Where tribe live?
+7323 [Pd] What me do now?
+7324 [N] Where? On good land, east of Newton. We would set it aside for the Iron Rivers to camp and call their own. A reservation, held in kinship.
+7325 [N] This is the tribe's choice to make, not yours and not mine. Their chief's son, Little Circle, he has the fire for it. Win *him*. Win the tribe. Then the Reavers will open the eastern road and never close it again.
+### rewclark |  =  | пол по прототипу: ?
+100 [D] You see a figure seated in the dark beside a single dim lamp.
+101 [D] Dr. Willem Clark, in the dark of his own room.
+102 [D] A tall, thin shape sits in the dark by a lamp and a console. You can't see its face.
+200 [N] [The shape in the chair does not turn.] So. The wanderer stands where no stranger has stood in two hundred years. Do not look for the doctor's eyes; the dark is kept for your sake. Speak.
+201 [N] It is dark again, and the wanderer stands in it. Speak.
+210 [P] Why do you sit in the dark, doctor?
+211 [N] Because the light is for the children, and the dark is where Willem Clark is alone with what he knows. Ask the screen for his doctrine, wanderer. Down here he only thinks.
+212 [P] I think I'll leave you to your thoughts, doctor.
+213 [Pd] Dark here. Me go.
+220 [N] The doctor has spoken. Walk.
+321 [P] There's an NCR army massing at Fort Abandon, Clark, a real threat, and close. That gun on your third level should be pointed at them, not at the towns.
+490 [N] The NCR. At Fort Abandon. So the smooth skins' little republic finally turns its eye toward the Children of the Wastes. And how does a wanderer come to know the doctor even *possesses* the fire to answer such a threat? That is... a great deal to know. Tell Willem Clark why he should not simply have you silenced for knowing it.
+491 [P] Because a silenced man can't aim your bomb. The NCR won't wait, doctor. Hit Fort Abandon first, gut their army before it marches, and you buy the years your Promised Earth needs. I'm not your enemy. I'm the hand that points Nellie at the *right* target.
+492 [?] You're right. Forget I mentioned it.
+493 [N] Yes. *Yes!* The child sees clearly. Not the towns, not yet, but the soldiers, the fist raised against us. Strike *that*, and the wastes learn to fear the Children before they ever learn to hate them. Willem Clark will ready his fire for Fort Abandon. He will remember his friends when the Promised Earth is green again.
+494 [P] See that you do, doctor.
+495 [P] You don't need to burn the towns, doctor. I've already brought them to your open hand: Hoover Dam and New Canaan both took your rails and your trade. Don't torch the partners I won you. Turn Nellie on the NCR at Fort Abandon instead, and keep the peace you paid me to make.
+497 [N] Fort Abandon. Yes. The doctor sent Measles to count the Republic's spears; he did not send you to count *his*. How does a wanderer come to know the doctor even *possesses* such fire? That is... a great deal to know. Tell Willem Clark why he should not simply have you silenced for knowing it.
+496 [N] Yes. *Yes!* They tell Willem Clark that fort answered to *you*, before the soldiers came. And still you point Nellie at it? Such a ruthless little friend the Children have found! Willem Clark will ready his fire for Fort Abandon, and he will not forget who aimed it, even at their own walls.
+700 [P] You told me yourself, doctor. Your own screen spoke of Nellie and the fire that sleeps on the third level, and your Archive wrote down the rest. I only listened.
+710 [N] So it was. Willem Clark forgets much of what he says to the children, but he does not forget who was *worthy* of hearing it. Very well. You spoke of the smooth skins' republic at Fort Abandon. Speak on, and tell the doctor why his fire should turn *there*.
+711 [P] On reflection, the doctor's fire is the doctor's affair. Forget I raised it.
+704 [P] I've been down your levels, doctor. Your machines talk to anyone who sits at them, and nobody down there hides what they do. I saw it for myself.
+712 [N] Saw it. Walked among the doctor's children unwatched, and read his machines, and *saw*. Willem Clark built his levels so that no stranger would ever walk them without his leave. Then the walls are thinner than he believed. Measles will know your face from now on. Very well. Tell the doctor why his fire should turn on Fort Abandon.
+705 [P] Belle told me. Your last Born Ghoul whispers about Nellie to anyone who shares her bed, doctor. And she wants Colonel Green to stop you.
+742 [N] Belle. The last of the born. The doctor's own bright hope, whispering his fire to smooth skins in secret... She will not walk the town again. The third level will keep her, and she will bear what she was made to bear. Willem Clark thanks you, wanderer, and his thanks is your *life*. Walk out past the gate, and do not look back. The Promised Earth is closed to you.
+743 [P] [Leave.]
+701 [P] Your own people talk, doctor. Marty, the chem-cook on the first level, and Fred, that old slave down in the smoke. Get them alone and they'll sing about Nellie, the bombs, all of it, to anyone they think might listen.
+730 [N] Marty. And the slave. Willem Clark thanks you. Understand exactly what that thanks is worth. It is your *life*. You will walk out of this place, past the gate, and you will not look back. The chem-cook will walk the Walk. The slave will feed the fire he shoveled beside. And you... you will remember, out there in the waste, that you were the one who sold two frightened creatures for the privilege of leaving alive. Go. The Promised Earth is closed to you.
+731 [P] I guess I'll take my life, then.
+702 [P] It goes higher than a chem-cook and a slave, doctor. Marty and Fred talk, but it's Colonel Green who set me digging. Your colonel wants your plans in his hands. He means to take the Reservation from you.
+740 [N] The soldier. Of course the soldier. All those years at the doctor's right hand, waiting for the tide to turn... You have done the Children of the Wasteland a service beyond the measure of caps. The colonel's part in the Promised Earth is ended this hour. The chem-cook will walk the Walk; the slave will feed his own fire. And you... you asked the doctor for Fort Abandon. You shall *have* Fort Abandon. Nellie's first word will be spoken at the smooth-skin soldiers, before ever a town hears her. Willem Clark keeps faith with his friends. See that you remain one.
+741 [P] Remember who told you, doctor.
+703 [P] Where I got it is my business, doctor.
+720 [N] Is it. Willem Clark has kept his children alive since the bombs by knowing the whispers that move through these halls, and there is a whisper moving now that he does *not* know, wearing your face. The doctor's patience is long. It is not eternal. His children will be watching you. Pray they find nothing. Ask your other questions, or go.
+721 [P] Watch all you like.
+722 [N] Twice asked. Twice refused. The doctor extended his hand to you, and you have shown him you hold a secret against him and mean to keep it. He cannot permit that. Your life is yours to keep. The doctor is merciful. The Reservation is not. Walk out, past the gate, and do not look back. His children have their instructions. Go.
+800 [F] His children, on all the levels. Willem Clark has come up from below to look upon the one who did it.
+801 [F] The doctor has nothing more to say to you, wanderer.
+7100 [P] Hiding in the dark like a scared kid?
+7101 [N] The wanderer mocks the dark. The dark has outlived its mockers since the bombs. Every wall down here has ears, child, and they love Willem Clark.
+7102 [P] All right. I'm listening.
+7103 [P] Sit in the dark all you want. Smells better that way, I bet.

@@ -1,0 +1,408 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Agatha=Агата; All=Все; Back=Назад; Bad=Плох; Bodhi=Бодхи; Brotherhood=Братство; Caesar=Цезарь; Daughter of Hecate=Дочь Гекаты; Dead=Мёртв; Delma=Дельма; Dogs=Собаки; Don't=Не пасс; Done=Готово; Good=Хорош; Goris=Горис; Hecate=Геката; Kiru=Киру; Leave=Выйти; Lucia=Люсия; Mara=Мара; Men=Мужчины; More=Далее; NCR Ranger=Рейнджер НКР; Otto=Отто; Paula=Пола; Raiders=Рейдеры; Rest=Отдых; Robots=Роботы; Still=Самогонный аппарат; The=Автомобиль; Train=Поезд; Watch=Часы; Water=Вода; Well=Колодец; Wick=Уик; You=Вы; Ziggy=Зигги
+### fdclcs | Caesar's Legion Cutscene = Ролик Легиона Цезаря | пол по прототипу: ?
+100 [?] You moron! You buried us on the wrong side of the cave!
+101 [?] I'm sorry, I got confused. It was dark and the tunnels all looked the same.
+102 [?] Well, Chief-of-Ten specifically instructed us to move those eggs somewhere safe and far away before they hatch. You handle that while I search for an exit. And don't fuck up again!
+103 [?] 'K
+### fdclutch |  =  | пол по прототипу: ?
+100 [D] You see a nest of pale, warm eggs in torn insulation. Someone hid them here. Something else wants them back.
+101 [D] You see cracked shells and the sour reek of whatever laid them. The nest is empty.
+104 [D] You gather the clutch into your pack. Somewhere out of sight, something huge takes a slow breath. It knows.
+105 [D] The nest is empty. You already carry what she wants.
+107 [D] The clutch lies whole and warm in the nest. Home.
+108 [D] You lay the eggs back into the nest one at a time and back away, palms open. Then the air at the edge of the light ripples, something vast and unseen settles over the nest, and its attention lifts off you. She has her young back.
+109 [D] The nest held three. Lay back fewer and she will know one is missing.
+110 [D] You kneel by the nest with the eggs, then stop. Nothing is coming back for them. The nest is already cold.
+### fdcoldop |  =  | пол по прототипу: ?
+100 [F] A bounty crew spreads across the lot with rifles up, well spaced. The one on point walks the line of wrecks.
+101 [F] There is nothing between the wrecks. Then the nothing opens.
+102 [F] Seasoned killers, and they break like children.
+103 [F] [Paula does not run. She backs toward the gate, rifle on a patch of empty air.]
+201 [F] Boss... the air over there is *moving*. Like heat off a road. There is no heat.
+202 [F] Ziggy. Get back here! Ziggy...
+204 [F] ZIGGY!
+205 [F] WHERE IS IT? WHERE THE FUCK IS IT?!
+206 [F] It is in the wrecks! Everyone back to the trucks. Move! Go, go!
+### fddaughtr |  =  | пол по прототипу: ?
+100 [D] You see a girl of perhaps eleven, with watchful eyes.
+101 [D] She's Lucia, the settlers' adopted girl. Everyone else flinches at sounds from the walls. She doesn't.
+200 [N] Oh, hello. You're the one who came in from outside, aren't you? Everyone's saying you might help us. I do hope it's true. Mother frets so.
+201 [P] Who are you?
+202 [P] Where are you from?
+203 [P] Um, Agatha thinks you're hiding something.
+204 [P] [Her story doesn't fit.] Drop the act. I know what you are.
+205 [P] Oh, never mind. Take care of yourself.
+210 [N] I'm Lucia. Bors and Mara took me in, near a year ago now. They're my family, the only one I remember. I mind the little ones, and I sit with Agatha when her bones ache. I try to stay calm, when everyone else is so frightened.
+211 [P] [Back.]
+220 [N] From... [for a moment the smile does not reach her eyes] ...the road, I suppose. Mother found me wandering it. I don't remember much before that. A fever, they think, when I was small. It's a strange thing, to have no before. But this is my home now.
+230 [N] [Something moves behind her eyes and is gone.] Poor Agatha. Her mind wanders further every season. She once felt a girl taken a hundred miles off, did she tell you that? She is a dear old soul. But there are real monsters at these walls. Save your suspicion for them.
+240 [N] Well. Aren't you a bright one. It took the old woman's bones and your own eyes both, but you got there. Do you know... it's a relief. A year of being a frightened child. You have no idea how tiresome fear is to perform.
+241 [P] [Continue.]
+250 [N] What would you like to know, now that we're being honest with one another?
+251 [P] What ARE you?
+252 [P] What are you doing here?
+253 [P] [Attack her.]
+254 [P] [Leave. You've heard enough.]
+260 [N] I am a Daughter of Hecate. One of many, and, I will not be modest, one of the more promising. // My Mother takes the strongest newborn from a tribe and leaves one of her own in the cradle in its place. We grow up loved. We grow up trusted. And when we are grown, we simply... open the door from the inside. // There is a Daughter in every people worth the taking, now. You have surely smiled at more than one.
+270 [N] This fort was never the prize. The Legion stole a clutch of very special eggs from the canyons, and the mother followed. A brood of deathclaws that cannot be seen. Do you grasp what that is worth to my Mother?
+280 [N] Go on, then. Tell them, if you like. They will look at sweet Lucia, and then at you, and decide which of us is the monster. I have a year of loving them on my side. You have an afternoon. But do consider staying out of my way. You are the first interesting thing to happen here in months.
+281 [P] Watch your back, Lucia.
+290 [P] [You are carrying the clutch. Place the eggs in her hands. Let her Mother have the brood.]
+291 [N] [She takes the clutch.] You surprise me. I did not think you had the stomach for it, nor the sense. My Mother remembers those who understand which way the wind blows. You will not see me leave. You will not see the brood grow. But one day, far from here, the ground will move where nothing stands, and you alone will know whose hand made it so. Goodbye. You were useful.
+292 [P] Take it and go.
+900 [Pd] Me go now.
+9800 [Pd] The stitching on that is coming apart at the shoulder. Do you want me to hold it while you do it?
+9801 [N] [The smile stays where it is.] // All right. // [You hold the shoulder taut while she sews. She has to say 'other way' twice, and you say sorry, and she says it's fine.] // [After a while you ask her if she likes it here.] // ...It's all right. Mother worries. Father's out at the pens most days. // [You wait.] // It's very boring, actually.
+9802 [Pd] Boring is bad. What do you like doing?
+9803 [N] [The needle stops, and starts again.] // I like... // [She stops. For a moment her face is not a child's.] // ...I like puzzles. // [She bites the thread off.] There. That's done. Thank you for holding it. // [The smile comes back on.] // You'd best go and see Mother. She's been waiting to talk to you all morning, and she does fret so.
+9804 [Pd] Okay. Bye. You is good at sewing.
+102 [D] You see Lucia, the settlers' adopted girl. She is mending clothes by the fire.
+232 [P] [Say nothing more. Leave her to her mending, and watch her when she thinks you've gone.]
+233 [N] [You double back and watch from the shadow of the water tank. When the last of the settlers goes in, the smile goes with them. She slides a scrap of paper from her sleeve, reads it twice, and burns it in the lamp: careful, practiced. Nothing about it is eleven years old.]
+234 [P] [Step out of the shadow.]
+235 [N] [You watch her from across the yard. She mends, and goes in when she is called. If there was anything else, you did not see it.]
+236 [P] [Leave.]
+7300 [P] And how do you mean to get it?
+7301 [N] I have a beast-master half-persuaded already. He believes the notion is his own. I need only the clutch, and the strongest young this wasteland has bred in a century goes home to Hecate. You have been running my errand for me. How very kind.
+7100 [P] Not now, kid. Go play somewhere.
+7101 [N] [Her lip trembles, very prettily.] Oh. I'm sorry. I only wanted to help. I'll tell Mother you were busy.
+7102 [P] Fancy words for a changeling brat.
+7103 [N] Brat. How sweet. A year ago I'd have cried for you, on cue. Now it hardly seems worth the effort.
+### fddelma | Delma = Дельма | пол по прототипу: ?
+100 [D] You see a gate guard.
+101 [D] You see Delma, a gate guard of Fort Desolation.
+102 [D] She seems friendly enough. NCR Army dog tags with the name "Delma" are dangling around her neck.
+105 [?] Please holster your weapon.
+106 [+/F] Please don't point your weapon at me!
+107 [+/F] Why are you sneaking around? Cease your actions immediately!
+108 [+/F] I warned you, damn fool!
+109 [+/F] I suspect you're up to something!
+110 [D] The damn tincans are back!
+200 [F] Good day.
+201 [F] Hi.
+202 [F] Hello.
+203 [F] How are you?
+204 [F] Nice to see you.
+205 [F] Good evening.
+230 [+/N] Welcome to Fort Desolation, stranger!
+231 [+/N] Welcome to Fort Desolation, sir!
+232 [P] Uh, thanks.
+233 [P] What's the deal with this place?
+234 [Pd] Hnnnh!
+235 [+/N] Welcome to Fort Desolation, ma'am!
+236 [?] I'm sorry, but the Fort's gate is closed at night for security reasons.
+260 [N] Well, we are a fortified outpost of the NCR, watching over the ruins of a pre-war city. We saw a hell of a lot of action fighting the Brotherhood here who also has interest in them. They even detonated an experimental bomb on the north side, taking down our wall. But we've held on and pushed the bastards back. It's mostly quiet these days.
+261 [P] How do you survive out here?
+262 [P] Who's your leader?
+263 [P] You no longer have a northern wall?!
+264 [P] Thanks. Goodbye.
+290 [N] We get everything from Hoover Dam. Water, food, clothes, ammo. The rookies are rotating between the forts, coming and going as needed. We also have a merchant here and a few citizens that help us. We all work and share together like a true community.
+291 [P] Tell me again, what's the deal with this place?
+320 [N] The NCR Rangers run the Fort now. They're veterans, they know what they're doing.
+321 [P] [Flash your NCR Ranger pin.]
+350 [N] Sir! It's an honor to have you with us. Sir!
+351 [N] Ma'am! It's an honor to have you with us. Ma'am!
+380 [N] Oh, we do. We used our military train as a replacement for it. That damn old hunk of metal eats Micro Fusion Cells like a thunderbird going through a brahmin herd, so it's best used as-is.
+381 [P] Good thinking. I have to go now.
+400 [N] You look about to say something you shouldn't. Say it quiet, and smile while you do it. There are eyes on this gate that aren't mine.
+401 [N] I don't know that name. And neither should you. If this is a Ranger's loyalty test, say so now and I'll pretend I never heard it. If it's not, prove it. Right now, before someone up top wonders why I'm whispering to a drifter.
+402 [N] [Flat, for anyone listening.] I don't know what you're on about, stranger. Move along.
+403 [N] He's alive. Give it here. Hands natural, smile like I'm giving you directions to the latrine.
+404 [N] [She reads the letter, scrawls a reply on a scrap and presses her mark into the fold.] There. He'll know my hand, and he'll know I mean it. [She gives you the reply.] Now go... and thank you. Tell him you saw me smile. He'll understand what I couldn't fit on the paper.
+405 [N] [Her eyes catch on something of the Fort's you shouldn't be carrying. She writes something short and folds it, with no mark.] Here's his answer. But whatever you lifted in here, you've made this twice as dangerous, for him, and for me. Take it and go.
+406 [N] [She steps back, loud enough to carry.] I don't know you, and I don't know any "Wick." State your business at Fort Desolation or move along! [Her eyes say what her mouth can't: run. They're watching me now.]
+410 [P] I've come from Wick.
+411 [P] Uh, nothing. Wrong person.
+412 [P] [Show her the keepsake Wick gave you.]
+413 [P] He said you'd know his mark.
+414 [P/Pd] [Go.]
+415 [P] [Give her the letter.]
+420 [N] You again. He's still...? Good. Be quick. It's worse up top than it was. Same as before. Hand it over like it's nothing, and smile.
+440 [N] You're carrying something for a friend of mine, aren't you. Just give it here, quiet. And don't say his name out loud again. All right?
+450 [Pd] [Give her the paper.]
+9800 [N] [She does not look up from the washing.] // You again. He's still...? [You nod.] Good. // Be quick. It's worse up top than it was. They've got a man on the stair now. Hand it over like it's nothing, and smile. // [You do, and you smile, because she asked you to and she is nice.] // [The paper goes into the washing. Then, very quietly:] ...You know, the first three he sent were clever men. Careful men. Two of them tried to read it and one of them tried to sell me what he thought was in it. // I sleep better since it's been you. He'd not understand why. I do.
+111 [D] Enclave armor? Out here? Easy now. Real easy.
+430 [N] You. After what you did? Whatever Wick sent, I don't want it from your hands. Get out of my sight!
+### fdent | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You discover an ancient oil refinery repurposed into a fortress. The air stinks of death.
+### fdfuel |  =  | пол по прототипу: ?
+102 [D] A faded label reads "Rocket Fuel."
+100 [D] You see a bank of fuel tanks.
+104 [D] The tanks stand open and dry. Their propellant went to the Hermes.
+105 [D] The tanks are dry. Lucky 17 burned the last of the Hermes' propellant.
+110 [D] Rocket propellant, sealed since the war. You have nothing that could burn it.
+111 [D] Rocket juice. You got nothing that drinks it.
+200 [N] The gauges read nearly full: rocket propellant, sealed since the war and meant for the Hermes at Bloomfield. Lucky 17's diesel would burn it, roughly. Run it into her and the Hermes will have to find its fuel somewhere else.
+201 [P] Fill a canister for Lucky 17.
+202 [P] Leave it.
+203 [Pd] Fill can for train.
+204 [Pd] No.
+205 [N] Big tanks of rocket juice. The rocket man needs it. Your train could drink it too.
+210 [+/N] Rocket propellant. The gauges say about
+211 [+/N] canisters' worth is left.
+212 [+/N] Rocket juice. Enough for
+213 [+/N] more cans.
+220 [N] You run propellant into a steel canister. The fumes sting your eyes.
+221 [N] Glug, glug. One can full of stinky rocket juice.
+222 [P] Fill another.
+223 [P] That's enough.
+224 [Pd] More.
+225 [Pd] Stop.
+226 [N] The last of the propellant gurgles into the canister. The tanks are dry.
+227 [N] Last drops. The tanks are empty now.
+### fdgoris |  =  | пол по прототипу: ?
+100 [D] You see Goris, the scholar.
+101 [D] You see an unnaturally still hooded figure. His reflective eyes are on you and your pack. His stance isn't quite human.
+200 [N] Greetings, traveler. Lower your weapon, I beg you. Fear not, for I harbor no ill intentions toward you. Were it otherwise, you would simply be gone. I have followed a scent across a great many miles. It is the clutch you now carry. Before she finds you, may I ask what you intend to do with it?
+201 [P] ...You can speak. What in the world are you?
+202 [P] Uh, before who finds me?
+203 [P] [The clutch.] Then take me to her. I'll give them back.
+204 [P] The eggs are mine now. Keep out of it.
+205 [P] [Say nothing and leave.]
+210 [N] I am Goris, a scholar, and, I will not insult you by concealing it, a deathclaw. One of the thinking kind, as she is. A rarer thing than most of my brothers and sisters, who are only teeth and appetite. Ultimately, I am but one of the wasteland's children. As is she. I would ask you to remember that, when the moment comes to choose.
+211 [P] [Back.]
+220 [N] She is a mother. The Legion took her clutch from the canyons. A trophy, perhaps breeding stock. She followed them here across a great distance, as any mother would. Do not mistake her for a monster. She will not stop while her young are kept from her. And you hold them now.
+230 [N] Then permit me to carry them the last of the way. I can approach her where you cannot. You would never see her coming. Place the clutch in my keeping, and the killing ends tonight. You have the word of a scholar and a deathclaw both, for whatever the two together are worth to you.
+231 [P] [Hand him the clutch.] Do it.
+232 [P] Wait, let me think.
+240 [N] [Goris takes the clutch.] You have chosen well. Wait here. Do not follow. Some reunions are not meant for human eyes. [He is gone into the dark. Much later, something vast calls far off, and then the fort is quiet. She has what she came for, and will trouble no one here again.]
+241 [P] [Leave.]
+250 [N] My friend, she has gone back to the canyons and carried her young with her. You could have sold that clutch, or hatched it, or worn its shells as some grim crown. You did not. Walk well.
+251 [P] Well, good night, Goris.
+253 [N] [He draws something small and round from the folds of his robe.] Before you go. This belonged to my friend. He found it in New Reno, many years ago, and consulted it more often than he would ever admit. I have carried it long enough. Take it. He would have liked you.
+254 [P] [Take the ball.]
+260 [N] Then you have made an enemy you will never see coming, for the price of a few shells. She followed the Legion across half the world. She will follow you no less patiently. I will not raise a hand against you. But neither will I stand between you and her again.
+261 [P] I'll take my chances.
+252 [P] Wait, at the very end, there. Between you and her. What was that?
+290 [N] You felt it too, then. Most would not have. You saw kin where other men see only a monster's brood. There is an old discipline, older than the Legion, for those who can meet a beast's eye and neither flinch nor covet. I would set your feet upon its first step, if you wish it. Not to master them. To understand them.
+291 [P] [Accept the path.]
+292 [P] Hm. Thank you. Another time, perhaps.
+293 [N] [Goris rests a claw against your shoulder.] It is begun. You will feel it the next time you stand before a thing with teeth. Walk well, beastlord. The small ones will know you now.
+294 [P] Thank you, Goris.
+206 [P] [Smash the clutch on the stones.] These die here. No one gets them, not you, not her, not anyone.
+300 [N] ...You didn't. You *didn't*! Then there is nothing here for either of us. Go. Pray she never takes your scent. Go.
+302 [N] I told you to go. There is nothing left here for us to speak of.
+270 [N] Her scent is gone from the wind. She is dead, then, and the young you carry will never hatch. I came too late.
+271 [P] [Smash the clutch on the stones.]
+272 [N] [He watches the shells break and is silent a long while.] There was no one left to bring them to. Go, traveler.
+310 [+/N] You consume your own kind. Among my people, to eat the fallen is instinct, a shameful thing the enlightened suppress. Your kind chose it, with a whole mind that knew better. I have studied humanity for years. You remain the one riddle I cannot solve, and am not certain I wish to.
+311 [+/N] They say you have killed many, and not from need. My claws were forged for killing. Yours were not, yet you found the road regardless. Tread carefully beside me. I have no love of waste.
+312 [+/N] Still, it is the clutch you carry that brought me. Before she finds you, what will you do with it?
+9800 [Pd] One of the eggs is warm and one of them is not. Is the cold one broke?
+9801 [N] ...and so I would ask that you consider the provenance of what you carry, and the circumstances under which it was removed from... // [He stops. You have the pack open and are holding one of the eggs out to him in both hands.] // ...You have not understood a word of that, have you? // How do I put this. Egg not broke. Egg cold. Cold is not broke, not yet. // [He takes the cold one in one enormous clawed hand, turns it, and holds it briefly against the side of his head.] // Warm one is good. Was on top in your bag. // [He gives it back and closes your hands around it.] // Not like that. Here, in coat. On your skin. You hot. Egg take heat off you. Okay?
+9802 [Pd] Okay. [Put it under your coat.] Will it be all right?
+9803 [N] Good. That good. // [Half to himself, in his own voice:] I have crossed a great many miles rehearsing this conversation. In my versions of it I spent the first part persuading a frightened man that I would not eat him, and the second part arguing with him about property. I have had that argument in eleven towns. // Now bad part. Listen. Coat is not enough. Little one need mother. Need her hot. Need her *noise*. They hear her before they come out of shell, and after, they die quiet without it. You do everything right. Still not enough. Not your fault. // Me can carry. Me get close to her. She not talk, she not listen, but she not kill me. Me look like her. // [He puts out his hand, palm up, and waits.]
+9804 [Pd] [Give him the eggs.] The cold one needs its mum.
+9805 [Pd] Me want to keep them warm a bit longer first.
+255 [N] Well done. You laid them back yourself; I watched from the dark. She is with them now, and the nest will stay warm a while before she carries them home to the canyons. // You could have sold that clutch, or hatched it, or worn its shells as some grim crown. You did not. Walk well.
+256 [N] Peace, traveler; I mean you no harm. I am Goris, a scholar and, as you see, a deathclaw. I followed that clutch here, meaning to carry it home myself, but you laid it back with your own hands. I watched from cover. She is with her young now. // You could have sold that clutch, or hatched it, or worn its shells as some grim crown. You did not. Walk well.
+7100 [P] A talking lizard in a robe. Now I've seen everything.
+7101 [N] Hmm. And I, an ape who has learned to sneer. We are each of us improbable, my friend. Shall we go on?
+7102 [P] Kin? I'll make boots out of that brood.
+7500 [Pd] Eggs bad. Me smash!
+### fdislesw |  =  | пол по прототипу: ?
+100 [D] You see a cabinet of knife switches.
+101 [D] You see knife switches under a plate reading CRUDE FEED - REFINERY. The main switch is open, the needles at zero.
+102 [D] You see knife switches under a plate reading CRUDE FEED - REFINERY. The main switch is closed. The needles tremble.
+110 [D] You haul the main switch closed. It lands with a heavy clack, and somewhere under the lake a pump thuds awake.
+111 [D] You pull big handle. CLACK! Something under water go thump-thump.
+120 [D] The main switch is already closed. The crude feed is on.
+121 [D] Big handle already down. It stay.
+### fdjerome | Bodhi = Бодхи | пол по прототипу: ?
+100 [D] You see an energetic youngster darting around.
+101 [D] You see Bodhi, a lively child.
+102 [D] He's full of restless energy, constantly in motion.
+200 [N] Hey there, I'm Bodhi! What's your name? Guess what? I've got a pet radscorpion! Wanna see it, mister?
+201 [N] Hey there, I'm Bodhi! What's your name? Guess what? I've got a pet radscorpion! Wanna see it, ma'am?
+202 [P] Uh, not really, thanks.
+203 [P] Oh, sure, where can I find it?
+204 [P] Is that the one that attacked me and forced me to put it down?
+205 [Pd] No see.
+206 [Pd] Yaaah!
+207 [Pd] Me squash bug.
+230 [N] I've stashed it in one of the storage rooms. It's my secret hideout! No one will ever find it there, teheheheeee!
+231 [P] Wow. That's great.
+232 [Pd] It good.
+260 [+/F/N] Whaaaaaaaaaaaaaaaa! Mommy!
+261 [P] Aw. Life can be tough.
+262 [Pd] [Shamble off]
+### fdkiru | Kiru = Киру | пол по прототипу: ?
+100 [D] You see a youthful holy man immersed in deep contemplation.
+101 [D] You see Kiru, a devout spiritual seeker.
+102 [D] He has a well-grown bushy beard. Bright orange bottlecaps are set in it with care.
+150 [+/F] Snake! Dharma will handle the likes of you.
+151 [D] The people of Fort Damnation count you a friend for life.
+200 [N] Hold it right there! Are you associated with those raiders?
+9901 [N] Ah, no need for suspicion. Our people speak well of you, and the Cap-Giver sends us few friends in days like these. You are welcome among us. What do you seek?
+9902 [N] Hold it right there! The fort has had hard words for you, traveler, and in days like these, a hard word is enough to bar a door. Are you with those raiders, or against them?
+201 [P] Raiders?
+202 [P] Put the knife down, or you'll regret it.
+203 [P] Whoa, calm down, friend. I come in peace.
+204 [Pd] Moo-moo yum!
+230 [N] Answer me, stranger. Are you aligned with them or not?
+231 [P] Yeah, I'm a raider. Say your prayers.
+232 [P] Uh, no. Just a wanderer, passing through.
+260 [N] A wanderer, I see. How did your path lead you to this distant place?
+261 [P] Oh, it's a long story.
+290 [N] Fear not, for time is of no concern to me.
+291 [P] [Share with him what transpired]
+292 [P] [Share with him what transpired, embellishing the details]
+320 [N] Extraordinary! Robots, out here, and thousands of captive souls beneath our very feet! By Dharma, we know so little of the Old World. I thought we were alone in this wilderness, but for the odd tribal.
+321 [P] Your turn. Who are you?
+350 [N] I am Kiru, and you stand within the walls of Fort Damnation. A grim name, I know, but it was a pre-war oil refinery long before we came, and the name came with it. We settled here four years ago, having journeyed from Hoover Dam, and established a humble community. The NCR Rangers offered protection until they were overwhelmed by the raiders. We have barricaded ourselves inside, awaiting aid from the NCR. It has been quite some time, but we can still hear the agonizing cries of the fallen.
+351 [P] Who is the dead guy bound to the pipe?
+352 [P] Nobody's coming. I'm the closest thing to help you're going to get.
+380 [N] The NCR would never forsake its citizens! But... if that is truly the case, if no relief is coming, then perhaps this place has earned the grim name it bears after all.
+381 [P] Then stop waiting to be saved. Drive out the Legion, and this place is still yours, whatever it's called.
+410 [N] By Dharma, call it what you will! Just rescue us from these raiders!
+411 [P] Do you know where they are now?
+440 [N] Dharma! I never fathomed that a single soul could emancipate the multitude of enslaved men and women dwelling beneath our feet. Robots are scarcely sighted here, let alone this revelation... By Dharma, our knowledge of the Old World is sorely lacking. I had believed we were isolated in this untamed expanse, save for the occasional tribal encounter.
+470 [N] Ah, yes, the dead one. He was one of the raiders who crept in through the high, open window. We caught him, though I confess my blade got the better of me. But before the end he told us: they call themselves Caesar's Legion, and they are camped at our farm, northwest of here.
+471 [P] How are you going to get rid of them?
+472 [P] How can I reach the farm?
+473 [P] Sounds like the NCR's left you on your own.
+500 [N] Proceed northward, and you shall arrive at a vast parking lot. Show reverence, for we are currently interring our deceased people and brahmin there. By Dharma, I hope our brahmin remain unharmed!
+501 [P] Going by the smell and the racket out there, I wouldn't worry.
+530 [N] We await the arrival of the NCR Rangers to deliver us from this plight. I have no alternative plan.
+560 [N] We are truly blessed by your presence, wanderer.
+561 [P] All right. I'll deal with the raiders and be right back. If I'm not back in a while, don't wait for me.
+590 [N] If you succeed, we shall forever be indebted to you. Before you depart, pray tell... Are there any other survivors out there?
+591 [P] Can't say. There are a lot of bodies out there. Bury them before everybody gets sick.
+620 [N] Have the raiders "departed"?
+621 [P] Not yet, Kiru. Any news?
+622 [P] They have. The raiders are dead or gone, and I doubt they'll be back any time soon.
+650 [N] Little changes within these walls. We tend our wounded and ration what bread remains. And we pray. Each night the crying from beyond the barricade grows harder to bear, but we hold together. How much longer, wanderer?
+651 [P] Hold on a little longer, Kiru. I'll see it done.
+680 [N] Splendid tidings, wanderer! This eve we shall celebrate, and honor you with a grand feast. You have given us back our home and our freedom. The NCR forsook us. You did not. We will rebuild this place with our own hands, and your name will be spoken alongside Dharma's at our hearths for a generation.
+681 [P] The fort is yours, Kiru. Yours, and your people's. I only opened the door. Live well.
+682 [P] Hold the feast, Kiru. I want all of you out of here.
+710 [N] Is that so, treacherous serpent? We placed our trust in you. Be aware that we shall reclaim the brahmin and return to Hoover Dam!
+711 [P] No. The brahmin stay. I need them for meat and leather.
+712 [P] Whatever, take the stinking brahmin if you must.
+740 [N] Demon! The brahmin are sacred! You shall not harm them! [He raises a knife]
+741 [P] [Defend yourself]
+770 [N] Welcome back, friend, and Dharma's blessings upon you. The community breathes easier for your return.
+772 [P] What can you tell me about the refinery?
+773 [P] How goes everything, Kiru?
+800 [N] For its age, the refinery is in fine shape. But we cannot wake it. We have not the learning. Perhaps the old disks and computer records will give up its secrets. We keep trying, and trust in Dharma's grace to guide us.
+801 [P] Thank you, Kiru.
+802 [P] Are we able to produce any rocket fuel?
+803 [P] [The refinery.] Let me take a look at it. I might be able to coax the old machine back to life.
+850 [?] [You spend most of a day among ancient turbines and dead terminals, and then the refinery *wakes*.] Dharma be praised... Dharma *be praised*! Do you hear it? That is the sound of a future. You did not merely free us. You have given us a reason to stay. Fort Damnation lives again, and Dharma willing, it may yet outlive its name.
+851 [?] [Leave them to their joy.]
+852 [?] [You work at it for hours, but the old machine won't wake. It is beyond you today.]
+853 [?] [Step back.]
+830 [N] All is well. We have forged trade alliances with certain local tribes. Radscorpions and rodents occasionally vex us, yet I dare not complain. We diligently maintain the refinery, despite its dormancy.
+831 [P] Good to hear. Let me know if you need a hand, Kiru.
+860 [N] No, sadly. The old disks speak of something called a "hydroelectric magnetosphere regulator," needed to make rocket fuel. But Dharma blesses us as always. There is still some rocket fuel in our pre-war depot. It may yet be good enough.
+806 [P] Those drums are exactly what the Hermes needs. I command a locomotive. I'll rail them straight from Fort Damnation to Hoover Dam, then wagon the last stretch to Bloomfield.
+807 [P] Those drums are exactly what the Hermes needs. I hold Fort Abandon. I'll send a wagon convoy to freight them to Bloomfield.
+808 [P] Those drums are exactly what the Hermes needs. I lead the Blackfoot. I'll put a brahmin caravan on the road to carry them to Bloomfield.
+870 [N] [Your crew runs the depot drums by tanker down the line through Fort Abandon to Hoover Dam, and a last wagon leg brings them to Bloomfield's ground tanks intact.] Dharma smiles on the swift. Go and fly, wanderer.
+871 [N] [A convoy from Fort Abandon takes on the depot drums and heads west. In time word comes: the drums are all in Bloomfield's tanks.] The old fort serves a new purpose today. Dharma keep your road, wanderer.
+872 [N] [A Blackfoot caravan lashes the depot drums to their brahmin and sets out west. Two tendays on, word comes: the fuel stands ready at Bloomfield.] The tribes carried what the old world abandoned. Dharma walks with them, and with you.
+809 [P] Those drums are exactly what the Hermes needs. I'm a caravaneer. I'll organize a caravan of my own to carry them to Bloomfield.
+873 [N] [You call on your road contacts. A caravan you organized hauls the depot drums west; nine days later word returns: the fuel stands ready at Bloomfield.] The caravans answer to you now. Dharma favors those the wasteland trusts.
+880 [P] The Legion left their dogs chained on the parking lot. What of them now?
+881 [P] About those rabid dogs on the lot...
+882 [N] Ah. Those poor, wretched beasts. The Legion bred them for cruelty and then abandoned them to it. Now a foaming madness has taken them, and they will savage anything that draws near.
+883 [P] I'll see to them, Kiru.
+884 [N] Word reached me of what you did out on the lot. You *healed* them, when a blade would have been the easier road. You have a rare heart. The children have taken to asking after "the kind one who saved the dogs."
+885 [N] You gave them a cleaner end than the Legion ever gave anything in its keeping. Dharma keep them, poor beasts. And thank you, wanderer.
+886 [P] Thanks. Rest easy, Kiru.
+900 [N] You... you came back. Too late, wanderer. Too late. When you left the walls, the Legion's host came through the gate, more than fled, and angrier. They have the walls again, and the lot, and... our people, those they did not put to the blade. // I do not blame you. But I prayed you would stay. There is nothing left here to save. Go, before they take you for the block as well!
+901 [P] ...I'm sorry, Kiru.
+902 [Pd] Me go now.
+9800 [Pd] Me not aligned with anybody. Me is on my own.
+9801 [N] On your own. // Men give me a position. I am against the raiders, I stand with the fort. All perfectly true, and all of it *arranged*, because a man with a knife at his chest arranges what he says. // [He lowers the knife.] // You are on your own. That is not a position. That is simply where you are standing. // [He sits down on the low wall.] Then sit, wanderer. Tell me, how did your path lead you to this distant place?
+9802 [Pd] [Tell him.]
+9803 [N] [You tell him. You start in the wrong place and go back twice. You give a broken bridge its full two days. You spend longer on a good stew than on the fight after it, because the stew was better.] // [Kiru does not interrupt.] // Do you know what I'm given, usually? Tales. Shaped ones, where the teller is braver than he was and the ending means something. I have heard perhaps two hundred, and believed almost none. // I sit here every day trying to see what is *actually* in front of me. That is all Dharma has ever asked of me, and I fail at it constantly. // You just handed me two days of a broken bridge. Nobody has ever given me two days of a broken bridge. // The people of Fort Damnation will count you a friend. Come. There are things here you should be told, and I'd like to tell them to you plainly.
+9804 [Pd] Okay. Me will listen.
+9805 [Pd] Me got to go now. Bye.
+9900 [Pd] Me go now, Kiru.
+1300 [P] I'll run a caravan for the fort.
+1301 [N] The wanderer wants honest work now? Well. With that clutch business settled the fort's got its feet under it again, and we've goods piling up that nobody's brave enough to walk out of here. You'd walk them? Where to?
+1302 [+/P] Hoover Dam: hides, ~
+1303 [+/P] Dogtown: salvage, ~
+1304 [+/P] New Canaan: hides, ~
+1306 [+/P] caps,
+1307 [+/P] days,
+1308 [+/P] % risk.
+1309 [P] Not today. [Back.]
+1310 [N] Good. The load's tied down and the drovers have been told whose word counts out there. Yours. Bring them through and there's pay waiting.
+1311 [P] [Head out with the caravan.]
+1312 [N] Something's wrong with that load. I'll not send you out on it. Choose another.
+1313 [P] Let me look again.
+1314 [N] You're back too soon. That caravan's still out in the dust somewhere. Come find me when it's had time to reach the buyer and turn for home.
+1316 [N] Not a hide short and not a hand lost. You've a surer walk than most who pass through here. Your pay, and the fort's thanks, for what that's worth.
+1317 [N] Back, and lighter than you left. You lost some of the goods on the way, but you brought the people home, and that's the part I count. Here's your share of what arrived.
+1318 [N] Hard road. Most of the load's out there in the sand and the drovers look half-dead. I pay on what came through, and that's thin. Sit down before you fall down.
+1319 [N] Nothing came back. Not the goods, not the hands. This fort has swallowed enough already. There's no pay for a caravan that never arrived. Only names to remember.
+1320 [N] Don't. The load came home light and no raider did that. You robbed the fort that fed you. Kiru does not hand goods to a thief twice, and you'd do well to be gone before others hear it.
+1321 [P] I'll run another.
+1322 [P] Okay, thanks. That's all for now.
+29090 [N] Swift, and everyone home whole, beasts and all, days before you were due! Dharma smiled on this road. Here is your pay, with a generous blessing on top.
+9906 [N] Plainly, then. // Men came. They call themselves Caesar's Legion. They killed the Rangers who guarded us, and one of them came in through the high window, and I killed him, and I'm not proud of how. // The rest of them live at our farm now. Out the gate, north and west, past the parking lot where we are burying our dead. // We are waiting for the NCR. The NCR is not coming. I have known that for some time, and I have not said it aloud until now. // That's what is in front of me. I'm telling you plainly, the way you told me.
+9907 [Pd] Me go to farm. Me fight bad men.
+9908 [Pd] Me not fight. Me go now.
+9909 [N] Then go carefully, wanderer. And come back, and tell me how it was. All of it. The dull parts too.
+9910 [Pd] Okay. Bye, Kiru.
+9911 [Pd] Bad men gone. Dead, or run away.
+9912 [Pd] Okay. Me happy.
+9913 [Pd] What about crazy dogs outside?
+9914 [Pd] Crazy dogs done.
+9915 [Pd] Me go fix crazy dogs.
+9916 [Pd] Okay, Kiru.
+9917 [N] They have come back, wanderer! The host, the one the others ran to. They are at the gate, and some are already inside the walls. Dharma forgive me, I asked you once to drive them out. Now I ask you to stand with us while they try to come in.
+9918 [P] I'll hold the gate. Keep your people back from the door.
+9919 [Pd] Bad men back? Me fight them again!
+9920 [N] [He sits on the barricade, bloodied.] // They are broken. Not fled. Broken. Whatever is left of them will take word back to Caesar that this fort costs more than it is worth. // Twice now. I have no more words for it than the first time, and I don't need them.
+9921 [P] It's over, Kiru. The fort is yours, and this time it stays that way.
+9922 [Pd] Bad men gone again. Me stay a while.
+474 [P] The men at your farm are already dealt with. Dead, or run off; I've been there.
+29003 [D] Hermes-13 fuel tanks filled.
+804 [N] The refinery breathes again, and the fort with it! Fuel fills the tanks, and lamps burn through the night in halls that knew only candles. Dharma placed you in our path.
+805 [N] All is well. Our trade with the local tribes grows, and the refinery runs day and night. Caravans already come asking for its fuel. Radscorpions and rodents still vex us, yet I dare not complain.
+9930 [Pd] Rocket bird need fuel. You got fuel?
+940 [P] My train is waiting at your platform. Could your people fill her tank?
+941 [N] [He waves to the men at the pump house, and the hoses come out.] Gladly, friend. Diesel flows from this refinery because of you. It would be a poor gratitude that kept it from your train. Her tank is full. Pay the pump house a token, and let Dharma count the rest.
+942 [N] Her tank is already full. The refinery has nothing to give her that she does not already carry.
+943 [Pd] Me train thirsty. Give train drink?
+854 [N] Then the console is yours. It stands right here beside me, and the machine answers to it alone. If the old thing will not listen, perhaps one of your companions knows such machines better. Dharma guide your fingers.
+855 [Pd] Big machine sleep. Me wake it?
+856 [N] The big machine sleeps. Its talking-box is this one, here beside me. Push its buttons if you can, or bring a friend who knows machines.
+857 [?] Dharma be praised... Dharma *be praised*! That is the sound of a future!
+858 [?] Dharma be praised! Your friend has given us a future!
+859 [?] Do not despair. The machine has waited this long. It can wait a little more.
+7300 [P] How bad has it got out there?
+7301 [P] What do you want me to do?
+7302 [Pd] Dogs bad? How bad?
+7303 [Pd] What me do with dogs?
+7304 [N] We dare not set foot on the lot, and more of them come slinking back to it by the day.
+7305 [N] If you have a healer's art, ease even one of them, and Dharma will count the mercy as though you had healed a man. And if there is no saving them... then grant them a clean end.
+7100 [P] Skip the blessings. I'm here on business.
+7101 [N] As you say. I will keep my blessings for those who want them. What business, then?
+7102 [P] Honest work? Pays honest crap, I bet.
+7103 [P] Shoot the mutts yourself, holy man.
+7104 [P] Then stop hovering and pray somewhere else.
+7500 [Pd] You all go away. Me want fort.
+7501 [Pd] Cows stay. Me want cows.
+7502 [Pd] Okay. Take cows.
+7503 [Pd] Me take drums on choo-choo.
+7504 [Pd] Me send wagons from my fort.
+7505 [Pd] Me tell tribe carry drums.
+7506 [Pd] Me make caravan. Carry drums.
+944 [N] The depot's rocket fuel is gone into your train. That was the Hermes' fuel. I pray you had good reason.
+956 [P] Look, sorry. I needed her running.
+957 [Pd] Train was hungry.
+945 [N] No, we are not. The ancient disks speak of a "hydroelectric magnetosphere regulator," which we do not have. There was rocket fuel in our pre-war depot, but you ran it into your train. The Hermes must look elsewhere now.
+947 [P] Could your people keep my train in diesel at Circle Junction?
+948 [N] A tank wagon on the Circle Junction run? It can be done. The wagoners want 300 caps to set it up, and the pump house a token for each fill. After that, your train drinks at Circle Junction as she drinks here.
+949 [P] Done. [Pay 300 caps.]
+950 [P] Hm. Not now, thanks.
+951 [N] Then the first wagon rolls at dawn. Your train will find diesel waiting at Circle Junction for as long as the refinery runs.
+952 [Pd] Train drink in Circle place too?
+953 [N] A wagon of train-drink to Circle Junction? Yes. It costs 300 caps.
+954 [Pd] Me pay.
+955 [Pd] No.
+9000 [?] A magnetosphere regulator! Mein Gott, that is Otto's life's work, freund. Ask Otto about it. No, wait. Don't. We would be here a week.

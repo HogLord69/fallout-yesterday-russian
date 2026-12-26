@@ -1,0 +1,1 @@
+{100}{}{You stumble upon the remnants of a Vault obliterated by a direct hit from a nuclear missile.}

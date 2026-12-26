@@ -1,0 +1,465 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Andrea Brixley=Андреа Бриксли; Back=Назад; Bear=Медведь; Brother Devon=Брат Девон; Brotherhood=Братство; Bunker=Бункер; Can=Банка; Cook=Повар; Crater=Кратер; Davis=Дэвис; Devon Hill=Девон Хилл; Doctor=Доктор; Don't=Не пасс; Exit=Выход; Fair=Норм; General=Генерал; Glenn Deering=Гленн Диринг; Good=Хорош; Initiate Knight=Рыцарь-послушник; Inventory=Инвентарь; Jon Young=Джон Янг; Leave=Выйти; Level=Уровень; Mechanic=Механик; More=Далее; Pierre LaPoubelle=Пьер ЛаПубель; Presper's Battalion=Батальон Преспера; Rest=Отдых; Sarah Whatley=Сара Уотли; Sarah=Сара; The Crater=Кратер; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### mbdavis | Davis = Дэвис | пол по прототипу: ?
+5120 [P] I've learned how Presper's Battalion can be broken. The lie that holds it together, the fault in it. I can't raze that place myself. But your people could *use* this. Take it, and get it up the chain.
+5121 [N] By the Codex. This is... this is their whole order of battle. How they're held, where they'd shatter. And the timing is a mercy for once. The great war out west has burned itself out. The Bear and the Steel aren't at each other's throats any longer. // There are companies standing down that were bleeding a month ago, companies that can be *turned*, now, toward the mountain. It won't be a killing blow. No one has the strength for that. But we can harry them. Cut their roads. // Make the towns they reach for cost them ten. Buy this ruined world a little more time. It's not victory. But it's the first thing that has felt like *hope* in ten years. I'll see this in the right hands. Go.
+5122 [N] This is gold. This is the fault-line of them, laid bare. In a better world it would be the end of Presper's dream. But look at the world we actually stand in.
+5200 [P] There's a sealed Brotherhood armory here I need into, and no codes for it. You're a Scribe. Could you work them out for me?
+5201 [N] You carried my crew to Traci, laid the bones of my people on her table like salvage to be logged, for whatever she paid you. And now you stand here and ask me to break my own order's armory. No. Not for you. Get the hell out.
+5202 [N] You're asking me to put a knife in the back of the last thing I have left to be loyal to. Maybe I would... for the right person. I don't know yet that you're the right person. Do right by me first, then come ask again.
+5203 [P] Take your time.
+5204 [N] You went out into the rads and brought my crew home. Put them in the ground with their names said proper, when I couldn't. A debt like that, a man pays. Give me a few hours alone with the lock and the old cipher tables. I'll have your algorithm.
+5205 [P] Thank you, Davis.
+5206 [P] Another time. Thanks.
+5207 [D] Davis hands you a holodisk, close-scrawled with decryption routines.
+5208 [N] Rough work, but it'll open the lock. Use it quietly, and don't tell me what you carry out of there. After all this, I'd rather not know.
+5209 [P] Understood. Thank you.
+9800 [Pd] Locked room with guns. Me need the door numbers. You make them?
+9801 [Pd] Okay. Me wait here.
+9802 [Pd] Okay. Bye.
+9803 [Pd] Thank you. That was nice of you.
+9804 [N] [Davis has his feet back up on the desk before you finish the sentence.] // Nice of me. // [He watches you put the algorithm away in your pack, next to a rock you liked and half a sandwich.] // [He waits.] // [He is still waiting. He has had a figure ready since the business with his crew: exactly what he owes you, and no more. It is a very good figure. He is rather proud of it.] // You're not going to mention it. // [Mention what?] // [He takes his feet down.] // My people. What you did. That's... that's how this *works*. You do a man a service, you bank it, and when you want something you draw on it. He pays because the ledger says so, and everybody keeps their dignity. I've run on that principle since I was nineteen. It's the only reliable thing in this bunker. // [You have no idea what he is talking about. You did a thing about some people who were dead because it seemed like the thing. Then, later, you wanted the writing done, so you asked.] // [Davis rubs his eyes.] // Do you know what you've done, you appalling creature? I'm now holding a debt that can't be settled. It just sits there. I can't pay it off, because you won't present it, because you don't know you're owed. // [He looks at the ceiling for a bit.] // I sat out a desertion, you know. Missed the wagon by an hour. Told myself for two years that was bad luck. It wasn't bad luck; I was doing sums about who'd owe me what afterwards, and the sums took an hour. // [He puts his feet back up and closes his eyes.] // Go away. Come back if the algorithm chokes on anything. // [And, without opening his eyes:] I'll not charge you for that either, apparently. Seems that's how we do things now.
+9805 [Pd] Okay! Bye, tired man!
+7300 [P] Where were they sent?
+7301 [N] They were sent east, I believe, generations ago, out of the very order that raised me, to fight a war against a machine in a place called Vault Zero. They won it, or they lost it. The records disagree.
+7302 [P] Why did they never report back?
+7303 [N] Their signal went dark, and as far as I know, the western Elders have been sending expeditions after them ever since. Ours was one such.
+7304 [P] And if some of them are still alive?
+7305 [N] If any of them still draw breath out there, changed or not, they'll yet answer to the old words. (He gives you copied pages: names, dates, catechisms, the memory of a chapter everyone forgot.) Take it. Read it to them before they shoot.
+7308 [P] Why not in this one?
+7309 [N] The Bear and the Steel, last I heard, are still tearing each other apart out west. The rifles and paladins the wastes can field are aimed at *another* wasteland army, not at the mountain. There's no one to send.
+7310 [P] Not even the Elders?
+7311 [N] I could carry this to the highest Elder left breathing and he'd weep at it and do *nothing*, because he has nothing left to do it *with*.
+7312 [P] Then what do I do with it?
+7313 [N] Keep it safe. Bring it back to me the day the guns out west finally fall quiet, and pray that day comes before Presper's people have swallowed the map. Until then... it's only paper.
+7100 [P] Just checking the cage still holds. Later.
+7101 [P] A prisoner who takes notes. Want a gold star?
+7102 [N] A prisoner who takes notes, treats your rads and remembers your name when you're gone. Tell me which of those you'd like me to skip.
+7103 [P] Fair. Something else, then.
+7104 [P] Ten years in a cell and you still won't shut up about it.
+7105 [N] Shut up? I've had ten years of nobody listening. It doesn't make me wrong, and I notice you didn't say I was.
+7106 [P] Poor little scribe. I'll leave you to sulk.
+7107 [P] Dogtown, salvagers, blah. Wake me when you get to the treasure.
+7108 [P] Consecrated? It's a hole full of dead guys, Davis.
+7109 [P] Maybe she had good reason to lock you up.
+7110 [N] Oh, she had one. I ran, and I got caught. Thank you for the reminder; I'd nearly gone an hour without it.
+7111 [P] Cut the grudge. Where are the bones?
+7112 [N] They've waited ten years. They can wait while you find some manners. Ask me properly, or go tell Traci you failed.
+7113 [P] All right. Why won't you help her?
+7114 [P] You lost it. Fetch it yourself.
+7115 [N] Gladly, if Traci would unlock my door. Until then the errand's yours. No counter, and the last two stay where they are.
+7116 [P] Forget it. Talking to you is a chore.
+7117 [P] I don't need a deserter's blessing.
+7118 [N] No. You need a deserter's *cipher*, which is a different thing, and sneering won't decrypt it. The door's behind you.
+7500 [Pd] Okay. Me take pill.
+7501 [Pd] Me got paper for sick lady boss. In wrist thing. You look?
+7502 [Pd] Traci say you know where dead crew are.
+7503 [Pd] Me found dead crew. And clicky box.
+7504 [Pd] Where dead crew again?
+7505 [Pd] Lost steel men, gone east. You know them?
+7506 [Pd] Me know how break Presper army. You take.
+7507 [N] The lost chapter. Brothers of ours who marched east and never reported back. I copied out all the order ever wrote of them. Take it. Use it gently. They were my brothers once.
+7508 [N] You already carry my copy of the records. Everything we know of them is in it.
+7509 [Pd] Me ask other thing.
+7510 [N] This is the whole weak spot of them. And the big war out west is over, so my people have men to spare. We will harry them. You did good.
+7511 [N] This is gold. But my people still bleed in the big war. Nobody to send. Come back when the guns are quiet.
+7512 [N] The Crater, east of here. The old fallen diggings on the north-east rim. Three of my crew lie there, and my geiger counter. Bring it all back. To me, not to Traci.
+7513 [Pd] Okay. Me go get.
+7514 [N] ...You found them. And my counter. Now you choose. Leave them with me, and I bury them proper. Or take them to Traci. She pays, and forgets them.
+7515 [Pd] You keep. Put them in ground.
+7516 [Pd] Me take to Traci.
+7517 [Pd] Me think first.
+### mbdeadpa |  =  | пол по прототипу: ?
+100 [D] You see someone electrocuted inside a suit of Power Armor.
+### mbdevon | Brother Devon = Брат Девон | пол по прототипу: ?
+100 [D] You see the Brotherhood's quartermaster.
+101 [D] You see Brother Devon, the quartermaster.
+102 [D] You see a well-muscled, tattooed guard, looking intently ahead.
+105 [D] When the lights settle again, Devon Hill is gone.
+230 [N] Hold it right there. You're not authorized to proceed any further.
+231 [P] I have no intentions of stealing anything, friend.
+232 [P] I go where I please, and a nobody like you won't stop me.
+233 [P] Who are you?
+234 [P] Alright, I'll leave.
+235 [Pd] No go in?
+260 [N] I've told you before, pal. Step away from there.
+261 [N] I've told you before, miss. Step away from there.
+262 [P] Fine. Instead, let me ask you some questions.
+263 [P] Yeah, you've told me before. This time, I'm warning you - back off before things get ugly.
+264 [P] Fine. I'll leave.
+265 [Pd] But wan' go in!
+290 [N] Need something?
+291 [P] Devon Hill, I'm here on official business. You're under arrest for conspiring to assassinate Andrea Brixley, General Commander of Maxson Bunker and Elder Paladin of the Brotherhood of Steel. I have gathered all the evidence required. Game over, Devon.
+292 [P] Yeah, who are you?
+293 [P] Let me ask you a few questions.
+294 [P] Not at the moment. Goodbye.
+295 [Pd] Help, yeah! Me wan' help.
+320 [N] You're back. Is there a problem?
+321 [P] No problem - just have a few questions.
+322 [P] No, just saying hi. See you around.
+323 [Pd] Me prob'em? No... urrrr... hello!
+350 [N] Don't act like you weren't warned.
+351 [P] Fuc-
+380 [N] I'm not here to chit-chat. Ask your question and stop bothering me.
+382 [P] What can you tell me about the Brotherhood?
+383 [P] Is there any work for an Initiate around here?
+384 [P] I need access to the armory.
+385 [P] Actually, never mind. Goodbye.
+410 [N] I'm Devon Hill, the quartermaster. I guard the armory.
+411 [P] You're a wealth of information. Tell me a bit more about yourself.
+412 [P] Let me ask you about something else.
+413 [P] Good to meet you, Devon. See you later.
+440 [N] It's a home. The people here tend to be too soft. That's a major problem if you ask me.
+441 [P] Major problem? Does that mean there's something I can help with?
+442 [P] Thanks. Goodbye.
+470 [N] I'm not the person to talk to. Try Ed or General Brixley. They might have a job or two available.
+471 [P] Tell me about Ed.
+472 [P] Tell me about General Brixley.
+500 [N] No entry, buddy. Move along.
+501 [N] No entry, miss. Move along.
+502 [P] I really need access to the supplies. It's a matter of life and death.
+503 [P] How about if I make it worth your while? Fifty caps.
+504 [P] Let me in, or I'll force my way through and take what I need!
+505 [P] [Smile suggestively] What if I made it... worth your while?
+506 [P] Ed sent me. I need to pick up some things for him.
+507 [P] Okay. Can I ask you a question before I go?
+508 [P] Right, right... I'm leaving.
+530 [N] There's nothing else about me you need to know. Now move along.
+531 [P] Hold on, I have another question for you.
+532 [P] Silent type, huh? I can respect that. See you around.
+533 [P] Fine, it's probably a boring story anyway. Goodbye.
+560 [N] He's the boss over at the motor pool. Damn fine mechanic. Decent guy. Treats you fair if you return the favor.
+561 [P] Got another question for you.
+590 [N] She's the woman in charge here. Doesn't do the best job, if you ask me. She's been having some troubles lately, but that's none of my business.
+591 [P] Troubles? Like what?
+620 [N] It's not your business either. I'm no gossip.
+621 [P] Tell me about Ed instead.
+622 [P] Let me ask you something else then.
+623 [P] Fine. Goodbye.
+650 [N] I don't care how urgent you think it is - nobody gets into the armory. Now move along.
+651 [P] Come on! Just look the other way for a couple of minutes.
+652 [P] Let's talk about something else.
+680 [N] I don't take bribes. Now get out of here.
+681 [P] A hundred?
+682 [P] Surely there's some way you'll let me through?
+710 [N] Get out of here! Now.
+711 [P] No. You heard what I said. What are you gonna do about it?
+712 [P] Okay, okay - I'm leaving.
+740 [N] Caps. Pussy. I don't take bribes. Move along, miss.
+770 [N] Bullshit. He'll let me know when he wants something. Now get out of here.
+771 [P] Come on! Surely there's some way you'll let me through.
+800 [N] Not too bright, are you? No entry.
+801 [Pd] Urrr... Okay!
+802 [Pd] [Break into a run past the guard]
+830 [N] Listen to me - you can't go in. Now clear off.
+860 [N] Great, one of those. I can't help you, pal. Get out of here.
+861 [N] Great, one of those. I can't help you, lady. Get out of here.
+862 [Pd] [END]
+890 [N] This again. Get - out - of - here.
+920 [N] You're an idiot, an imbecile! We're losing the war, losing technology to the wastes, and our inept "commander" can't do a damn thing about it! Well, some of us have taken steps to recoup our losses!
+921 [P] You've lost your mind, Devon. I'm escorting you down to the brig. The Commander will decide your fate.
+950 [N] Hahaha - our future is the Circle of Steel! The Brotherhood belongs to the past, along with all the morons supporting it. Die, traitor!
+951 [P] [Defend yourself.]
+980 [P] Keep your voice down, Devon. I didn't come to drag you to the brig - I came because whoever 'some of us' are, they sound like the only people in this tomb with their eyes open. Run. Tonight. I'll tell them I found your bunk empty.
+981 [N] You mean it... you actually mean it. Then listen. South of the dead village, our village now, there's a dry wash. Follow it to the watch post and tell them the quartermaster sent you, and that the stores are still short. They'll know what it means. [He shoulders his pack.] You did the Brotherhood a bigger favor tonight than you know. The *real* Brotherhood.
+982 [P] Go. Before I change my mind.
+9800 [Pd] Okay. Me just come to say hello. That is all.
+9801 [N] [He has his hand near the desk drawer. It has been there since you came through the door, all three times.] // Hello. Right. // [He waits. You don't say anything else.] // ...You came down here to say hello. // [Yes. And to ask if the boxes are heavy. You asked that twice before, and he never answered.] // [Devon's hand comes off the drawer. He sits down on the crate behind him and stays there, quiet, for a minute or so.] // [Then he stands up fast.] // Out. // [You say okay, and ask if you can come back tomorrow.] // [A long pause.] // ...No. // [He says it to the floor.] // Not tomorrow. Don't... // [He stops. Starts again, flat and official:] // Nothing down here concerns you. Go on.
+9802 [Pd] Okay. Bye, box man.
+990 [P] You're the quartermaster. You source and build gear. That docking-clamp control chip the Hermes rocket needs. Can you make one?
+991 [N] Servo logic, a regulator. Precision fabrication, and a queue ahead of you. The Brotherhood has an interest in that rocket flying true, so... yes. [A fortnight later he hands you the chip.] Signed, sealed, and on the ledger. Regulator's drawn off your water chip. Don't come back asking for a second; I account for every screw in this bunker.
+992 [N] Fifteen thousand caps. Requisition covers the components, the tooling, and my time, and the Brotherhood does not run a charity. Come back when you can meet it.
+700 [F] Hands off that! *Thief*, in the armory!
+701 [F] Inventory check.
+7100 [P] Fifteen thousand? You're robbing me blind, you weasel.
+7101 [N] Robbing? We log every cap in this bunker and count the screws. Who told you to say that? Bring the fee or get out.
+### mbdocasi | Doctor's Assistant = Помощник доктора | пол по прототипу: ?
+102 [D] You see a young individual who seems to be an assistant to the Doctor.
+200 [F] You should consult with the Doctor directly.
+201 [F] I'm not the Doctor, I'm just an assistant in training.
+202 [F] I'm still learning the ropes, so I can't officially assist you.
+203 [F] I'm sorry, but I don't have the authority to help you officially.
+204 [F] Sarah is the Doctor, she's the one you need to talk to.
+205 [F] You'll have to direct your inquiries to the Doctor herself.
+206 [F] Rest assured, Sarah will do everything she can to assist you.
+207 [F] Sarah is working hard to become the best Doctor she can be, so you're in good hands.
+370 [F] You're bleeding! I... I'm only an assistant. Please, you should see the Doctor. Right now.
+371 [F] You look poisoned. I've *read* about that. I haven't treated it. Please, see the Doctor.
+372 [F] You're... you're reading hot. That's radiation, isn't it? The Doctor should look at you, not me.
+373 [F] You've been drinking. I don't think I'm meant to treat you like this. Maybe come back later?
+### mbdoctrm | Medical Computer Console = Консоль медицинского компьютера | пол по прототипу: ?
+100 [?] Medical Computer Console
+102 [D] This is the Doctor's unlocked computer console.
+105 [D] You have solved the mystery of Elder Brixley's illness.
+200 [N] [Maxson Bunker Network initialized. Welcome back, Doctor.]
+201 [P] [Search Datastore]
+202 [P] [Exit]
+230 [N] [You locate Elder Brixley's medical record. Other records catch your attention: one for Jean-Baptiste Cutting, a young Initiate Knight recently recruited wearing a vault jumpsuit, one for Jon Young, a cook, and some other "interesting" search results.]
+231 [P] [Access Andrea Brixley's medical record]
+232 [P] [Access Jean-Baptiste Cutting's medical record]
+233 [P] [Access Jon Young's medical record]
+234 [P] [Search for stimpak IDs ending with the number 7 issued last month]
+235 [P] [Use the AutoDoc to analyze samples from the depleted stimpak]
+236 [P] [Access Pierre LaPoubelle's medical record]
+237 [P] [Access "Project Stealth Boys"]
+260 [N] [Jean-Baptiste Cutting. Male, 23 years old. Born in Redding to Tiaret Van Graff and a father recorded only as Mr. Cutting. Recovered by a night patrol 3 sectors to the north. Possessions included: Two Wattz 1000 Laser Pistols (police models), 4 SEC ammo bricks, and a "USP Tibbets" vault jumpsuit. Dehydrated but otherwise healthy. Currently undergoing desert field training as an Initiate Knight.]
+261 [P] [Back]
+290 [N] [Andrea Brixley. Female, 37 years old. Elder Paladin, General Commander of Maxson Bunker. No additional information available besides the medical record.]
+291 [P] [Research her current condition]
+292 [P] [Download her medical record to your Pip-Boy]
+320 [N] [After 12 hours of researching General Brixley's medical record, you are unable to determine the cause of her condition.]
+321 [P] I'll have to approach this from a different angle...
+322 [Pd] Me go find clues...
+350 [N] [After 12 hours of researching General Brixley's medical record, you discover that she was poisoned by a military-grade nerve agent.]
+351 [P] Ah, I've figured it out!
+352 [Pd] Huah! Me smart!
+380 [N] [Jon Young. Male, 34 years old. Cook. Traces of healing powder abuse detected again in a random blood sample test. Need to reprimand him and Tamara; she's doing a lousy job of keeping him away from those tribal traders. They're obviously trading more than iguanas and geckos!]
+410 [N] [Series 7 stimpak issued to quartermaster Devon Hill after a close encounter with a golden gecko.]
+411 [P] Well, well, Mr. Hill...
+440 [N] [After 4 hours of analysis, the AutoDoc generates a report. Traces of a military-grade nerve agent are detected inside the depleted stimpak.]
+441 [P] I've done it!
+470 [N] [You successfully download the medical record to your Pip-Boy.]
+500 [N] [Pierre LaPoubelle. Male, 52 years old. Deserter. Former Senior Scribe stationed at Maxson Bunker. Current whereabouts are unknown.]
+530 [N] [Entry #328: In the thick of our struggle to bring an end to the war, the Brotherhood embarked on a dangerous path. We had uncovered new, subversive technology: devices we came to know as Stealth Boys. These contraptions could conjure an energy field that bent light around its bearer, effectively rendering them invisible to the naked eye. With this innovation, our operatives found themselves able to venture deep into NCR territory, gathering intelligence covertly and effectively.]
+531 [P] [More]
+560 [N] [Entry #339: But the promise of the Stealth Boys proved fleeting. Devastating side effects surfaced: paranoia, delusions, and, ultimately, schizophrenia. The Brotherhood, valuing the mental health of its operatives, quickly discontinued the use of the Stealth Boys. Our momentum in the war effort faltered once again.]
+590 [N] [Entry #342: The Brotherhood now faces a growing internal crisis. The Stealth Boys' insidious side effects didn't become apparent until our teams were already deeply affected. Upon disbanding the affected team, paranoia festered within their ranks. They believed themselves betrayed by their own leaders, and in their fear, they revolted. Stealth Boys in hand, they fled our bunker and denounced their allegiances, forming a renegade faction known as the Circle of Steel.]
+620 [N] [Entry #345: The Circle of Steel has one overriding ambition: to recover the lost technology and restore the Brotherhood to its former glory, at any cost. Their methods, their rationale, they're spiraling out of control. We've given birth to a monster, and the fallout is proving harder to contain than the war we sought to end.]
+370 [N] [ALERT: Hemorrhage detected in subject. Recommend immediate wound closure. Attending physician is not present.]
+371 [N] [ALERT: Toxin signature identified in bloodstream. Antivenom protocol on file. Doctor authorization required.]
+372 [N] [WARNING: Subject radiation load exceeds safe operating threshold. Decontamination advised. Doctor authorization required.]
+373 [N] [NOTICE: Elevated blood-alcohol and stimulant levels. Diagnostic accuracy degraded. Please return sober.]
+7500 [Pd] Devon Hill! Him got the stimpak!
+7501 [Pd] Huah! Me find the poison!
+### mbed | Ed = Эд | пол по прототипу: ?
+100 [D] You see the Brotherhood's Mechanic.
+101 [D] You see Ed the Mechanic.
+102 [D] He appears to be busy.
+105 [F] This doesn't seem right at all.
+106 [F] That's the problem!
+107 [F] I think I've isolated the issue.
+108 [F] Damn it!
+109 [F] Darn it!
+110 [F] My fault!
+111 [F] I'm fine.
+112 [F] Okay, that hurt.
+113 [F] I meant to do that.
+114 [F] Why the hell does that keep happening?
+115 [F] My eyes!
+116 [F] You're not a knight.
+117 [F] I need to speak with a knight.
+118 [F] I don't understand, the power cells keep shorting out.
+119 [F] You should stand back; these can be dangerous.
+120 [F] Please don't distract me.
+121 [F] Watch where you're standing.
+122 [F] Lost?
+123 [F] Sorry, I can't talk right now.
+124 [F] There we go.
+125 [F] The damn firing mechanism keeps jamming.
+126 [F] That's much better.
+127 [F] Almost got it.
+128 [F] This is going to take a while.
+200 [N] Welcome, newcomer. Name's Edward Whatley, but call me Ed. We're swamped lately. What do you need?
+201 [P] Whatley? Any relation to Sarah Whatley?
+202 [+/P] Pleasure to meet you, Ed. I'm
+203 [+/P] , and I was wondering if there's any work available here.
+204 [P] What the hell is that "thing" over there? I've never seen anything like it before.
+205 [P] Oops, wrong turn. Sorry about that.
+206 [Pd] Hughi.
+207 [P] Do you have any information about the Commander's illness?
+230 [N] Oh, Sarah's my big sister. Got a hole in you, she's the one to see.
+231 [P] How did both of you end up here?
+232 [P] I see. What else can you tell me?
+233 [P] Take care, Ed.
+260 [N] My career kicked off as a mechanic's apprentice in a small town near Hoover Dam. I had potential, but my mentor was a secretive old-timer. Sarah worked hard to raise money for my education in Hoover Dam. Her efforts paid off, and I became a master mechanic.
+261 [P] Go on. I'm interested.
+262 [P] Thanks for sharing. Farewell.
+290 [N] A Brotherhood recruiter, more of a spy, actually, discovered me and offered a place within the order. I agreed under one condition.
+291 [P] And what condition was that?
+320 [N] I insisted that my sister be allowed to join as well. It was unheard of, but they couldn't afford to lose my skills.
+321 [P] Sounds like a close bond you both share.
+322 [P] Touching story. I'll let you get back to your duties.
+350 [N] I'm a simple man, content with my life. I love my sister dearly, and we look out for each other. Since our parents passed away, we've become inseparable.
+351 [P] Best of luck to both of you. Take care, Ed.
+352 [P] Thanks for sharing. Tell me more about yourself.
+380 [N] Work? Plenty of that! Between the war and getting this tank running again, we kinda let the base go to pot. You wanna lend a hand, the order'd be grateful.
+381 [P] No problem. Just provide me with a repair list, and I'll take care of it.
+382 [P] Sounds like something I'm not skilled at. Maybe another time.
+410 [N] Fantastic! Here's the repair list. Load it into your Pip-Boy. As a bonus, I'll grant you exclusive access to Level 2. Good luck, buddy.
+411 [P] Thanks. I'll get right on it.
+440 [N] Ah, that's a pre-war tank, or a mobile fortress as we like to call it. An incredibly powerful machine as you can imagine. It was abandoned here in the bunker, and no one has been able to bring it back to life. But I won't give up! If we can make it operational, it will be a game-changer in our war against the NCR.
+441 [P] Is there anything I can do to assist with the tank's restoration?
+442 [P] Don't take it personally, but as an NCR spy, I'm afraid I have to eliminate you here and now.
+443 [P] Huh. Impressive, thanks. Could you tell me something else?
+444 [P] I'll leave you to your war campaign then. Good luck.
+470 [N] Half the damn parts in this tank, we barely understand. Find any schematics or books on pre-war machines out there, bring 'em here. Could be the key.
+471 [P] I'll keep an eye out for any relevant information. Goodbye for now.
+472 [P] Interesting. Tell me something else about the Brotherhood.
+500 [N] What can I do for ya, buddy?
+501 [P] Is Sarah Whatley your relative?
+502 [P] Are there any tasks available for me around here?
+503 [Pd] Hua!
+504 [P] I've completed the bunker maintenance. Everything's up and running smoothly!
+530 [N] I'm stuck here working all the time, and I barely know what's happening in other parts of the base. I'm hoping Sarah finds a cure soon. Losing her would be a devastating blow to the order.
+560 [N] Well done, Brother! Your efforts won't go unnoticed. I'll make sure to speak highly of you to the Elders.
+561 [N] Well done, Sister! Your dedication doesn't go unnoticed. I'll make sure to speak highly of you to the Elders.
+562 [P] Thank you, Brother Ed. Take care.
+563 [P] Is that it? Just a pat on the back? Is there any reward for my achievements?
+590 [N] A productive Brother is a satisfied one. We all have our roles to fulfill, especially during these challenging times.
+591 [N] A productive Sister is a satisfied one. We all have our duties to carry out, especially during these challenging times.
+592 [P] If you say so. Farewell for now.
+593 [P] Tell me something else then.
+9800 [Pd] Me can work. Me is good at lifting and holding.
+9801 [N] [Ed looks up from a stripped pump housing.] // Lifting an' holding. Right. Can you turn a spanner? // [You don't know what a spanner is. He holds one up.] This. // [Then you can, yes.] // [He puts the spanner in your hand and your hand on the nut, and turns it with you, once, slowly.] // Feel that? That's tight. That's what tight feels like. // [He undoes it and hands it back. You do it wrong the first time. He puts your wrist back at the right angle.] // Again. // [You get it.] // Right, that's all there is to it, that's not a clever job. Half this bunker thinks a spanner's beneath 'em an' the other half can't find the end of one.
+9802 [Pd] Nobody ever showed me a thing before.
+9803 [Pd] Me will go fix them.
+9804 [N] [Ed sets the housing down.] // [For once, Ed is quiet.] // No. They don't, do they. // I was assistant to a mechanic in a little place east of nowhere for six years. Six. I could do the work by the second year. I could *hear* what was wrong with an engine before he had the cover off. An' he'd send me out the room when it come to the part that mattered. // Not because I couldn't. Because he'd decided I shouldn't. // Our Sarah worked four jobs an' bought me a proper schooling off a man in the next county. She was seventeen. She's never mentioned it since an' she'd take my head off if she heard me telling you. // So no, I don't do the sending out the room. I don't much care who's clever. Job's either done right or it's not, an' the metal don't know the difference. // [He picks up a list.] Now. There's five things broke in this bunker an' the lot of 'em are mine, an' I'm one man. Forklift, the vents, a computer, some memory banks an' the water chip. I'll show you each one same as I showed you that. // Fancy it?
+9805 [Pd] Yes. Show me all five.
+9806 [Pd] Me will come back tomorrow.
+600 [N] Oh, I nearly forgot. [He drags a tarp off a dented, army-green sidecar.] We stripped the bike it came off for parts years ago, but this is still sound. Take it, in case you ever find a motorbike that still runs. Bolting it on is an easy job if you know your way around a wrench.
+601 [P] Oh, thanks, Ed. I'll hang on to it.
+602 [P] Thanks. Can I ask you something else?
+603 [Pd] Me take it. Thanks, Ed.
+7100 [P] A sidecar with no bike. Real useful, Ed.
+7101 [N] Beggars an' choosers. Find a bike that runs an' you'll be back here thanking me. Anything else?
+### mbgate |  =  | пол по прототипу: ?
+150 [+/F] A mutant!
+151 [+/F] NCR!
+200 [N] Um... Hello and welcome to the Brotherhood of Steel. Why did you destroy our turret? You'll need to come inside, stranger, peacefully. We want to talk to you.
+201 [P] I acted in self-defense!
+202 [P] I'm not going anywhere, bitch!
+203 [P] Sure thing. Lead the way.
+204 [P] The Brotherhood of Steel? Tell me more.
+205 [P] [Run away.]
+206 [Pd] The Bros?
+207 [N] Um... Hello and welcome to the Brotherhood of Steel. Why did you try to blow up our door? You'll need to come inside, stranger, peacefully. We want to talk to you.
+230 [N] We're the ones asking questions here. Don't worry, everything will be explained once you're inside. Now, are you coming in, or do we need to resolve this here and now?
+231 [P] Calm down. I'll go inside peacefully.
+232 [P] Bring it on, little girl!
+260 [N] When they told me someone in power armor was trying to get in, I had to see it for myself. Anyway...
+261 [P] [CONTINUE]
+290 [N] Hello and welcome to the Brotherhood of Steel. You'll need to come inside, stranger. We want to talk to you.
+320 [N] You'll get a chance to explain everything. Now, are you coming in, or do we need to resolve this here and now?
+350 [N] Huh? I don't know how you got here in the first place, but you must leave. We have certain standards to uphold. Sorry, friend. At least we'll spare your life. The Brotherhood wishes you the best out there.
+351 [Pd] Me enter. Me open you like a can opener and kill good.
+352 [Pd] Bye bye!
+380 [N] [The guard sizes up the massive weapon in your hands and brandishes her Gatling laser, finger on the trigger.]
+381 [P] [Hold up your weapon, displaying its serial number, the year of manufacturing, the manufacturer's name, and the country where it was assembled.]
+410 [N] [She removes her finger from the trigger. You seem to have impressed her.]
+411 [N] Hold it. You've been here before, and the answer hasn't changed. The door stays shut. Turn around and keep walking.
+412 [P] OK, fine. I'm going.
+413 [Pd] Uh... bye bye.
+7100 [P] Enjoy guarding your door, tin can.
+### mbgate2 |  =  | пол по прототипу: ?
+150 [+/F] A mutant!
+151 [+/F] NCR!
+200 [N] Um... Hello and welcome to the Brotherhood of Steel. Why did you destroy our turret? You'll need to come inside, stranger, peacefully. We want to talk to you.
+201 [P] I acted in self-defense!
+202 [P] I'm not going anywhere, bastard!
+203 [P] Sure thing. Lead the way.
+204 [P] The Brotherhood of Steel? Tell me more.
+205 [P] [Run away.]
+206 [Pd] The Bros?
+207 [N] Um... Hello and welcome to the Brotherhood of Steel. Why did you try to blow up our door? You'll need to come inside, stranger, peacefully. We want to talk to you.
+230 [N] We're the ones asking questions here. Don't worry, everything will be explained once you're inside. Now, are you coming in, or do we need to resolve this here and now?
+231 [P] Calm down. I'll go inside peacefully.
+232 [P] Bring it on, little boy!
+260 [N] When they told me someone in power armor was trying to get in, I had to see it for myself. Anyway...
+261 [P] [CONTINUE]
+290 [N] Hello and welcome to the Brotherhood of Steel. You'll need to come inside, stranger. We want to talk to you.
+320 [N] You'll get a chance to explain everything. Now, are you coming in, or do we need to resolve this here and now?
+350 [N] Huh? I don't know how you got here in the first place, but you must leave. We have certain standards to uphold. Sorry, friend. At least we'll spare your life. The Brotherhood wishes you the best out there.
+351 [Pd] Me enter. Me open you like a can opener and kill good.
+352 [Pd] Bye bye!
+380 [N] [The guard sizes up the massive weapon in your hands and brandishes his Gatling laser, finger on the trigger.]
+381 [P] [Hold up your weapon, displaying its serial number, the year of manufacturing, the manufacturer's name, and the country where it was assembled.]
+410 [N] [He removes his finger from the trigger. You seem to have impressed him.]
+411 [N] Hold it. You've been here before, and the answer hasn't changed. The door stays shut. Turn around and keep walking.
+412 [P] Fine. I'm going.
+413 [Pd] Uh... bye bye.
+7100 [P] Enjoy guarding your door, tin can.
+### mbglenn | Brother Glenn = Брат Гленн | пол по прототипу: ?
+100 [D] You see a man in his late thirties wearing Brotherhood Elder robes.
+101 [D] You see Elder Paladin Glenn.
+102 [D] He exudes a laid-back aura.
+201 [P] Wh... wha?
+230 [+/N] [A Brotherhood member's face appears on your monitor.] Wake up! Come on,
+231 [+/N] you need to get ready. The Commander wants to see you.
+232 [P] Alright, I'm getting up.
+233 [P] Bite me. I'm going back to sleep.
+260 [N] But what about the Commander?
+261 [P] The Commander can bite me too.
+290 [N] That's the spirit. Today could be your lucky day!
+291 [P] Lucky how?
+320 [+/N] Typical damn Initiate. This could be your big day,
+321 [+/N] , but you'd rather just sleep through it.
+322 [P] My big day? What do you mean?
+323 [P] Zzzz...
+380 [N] It's not every day an Initiate gets called before the Commander. You could be up for a promotion!
+381 [P] Seems unlikely. Most of the time, I'm just pretending to work.
+382 [P] I've been working pretty hard lately. You could be right.
+410 [N] Just don't forget about us when you've made your fortune. I'll see you later.
+411 [P] Wait, who are you?
+440 [N] Well, it's okay to relax sometimes, right? We all do that. Whatever she wants, you shouldn't keep her waiting. I'll see you later.
+470 [+/N] I'm Brother Glenn Deering, one of the Elders. We'll talk later,
+472 [P] Of course, Elder.
+500 [+/N] Hello, Brother
+501 [+/N] . Good to see you again, awake and in one piece. What can I do for you?
+502 [+/N] Hello, Sister
+9805 [+/N] . Word travels fast in these halls. The bunker wants to shake your hand! What can I do for you?
+9806 [N] I've heard what you've been getting up to out there. Don't expect the warm welcome you used to get around here. What the hell do you want?
+504 [P] Can you tell me a bit about yourself?
+505 [P] What can you tell me about the Commander?
+506 [P] In no way. Goodbye, Elder.
+530 [N] I began my career as a junior scout. I was one of the original team members who started exploring the east with Elder Brixley. Others have called me dedicated and loyal.
+531 [P] What exactly do you do on a daily basis?
+560 [N] Oh, I keep the base running and the people in line. Hard work, but not much rattles me.
+561 [P] I see. Tell me something else.
+562 [P] Thanks. Goodbye.
+563 [P] Can you tell me more about the base and its history?
+590 [N] I find my superior to be very confident, and we all learned a lot from her. But I also recognize her lack of organizational abilities, so I discreetly handle anything she overlooks or forgets. Hah, just don't tell Andrea this - she would kill me!
+591 [P] You two seem to get along great. Is there something more going on there?
+620 [N] No, no. That would be highly unprofessional of us.
+621 [P] Understandable. Tell me something else, Brother.
+622 [P] If you say so. Goodbye.
+650 [N] Well, I've always thought the world of her, and yes... it turned into love. But then Andrea made Commander, and I can't tell her now. That's the price. The Brotherhood comes first.
+651 [P] Hmm... Tell me something else.
+652 [P] That sounds tough. Good luck, Brother.
+680 [N] How can I assist you?
+681 [P] Well, that's all, thanks. Goodbye, Elder.
+710 [N] Of course. I'll give you the summary and a copy of my chronicles, which go into more detail.
+711 [P] Thank you, Elder. Let's hear it.
+740 [N] Maxson Bunker was a pre-war fallout shelter built by a senator for his family and himself. Unfortunately, the war caught him unaware, and the bunker was never used. All but forgotten, the bunker's location was passed down as a family secret from one generation to the next. Eventually, a family member passed the secret on to Roger Maxson, who claimed it for the Brotherhood of Steel.
+741 [P] I see. And what is the current situation?
+770 [N] The bunker was intended to be used as a staging area for exploration teams scouting the east. However, once the war broke out with the New California Republic, the bunker became a forward base of operations against Hoover Dam, an NCR outpost. The war effort has gone poorly for both sides. We have superior technology, but the NCR has superior numbers of troops. As a result, the war has been at a stalemate for years.
+771 [P] I've heard rumors of deserters. Are those true?
+800 [N] I'm sorry, but I can't comment on that. You'll have to excuse me now. I need to go over some paperwork.
+801 [P] Goodbye.
+850 [+/F] Hmm. Those orders carried the Commander's seal. She swears she never cut them.
+851 [+/F] Someone in this bunker writes a very good forgery.
+852 [+/F] [He watches you a moment longer than courtesy requires.]
+900 [P] Elder. I need to speak with you about one of the other Elders. Privately - and off any record she can reach.
+901 [P] I have the scribe's oath, Elder. Davis swore to her hand - signed and sealed.
+902 [P] I'm ready, Elder. Let's put it on the Commander's desk.
+910 [N] Do you understand what you're accusing? An Elder Paladin. Andrea's own council. ...But I'm not laughing. Pieces I've refused to look at are lining up as you talk.
+911 [N] Then it isn't just me. [He produces a folded transmission printout.] Coyote Gap. The order that marched seven of my knights to their deaths carried the Commander's seal, and an encryption seam with the ghost of a second author in it. I've stared at it for weeks, wondering who in this bunker writes forgeries good enough to fool *me*. Talk. All of it. If we do this, we do it with proof or not at all.
+912 [P] Then let's find your proof, Elder. Where do we start?
+913 [P] Uh, forget it. Sorry, I spoke out of turn. [Leave.]
+920 [N] Two things, and neither is optional. First, the Circle keeps records. Most raider outfits do, and one run by a scribe-trained hand keeps *good* ones. Their camp, their holodisks, whatever names their orders. Bring it back. Second, a hand can be sworn to. Davis knew Traci's script for twenty years before she put him in a cage, and a caged man has nothing left she can take. Bring me both and I'll put them on Andrea's desk myself. Go carefully. She counts everything.
+921 [P] Records and an oath. I'll get both.
+930 [N] The hand is hers! Sworn by the one scribe alive who can't be mistaken about it. I'll wake the Commander tonight and ask for a closed audience tomorrow. Just Andrea, you, me, and an Elder Paladin who is about to discover what her careful ledger left out. Be there. Say nothing to anyone.
+931 [P] Okay. Tomorrow, then. Her office.
+940 [N] [Andrea's office, the next evening. The Commander reads the Circle's records, the sworn statement, the seam in the Coyote Gap order. Traci denies nothing. Andrea asks only, "Why?" "Because you were going to lose it all *politely*." The guards take her arms, and her eyes find you on the way to the door.] // "Keep my cell warm, Initiate. This bunker will need me before the end - and steel keeps its own ledger." [The door closes. Glenn grips your shoulder.] The Commander knows the lot, the Circle is headless, and this order owes you a debt it will be a long time paying. Whatever people say about the Brotherhood - today it deserved its name.
+941 [P] Steel keeps its own ledger. I'll remember that. [Leave.]
+29001 [D] You exposed the secret leader of the Circle of Steel.
+903 [Pd] Me go now.
+9800 [Pd] You do the Commander's work for her. Me seen you doing it. Why do you do her work?
+9801 [N] [Glenn Deering has a duty roster in his hand. He wrote it over because hers had Tuesday twice.] // [Two scribes go past behind you. One of them slows down. Glenn takes half a step closer.] // Keep your voice down a moment. // [You say it again, just as loud, in case he did not hear. He does her lists. He did the stores count over last week after she got it wrong, and he did not tell her.] // [The scribe has stopped walking. Glenn looks at her. She goes.] // Everybody in this bunker knows what you just said. // Corsetti knows. Niels certainly knows, she'd say it to my face if she thought it'd cost me anything. Hewitt has known for two years and finds it very funny. // Not one of them has ever said it *out loud*, in a corridor, in front of a scribe.
+9802 [Pd] Was it a secret? Sorry. You do it very nice.
+9803 [N] [Something goes across his face and is put away.] // No. It's not a secret. That's the... // It's not a secret, it's a *kindness*. There's a difference, and the difference is that everybody agrees not to mention it. That's the machinery. I redo her lists, and they see me do it, and they say nothing, and because they say nothing she is still the Commander and not a woman who cannot hold a roster in her head. // Say it out loud and it stops being a kindness and starts being a fact. Facts get written down. // [He rolls the roster into a tube.] // She was the finest scout I ever walked behind. Fifteen years ago she took eleven of us east through country nobody had mapped and she brought back nine, and I would have followed her into anything, and I did. She wasn't disorganized then. She was... // [He does not finish that.] // I'm not sure when it started. I only know I started catching things, and then I started catching more, and at no point was there a day where I decided to. // [And then, because you asked the other part too, and because you are still standing there waiting for an answer:] // ...And yes. Yes, I look at her a lot. // Fifteen years, and I have never once said that to a living soul, and I have just said it in a corridor to somebody who won't understand it, and do you know... that is the only reason I could. // [He straightens up.] // Would you do something for me? Don't say either of those things again. Not to me, not to her, not to anybody. // [You say okay, because he asked you nicely, and that is a good enough reason.] // [Glenn watches you agree, and works out that everything he has built rests on people choosing not to speak, and that yours is the only version of that choice which was never a bargain.] // ...Thank you. // Go on. She's expecting you.
+9804 [Pd] Me won't say it. Bye.
+7300 [P] What pieces?
+7301 [N] The "deserters" who raid like a drilled column. The quartermaster nobody vetted. Traci's patience, which she was never born with. If we do this, we do it with proof or not at all.
+7100 [P] Nothing a desk soldier could help with.
+7101 [N] Desk soldier. Ha! My knees would love that. Careful who you call soft in this bunker, <DUDENAME>. Some of us still bite.
+7102 [P] Fine. Let's start over.
+7103 [P] Sure. Hide behind your paperwork, Elder.

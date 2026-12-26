@@ -1,0 +1,461 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Azkee=Азки; Back=Назад; Battery=Аккумулятор; Caesar=Цезарь; Can=Банка; Cipher=Шифр; Counter=Прилавок; Daughter of Hecate=Дочь Гекаты; Denom=Деном; Dogs=Собаки; Don't=Не пасс; Drake=Дрейк; Excellent=Отл; Exit=Выход; Good=Хорош; Hecate=Геката; Hex=Хекс; Hound of Hecate=Гончая Гекаты; Leave=Выйти; Magik=Мэджик; Name=Название; Play=Играть; Start=Старт; The=Автомобиль; Trig=Триг; Watch=Часы; Well=Колодец; You=Вы
+### mvcomp |  =  | пол по прототипу: ?
+100 [D] You see an ancient computer.
+102 [?] It looks like it hasn't been used in a long, long time.
+103 [?] You replaced its missing parts and now it's running.
+105 [D] You successfully repaired the Ciphers' old computer.
+106 [D] You failed to repair the Ciphers' old computer.
+107 [+/D] The old computer is missing its memory core and power supply.
+108 [D] You are not sure what is wrong with this old computer.
+109 [+/D] You don't have the necessary computer parts to finish the repair.
+200 [N] System status: OK. Network status: Los Alamos network is OFFLINE.
+201 [P] [Read the Diary Logs]
+202 [P] [Access Schematics]
+203 [P] [Exit]
+204 [P] [Play video "Facts About Fallout"]
+230 [N] Log Entry [#01]: "We left Los Alamos weeks after the bombs fell. The scientists, soldiers, and a scattering of survivors-all banded together like lost stragglers from a forgotten war. The wasteland is savage. Each encounter with others ends in violence. The Old World... the world we knew, it's gone. We thought ourselves the last remnants of civilization, clinging to what little technology and order we still possessed."
+231 [P] [Continue]
+260 [N] "We headed north, toward the ancient pueblos of Mesa Verde. It was a calculated decision - isolated, defensible, and hopefully out of reach of scavengers and raiders. We had pistols, rifles, and one working computer. The soldiers kept watch while the scientists did what they could to preserve what was left of the Old World's knowledge. We brought only essentials: the means to make water, a crude turbine for power, and several sealed containers of weapons-grade uranium. It wasn't much, but it was enough."
+290 [N] "Log Entry [#02]: It's been over a decade now. The computer - our link to what was - has started to fail. Without it, the knowledge we carried from before the bombs will be lost forever. Desperation led to ingenuity. The scientists have begun to carve schematics into the walls of the kiva, preserving electronic designs in the only way we could: stone. We've turned this ancient place into a vault of knowledge, a tomb of circuitry and calculations."
+320 [?] "Mathematics became our religion, the key to keeping the past alive. The children - our future - are taught math from birth. It's their language now, the language of survival. Outsiders don't understand, call us 'Ciphers,' think we speak in code. Maybe they're right. Maybe we've coded the future into numbers that only we can see. Doesn't matter. The name stuck. We are the Ciphers."
+321 [P] [Return to Main Menu]
+322 [?] [Download the logs to your Pip-Boy]
+350 [N] [An alphabetical list appears on the screen]
+351 [+/N/P] APOLLO
+352 [+/N/P] ARES
+353 [+/N/P] ARTEMIS
+354 [+/N/P] ATHENA
+355 [+/N/P] Gauss Firearms
+356 [+/N/P] HERAKLES
+357 [+/N/P] HERMES
+358 [+/N/P] Solar Scorcher
+359 [P] Docking Clamp C... [ERROR! ENTRY CORRUPTED]
+381 [P] [Download the schematic to your Pip-Boy]
+382 [P] [Back]
+390 [N] The entry is scrambled beyond recovery. Only a maintenance note survives: "Cut into the stone of the kiva itself. If the computer dies before we do, the knowledge will still be there in the rock, for anyone with the wit to read it."
+620 [N] [The ancient computer has no power]
+621 [P] [Leave]
+650 [+/N] [Transferring the Schematic for
+651 [+/N] : COMPLETE!]
+680 [?] [Transferring the Diary Logs: COMPLETE!]
+9800 [Pd] [The screen has too many confusing words on it. Walk away.]
+### mvcpois |  =  | пол по прототипу: ?
+100 [+/F] Uunnhh...
+101 [+/F] The... the food... poison...
+102 [+/F] *hurk*
+103 [+/F] Help... us...
+104 [+/F] So cold... the numbers fade...
+105 [+/F] *cough* *cough*
+150 [D] You see the corpse of a Cipher, face frozen in agony.
+151 [D] You see a Cipher, deathly pale and shaking.
+152 [D] This Cipher is dead. The mottled skin and foam at the lips point to poison.
+153 [D] This Cipher is barely alive, wracked by convulsions. Whatever was in that last meal is lethal.
+### mvdenom | Denom = Деном | пол по прототипу: ?
+100 [D] You see the man responsible for maintaining the wind turbine, water makers, and greenhouses.
+101 [D] You see Denom, the mechanic and gardener.
+102 [D] He seems quite pleased with himself for some reason.
+150 [D] You helped the Ciphers destroy the weedling infestation.
+151 [D] You helped the Ciphers restore the crop fields with the Miracle Wheat.
+200 [N] Help us! Their number keeps climbing. They're everywhere!
+201 [P] Slow down. What are you talking about?
+202 [Pd] Me not understand. What you talking about?
+230 [N] Thanks for your help. You cut their number down fast. I'm Denom.
+231 [P] What *were* those creatures?
+232 [Pd] What those creatures?
+233 [Pd] Me help painted people kill moving plants. Me go now.
+260 [N] That figure came out messy, but it's solved. I'm Denom, by the way.
+290 [N] Hello. Is there some quantity I can work out for you?
+902 [N] Ah, our most valued variable! The Mesa factors you in these days, and rightly so. What quantity can I work out?
+903 [N] You. The Mesa's figures on you don't sum to anything I care for. I've systems to mind, and no wish to leave you near them long. What is it?
+291 [P] Azkee is concerned about the crops. He says they're a bit larger than normal.
+292 [Pd] Bald leader guy worry about crops. Say they too big.
+293 [P] That fertilizer you used on the crops is radioactive.
+294 [Pd] Dirt is all glowy and stuff. Very bad.
+295 [P] I brought back a bag of seeds from that wheat I told you about.
+296 [Pd] Me bring seeds.
+297 [P] Goodbye.
+298 [Pd] Buh-bye.
+320 [N] I can't reckon it. They've never figured in our counts. They just sprang up out of the ground, out of nothing.
+321 [P] What's your job here?
+322 [Pd] What job you do?
+350 [N] Plant-things, in the fields, and their number's multiplying! We need help subtracting them!
+351 [P] All right, I'm on it.
+352 [Pd] Okay, me go kill them.
+353 [P] Not my problem. Goodbye.
+354 [Pd] Nope. Goodbye.
+380 [N] I reckon the crops, the yields, the rows, the ratios of it all, and I keep the turbine and condensers running besides.
+381 [P] Tell me about the turbine.
+382 [Pd] Me wanna know about turbine.
+383 [P] How do the condensers work?
+384 [Pd] Wanna know about condensers.
+410 [N] We get a steady sum of wind up here, so the founders built the turbine to draw electricity from it. It isn't a large figure, but it's enough to carry the condensers.
+411 [P] What do the condensers do?
+412 [Pd] What condensers do?
+440 [N] The condensers pull moisture out of the wind and collect it for us. Slow work: a little over one day's water for the village, divided out across each day. The turbine powers them.
+441 [P] Who built them?
+442 [Pd] Who build?
+470 [N] I can't believe the Counter is tallying my crops *again*. A few weeks back the figure ran the other way: he was sore they came up too scrawny. There's no balancing that man's arithmetic.
+471 [P] The crops were too scrawny? What did you do to improve them?
+472 [Pd] How you make crops big?
+500 [N] I worked in some special fertilizer I got off a merchant passing through. He swore it'd multiply anything you planted, and the numbers proved him right! Great stuff.
+501 [P] I'd like to examine this fertilizer.
+502 [Pd] Me want to look at fertilizer.
+530 [N] I used the whole measure of it, but the barrel it came in is in the storage shed yonder. Why? What doesn't add up?
+531 [P] I don't know yet. Goodbye.
+532 [Pd] Me not know yet. Goodbye.
+560 [N] What? No... no, that's a miscalculation. There's an error in it somewhere.
+561 [P] There's no mistake. I examined the fertilizer barrel with a Geiger counter, and it's moderately radioactive.
+590 [N] "Glowy"? That doesn't factor. What are you talking about?
+591 [Pd] Glowy! Point thingie at barrel, it go "beep beep beep!"
+620 [N] Oh, no! I've poisoned the fields, the whole yield, spoiled! What am I going to do? The numbers I run come up starvation!
+621 [P] I don't know right now. I'll speak to Azkee about it.
+622 [P] A group at Hoover Dam developed a type of wheat that cleans radiation from the ground. I could get some for you.
+650 [N] Oh, no! It's radioactive? Then I've poisoned the fields, the whole yield! What am I going to do? All my sums come up starvation!
+651 [Pd] Dunno. Me talk to bald leader guy.
+652 [Pd] Big dam people make plant that clean glowy stuff from dirt. Me get some for you.
+680 [N] The Counter will subtract me from the village for this. I know it. I'll be a remainder, cast out to the sand.
+710 [N] Really? That changes the equation! Yes, please, get some for me!
+740 [N] Thank you! I'll get these into the rows straightaway, clean seed, honest numbers this time.
+741 [P] Whoa, not so fast, farmboy. Those seeds aren't free.
+742 [Pd] Nope, you gimme money first. Seeds not free.
+743 [P] Here you go.
+744 [Pd] Here, take super duper seeds.
+770 [N] Oh... uh, of course not. That sum is above me. You'll have to take it to Azkee.
+800 [N] Uh, our ancestors did the figuring. We just maintain them now, by the numbers carved on the kiva walls.
+801 [P] [END]
+810 [P] You're sweating, Denom, and you keep glancing at that shed. Whatever you put on those crops didn't come from any kiva drawing, did it? Tell me the truth before this gets worse for you.
+820 [P] Denom, I think your greenhouse crops are contaminated. Something in that soil could be poisoning them.
+821 [N] Contaminated? No, no. My rows have never yielded better. You've seen the figures, fruit big as pumpkins! Whatever ails the village, it doesn't divide back to my greenhouses.
+822 [P] You flinched, Denom. Right when I said "contaminated." What are you hiding?
+823 [P] Hm. Maybe I'm wrong. Never mind.
+824 [N] Flinched? I... no. A man startles, that's all; it doesn't add up to anything. There's nothing to hide here. Truly. Nothing that won't balance.
+825 [P] Something's in that shed of yours, Denom, and men who lie sweat exactly the way you're sweating. Start talking.
+826 [P] All right. I'll let it go... for now.
+830 [N] Help us! Their number keeps climbing. They're everywhere! But *you*, you're a whole column of force, walking! Add yourself to our side of the equation, big one, and the sum finally turns!
+831 [N] Help us! Their number keeps climbing. They're everywhere! The glow already subtracted its share from you. You know what it is to be diminished. Don't let them reduce us to zero!
+900 [N] You think you can add me up that easily, stranger? Whatever sum you're driving at, it doesn't balance, and I'll thank you to quit forcing the figures.
+901 [P] [Continue]
+700 [P] [Battery's been quiet since we reached the mesa.] You two know each other. He grew up on this water.
+701 [N] The number-two turbine threw a blade in the spring. The east water-maker's been running at two-thirds since before that; I've had it apart four times and it wants a part that doesn't exist anymore. Greenhouse three, the seal. I did all of it myself. Took me a season to do what the two of us used to do in a week. [To Battery:] You always did like other people's machines better than ours.
+702 [P] That's not fair and you know it. He didn't run off. I'm the one who took him. If you want to be angry at somebody, be angry at me.
+703 [N] Hm. I'm not angry. I'm *short-handed*, which is a different thing that feels the same at the end of a long day. He's a better hand than me and always was. If he's out there learning gear I'll never see, then fine. Somebody from this mesa ought to. [To Battery:] The number-two's still down. If you've an hour before you go chasing off again, bring the small spanner. You know the one.
+7100 [P] Big as pumpkins? Bet they glow, too.
+7101 [N] Glow? They don't... nothing *glows*. You can't just add terms that aren't in the figures. That's not funny.
+7102 [P] Easy. It was a joke.
+### mvdrake | Drake = Дрейк | пол по прототипу: ?
+100 [D] You see a tall, muscular, heavily-tattooed guy. A snake eating its tail rings a wolf's face on his left cheek.
+101 [D] You see Drake, Chosen of Hecate.
+102 [D] He doesn't seem particularly evil but seems capable of performing cruel deeds.
+150 [D] You've informed the Hounds of Hecate about the wind turbine's sabotage. You've sealed the fate of the Ciphers.
+151 [D] You attacked the Hounds camp head on and were victorious.
+152 [D] You posed as a Daughter of Hecate and tricked the Hounds into leaving Mesa Verde.
+153 [D] You posed as a Chosen of Hecate and tricked the Hounds into leaving Mesa Verde.
+154 [F] Killed all the dog men.
+156 [D] You promised Drake a private "reward" waiting at Ouroboros, and the smitten Hounds broke camp and rode off to collect it. Mesa Verde is free of them.
+155 [D] A cry of alarm goes up in the camp. The Hounds have noticed their numbers dwindling. Drake and his men start hunting for whoever is picking them off.
+200 [N] This path is forbidden to travel by order of Hecate, stranger. You may not pass.
+201 [P] Who are you?
+202 [Pd] Who you?
+203 [P] Sure I can! Watch - I'll just kill you and then push your corpse out of my way.
+204 [Pd] Yaaaaaaaaargh! [Attack him.]
+205 [P] Goodbye.
+206 [Pd] Bye.
+230 [N] We meet again. Why have you come before us?
+231 [P] Who are you, again?
+232 [Pd] Me forget. Who you?
+233 [+/P] I am
+234 [+/P] a Daughter of Hecate, assigned to oversee the Ciphers tribe. Hecate commands your immediate return home - or face her wrath.
+235 [+/P] a Chosen of Hecate. Hecate demands your swift return home - lest you incur her wrath.
+260 [N] Were you successful in disabling the Ciphers' wind turbine?
+261 [P] Not yet. I'm still working on it.
+262 [Pd] Nope. Not done yet.
+263 [P] Yes, I sabotaged the turbine.
+264 [Pd] Yup, me broke wind thingie.
+265 [P] Tell me again about how I can help you.
+266 [Pd] How me help you, again?
+290 [N] I am Drake, Chosen of Hecate and leader of these Hounds of Hecate.
+291 [P] Why are you blocking this trail?
+292 [Pd] Why you in me way?
+293 [P] Who's Hecate?
+294 [Pd] Who Hecate?
+295 [P] Your gang's name is the Hounds of Hecate?
+296 [Pd] Dogs? Me not see dogs.
+320 [N] The Dark Mother is our goddess, the one who gives us purpose and power. She commands almost all the tribals of the wasteland through her magic.
+321 [P] I see. So, where does Hecate live?
+322 [Pd] Where she live?
+323 [P] "Magic?!" Are you serious?
+324 [Pd] "Magik," asshole from jail? You joke?!
+349 [N] Ouroboros, to the northwest. Go there and you will find our holy city if you are worthy.
+350 [N] Ouroboros, to the northwest. You have a device which holds maps? I shall mark the location down for you. [He enters the coordinates in your Pip-Boy.]
+351 [P] You said your gang's name is the Hounds of Hecate?
+352 [Pd] You say you lead dogs. Me not see dogs.
+380 [N] A foolish group of tribals called the Ciphers has chosen to defy Hecate. She has ordered their destruction as punishment.
+381 [P] How did they defy her?
+382 [Pd] Why she make them dead?
+383 [P] There doesn't appear to be much destroying going on.
+384 [Pd] You here, not bashing and killing. Not understand.
+410 [N] All tribals must have a Daughter of Hecate among them to promote fertility and carry out the will of Hecate. The Ciphers refused, and now they shall pay dearly for their heresy.
+411 [P] So why are you here instead of killing the Ciphers?
+412 [Pd] Me not see you killing. How come?
+440 [N] Mesa Verde is strong. There's only a handful of healthy Cipher warriors in the village, but they're in an extremely defensible position. We have been unable to break through, so now we wait to starve them out. We cannot go back to Hecate until we have carried out her will.
+441 [P] Maybe I can help you with your attack.
+442 [Pd] Me help you kill.
+443 [P] I see. Goodbye, Mr. Drake.
+444 [Pd] 'K. Bye, dog man.
+470 [N] We are no "gang", stranger. Once, perhaps, years ago when we were known as the Vipers. Now we are Hecate's holy warriors, crushing any who displease her or otherwise stand in her way. Now leave me be, stranger.
+471 [P] As you wish.
+500 [N] Had a Daughter been present at your birth, stranger, you would have been cast out into the wasteland to die. *We* are the Hounds of Hecate. It is the name of our band of holy warriors.
+501 [P] Uh-huh.
+530 [N] You are not one of us, and cannot be allowed the honor of fighting beside us. Nor *can* you become one of us - one is born a Hound of Hecate, not made.
+531 [P] Well, is there anything *else* I can do?
+532 [Pd] How me help you, then?
+560 [N] You are unknown to the Ciphers. Perhaps you can gain access to the village and destroy their wind turbine for us. Without the turbine, they will have no proper source of water. They will then become weak enough for us to overwhelm their defenses.
+561 [P] I'll do it.
+562 [Pd] Me do it.
+563 [P] If I do it, what's it worth to you?
+564 [Pd] You gimme money to do?
+565 [P] Sorry, not interested. Goodbye.
+566 [Pd] Me no do. Bye.
+567 [P] Is there another way I could weaken them?
+568 [Pd] Me hurt them other way?
+700 [N] Ha. I like the way you think. Their food. Slip poison into their larder, scorpion venom or tainted chems, and within a day they'll be too sick to lift a spear, let alone hold their wall.
+701 [P] Consider it done.
+702 [Pd] Okay. Me poison food.
+590 [N] You *dare* ask for money to carry out Hecate's will? We should kill you for such an insult.
+591 [P] Okay, fine. I'll do it for free.
+592 [Pd] Ack. Me do it for free, okay?
+593 [P] Bring it, punk!
+594 [Pd] Me insulted. You die!
+620 [N] Then I wish you success, stranger. Do not harm any of the Ciphers - that honor belongs to us.
+621 [P] Alright.
+622 [Pd] 'K.
+650 [N] Excellent. And the Ciphers? Do they still live?
+651 [P] Uh... yeah, sure they are. Happy and alive, that's them.
+652 [Pd] Ummm... yup?
+653 [P] No. They saw me sabotaging the turbine, and I was forced to kill them.
+654 [Pd] Nope. They see me break wind thingie, so me kill them.
+655 [P] Yes, they're still alive, just as you asked.
+656 [Pd] Yup, they not dead.
+680 [N] Good. We shall teach you now how to skin a gecko. Also, I suggest you journey to Ouroboros, stranger. Hecate might want to hear of your deeds in her service. Here - I shall mark its location in your mapping device.
+681 [P] Thank you, Drake. Goodbye.
+682 [Pd] Thank, dog man. Bye.
+710 [N] That was *our* duty, not yours! We must kill you now to avenge our dishonor!
+711 [P] Bring it!
+712 [Pd] Me kill you first!
+740 [N] I hear the lie in your voice and see it in your eyes. Their deaths were *our* duty, not yours! We must kill you now to avenge our dishonor!
+770 [N] Do it immediately. Hecate grows impatient.
+800 [N] Why don't I know you, Chosen?
+801 [N] Why don't I know you, Daughter? Where are your robes?
+802 [P] I'm a new servant of Hecate, still earning my place. Now, you have two choices: either I'm a skilled liar, or I'm telling the truth. Are you willing to risk the Dark Mother's wrath in case I'm right and you're wrong?
+803 [P] I'm a new servant of Hecate, still earning my place. My group was wiped out by a chameleon deathclaw stalking this region. We cannot risk losing your Hounds too. Now, you have two choices: either I'm a skilled liar, or I'm telling the truth. Are you willing to risk the Dark Mother's wrath in case I'm right and you're wrong?
+830 [N] Hmm... You're right. That would be unwise. We shall return to her soon.
+831 [P] Your wisdom is evident. Safe travels.
+860 [N] I must kill you now to avenge our dishonor!
+890 [N] Hecate can do things only gods can do! Do not doubt the Dark Mother unless you want her to turn you into a skeleton suit.
+920 [N] Yes, Daughter! It will be as Hecate commands. We shall return to her soon.
+930 [N] [A rough laugh runs through the Hounds.] This? Hecate's teeth. Look at it drool. It hasn't the wit to lace its own boots, let alone spy for the painted ones. Go on, halfwit. Wander where you like. You're not worth the edge of a spear.
+931 [P] Duh. Okay. Me go now.
+940 [P] [Step close, and let your voice drop low.] You look weary of this dust and these dirt-scratchers. Take your Hounds home. Do that... and I'll see to it a very personal reward is waiting for you there.
+941 [N] A reward, is it? Hecate's teeth. It has been a long, dry siege, and a Hound earns his pleasures. Hounds! Break camp! We've a longer road, and a warmer welcome, waiting at Ouroboros. Don't you keep me waiting, little painted bird.
+942 [P] Wouldn't dream of it, Drake. Ride safe.
+950 [P] This blockade, what is it really about?
+951 [Pd] Why you block road?
+952 [N] You think you are the hero here? You are not. Hecate holds the tribes together with one closed fist. The Ciphers spat on her ways, so she made an example of them.
+953 [P] I will take my chances.
+954 [Pd] Me do what me want.
+1000 [N] You reek of deceit, stranger, and you're not even skilled at it. Did you think one of Hecate's own would be gulled by a tongue that clumsy? You've just talked your way into a shallow grave.
+1001 [P] [Continue]
+1010 [P] It isn't magic, Drake. It's poison. I have held the jars her Daughters dose the tribes with: the root that closes a womb, the powder that fevers a child. And you. Where were you born? Which tribe? Name it for me.
+1011 [N] Born? I was born in the Mother's house. Raised in it. Chosen out of it. I am... There was a woman. Not a Daughter. She smelled of woodsmoke, and she sang wrong, off the tune, always off it, and she called me by a name that is not Drake. I have not thought on that in twenty years. You will go now. You will go, and you will not say that name-shaped thing to me again.
+1012 [P/Pd] [Leave him with it.]
+1013 [N] Though now I take a proper look at you, you are not the gutter-trash I usually send crawling through their stores, are you? A clean face. A *trusted* face. The Ciphers smile when you pass, I would wager. Perfect. Nobody watches the hands of a friend. You will walk straight up to their larder and they will thank you for the company.
+1014 [P] You're not the Mother's son, Drake. A Daughter told me how it works. They find the strongest newborn in a tribe, carry it to the Ouroboros, and leave a sickly one in the cradle. You were somebody's strong baby. Where were you born? Which tribe? Name it for me.
+1020 [F] He will not sleep tonight. I did not, the night I remembered mine.
+1015 [Pd] Daughter say they steal strong baby. You strong baby. Where you born?
+7300 [P] Um, won't they suspect me?
+7301 [Pd] They not catch me?
+7305 [P] And if I lift the siege anyway?
+7306 [Pd] Me stop siege. Then what?
+7307 [N] Lift this siege and you free no one. You show the tribes under her that defiance can win... and she will break them all the harder to prove it cannot.
+7100 [P] Your goddess sounds like a bully.
+7101 [N] Hecate's teeth. Say that again and I will have your tongue for it. Speak with care, or go.
+7102 [P] All right. Let's talk.
+7103 [P] Fine. I'm going.
+### mvent | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You find yourself at the entrance of a rocky canyon, the walls towering high above you. To the north, you spot an old sign, while a passage to the east winds deeper into the heart of the canyon.
+### mvhex | Hex = Хекс | пол по прототипу: ?
+100 [D] You see a young Cipher with long hair.
+101 [D] You see Hex.
+102 [D] He seems to be perpetually on duty.
+200 [N] Hey, you! Don't move or I'll shoot! You don't factor. Who are you?
+201 [+/P] I'm
+202 [+/P] . Who are you?
+203 [+/Pd] Me
+204 [+/Pd] . Who you?
+205 [P] Shut up and die, tribal!
+206 [Pd] You die!
+230 [N] Hey, I can't talk right now. I'm in the middle of a count.
+821 [N] Oh, hey, it's you! Everyone on the Mesa's been talking you up. The count can wait a minute for someone like you. What do you need?
+822 [N] You. I've heard the talk about you. State your business and don't wander. I'll be watching the count *and* you.
+231 [P] Goodbye.
+232 [Pd] 'K.
+260 [N] Uh, I'm Hex. What value are you lookin' to add around here?
+261 [P] I'm exploring. What is this place?
+262 [Pd] Me exploring. What here?
+263 [P] I'm looking for a particular electronic part, and I've heard the Ciphers might have what I'm looking for.
+264 [Pd] Me need part. Me told it be here.
+265 [P] I'm here to kill you all.
+266 [Pd] Me kill you all!
+290 [N] This is Mesa Verde. How'd you get past the Hounds in the canyon? Their number runs awful high down there...
+291 [P] I killed them all.
+292 [Pd] Me kill them.
+293 [P] I snuck past them. So, can I come inside now?
+294 [Pd] Me sneaky. Um, you in me way. Move.
+295 [P] I flew over them, of course. It's the only way to travel.
+320 [N] You... you did? Huh. That doesn't quite add up, but... well, I guess your sum checks out. You can come into the village, then.
+321 [P] [END]
+350 [N] Uh, I'm not sure you factor into my orders. Nobody gave me the numbers for a case like you.
+351 [P] You're the only guard I see, and you don't *know* if you can let me inside?
+352 [Pd] Me not understand.
+353 [P] Let me in right *now* or I'll take that crappy rifle of yours and shove it so far up your ass you'll be tasting gunpowder for weeks.
+354 [Pd] Me go in *now* or me tear you arm off and beat you!
+380 [N] *gulp* Y-your value's a whole lot bigger than mine. Go right in, sir.
+381 [N] *gulp* Y-your value's a whole lot bigger than mine. Go right in, ma'am.
+410 [N] Ha! If *that's* the highest you sum to, then I figure I can handle you if you make trouble. Go on in.
+440 [N] Oh. That's above my count. You'd have to take it to Trig.
+441 [P] All right, I will. So, are you going to let me in or what?
+442 [Pd] Okay. Um, you still in me way.
+470 [N] Look, I may be low in the tally, but I'm not stupid. I know outsiders can't fly. The numbers don't allow for it. Um... you can't... right?
+471 [P] Yes, I was joking. Actually, I'm exploring. Are you going to let me in your village?
+472 [P] I'm a mutant. All mutants fly. Therefore, I can fly.
+500 [N] I'm new to the count! I was only given the figures for the Hounds. Nobody ever carried me a number for other visitors.
+501 [P] Well, let me talk with your leader. If he doesn't like me, he can have you throw me out. How's that sound?
+530 [N] It's just that... ah, never mind, it doesn't sum to anything. You can come in.
+560 [N] Wow! Can I see? Can you show me the numbers on how it works?
+561 [P] Not right now. Are you going to let me in, or do I, uh, need to fly over you?
+590 [N] You're just makin' fun of me 'cause my number's still low. 'Cause you think I'm a kid.
+591 [P] Sorry. Now, are you going to let in or what?
+620 [N] Yeah, sure. You gotta come back and show me the figures on how you fly, okay?
+650 [N] I guess that balances out. You can come in.
+700 [N] The Dark Mother's mark! A servant of Hecate, here?! Stay back, viper. One more step and I sound the alarm and the village comes down on you!
+701 [P] Easy. These are just clothes I scavenged. I'm no servant of Hecate. Look at me: I came to the front gate, in daylight, alone. Would one of her Hounds do that?
+702 [Pd] Not Hecate. Just clothes. Me found them. Me here to help, not hurt.
+703 [P] The Dark Mother sends her regards. [Reach for your weapon.]
+704 [Pd] Yeah. Me with Hecate. Me smash village now.
+710 [N] You're right. A real Hound would've come with the pack, not knocked politely. Forgive me. But lose the black rags before you go further in, or someone less careful than me will put an arrow in you. Go on.
+711 [P] Yeah, good advice. Thanks for hearing me out.
+712 [Pd] Okay. Me take off scary clothes. Thanks.
+720 [N] [The sentry snatches up a horn and blows it.] HOUNDS AT THE GATE! TO ARMS! You'll not take another of us, monster!
+721 [P] [The village erupts in alarm.]
+730 [N] Stop right there! You've got some nerve, showing your face again after we caught your hands in our stores. The Counter said you're not to set foot past me. So turn around.
+731 [P] I made a mistake, and I've regretted it since. Your people are rationing their food. I understand that now. Let me prove I'm not the same person who walked out of here. Please.
+732 [Pd] Me sorry. Me not steal again. Promise. Let me in?
+733 [P] Fine. I don't need your village anyway.
+734 [Pd] Hmph. Me go.
+750 [N] You've got a lot of gall coming back here! The turbine's dead, our food's fouled, and it happened right around the time you came through. The numbers line up too clean. You're not welcome. Move along.
+751 [P] Listen to me. I had nothing to do with any of that, and deep down you know a stranger makes an easy scapegoat. Think it through. What would I have gained? Let me speak for myself before you brand me.
+752 [Pd] Not me! Me no break things. Me help, not hurt. You let me in, you see.
+753 [?] Believe what you want. I'm done here.
+754 [?] Fine. Me leave.
+770 [N] All right. You look me in the eye when you say it, and that counts for something. Go on in, but the village will be watching you. Don't make me regret this.
+771 [P] You won't. Thank you.
+772 [Pd] Thank you! Me be good.
+780 [N] Save your breath. Words are cheap, and I've heard smoother ones than yours. You're not getting past me today.
+781 [P] We'll see about that.
+782 [Pd] Aww. Okay.
+790 [F] HOUNDS! The traitor's brought the pack to our gate! To arms, hold the entrance!
+800 [N] You must take me for a man who can't count! That tale doesn't add up, not the halves of it, not the sum, and the longer you talk, the worse the figures get. Enough.
+801 [P] [Continue]
+810 [D] You slip past the sentry's watch and into Mesa Verde unnoticed.
+820 [D] War cries ring out from the east. Cipher villagers pour down the mesa trail, spears in hand, and rush to join the battle.
+7100 [P] Over a little food? Grow up.
+7101 [N] A little food is somebody's whole ration up here! You don't factor that, you don't get past me. Turn around.
+7102 [P] All right. Hear me out.
+### mvhndbmb |  =  | пол по прототипу: ?
+100 [D] An activated explosive buried at this spot could destabilize the cliff.
+101 [D] You didn't get any new ideas regarding this spot.
+102 [D] The explosive has been planted. Time to make a quick exit.
+103 [D] The explosion has destabilized the cliff.
+104 [D] You botch the placement. The charge is nowhere near where it should be. Yet by sheer luck, this looks like exactly the spot where the cliff face will let go.
+### mvhndcrt |  =  | пол по прототипу: ?
+100 [D] These wagons hold the camp's food and water supplies.
+101 [D] You poisoned a portion of the camp's food and water supplies. But that might not be enough.
+102 [D] You poisoned the camp's entire food and water supplies.
+103 [D] You could poison the camp's food and water supplies using a radscorpion's tail or some other poison.
+104 [D] Trapping the camp's food and water supplies wouldn't cause that much damage to the Hounds.
+105 [D] You didn't get any new ideas regarding the camp's food and water supplies.
+106 [D] You help yourself to a load of the Hounds' provisions. The Ciphers will be glad to have them.
+107 [D] You've already stripped these wagons of everything worth carrying back to the village.
+108 [D] You fumble with the supplies but can't make off with anything without being noticed. Better wait for a safer moment.
+### mvhound | Hound of Hecate = Гончая Гекаты | пол по прототипу: ?
+100 [D] You see a member of Hecate's personal army.
+150 [D] You see a rugged looking tribal warrior smeared with black coal. Numerous scars and gunshot wounds cover his body. He has a tattoo of a snake devouring its own tail, coiled around the face of a snarling wolf.
+151 [D] You see a tribal warrior keeping watch. He has a tattoo of a snake devouring its own tail, coiled around the face of a snarling wolf.
+200 [+/F] Did you think you could escape the Dark Mother's gaze?
+201 [+/F] You've wandered too far into the shadows - now they devour you.
+202 [+/F] We love the chase but now you have nowhere to run.
+203 [+/F] Your fear feeds us, but your death will satisfy the Dark Mother.
+204 [+/F] The night has no mercy, and neither do we.
+205 [+/F] Caught in the web of the Dark Mother's wrath, little fly?
+206 [+/F] You've fallen into the abyss - now fade away.
+207 [+/F] Hecate just wants your eternal obedience.
+208 [+/F] Your death was foretold by Hecate.
+209 [+/F] Look into my eyes; they're the last light you'll ever see.
+210 [+/F] You crossed into the Dark Mother's domain, and now you belong to her.
+211 [+/F] Scream all you like; only the night will hear your cries.
+212 [+/F] The more you struggle, the sweeter your end will taste.
+213 [+/F] You didn't think the Hounds would let you leave, did you?
+214 [+/F] Your fate was sealed the moment you stepped into her realm.
+215 [+/F] She watches with amusement as we carve her will into you.
+216 [+/F] We don't need to kill you quickly. The Dark Mother enjoys the slow ones.
+217 [+/F] You've met the darkness - and it's far crueler than you imagined.
+218 [+/F] Your life ends here, under her gaze and by our hands.
+219 [+/F] This is where you die, offering your final breath to the night.
+250 [F] We are her shadow, the fang in her vengeance.
+251 [F] For Hecate, our Dark Mother!
+252 [F] For Hecate, our Goddess!
+253 [F] The Dark Mother calls, and we answer with blood and flame.
+254 [F] Through her eyes, we see; through her will, we destroy.
+255 [F] From the void we strike.
+256 [F] We live by Dark Mother's name.
+257 [F] Her whispers are our commands, her wrath our weapon.
+258 [F] To cross us is to cross the goddess of night herself.
+259 [F] In her shadows, we rise; in her name, we strike.
+260 [F] The Dark Mother's will guides our blade.
+261 [F] We are the children of night, sworn to Hecate's eternal rule.
+262 [F] Her torch lights the way.
+263 [F] In her name, we subjugate the weak.
+264 [F] Her fury flows through us, and none shall escape its reach.
+265 [F] The three faces of Hecate guide our blades - past, present, and future.
+266 [F] We are the wolves in the night.
+267 [F] Hecate commands, and the wasteland trembles.
+268 [F] Nothing escapes her; under her gaze, all must fall.
+269 [F] We are the storm in the night.
+270 [F] Our souls are bound to the Dark Mother.
+271 [F] You would be wise to hate Caesar.
+272 [F] Caesar and Hecate don't see eye to eye.
+273 [F] The wasteland belongs to Hecate, not that fool Caesar.
+274 [F] The Hounds will crush the Legion.
+275 [F] Caesar's head will be brought before Hecate.
+276 [F] Fuck Caesar, that fake god!
+300 [+/F] The Dark Mother watches, and our revenge will be swift!
+301 [+/F] I retreat, but the Hounds will return stronger!
+302 [+/F] Hecate's will is not done - we will rise again!
+303 [+/F] This is not the end, only the beginning of your doom!
+304 [+/F] You may live today, but the night is long, and we are endless!
+305 [+/F] The Hounds never flee - they bide their time!
+306 [+/F] I run while I can; the Dark Mother will claim you soon enough!
+307 [+/F] My retreat is but a whisper - her fury is yet to come!
+308 [+/F] You may have this day, but the night belongs to us!
+309 [+/F] The Dark Mother calls me away - for now. Your end is near!
+### mvhounds | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You come across a raider encampment in the heart of the canyon. Judging by the clues, it seems to have been established about a month ago.
+101 [D] Azkee's Cipher warriors slip into the canyon behind you, spears ready. They've come to help you finish the Hounds.
+### mvhpat |  =  | пол по прототипу: ?
+100 [F] Watch that one.
+101 [F] Keep your eyes on the outlander.
+102 [F] Not one of the painted ones... yet.
+103 [F] Move along. Nothing for you here.
+110 [F] Cipher filth! Kill it!
+111 [F] It wears the paint! For Hecate!
+112 [F] A painted one, far from its mesa. Cut it down!

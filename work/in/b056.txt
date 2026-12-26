@@ -1,0 +1,497 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Ash=Зола; Back=Назад; Bishop Mordecai=Епископ Мардохей; Brutor=Брутор; Can=Банка; City=Город; Deal=Сдать; Den of Lost Luck=Притон потерянной удачи; Den=Дыра; Don't=Не пасс; Draw=Замена; Fire=Огонь; Friend=Друг; Good=Хорош; Guard=Охранник; Hope=Хоуп; Leave=Выйти; Luck=Удача; Mallet McBride=Маллет Макбрайд; Mallet=Киянка; May=Май; Mercenary=Наёмник; Mine=Шахта; Name=Название; None=Нет; Rest=Отдых; Rusty Hook=Ржавый Крюк; Sammy=Сэмми; Scourge of God=Бич Божий; Still=Самогонный аппарат; Temple=Храм; The=Автомобиль; Tunnel=Туннель; Watch=Часы; Well=Колодец; Yard=Двор; You=Вы
+### ecmallet | Mallet = Киянка | пол по прототипу: ?
+100 [D] You see a prisoner on the run.
+101 [D] You see Mallet McBride.
+102 [D] You see a towering and menacing man.
+150 [+/F] Now I'm gonna break you.
+200 [N] What do you want, stranger? A front-row seat to the next beatdown? Who dares cross paths with Mallet McBride?
+201 [P] Not exactly. I'm here about that Pip-Boy of yours. And a certain prison by the name of Tibbets.
+202 [P] Was that a threat?
+203 [Pd] Me kick Mal.
+204 [Pd] Me go.
+230 [N] Hahaha! Tibbets? They can wait. Unless you're here to try your luck against me? Word of advice: Many have tried, all have failed.
+231 [P] I hope we can resolve this without bloodshed. That Pip-Boy you're flaunting? It's being tracked by robots. And so are you.
+232 [P] I'll try my luck.
+260 [N] I don't do "talk." I do "fight." So, if you want this Pip-Boy or me, you're going to have to earn it.
+261 [P] If you keep racking up enemies, one day someone might just get lucky. Why not avoid the risk, hand over the Pip-Boy, and find a new place to set up shop?
+262 [P] If you insist.
+290 [N] Are you threatening me?
+291 [P] No, just offering a perspective. You're a smart fighter, Mallet. Every fight has risks. Why take one you don't need to?
+292 [P] Bring it on!
+320 [N] You talk too much, but you've got guts approaching me like this. Fine, take the damn Pip-Boy. But if you cross me again, be ready for a fight.
+321 [P] Deal.
+### ecmercs | Mercenary = Наёмник | пол по прототипу: ?
+100 [D] You see a mercenary.
+101 [F] Practice time, boys!
+102 [F] Easy target.
+103 [F] Run…I like moving targets.
+104 [F] Kill zone!
+105 [F] Hostile contact confirmed.
+### ecmrchnt | Merchant = Торговец | пол по прототипу: ?
+100 [D] You see a well-traveled person.
+101 [D] You see a merchant.
+102 [F] Wow, I rarely see people out here.
+103 [F] Hey! Wait! I have things that could help you along!
+104 [F] Hey! Do you have anything to trade for these?
+105 [F] This must be my lucky day. Come, see what I have for sale.
+200 [N] Greetings, traveler! I rarely see many people along this route, but\nam always happy to have new customers. Would you like to trade?
+201 [N] Hey there! It's really great that you stopped. Most people along this\nroute just keep right on going. Hey, would you like to trade some things?
+202 [N] Would you be interested in a little trade?
+250 [P] That'd be good.
+251 [P] Sorry, have to keep on moving.
+252 [Pd] Yah. Me got stuff!
+253 [Pd] Me go.
+260 [N] Good trading with you. Good luck in your travels.
+261 [P] Bye.
+270 [N] Glad to have you back. Can I interest you in something else?
+### ecncfol |  =  | пол по прототипу: ?
+100 [D] You see a New Canaan refugee.
+101 [D] You see a New Canaan child.
+102 [D] You see a dusty New Canaan survivor hauling a whole life's belongings south.
+103 [D] You see a New Canaan child, walking because the grown-ups are, in worn-out shoes.
+110 [N] You. Of all the people in the wasteland, God sends you. Do you know who we are, Scourge? No. You never looked at our faces. Bishop Mordecai warned them, years ago, that mercy without wisdom would be the death of us. // He was right, and you proved it, and then you cut him down too. You put our whole flock in the dirt, even the children. These behind me are all that's left. We won't raise a weapon to you. We've buried enough. But hear me. There is a judgment coming that no radiation suit will turn aside.
+111 [N] Peace, traveler, or what passes for it now. If you're looking for Bishop Mordecai, you're too late. He's dead. We never learned who did it. He told us the way often enough, so we walk on without him. What do you want of us? We have nothing to give you.
+112 [N] You. You walked with us a while, back up the road, when the Bishop still led us. He's dead since. He brought us out of New Canaan and fell a few days short of home. We walk on without him, because there's nothing else to do. What do you want?
+113 [N] Still walking. What is it?
+116 [N] You again. Say it, and be gone.
+200 [P] How did it come to this?
+201 [P] Where are you taking them?
+202 [P] Let me help you on your way.
+203 [P] Go with God.
+204 [P] Uh, sorry. Let me ask something else.
+300 [N] You want me to *say* it? To recite our dead back to their murderer? You came into a town that had never done you harm, a town whose whole sin was letting the ghoul pray beside the priest, and you emptied it. House by house. They'll call you the Scourge of God, as though the Almighty would stoop to use a thing like you for a rod. Maybe He would. That's the cruelest part.
+301 [N] Does it matter now? Fire, hunger, the gun. One of them came for us, and the walls didn't hold. The Bishop always said a city built on hope alone would fall. He took no joy in being right. Neither do we.
+310 [N] Well, south, to Salt Lake, and down. The Bishop always said our fathers sealed themselves in Vault Seventy, under the great Temple, when the bombs fell. He kept the way there in his head. We'll find the doors without him, or we'll die looking. Either way, we're going home.
+320 [N] It changes nothing. Not what you did, and not what became of us. But the children will eat tonight. Go on ahead of us.
+321 [N] Bless you, traveler. The Bishop would have said something fine about it. I'm no bishop. Thank you. The children will eat tonight, and if we reach the vault, there'll be a place in it that remembers you.
+140 [F] Speak to the Bishop. He speaks for all of us.
+141 [F] Keep walking, don't look back. That's what he told us.
+142 [F] South. Always south. The Bishop knows the way.
+143 [F] Water's low. We'll manage.
+144 [F] You killed the Bishop. Keep away from us.
+150 [F] Are we there yet? The Bishop says not yet.
+151 [F] My feet hurt. I'm not crying though.
+152 [F] The Bishop says there's a door in the ground with a whole town inside it.
+155 [F] The Bishop isn't walking with us anymore. Momma says he went on ahead.
+156 [F] Nobody sings on the road now. Nobody wants to start.
+157 [F] Momma! Momma, it's the bad one!
+158 [F] [The child goes very still and won't look at you.]
+159 [F] [The child hides behind the brahmin.]
+700 [N] Hello there. We're only walking south, all of us. You can walk a little way with us, if you like. Nobody's in a hurry anymore.
+701 [Pd] You hungry? Me got food. You take.
+702 [Pd] Bye, walking people.
+### ecncmor |  =  | пол по прототипу: ?
+100 [D] You see an old man leading a ragged column of refugees.
+101 [D] You see Bishop Mordecai.
+102 [D] You see New Canaan's old bishop on a staff, his human and ghoul flock behind him.
+111 [N] Peace, traveler, or what passes for it now. These people are what's left of New Canaan. The 215 came as they always swore they would, and we were farmers and widows with three good rifles between us. The wall held an hour. An hour was long enough to bury the rest of my life. What do you want of us? We have nothing to give you.
+112 [N] You've heard how we ended, or had a hand in it. The prophet's quarrel and mine, that I swore should never come to blood, it came to fire in the end, and the fire didn't care which of us was right. // New Canaan ate itself, and the wasteland picked the bones. These are the ones who wanted no part of any of it. I'm taking them somewhere the arguments can't follow. It is a long way, and I am old.
+113 [N] A face from the living world. New Canaan is gone. Ash and glowing bone, like New Jerusalem before it. I have watched two holy cities die now. A man should not live so long. These few are what remain of the congregation. I lead them because there is no one else left to do it. Ask what you'll ask, and then let us walk.
+114 [N] Still here. Still walking. What is it?
+301 [N] Jackson's mob hit us at dawn, from the east wall and the junkyard both. We fought, God knows we fought, old men on the parapet with hunting rifles, but you cannot hold a wall long against forty desperate men who've nothing left to lose. // They took the stores, fired the granary, and moved on to the next fat town down the line. Jeremiah's people went east to lick their wounds and dream of vengeance. I took the ones who'd had enough of walls.
+305 [N] Jackson's mob hit us at dawn, from the east wall and the junkyard both. We fought, God knows we fought, old men on the parapet with hunting rifles, but you cannot hold a wall long against forty desperate men who've nothing left to lose. // They took the stores, fired the granary, and moved on to the next fat town down the line. Jeremiah was already in his grave; there was no prophet left to lead anyone east. So I took them all, the ones who'd had enough of walls and the ones who had nowhere else to go.
+302 [N] Everyone knew of the rift between the prophet and me. I always swore it would stay a war of words. I was a fool. Steve's people came through the junkyard wall with guns, the church went up like a torch, and after that there was no town left to argue over, only survivors and smoke. Pride, and fire. The same sins that killed the last city.
+303 [N] Does the how of it matter, in the end? The world is a machine for ending holy things. New Jerusalem to the raiders, New Canaan to the flames. I've stopped asking why God allows it and started asking only where He wants the survivors to go. And to that, at least, I have an answer. Ask me, if you care to hear it.
+304 [N] Slowly. That is the worst of it. No wall breached, no torch thrown. The 215 sat on the rail line and the wagons stopped coming. We rationed, then we prayed, then we buried. Jeremiah promised the Lord would provide. The Lord provided a long road south.
+310 [N] South. Home, the only home older than the two God's taken from us. Before there was a New Canaan, before even New Jerusalem, our fathers went down into a shelter beneath the great Temple in Salt Lake City, the vault marked Seventy. // A hundred years of fire and fallout, and its doors held. We came *up* out of that vault two lifetimes ago, so full of hope we thought we'd never need it again. So we go back down. // If the Lord is merciful, the Temple's ruins still hide the door, and the door still answers to the faithful, and there is clean air and dry stone enough beneath it to begin a third time. And if He is not merciful... well. We will have died walking toward something.
+205 [P] And how will you LIVE, where you're going? What's left to live ON, out there?
+330 [N] You ask the right question, the one the young prophet never asks, because his answer is a gun. I've heard what Jeremiah's people do out east. They sit in the hills above Jericho and bleed its water caravans, taking at the point of a rifle what they're too proud to make. That is a slower kind of dying, and a damned one. // We will not take. We will *make*. A vault is a machine built for exactly this, to keep men alive with no world left outside it. Ours fed our grandfathers for more than a hundred years. It has slept sixty years and it will be sick and stubborn, but machines can be mended, and we were always a people who mended things. // And there's the Salt Lake. Salt. The waste needs it to keep meat through a winter, and we will be sitting on a sea of it. Salt to trade, salvage to trade, Salt Lake's bones and New Jerusalem's both. // We will deal *honestly* with whatever caravans still run that road, the way New Canaan always did. // Let the prophet play robber-baron in the eastern hills. We came into this world with our hands, not our teeth. We'll leave it the same way.
+331 [N] You ask the right question, the one the young prophet never asked, because his answer was always a gun. In the end, he got the answer he preached. But the waste is full of men who live his way: gangs on the rail line, raiders who sit above the water and bleed the caravans, taking at the point of a rifle what they're too proud to make. That is a slower kind of dying, and a damned one. // We will not take. We will *make*. A vault is a machine built for exactly this, to keep men alive with no world left outside it. Ours fed our grandfathers for more than a hundred years. It has slept sixty years and it will be sick and stubborn, but machines can be mended, and we were always a people who mended things. // And there's the Salt Lake. Salt. The whole waste needs it to keep meat through a winter, and we will be sitting on a sea of it. Salt to trade, salvage to trade, Salt Lake's bones and New Jerusalem's both. // We will deal *honestly* with whatever caravans still run that road, the way New Canaan always did. // Let the raiders play robber-baron in the hills. We came into this world with our hands, not our teeth. We'll leave it the same way.
+321 [N] Bless you, traveler. Bless you. There's little enough kindness left on these roads, and you've spent some on people who can do nothing for you in return. May your road be shorter than ours and your walls stand longer. If we reach the vault, if there's a New Canaan a third time, down in the holy dark, there'll be a place in it that remembers your name. Go with God, friend.
+115 [N] New Canaan did not fall to fire. It fell to an empty rail. The 215 sat on the line and waited, and one by one the caravans stopped, and the water went to the children first, and then to no one. A city of the faithful, and the Lord let it starve behind its own walls. At Vault 70 we will feed ourselves or die trying. We will not sit and wait to be strangled a second time.
+700 [N] Walk with us a while if you like, child. Or don't. It makes no difference now who is clever and who is not. We are all of us just walking.
+701 [Pd] Me got food. All food. You take. Babies hungry.
+702 [Pd] Bye, tired old man.
+200 [P] How did it come to this?
+201 [P] Where will you take them?
+202 [P] Let me help you on your way.
+203 [P] Go with God.
+204 [P] What now?
+7700 [N] Ask what else you'll ask. We won't get there any sooner standing here.
+### ecncpg |  =  | пол по прототипу: ?
+100 [D] You see a powder ganger.
+102 [D] You see a twitchy raider with a stick of something explosive tucked behind the belt.
+150 [F] Boss does the talkin'. I do the shootin'.
+151 [F] You want words? Go see the man in charge.
+200 [N] Far enough, stranger. This road's ours today, and you look like you're carryin'. Now, we can do this the hard way, or you can make it worth our while to let you walk.
+201 [P] Let's talk prices. I think we can reach a number.
+202 [P] You really don't want this fight. Walk away.
+203 [P] You've got wounded. I'm a medic. Let me patch them up and we call it even.
+204 [P] Half your guns are jammed and your armor's held together with wire. Let me fix them and we're square.
+205 [P] Here's my counter-offer. [Attack]
+206 [P] Uh, on second thought, forget it. [Leave]
+210 [N] All right. You're more use to us breathin'. Go on, get, before I change my mind.
+211 [P] Pleasure doing business.
+212 [Pd] Me go.
+220 [N] Hah! You've got brass, and a tongue to match. Me and the boys, we know when we're beat by a better hustler. Road's yours, no charge.
+221 [P] [Continue]
+230 [N] You must think we crawled out from under a rock yesterday. Nice try. Real nice. Boys, light 'em up.
+700 [Pd] Me fix hurt men. Me good at fixing.
+701 [Pd] Me fix broke things!
+702 [Pd] Me smash!
+703 [Pd] Me go now.
+704 [Pd] Good! Bye!
+### ecncrpat | Patrol Guard = Патрульный охранник | пол по прототипу: ?
+100 [?] Must warn the Army!
+101 [?] Must warn Hoover Dam!
+102 [?] Wasteland scum...
+103 [?] Degenerate filth...
+104 [?] Time to weed out more wasteland trash... Die!
+105 [+/F] What are you doing around Hoover Dam?
+106 [?] What is your business near Hoover Dam?
+107 [?] This is part of the NCR territory.
+108 [?] Watch yourself.
+109 [?] Hoover Dam is not a sanctuary for *everyone.* So move on.
+110 [?] Your kind belongs at Dogtown.
+111 [+/F] I suggest you go there now.
+112 [?] Hello, citizen.
+113 [?] Anything we can do for you, citizen?
+114 [?] Do you need an escort to Hoover Dam?
+115 [?] What are you doing so far from Hoover Dam, citizen?
+116 [?] We were worried you might have been hurt, citizen.
+### ecncvg |  =  | пол по прототипу: ?
+100 [D] You see a Van Graff trader.
+102 [D] You see an expensively armed Van Graff out of Redding with a death-merchant's smirk.
+150 [F] Ah, deals go through the boss.
+151 [F] Talk to the one with the good coat.
+160 [F] Well, well. NCR's got paper out on you, don't they?
+161 [F] That's a bounty walking, boys.
+162 [F] You're worth more to us than anything in the cart, wanderer.
+200 [N] Van Graff, of Redding. Guns, ammo, chems. If it kills, maims, or gets you high, we've got it, and we'll take damn near anything in trade. Care to browse?
+201 [P] I'd like to see the goods.
+202 [Pd] Me trade.
+203 [P] Nah, not today, thanks.
+204 [Pd] No. Bye.
+210 [N] Pleasure. Tell 'em the Van Graffs sent you, or don't, we don't much care. Safe travels.
+211 [P] Thanks. Likewise.
+220 [N] Now hold on. Word is the NCR wants you, and wants you bad. We've no love for the NCR, but a bounty's a bounty. Give us a reason not to collect.
+221 [P] A better reason than any bounty: I'll pay you more than the NCR will.
+222 [P] You have no idea who you're pointing those at. Last crew that tried is fertilizer.
+223 [P] You can try to collect. [Attack]
+224 [Pd] [Attack]
+230 [N] You know what, the bounty's not worth the trouble. Get the hell out of here before we reconsider.
+231 [P] Smart call.
+232 [Pd] Me go now.
+240 [N] Ha! Fertilizer, huh? Friend, I've called bigger bluffs than yours, and look at you, shaking. Boys, collect.
+241 [P] [Continue]
+250 [N] That's it? The NCR's paper is worth more than everything you're carrying, and we didn't even have to haggle *them* down. Van Graffs don't get sold cheap. Boys, collect.
+7500 [Pd] Me kill lots of men. You go away!
+7100 [P] Death merchants. You people make me sick.
+7101 [N] Then why are you at our cart? Sick folks buy plenty, friend. Browse or walk.
+### ecnomad | Nomad = Кочевник | пол по прототипу: ?
+100 [D] You see a nomad.
+101 [F] Hello, you look new around here.
+102 [F] You should talk to the chief.
+103 [F] I don't think it is as hot today as it was yesterday.
+104 [F] So what's life like in the city?
+105 [?] Infidel!
+106 [?] Why do you attack us?
+107 [?] I will defend the tribe with my life!
+108 [?] How dare you violate our hospitality!
+109 [?] Be gone!
+110 [?] Leave us.
+111 [?] We are a peaceful tribe.
+### ecnomchf | Nomad Chief = Вождь кочевников | пол по прототипу: ?
+100 [D] You see a nomad chieftain.
+101 [D] He appears to be a nomad chieftain.
+102 [D] By his dress and the way he carries himself, he must be a leader of some sort.
+103 [N] Ah, a traveler. Be welcome to my humble tent. Take shade from the unending heat of the land.
+104 [P] Thank you; I graciously accept your offer of shade.
+105 [P] I must decline your offer. I am just passing through.
+106 [Pd] Ooga.
+107 [N] Be welcome, then. We have long been away from the 'civilized' lands. We are in need of\ncertain items. Perhaps we might be able to trade?
+108 [P] What do you have to trade?
+109 [P] I have nothing to trade. Sorry.
+110 [N] Perhaps another time, then? May your travels be free of danger.
+111 [P] Thanks. Bye.
+112 [N] How unfortunate. Then rest and be welcome in my camp.
+113 [P] Thank you. Bye.
+114 [N] My offer of shade has come too late for you. The sun must have boiled away words from your\nbrain. I must be kind to those less fortunate than I. Stay as long you like in my camp, dimwitted one.
+115 [Pd] Bye.
+116 [?] Infidel!
+117 [?] Why do you attack us?
+118 [?] I will defend the tribe with my life!
+119 [?] How dare you violate our hospitality.
+120 [?] Be gone!
+121 [?] Leave us.
+122 [?] We are a peaceful tribe.
+200 [N] Ah, a traveler. I am sorry that we have no tent from which you may take shade from the unending heat of the land. Do rest a moment, so that we may talk.
+201 [P] Thank you; I graciously accept your offer.
+202 [N] How unfortunate. Rest a moment then; you are welcome among us.
+203 [N] I do hope you found what you needed. Anything else?
+204 [P] Not today. I must be going.
+### ecnomsha | Nomad Shamon = Шаман кочевников | пол по прототипу: ?
+100 [D] You see a nomad shaman.
+101 [D] He appears to be a nomad shaman.
+102 [D] The strong smell of herbs cling to this one's clothing.
+103 [N] Hello, stranger. I am the tribe shaman. I am skilled in the art of healing.
+104 [N] Hello again.
+105 [P] I am in need of healing.
+106 [P] Can you combine the Xander root and the Broc flower?
+107 [P] Bye.
+108 [Pd] Ooga.
+109 [N] Be still and I will examine you.
+110 [P] [CONTINUE]
+111 [?] I have found these afflictions.
+112 [P] Can you help me?
+113 [?] I can perform the following for a price:
+114 [P] Please extract the poison from my body.
+115 [P] Please heal me.
+116 [P] See what you can do for my broken limb.
+118 [N] You have been healed.
+121 [P] I am in need of more of your skills.
+122 [P] Thank you; I feel much better. Bye.
+123 [?] My skills are limited, and I cannot help you any further in this area.
+125 [?] You do not require this type of healing.
+127 [+/N] Ahh...You are familiar with the healing properties of these two plants. It will only cost\nyou
+128 [P] Please combine the two plants for me.
+129 [P] Maybe later, bye.
+130 [N] [You watch as he carefully crushes and combines the two plants, and then hands you precisely\nmeasured doses of the powder.]
+132 [N] You seem to be short on cash. Return later when your purse is fatter.
+133 [P] [END]
+134 [N] I do not have time for such nonsense. Leave!
+136 [?] [Poisoned]
+137 [?] [Injured]
+138 [?] [Radiated]
+139 [?] [Crippled]
+140 [?] Cure poison,
+141 [?] Fix crippled limbs,
+142 [?] Healing $
+143 [?] Infidel!
+144 [?] Why do you attack us?
+145 [?] I will defend the tribe with my life!
+146 [?] How dare you violate our hospitality.
+147 [?] Be gone!
+148 [?] Leave us.
+149 [?] We are a peaceful tribe.
+150 [+/N] and I will combine the two for you.
+### ecoutcst | Outcast = Изгой | пол по прототипу: ?
+100 [?] Do not run.
+101 [?] We are your friends.
+102 [?] Do not attack.
+103 [?] Sucker.
+104 [?] Leave us!
+105 [?] Unclean!
+106 [?] Go away!
+### ecpedlr |  =  | пол по прототипу: ?
+100 [D] You see a traveling merchant.
+101 [D] A stooped man in a dust-caked coat, with a pack brahmin and a cart of red bottles. His face is oddly slack, and he keeps to the shade.
+102 [F] Nothing more to say to you.
+103 [F] Move along. You're bad for trade.
+104 [F] Go on, now. I've customers waiting.
+110 [N] Well met on a hard road, friend. You've the grey look of the wastes about you, and lucky for you, I'm the cure. Rad-Away. Rad-X. But not the swill they peddle in the towns. *Mine.* Ten times the potency, half the sickness. I ought to know. I'm the chemist who first cooked the stuff, before the bombs. Now, how many rads standing between you and a clean grave?
+120 [N] You again. Still upright, I see, no thanks to any town's watered-down poison. Ready to buy proper medicine this time?
+111 [P] What compound are you binding the particles with? And have you licked the side effects, the headaches, the hair loss?
+112 [P] Rad-Away was cooked up before the war. If you made the first batch, that would make you a very old man indeed.
+113 [P] That isn't skin on your face. That's a mask.
+114 [P] How much for this "potent" Rad-Away of yours?
+115 [P] Uh, never mind. Just passing through.
+130 [N] Ah... a learned one. The binding agent is... proprietary. Trade secrets, you understand. What matters is fewer side effects. Far fewer. That's all a customer needs to know.
+140 [N] I *read* the formula. In an old journal. Salvage. Does the medicine work or doesn't it? Are you buying, or are you here to count my wrinkles?
+150 [N] [He names a number that could buy a rifle.] Steep, you're thinking. Steep against what... a slow rotting death? Cheap. And I'll knock a little off, seeing as I like your face.
+151 [P] Whoa. That's robbery.
+160 [N] Well? Buying, or wasting my daylight?
+161 [P] You're a fraud. This "medicine" of yours is poison, and you know it.
+170 [N] A *fraud*? I'll not stand here slandered by a stranger who couldn't cook water. Go on. The wagon's closed to you.
+171 [P] Gladly.
+180 [N] Clever. Fine. It's rot in a bottle. Costs me nothing, does nothing. But here's a thought for a sharp one like you. I can't be everywhere. Ride with me, sell down the far roads, and we split the take. Half to you. Nobody out here checks a dead man's medicine.
+181 [P] No. Pack up and get off the road. For good.
+182 [P] A share's a share. Deal.
+183 [P] You won't sell another dose.
+184 [P] Hm. I'll leave it. For now.
+190 [N] [His hand drifts toward the coat.] You've a keen eye. Keener than's healthy.
+191 [P] Take it off.
+192 [P] Keep your secrets... for now.
+200 [N] [He peels it away: the face of a ghoul, older than the war.] There. <WARYEARS> years hawking hope to the dying. The bottles don't cure a thing. They make the rot come *faster*. I sell to the towns the rads have already broken, the ones desperate enough to trade their guns for a lie. Easier than digging. So what do you mean to do about it, wastelander?
+210 [N] Aye. Maybe I'm tired of peddling anyway. I'll dump the batch and turn honest, or turn nothing at all. You'll not see this wagon again.
+211 [P] See that I don't.
+220 [N] A partner. Been a long while. Here, your first cut, on faith. The far roads are full of the desperate, and the desperate pay.
+221 [P] [Take the caps.]
+230 [N] [His hand closes on a blade.] Then you're a problem. And problems get buried out here.
+231 [P] [Attack.]
+240 [F] Well, road's yours. I'm done with it.
+241 [F] See you on the far roads, partner.
+900 [Pd] Me go now.
+### ecpjhexr | PJ Hexer = PJ Hexer | пол по прототипу: ?
+100 [D] You see a doorman.
+101 [D] You see PJ Hexer.
+102 [D] This guy could be a doorman. Or a janitor.
+200 [+/F] Hello there! Welcome to the Den of Lost Luck! Excuse our dust, we're still renovating.
+201 [F] I prefer meeting people face-to-face.
+202 [F] I'm actually the janitor of this place. Bartholomew is the bouncer.
+203 [F] Have you ever seen a living horned kangaroo? Me neither.
+204 [F] One of our customers claims to be the last talking deathclaw.
+205 [F] *cough* Is there some sort of virus on the loose? *cough*
+206 [F] *sniff*
+207 [F] You can never have too many bottlecaps.
+208 [F] How do you like our place?
+209 [F] Welcome to the oasis!
+210 [F] I once saw Bartholomew blowing someone's brains out. You don't wanna mess with him.
+211 [F] The previous owner of this casino was some guy called Gizmo.
+212 [F] This place sets the new bar for feature creep.
+213 [F] Have you seen the old janitor team anywhere around here?
+214 [F] What's a single decade of waiting compared to an eternity of joy?
+215 [F] We hope you enjoy how we refurbished the place.
+### ecplanr | Subterranean Spore Plant = Подземная спороноска | пол по прототипу: м
+100 [D] You see a subterranean man-eater plant.
+101 [D] These plants aren't just harmful to other plants. They also have the ability to attack humans and other creatures.
+102 [?] This type of a spore plant is found only underground.
+103 [?] You notice these plants have poisonous spikes - better handle with additional care.
+200 [F] *SNAP*
+### ecplant | Spore Plant = Спороноска | пол по прототипу: ?
+100 [D] You see a menacing man-eater plant. Its sharp, jagged teeth glisten as it sways in the wind.
+101 [D] Beware of these deadly plants! Not only do they pose a threat to other vegetation, but their insidious nature allows them to attack unsuspecting humans and creatures.
+102 [?] These plants exhibit a peculiar mutation. It's highly unlikely that such a mutation occurred naturally; there might be something more sinister at play.
+103 [?] Aside from their aggressive behavior, there doesn't appear to be anything out of the ordinary about these plants.
+200 [F] *SNAP*
+### ecpowdr |  =  | пол по прототипу: ?
+100 [D] You see a man in a sooty work coat, dynamite in his belt.
+102 [D] You see the Powder Gang's foreman with powder-burned hands. His sleeve bears a torn NCR work-crew patch.
+103 [D] You see a ragged bandit with a laborer's build.
+104 [D] You see a powder ganger with a crowbar and a bandolier of dynamite.
+310 [D] The ganger slaps your hand away from his powder. "Touch my sticks again and you'll go up with 'em."
+320 [F] Look, talk to the foreman. We just hold the line.
+200 [N] Far as you go on this stretch without payin'. This here's our line. Two hundred caps buys you passage. Or you can turn around and walk the long way, with the damn geckos.
+205 [N] You again. Same damn rule as before. Toll to pass this stretch, or take the long road.
+206 [N] You've squared the toll. Go on through, and tell the caravans the rail's still ours.
+210 [N] We're pullin' off the line, like you said. Yard work beats robbin' folk. Safe road to you. For once we mean it.
+201 [P] Who are you people?
+202 [P] Why are you robbing the rail line?
+203 [P] [Pay the 200-cap toll.]
+204 [P] You're better than robbing the poor. Find honest work instead.
+207 [P] I'm not paying you a thing.
+208 [P] [Attack.]
+209 [P] Okay, never mind. I'll go.
+230 [N] They call us the Powder Gang. Used to have a prouder name. NCR Rail, Section Crew Nine. Now we're just the poor bastards holdin' the road we built.
+231 [P] The road you built? Can you explain that?
+232 [P] Never mind who you are.
+260 [N] The Republic laid these rails to move soldiers and salt east, fast. Us? We're the ones who did the layin'. Tunnel crews. Powder monkeys. Spike gangs. We blasted the cuts through solid rock and drove the spikes from here to the Dam. // Then the damn war with the tincans went long, the treasury went dry, and one payday just... didn't come. Nor the next. Turns out there's always coin for rifles, and never a dollar for the men who built the road the rifles ride on. So we kept the blastin' powder they handed us, and we take our wages off the line. Call us a gang if it suits you. We were a *work* crew first. Nobody up in the capital remembers that part.
+261 [P] [Continue.]
+280 [N] Smart. Go on. And hey, you see a paymaster in a clean coat out there, you tell him Section Nine says hello.
+281 [P] Yeah, I'll tell him.
+300 [N] Honest work. Word come down the line the Junction's runnin' freight again, and the yards at Dogtown are hirin' hands who know powder and track. Maybe we've robbed enough poor travelers to last us. All right. We'll strike the powder and walk to the yards. Go on through, and thanks. Nobody's pointed us at honest work in a long while.
+301 [P] Hey. Good luck at the yards.
+305 [N] Pretty words don't fill an empty belly. I've heard all the goddamn promises the Republic ever broke. The toll stands.
+306 [P] [Back off.]
+290 [N] That's a hard way to talk to hungry men holdin' dynamite. Last chance to be reasonable!
+291 [P] [Fine. Pay the 200-cap toll.]
+292 [P] There's honest work out there. Take it instead.
+293 [P] Get out of my way. [Attack.]
+294 [P] ...All right, all right. I'll take the long road.
+295 [N] Then we do this the old way. Light 'em up, boys!
+296 [P] [Fight.]
+9800 [Pd] Me no pay. Is my road too.
+9801 [Pd] Me go other way.
+9802 [Pd] Move or me hit! [Attack.]
+7500 [Pd] Why you rob train road?
+### ecprsgng
+100 [?] Ah! Another recruit.
+101 [?] Join or die!
+102 [?] Be all you can be.
+103 [?] The few, the proud, the mercenaries.
+104 [?] Join us!
+105 [?] 4F.
+106 [?] Time to look elsewhere.
+107 [?] Go join the Navy.
+108 [?] Damn!
+109 [?] Whoa! Look at the time, I gotta go!
+110 [?] Recruit.
+111 [?] Sergeant.
+### ecranger | Ranger = Рейнджер | пол по прототипу: ?
+100 [D] You see a group of well-armed travelers.
+101 [D] They're still well-armed strangers.
+102 [D] They have clean, well-polished weapons and are wearing some kind of badge on their chests.
+103 [F] We're looking for slaver patrols. Seen any, stranger?
+104 [F] Greetings stranger. Sure hope you're not a slaver - for your own sake.
+105 [F] Nice meeting you, stranger. Don't mind us and there won't be any trouble.
+106 [F] We're the NCR Rangers - we make the world a better place. Just thought you'd like to know.
+107 [F] We're Rangers. Killing slavers is our business.
+108 [?] Damn, slave-lover. You're gonna die hard!
+109 [?] Shit - I warned you!
+110 [?] Your type ain't needed around here - so die.
+111 [?] Always the guns. Doesn't anybody just surrender anymore?
+112 [?] Well, that's it - open season!
+113 [?] Uh -- I'll go get reinforcements. Don't move!
+114 [?] "We can take 'em," he said. Sure!
+115 [?] Ow-ow-ow-ow-ow!
+116 [?] Crap! I'm out of here!
+117 [?] I'm not dying for this!
+118 [N] I see you got a tattoo there -- the mark of the slavers. You wouldn't be a slaver now, would you?
+119 [P] Yes.
+120 [P] No.
+121 [N] Too bad - for you. We're the NCR Rangers. Ever heard of us? We kill slavers.
+122 [N] You are such a lying sack of shit. Take 'em!
+123 [N] Greetings, stranger. We're the NCR Rangers. Who be you?
+124 [P] None of your business.
+125 [N] Say, I've heard that name. You're a Ranger, aren't you?
+128 [N] Fine, be anti-social. At least you're not a slaver. Goodbye.
+129 [N] Pleased to meet you, fellow Ranger. Keep your eyes clear for trouble. See you around.
+### ecrhfoe | Hook Marauder = Мародёр Крюков | пол по прототипу: ?
+100 [D] You see a marauder.
+102 [D] He's a grimy, bloodied raider from a rival outfit. He's busy fighting the Rusty Hooks.
+105 [D] The Rusty Hooks saw you fighting on their side. Your reputation with them has improved.
+### ecrhpat | Rusty Hooks Patrol = Патруль Ржавых Крюков | пол по прототипу: ?
+100 [D] You see a Rusty Hook patroller.
+102 [D] A raider in a grimy old flight suit, with a hook branded on the gun strap. You're being sized up.
+105 [D] The Rusty Hooks shake you down and pocket your caps.
+150 [F] Hold it! This here's Rusty Hook turf.
+151 [F] You're a hell of a long way from anywhere smart to be, scavver.
+152 [F] Keep them hands where I can see 'em!
+200 [+/N] You deaf? This is Rusty Hook country. Everything from here to the big dishes belongs to us. Friendly advice, and I only give it once. Clear out and find somewhere else to snoop around.
+201 [P] Take it easy. I'm new around here. What is this place, anyway?
+202 [P] Hold on. I'm carrying good loot. Maybe we can trade?
+203 [P] Here's a counter-offer. How about I shoot you in the face?
+204 [P] Fine. I'm leaving.
+205 [Pd] Me new here. What this place?
+206 [Pd] Me shoot you face!
+207 [Pd] 'K. Me go.
+210 [N] Fresh meat, huh? All right, seeing as you asked nice. That's Bloomfield up the ridge, old space center, big damn rocket and all. The Hooks run it now. You want through the gate, you pay the toll. And stay out of the dry creek beds. Hag snakes nest in 'em, and gettin' bit ain't even the bad part.
+211 [P] Hey, appreciated. I'll be on my way.
+212 [Pd] Okay. Me go now.
+220 [N] What're you, writing a book? None of your damn business. You got ten seconds to turn around and start walking.
+221 [P] All right, all right. Going.
+222 [P] How about no?
+230 [N] That so? You don't smell like a chiseler. We don't deal out here. Haul it to the Bloomfield gate and tell 'em Patch sent you. They'll hear you out. Now get the hell off my patrol route.
+231 [P] Uh, sure. Will do. Thanks.
+240 [N] Matter of fact, we run a toll out here too. How about you hand over some of that "good loot", caps'll do fine, and we let you keep breathing?
+241 [P] [Hand over some caps.]
+242 [P] Ha. Not a chance.
+250 [N] Smart. Pleasure doin' business with you. Now clear out, and if I catch you snoopin' around here again, the price goes up.
+251 [P] I'm going, I'm going.
+260 [+/N] [The circle tightens a step.] Well now. Boys. Look what wandered off the road all by its lonesome.
+261 [P] [They're spreading out around you.] Whatever you're thinking, boys, say it out loud.
+262 [N] What're we *thinkin'*? We're thinkin' Kyle's a long walk that way, an' out *here* it's just us an' a real pretty piece o' trouble with nobody to hear it holler. We're thinkin' you're gonna be *real* friendly, or we're gonna find out how friendly the hard way. Which is it, sweetness?
+263 [P] Count the guns, genius. Four of you, and I'm still standing here relaxed. That should worry you. Do the math, walk away, and nobody has to explain to Kyle why the patrol came back short.
+264 [P] [Draw on them. This ends now.]
+265 [P] [Back away, slow, hand on your weapon.]
+266 [N] Ahh, she ain't worth the damn holes, boys. Go on, get. An' quit makin' the Hooks look like amateurs. [They peel off.]
+267 [P] [Go, and don't turn your back until they're gone.]
+268 [P] [Name a price.] Easy, boys. Nobody has to bleed for this, and you've got caps, don't you. Let's do business like grown men.
+269 [N] Ha! Now *that's* a first. Awright, awright. Caps it is. [They pay and wave you on down the road.] ...Ride safe, lady. An' if you're workin' this stretch regular, the Hooks'll know where to find you. Beats robbin' folk. Marginally.
+270 [N] [Behind him somebody works a bolt.] Naw. Naw, I know that voice. That's the voice a fella uses right before he talks somebody outta somethin': caps, guns, a wife. I been talked at by better'n you, scavver, an' I got goddamn scars off all of 'em. You just spent every bit of friendly I had on me.
+271 [P] [Say nothing. Let him finish.]
+900 [Pd] Me go now.
+272 [N] You start to name a price, but you've already sold all you had to sell today. The patrol loses interest.
+29160 [N] Damn! Here, take it, all of it. Boys back at the Hook'll hear about you.
+29161 [N] Huh. That's it? Here, few caps. Don't spend 'em all at once.
+29162 [N] [He laughs and keeps his caps.] Pay? This is Rusty Hook land. We don't pay tolls, we take 'em.
+160 [+/F] Easy, easy. It's the boss!
+161 [+/F] ridin' out, reportin' all quiet.
+7100 [P] Hope you choke on them.
+### ecsammy |  =  | пол по прототипу: ж
+100 [D] You see a cheap looking tramp.
+101 [D] You see Sammy, Brutor's girlfriend.
+102 [D] A voluptuous woman.
+200 [+/F] Uh... you shouldn't talk to me.
+201 [?] Eh... What?
+202 [?] Brutor saved me from Diablos.
+203 [?] I'm Sammy, Brutor's girl. Now git!
+204 [?] He hits like a hammer.
+205 [?] He'll kick our asses if you don't stop talking to me.
+206 [?] Brutor has a plan for this town. A *big* one. He's gonna be the king and I'll be his queen.
+207 [?] Beat it bitch, he's mine!
+300 [+/F] I know he's not in Heaven but down in Hell.
+301 [?] I went for his smarts.
+302 [?] What will I tell his mother?
+303 [?] I'm not paying for the funeral.
+304 [?] He was an asshole but I loved him.

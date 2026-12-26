@@ -1,0 +1,1 @@
+{100}{}{The air is thick with the acrid stench of decaying refuse, while noisy pipes occasionally shake the walls and floor.}

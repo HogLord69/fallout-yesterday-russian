@@ -1,0 +1,413 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Ailis McLafferty=Айлис Маклафферти; Ailis=Эйлис; All=Все; Brotherhood=Братство; Bunker=Бункер; Can=Банка; Dave=Дэйв; Devon Hill=Девон Хилл; Don't=Не пасс; Downtown=Центр города; Enzo Giordano=Энцо Джордано; Enzo=Энцо; Excellent=Отл; Ginger Flowers=Джинджер Флауэрс; Ginger=Джинджер; Good=Хорош; Intelligence=Интеллект; Leave=Выйти; Lizzie=Лиззи; Major Jack Fleming=Майор Джек Флеминг; Major Jack=Майор Джек; Mallet McBride=Маллет Макбрайд; Mallet=Киянка; More=Далее; Mutant=Мутант; Otto=Отто; Rim=Колёсный диск; Sugar=Шугар; The=Автомобиль; Watch=Часы; Well=Колодец; West=Запад; You=Вы
+### hdlizzie | Lizzie = Лиззи | пол по прототипу: ?
+100 [D] Lizzie licks your hand and goes on about her business.
+### hdmajor | Major Jack = Майор Джек | пол по прототипу: ?
+100 [D] You see a middle-aged man, wearied by the scars of war, exuding an imposing presence.
+101 [D] You see Major Jack Fleming, the seasoned commander of the Hoover Dam NCR troops and the Governor's right-hand man.
+102 [D] You see a veteran of the NCR-Brotherhood War.
+103 [D] You see a war veteran, his face cut by shrapnel and one arm stiff from the bomb.
+150 [D] Having assisted Major Jack with dog grooming, you realize a more substantial reward might have been possible if not for your perceived lack of intelligence.
+151 [F] Show the ledger to Dodge.
+152 [D] You've betrayed Pierre and the former Brotherhood engineers to Major Fleming.
+153 [F] Let's do this!
+154 [F] Thanks for savin' my skin. We failed to arrest Ailis but good riddance to her! Go talk to Dodge. I'll see you around, hero.
+155 [F] Thanks for helpin' me arrest Ailis. Go talk to Dodge. I'll see you around, hero.
+156 [?] Thanks for helpin' me bust Fearsome Threesome. I'll see you around, hero.
+200 [N] Halt! Identify yourself.
+201 [+/P] I'm
+202 [+/P] . Here in peace.
+203 [+/P] It's me,
+204 [+/P] . Who are you?
+205 [P] Your executioner, old man!
+206 [P] No one. Just passing through.
+230 [N] Impressive stature you've got there. Enjoy boxin'? The army can help. Haha! Just kiddin'. So, who might you be, mutie?
+232 [?] . I had a question...
+233 [?] Nothing important, old man. Farewell.
+260 [N] You seem like a fellow who appreciates a good whiskey. Care for a drink with an old fart?
+261 [P] Sure.
+262 [P] No! Drinking is a sin!
+263 [P] Perhaps another time.
+290 [+/N] Greetin's,
+291 [+/N] . What brings you here? Care to join Major Jack for a drink and war stories?
+297 [+/N] . Good to see a friend of the Dam. Folks here don't forget who stood up for 'em. First round's on Major Jack.
+298 [+/N] Hold up,
+299 [+/N] . Word travels, and yours ain't pretty. Whatever the hell you're after, say it and move along. I've got eyes on you.
+292 [P] Regarding my meeting with Governor Dodge...
+293 [P] Certainly. A drink sounds good.
+294 [P] A war story?
+295 [P] I have some questions.
+320 [N] So there we were, just our platoon and the damn tincans swarmin' all around us. They tore Blair to shreds with gatlin' laser fire at close quarters. We thought we should pick them off with sniper fire. We were in the middle of a dust storm, so we made camouflage capes from old sheets... [The war tale continues...]
+321 [P] [CONTINUE]
+350 [N] Now that you've heard my story, how about sharin' yours with an old wardog like me?
+351 [P] Sure. It all began when I was born in a prison...
+352 [P] I don't have a story, but I do have questions.
+353 [P] I'm short on time. Sorry!
+380 [N] Pleased to meet you. I'm Jack. Some call me "Major."
+381 [P] A major of the NCR Army?
+382 [P] What brings you here? Waging a war?
+383 [P] Could you share more about yourself, Jack?
+384 [P] Where do you come from, Jack?
+385 [P] Pleased to meet you, too. Farewell.
+410 [+/N] So, what brin's you here,
+412 [P] Who are you, exactly?
+413 [P] Where do you hail from?
+440 [N] The Brotherhood of Steel. Came from the mountains to the east. Tough and mean as a storm, those bastards.
+441 [P] How did they get there?
+442 [P] You've fought them, you said?
+443 [P] What did they look like?
+444 [P] I'm sure I've seen some of them out there.
+445 [P] I think I've encountered them. They're at a place called Maxson Bunker now...
+446 [P] Interesting, but I must go.
+470 [N] My brothers in arms. We lost good people...
+471 [P] I mourn their loss. Can you tell me *who* they were exactly?
+472 [P] Who are you fighting out here?
+473 [P] The wages of war. Farewell.
+500 [N] A small survivalist NCR community near the Dam. The name won't rin' a bell.
+501 [P] The Dam?
+502 [P] What role did you play there?
+503 [P] What happened to it?
+504 [P] Whatever. Until next time.
+530 [N] I used to belong to a group known as the Desert Rangers, similar to the NCR Rangers. We protected our town from bandits, ensurin' everyone's safety, until the tincans came...
+531 [P] The tincans?
+532 [P] What happened to the town?
+533 [P] And what are you doing here now? Are you still haunted by the war?
+534 [P] I'll be on my way.
+560 [N] War? Not really. It's been a stalemate. I'm just restin' my old bones, tendin' to brahmin and dogs, and indulgin' in the finer, "spiritual" aspects of life.
+561 [P] Spiritual?
+562 [P] Who were you back then?
+563 [P] Would you consider traveling with me?
+564 [P] Well, enjoy. I'll be back later.
+590 [N] Major Jack Flemin' of the NCR, at your service. Once a sharpshooter for the Desert Rangers, now commandin' the Hoover Dam NCR troops.
+591 [P] Desert Rangers?
+592 [P] So why are you here? Waging a new war?
+593 [P] Would you be interested in joining me?
+594 [P] Major my ass. Buffoon.
+595 [P] It's a genuine honor to meet you. Perhaps we'll talk another time.
+620 [N] They murdered our President. Or maybe it was for personal reasons. Beats me. Accordin' to tincan POWs and their battlecries, their leader was ill or even killed. They sought vengeance against outsider settlements, decidin' to lay waste to our town when they found it.
+621 [P] Did you fight back?
+622 [P] Wars were supposed to be over. What happened?
+623 [P] What was the town's name?
+624 [P] I'll gather more information elsewhere.
+650 [N] Like hell, yes, we fought back. Kept the tincans busy for months, showerin' them with bullets and sniper fire. Decimated them, but their weapons were too advanced, and the town was left in ruins.
+651 [P] What was the town called?
+652 [P] You did all that for your town? You're a hero!
+653 [P] So you came to Hoover Dam. What brings you here now?
+654 [P] Sorry to hear that. Farewell.
+680 [N] The town was burned down. A few survivors scattered across the wasteland, seekin' a new life in settlements. I ended up here.
+681 [P] What do you do now?
+682 [P] Would you consider joining me?
+683 [P] Who were the tincans, and where did they come from?
+684 [P] I'll leave you to your new beginning, then.
+710 [N] Big, heavily armored bastards, with an unhealthy look in their eyes. Fanatics, if you ask me. Carryin' excellent military equipment.
+711 [P] Despite that, you put up a fight?
+712 [P] Sounds tough. Where did they come from?
+713 [P] Sounds like the Brotherhood of Steel from the West Coast. Or perhaps the Enclave. I'll have to do some research on that. Farewell.
+740 [N] If you do, send them my regards. Preferably in .233 caliber.
+741 [P] Aren't you being too harsh? I've seen them resocialize and build a peaceful community, even here in Hoover Dam.
+742 [P] Maybe I will. Depends on whether they start shooting me. See you.
+770 [N] Yup. The biggest concrete structure I've ever seen. We tried to make it run and supply power, but it didn't work. Otto, however, managed it. Good old Otto. Surprised it survived the Great War; I guess the Reds were too busy nukin' our atomic power plants to blow it up.
+800 [N] A damn shame. If folks'd studied power like tis' more, maybe tis' cataclysm never happens. Our ancestors got desperate.
+801 [P] That's debatable. Tell me, who were you back then?
+802 [P] What happened to your hometown?
+803 [P] Well, if it didn't happen, we wouldn't be here. Goodbye.
+830 [N] Maybe some of 'em changed their ways. Could be there's rogue Brotherhood out there.
+831 [P] Tell me about the place you come from.
+832 [P] Indeed. Farewell.
+860 [N] Not in my town it wasn't. Them tincans must not have heard the good news. Maybe they needed a good ass-kickin' to get it into their skulls.
+861 [P] You did fight back, though.
+862 [P] Ugh. Violence. I've got to go.
+890 [N] What the hell? You think I'm here for that explicit purpose?
+891 [P] Well...
+892 [P] Forget it.
+920 [N] No, thanks. It might be fun, but look: I've got my own war to fight, to destroy the Brotherhood. And then I will retire for good.
+921 [P] Damn. Wish I had found you earlier. Where were you, goddammit?
+922 [P] I guess you're better off that way. Dangers lie in the desert. Goodbye.
+950 [N] Good liquor, sheesh. Nothin' like a glass of good whisky to enjoy on the porch.
+951 [P] Where do you get that? Do you buy it in town?
+952 [P] I'll have to take your word on that. I've got to go.
+980 [N] Nope. I make my brandy myself. But if you want to buy, I will sell.
+981 [P] Yeah, but at the same time, we're missing out on taxes. See you.
+1010 [N] Just because you're the last man standin' doesn't make you a hero. We've lost a lot of good men there, and I'm far from nostalgic. But I thank you for the words of recognition.
+1011 [P] You said "your men," who were they?
+1012 [P] Would you like to join a *real* hero - ME - and look for adventure?
+1013 [P] But... Oh... I understand. I'm sorry if I upset you. Goodbye.
+1040 [N] Yes? What is it you want to ask?
+1041 [P] Who were your men?
+1042 [P] Nothing really. Bye.
+1070 [N] Where was that?
+1071 [P] Oh my, look at the time. I've got to go, bye!
+1100 [N] That's some story you tell. I like how you got yourself past your trials. That was some damn brave thin's you did. Say...
+1101 [P] Yes?
+1130 [N] I'll let you in on a little secret. Have you seen the crucifixion cross near the south gate?
+1131 [P] Yes. Who was crucified there?
+1132 [P] No. Who was crucified there?
+1160 [N] No one. Tis' where we crucify traitors.
+1161 [P] Uh... OK, grandpa. I've had some questions about your story, only I didn't want to interrupt...
+1162 [P] Umm.. good to know. Thanks.
+1190 [N] That's a hell of a story. Say, your glass is empty. Let me pour you a special drink...
+1191 [P] Special? I don't like the sound of it. I think I'll pass. Pour me a regular whisky, though, and let me ask you something...
+1220 [N] There you go. Uh... It's pretty strong; are you sure you want to drink that?
+1221 [P] Aw, what the hell...
+1222 [P] Let's settle for a standard shot. I wanted to ask you something, and I don't want my tongue to tie in knots...
+1223 [P] No way, it smells like plasma with a hydroxyl group. Thanks, but I'll pass. Bye.
+1224 [P] You're right. I'd likely get myself poisoned, not that it killed anyone. Bye.
+1250 [N] That's brave of you, hahaha!
+1251 [P] [You down the drink. After a short while, everything turns grey and blurry - and the drink gets the best of you!]
+1280 [N] Ready for another special drink?
+1281 [P] Sure. Maybe I'll develop an immunity.
+1282 [P] No thanks. I wanted to ask you something...
+1283 [P] Very funny. I'm outta here.
+1310 [N] Hello there. What have you come to ask of ol' Jack? Want to have a drink with him, eh?
+1311 [Pd] E-eee-h!
+1312 [Pd] Ba-ye!
+1340 [N] Oh my. Well, I can't give you booze with a clear conscience, not with the trouble your head is in already. But if you *can* put a question into words, fire away!
+1341 [Pd] Faya-weh? Me no want shoot you!
+1342 [Pd] Wer you frum?
+1343 [Pd] What you do?
+1344 [Pd] U like carrot?
+1345 [Pd] Me go.
+1370 [N] Bloody hell, tis' ain't goin' nowhere! Farewell, and don't stay in the sun too long...
+1371 [Pd] Sun is fun! Bye!
+1400 [N] As a matter of fact, I do, though it's beyond me why you would ask me that question. Oh well. Goodbye.
+1401 [Pd] Uh... Me dunno either. Bye.
+1430 [N] The... whatever. A small settlement near the Dam.
+1431 [Pd] Dam dam-dam?
+1432 [Pd] Me like caps! Me collect!
+1433 [?] Tell else...
+1460 [N] A large construction used to impound water. Not that you'll ever see one and understand. Just look over my shoulder.
+1461 [Pd] Me go see dam! Me go swim!
+1490 [N] Just tend to my brahmin and dogs when I'm not busy leadin' the troops. Say, you look able, would you like to help an old man?
+1491 [Pd] Sure. Me help.
+1492 [Pd] No. Me lazy!
+1520 [N] Just groom my dogs. I've got a lot of work to do, so if you'd excuse me... And watch where you step. Don't want to collect you all over Downtown.
+1521 [Pd] OOO-kay! Me go!
+1550 [N] You do? Show me on the map. If you are tellin' the truth, that will help you a lot in meetin' the Governor.
+1551 [P] Uhh.. sure.
+1552 [P] I'm not a snitch. There must be some other way to prove myself.
+1580 [N] Buffoon? Shit, I never had a shining career with the NCR, that's true. I like to question authority, and the Army don't care for that. So it was no surprise when they shipped me out to Hoover Dam to lead the troops under Councilman Joseph Dodge.
+1610 [N] At first, I thought the assignment was a death sentence for insubordinate officers and the like. But after arrivin' at Hoover Dam and seein' Dodge diplomatically convince the settlers there that with cooperation they could build a powerful and prosperous community, I found hope. I thought, maybe tis' Dodge character isn't so bad, after all.
+1611 [P] So you're Dodge's right-hand man?
+1640 [N] That's right, I am. For the brief time before the war, when Hoover was very prosperous, I grew to respect Governor Dodge more and more. I vowed to protect him through thick and thin, and when the war with the Brotherhood started, I reaffirmed my loyalty by suggestin' Dodge stay in seclusion and only meet with people when absolutely necessary.
+1641 [P] Why would you do that?
+1670 [N] I thought Dodge was one of the wasteland's last hopes for civilized community and government, and I wanted to make certain that all of Dodge's hard work in the past would not be in vain.
+1671 [P] Dodge sounds like someone I'd like to meet. Can you arrange that?
+1672 [P] Thanks for the information on local politics. I will see you around. Goodbye.
+1700 [N] Governor Dodge won't see every Tom, Dick, or Hairy Mutant who staggers in from the wastes and asks to see him. I believe actions speak louder than words. I'll only let you see Dodge after you prove yourself safe, sane, and willin' to help Hoover Dam.
+1701 [P] How do I prove myself then?
+1702 [P] I don't need anyone's approval. This is crap; I'm out of here.
+1730 [N] Keepin' your nose clean is easy to fake. Helpin' us takes doin'. Here's how. Work for the Crimson Caravan Company and get a good name with the boss, Ailis McLafferty. Run a couple caravans, earn her trust, and she'll recommend you to Governor Dodge.
+1731 [P] What's the second offer?
+1732 [P] Work? I'm too lazy for that. Goodbye.
+1760 [N] Another way is to work for 3-Some Caravan Company, Crimson Caravan's competitor, and help them with their business.
+1761 [P] And the last option?
+1762 [P] More work as an alternative? So long.
+1790 [N] Finally, doin' some old-fashioned science can help us as well. If you are a science or mechanical wiz, they can apply your skills in helpin' the engineers create a better filtration system to make the irrigation water drinkable. If you do the upgrades yourself instead of just helpin' the engineers, we will consider you a hero, and then you'll earn the right to see Dodge.
+1791 [P] That's fair; I can do that. Tell Dodge he's gonna meet a hero soon.
+1792 [P] I'll have to think about this. Goodbye, Major.
+1820 [+/N] That's the spirit! Hoover Dam needs heroes. Good luck,
+1822 [P] [END]
+1850 [N] You're kiddin', right? Tis' will not only please Dodge and our troops to no end, but it is a huge step towards peace with the Brotherhood!
+1851 [P] Wow! I better talk to Dodge immediately to get things into motion.
+1852 [P] Happy to hear it, Major. I hope the NCR will be generous when it comes to rewarding me, its hero.
+1880 [N] I am sure Governor Dodge will be happy to provide you with anythin' you need. Please proceed inside the buildin' to meet him.
+1910 [+/N] Of course,
+1911 [+/N] . Please proceed inside the buildin' to meet him.
+1940 [N] Ah, I see. Thanks for helpin' our engineers, but we need more outta you than that.
+1941 [P] Umm... I also know the location of the Brotherhood's base.
+1942 [P] I can reveal the true identity of your engineers. They claim to be from the Followers of the Apocalypse but they are actually ex-Scribes from the Brotherhood. Spies!
+1943 [P] You know what, asshole? I'll just blast my way through, you ungrateful piece of steaming brahmin dung.
+1944 [P] Great. I'll be going now. Later.
+1970 [N] You're kiddin' right? Me and the troops will round the sons of bitches up and get to the bottom of it. If you are right, the Governor will see you, no doubt about it.
+2000 [N] Yes, you have news?
+2001 [P] I did a couple of caravan missions for Crimson Caravan and earned Ailis' trust. She gave me her recommendation to see Governor Dodge.
+2002 [P] I accepted 3-Some Caravan's offer to find evidence of misconduct with Crimson Caravan, and then exposed Crimson for the two-faced shits they are. Can I see Governor now?
+2003 [P] I improved the town's filtration system and made the irrigation water drinkable.
+2004 [P] I gave engineers schematics from Jericho, which they used to improve the filtration system.
+2005 [P] Nothing yet really.
+2006 [P] I got my hands on this written ledger. Ailis McLafferty, her dealings with Devon Hill, the Brotherhood's quartermaster... it's all here, in black and white. Here, take a look.
+2030 [N] Tis' ledger... it's damnin' evidence. Dodge needs to see this. He has the authority to issue an arrest warrant. Show it to him.
+2060 [?] Good. Stay close to me; I'll guide you.
+2061 [?] Keep that as a last resort. We don't know how they might react.
+2062 [?] Excellent. We'll need every advantage we can get.
+2090 [?] It got rough, but we handled it.
+2091 [?] Well done on defusin' the situation without bloodshed. Sometimes words can be more powerful than weapons. I'm glad it didn't escalate further.
+2092 [?] We caught them by surprise. They didn't know what the hell hit them.
+2093 [?] You've shown your worth in this matter. You have the gratitude of the New California Republic. Here's your reward, as promised.
+2120 [N] Dodge informed me of his decision. We need to prepare to make the arrest. Can I count on you? You've been instrumental in uncoverin' tis' scheme.
+2121 [P] Sure, I'm ready for some action.
+2122 [P] I can try to talk things out if it gets too heated.
+2123 [P] I can help take them by surprise.
+2124 [P] I don't know. Best to leave that to you professionals.
+2163 [Pd] Me help! Me shoot bad lady!
+2125 [N] Dodge told me his decision. We're gettin' ready to make the arrest. But I heard about your "antics" at the Crimson Caravan office, and by rights it's your hide should be in a cell. You got lucky this time. Don't pull vigilante crap again. This is NCR law.
+2126 [P] I'll do better next time, Major.
+2127 [P] Whatever.
+2130 [P] About those refugees camped in the old drains under the gate, the pale ones. What's the NCR's position?
+2131 [P] Major, about the refugees in the old drains: their "speaker" was Nancy Haggard. Circle of Steel. The one who tried for Dodge twice. She's been dealt with. The rest are just starving refugees.
+2140 [N] You've seen them too, then. A dozen strangers denned up out of sight, nobody can name them, nobody can vouch for them. And meanwhile someone's been slipping hate-bills around and painting walls. In a war like ours, "refugee" is the second-best cover there is. The best is "harmless". I can't spare men to watch them, and I can't ignore them much longer, damn it.
+2141 [P] They're harmless. I'll vouch for them.
+2142 [P] I'll look into them myself and bring you something solid.
+2143 [P] Want the problem to just... go away? I can arrange that.
+2150 [N] Vouch for them? You can't even tell me who leads them or where they came from. Bring me something solid, names and faces, and I'll listen. Until then they stay on my list.
+2151 [P] All right. I guess I'll dig deeper.
+2160 [N] The NCR does not sanction the killing of civilians. It's also true that I can't be everywhere at once, and that those drains are a lawless place. Do not report this conversation to me again. It never happened.
+2161 [P] Understood. It never happened.
+2162 [P] [Say nothing and leave.]
+2170 [N] Haggard. *Haggard*! Posing as a mole-person under my damn nose, twenty minutes' walk from the Governor's door. And those poor devils in the drains get the NCR's protection, effective now. I'll pass the word at the gates and to Chief Peoples. Here. Hazard pay.
+2171 [P] They'll be glad to hear it. Thank you, Major.
+29001 [D] You decided what happened to the trog refugees hiding in the old drains.
+2200 [P] I've scouted the Brotherhood's lines. I have intelligence on their next move.
+2201 [N] Intelligence? Then out with it, quick! Where, and when? A day's warning out here is worth a company of riflemen.
+2202 [P] [Give him the truth.] They mass at the dry wash east of the ridge, two nights from now, strung out on the march. Set your ambush there and you'll break them before they form up.
+2203 [P] [Feed him a lie.] They'll push the northern gap at dawn. Send everything you have there and meet them head-on. Don't hold anything back.
+2204 [P] Uh, on second thought, it can keep.
+2205 [N] By God, if you're right, we'll catch them at that wash and shatter them. A rifleman loves an enemy on the march. You've done the Republic a service, soldier, and Jack Fleming does not forget one.
+2206 [N] The northern gap, then. We'll hit them so hard they'll wish they'd never crawled their asses out of that bunker. Good work, soldier. I'll see you get your due when the boys march home.
+2207 [P] Thanks. Good hunting, Major.
+2210 [P] Are you even winning this war?
+2211 [N] Winnin'? Ha! On the brass's maps, sure. We hold the Dam, we take ground, they call that winnin'. But I seen the other ledger. For one of them tincans we put down in that power armor, we bury ten of our own to do it. Farm boys in boiled leather, carryin' rifles that jam if the damn wind changes. How many more victories like that can the Republic afford to bury?
+2212 [P] Huh. Ten of yours for every one of theirs? Who were they?
+2213 [P] I've met your "Powder Gang" out on the rails. They're your own men, railway crews you stopped paying.
+2214 [N] Aye. I know it. Worst duty the brass hands us, chasin' them. Section crews, tunnel gangs, men who blasted the cuts and laid the track the Republic runs on. Then the coin ran out, and nobody in the capital could be troubled to make good on their wages. So now I send farm boys to shoot the men who built the road we march on, and we call it keepin' the peace. There's no victory letter for *that* one.
+2215 [N] Heard you talked a crew off the line up near the yards, sent 'em to honest work instead of a shallow grave. That's one patrol I don't have to send. Hell, wish the capital had thought of *payin'* them before it came to this! You did more good out there with your tongue than my rifles ever have. My thanks, for what a tired major's thanks are worth.
+2216 [P] [Continue.]
+2230 [P] Your army runs on caps as much as bullets, Major. Could a patron help fund it?
+2231 [N] We run on empty more weeks than not. Payroll's late, the medics are out of everything, and the requisitions I send up the chain die in some damn clerk's tray. Coin like you're talking would go straight to the line. Boots, bullets, blood plasma. I'll not pretend it wouldn't help, or that I'm proud to take it.
+2232 [N] You've already given more than gold can turn into ground, friend. Past a point it's men holding the line, not money. Keep your caps.
+2233 [P] [A soldier's purse. -- 5,000 caps]
+2234 [P] [A patron's stake. -- 15,000 caps]
+2235 [P] [A war-chest. -- 40,000 caps]
+2236 [P] (Nothing right now.)
+2237 [N] That buys days. Boots on dry feet, a medic with something in the bag, a payroll that shows up. I'll spend it careful. God knows some bastard up the chain wouldn't.
+2238 [N] Nope. You're short. Come back when the purse is heavier.
+2239 [P] [Reconsider.]
+2240 [P] [Give more.]
+2241 [P] (That's all for now.)
+2242 [N] The war's decided. One way or the other, it's out of my hands and yours now. Keep your caps. You'll find better use for them than I would.
+2243 [P] These came off the shooters at the signing. Crimson Caravan orders, signed "A. McL." She ordered the Governor's murder from her cell.
+2244 [Pd] Shooty men had paper. Paper say jail lady send them.
+2245 [N] From inside my own cells. ...Right. Attempted murder of the Lieutenant Governor is a hanging offense, cell or no cell. I'll put it before the Governor tonight. Ailis McLafferty won't see the end of the week.
+900 [Pd] Okay. Bye.
+1346 [Pd] You got dogs? Me like dogs.
+9500 [P] Sure. It all began when I went to sleep in one prison and woke up in another...
+9510 [Pd] Me wanna see big boss.
+9511 [N] The Governor? Well now. Governor Dodge only sits down with folks who've done Hoover some good. Help them caravan folks, or help our engineers fix the water, or catch us a Brotherhood spy, then you come back and tell ol' Jack, and I'll walk you in myself.
+9512 [Pd] Me do good thing. Me come back.
+9513 [Pd] Me do good thing for Hoover!
+9514 [N] Is that right? Well, go on, tell ol' Jack what you did.
+9515 [Pd] Me fix water machine!
+9516 [Pd] Caravan lady say me okay!
+9517 [Pd] Me find bad stuff 'bout caravan lady!
+9518 [Pd] Pierre is spy! Him Brotherhood man!
+9519 [Pd] Me got book. Look!
+9520 [Pd] Me forget. Bye.
+9521 [N] Ha! That's a hero's work. Go on in. The Governor'll see you.
+9522 [N] Pierre. ...You're sure of that. All right, damn it. I'll handle him. And you, go on to the Governor.
+9523 [N] Same buyer's marks on both sides of the war. Well, I'll be damned. You did good, better than you know. Go on in to the Governor.
+9524 [Pd] Okay! Me go see boss!
+2007 [P] Enzo Giordano has a Crimson Caravan ledger. I stole it for 3-Some. It shows Ailis selling to the Brotherhood.
+2008 [N] The Giordanos are sittin' on it? Hold on. [Within the hour a corporal is back with the ledger.] Tis' damnin', all right. Dodge needs to see this. He has the authority to issue an arrest warrant. Take it to him.
+9525 [Pd] Enzo got book 'bout caravan lady!
+7100 [P] Then quit whining and win the damn thing.
+7101 [N] Whinin'? I've buried more good men than you've met, soldier. Mind your mouth in my office.
+7102 [P] Sorry, Major.
+7103 [P] Fine. Shoot the wrong people, then.
+7500 [Pd] Nancy bad lady. She dead. Pale people good.
+7501 [N] Nancy Haggard? The one who tried for the Governor? Well, I will be damned. Then those pale folks in the drains are under NCR protection, as of now. Here. Hazard pay.
+7502 [Pd] Shiny! Thank you, soldier man.
+7530 [Pd] Me sorry, soldier man.
+9000 [?] Go on, partner. Somebody in this outfit ought to stay sober, and I already volunteered.
+### hdmallet | Mallet = Киянка | пол по прототипу: ?
+100 [D] You see an intoxicated, menacing man.
+101 [D] You see Mallet McBride, a giant of a man.
+102 [D] He looks like he has been in one bar fight after the other. He's also completely drunk and the only person to find out that the best remedy for a hangover is to never let it catch up with you.
+150 [+/F] Hey fella, care to buy me a drink? *hic*
+151 [+/F] Huh?
+152 [+/F] I used to be a criminal. Robbed and stole all the way..
+153 [+/F] Me hate radscorpions, they sting you.
+154 [+/F] I used to kill molerats as big as you, until they took my scalp off and I had to ease pain with whisky.
+155 [+/F] Molerats are bad, but their meat is good. Yum!
+156 [+/F] Whisky, my friend *hic* is your best friend.
+157 [+/F] I did some pro boxing back in the day. *hic* New Reno, baby!
+158 [+/F] Me think you are stupid and don't understand me. Go now.
+200 [N] You're bothering the one and only Mallet McBride. *hic* Choose your next words very, very carefully!
+201 [P] Mallet McBride? We need to talk. I've know about your escape from Tibbets. Now you're here, causing trouble.
+202 [P] Your mom was a brahmin called Sugar and your dad was a super mutant called Mullet. How does that sound?
+203 [P] [Leave without saying anything.]
+204 [Pd] Me hurt mullet lots.
+230 [N] Well, well, well, look who's decided to stick their nose where it doesn't belong. What the hell's it to you? *hic*
+231 [P] I'm just here to keep the peace. And from what I can see, you're sowing chaos.
+232 [P] I'm just here representing ODYSSEUS-
+260 [N] Chaos? *hic* I'm just livin' life the way I want, drinkin', fightin', and having a good time with the girls here. Ain't no one gonna tell me what to do. *hic*
+261 [P] You can't just run wild and cause harm to others. There are rules. This is Hoover Dam.
+290 [N] Rules? Ha! I don't give a damn about any rules. *hic* I've survived this long by doing things my way, and I ain't about to change now.
+291 [P] You're not invincible, and sooner or later, you'll come across a tougher mofo.
+320 [N] Is that a threat? *hic* I've taken down super mutants with one punch. You think you can best me?
+321 [P] I'm not looking for a fight. I'm here to offer you a chance to make things right.
+322 [P] [Throw a punch in the general direction of his jaw.]
+350 [N] *hic* I've made my choices, and I'm sticking to 'em. *hic* *hic*
+351 [P] If you continue down this path, it won't end well for you.
+380 [N] I've faced worse than you. *hic* You think you can scare me? I've been through hell and back. *hic* I'm a survivor.
+381 [P] [CONTINUE]
+410 [N] Let's cut the crap. *hic* I ain't interested in your philosophical, redemption brahmashit. *hic* I'm gonna keep doing what I do best, and that's surviving.
+411 [P] Well-
+439 [N] Watch this! *hic*
+440 [N] Ginger, watch this! *hic*
+441 [P] [Defend yourself.]
+470 [N] Cantcha fella drink in peace, damn it? I'm big and I was in jail. *hic* Stay the hell away.
+471 [P] Holy Esperal, what's wrong with you?
+472 [P] What's your problem, Ethanol Breath?
+473 [P] Where do you get your booze?
+474 [P] I can't take the stench. Let my save myself by escaping it.
+500 [N] Nuthin'. Who are you, smartass?
+501 [+/P] I'm
+502 [+/P] . An ex-prisoner too. And I'll only let this remark pass because I know alcohol takes the clarity of judgement away from one.
+530 [N] Frum the bar, f'course! *hic* Aaaaaaaaand frum the distillery at the farm. From me best friend Dave. He's my friend. Who are you? I don't know you, you bum...
+531 [P] Where is that?
+560 [N] I won't tell you. Go look for yourself, you lazy bugger. *hic* Who are you anyway?
+590 [N] Nobody talks to me like that. Eat shit and DIE!
+620 [N] Uh, sure. Another ex-prisoner. Imprisoned by whom? *hic*
+621 [P] Born and bred in a huge underground prison operated by crazy robots. It must have been fate!
+650 [N] Uh, right, mate. *hic* Something like me, Mallet McBride, and Ginger Flowers, darling over there. *hic*
+651 [P] So you think you've escaped them and all is well? You ain't escaped shit.
+680 [N] What? Look around you! We're free! Saved from certain death at the hands of the robots. *hic* Now we are protected by the NCR and can enjoy a drink at the bar! Sleep with whores! Gamble and fist-fight! Look at what we've accomplished! *hic*
+681 [P] Right. So you think all is well, so why not invite everybody who escaped to come and live here?
+682 [P] Sure. You talking about me or yourself? Whatever. Just go back to whatever concoction you were sipping.
+710 [N] Of course. *hic* The NCR is more than fond of sheltering shady strangers who wander in..
+711 [P] ..including raiders, reavers, bandits and thieves? At times of war?
+712 [P] I invite you to get the hell off me. Goodbye.
+740 [N] No, of course not. Such types won't be allowed here. At least not on the Rim. *hic*
+741 [P] And drunks, hopefully. Good-bye!
+770 [N] So.. *hic* so there ain't no potential thieves and wrongdoers here yet? You so sure there won't be crime? What if I commit a crime on let's say you?
+771 [P] Every society has to cope with crime. If a problem arises, we'll have to fight it. Let me warn you, I'll fight back!
+772 [P] Somebody give this guy more booze so he shuts up.
+800 [N] Right. *hic* Fight back. So you'll use violence to protect yourselves?
+801 [P] If it's necessary, yes.
+802 [P] I'm barely managing to resort from using violence on you. I better go.
+830 [N] But how can you say that, when everybody wants something else? How will you know that it was right to use violence? *hic* I sometimes wonder after beating people if that's what they truly wanted.
+831 [P] Well, we won't know. But it's a matter of what the majority sees as right. Like not stealing from each other.
+832 [P] Right now, I just want you to shut up. I'm out of here.
+860 [N] So the minority should remain poor and inopportune just because they are few and weak? *hic*
+861 [P] No, they will be helped..
+862 [P] You should remain silent, for a change.
+890 [N] Who will help them? *hic* The rich pricks that are well off already? They're basically pissing on our heads down here.
+891 [P] The Republic will help those less fortunate on behalf of those better off..
+892 [P] You were born in the wrong time. Two hundred years back you'd make a great demagogue.
+920 [N] The Republic, that's gonna expand and attack others and this is what caused the horrible war in the first place. *hic* And this is whut always happunz...
+921 [P] You know, this conversation actually made me doubt if saving everybody was worth it. A few more words with you and I'd start a killing spree. I'd get rid of you first. Sheesh.
+1000 [P] Ginger, huh? She means something to you, doesn't she.
+1001 [N] Yeah. Yeah, she does. *hic* Ol' Ginger stuck with me through the rotten business. The prison. The run. Ain't nobody else ever did that.
+1002 [P] So what happens now? You two just drink at the Dam till the caps run out?
+1003 [P] Touching. Anyway...
+1004 [N] Nah. Nah, we got us a *plan*, see! Me an' Ginger, we're gonna run off. Vegas, baby. *hic* Neon lights, slot machines, an' one o' them little chapels on the strip. Gonna make an honest woman outta her.
+1005 [P] Married? Mallet McBride, hanging up the gloves?
+1006 [P] Vegas. Sure. Good luck with that.
+1007 [N] Hahahahaaa! Don't look so surprised! *hic* A man's gotta quit the ring sometime 'fore the ring quits him. Ginger's already picked out a dress. We just gotta scrape the caps together. First thing in my sorry life I got to look *forward* to.
+1008 [P] Then go get those caps, Mallet. Good luck, to both of you.
+1009 [P] Don't let me keep you from your... dream.
+1010 [N] You're alright, ex-con. You're *alright*. *hic* You ever hit Vegas, you tell 'em Mallet McBride sent ya. Now, buy the man a drink 'fore he sobers up an' remembers he's got a reputation to keep!
+1011 [P] [Leave him to his dream.]
+900 [Pd] Okay. Bye.
+9500 [P] Uh, some lockup near home, first. Then I woke up one morning in a huge underground prison run by crazy robots. It must have been fate!
+7100 [P] Ginger'll ditch you before the first chapel.
+7101 [N] Watch yer mouth about Ginger! *hic* Say that again an' I'll forget I like ya.

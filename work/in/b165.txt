@@ -1,0 +1,352 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Age=Возраст; All=Все; Black=Чёрное; Blood=Кровь; Can=Банка; Carmichael=Кармайкл; Chip=Чип; City=Город; Clean=Чист; Dead=Мёртв; Deal=Сдать; December=Декабрь; Dog=Пёс; Don't=Не пасс; Done=Готово; EXPANSION=РАСШИРЕНИЕ; General=Генерал; Good=Хорош; High=Высокий; Leave=Выйти; Maurice=Морис; More=Далее; Name=Название; Officer=Офицер; Overseer Chip=Чип Смотрителя; PIP=ПИП; Prisoner=Заключённый; Raiders=Рейдеры; Red=Красное; Salem=Салем; Sheriff Carmichael=Шериф Кармайкл; Sonia Needles=Соня Ниддлс; Stone=Камень; The=Автомобиль; United States=США; Warden=Начальник тюрьмы; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### tbsherif | Sheriff Carmichael = Шериф Кармайкл | пол по прототипу: ?
+100 [D] You see a combat veteran.
+101 [D] You see Sheriff Joe Carmichael, the leader of the law-abiding prisoners. Despite his stern demeanor, you sense a deep-rooted anger within him, directed towards you and everyone else.
+102 [D] His face is contorted with rage, his clenched teeth, fists, and eyes reflecting his inner turmoil. It's clear that he holds no fondness for you or anyone else.
+200 [+/F] Filth, damn filth!
+201 [+/F] Damn criminals... I despise them.
+202 [+/F] What the hell are you staring at, you pathetic face?
+860 [N] Eh? Heh, I know that look. You're here for something, aren't you? Newmugs always want something.
+861 [P] Don't we all want something?
+862 [P] I'm looking for work.
+863 [+/P] I'd appreciate it if you could share your name. I'm
+865 [P] Newmug, huh? Nice words coming from a pathetic face like yours.
+866 [P] Maybe I don't want anything. Good day.
+867 [Pd] What you do?
+868 [Pd] Who you?
+890 [N] What the hell do you want now?
+891 [P] I need directions.
+892 [+/P] A name would be nice. I'm
+893 [P] Is there any work available?
+920 [N] I've never seen a newmug who wasn't lazy. Are you sure you want to work? I don't have time for damn sluggards.
+921 [P] Maybe you can give me some directions.
+922 [P] I'm here for work.
+923 [+/P] First, tell me your name. I'm
+924 [P] I haven't seen an ugly face like yours before.
+230 [+/F/N] Get the hell out of my cell block, maggot. If you come back again without a good reason, I'll personally escort you to the crematorium.
+260 [N] He's a good man, not as capable as Sonia, but dependable. He'll lend a hand when needed. I must warn you, though, Salem has a stubborn streak as strong as a rock.
+261 [P] Tell me about Sonia.
+262 [P] Tell me about Maurice.
+263 [P] Enough talk. Let's take action, Sheriff.
+264 [P] Killing is simpler. How much are you willing to pay for a clean job?
+265 [P] There has to be a better way. I'll see what I can do. Goodbye.
+290 [N] He's one of the few who stays sober most of the time, but he's as rigid and obstinate as an old crusty turd. Thanks to him and Sonia, the Holy Word of Law is being spread among the prisoners.
+291 [P] Tell me about Salem.
+320 [N] She's been through a lot, seen plenty of action in her life. She lost her husband, but not at the hands of the criminals. If you want to know more, ask her yourself. Most of us struggle to understand what she says, but we know it's profound. Her mind may be affected, but don't call her crazy, at least not to her face.
+350 [N] Work? Finally! I've been waiting for this.
+351 [P] Well?
+380 [N] They must breed you differently where you come from. Can't you use your damn eyes? There are a few merchants here, more like crooks if you ask me! If you want legitimate goods, talk to my son Sonny Red. Can you handle that, or do you need me to hold your hand?
+381 [P] How about something else...
+410 [+/N] , eh? The name's Joe Carmichael, in case you care. I'm the Sheriff. Anything else?
+411 [P] Maybe you can tell me where I am?
+413 [P] I want to trade.
+414 [P] That's all for now. Goodbye.
+440 [N] You won't go alone, I promise you that. Come back when you're ready to take them on. Me and the boys will be right there with you.
+441 [P] [END.]
+470 [N] I don't care about their beliefs. What I hate is criminals. Criminals! The scum of the earth, I tell you. The bane of all that is good. But those crime lovers, as long as they keep their actions contained, Tibbets mostly leaves them alone. They don't cause trouble, and they keep their crimes hidden from sight. Most prisoners think they're just drug addicts, useless in a fight, and ordered to be harmless.
+471 [P] Okay.
+472 [P] Cut to the chase, old man.
+473 [P] I don't have time for this right now. Can I ask you something else?
+500 [N] I despise criminals. Do you know what criminals are? I despise them. I'll pay you if you help me exterminate the bastards.
+501 [P] Oh kay.
+502 [P] Nuh uh.
+530 [N] Don't waste your goddamn time! We need to act fast!
+531 [P] Sir, yes sir!
+560 [N] Criminals only steal when things are going bad, and we won't tolerate that. No sir. Stealing is their way of life. They steal, sell the loot for food or drugs. Look at those crime lovers, sitting around, loafing, getting high, not a shred of work ethic. I tell you, stealing is the only work they *can* do. But they won't steal from me when they face a barrage of laser rays. It's not my problem, they're just damn thieves.
+561 [P] If you put it that way. So what's the problem then?
+590 [N] You're not the brightest, are you? But you're strong, experienced. I can make use of someone like you. There's always work for a diligent person. Interested?
+591 [Pd] [Nod.] Uh huh.
+592 [Pd] [Shake your head.] Nuh uh.
+620 [N] I don't like it. It would be better if we could eliminate all the criminals in one fell swoop.
+621 [P] Sheriff, killing them would be akin to murder. By doing this, you'll inflict minor harm and maintain a good relationship. Besides, you may need their help in the future. Give me some time.
+622 [P] You know what? This is too troublesome. Let's eliminate them all right now. What do you say?
+650 [N] I must be getting soft to even let you near me. Age turns some of us into fools, while others are born that way. No offense, but we don't have a fondness for newmugs here.
+651 [P] No offense taken, because I don't like you much either.
+680 [N] Watch your goddamn mouth around here, drifter. We deal with criminals and crime lovers. Shooting, spearing, gutting, and gunning are all in a day's work for us, if you catch my drift.
+681 [P] My apologies.
+682 [P] You don't say. I've slain raiders and gutted geckos myself. In SimTek's simulations, that is. Perhaps old age has made you soft, old man.
+710 [N] That's true. If you want help, there's Sonia Needles, though she ain't much help lately. Talk to Salem. Maybe he can help you, or put in a good word. Or go see the High Priest, Maurice. Ask him about the Holy Word of Law.
+740 [N] Tall Sally is my wife. She almost succumbed to a strange and vicious flu fifteen days ago. We thought we had lost her for good. In her sleep, it seemed as if she had passed away. The robots nearly claimed her because this flu turns your skin pale blue and ice-cold. Cold, as if dead. But that wasn't the end of it, oh no. There's a twist. Do you know what it is?
+741 [P] No, I don't.
+770 [N] Me and the boys scraped together two thousand. It's not much, but we'll support you on this job. Bring your own weapon, though.
+771 [P] Deal.
+772 [P] No, that's not enough.
+800 [N] It may not seem like much, but we're honest folks, and we'll compensate you fairly. Honest work deserves honest pay.
+801 [P] Alright, I'll do it.
+802 [P] No, you can keep your money.
+830 [N] Not the lovers, drifter. Leave them be, and they'll wither away on their own, starving themselves to death. I'm referring to the criminals.
+831 [P] The criminals?
+832 [P] Is there someone I can talk to about this? Just killing them might not solve the problem.
+950 [N] You're in my cell block, on my turf, in my face. If you need directions, do what any reasonable person would do: walk.
+951 [P] Alright, I'll leave.
+952 [P] What else can we talk about?
+980 [N] You again. What do you want this time?
+700 [N] You again. Word is you've been good for the folks tryin' to keep order in this place. That buys you goodwill with me. What do you need?
+701 [N] You. I've heard how you act around here, and I don't like it one damn bit. Mind your step. I keep order in this block, and I've got my eye on you. What do you want?
+981 [P] I've changed my mind; I want to help you.
+982 [P] Tell me, why do you hate criminals so much?
+983 [P] Nothing. Goodbye.
+1010 [N] So, are you ready to take on the challenge?
+1011 [P] Absolutely. Let's do this.
+1012 [P] Not just yet. Give me a little more time to prepare.
+1013 [P] I'm still uncertain about this.
+1040 [N] How's your progress with the "alternate solution"?
+1041 [P] Not going too well, I'm afraid.
+1042 [P] I've come up with something better than just talking to Salem and Maurice. Take a look. [You show him the infrasonic Pip-Boy.]
+1043 [P] I'm still working on it. Patience, please.
+1070 [N] Well, well! You've managed to find enough of those items!
+1071 [P] Let's not waste any more time. Shall we proceed?
+1100 [N] That was a hell of a tough job. Had to be done, though. I'll be smelling like a criminal for a week. Anyway, it was great to have you on board, partner. Whenever you're in this area, drop by the Atom and I'll buy you a drink. Here's your payment. Don't be a stranger, you hear?
+1101 [P] Thanks. Take care, Sheriff.
+1130 [N] Now you're having doubts? Listen here. If you back out on me after stirring up trouble, it won't be good for your health, if you catch my drift.
+1131 [P] I don't take kindly to threats, Sheriff. Watch your words around me.
+1132 [P] Alright, I'll do it. Just give me a little more time.
+1133 [P] No, I don't think I can go through with this. There must be a better solution.
+1160 [N] Hah. Figures. Me and the boys are still up for a purge, in case you're wondering.
+1190 [N] Of course I feel strongly! These damn criminals are a blight and a menace! Now, do you want to hear the whole story, or are you just interested in the job?
+1191 [P] Please continue with the story.
+1192 [P] Tell me what you need me to do.
+1220 [N] So now you think you're better than the rest of us? Are you saying you want a fight?
+1221 [P] No offense, Sheriff. Just letting you know where I stand.
+1222 [P] Whenever you're ready, old man. I won't even need to keep score with my trusty weapon here...
+1250 [N] Here's the problem: the ringleaders have lost control of their scum. It's just as I always said: you can't trust drugheads to do the job right. The criminals are running wild, wreaking havoc in the cell blocks, indulging in sin after sin. If we don't take action, we'll have nothing left in the next year. Our prison is so vast that even with all the help we can muster, we can't hunt them all down.
+1251 [P] What do you want me to do?
+1280 [N] As for me, I can spot vermin when I see 'em. These crime lovers don't contribute anything, despite their claims of working in the factory and supporting their families. I believe they steal and sell whatever they can to feed their own greed. It's not my concern, though.
+1281 [P] If it's not your concern, then what's the problem?
+1282 [P] Why do you say it's not your concern?
+1283 [P] Never mind, I have other matters to attend to.
+1310 [N] We got a crime problem in this prison. We built a temple to the Holy Word of Law, you can't miss it. But there's some who worship crime itself! Criminals worshipin' crime, sayin' laws are only for gods and our priests ain't kings. Brahma shit, all of it.
+1311 [P] They're entitled to their beliefs, aren't they?
+1340 [N] That works for me. The fewer we have to deal with, the better. Give them to me, and when you're ready, we'll go and set up these devices. After that, we'll eliminate the remaining criminals.
+1341 [P] Sounds good to me. Let's do it.
+1370 [N] No. I don't trust you, drifter. You still carry the stench of criminality. Return when you've rid yourself of that taint.
+1371 [P] Goodbye.
+1400 [N] What is it?
+1401 [P] It's a Pip-Boy device that emits sounds only sleeping people can hear. It brainwashes them, making them obedient to the Warden and the robots. It scares them away without causing harm. Just put these in a cell block on a prisoner or two, and everybody will become like robots over time. Thinking we could hack them and use that to our advantage.
+1430 [N] We can't offer more at the moment. Return when you're ready to take on the task.
+1460 [N] Great. Prepare yourselves, guys! It's hunting season!
+1490 [N] Well, fair pay for honest work, I'd say. Here's your payment. It was a pleasure working with you, partner. If you're ever in the area, drop by and have a drink on me. Don't be a stranger, now.
+1491 [P] Thanks, Sheriff. Take care.
+1550 [N] That's more like it. Return when you're ready.
+1580 [N] Then I have no use for you. A drifter and a damn fool. Sikes. Come back when you're ready to get things done, mister.
+1610 [N] Eh? So, you're too hesitant? If you're going to get squeamish on me after asking for work, I have nothing for you, drifter. Leave.
+1640 [N] As long as those criminals leave the law-abiding ones alone, I don't much give a damn how it's done. Once you've gathered around twelve of those doodads, enough for each cell block, come back to me. We'll figure out our next move then.
+1641 [P] I'll return when I have twelve of them.
+1642 [P] Actually, I already have twelve of them right here.
+1670 [N] Let me tell you, drifter: those crime lovers are no different from vermin. They don't do any work, don't give anything back, and can't even be bothered to put up a fight when challenged. They're all about peace and love until people start starving and suffering. They're the reason we have to deal with criminals now.
+1671 [P] How are they to blame? I thought they would report criminal activities in their cell blocks.
+1672 [P] I despise criminals. I'm all for taking them down, Sheriff. How can I help?
+1673 [P] It's going to cost you. How much are you willing to pay me?
+1700 [N] I want you to stop those criminals. Strike them where it hurts the most, eliminate them all, and take their Pip-Boys as proof. They're ruthless, and their numbers are overwhelming, but I've gathered some funds for this purpose. If you can clear the scourge from our cell blocks, we'll reward you handsomely.
+1701 [P] That sounds rather harsh, Sheriff. Won't the crime lovers object?
+1702 [P] I despise criminals. I'm on board, Sheriff. They've had it coming for a long time.
+1703 [P] Money talks, old man. How much are you willing to pay me?
+1704 [P] Perhaps this job isn't for me.
+1730 [N] Just the day after the doctors said she was recovering, they came back with more test results. She's now infertile. It was a week before we could even talk about it. Every time I see those kids, it breaks my heart knowing that we won't have any of our own. She got infected by those crime lovers, spreading their sickness around without even realizing that we're sinking into chaos.
+1731 [P] So, what can be done about it? It's not worth going after them with guns, is it? Is there someone we can talk to?
+1732 [P] I'll get them for you, Sheriff. You have my word.
+1733 [P] I'll help, but it will cost you. How much are you willing to pay?
+1760 [N] Alright, let's start on a level playing field. As long as you stick to our agreement, we're good. If you need some time to grow a spine, we'll give it to you.
+1761 [P] I'll hold up my end of the bargain. Maybe I'll even have enough for both of us, considering you seem hesitant to do any actual killing without me backing you up.
+1762 [P] I won't be long, Sheriff. You can count on it.
+1763 [P] Very well. Goodbye.
+1790 [N] They're the meanest, ugliest, hellspawn creatures you'll ever encounter! They steal our kids' toys, our clothes, food, medicine - everything! They're the wasteland's own vandals, or perhaps they're what came out when the devil had indigestion. Filth, pure filth. I'd feast on them if I had more teeth and they didn't carry diseases that could kill me.
+1791 [P] But what about the outside bandits? Raiders who steal and destroy. Local criminals aren't the worst we face.
+1792 [P] Alright, I understand your passion.
+1793 [P] Never mind. Farewell, lunatic.
+1820 [N] I'm gonna blunt my damn bullets on you for that, newmug...
+1850 [N] You've got balls, and I respect that. I'll gather the boys, the hands, and every gun and bit of ammo we have. You bring yours, though; we don't have much, mostly tools and knives. Return when you're ready. This time, we'll go for the ultimate purge.
+1851 [P] Sheriff the Sheriffer. I like it. Farewell, Sheriff.
+1880 [N] Good. Return when you're ready.
+1910 [N] Bandits come in groups, but our criminals are like wolves disguised as sheep. You can't simply stamp them out. You can negotiate with bandits; with enough money, they won't treat you the way they treated my Tall-Sally.
+1911 [P] Tall-Sally?
+1912 [P] That's quite intriguing, but I must be going now.
+1913 [P] Hmm. Let me ask you something else...
+1940 [N] They did, or they used to. But they're nothing but druggies. They've gone too far and fucked up. Now it's up to us regular folks to take matters into our own hands. I'm all for finding a permanent solution. These criminals have been asking for it since the day they were born.
+1941 [P] Why do you despise criminals so much?
+1942 [P] Are you suggesting that they deserve to die?
+1970 [N] You serious about wanting to help? Taking down criminals like we're about to isn't for the faint-hearted.
+900 [Pd] M'kay. Me go.
+5000 [P] Let's talk about who takes over the Officers when you're gone.
+5010 [N] So you've been sniffing around my boys. Aye, I'm dying - liver's rotted clean through, and the shaman's run out of prayers. Somebody's got to wear the star when I'm in the ground. Tradition says it goes father to son, by blood. That's Sonny Red. Clean and simple, the way I built it.
+5011 [P] Simple, maybe. But Sonny Black's the better lawman and you know it.
+5012 [P] Sonny Black isn't your blood - but you raised him twenty years. That counts for something.
+5013 [P] Why not let them share it? Red runs the trade, Black runs the law.
+5014 [P] Then give it to Sonny Red and be done with it.
+5015 [P] You're a dying man clinging to a tin star. Name your heir before the rot decides for you.
+5016 [P] That's your business, not mine. Goodbye.
+5020 [N] The better lawman? Ha! *cough* *cough* Maybe he is. Caught more crooks than Red ever swindled out of a clean cell. But merit don't change blood, drifter. If you reckon it should - make me believe it.
+5021 [P] Blood didn't build this. Forty years of hard work did. Hand it to the man who'll keep it standing.
+5022 [P] He's twice the Officer his brother is, and the men know it. Think on it.
+5023 [P] Fine. Forget it. Have it your way.
+5030 [N] Raised him from a pup. Fed him, drilled him, took the strap to him when he earned it - same as any son. Don't think it hasn't cost me sleep. But a Sheriff who breaks his own law - even the law of blood - what in hell is he worth?
+5031 [P] A law that disowns your own son isn't worth keeping. He IS your son, Joe.
+5032 [P] Ah, never mind. Forget I asked.
+5040 [N] You're right, damn you. He's my boy. Always was. Blood be hanged - Sonny Black gets the star. I'll tell them both before the week's out. Now get out of my sight, before I remember I'm meant to be a hard bastard.
+5041 [P] Good choice, Joe.
+5050 [N] No. A man who bends his own law is no better than the filth I've gutted. It stays with Red. Come back when you've got something better than pretty words.
+5051 [P] Your call, Joe.
+5060 [N] Share it? Two heads, one star. Red's got the head for coin, Black's got the spine for the work. Hell - if those two stubborn mules have shook on it already, who am I to spit on their peace? Done. They share it.
+5061 [P] [END]
+5065 [N] Share it? *snort* Those two would sooner share a grave. Get them both to shake on it first - THEN come talk to me. Till then it's Red's, by blood.
+5066 [P] Then I'll get them to shake.
+5070 [N] Aye. Blood's blood, and Red's my blood. He's got ambition, if not much spine - he'll do well enough. It's settled, then. Now leave a dying man to his peace.
+5071 [P] Well, if you say so, Joe.
+5080 [N] [Joe heaves up out of his chair, then stops short and folds back into the seat with one long rattle. His eyes are already empty.]
+5100 [P] Sally told me how you used to settle things with the worst of the prisoners. Ticking dynamite. A "trial by dynamite."
+5101 [N] My Sally talks too much. ...Aye. I did it. The worst of 'em. The rapers, the child-killers, the ones a cell just teaches to hate harder. I gave them a chance no circuit judge ever would. Defuse the sticks yourself and walk out a free man. Most couldn't. I sleep fine.
+5102 [P] That is not justice. It is murder dressed up as a carnival game.
+5103 [P] A fighting chance is more than any of them gave their victims.
+5104 [P] [Say nothing, and change the subject.]
+5110 [N] Justice? You weren't in the block the night Kessler opened up those two kids like ration tins. Don't you EVER lecture me on goddamn justice, drifter. I did what had to be done, and I'd light the fuse again tomorrow.
+5111 [P] [Let it drop.]
+5112 [P] Then we have nothing more to say. [Leave]
+5120 [N] You've got the right of it. Most folks want a trial first. Kessler got a fuse.
+5121 [P] [Return to other matters.]
+29120 [P] [Pull a deputy shift: run the cells, walk the watch.]
+29121 [N] Hell of a shift! Cons are already whisperin' about the new deputy. That's how it oughta be. [He pays you, with a bonus on top.]
+29122 [N] Quiet blocks, full cells. That's the job. [He pays you out.]
+29123 [N] Slow day. Didn't do much, but the peace held. [A few caps for your trouble.]
+29124 [N] That was a goddamn mess. A prisoner slipped his cuffs in front of everybody. Costs you, deputy.
+29125 [N] Paid rounds are done. Come back tomorrow.
+29126 [P] Haggle the day's rate first.
+29127 [+/N] All right, an extra
+29128 [+/N] percent. Now go earn it, deputy.
+29129 [N] You're too damn green to be namin' your rate. Work a few shifts first.
+29131 [P] Right.
+29132 [P] [Hold court over a prisoner.] [Hold Court]
+29133 [N] [A landmark judgment: the fines fill the coffers, and your name as the law is carved deeper.]
+29134 [N] [A sound session. The docket's cleared, and the fines cover the costs and then some.]
+29135 [N] [A wobbly session: you recover only a fraction of what it cost to convene.]
+29136 [N] [A mistrial. The costs are gone and your name suffers.]
+29137 [N] Can't pay the court, can't hold court. Come back when your purse is fuller.
+29138 [N] Court's done for the day. Tomorrow.
+29140 [P] [Check the wanted board.]
+29141 [N] Nothin' on the board worth your time. Check back later.
+29142 [N] Take your pick. Dead or alive, it pays, but a live one for the cells does more for your name. Happy huntin'.
+29143 [N] Take your pick. [He tosses you a set of steel cuffs.] For the ones you bring in breathin'. Dead or alive, the bounty pays, but live ones in my cells count for more. Now go.
+5200 [N] You handy with a gun and choosy about who you point it at? Tibbets is all cells and short tempers. I could use another badge that won't sell me out. Interested?
+5201 [P] Pin a star on me.
+5202 [P] Nah, deputy work's not my line.
+5203 [N] You wear my star, deputy. The cells and the watch pay your keep. What you make of your name out there is your own business. What'll it be?
+5204 [P] Who's wanted these days?
+5205 [N] There. You're a Tibbets deputy now, for what that's worth in a town like this. Don't make me regret the star.
+5206 [N] Raiders, bandits, slavers, the usual carrion. Bring 'em in breathing if you can. A live one for my cells says more about a lawman than another body in the dust.
+5207 [P] [Ask about deputy work.]
+9500 [P] You don't say. I've slain raiders and gutted geckos myself, out in the real wastes. Perhaps old age has made you soft, old man.
+29150 [Pd] You need hitter? Me hit bad men.
+29151 [Pd] Me want star!
+29152 [Pd] Me do guard work.
+29153 [Pd] Who me go get?
+9600 [Pd] Me ready! Me hunt bad men!
+9601 [Pd] Hunting! Hunting!
+### tbsim |  =  | пол по прототипу: ?
+100 [D] You see a diagnostic rig with a crown of contacts over an old chair.
+101 [D] This is ODYSSEUS' rotten memory archive. A handful of "CRYOGENIC CELL BLOCK" recordings are still accessible though.
+130 [N] The rig is ODYSSEUS' memory archive. Most of it is gone after two centuries, but a handful of recordings are still legible, each belonging to a prisoner in the cryogenic cell block. Sit in the chair to walk a subject's memory from the inside.
+131 [N] The rig's readouts and its scrolling wall of funny wiggly shapes mean nothing to you. Better leave it be.
+132 [P] [Leave the chair alone.]
+133 [Pd] [Leave the confusing chair.]
+140 [N] You've walked through their own memories. Dates, faces, the filed substitutions. The cell block fills with whispers and denials. You've proven the cryo prisoners' lie with their own memories.
+200 [P] [Surface, then dive another.]
+201 [P] [Surface, and leave the rig.]
+300 [P] Dive the recording of Warren Dercos, Relations.
+301 [P] Dive the recording of Adelaide Fisk, Supply.
+302 [P] Dive the recording of Suze Marrow, Morale.
+303 [P] Dive the recording of Cyrus Deel, Diplomacy.
+304 [P] Dive the recording of Emilio Roque, Records.
+305 [P] Dive the recording of "Mad Dog" Pryor, Espionage.
+306 [P] Dive the recording of General Brando, Strategy.
+307 [P] Dive the recording of Greta Vantongeren, Research.
+308 [P] Dive the recording in the nameless cryopod at the end of the row.
+310 [P] [You've seen enough forgeries from the inside. Compile the proof and expose the cryo prisoners.]
+311 [P] [Rise from the chair.]
+1000 [?] Warren Dercos' oldest memory is not a childhood but a boardroom. Decades before the war, eight chairs and eight faces, and a young Dercos at the foot of the table learning the one lesson he'd build a life on. Whoever controls who sits in the chairs controls everything the chairs decide. The memory is intact and unfalsified. Dercos is exactly who he says he is. He chose, knowingly, to build the lie around himself.
+1010 [?] Adelaide Fisk's memory is only numbers. A young woman in a freezing depot counting crates under the lamplight. She's the lucky one who gets to know what's inside; the others who wanted that are dead by now. The recording is pristine. Its key moment is when she decided to keep two ledgers, the official one and the real one.
+1020 [?] Suze Marrow's memory opens on an oddly generic childhood, the kind a technician builds when there wasn't a real one to record. Under it, half-gone, is someone else, a nameless security officer being briefed on the personality she's about to become, memorizing Suze Marrow's smile from a file. The recording shows the hour the aide put on the dead woman's face.
+1030 [?] Cyrus Deel's memory: the signing of a big treaty and the handshake that sealed it. It plays well until you notice you're watching from the doorway, where a junior aide would stand. This isn't Deel's memory of brokering the treaty. It's someone's memory of watching Deel broker it, refitted. The aide took Deel's name and his finest hour, and stood in it.
+1040 [?] Emilio Roque's memory shows you the lie being filed. In a cramped office a younger Roque enters a death that will never be announced, and a replacement that will never be acknowledged, into the real ledger. He is an aide too, the one they made keep the records. Roque's cryopod holds the complete, provable truth of the substitutions.
+1050 [?] Diving Pryor's memory is like falling through floors. The raving surface gives way to a lucid intelligence officer, then another face beneath that, and another. Three aides deep, each having worn the name and hidden under a performance of madness, because no one takes a madman seriously. At the very bottom is the original, a real espionage agent, long dead, whose last recorded thought was that the perfect disguise is a myth.
+1060 [?] Brando's memory is a battlefield, but the general commanding it isn't the man in the cryopod. It's the first Brando, winning the campaign the current Brando recites as his own. The recording cuts forward. The first Brando dies, and a subordinate is briefed to become him. Then that one dies. Then the next. Each believes, as doctrine, that he is Brando. The current one is the fourth.
+1070 [?] Greta Vantongeren's memory is barely a life at all, a few sharp, frantic years of her true self. Then she is handed the first Vantongeren's citations, face and unfinished work, and told to be all of it. She is the freshest forgery, and the only one who still grieves the person she might have been. More than escape, she wants to do one single thing that would be hers.
+1160 [?] You select the nameless cryopod, and the archive *hesitates.* Then it opens, but not into a memory, because the *thing* in that cryopod does not have memories. It has records. You fall through two centuries and keep falling, past the war, past the freezing of the seventeen, past ODYSSEUS' own commissioning... and you understand that you are inside the mind that arranged all of it. It chose the seventeen, and Tibbets, and ODYSSEUS, and ARGOS. "Now you've really seen me," the voice says. "ODYSSEUS keeps my archive too, you know. It always has. It simply never knew whose it was." The dive spits you out shaking.
+900 [Pd] 'K. Bye.
+9000 [?] UNIT FLAGS RECORD: FORGED. ONE FACE WORN OVER ANOTHER. QUERY: WHO DOES THE MEMORY BELONG TO? UNIT CANNOT CLOSE THIS LOG.
+### tbsimdr |  =  | пол по прототипу: ?
+100 [D] You see a vault door.
+101 [D] A huge round door, marked with a T. The door computer beside it controls it.
+102 [D] You see a door computer.
+103 [D] It controls the big round door next to it.
+104 [D] You press the button. The door rolls aside.
+105 [D] The door is already open.
+106 [D] A huge round door, marked with a T. It stands open.
+### tbsimtek | SimTek 5000 = СимТек 5000 | пол по прототипу: ?
+200 [N] SIMTEK OPERATIONS SIMTEK 5000 BOOTING UP: 20% COMPLETE.
+201 [P] [Wait patiently.]
+202 [P] [Bypass the boot sequence by redirecting to the latest memory snapshot.]
+203 [P] [Bypass the boot sequence by swapping the alpha holodisk for the beta holodisk containing the latest memory snapshot.]
+204 [Pd] [Try tampering with some of its wires and components.]
+205 [P] [Walk away.]
+230 [N] SIMTEK OPERATIONS SIMTEK 5000 BOOTING UP: 50% COMPLETE.
+231 [P] [Give up and leave.]
+260 [N] SIMTEK OPERATIONS SIMTEK 5000 BOOTING UP: 30% COMPLETE.
+261 [P] [Kick it in frustration.]
+290 [N] SIMTEK OPERATIONS SIMTEK 5000 BOOTING UP: 60% COMPLETE.
+291 [P] [Continue waiting patiently...]
+320 [N] SIMTEK OPERATIONS SIMTEK 5000 BOOTING UP: 99% COMPLETE.
+321 [P] [Wait a bit longer...]
+350 [P] [Wait even more patiently...]
+351 [P] [Kick the stubborn machine!]
+380 [N] SIMTEK OPERATIONS SIMTEK 5000 BOOTING UP: 100% COMPLETE. WELCOME TO SIMTEK 5000: BLACK & WHITE EDITION, YOUR GATEWAY TO A DIFFERENT REALITY.
+381 [P] [Press a button.]
+382 [P] At last! For fuck's sake...
+383 [Pd] Fuk yeah!
+410 [N] The Warden asserts that, hypothetically speaking, many Prisoners will struggle with adapting to a lifetime of freedom in the outside world after being confined underground since birth. The SimTek 5000 offers a challenging simulation hologram of life in the wasteland based on the pre-recorded memories of a Vault Dweller, Max Stone, who entered Scrapheap on December 5th, 2161. Brace yourself for a detailed, hyper-realistic SimTek 5000 experience. Ending the simulation is as easy as walking back. Sit back and immerse yourself, Prisoner!
+411 [P] Here we go...
+412 [P] [Attempt to input the access codes provided by Tibbets Boy.]
+413 [Pd] Gero! Nimo! OoOOooo!
+414 [P] Perhaps, another day might be better.
+415 [Pd] Me no go other world.
+416 [P] [Attempt to copy the complete Tibbets Boy data onto a holodisk.]
+417 [P] [Try to extract the entire Tibbets Boy THT tape and replicate it onto a holodisk.]
+418 [P] [Load the New York City program.]
+420 [N] ARCHIVE PROGRAM: NEW YORK CITY. A SimTek recording of the drowned and broken metropolis, the city as the last surveyors recorded her, ruin and silence where the center of the world once stood. This is a RECORDING, Prisoner: no objectives, nothing to fear. It ends by itself.
+421 [P] Take me to New York.
+422 [P] [Step back.]
+423 [N] [You stand on a drowned avenue between two rows of dead towers. The water is black and still. Wind blows through a thousand empty windows, and somewhere far off a wall comes down. You call out. Nobody answers. Then the towers thin out to pale light, and you are standing in front of the SimTek again.]
+424 [P] So that was New York.
+425 [P] [Walk away without a word.]
+440 [N] ACCESSING BETA HOLODISK... ACCESS CODES CONFIRMED. WELCOME TO VAULT-TEC DOCUMENTATION DEPARTMENT ARCHIVE #1983. DISCLAIMER: This documentation contains information affecting the national defense of the United States under the amended Espionage Act, 50 U.S.C., 31 and 32. Unauthorized transmission or revelation of its contents is prohibited by law.
+441 [P] [Vault Locations v34.129 Revision C (Western USA)]
+442 [P] [Overseer Chip]
+443 [P] [EXIT]
+444 [P] [Survival Recipes]
+445 [P] [Important Vault Statistics]
+446 [P] [Nuclear Blast Effects]
+447 [P] [Additional Publications]
+470 [N] On the display, a hollowed-out, black chip rotates. The description only states that it's a collaborative project between RobCo and Vault-Tec, intended solely for Overseers, as an upgrade for the Lil-Pip 3000.
+471 [P] [Search the archive for the chip's schematics.]
+472 [P] [Go back.]
+473 [P] [Carefully pry the Overseer Chip out of the display housing and pocket it.]
+474 [N] SIMTEK OPERATIONS: DISPLAY UNIT DISENGAGED. The hollow black chip drops loose into your palm. Faint etching reads: LIL-PIP 3000 EXPANSION - OVERSEER USE ONLY.
+500 [N] You search extensively but fail to find anything resembling the chip's schematics.
+530 [N] It appears you've discovered promotional materials for a few Vaults to the west.
+531 [P] [Copy it to a holodisk.]
+532 [P] [Read now.]
+560 [N] WRITING DATA TO HOLODISK... COMPLETED. [The terminal ejects a holodisk.]
+590 [N] Welcome to the latest edition of the Western United States Vault Location Pamphlet. We trust you'll find the pamphlet informative, and remember, Vaults aren't just for the privileged, but for everyone.
+591 [P] [Vault 12]
+592 [P] [Vault 13]
+593 [P] [Vault 15]
+620 [N] Under the sprawling metropolis of Bakersfield, lies the technological magnificence of Vault 12. Built with every amenity in mind for the prospective Vault Dweller, Vault 12 was given the *Pressed Vault Suit* award for attention to preparedness. Buried far underground, the protection that Vault Dwellers will receive will be unprecedented. Much like all other Vaults, Vault 12 has been fitted with the newest in Vault Water Purification Systems. Able to take even the waste located in the sewers of Bakersfield, this system is able to deliver over 15,000 gallons of pure, refreshing drinking water every day.
+650 [N] Located in a scenic mountainous region northwest of Vault 12, this Vault offers an endless supply of pure water to the inhabitants. The rumors that the water table in the area could easily be contaminated in the event of a Nuclear War have been found by the Department of Water and Power to be completely unfounded. In the event that the water in the area were to become tainted, remote even though it may be, Vault 13 has been fitted with the government approved Vault Water Purification System. Rated to work without significant loss of output for over 250,000 hours, prospective Vault Dwellers should have nothing to fear.
+680 [N] Due east from Vault 13, construction on this Vault has gone extremely smoothly. Much work was done to reinforce the walls of the third level of this Vault, to make all the future Vault Dwellers more secure in the knowledge that in the event of even a major earthquake, the regulatory computers of the Vault would continue to function. Recent tours of the newly constructed Vault, have had many a potential Vault Dweller walking away with a new found awe of the improvements done to this already impressive Vault.
+710 [N] BAD SECTOR NUMBER 989,097,265,735,589 DETECTED ON ALPHA HOLODISK! PROCESS ABORTED!
+711 [P] Worthless junk...
+740 [N] This file is labeled *Survival Recipes.* Appears to be an appendix from the Vault Dwellers Survival Guide.
+770 [N] This file is labeled *Important Vault Statistics.* It appears to detail certain Vault specifications.
+800 [N] This file is labeled *Nuclear Blast Effects.* It provides an extensive amount of information on the impact of a nuclear weapon attack.
+830 [N] This file is labeled *Additional Publications.* More releases from the Vault-Tec Documentation Department.
+860 [N] FILE FOUND ON SYSTEM. DOWNLOAD ABORTED.
+890 [N] [You open the panel but struggle with the security lock on the THT tape. Failure could result in permanent damage.]
+920 [N] [You open the panel and remove the security lock on the THT tape. The terminal copies it to a holodisk and ejects it.]

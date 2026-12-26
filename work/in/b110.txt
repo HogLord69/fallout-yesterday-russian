@@ -1,0 +1,503 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; BACK=НАЗАД; Beer=Пиво; Brother Jerry=Брат Джерри; Brother Reggie=Брат Реджи; Brotherhood Armor=Броня Братства; Brotherhood=Братство; Bunker=Бункер; Can=Банка; Cook=Повар; DATA=ДАННЫЕ; Davis=Дэвис; Don't=Не пасс; Draw=Замена; Frieda=Фрида; Friend=Друг; Good=Хорош; Guard=Охранник; Hardened Power Armor=Упрочнённая силовая броня; Hindenburg=Гинденбург; Initiate Knight=Рыцарь-послушник; Isaac=Айзек; Laser Array Gun=Лазерный массивный излучатель; Laser Pistol=Лазерный пистолет; Laser Rifle=Лазерная винтовка; Leave=Выйти; Library=Библиотека; Otto=Отто; Plasma Pistol=Плазменный пистолет; Plasma=Плазма; Rest=Отдых; Sister Traci=Сестра Трейси; Smooch=Смуч; Stand=Стойка; Still=Самогонный аппарат; Tandi=Тэнди; Tesla Armor=Броня Тесла; The=Автомобиль; Watch=Часы; Well=Колодец; West=Запад; You=Вы
+### mbguard |  =  | пол по прототипу: ?
+102 [D] You see a dedicated Brotherhood of Steel member.
+200 [F] Looking good. Keep up the great work.
+201 [F] Jerry is my role model.
+202 [F] I wish I could be training right now. Guard duty feels like a waste of time.
+203 [F] Davis is my inspiration.
+204 [F] I have to find time between patrols and training to keep up with my studies. I think I'm getting a bit rusty.
+205 [F] Did you know that you can survive for weeks without water in a suit of powered armor? Fascinating, isn't it?
+206 [F] Don't you just love the thrill of a good fight?
+207 [F] I really like the new laser rifles, but the old laser pistols hold a special place in my heart.
+208 [F] The night perimeter patrols are extremely dangerous. I wouldn't advise wandering too far at night if I were you.
+209 [F] Stay vigilant. If it moves out there, it probably wants to eat you.
+210 [F] I think there's a spot on my armor! It's bothering me.
+211 [F] Being part of the Brotherhood is incredible. I haven't had much experience outside of it, but I can't imagine anything better than this.
+300 [+/F] Sorry, Initiate, but this area is restricted to guards only.
+301 [+/F] What brings you here? This room is designated for guards.
+302 [+/F] The guard room is off-limits to non-guards. Please leave.
+303 [+/F] This area is for authorized personnel only. Please vacate the premises.
+304 [+/F] No Initiates allowed in this area.
+305 [+/F] If you're looking for the library, it's not here. This is the guard room.
+### mbhind | Hindenburg = Гинденбург | пол по прототипу: ?
+100 [D] You see a Brotherhood drill sergeant.
+101 [D] You see drill sergeant Hindenburg.
+102 [D] Army dog tags with the name "Hindenburg" are dangling around his neck.
+200 [F] A wasteland without order is a wasteland doomed to repeat its mistakes.
+201 [F] We're not just soldiers, we're the last bastion of hope for humanity.
+202 [F] I may not have seen the old world, but I'll be damned if I let the wasteland consume what's left of it.
+203 [F] Our duty is clear: protect the humanity, secure the technology, and crush any who threaten our cause.
+204 [F] In the Brotherhood, we don't just follow orders, we embody them. That's what separates us from the savages out there.
+205 [F] You think scavenging in the wasteland is tough? Try finding a working coffee maker in this damn place.
+206 [F] I told a ghoul a joke once. He laughed so hard, he lost his last remaining tooth.
+207 [F] Some say the Brotherhood's power armor is heavy. I say it's a great excuse to skip leg day.
+208 [F] I once challenged an endless walker to a staring contest. Let's just say I blinked first.
+209 [F] You know you're a Brotherhood soldier when you start dreaming of fusion cores instead of sugar bombs.
+### mbjean | Jean-Baptiste Cutting = Разрез Жана-Батиста | пол по прототипу: ?
+100 [D] You see a young, tall Initiate Knight.
+101 [D] You see Jean-Baptiste Cutting, an Initiate Knight.
+102 [D] You see someone wearing a military tag with the name Jean-Baptiste Cutting on it.
+150 [+/F] Fuck, what now? Please, I need to focus on my trainin'. Patrol duty is already givin' me a hard time.
+200 [N] Get the fuck away from me, or you'll be the next "volunteer" for our weapon testin'.
+202 [P] Is that how you address your fellow Brotherhood members too? Show some respect.
+203 [P] Raise that gun, and you'll regret it.
+204 [P] Er, are you Jean-Baptiste Cutting, an Initiate Knight? I want to ask you about your vault jumpsuit.
+205 [P] Are you feeling alright? You don't look well.
+206 [P] Apologies for bothering you.
+207 [Pd] Snargle!
+208 [Pd] Me sooooooooooory.
+230 [N] I have no idea what you're talkin' about. What the fuck do you want?
+231 [P] You'll have to come back to Tibbets with me.
+232 [P] I have a few questions for you.
+260 [N] I'm sorry, Brother. I'm relatively new here and haven't had the chance to meet everyone. It won't happen again.
+261 [N] I'm sorry, Sister. I'm relatively new here and haven't had the chance to meet everyone. It won't happen again.
+262 [P] Who are you, Initiate?
+263 [P] Alright, there's something else I want to know.
+290 [N] Smooth-talk was never my forte. I prefer a more direct approach.
+291 [P] [CONTINUE]
+320 [N] Mama said I've always had a knack for breakin' things. When we were kids, everyone fought over toys, but I was the one who broke them.
+321 [P] Cut to the chase.
+350 [N] If anyone crossed me, I'd break their toys too. Sometimes, I'd break them just to show them who's in charge, even if they were nice to me.
+351 [P] I see where this is headed.
+380 [N] One day, my mama pulled me aside and said, "Boy, you're never goin' to go very far, but you're goin' to make a whole lotta people come up short."
+381 [P] We'll see about that.
+382 [P] Look, we don't have to fight. Hand over your Pip-Boy, and the robots will think you're dead.
+410 [N] I am Jean-Baptiste Cuttin'. Our family hails from Reddin', to the west. We specialize in weapons tradin', but we dabble in other commodities, like gold, if it's profitable.
+440 [N] Tiaret Van Graff, our mama, has been at the helm for longer than most of us have been alive. She oversees operations from the home office, while my brothers and sisters run branches all over the place.
+441 [P] Your mother sounds like an intriguing woman.
+470 [N] Momma's quite popular with the menfolk, thanks to her wealth and beauty. That's why I have ten siblings, each from a different father.
+471 [P] You didn't have to mention that. Anyway...
+472 [P] Tell me about your siblings.
+473 [P] Why don't you have the Van Graff last name?
+500 [N] What do you want?
+501 [P] Where did you get your vault jumpsuit?
+502 [P] Tell me about your family.
+503 [P] Nevermind. Goodbye.
+530 [N] We're a wild bunch. My sister Frieda runs a branch called Frieda's Firearms in Hoover Dam. They've got some sweet pre-war tech there. I thought you might be interested. The rest of my siblings have stories that would take too long to tell.
+531 [+/P] Tell me something else.
+532 [+/P] Ahh, yes, Hoover Dam, I know it. Will make sure to tell your sister about our chance meeting.
+560 [N] I'm fine. Just dealin' with a naggin' fever and cough. I'll tough it out.
+561 [P] If you say so. Anyway...
+562 [P] You should have a doctor check up on you. Goodbye.
+590 [N] Unlike most of my brothers and sisters, my mama didn't discard my papa. He passed away just before I was born. Mama liked him so much that she insisted I use his last name. She said he deserved that much, even if he never got to meet me or nothin'.
+591 [P] Touching. Tell me something else.
+620 [N] You know what? I think you mean it. Alright... maybe...
+621 [P] Good. Now answer some questions for me.
+650 [N] Plannin' to take on a Brotherhood patrol? Alright, fool. The joke's on you.
+651 [P] [Attack him.]
+680 [N] Hmm... Fuck the Pip-Boy. If it'll get you and those robots off my back. [He tosses it to you.] Never really cared for it anyway. It reminds me of those dark days.
+681 [P] Thanks. I'll leave you to your training then.
+### mbjerry | Brother Jerry = Брат Джерри | пол по прототипу: ?
+100 [D] A burly, but kind-looking man.
+101 [D] It's Jerry, the squad leader. A competent warrior as well as a decent strategist.
+102 [D] His stance is relaxed. Maybe not the most alert guy in the world, but he IS off duty and seems he hasn't seen real action in a long, looong time.
+150 [+/F] Brother. We'll talk later.
+151 [+/F] Sister. We'll talk later.
+1103 [+/F] Good to see you, Brother. Your deeds do the Brotherhood proud.
+1104 [+/F] Good to see you, Sister. Your deeds do the Brotherhood proud.
+1105 [+/F] We've nothing to say to each other. I've heard what you've been up to.
+200 [+/N] Oh hey, you must be
+201 [+/N] , our newest recruit. I'm Elder Paladin Jerry Corsetti. How's it going?
+202 [P] Hey Brother Jerry. How are you?
+203 [P] Sorry, Elder, I gotta run.
+204 [Pd] Oh, it's good. How about you?
+205 [Pd] [Blank stare]
+230 [N] Oh, I'm doing all right. It gets a little boring here when we're not on a mission, but this is part of the job too, y'know?
+231 [P] Amen to that. Say, how long has it been since you've been on a mission?
+232 [P] Speaking of jobs, I've got to get back to mine. Later, Elder.
+233 [Pd] Uh huh. How long have we been down here?
+234 [Pd] Me got work. Bye bye, Jerry.
+260 [N] Well, in that case, I won't keep you. Come by and chat if you have time, okay?
+261 [P] Sure thing, Elder. See you later.
+262 [Pd] [Wave goodbye]
+290 [N] It's been over a year now. You know, I'm starting to think my squad will never go on another mission again. Regular patrols are just not doing it for us.
+291 [P] Really? How did it come to that?
+292 [P] Your squad?
+293 [P] Wow, would you look at the time! I'll see you later, Elder.
+294 [Pd] Me too. What's it like outside?
+295 [Pd] Skvad?
+296 [Pd] Uhhh, me go now.
+320 [N] Honestly, I don't care anymore. It's Commander Brixley's damn fault. I devised a plan to end the war with the local NCR once and for all, but she wouldn't approve it. She thought it was a borderline suicide mission and refused to listen to my tactical expertise.
+321 [P] You're not the subtle type, are you?
+322 [P] Good point. Listen, I've got to run. See you later, Brother Jerry!
+323 [Pd] You no fun Jerry! Me want see outside!
+324 [Pd] I go work now, okay?
+350 [N] Yeah, I lead a special squad. We're the ones sent in when situations demand special attention and tactics. We're the "clean-up crew," you could say. I enjoy getting up close and personal with the enemy. Once a grunt, always a grunt.
+351 [P] Don't you get tired of fighting all day?
+352 [P] You must have achieved many victories then?
+353 [Pd] You no bore of many kill?
+354 [Pd] Many wins?
+380 [N] Look, her war policy's soft, and it's killing us. Sister Traci should replace her, you know? Traci wants a more... direct solution. If you catch my drift.
+381 [P] Yeah, I guess the war won't last forever.
+382 [P] Speaking of killing, I'm in deep trouble if I miss my shift. See you later, Elder!
+383 [Pd] War not last for always.
+384 [Pd] Oops, I late for work. Bye Jerry!
+410 [N] Well, what the hell else am I going to do? It's too dangerous on the surface to avoid fighting. Besides, it's not like I have a choice. We can't let the NCR win.
+411 [P] I guess it's out of your hands unless you all do something about it together.
+412 [P] So, how did we end up with this one-year pause in fighting?
+413 [Pd] Uh uh. You all must do together.
+414 [Pd] How come you stop kill?
+440 [N] You bet, Brother. My squad's what keeps the Brotherhood alive. Proudest thing I've ever done.
+441 [N] You bet, Sister. My squad's what keeps the Brotherhood alive. Proudest thing I've ever done.
+442 [P] *sigh* Listen, I need to get back to work. I'll see you later.
+443 [Pd] Uhhhm, I go to work now.
+444 [P] I heard stories of deserters.
+445 [Pd] Me hear some desertererers.
+470 [N] If you take the time to grow up, you'll grow old. And when you're old, it's time to die. We might as well keep fighting like we used to, or surrender immediately.
+471 [P] That's a very youthful attitude, despite your age. I'll see you later, Elder.
+472 [Pd] Me sorry, Jerry. Don't sad.
+500 [N] I'm not sad, okay? Just... just get back to work.
+501 [Pd] Bye-bye.
+530 [N] Right, well, I'll see you later, okay?
+531 [P/Pd] [END]
+560 [N] For years the war went our way. Didn't matter a damn how many troops we cut down with our tech, though. The NCR always had more. We didn't.
+561 [P] How come?
+562 [Pd] No?
+590 [N] Look, we're an elite outfit. Replacements are rare. Pretty soon it was obvious their numbers would bury us. Morale went to hell. Then it happened. The lower ranks started deserting.
+591 [P] We're going through tough times right now, but the Brotherhood will prevail! Just as it did before. Farewell, Brother.
+592 [Pd] We crush NCR bad guys! Bye-bye now.
+593 [P] But what exactly started it all?
+594 [Pd] Why war?
+620 [N] You're asking about old ghosts there, kid. The Brotherhood-NCR war... well, that's a story steeped in bad blood and old grudges. I suppose it was inevitable. The NCR was always hungry, always expanding. They just wanted to spread, control, and consolidate power. But the Brotherhood... we've always been about preserving the old world, not making a new one. We kept the technology of the old world safe, kept it out of the hands of those who'd misuse it.
+621 [P] And that led to war?
+622 [Pd] Then war?
+650 [N] Well, there's a bit more to it than that. The real trouble started in 2248, when President Tandi was assassinated, killed when the NCR Congress was bombed with her sitting in session beneath it. Ah, those dark days. Yeah, they shook the wasteland, no doubt about it.
+651 [P] What can you tell me about President Tandi?
+652 [Pd] Prez Tadi?
+680 [N] Tandi... she was a force of nature, a visionary. She turned Shady Sands from a small, struggling settlement into the backbone of the New California Republic. But not everyone saw her dream of a unified wasteland as a good thing.
+681 [P] So, she was assassinated?
+682 [Pd] Tadi die?
+710 [N] That's the polite word for it. She died in the Hall of Congress in 2248. A plasma charge, they say, brought the roof down on the assembly, Tandi and half her government in session beneath it. Her death left a vacuum, and chaos followed.
+711 [P] Oh. The Congress, how bad was it?
+712 [Pd] Boom?
+740 [N] As bad as it gets. The entire Congress, in full session, gone in a single stroke along with their President. A massacre. Word is it sent a shockwave throughout the NCR, destabilizing their government for quite a while.
+741 [P] Who was behind the bombing?
+742 [Pd] Who boom?
+770 [N] That's been a subject of debate for years. Official NCR reports claim it was the work of Brotherhood extremists, because of a plasma bomb used for it, but we deny it. There's always been speculation about other groups too - the Khans, the Enclave, even internal factions within the NCR. Whoever did it, it pushed the NCR and the Brotherhood further apart, fueling the fire of war.
+771 [P] Fascinating. Thanks for answering my questions. Farewell.
+772 [Pd] Wow! Bye-bye.
+800 [+/N] Brother, we face a dire situation.
+801 [+/N] Sister, we face a dire situation.
+802 [+/N] Devon, in his betrayal, has changed all the access codes to our bunker's armory. All our supplies have been tampered with. Without weapons and armor, we are vulnerable.
+803 [P] That's a significant security breach, Elder. We need to act swiftly.
+805 [N] Changed your mind about those armory codes? The armory won't open itself, and while it stays shut, this bunker is a tin can full of Knights with empty hands!
+806 [P] All right. Tell me what you need.
+807 [P] Nope. Still no. Find someone else.
+830 [N] Agreed. We think Isaac Gant, an ex-Brother, knows the reset codes. Track him down and get those codes. Any way you have to.
+831 [P] Understood, Elder. Do we have any leads on Gant's whereabouts?
+832 [P] I really don't have time for this. Send someone else on your little mission.
+860 [N] No leads right now. But knowing Isaac, he probably won't be far from pre-war tech.
+861 [P] I'll begin the search immediately, Elder. Rest assured, I'll do whatever it takes to ensure the security of our bunker.
+890 [+/N] Your determination is commendable, Brother.
+891 [+/N] Your determination is commendable, Sister.
+892 [+/N] Time is of the essence.
+920 [N] I'm surrounded by goddamn idiots!
+921 [P] Beats me.
+950 [N] Any news about those armory codes?
+951 [P] Mission accomplished, Elder. I've secured the armory codes on this specialized holodisk. Isaac proved to be a helpful guy.
+952 [P] Nothing yet. I'm working on it.
+980 [+/N] That's fantastic!
+981 [+/N] Well done, Brother!
+982 [+/N] Well done, Sister!
+983 [+/N] As a small gesture of gratitude, I want you to have our experimental Laser Array Gun.
+984 [P] Thank you, Elder. I'm sure I'll put it to good use.
+985 [+/N] [He slots the holodisk into the armory terminal, and the locks clack open down the corridor. Then he hands the disk back to you.] Keep it. The codes live in the system now, and a key like that is worth more in the field than in a drawer.
+1100 [+/F] Look, I backed her *policies*, understand. Nobody backed... that.
+1101 [+/F] Twenty years of "proactive solutions." I never asked proactive for *who*.
+1102 [+/F] [He starts to say something, then shakes his head.]
+29001 [D] You retrieved the lost armory codes.
+900 [Pd] Me go now.
+7500 [Pd] Me get codes back for you!
+7501 [Pd] Okay. Me help now. Me get codes.
+7502 [N] Good. Listen close. A man named Isaac Gant knows the codes. Find him. He hangs around old pre-war machines. Get the codes and bring them back to me.
+7503 [Pd] Okay. Me find Isaac man.
+7504 [Pd] Me got codes! On shiny disk.
+7505 [Pd] Ooh, big gun! Thank you.
+9000 [?] Brotherhood man says it wasn't the Brotherhood. Stop the presses.
+### mbjon | Brother Jon = Брат Джон | пол по прототипу: ?
+100 [D] You see a cook happily nursing a bottle of beer.
+101 [D] You see Jon, the cook, enjoying another beer.
+102 [D] Many more empty bottles, similar to the half-full one he is holding, are grouped on the table in front of him.
+230 [N] Hi there.
+231 [+/P] Hello, my name's
+232 [+/P] . And you?
+233 [P] What's your story?
+234 [P] Fuck off, drunk.
+235 [P] Goodbye.
+236 [Pd] Hello. You smell like beer.
+237 [Pd] Me go.
+260 [+/N] Good to meet you,
+261 [+/N] . I'm Jon Young. Give me ten caps and I'll get you a drink.
+262 [P] Sure, here's ten caps. Beer me.
+263 [P] Sure, here's ten caps. Get me something non-alcoholic.
+264 [P] Actually, I'm more interested in your story.
+265 [P] No, thanks. Goodbye.
+290 [N] Here you go, buddy. [He hands you your drink.]
+291 [N] Here you go, miss. [He hands you your drink.]
+292 [P] So, what's your story?
+293 [P] Thanks, see you later.
+320 [N] I'm one of the two main cooks here. Just enjoying a few beers, that's my story.
+321 [P] Has anything interesting happened to you recently?
+322 [P] Alright then, I'll let you enjoy your drink.
+350 [N] Err... nope. Although the other day, a gecko took a bite at Devon's ass. It was hilarious watching him walk afterwards, funniest thing I've ever seen!
+351 [P] Sounds like you guys have some interesting moments. Anyway, I should be on my way.
+352 [P] By the way, can you tell me anything about the Commander?
+353 [P] Alright, take care. Goodbye.
+380 [+/F/N] What?
+381 [Pd] Me smell beer once but Mommy said me not allowed drink it.
+382 [Pd] Me leave.
+410 [N] A damn retard, that's all I need.
+411 [Pd] Me no reeeeee-tard. Me spec-ial. Mommy and Doc say so.
+412 [Pd] You bad. Me go.
+440 [N] Doc? What the hell are you talking about, kid?
+441 [N] Doc? What the hell are you talking about, miss?
+442 [Pd] Doc let me in. Place where me come from mega giga prison where robots rule.
+443 [Pd] Me go now.
+470 [N] Mega giga prison where robots rule? You better not be messing with me, kid!
+471 [N] Mega giga prison where robots rule? You better not be messing with me, miss!
+472 [Pd] Me no lie. Me tell truth.
+473 [Pd] You mean. Bye mean man.
+500 [N] Alright, kid, where is this prison of yours?
+501 [Pd] [Point towards North.]
+502 [Pd] [Point towards East.]
+503 [Pd] [Point towards South.]
+504 [Pd] [Point towards West.]
+505 [Pd] [Shrug your shoulders and walk away.]
+530 [N] Fancy that. Fancy that.
+531 [Pd] Bye.
+560 [N] Hahaha! [A few nearby Brotherhood members join in.] Look, kid, this is no place for children to be playing in. So get lost.
+590 [N] Hello again. Fancy treating me to a drink this time? I'm broke as a mole rat's tooth.
+29076 [N] Hey, if it isn't the toast of the bunker! Everyone's yappin' about what you done for the Brotherhood. Tell you what. *You* buy, and I'll drink to your health all night. Har!
+29077 [N] Y'know, even three sheets to the wind, a fella hears things. And what I hear about you ain't the kind that earns a free round in *my* mess. What d' you want?
+591 [P] Here's ten caps. Get me something non-alcoholic and grab yourself one too.
+592 [P] Here's ten caps. Get me a beer and one for yourself.
+593 [P] Maybe another time. I have to go now.
+620 [N] Thanks, pal. Here's your drink. [He hands you your drink.]
+621 [P] Anything interesting happen since we last spoke?
+622 [P] Oops, just remembered I need to be somewhere else. Gotta run.
+650 [N] Yeah, I've been watching that spider build its web. Fascinating creatures, really.
+651 [P] [Watch the spider.]
+680 [N] [The spider finishes its web and settles in the center to wait.] Amazing creatures, aren't they?
+681 [P] Yeah, they sure are.
+710 [N] [He keeps looking at the web.]
+711 [P] [Continue watching the web.]
+740 [N] [The spider sits motionless in the center of its web.]
+741 [P] [Wait.]
+770 [N] [The spider still sits motionless in the center of its web.]
+771 [P] [Wait some more.]
+800 [N] [A drunken fly buzzes near the web.]
+801 [P] [Continue waiting.]
+830 [N] [The fly flies away and out of the kitchen.]
+860 [N] [The fly flies straight into the web. The spider is on it in the blink of an eye, and the buzzing soon stops.]
+890 [N] [The spider leaves its kill for later and returns to the center of the web.]
+920 [N] Hey, thanks for the drink, buddy. I could get a mug of the good stuff instead of that bottled crap. I didn't know Tamara was giving away the Commander's beer for free, though.
+921 [N] Hey, thanks for the drink, miss. I could get a mug of the good stuff instead of that bottled rubbish. I didn't know Tamara was giving away the Commander's beer for free, though.
+922 [P] For free? What do you mean?
+923 [P] Neither did I. Well, goodbye then.
+950 [N] Well, look at that. This here is craft beer, specially made for the Commander at her request.
+951 [P] Can I have a taste?
+952 [P] I'll ask Tamara what's up with that.
+953 [P] Fancy that. Well, goodbye then.
+980 [N] Sure thing. Fork over twenty caps, and it's all yours.
+981 [P] Here's your twenty caps.
+982 [P] Twenty caps is too much. I'll give you ten for it.
+983 [P] Just give me the beer before I pound your face into the floor.
+984 [P] No deal. Well, goodbye then.
+1010 [N] Grab some from the storage room. [He takes your money and gives you the key.]
+1011 [P] Thanks. Well, goodbye then.
+1040 [N] Heh, you gotta admit it was worth a try. Alright, gimmie ten caps, and you can have the damn thing.
+1041 [P] Here you go. [Offer him ten caps.]
+1070 [N] Grab some from the storage room. [He takes the caps and gives you the key.]
+1071 [P] Nice doing business with you. Well, goodbye then.
+1100 [N] No, I reckon you'll give me twenty for it.
+1101 [P] Alright, here's your twenty caps.
+1102 [P] Twenty caps is too much. Well, goodbye then.
+1130 [N] I sure as hell won't. I'll just enjoy it while I can.
+1160 [N] Hey, don't be so hasty! Take the damn thing from the storage room. [He gives you the key.]
+1161 [P] There, that wasn't so bad, was it?
+1190 [N] Hell, I thought drunks were supposed to have GOOD luck...
+1191 [P] [END]
+1220 [N] What the HELL did you just say?
+1221 [P] Don't mess with me, pal. Just hand over the beer.
+1222 [P] Okay, forget I mentioned it.
+1250 [N] [The Brotherhood members make chicken noises as you back down.]
+1251 [P] That does it. [Draw weapon.]
+1252 [P] [Cringe and leave]
+1280 [N] What did you just say, pal?
+1281 [N] What did you just say, miss?
+1282 [P] I told you to fuck off and called you a drunk. So fuck off, drunk.
+1283 [P] I said, "My, doesn't time fly?" I've got to be going. Goodbye.
+1310 [N] Geez, can't a guy enjoy his beer in peace? Alright, I won't bother you again.
+1311 [P] Make sure you don't.
+1340 [N] You're mixing it up with the wrong "drunk", pal!
+1341 [N] You're mixing it up with the wrong "drunk", miss. I ain't above teaching a smart-mouthed bitch like you some manners.
+1342 [P] Wait, you're not going to hit me, are you?
+1343 [P] Let's see what you've got, asshole.
+1344 [P] Sorry, didn't really mean to go all the way through.
+1370 [N] Not really. I don't see her at all. She never comes here. We prepare her meals here, and then they are delivered to her quarters.
+1371 [P] Huh. Interesting. Thank you.
+2000 [P] Beer's yesterday's news. I'm carrying something called Smooch - pure bottled bliss, straight out of the south. Want a taste? First one's free.
+2010 [N] What the hell, you only live once, right? [He dabs a little on his tongue and stares at the ceiling for a while.] Ho-ly... That beats anything in Tamara's fridge by a country mile.
+2011 [P] It gets better. I can keep it coming - regular shipments, wholesale. You share it around the canteen, keep a cut for yourself. Everybody stays happy.
+2012 [P] That's all the free samples for today. See you around.
+2030 [N] You're back! Please tell me you've got more of that sunshine on you. My tongue's been asking after it all week.
+2020 [N] Alright, look... the Elders would skin me alive if this got loud, so it stays quiet. Casual-like. A little sunshine after shift never hurt anybody, right? You keep it coming, and I'll see it gets around.
+2021 [P] Pleasure doing business.
+2040 [N] Hey! HEY! Quiet down, all of you. This one is gonna tell us about the giant robot prison! [The laughter comes back twice as loud.]
+2041 [P] [Continue]
+2050 [N] Boys. Boys! This one wants my key, and wants *me* to pay for the privilege. Friend, I have been fleeced by caravan folk from here to Redding, and none of 'em ever insulted me this cheap.
+9900 [Pd] Mmm. Good drink. Bye.
+2060 [P] You look like you'd rather be drinking than cooking. Let me cover your line for a cut.
+2061 [N] Ha! Knew I liked you. You worked that line like you were born to a ladle, and the boys didn't complain, which in this mess is a standing ovation. Here's your cut. I'll be right here. Supervising.
+2062 [N] Oof. Well... nobody died, which in a Brotherhood mess is the bar, believe me. You didn't earn much, but you kept 'em fed and kept me sitting. Take your cut, and don't quit whatever your day job is.
+2063 [N] Line's done. Mess is fed, pots are cold, and I am officially off the clock, which, between us, I mostly am regardless. Come back at chow time tomorrow.
+2064 [P] Slide me another and I'll take the next round of the line.
+2065 [P] Whew. That's my shift. Enjoy your... supervising.
+2066 [N] Hah! You cooked circles round me, kid! The whole mess fed, fed happy, and asking seconds, which in this outfit is a miracle on par with the Codex. Here's a proper cut. I might retire behind this beer permanently.
+2067 [N] Oh, that's gone off. And you *served* it! Half the barracks will be running for the latrine by lights-out, and the Elders will want a name. Take your scraps, and maybe smell the meat first next time, yeah?
+29012 [N] Wait... you *cook*? For a living? Hah! One of us, then. Here's to the only honest work left in this world, feeding people who would otherwise kill each other over a ration bar. Pull up a crate, colleague. First beer's on the mess.
+29020 [+/N] You lean on the price. After a moment, a grudging nod...
+29021 [+/N] % more on the day, then. Don't tell the Elders, yeah?
+29022 [N] You push for a better cut, but there is no give in the price today.
+29023 [N] *snort* Terms? Cook one decent shift first, yeah? Then we'll see.
+29024 [P] Haggle the day rate first.
+29025 [P] Good. Now put me on the line.
+29075 [N] Hey now, the barkeep! Man after my own heart. You pour 'em, I drink 'em, an' the world keeps turnin'. First one's on the mess.
+29078 [P] Er, never mind that. Anything else for me?
+7100 [P] Who cares about a damn spider?
+7101 [N] Hah! The spider does. Watch it work a while and you might learn some patience. Or don't. Your loss, friend.
+7102 [P] Easy there, junkie. Leave some for the paying customers.
+7103 [N] Junkie! Hah! I'm a cook. Cooks taste things. Now, you were saying something about wholesale?
+7104 [P] Selling Brotherhood keys for beer money. Classy.
+7500 [Pd] Me give ten caps. Me want pop, no booze.
+7501 [Pd] Me give ten caps. Me want beer.
+7502 [Pd] Me want other stuff.
+### mbknight |  =  | пол по прототипу: ?
+102 [D] You see a Brotherhood of Steel member.
+200 [F] I wonder what the old turbine engines were really like.
+201 [F] I love working on new prototypes.
+202 [F] When our supplies are limited it can really be a challenge to find a way to use what we've got.
+203 [F] I can't figure out why my last prototype didn't work.
+204 [F] I'd like to get my hands on those NCR bastards. Show them what we're made of.
+205 [F] Now where did I put that file?
+206 [F] Where's that schematic?
+207 [F] Well, the computer says it should work. Now what did I do wrong?
+208 [F] Boy, I wish we had an automobile.
+209 [F] Did you know that man has been on the moon? Or, at least, I think that's what they said.
+210 [F] Can you imagine what life would be like without technology? Well, I guess you've probably seen things pretty close to that.
+211 [F] I can't find the file I need.
+212 [F] I'll be a Paladin someday.
+213 [F] Sister Traci is a skilled warrior. I would never want to have to go up against her.
+214 [F] Brother Reggie is the best fighter in the Brotherhood. I bet he could kick Elder Jerry's butt.
+215 [F] That's it... what? Oh, sorry. I can't talk right now.
+216 [F] I wonder what would happen if I... huh? Oh, you made me lose my train of thought.
+217 [F] Sorry, I can't talk right now.
+### mblib | Library Computer Console = Консоль библиотечного компьютера | пол по прототипу: ?
+100 [D] You see the library computer console of Maxson Bunker.
+200 [N] Maxson Bunker Network initialized. Welcome to the Brotherhood of Steel Library. For any inquiries, contact the Knights.
+201 [P] [Download schematics for Magneto-Laser Pistol]
+202 [P] [Download schematics for Laser Rifle (Ext. Cap.)]
+203 [P] [Download schematics for Plasma Pistol (Ext. Cap.)]
+204 [P] [Download schematics for XL70E3]
+205 [P] [Download schematics for Tesla Armor]
+206 [P] [Download schematics for Brotherhood Armor]
+207 [P] [Download schematics for Hardened Power Armor]
+208 [P] [EXIT]
+230 [N] [You download the schematic to your Pip-Boy]
+231 [P] [BACK]
+210 [P] [Access the historical archive and seed the doctored 2242 expedition record.]
+211 [N] You thread the doctored record into the archive's indexing chain and backdate the checksums. To any reader, the file has sat here for decades, sworn testimony that Commander Brixley authorized the StealthBoy program and buried its casualties. Only a scribe of rare brilliance could ever prove otherwise.
+212 [+/N] The archive's integrity daemon rejects your first attempt and logs a routine indexing fault. You'll need another pass at it.
+213 [P] [Scan a hand-copied Old World text against the historical archive.]
+214 [N] The scanner reads your handwriting and matches it against a pre-War military typeface. RECORD MATCH: U.S. ARMED FORCES PRIORITY DISPATCH, PRE-WAR. RECONSTRUCTED TEXT: "EMERGENCY POWERS INVOKED. SENATE DISSOLVED BY EXECUTIVE ORDER. CONTINUITY-OF-GOVERNMENT PROTOCOLS ACTIVE. ALL RESERVE UNITS TO FALLBACK POSITIONS." No scripture at all, just a bunker bulletin from a government that was already dying. Somewhere in the Belly, a preacher is waiting to hear what it says.
+### mblvltur |  =  | пол по прототипу: ?
+150 [+/D] doesn't respond.
+200 [N] Halt! Unauthorized access detected. Please return to your designated level promptly or face the consequences. We appreciate your cooperation.
+201 [P] Alright, I'll comply.
+202 [P] Fuck you, you worthless piece of junk!
+203 [Pd] Duh! Oki.
+204 [Pd] Fuk you, junk!
+### mbmedbot |  =  | пол по прототипу: ?
+100 [D] You see a medical robot.
+101 [D] You see a white Brotherhood autodoc standing over the Commander's bed on its thin legs.
+102 [D] A dark Brotherhood autodoc with its arms hanging slack. It isn't tending anyone.
+110 [D] The unit is powered down. It does not respond.
+111 [D] A green light blinks on the chassis. "PATIENT STABLE. RECOVERY NOMINAL. UNIT IN MAINTENANCE MODE."
+112 [D] The unit's voice clicks on: "PATIENT CRITICAL. BLOOD TOXICOLOGY: FOREIGN AGENT, ORIGIN UNKNOWN. PROVIDING SUPPORTIVE CARE ONLY. RECOMMEND ATTENDING PHYSICIAN. RECOMMEND ANTIDOTE. TIME REMAINING: INSUFFICIENT DATA."
+113 [D] The unit's voice clicks on: "PATIENT CRITICAL. TOXIN IDENTIFIED. SUPPORTIVE PROTOCOL HOLDING. AWAITING ANTIDOTE ADMINISTRATION. UNIT CANNOT SYNTHESIZE CURE."
+120 [D] You reseat a loose tube and cycle the power bus. The autodoc whirs back to life and resumes tending the Commander.
+121 [D] The unit is functioning normally. There's nothing to fix.
+122 [D] You trip the diagnostic maintenance bus and walk the unit into a shutdown loop. It goes dark over the bed and stops tending her. No alarm sounds.
+123 [D] The unit is already shut down.
+200 [F] Administering supportive infusion.
+201 [F] Vitals logged. Toxin load rising.
+202 [F] Hold on, Commander. Hold on.
+203 [F] Rebalancing electrolytes.
+204 [F] Pain response suppressed.
+205 [F] Warming blanket engaged.
+206 [F] We are keeping you with us, Commander.
+207 [F] Filtering. Filtering. Filtering.
+208 [F] Recommend attending physician. Recommend antidote.
+209 [F] Time remaining: insufficient data.
+230 [F] Patient stable. Vitals nominal.
+231 [F] Recovery on schedule. Well done.
+232 [F] Maintenance mode. Standing by.
+### mbotto | Otto = Отто | пол по прототипу: м
+100 [D] You see a Brotherhood drill sergeant.
+101 [D] You see drill sergeant Otto Bismarck Jr.
+102 [D] Army dog tags with the name "Otto Bismarck Jr." are dangling around his neck.
+200 [F] In the Brotherhood, we don't just fight for survival, we fight for a future.
+201 [F] You want to know the key to victory? Discipline, Initiate, discipline.
+202 [F] I've seen the horrors of the wasteland firsthand. That's why we stand together, as brothers and sisters.
+203 [F] There's no room for weakness in the Brotherhood. Only strength and determination.
+204 [F] Remember, Initiate, every piece of technology we secure is a step towards rebuilding civilization.
+205 [F] You call that goddamn shooting? I've seen radroaches with better aim!
+206 [F] If I had a cap for every time an Initiate got lost in our base, I'd be richer than a Nuka-Cola baron.
+207 [F] They say the Brotherhood's power armor makes us unstoppable. I say it's just really good at making my back ache.
+208 [F] I once told a super mutant a joke. Years later, I'm still waiting for him to get the joke. Is that the future you want for our children?
+209 [F] I've been in more fights than a giant hornet in a raider camp. And I've got the scars to prove it!
+230 [N] Well, well, well, look at what we have here, Hindenburg. Another Initiate looking lost and confused as hell.
+231 [P] [CONTINUE]
+260 [N] Seems like it, Otto. What can we do for you, Initiate?
+261 [P] I'm trying to find my way around here. Do you know...
+262 [Pd] Me lost. Me...
+290 [N] But we don't just hand out help to anyone who stumbles in. Isn't that right, Hindenburg?
+320 [N] That's right, Otto. You gotta prove you're worth our time.
+321 [P] Well, I'm resourceful. Maybe I could lend a hand with some tasks?
+322 [Pd] Me help good.
+350 [N] Resourceful, huh? We could always use people like that. But first, let's see if you've got the brains to match. Otherwise we might use you as a practice target. What do you know about our history and mission?
+351 [P] It all began with the Exodus. Four days after the onset of the Great War, Captain Roger Maxson...
+352 [P] Well, uh, I know you guys venerate technology. And you're not particularly fond of mutants. And, uh...
+353 [P] Um, honestly, I don't really know much about the Brotherhood's history.
+354 [P] Oh, I'm well-versed in that. You guys started as a bunch of scavengers hoarding old-world tech, right? Then you realized you needed to protect it from the rest of the wasteland, so you became the self-appointed guardians of knowledge and power.
+355 [P] A practice target, huh? We'll see about that, old man.
+356 [Pd] [Stand there and drool.]
+380 [N] Impressive, kid. Not many Initiates bother to read up on our history. But you don't know *everything.* Alright, since I feel like you'll appreciate it, I'll spill. I wasn't always a Brotherhood soldier. Once upon a time, I was a member of the Enclave. But when the Oil Rig went up in a big mushroom cloud, I saw the error of my ways. And I've been with the Brotherhood ever since.
+410 [N] Otto here made the right choice. Loyalty to the Brotherhood above all else.
+411 [P] Imagine how starved for personnel they were when they let ex-Enclave join their ranks. So what exactly made you switch sides?
+440 [N] That's none of your damn concern, Initiate. What matters is that I'm here now, fighting for the Brotherhood. Alright now, let's get back to training. Good luck, Initiate.
+441 [P] Goodbye Otto. Goodbye Hindenburg.
+470 [N] Ignorance is not an excuse, Initiate. But I'll give you the benefit of the doubt this time. The Brotherhood of Steel was founded on the principles of preserving technology and knowledge in the aftermath of the Great War. We believe that advanced technology should be safeguarded from those who would misuse it.
+500 [N] That's right. As Otto said, we're not just a band of soldiers. We're the guardians of civilization's future.
+530 [N] Remember, the Brotherhood's mission is sacred. We're not here to hold hands and sing goddamn songs. We're here to secure the future of humanity, by any means necessary. Now, if you're serious about earning our trust, you better start proving yourself. Now, let's get back to training.
+531 [P] I'll do my best. See you around.
+532 [Pd] Oki!
+533 [P] [Leave.]
+560 [N] That's common knowledge, Initiate. But you've got the gist of it. The Brotherhood of Steel was indeed founded with the goal of safeguarding advanced technology from falling into the hands of those who would misuse it. We believe that by controlling and regulating access to technology, we can prevent another catastrophe like the Great War.
+590 [N] Otto gave you the short version, at least. But there's more to it than just hoarding tech. We're also about restoring order to the wasteland and protecting the innocent from its dangers.
+620 [N] Exactly. So if you're looking for help from the Brotherhood, you better be willing to prove yourself. We don't just let anyone into our ranks. You'll need to show us you're committed to our cause. Alright now, let's go back to training.
+621 [P] So long.
+650 [N] Is that so? Funny, because that's not quite how it happened. The Brotherhood's history is more nuanced than your tall tale suggests. We were founded with a dignified purpose, one that goes beyond mere hoarding.
+680 [N] Yeah, nice try, "Inititate." But you can't just make up our history and expect us to buy it. The Brotherhood is built on truth and integrity.
+710 [N] Exactly, Hindenburg! If you want to earn our trust, honesty is the first step. So, are you ready to come clean, or do you want to keep spinning fairy tales?
+711 [P] Alright, I admit! I know next to nothing about the Brotherhood's history!
+712 [P] Oh, come on now, gentlemen. You can't deny a little creative storytelling. The Brotherhood's origins are shrouded in mystery, aren't they? My version might as well be as true as any other.
+740 [N] That's it. I've had enough of your damn games, "Initiate." You insult the Brotherhood's legacy with your lies.
+770 [N] [Hindenburg grips his gun.] Yeah, and I've had enough of your disrespect. Time to teach you a lesson about crossing the Brotherhood.
+771 [P] Whoa, whoa, let's not be too hasty here, gentlemen. I was just having a little fun. No need for violence.
+772 [P] Bring it on, grandpas.
+800 [N] Too late for that, scum. You've sealed your fate with your lies.
+830 [N] [Hindenburg grins.] Finally, some real action! Let's show this lying bastard what happens when you cross the Brotherhood!
+831 [P] [Defend yourself.]
+9000 [?] Traded one tin suit for another. Can't say I'd trust a man who's worn both, partner.
+9001 [?] Another one who walked away. He had to put on a whole new uniform to do it. I'm hoping I get off cheaper.

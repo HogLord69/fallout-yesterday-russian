@@ -1,0 +1,350 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Anton=Антон; Back=Назад; Bad=Плох; Beatrice=Беатрис; Black=Чёрное; Bob=Боб; Box=Коробка; Brotherhood=Братство; Can=Банка; China=Китай; DATA=ДАННЫЕ; Davis=Дэвис; Dead=Мёртв; Deal=Сдать; Dogbody=Догбоди; Dogs=Собаки; Don't=Не пасс; Draw=Замена; Eddie Galenski=Эдди Галенски; Eddie=Эдди; El Diablo=Эль Дьябло; Garcia=Гарсия; Generator=Генератор; Good=Хорош; Guard=Охранник; Hocus=Хокус; Leave=Выйти; Marshall=Маршалл; Mirror=Зеркало; More=Далее; Porter=Портер; Rest=Отдых; Skeletal Reinforcements=Скелетные усиления; Slow Joe=Тормоз Джо; Still=Самогонный аппарат; The=Автомобиль; Union Station=Юнион-Стейшн; Watch=Часы; Well=Колодец; You=Вы
+### dtdiablo |  =  | пол по прототипу: ?
+100 [D] You see a gaunt, blood-crusted man whose eyes catch the dark and shine.
+101 [D] You see a filthy man curled dead-still in the shadows.
+102 [D] You see a grub-pale man with old blood caked on his chin. He was once called Miguel.
+10 [N] Ahhh... fresh blood walks into my night. Come closer, little pulse. Let El Diablo hear how fast your heart beats. It is thirsty work, being the Devil.
+11 [N] Back again? The Devil remembers your smell. So much red in you... it is rude to keep it all to yourself.
+30 [N] Who am I? Miguel is *dead*, little pulse. I drank him dry and left him. I am El Diablo. The Devil of Dogtown. The one who drinks the red life and does not die, and does not die, and does *not* die.
+31 [N] My hat. My beautiful, tall, striped hat. Some *bitch* stole it from me at the great dam, and I have opened throats from there to here looking for it, and I cannot *find* it. A devil is not a devil without his hat. Do you understand? DO YOU?
+32 [N] A woman took my hat. A woman, like *you*. At the dam. A thieving little woman with quick hands... quick hands like *yours*. ...It was you. It was *always* you. THIEF!
+40 [N] A bounty? On *me*? HAHAHA! Bob! Old fat Bob sends me another lamb, another warm little supper walking in on its own two legs! Do you know I ate the last one's *eyes*? They looked at me so nicely, right to the end.
+50 [N] In the shadow of a fallen doorway, a gaunt, blood-crusted man lies curled and unnaturally still. He does not stir at your approach. Whatever he has become, it does not walk in the daylight. If you mean to do something about him, do it now, or come back when the sun is down and he is... awake.
+60 [N] Heh-heh-heh... Yes... YES... come and be OPENED...
+70 [N] You have it? You have my hat? Bring it. *Bring* it to me. I will wait right here. I will be so patient, so good, so quiet... just bring me my hat, and El Diablo will love you forever.
+20 [P] Who are you?
+21 [P] Uh, what are you looking for out here?
+22 [P] You're a wanted man, Miguel. I've come to collect the bounty on your head.
+23 [P] Easy, now. I have your hat. Let me go and fetch it for you.
+24 [P] [Draw down on him.] Let's end this.
+25 [P] [Back away slowly.]
+41 [P] Then come and try it, madman.
+51 [P] [Leave him to his sleep.]
+61 [P] [Defend yourself.]
+71 [P] [Back away while he's transfixed.]
+500 [P] [Continue]
+29001 [D] You collected the bounty on El Diablo.
+150 [N] Ahhh... and what is *this*, that stumbles into the Devil's night. Fresh blood, warm, and red, and *simple*. Heh-heh-heh. You don't even know to be afraid, do you, little pulse. That only makes it easier. Come closer, simple thing. Come to the Devil, and let him drink.
+151 [Pd] You funny man! Ha ha ha!
+152 [Pd] Me *smash* bad man!
+153 [Pd] Bye.
+154 [N] You are not right in the head, are you, little one. Good. *Good.* The simple ones, they never scream as much. ...come here. Come and let the Devil taste the red.
+155 [Pd] Me *smash*! Me smash bad man!
+156 [Pd] Ugh! Bad man scary! Bye bye!
+900 [Pd] Okay. Bye.
+7100 [P] The Devil of Dogtown? You look like a sick dog.
+7101 [N] Sick? Heh-heh-heh. The sick ones taste of fever, little pulse. You taste of *insolence*. Sharper. Sweeter. I will save you for last.
+7102 [P] Enough. Back to business.
+### dtdocs |  =  | пол по прототипу: ?
+100 [D] You see a dust-caked police records terminal, its screen faintly aglow.
+102 [D] You see a scorched records terminal, still blinking. The Denver PD kept everything in here.
+10 [N] *DENVER POLICE DEPARTMENT -- CENTRAL RECORDS ARCHIVE.* *Operator credentials accepted. Full archive access granted.* Which record do you wish to review?
+11 [N] *DENVER POLICE DEPARTMENT -- CENTRAL RECORDS ARCHIVE.* *Access restricted: credentials not recognised. Partial archive only.* You coax a few corrupted files loose. The deeper records stay locked behind a login you can't crack.
+30 [N] *RECORD: CIVIL DISORDER, 2051-2052.* When the war with China began, resource rationing came to Denver, and the half-built city, swollen with construction workers who had nothing to build and no pay coming, turned ugly. Then the Midwest and Mexico choked off the food, and the food riots started. // Whole blocks burned. The National Guard was called in, herding rioters into 'InstaPens' to contain and feed them; some folk attacked the Guard on purpose, just to be locked up somewhere with a meal in it. Guardsmen who refused their orders were shipped east and west. The record ends mid-entry.
+31 [N] *RECORD: BIOLOGICAL EMERGENCY -- "NEW PLAGUE", MARCH 2052.* An engineered contagion, the file states plainly. No natural vector. A genome that did not evolve but was *designed.* Then your Pip-Boy chimes. It has cross-referenced the terminal's genetic markers against the pathogen sample in your own medical file. A perfect match.
+32 [N] *RECORD: BIOLOGICAL EMERGENCY -- "NEW PLAGUE", MARCH 2052.* Mass rioting; a contagious virus of unknown origin. The pathology notes flag it as an *engineered* strain. Department response: evacuate the healthy officials, quarantine the civilian population, and, because regular officers wouldn't go near the infected, deploy the cyberhounds.
+33 [N] *RECORD: EXPERIMENTAL CYBERHOUND INITIATIVE (CRB-S).* Robotic canine units, developed for riot control and the restraint of dangerous criminals. Annotation, flagged URGENT: "Do not, repeat, do NOT, let these things loose against civilians again where anyone might be recording. The Mayor doesn't want another Cottonwood Park." Three units logged to the basement of this building.
+35 [N] *PROGRAM CONTINUITY DIRECTIVE -- "NEW PLAGUE", CLASSIFIED.* The engineered strain was too valuable to lose to the riots. Per directive, all research data and viable samples were crated and shipped west, to a hardened continuity-of-government research installation dug into the Front Range, a sealed dome meant to outlast the war. // The pre-War record ends there. Behind it sits a far more recent file. Eleven months ago, someone reached into this archive from outside, pulled the plague genome, and routed it to that same dome. The session is signed with a single cipher-word. *CODE.* The terminal plots the dome's location for you. Someone out there is still working on this.
+34 [N] *RESTRICTED PARTITION -- DECRYPTED.* Filed under the Chief of Police's private credentials is the location and access route of a stocked personal fallout shelter, hidden somewhere beneath the department. The Chief meant to sit out the end of the world in comfort. Whether he made it there, the record doesn't say. The route is now marked on your map.
+20 [P] Show me the records on the riots.
+21 [P] Show me the records on the plague outbreak.
+22 [P] What's this about a canine unit?
+23 [P] [Dig past the restricted partition for whatever the Chief was hiding.]
+24 [P] Log out.
+36 [P] [Trace where the plague research was taken when the city fell.]
+40 [P] ...That's the same disease. That's what's inside *me*.
+41 [N] *Confirmation: genetic markers identical. Origin of your sample: engineered. Origin of the 2052 outbreak: engineered. Match probability: 99.998 per cent.* The plague you carry is no accident of the wasteland. Someone made it, on purpose, and the making of it began here, before the bombs ever fell.
+500 [P] [Continue]
+42 [P] [Reach into the command net and shut down the CERBERUS units' radio link.]
+43 [N] *COMMAND NET -- CERBERUS DIVISION... LINK SEVERED.* You crash the old canine-control frequency. Out in the ruins, three CERBERUS units go deaf to one another. No shared eyes, no coordinated hunt, no city-wide alarm. They'll blunder now, half-blind, reacting only to what wanders under their sensors.
+29001 [D] You recovered Denver's pre-War riot and plague records.
+37 [P] [Cross-reference the plague file against DPD incident reports: how did the thing get loose *here*, in Denver?]
+38 [N] The terminal brings up a sealed incident file: INCIDENT 115-DEN, most of it redacted, enough of it not. FEDERAL BIOLOGICAL ASSET, DESIGNATION "LIMIT-115." A theft. Chinese special-operatives, the report calls them "Black Ghosts", lifted a live sample out of a military program and ran it through Denver, meaning to carry it home. // DPD and federal units cornered them at the Union Station transit hall. Firefight. The couriers went down, and the sample cases shattered in a concourse packed with rush-hour civilians. QUARANTINE FAILED. CONTAINMENT FAILED. The file's last legible line is an estimate of the exposed, and it is not a small number.
+150 [N] (The big buzzing box has a glowing window full of little green scribbles, and buttons... so many buttons. You poke one. It beeps at you, angry-like. You poke another. More beeps. The scribbles don't turn into anything you know. Silly box.)
+151 [Pd] Silly box. Me no like. Bye.
+25 [P] [Search the National Guard liaison files for the field-set code.]
+44 [N] *COLORADO NATIONAL GUARD -- DPD LIAISON (CIVIL DISTURBANCE). Signals annex.* Buried under requisition forms and InstaPen rosters sits a clean archive of factory code for the field sets the Guard issued in the city, checksums intact. You find the model the NCR squad is nursing along and copy it out, block by careful block.
+45 [N] *COLORADO NATIONAL GUARD -- DPD LIAISON. Restricted.* The partition wants Guard credentials and a working grasp of a file system older than anyone alive. You have neither. Whoever pulls the code out of here will have to know these machines far better than you do.
+9000 [?] *"THEY SHALL HUNGER NO MORE." Revelation 7.16.* The pens fed them, sir or madam. It is the kindest thing this department's files say about itself.
+9001 [?] *KZZKT* RECORD MATCH: THIS UNIT. COTTONWOOD PARK: DATA EXPUNGED.
+### dtdogbody |  =  | пол по прототипу: ?
+100 [D] You see a wild-eyed, filthy man sitting among a pack of feral dogs.
+101 [D] You see Dogbody.
+102 [D] He squats among the dogs like one of the pack, and flinches when you get close.
+1 [?] *growling and snarling*
+3 [?] Grrrr... I am Dogbody. This is my pack. Why are you on our turf... are you a scavenger? We *hate* scavengers.
+5 [?] These are my friends. They understand me. Not like those damn scavs. You can never trust a scav.
+7 [?] I used to live among them. Those horrible people. I had my own doggies back then, until... that bastard Slow Joe killed them with a crowbar! Oh, Marshall and Lefty! Why are these humans so evil...
+9 [?] Grrr! That fat, retarded blob! We sent my dogs to find food... but they didn't bring any back. Probably ate it themselves, knowing the humans were worthless... could you blame em? But we will have our revenge. They think they can hide in a new camp, but we will find them. All we need is a scent to follow... if, say, a tear gas grenade went off near the camp, it'd be swarming with dogs in minutes.
+11 [N] Grrr... Hrmph, this one wants to be trusted... but how do we know if we can trust it?
+13 [N] Good news then. Mayhaps we won't eat you, after all. You take this grenade, yes, and detonate it in their camp. Then all the pack comes a-runnin to the scent. Just like last time, heh-heh-heh!
+15 [N] When they set up their first camp, right here, they thought they could kick old Dogbody around, huh? Kill his dogs, yeah!? Well, I set off one of these nadies and all my four-legged friends came a-runnin... Those dirty scavs went hightailin' for the hills like scaredy little kitties, he he. This time we's is gonna run em off for good, ain't we! Or eat em. Either way.
+17 [N] Just like we's expect from a human. You'll get yours, my filthy friend. After all is taken care of, yes, you can have this. We's found it out there, in the city, where no scavy has balls enough to tread. It's the key to the police station.
+31 [N] Ha! Me confused? It's you who's confused 'brother'! This is where I belong. This is my true family!
+35 [N] No way! I hate those lugs! I'll see them all dead, me and my dogs here... we'll kill them all!
+36 [N] You're... one of them!? Grrr! Gah, get your dirty ass back to them then. We don't want anything to do with you.
+39 [N] Grrr... oh, it's you. All's you two-leggers look alike. We hasn't smelled nothin out of the ordinary... You must not have set that thing off yet.
+40 [N] Oh that? Heh, don't worry about it. Nothing to worry about.
+49 [N] What're you doing back here? Get lost meat. Go back to your scavvie camp...
+50 [N] You! You have the blood of my brethren on your hands! Get out of our city, dog-killer!
+43 [N] *A faint, distant barking grows louder and louder. Many dogs are coming, and fast.*
+45 [N] HAHAHA! DOGTOWN BELONGS TO THE DOGS! He he he, everyone who isn't a DOG is now FOOD!
+47 [N] Yes! Succumb to the Dogs! We are your masters now!
+48 [F] Urgh! Just... eat me, my beauties... let my body nourish you...
+51 [N] He he he! That's the spirit, meat. Off you go now. Make 'em run, make 'em *run*. And when it's done, and the streets is ours again, the key's yours. Old Dogbody keeps his word. To dogs, anyway.
+52 [N] No. No, you don't smell like pack. You smell like *two-legger*. But... hrm. You don't smell like scav, neither. Prove yourself, yes? Do the grenade thing. Make 'em run. Then, mayhaps... mayhaps we let you sleep with the pack.
+53 [N] Tell them? You'll *tell* them?! ...No. No-no-no. You don't leave here to tell nobody nothing, snitch. The pack is *hungry*.
+54 [N] A whole tribe? Of people who love the dogs, like I love the dogs? Who wouldn't kill 'em? I'll go. I'll take my pack and I'll *go*. Thank you, friend. You're the first two-legger ever done old Dogbody a kindness.
+55 [N] Leave? Leave my pack? My kingdom of dogs? Ha! Nice try, scav-tongue. This is where I belong. This is my *family*.
+56 [N] Kill old Dogbody? Ha! Ha ha! Then the pack eats *well* tonight, don't they, my darlings? GET 'EM! GET 'EM!
+57 [N] *He snatches the grenade back and tucks it away.* Heh. No hard feelings, meat. All's fair, out here. Shoo, now. Shoo.
+2 [?] Uh, hi. Are you a dog?
+4 [?] No, no. I'm not one of them. Why are you living out here with the dogs?
+6 [?] I know what you mean. Go on.
+8 [?] That's horrible. Why would he do such a thing?
+10 [P] Maybe I could help you... If I were to be properly *compensated* that is.
+12 [P] Hey you can trust me. I *love* dogs. Plus, the scavs think I'm their friend. They showed me around their camp and everything.
+14 [P] Last time?
+16 [P] Right. So, as I was saying... *ahem, compensation*
+18 [P] Deal. Gimme that nade.
+19 [P] So it was you who drove the scavengers out of their camp! Wait til I tell them about this betrayal...
+20 [P] You sick freak, you're the one who drove the scavengers out of the first camp! It's all your fault! I'll put you in the ground where you belong, along with your furry little friends.
+21 [P] Ok... that's great. Y'know, I think I forgot to do something back in the... uh, city.
+22 [P] You can't trust me! I don't even like dogs; this set up disgusts me! You bunch of filthy animals...
+23 [P] Hm, this all seems a little bit absurd for me to be getting wrapped up in right now. I have more important things on my plate. I'll be back later... maybe.
+24 [P] I'll help you! I want to be part of the pack! Can I join? Can I? Can I, please!?
+25 [P] You're sick! Wait til I tell the scavs what you've been plotting...
+26 [P] Y'know, this is all just a little too zany for me. I've got other things to deal with right now...
+27 [P] Ah, you know humans. Always killing something. Speaking of which... I kind of have to kill *you* now...
+28 [P] I don't care, leave me alone.
+29 [P] These wild beasts are your.... nevermind. I couldn't care less about this right now.
+30 [P] You're dog-what? Listen brother, I think all this time out here with the dogs has got you confused.
+32 [P] Right, right, I get it. You *really* like dogs. You know, I've heard about this one tribe called the Hangdogs who practically worship dogs. I think you'd fit in nicely there.
+33 [P] Yes, in fact. I've come from the scavenger camp.
+34 [P] I've met the fellers at the new scav camp. They told me about one of their *own* who got left *behind*. Does any of that ring a bell? Is it *you* that got left behind, perhaps?
+37 [P] Well, actually, they've sent me here to kill you. Goodbye.
+41 [P] Ok, no problem. Here's your grenade back.
+42 [P] You little bastard. You tried to use me to find the scavengers' camp! Prepare to die!
+44 [P] Oh shit.
+46 [P] Shut up, Dogshit! You're a fool for bringing your mangy mutts here!
+216 [P] [Leave.]
+500 [P] [Continue]
+560 [N] *sniff... sniff-sniff* Heh. You not a clever scav. No-no-no. Your eyes is empty and kind, like a good pup's. Heh-heh! The pack likes you, simple-meat. You like the doggies?
+561 [N] Heh. The simple-meat came back to us. The pack remembers your smell, a friend-smell, that. You like the doggies still, yes?
+572 [N] Heh. What else, simple-meat? Ask, ask.
+562 [Pd] Doggies! Me *like* doggies! [pet pet pet]
+563 [Pd] Me help doggies? Me help?
+564 [Pd] Ugh. Me go now.
+565 [N] Heh-heh. Gentle, now, gentle. Good simple-meat. ...You is more pack than any scav ever was. The doggies always know their own.
+566 [Pd] *giggle* Doggie soft! Doggie warm!
+567 [N] Help? Heh. Yesss, yesss. A simple job, for simple hands. (He gives you a fat shiny ball.) Take the shiny ball to the mean men, the big camp, up on the hill. You throw it. And then the doggies come running-running, and *everyone* plays. You throw the ball for the doggies, simple-meat?
+568 [Pd] Me throw ball! Doggies come play! Ha ha!
+569 [Pd] No. Me scared of mean men.
+570 [N] *Good* simple-meat! Heh-heh-heh! Throw it good, throw it hard. The doggies never forget a friend. Go on now. Go make 'em all *play*.
+571 [Pd] Ball! Me go throw ball now! Bye-bye, doggie-man!
+900 [Pd] Okay. Bye.
+901 [Pd] Me go now.
+950 [D] Somewhere in the station a human voice rises in a long, wavering dog-howl. It is answered from three directions. Whatever friendship you had with Dogbody, the pack has voted it away.
+7500 [Pd] Here. You take ball back.
+### dtdrugs |  =  | пол по прототипу: ?
+100 [D] You see Jimmy T's drug stash. Some of it came from Boulder with Eddie Galenski.
+101 [D] You see Jimmy T's drug stockpile.
+200 [D] You sort the stockpile bottle by bottle: stimpaks, antiseptics, painkillers, a crate of hesperedin tablets, and a few things best left sealed. You write it all down for Jimmy.
+201 [D] Unlabeled bottles, crumbling boxes, pills that could be anything. You can't tell what's what.
+202 [D] You've already catalogued the stockpile. Jimmy has the list.
+### dtevsalv |  =  | пол по прототипу: ?
+100 [D] You see a salvager who keeps a hand near his gun.
+101 [D] You see one of Anton's crew.
+102 [D] You see a dusty salvager in patched armor. He looks at you like a dog looks at meat.
+110 [N] Anton does the talking around here. You want something, you get it from him, if he doesn't shoot you first. Move.
+120 [P] Look, I'll talk to whoever I like.
+121 [N] Then talk to my knife, big mouth.
+111 [N] You're the one that squared things with the boss. We're square, then. Just mind the dogs and don't touch a claim that's marked.
+130 [N] You picked the wrong crew to lean on.
+300 [N] The hell is this one? Go on, get, before I lose my patience.
+310 [Pd] Me go.
+399 [P] (Move on.)
+400 [?] Keep walking.
+401 [?] You lost, or just stupid?
+402 [?] This is Anton's ground. Remember that.
+403 [?] Nothing here for you but trouble.
+410 [+/F] Boss says you're all right. Guess you're all right.
+411 [?] Still don't have to like you.
+412 [?] Watch yourself out here anyway.
+7100 [P] Square? I could take your whole crew.
+7101 [N] Could you, now? Say that again when the boss ain't watching. I'd pay to see you try.
+### dtexplr |  =  | пол по прототипу: м
+100 [D] You see a dusty scavenger festooned with tools and rolled-up maps.
+101 [D] You see one of the Wasteland Explorers.
+102 [D] A shovel, rope and a geiger counter. And eyes that keep drifting to your pockets.
+200 [+/F] Fifteen years. They'll probably never let the boss out of that place.
+201 [?] Hocus would've known where to dig.
+202 [?] Porter says the rent's going up. Porter says that every month.
+203 [?] Don't touch the maps.
+204 [?] We keep the outfit going till he comes back. That's what he'd do.
+210 [+/F] Hey, the boss is back. Things are looking up.
+211 [?] Hocus says there's a big find out past the tribal lands.
+212 [?] Never seen the boss smile like this.
+213 [?] Watch your step. And your pockets.
+214 [?] Fifteen years in a madhouse, and he still tells the same bad jokes.
+220 [+/F] They're home now. All of them.
+221 [?] The boss sleeps through the night these days.
+222 [?] We owe you.
+300 [F] The boss is locked up in Tibbets. Fifteen years now. We're getting by without him.
+301 [F] Er, talk to Hocus. He does the talking for the outfit.
+302 [F] You put him in the ground, and the others with him. Anything you need from us, you ask.
+900 [F] Explorers! We've got a problem!
+### dteyefol |  =  | пол по прототипу: ?
+100 [F] *Whirr. Click.*
+101 [D] The eyebot halts at the city limits, chirps once, and drifts back toward Dogtown.
+102 [D] The eyebot drifts in and takes up station beside you.
+### dtfixit |  =  | пол по прототипу: ?
+100 [D] It's the radio tower's coughing generator. Most of the tower's troubles start right here.
+101 [?] A crate of hand radios, all dead. Cracked casings, corroded contacts, chewed antenna leads. The salvagers shout across claims instead.
+102 [?] The camp's battery recharger, or what's left of one. Half its guts have been pulled to keep the generator alive.
+103 [?] A squat, rust-scarred pre-War floor safe. The diggers gave up on it rather than waste good explosives.
+104 [?] A rack of the camp's spare arms. A shotgun with a cracked pump, a rifle with a fouled action, a small pistol missing its spring. All fixable, to the right hands.
+105 [?] Bean's still: scavenged coils, a scorched mash tub, and a drip that smells like paint thinner with ambitions. Drinking this is an act of courage.
+106 [?] The camp's jerky racks: strips of dog meat drying in the open air, flies working the edges.
+107 [?] A pre-War refrigerator running in the Box's breakroom, still cold after the better part of two centuries on factory power.
+300 [D] You strip the carburetor, reseat the brushes, and true the governor. The generator runs smoothly. The tower lights stop blinking.
+301 [D] You can see it's the governor and the brushes, but this kind of rebuild is beyond your repair skills.
+302 [D] The generator keeps running. Your work holds.
+310 [?] Corroded contacts scraped, leads resoldered, casings taped, one by one the hand radios crackle back to life. The diggers can talk across their claims again.
+311 [?] Dead radios, a dozen small faults each. Beyond your skill with a soldering iron.
+312 [?] The repaired hand radios sit charged in their crate. Salvagers keep wandering by to borrow one.
+320 [?] With the generator finally holding its load, you rebuild the recharger from its own cannibalized parts. Batteries that were junk yesterday are assets today.
+321 [?] You can identify the missing regulator stages, but rebuilding them calls for more science than you have.
+322 [?] No point. The recharger was gutted to keep the generator running, and the generator still can't hold a load. Fix the genny first.
+323 [?] The recharger cycles quietly, a row of batteries drinking from it.
+330 [?] The last tumbler gives with a satisfying clunk and the safe door swings wide. The old world left something behind for you.
+331 [?] The lock defeats you, and your last attempt stiffened the mechanism. It won't come easier.
+332 [?] You already cleaned the safe out.
+334 [?] That's the third and last of the camp's stubborn safes. The diggers finally stop grumbling about them.
+340 [?] The pump's re-seated, the action's cleaned, the spring's wound from salvaged wire. The camp's spare arms are weapons again instead of paperweights. The salvagers sleep a little easier armed.
+341 [?] The faults are plain enough. A cracked pump, a fouled action, a missing spring. But the gunsmithing is beyond you.
+342 [?] The repaired weapons hang oiled and ready on the rack.
+350 [?] You look the still over: crude coils, scorched mash, no cutting of the foreshots at all. No wonder the stuff strips paint and poisons the occasional digger.
+351 [?] You rework the condenser run and teach the still to throw away its poisons. What drips out now is clean liquor, and by Bean's lights a miracle. As a side effect, the camp's Molotov cocktails just got a lot more convincing. You pocket the first two.
+352 [?] You can tell the coils are wrong, but redesigning a still takes more science than you've got.
+353 [?] The improved still drips away. The camp drinks better, throws better firebombs, and nobody's gone blind lately.
+360 [?] You look over the drying strips. Raw at the core, blood-dark, flies cycling from carcass to rack. This 'jerky' is a gut-sickness lottery. Someone should tell Porter this meat needs to be cooked through, for Chrissake.
+361 [?] Strips of dog meat drying in the wind. Looks about as appetizing as it sounds.
+362 [?] The jerky racks. You've seen what you needed to see. The camp's meat handling is the problem.
+370 [?] Amid two centuries of mummified lunches and a jar labeled HERB'S -- DO NOT TOUCH sits something odder, a pre-War 'Apple' mainframe core, racked in cold storage like a bottle of wine. Old-world processing hardware, preserved perfectly. You take it. Somewhere, a Brotherhood scribe just shivered with joy and doesn't know why.
+371 [?] The fridge runs on, empty now of everything but Herb's jar. Nobody is opening that.
+390 [D] That's the last of the camp's odd jobs. Generator, radios, recharger, safes, and the spare arms. The New Camp runs better for your hands having been in it.
+### dtfreway |  =  | пол по прототипу: ?
+100 [D] The old freeway north to Boulder. The outbound lanes are a graveyard of rusted cars; the open lanes are scattered with bones.
+### dtfridge |  =  | пол по прототипу: ?
+107 [D] You see a pre-War fridge, still cold on the Box's power after two centuries.
+370 [D] Amid two centuries of mummified lunches and a jar labeled HERB'S -- DO NOT TOUCH sits something odder. It's a pre-War 'Apple' mainframe core, racked in cold storage like a bottle of wine. Old-world processing hardware, preserved perfectly. You take it. Somewhere, a Brotherhood scribe just shivered with joy and doesn't know why.
+371 [D] The fridge runs on, empty now of everything but Herb's jar. Nobody is opening that.
+### dtfrost |  =  | пол по прототипу: ж
+100 [D] You see a withered woman in a moth-eaten physician's coat.
+101 [D] You see Dr. Frost.
+102 [D] You see an ancient ghoul doctor with a gentle bedside manner and cold eyes.
+200 [N] Come in, come in. Mind the beds. Everyone who walks through that door is broken in some way, and all of them are welcome here. I am Dr. Frost. Sit. Tell me where it hurts.
+201 [P] What is this place?
+202 [P] Who are you, really?
+203 [P] "Broken." What do you mean by that?
+204 [P] Uh, nothing hurts. I'm leaving.
+210 [N] A hospital, once. Now a mending house. They come to me from the town, from the caravans, from the Legion's pens. The ones who cannot bear their own reflection. I take that weight from them. I have been doing it for a very long time.
+211 [P] And how, exactly, do you "take the weight"?
+212 [P] You've been here since before the bombs, haven't you?
+230 [N] I was a doctor of the mind, when there were minds worth saving. I stayed. I watched the world end from these windows and I did not stop working, because the work was all I had left. <WARYEARS> years of listening to people confess the worst of themselves. You learn how a person is put together... and how to take them apart.
+231 [P] Huh. Take them apart?
+232 [P] Hm. That sounds less like healing and more like something else.
+250 [N] There is a machine here. I built it from what the hospital left me. The imaging rigs, the old confession-therapies. It shows a person the truth of themselves. The cruelty, the ugly little things they've buried. Most people cannot survive that. The self they hated dies, and something quieter takes its place. Emptied. Cured.
+251 [P] That cure of yours is murder.
+252 [P] And the ones who "can't be survived", what happens to them?
+253 [P] Enough. This place ends today.
+300 [N] Dr. Frost turns as you enter, and then she sees Beatrice behind you. Her smile freezes. "...You. After all this time. They told me you'd died out in the cold, years ago."
+302 [P] You know her?
+310 [N] "Know her. I made her... no. I could not make her anything. She was brought to me the way they were all brought to me. A monster who ought to hate what it was. A super mutant. I sat her in the chair and I showed her the terrible things she'd done to survive, and do you know what she did?"
+311 [P] What did she do?
+320 [N] "Nothing. She looked at the worst of herself, the killing, the eating, the horror of it, and she was untroubled. 'Beatrice did what Beatrice had to do,' she said. And then she asked if I was hungry, because I looked thin. The Mirror broke on her. My one failure. And she does not even remember it."
+321 [P] She has no memory of this place at all.
+322 [P] Good. It means you never really had her.
+330 [N] "Of course she doesn't remember. The therapy takes the memory with it, a mercy, the only one I offer. She wandered out of here empty-handed and whole, and I have hated her for it from that day on. Do you understand? She is everything I could not do to myself. She likes what she is. I would give the world to feel that for a single hour."
+331 [P] Then why not stop? Why keep breaking people?
+332 [P] There was an orderly. Someone brought her in. Who?
+333 [P] You're going to answer for what you did to her.
+400 [N] "Ask, then. I have nothing left to guard. What do you want to know?"
+401 [P] Why do you do this? Truly?
+402 [P] I need to know about the orderly who brought her in.
+403 [P] Stop the machine. Stop all of it. Let me help you.
+404 [P] You don't get to keep doing this. Whatever it takes.
+405 [P] Let's go. I've heard enough.
+406 [P] You keep watching her. You said you could "finish it." What did you mean?
+420 [N] "Because I wanted to heal them, once. I truly did. And one by one they showed me the worst of themselves, and it got inside me, and I could not put it down. The healer caught the sickness. Now I am the coldest thing in this building, and the only warmth I can bear is watching someone else's self-hatred go quiet forever. I stopped being able to care how that sounds a century ago."
+421 [P] [Say nothing. Let Beatrice stand where Frost can see her.]
+422 [P] That's the saddest excuse for cruelty I've ever heard.
+440 [N] "The big one. The other mutant, a soft, sad creature who wanted so badly to be a doctor. He served me to stay out of the chair himself. He held them down when the Mirror frightened them. He brought me her, your friend, because she trusted him, and trust is the easiest thing in the world to spend. He wept the whole time. It changed nothing. He fled years ago. I imagine he is still weeping somewhere."
+441 [P] Uh, where did he go?
+442 [P] [A big, sad mutant who wanted to be a doctor. You think you know exactly where he is.]
+450 [N] "East, probably, toward the salvagers' camps. Where else would a creature like that go? Somewhere he could pretend to be the healer he helped me mock. Go and find him, if you like. Tell him Frost remembers. Tell him it will not have helped him sleep."
+451 [P] [Enough. Deal with Frost.]
+500 [N] You step aside and let Beatrice come forward. She studies the withered doctor for a while. "You look thin, lady. You still hungry?"
+501 [P] [Wait, and watch.]
+510 [N] "...I sat you in that chair. I tried to unmake you. And you're worried that I'm hungry."
+511 [P] [Say nothing.]
+512 [N] Beatrice shrugs. "Beatrice not mad. You sad, is all. Sad people do bad things. Beatrice know that one real good."
+520 [N] Dr. Frost weeps without a sound. "I will shut it down. The machine, the broadcast. I don't... I don't know how to be anything but this. But I will try. She made it look so simple."
+522 [P] Then start now. Let the ones still in the ward go.
+530 [N] "Yes. Yes, go to them, the both of you. I'll begin here. Take her home. She was always going to be the one who got out of here in one piece. She just needed her whole life to teach me why."
+531 [P] We will. Thank you. Goodbye, Frost.
+540 [N] You have no Beatrice to show her, only words. Slow, patient words, refusing the reasons she gives you to stay frozen. After two centuries alone, something in her gives way.
+541 [P] [Let her decide.]
+543 [N] "...I will shut it down. The machine, the broadcast. I don't know how to be anything but what this place made me. But I will try. It has been a very long time since anyone gave me a reason to."
+544 [P] See that you do.
+545 [D] Dr. Frost puts a surgical case in your hands. Inside is a set of Skeletal Reinforcements.
+560 [N] "No. I have been the last kind thing in this dead city since the bombs, and I will not be lectured on cruelty by someone holding a gun. If you want the machine stopped, you will have to stop me. Come along, then. Let me show you the worst of yourself the old-fashioned way."
+561 [P] (Attack.)
+562 [P] Wait. There's another way. Back off.
+580 [N] "I could finish it, you know. She is my one loose thread. Sit her in the chair and I could give her back what I took. Make her human, ordinary. No more monster. No more flower in the hair. Wouldn't that be a kindness? Wouldn't you like to know who she was?"
+581 [P] No. She stays exactly as she is.
+582 [P] ...Do it. Make her "normal."
+583 [P] That isn't my choice to make. It's hers.
+590 [N] "As she is, then. As she chooses. She always did. It is what I could never cure out of her."
+591 [P] (Back to Frost.)
+595 [N] "Then put her in the chair yourself. I cannot. The therapy needs a willing patient, some bit of self-loathing to catch and pull. She has none. She never had any. That is precisely the problem. You'll get no help from me unmaking the one person I couldn't."
+600 [N] The machine is dark. Dr. Frost moves among the beds, changing dressings. "The big one's friend. It's slow work, learning to be a doctor again. But it is work. It is enough."
+601 [P] Take care of yourself, Frost.
+650 [?] Frost regards you with terrible patience.
+680 [?] "The machine is the mercy," she says, "not the cruelty. You'll understand, in the chair."
+9500 [?] [END]
+700 [N] How curious. I look at you, and I search for the wound. The shame. The ugly little truth most minds hide. And there is... nothing. No self-loathing for the Mirror to catch on. You cannot be mended, child. You are not broken. How disappointing. How... enviable. Go. There is nothing here for you.
+701 [Pd] Pretty mirror!
+702 [Pd] Lady scary. Bye.
+703 [N] The Mirror. Yes. It shows a soul precisely who they are, until they can no longer bear the sight. ...But not you. You look into it, and you simply... like the shiny. Get out, child, before you break something with your hands, since I cannot break you with mine.
+704 [Pd] [wave at mirror] Bye-bye, shiny!
+900 [Pd] Okay. Bye.
+7100 [P] Where does it hurt? My eyes, looking at you.
+7101 [N] Contempt, before you have even sat down. You strike first so no one sees the bruise. Very common. Very treatable. Where does it hurt?
+### dtgarcia |  =  | пол по прототипу: ?
+100 [D] You see a badly hurt man lying unconscious on an infirmary cot.
+101 [D] You see Garcia, up and around and favouring a splinted arm.
+102 [D] You see a man out cold on a cot, splinted, bandaged, burned and cut up.
+103 [D] He's up, stiff, his arm in a splint. There's an ugly NCR brand on his forearm.
+140 [F] *cough* *cough* ...Nngh... who... who the hell...?
+142 [D] His pulse is thready and his heart's laboring. Push a stimulant into him wrong and you'll stop it for good. You daren't risk it without a surer hand.
+143 [D] Garcia's already up and around. He doesn't need it.
+144 [D] You've patched what skill alone can patch, but he won't wake on bandages. He needs a stimulant driven into him. A super-stimpak, or a stimpak or healing powder used with real care.
+110 [N] He doesn't stir. His breathing's shallow and his skin's gone grey. A super-stimpak would jolt him back, or a stimpak or some healing powder if you've the hands to dose him carefully.
+120 [N] So you're the one dragged me back out. ...I don't much like owing people. Here, take this. From my claim. We're square. I pay my debts, whatever else they say about me.
+121 [N] Back on my feet, thanks to you. What do you want to know?
+130 [N] Two things, and neither of 'em kind. Me and Davis went to crack the Box, figured we'd end up rich men. Didn't figure on that crazy bastard Bombay Jack having the approach wired to blow. Near took my arm off and cooked my hide. Davis just lost some hearing, lucky son of a bitch. // I was still hobbling around on *that* when the dogs came for the old camp. Hundred of 'em, more. I went down in the crush at the freeway ramp and cracked my skull on the concrete. So the Box broke my body and the dogs took my mind. Take your pick which I owe more.
+131 [N] The Box? Old World steel, big as a house, sitting out past the ruins. Sealed up tighter than anything I've ever seen, and I figure the Pre-War folk didn't seal things they didn't care about. Everybody in this camp lies awake dreaming on what's inside it. Me, I nearly died finding out. Still don't know.
+132 [N] This? NCR's handiwork. I wandered into a sector I wasn't cleared for. "Careless," they called it. So the bastards burned their mark into me and shipped me east to break my back digging their salvage out of the dust. I guess that's what passes for justice out west, friend. Don't ever let them put one of these on you.
+150 [P] What happened to you?
+151 [P] What's this "Box" everyone keeps talking about?
+152 [P] That brand on your arm, where's that from?
+200 [P] Much obliged. Glad you're back on your feet. Rest easy.
+500 [P] [Continue]
+29001 [D] You woke Garcia from his coma.
+160 [N] (You give the sleeping man a shake. Then a poke. Then another poke, harder. He doesn't wake up. He just lies there in dirty bandages and breathes slow. His arm is bent wrong. He looks very, very sick. ...Maybe some strong shiny medicine, the good kind in the little tube, would wake him up. Poor man.)
+161 [Pd] Man sleepy. Me no poke him more. Bye.
+162 [Pd] Man all better now! Bye-bye!
+950 [N] Different roof, same work. Arm still aches, but I'm earning, and nobody's branding anybody. That's more than Dogtown ever gave me.
+951 [P] [Leave.]

@@ -1,0 +1,469 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Black=Чёрное; Box=Коробка; Can=Банка; Canyon=Каньон; Clean=Чист; Dead=Мёртв; Dogbody=Догбоди; Don't=Не пасс; Done=Готово; Even=Чёт; Fast=Быстро; Generator=Генератор; Good=Хорош; Guard=Охранник; Hardin=Хардин; High=Высокий; Hope=Хоуп; Leave=Выйти; Long=Долгое; Low=Низкий; Measles=Мизлс; Men=Мужчины; More=Далее; Porter=Портер; Ripper=Потрошитель; Robots=Роботы; Rogers=Роджерс; Salvador=Сальвадор; Still=Самогонный аппарат; Straight=Число; Stu=Стю; The=Автомобиль; Wagner=Вагнер; Watch=Часы; Well=Колодец; You=Вы
+### dtradio |  =  | пол по прототипу: ?
+101 [D] You see a crate of dead hand radios. The salvagers just shout instead.
+310 [D] You scrape the corroded contacts and resolder the leads, and one by one the hand radios work again. The diggers can talk across their claims again.
+311 [D] Dead radios, a dozen small faults each. Beyond your skill with a soldering iron.
+312 [D] The repaired hand radios sit charged in their crate. Salvagers keep wandering by to borrow one.
+390 [D] That's the last of the camp's odd jobs. Generator, radios, recharger, safes, and the spare arms. The New Camp runs better for your hands having been in it.
+### dtradtower |  =  | пол по прототипу: ?
+100 [D] You see a battered radio tower with a dislodged mast.
+101 [?] You see a radio tower.
+102 [D] You see a radio tower with a crooked mast and chewed cables. It could be fixed.
+1 [?] (The mast of this radio tower has been partly dislodged, possibly by a strong wind. Lower down, the controls are damaged. Gnawed cable ends stick out of the central functions box.)
+3 [?] (The ladder creaks beneath your bulk, but you make it to the top and reposition the mast. A stiff gale shakes the tower and drives dust into your eyes. You climb back down, quickly.)
+4 [?] (Once or twice your feet slip on the rungs, but you make it to the top and reposition the mast. A stiff gale shakes the tower and drives dust into your eyes. You climb back down, quickly.)
+5 [?] (Scrambling nimbly up, you make it to the top and reposition the mast. A stiff gale shakes the tower and drives dust into your eyes. You climb back down, quickly.)
+7 [?] (The mast is fixed, but the control box still needs seeing to.)
+9 [?] (You reconnect several damaged cables and touch up a few panels. The controls should work again.)
+11 [N] (The controls work, but the mast still needs repositioning.)
+14 [N] A low hum. The radio tower works again.
+200 [N] (The tower's out of action, but repairing the mast and the gnawed control box is beyond your skill.)
+18 [N] ...ffzztt....fzztt....
+28 [N] fzztt....this is Hoover Dam, communications officer Morley speaking. Please identify yourself. Over.
+31 [N] Please confirm. You're in Dogtown? Over.
+34 [N] One second, please. Jerry. Hey, Jerry! Do we have anyone in Dogtown? What'd you mean, you don't *think* so? Because I've got a salvager here who's calling you either a liar or an idiot who doesn't deserve to be in a job this time tomorrow! What? Well, I'm glad you're sorry - hang on.
+36 [N] <DUDENAME>, thanks for getting in touch. We'll figure out what's gone wrong, then get back to you about picking up your salvage. Tell your workmates they'll be paid soon enough. Over.
+38 [N] Acknowledged. Good to hear from you, <DUDENAME>. Over and out.
+20 [N] fzzzt....fzzzt....
+22 [N] ...goddamn radio. Thought it was Frack calling in...Ripper, get away from the headset. Who the fuck is this?
+24 [N] Who are you speaking to? You're speaking to seriously bad news, you prick, and you're on our fucking frequency. Get off the line before I come find you in your shithole and rip your fucking heart out. (The line goes dead.)
+27 [N] (The wind howls around the tower. You wonder who you were talking to.)
+40 [N] You trying to be funny, asshole? Because I will find you, wherever you are, and rip off your fucking nose and push it up your ass and then punch it with my fucking fist. (The line goes dead.)
+41 [N] (As you turn to go, you notice a tiny red light flashing on the control box. Someone nearby is already on the radio, using an encrypted frequency.)
+44 [N] ...I keep telling you, the tower's been down. Came back up just this second. Radio screeched and practically gave me a heart attack. I'd have contacted you if I *could*.
+46 [N] *Report, Wagner.*
+48 [N] The, uh, smoothskins have cleared out maybe one fifth of the city. They'd have gone further, if not for the dogs. They've found plenty of Pre-War scrap, but right now the NCR ain't getting their hands on it. They don't even seem to know we're here.
+50 [N] And the police station? Well, that was just like you said, boss. Locked down tighter than a smoothskin's snatch. If we're going to take it, we'll need to come in force. If you don't mind me saying so.
+52 [N] *I would have hoped, Wagner, that in six months amongst the smoothskins you might have found out something I *didn't* know already.*
+54 [N] Well, there's this smoothskin man come into town recently. Real tough son of a bitch, armed to the teeth. Looks like he knows how to handle himself. Keeps getting involved in everyone's affairs. Think he came in over the wastes.
+154 [N] Well, there's this smoothskin woman come into town recently. Real tough bitch, armed to the teeth. Looks like she knows how to handle herself. Keeps getting involved in everyone's affairs. Think she came in over the wastes.
+55 [N] Well, there's this smoothskin man come into town recently. Sort of a wanderer. Not a trader, not a raider. Something...different. I dunno, it's just odd. Keeps getting involved in everyone's affairs. Think he came in over the wastes.
+155 [N] Well, there's this smoothskin woman come into town recently. Sort of a wanderer. Not a trader, not a raider. Something...different. I dunno, it's just odd. Keeps getting involved in everyone's affairs. Think she came in over the wastes.
+56 [N] Well, there's this smoothskin come into town recently. It's...seriously odd. Nobody can figure out how he made it out here, cos he's so fucking stupid he can barely even speak. It's like he must lead a charmed life.
+156 [N] Well, there's this smoothskin come into town recently. It's...seriously odd. Nobody can figure out how she made it out here, cos she's so fucking stupid she can barely even speak. It's like she must lead a charmed life.
+58 [N] *...<DUDENAME>?*
+60 [N] Er...yeah, I think so. Wait, how did-
+62 [N] *Wagner, listen to me. Be very careful around that smoothskin. He was in the Reservation not so long ago. I would be very much surprised if he wasn't merely obfuscating stupidity as a cover story. He is almost certainly a brilliant man conducting espionage on behalf of one of our enemies.*
+162 [N] *Wagner, listen to me. Be very careful around that smoothskin. She was in the Reservation not so long ago. I would be very much surprised if she wasn't merely obfuscating stupidity as a cover story. She is almost certainly a brilliant woman conducting espionage on behalf of one of our enemies.*
+64 [N] But...oh, shit. That's brilliant. Of course.
+66 [N] *We'll talk more soon, Wagner. Report in tomorrow for further instructions. Over and out.*
+68 [N] *Curious. Well, keep an eye on it and let me know immediately if the situation evolves.*
+70 [N] Yes, chief.
+74 [N] Well, yeah. Wait, how did you -
+76 [N] *How very curious. I wonder what he's doing in Dogtown. Keep a close watch on him, Wagner. No doubt something's afoot.*
+176 [N] *How very curious. I wonder what she's doing in Dogtown. Keep a close watch on her, Wagner. No doubt something's afoot.*
+2 [?] [Climb up the rigger's ladder and fix the mast.]
+8 [?] [Open up the control box and do your best to get it working again.]
+12 [P/Pd] [Leave.]
+15 [P] [Try and tune in to NCR frequency.]
+16 [P] [Try and tune into a random frequency.]
+17 [P/Pd] [Leave the radio tower alone.]
+19 [P] Hoover Dam. Hoover Dam. Do you read me, Hoover Dam? Over.
+21 [P] Hello? Can anyone hear me? Over.
+23 [P] I'm <DUDENAME>. Who am I speaking to?
+25 [P] Rude.
+26 [P] Well, at least the tower's definitely working.
+29 [P] This is <DUDENAME>, of Dogtown. I've got a bunch of salvage workers down here who are just dying for NCR to come down and relieve them of their haul. Over.
+30 [P] I'm <DUDENAME> - contacting you from Dogtown. I'm with a group of NCR-affiliated salvagers. We've been frantically trying to reach you, dude.
+32 [P] Affirmative, over.
+33 [P] We might need to see about changing the name, but sure. Over.
+37 [P] I'll put you in contact with the radio operator. He's a ghoul by the name of Wagner. Over.
+39 [P] You're meant to say 'over' when you've finished talking. It's good radio etiquette.
+42 [P/Pd] [Hack into the frequency and eavesdrop on whoever's talking.]
+43 [P/Pd] [Shrug; leave.]
+67 [P/Pd] Leave.
+500 [P/Pd] [Continue]
+90 [P] [Broadcast a call to ARGOS on the ODYSSEUS frequency.]
+91 [N] You tune the transmitter to the old ODYSSEUS command frequency and key the microphone. "ODYSSEUS control, ODYSSEUS control, this is a Denver relay. Be advised: escaped prisoners sighted at these coordinates. Repeat, escaped prisoners, Denver." For a while there's only static... then, at the far edge of hearing, a deep, rhythmic thrumming answers. It is faint. It is getting closer. Something very large has heard you.
+92 [P] You've already got people here. Sergeant Butch Mariano's squad, the NCR Explorer Corps. Over.
+93 [N] Say again? Hang on. Jerry. *Jerry.* Explorer Corps, a Sergeant Mariano, out your way... Dogtown, there is no such unit. Never was. Nobody's been sent east of the Dam in two years. Whoever's wearing our colors out there, they're not ours. Watch yourself. Over.
+29001 [D] You repaired the salvagers' radio tower.
+900 [Pd] Me go now.
+9000 [?] Ghoul on the radio, amigo. Measles jus' hear static an' big words. Smoothskin words, mostly.
+9001 [?] So the doctor keep more than one pair of eyes, amigo. Measles not jealous. Only a little surprised.
+### dtrail |  =  | пол по прототипу: м
+100 [D] You see a big man in clean coveralls wiping his hands on a rag.
+101 [D] He's built like a door, clean and calm. He doesn't hide the prison brand on his forearm.
+110 [N] She doesn't run yet. Bearings are dry, the feedwater line's split in two places, and half the track east of here is under a building. Nothing to dispatch till that's fixed. Come back when it is.
+111 [P] [Step back.]
+120 [N] Tabor. Mike Tabor. I keep her running. Morehouse sent you, or you found the yard yourself. Doesn't matter which. Got a train, and enough of a name to be trusted with freight? Then I'll put one of your people in that cab and the line pays you for it. What do you need?
+121 [N] Your engineer's still out. Nothing's gone wrong that I know of, and I'd know. Something else?
+122 [N] Straight, then. Last load got hit on the track. Total damn loss. Happens on the long hauls, and it'll happen again. She came back on her own wheels, which is the part I care about. Ready when you are.
+123 [N] Last run came in whole. Every crate, on the day. Your hand knows what they're doing. What'll it be?
+124 [N] Line's quiet. She's warm and she's yours. What do you need?
+130 [P] How is my engineer doing out there?
+131 [P] I want to put someone on a freight run.
+134 [P] Tell me about this rail network.
+135 [P] Just passing through. [Leave.]
+140 [N] Can't. She's out. Somebody called the train in over the Fort Abandon radio and she's rolling that way. No freight till she's back in the shed.
+141 [P] All right. Something else.
+142 [P] OK, I'll wait, then. [Leave.]
+145 [N] No. That engine's the only damn one between here and the coast that still turns, and I'm not handing her to somebody nobody's vouched for. Run caravans till you've made Driver. Then we talk.
+146 [P] Understood. Something else.
+147 [P] Right. Thanks anyway. [Leave.]
+150 [N] Who's taking the cab? Has to be somebody from your fort with nothing on their hands, 'cause whoever goes stays with her till you send them home. Somebody who can shoot, or knows country. The run's mostly waiting, and then all of a sudden it isn't.
+151 [P] On second thought, nobody. [Back.]
+200 [+/P] Send for
+201 [+/P] at the fort.
+160 [N] Which line? Longer haul pays better, and spends more time out where nobody's watching.
+161 [P] Uh, never mind. [Back.]
+162 [+/N] Her tanks won't make that run. Needs about
+163 [+/N] units of cell charge for the round trip. Feed her some energy cells or fill her up, then talk to me.
+210 [?] Dogtown-Tibbets line -- ~
+214 [+/P] Dogtown-Circle Junction line -- ~
+215 [?] Tibbets-Circle Junction line -- ~
+216 [+/P] The grand loop -- ~
+217 [+/P] Dogtown-Fort Abandon line -- ~
+218 [+/P] Fort Abandon-Circle Junction line -- ~
+211 [+/P] caps/run,
+212 [+/P] days,
+213 [+/P] % risk.
+171 [+/N] goes up the ladder. Tabor walks the length of her once, then gives the signal. She pulls out heavy and slow... They'll work the line and the take goes in the book. They stay with her after.
+172 [P] Good luck to them. [Step back.]
+181 [+/N] is out on the line. Runs finished:
+182 [+/N] . Next one is due in about
+183 [+/N] days.
+184 [N] Hmm. Your engineer's out somewhere between here and the far end. No way to raise a cab from a shed. I can put a signal up the line and have them turn around.
+185 [P] Call off the run.
+186 [P] No, leave them to it. [Back.]
+190 [+/N] She comes back into the shed hissing, and
+191 [+/N] shuts her down and stays up in the cab, waiting on your word.
+192 [N] She comes back into the shed empty. Nobody is in that cab.
+195 [N] Far as I know, Denver ran lines in every direction once. Most are under rubble. The diggers cleared what they could reach and I've walked the rest. I know where the rail's good and where it's a suggestion. // A train carries more than any brahmin string and outruns most of what wants it. They told me I'd be doing this for the Republic. I'm doing it for whoever keeps her fed. Take Fort Abandon and I'll put its spur on the board.
+196 [P] Oh, good to know, thanks. Something else.
+197 [P] Thanks. [Leave.]
+199 [N] Watch the third rail.
+250 [N] You like the engine. She's a 4-6-2. Two hundred and some years old and she still turns... No work here for you. No insult meant. She's a boiler; it'll kill a clever man just as fast. But you can stand there and watch her, and nobody'll move you along. Keep off the rails.
+251 [Pd] Choo choo?
+252 [Pd] Bye.
+253 [N] [He pulls the cord, and the whistle goes off.] That's the one. Off you go. Stay clear of her when she's moving. She can't see you and she can't stop.
+254 [Pd] Choo choo! Ha ha ha! Bye!
+300 [P] My engineer's run... it's finished?
+301 [P] Settle up. What does the line owe me?
+302 [+/N] In, and shut down.
+303 [+/N] is up in the cab with nothing to do, 'cause I don't send anybody back out on somebody else's say-so. I've seen how that ends. Your call.
+304 [N] Problem. Nobody's in that cab, and I've got an engine logged out to an empty seat. Say so and I'll clear the board.
+305 [P] Put them out on another run.
+306 [P] That's enough. Send them home.
+307 [P] Hmm. Let me think on it.
+308 [+/N] [He checks the book and puts the caps on the workbench.] Freight pays to whoever comes and asks. Not to a name on a page.
+309 [+/N] caps. Count it.
+310 [N] Nothing owing. It's square. I don't hold back what's yours and I don't pay out twice.
+311 [P] Okay, just asking.
+312 [P] I brought a caravan in. Somebody has to sign for it.
+313 [N] Manifest says one thing, wagon says another. I sign for what's in front of me. Not a crate more. Don't ask twice.
+314 [N] Nothing here. An empty wagon's not a damn load. Whatever that run was carrying, it never reached Dogtown, and I can't write down that it did.
+315 [N] Badly used. Seen worse come down that road, though not lately. I'll take it. You'll get what it's worth. Neither of us has to call it a good week.
+316 [N] Short. The road takes its cut, always has. What's here is good, and I'll sign for it.
+317 [N] All of it. The whole way in. That doesn't happen. I want you to know that doesn't happen... Well hauled.
+318 [N] You've got nothing of mine to sign for. Come back when you're hauling.
+319 [N/P] Right.
+320 [P] Which rail lines are still out? I want them fixed.
+600 [+/P] New Canaan Line, Fort Abandon to New Canaan
+601 [+/P] Jericho Line, New Canaan to Jericho
+602 [+/P] Reservation Line, Fort Abandon to the Reservation
+603 [+/P] Fort Damnation Line, Fort Abandon to Fort Damnation
+604 [+/P] Hoover Dam Line, Fort Damnation to Hoover Dam
+605 [+/P] 215 Line, New Canaan to Black Canyon
+610 [+/P] Hire a work gang
+611 [+/P] Porter's diggers
+612 [+/P] The fort's salvage crew
+613 [+/P] The Iron Rivers
+614 [+/P] NCR engineers
+615 [+/P] The 215's old rail men
+620 [N] The lines still out, and what each one needs.
+621 [N] All the lines are running.
+622 [P] Back.
+623 [+/P] (a crew is on it)
+630 [+/P] caps,
+631 [+/P] days
+650 [+/N] Long run west over the mountains. Ties rotted through, two bridges out. The biggest job on the network.
+651 [?] A short spur into Jericho's old station. The track is the easy part.
+652 [?] Old military line, never on any map. The steel is sound under the sand. Ghouls at the far end.
+653 [?] Short run down to the NCR fort. The rails are there. The ties are not.
+654 [?] The old Republic supply line to the dam. Washed out in the canyons for miles.
+655 [?] The 215. The Republic stopped paying, the crews stopped working, and the powder gangs blew the bridges.
+660 [?] No crew will work under the wasp nest in Jericho's station. Clear it first.
+661 [N] Not enough caps for that.
+662 [+/N] The crew sets out. The work should be done in
+664 [+/N] A crew is on that line. About
+665 [+/N] days to go.
+670 [+/D] The New Canaan Line is open again.
+671 [?] The Jericho Line is open again.
+672 [?] The Reservation Line is open again.
+673 [?] The Fort Damnation Line is open again.
+674 [?] The Hoover Dam Line is open again.
+675 [?] The 215 Line is open again.
+677 [D] Word comes down the line: Porter's salvagers have started laying track out of New Canaan toward Fort Abandon.
+678 [D] Word on the road is the Reservation ghouls are laying their own rail toward Fort Abandon.
+29090 [N] Fast and clean. Not a guard lost, not a brahmin, and days early. That's a run people talk about. Here's your pay, and a fat bonus on top.
+400 [+/P] Send
+401 [+/P] home to the fort.
+402 [N] Nobody to send. All the hands at your fort are busy running something, or you've got nobody there at all. I don't put a stranger in that cab.
+404 [+/N] is on the road from your fort. When they reach her, they go up the ladder and she rolls. About
+405 [+/N] days from now. The take goes in the book.
+407 [+/N] is off the train and on the way back to your fort.
+409 [+/N] takes her home to your fort. About
+410 [+/N] days on the rail.
+411 [+/N] The line to your fort is out, so she stays where she is.
+412 [+/N] walks home. About
+413 [+/N] days on foot.
+414 [N] That one's not at your fort any more. Pick somebody who is.
+416 [+/N] hadn't reached her yet. I'll put word down the line, and they'll turn around for your fort.
+7100 [P] Hand over the keys or I take 'em off your body.
+7101 [N] Try it. She's the only one that turns, and I'd go under her wheels before I gave her to you. Come back when you're a Driver.
+7102 [P] Then I'll walk. Hope she derails.
+7103 [P] Zzzz. Huh? Sorry, I fell asleep.
+417 [+/N] Her tank is too dry for the run home, so she stays where she is.
+### dtrechg |  =  | пол по прототипу: ?
+102 [D] It's the camp's battery recharger, half gutted to keep the generator running.
+320 [D] With the generator finally holding its load, you rebuild the recharger from its own cannibalized parts. Batteries that were junk yesterday are assets today.
+321 [D] You can identify the missing regulator stages, but rebuilding them calls for more science than you have.
+322 [D] No point. The recharger was gutted to keep the generator running, and the generator still can't hold a load. Fix the genny first.
+323 [D] The recharger is running, with a row of batteries charging on it.
+390 [D] That's the last of the camp's odd jobs. Generator, radios, recharger, safes, and the spare arms. The New Camp runs better for your hands having been in it.
+### dtreille |  =  | пол по прототипу: ?
+100 [D] You see a grim man with a pistol on his hip.
+101 [D] You see T.J. Reilley.
+102 [D] You see a gray-stubbled man with a cheap pistol. He watches everything from under a low brow.
+10 [N] Well. Look who it is. The old man's off the roof and the smart money's on top, just like I said it'd be. Funny how these things work out.
+11 [N] You've been bending Hardin's ear. I can always tell. ...All right. So you're not one of Porter's bleating little sheep after all. That's something.
+12 [N] You again. What.
+13 [N] What the hell do you want.
+30 [N] T.J. Reilley. I dig, I keep my head down, and I mind my own claim, which is a good deal more than most of the fools in this camp can manage. Was there something?
+31 [N] Porter. Playing shepherd to a flock of convicts while the real prizes sat rotting out there in the ruins. Head so far in the clouds he couldn't see the gold under his own boots. Savior of Dogtown. Shit. No great loss.
+32 [N] Porter's fair enough, I suppose. Got his notions about how a camp ought to be run, and the men eat it up. Me, I keep my opinions where they belong, inside my own skull, where they can't be used against me.
+33 [N] Now the dreamer's gone? Now we'll see who's got the spine to make something real out of this pit. Not the men who stand on rooftops making goddamn speeches, I'll tell you that. Men who wait for their moment and take it.
+34 [N] I could run this place better than Porter ever dreamed of. Scavenge hard, hold what's worth holding. But the men follow him, not me. Not yet. So I wait. And I watch which way the wind's fixing to turn.
+35 [N] I do my work and I wait. That's all any careful man does out here in the dust. Why, you writing a damn book about me? Move along.
+36 [N] Hardin did what wanted doing, and he did it clean enough. I backed the right horse, is all. Him and me, we understand each other.
+37 [N] Hardin and me see eye to eye on more than most. When the moment's ripe, and it's ripening, maybe the two of us bring some real change to this camp. Maybe. And I've already said more to you than I've said to anyone in a month. Don't make me regret it.
+38 [N] Hardin? We talk, now and again. He's got sense, which is a rare damn thing around here. That's all I've got to say on it.
+40 [N] You picked the wrong son of a bitch to lean on, friend.
+20 [P] Who are you?
+21 [P] What do you make of Dogtown? And of Porter?
+22 [P] What's a man like you doing, just biding his time out here?
+23 [P] You and Hardin seem close.
+24 [P] Oh, nothing. I'll leave you to your digging.
+500 [P] [Continue]
+560 [N] No. Whatever the hell it is, no. Go find somebody with the patience for it. I've got work, and none of it's you.
+561 [Pd] You dig?
+562 [Pd] Bye.
+563 [N] Yeah. I dig. Alone. Which is how I like it, and how it's staying. ...You're still standing there. Don't be.
+564 [Pd] Okay. Bye.
+950 [N] Well. Look who it is. New walls, same sheep, same shepherd. ...Still, a man sleeps better behind stone. I'll give you that much.
+951 [P] [Leave.]
+7100 [P] Wow. Most boring man in Dogtown. Bye.
+7101 [P] You'll be waiting till they bury you.
+7102 [N] Maybe. But I'll be waiting with a pistol on my hip and a long memory for faces, friend. Yours is in there now.
+7103 [P] Fine. Something else.
+### dtrogers |  =  | пол по прототипу: ?
+100 [D] You see a short-wave radio hanging from a hook.
+101 [?] You see a short-wave radio.
+102 [D] You see a battered short-wave radio, crackling faintly. Someone might be listening.
+1 [?] (A short-wave radio hangs from a hook. The shack looks abandoned.)
+4 [?] ...fzzt...
+6 [?] ...come in, this is Rogers, in the old Argo-Willis tower. Who is that?
+9 [?] Trying to find you now, <DUDENAME>. Welcome to Dogtown. You have a position for me?
+12 [N] Copy that, I've got you in sight now. What can I do you for?
+17 [N] Not quite. Modified hunting rifle with a telescopic scope. Relax, I'm on your side. Besides, you're out of range.
+20 [N] They're called InstaPens. Crowd control, or prisoner management, we think. Bunch of old rags and remains inside when we arrived. We cleaned them out, used them to keep Dogbody in when he got rowdy.
+21 [N] You'll need to do some climbing, so I hope you're in shape. It's cramped down there, not much room to maneuver in the alleys if the dogs catch your scent. Think there's an entrance to the sewers, if you're in the mood for a quick spelunk.
+23 [N] Go right ahead. Nice to chat.
+25 [N] Try to the east. Might've been some long poles out there. Not lamp-posts, I mean. Whether the speakers are still attached is anybody's guess.
+26 [N] Right in the middle. You can't miss it. Porter tell you to get that old thing? Hell, it must weigh fifty pounds. Anything catches wind of you hauling it back through the streets, you're a sitting duck.
+32 [N] Oh, one of ours. Bit touched. We had to stop him running out to play with the damn dogs. Thought they were friendly, hence the name. He found out otherwise when we lost the camp.
+35 [N] Good to hear from you, <DUDENAME>. What's going on?
+38 [N] Go ahead - let me know what I can do.
+55 [N] Argo-Willis Tower. You have a Pip-Boy, don't you? Set your local map coordinates to 11,13 54,67. Or...just look up.
+58 [N] I'll try and restrain myself, <DUDENAME>. Looking forward to meeting you. Over and out.
+59 [N] The one damn good reason I bring in more salvage than Hardin, Joe, Stu and Morehouse combined. All right, I'll see you here in a while. Over and out.
+42 [N] <DUDENAME>? Dammit, come in, <DUDENAME>!
+44 [N] Listen, I don't know if I'm going crazy, or...there's something down there with you. I just caught a glimpse of it moving through the buildings. Looked like a...giant dog.
+47 [N] Not even a little. Listen to me - if you know what's good for you, run.
+49 [N] Be careful. It looked like...hell, I don't even know what.
+51 [N] Come in, <DUDENAME>. Urgent. There's another one of those Old World hounds down there with you. Suggest you get out of there while you can.
+2 [?] ...Hello?
+3 [?] [Leave the radio alone.]
+7 [?] <DUDENAME>. I'm new here.
+8 [?] The latest arrival. Think you can help me get my bearings?
+10 [P] I'm in the remains of your old camp.
+11 [P] The freeway. Close to the old salvager's base.
+13 [P] What are you, looking at me through binoculars?
+14 [P] I'm looking for a sound transmitter. Hopefully it should keep the dogs away. Any idea where to look?
+15 [P] This being your camp, I'm guessing you know where the generator is.
+16 [P] I'm seeing a lot of cages of some kind...they look pretty heavy-duty. You sure there's nothing but dogs around here?
+18 [P] What can you tell me about my current location?
+19 [P] Nothing else for now. Over and out.
+22 [P] Cheering thought. I had another question.
+24 [P] Good to know. Over and out.
+27 [P] Yeah, well, I'm just obliging that way. Another question...
+28 [P] Believe me, if anything does come, I'm dropping that hunk of junk and high-tailing it out of here.
+29 [P] ...Dogbody?
+30 [P] Well, if I manage to lock myself in one, I expect you all to come get me out. Another question...
+34 [P] Come in, Rogers. <DUDENAME> here.
+36 [P] I'm down in the old salvager's camp, thought you could help me out.
+37 [P] Just checking in, that's all. Over and out.
+43 [P] ...Rogers?
+45 [P] Have you been drinking?
+46 [P] All right. I'll check it out.
+48 [P] I'll make my way towards it quiet and stealthy, see if I can't see what's going on.
+52 [P] They must be breeding.
+53 [P] Robots. Why does it always have to be robots?
+54 [P] I'm back in Dogtown, Rogers - thought I might stop by and bring you some supplies, maybe do some bartering face-to-face. Where did you say you were again?
+56 [P] *You* have a Pip-Boy?
+57 [P] Copy that. I'll wander up in a while, see how you're doing. Don't shoot at me.
+216 [P] [Over and out.]
+500 [P] [Continue]
+150 [N] (You poke at the strange box hanging on its hook. It crackles, and a voice comes right out of it.) "...hello? Hello, is somebody... huh. Well, I'll be. My scope says somebody's down in the old camp poking at my radio, and by the look of you, friend, you ain't the sharpest tool in the shed. That's all right. This here is Rogers. I'm the voice in the box. Don't you be scared of it."
+151 [Pd] Box *talk*! Magic box!
+152 [Pd] Bye box.
+153 [N] Ha! Yeah, magic box, sure, why not. Listen here, long as you can hear old Rogers, you stay *up* high, you understand? Up off the streets. There's mean dogs down there with a whole lot of teeth, and they'd fancy you for their supper. High is safe. Low is teeth. ...Now set the box back on its hook, real gentle-like. Rogers, over and out.
+154 [Pd] Bye, magic box! Ha ha!
+155 [N] And if you ever want to say howdy to old Rogers proper, you look *up*. Way up. Tallest building around with a hat on it. I'll wave.
+900 [Pd] Okay. Bye.
+901 [Pd] Me go now.
+7100 [P] Nobody you need to know.
+7101 [N] Yeah, suit yourself. You're 'trouble' in my log till I hear different. Rogers out.
+7102 [P] You've got a scope. Find me yourself.
+7103 [N] Yeah, working on it. Most folks are friendlier to the man watching their back. Copy?
+7104 [P] Point that rifle somewhere else, creep.
+7105 [N] Hell, it's pointed at the dogs, friend. You just happen to be standing near them. Anything else?
+7106 [P] Sewers? You climb down there, sniper boy.
+7107 [P] Thanks, Rogers. Remind me to piss on your tower.
+### dtrogtwr |  =  | пол по прототипу: ?
+110 [D] You see a sniper at the top of the tower.
+111 [D] You see Rogers.
+112 [D] You see a calm sniper in a nest of ammo boxes, watching the streets below.
+100 [N] Well. You climbed up after all. Good to put a face to the voice, <DUDENAME>. Watch where you sit. Some of these crates bite.
+101 [N] That's close enough, friend. ...Huh. You're no scav I've got on file, and you didn't come up the noisy way. Talk fast, and talk friendly.
+103 [N] Back again. Mind the damn drop. What do you need?
+120 [N] That Bombay Jack business. Clean shot, right through the plate. One less damn lunatic squatting in this city. Good to finally meet you in the flesh, <DUDENAME>.
+121 [N] The Jack business went clean. Something else on your mind?
+122 [N] Still waiting on you to draw Jack out on the Box so I've got a shot. Till then, what else do you need?
+140 [N] Bombay Jack. The twitchy one squatting on the Box like a dragon on gold. Oh, I know him. I've had him in this scope a hundred times. Never had a reason to pull. ...You giving me one?
+143 [N] Bullets are salvage. Good brass doesn't grow back. I don't spend it on lunatics who keep to their own hole and don't bother me. Costs me shit to let him rot down there.
+145 [N] All right. Done. But listen close, because I only get the one shot. I can't touch him behind all that rubble, not unless he's up on his feet, out front, looking the wrong way. So you go down there. Get him talking. Get him to stand up and puff his chest out. Then you give me the word, and I'll put one clean through his skull before he finishes his sentence. Just don't stand in my line, <DUDENAME>.
+150 [N] Hell, best pickings in the city, and that's not a boast. Don't paw at anything you can't pay for.
+151 [N] Pleasure doing business. Anything else?
+160 [N] Up here I see them coming: dogs, Legion patrols, whatever the city coughs up next. Down there, nobody sees me at all. Beats brawling in the damn dust with Hardin and the rest.
+161 [N] More than's good for a man's sleep. The police station lit up like Christmas one night, then went black and stayed black. Something moves through the Box after dark that walks on four legs and shouldn't. And the dog-packs are getting bolder. Daylight now. Seems like this city's building up to something. I aim to see it coming first.
+130 [P] There's a man down in the city: Bombay Jack. I need him dealt with, and I think you've got the angle for it.
+131 [P] Got anything to trade? Let's see your stock.
+132 [P] Why hole up all the way up here, away from everyone?
+133 [P] What do you see, up here, that the rest of us miss?
+134 [P] I'll leave you to your watch. Over and out.
+135 [P] [Let's trade.]
+136 [P] Maybe later.
+137 [P] [Continue]
+141 [P] He's squatting on the Box behind a bluff about a minefield, and he won't move. Take him out for me.
+142 [P] If you can see him from up here, why haven't you just shot him already?
+144 [P] Well, can't blame you. Never mind him.
+170 [N] Already spoken for. Some Battalion man came through, paid up front for my scope and my discretion both. Better caps than yours. I don't double-book. Nothing personal. You want my rifle back on the market, take it up with him.
+700 [N] Well. Look what climbed all the way up my tower. You're the simple one from the old camp. I've watched you wander the streets through my scope more'n once. Made it up here in one piece, too. More than most manage. You got caps? Old Rogers keeps the best salvage in the city, and I'll trade you honest. Even you. Especially you.
+701 [Pd] Me buy shiny?
+702 [Pd] You see far?
+703 [Pd] Bye.
+704 [N] (He pays you in full.) There. Good trade, no tricks. I don't cheat simple folk, friend. That's a coward's game. Anything else?
+705 [Pd] Ooh! Okay!
+706 [N] Far as there is to see. The whole city, laid out under my scope. So you listen close. You stay *up* high, off the streets, and well clear of the damn dogs. You mind old Rogers on that, now.
+7500 [Pd] Jack man bad. You shoot him?
+7501 [N] Nope, can't. Some Battalion man already paid for my rifle. I don't take two jobs at once.
+7502 [N] Bombay Jack? The twitchy one on the Box. Had him in my scope a hundred times. You want him gone?
+7503 [Pd] Yes. Shoot Jack.
+7504 [Pd] No. Not now.
+7505 [N] All right. Go talk to Jack. When he stands up and talks, you yell my name, and I shoot. Don't stand in front of him.
+7506 [Pd] Okay. Me yell Rogers. Bye.
+7507 [Pd] Okay.
+7100 [P] Cheap *and* gutless. Nice combination.
+7101 [N] Cheap is why I'm alive. Gutless is what folks call a man they need a favor from. Think on that.
+7102 [P] Up here you can't smell yourself either, huh?
+7103 [P] Your junk isn't worth the climb.
+9000 [?] So *you're* who was up there. I went the long way around to dodge you, friend. Walked right into the Legion instead.
+9001 [?] *KZZKT* FOUR-LEGGED CONTACT: UNIDENTIFIED. ADDED TO PATROL QUEUE.
+### dtsafe |  =  | пол по прототипу: ?
+103 [D] You see a rusty pre-War floor safe. The diggers didn't think it was worth the explosives.
+330 [D] The last tumbler gives with a satisfying clunk and the safe door swings wide. The old world left something behind for you.
+331 [D] The lock defeats you, and your last attempt stiffened the mechanism. It won't come easier.
+332 [D] You already cleaned the safe out.
+334 [D] That's the third and last of the camp's stubborn safes. The diggers finally stop grumbling about them.
+390 [D] That's the last of the camp's odd jobs. Generator, radios, recharger, safes, and the spare arms. The New Camp runs better for your hands having been in it.
+### dtsalvad |  =  | пол по прототипу: м
+100 [D] You see an NCR soldier bent over a gutted field radio.
+101 [D] You see Salvador, the NCR squad's radioman.
+102 [D] You see a soldier working on the old field radio like a surgeon on a dying patient.
+110 [+/N] You must be the one the sergeant's sending out after the code.
+111 [+/N] , is it?
+112 [N] Well, good luck out there. This squad's only line home depends on you.
+113 [N] You aren't going? Why not?
+114 [N] Well, I hope the sergeant can find somebody else. And soon. There isn't much time left.
+115 [N] Sure am. The name's Salvador.
+116 [N] If only that were true. If only.
+117 [N] Well, it's complicated. Not the sort of thing you'd understand.
+118 [N] The problem is we don't know what the problem is. Bugs keep appearing in random sections of the set's control code, then spreading. In the time it takes me to deal with one, five new ones spring up.
+119 [N] Aren't you listening? If we knew the cause, we could work on fixing it. At the moment I'm only slowing it down, and not by much.
+130 [N] My guess is I've patched this set one time too many. Doesn't make it any easier to fix, though. That's why we need the original code.
+131 [N] Look, if we have a clean copy of the factory code, we have a reference point, something to compare against my own patches. I've rewritten this set so many times out here I've lost track of all the changes I've made.
+132 [+/N] Not much.
+133 [+/N] days, give or take a week. The rate of corruption keeps changing; there's no way to be sure.
+134 [N] Hey, it worked for a century, didn't it? Worst case, I give the set a clean install and buy another hundred years.
+135 [N] Alright, but don't take too long. The sergeant needs you out there, not in here.
+136 [+/N] Hey, you're pretty good. That should buy us a few more days. We should've gotten you in here sooner.
+137 [+/N] No, that didn't work the last five times you tried it, either. You should get on with your mission. Let the professionals handle things in here.
+138 [+/N] [You lose an hour bent over the set beside him, tracing corrupted code.]
+140 [N] It's Guard issue, National Guard, pre-War. The Guard ran this city out of the police headquarters during the riots, and their liaison office kept the factory code on file for the sets they fielded. If a clean copy survived anywhere, it's probably on the police records terminal.
+141 [N] Not today. You've been in it once already; any more and you'll start making new bugs of your own.
+150 [+/N] Found that code yet?
+151 [+/N] days, give or take.
+152 [N] You've got that look. Tell me you found it.
+153 [N] Listen to that. [The set runs clean.] Command's on the line every night now. That's your doing.
+154 [N] [He sits in front of the dead set.] ...It's gone. All of it. The sergeant's going to pull us out.
+155 [N] Back again?
+156 [N] [He feeds the code in block by block. An hour later the set works, loud and clear.] There she is. Command's going to hear from us tonight. You just kept this squad alive.
+157 [N] [He feeds the code in block by block. Halfway through, the set starts to shriek.] No. No, no, no. It's eating the whole... [The set dies with a pop and a curl of smoke.] ...That was the clean copy. That was the *clean* copy.
+190 [D] Word goes round Dogtown that the NCR squad's radio went dead, and Sergeant Mariano has struck camp and marched his men north toward Boulder.
+200 [P] Yeah, that's me.
+201 [P] They asked me, but I'm not going.
+202 [P] You're confusing me with someone else.
+203 [P] Are you the one who looks after the radio?
+204 [P] Goodbye.
+205 [P] It's a wasteland out there!
+206 [P] No reason. Just didn't really feel like it.
+207 [P] I'm not risking my life for some fatcats.
+208 [P] What exactly is the problem?
+209 [P] You techs are always exaggerating. I'm sure you'll be fine.
+210 [P] What's the problem here, exactly?
+211 [P] See you later, Salvador.
+212 [P] [Done]
+213 [P] Do you have any idea what the cause is?
+214 [P] How much time do you think you have?
+215 [P] How much time do you think you have left?
+216 [P] Do you have any theories?
+217 [P] How will my mission help?
+218 [P] Bye.
+219 [P] How will the original code help?
+220 [P] I'll go and find the code.
+221 [P] How can you be sure the same bugs don't exist in the original?
+222 [P] I should get on with my mission.
+223 [P] Huh. And you have no idea why this is happening?
+224 [P] Can I have a look at the code? I may be able to help.
+225 [P] Hm, good point. I'll get on with my mission.
+230 [P] What's wrong with the radio?
+231 [P] How much time is left?
+232 [P] Where do I find that code again?
+233 [P] [Hand over the Guard code.]
+234 [P] [Corrupt the code before you hand it over.]
+235 [P] Not yet.
+236 [P] Can I have another look at the code?
+800 [N] Nope.
+801 [Pd] Radio go beep?
+802 [N] Radio go beep. Goodbye.
+900 [N] Put down the rifle and pick up a... oh, hell. SARGE!
+29001 [D] You saved the NCR squad's radio.
+29002 [D] The NCR squad's radio is dead.
+7500 [Pd] Me got radio paper. Here.
+7100 [P] Great. You look like the guy who broke it.
+7101 [N] I'm the one keeping it alive, pal. Breaking it took a century. You want the problem or not?
+7102 [P] Try me, grease monkey.
+7103 [N] Bugs. In the code. Spreading faster than I can kill them. ...There, you glazed over at 'code.' Told you.
+7104 [P] Don't snap at me, egghead.

@@ -1,0 +1,505 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Ailis McLafferty=Айлис Маклафферти; Ailis=Эйлис; All=Все; Back=Назад; Bad=Плох; Beatrice=Беатрис; Beer=Пиво; Bob=Боб; Booze=Выпивка; Brotherhood=Братство; Caesar=Цезарь; Can=Банка; Carib=Кариб; Clean=Чист; Crater=Кратер; Dave=Дэйв; Deal=Сдать; Doctor=Доктор; Dome=Купол; Don't=Не пасс; Downtown Engineering=Центр, инженерный район; Downtown=Центр города; Dusty Trail=Дробовик Dusty Trail; Dusty=Дасти; Elise=Элиза; Fair=Норм; Fort Surrender=Форт Отречение; Gate=Ворота; General Coleridge=Генерал Колридж; General=Генерал; Good=Хорош; Hecate=Геката; Hope=Хоуп; Kiru=Киру; Leave=Выйти; Mark=Марк; May=Май; More=Далее; NCR Ranger=Рейнджер НКР; Name=Название; None=Нет; North Gate=Северные ворота; Otto=Отто; Rim=Колёсный диск; Sign=Указатель; Smooch=Смуч; South Gate=Южные ворота; Start=Старт; Still=Самогонный аппарат; Sugar=Шугар; The Crater=Кратер; The=Автомобиль; Well=Колодец; You=Вы
+### hddusty | Dusty = Дасти | пол по прототипу: ?
+100 [D] You see a "big-boned" woman behind the bar, charming and competent.
+101 [D] You see Dusty, the owner and operator of Dusty's Desires Bar & Entertainment.
+102 [D] With deft hands, she expertly crafts cocktails and mixed drinks.
+104 [N] Welcome to Dusty's Desires, darling, Hoover Dam's premier saloon. What'll it be for you?
+29165 [N] Well now, a new face, and a welcome one, if I'm any judge. Twenty years pourin' drinks makes me a fair judge, sugar. Pull up a stool. Welcome to Dusty's Desires. What'll it be?
+29166 [N] Hm. I've poured for a lot of hard cases, sugar, and I know the type when it walks through my door. Your caps spend like anyone's, but you'll mind your manners in Dusty's Desires. What'll it be?
+105 [N] Well met, sugar. What can I rustle up for ya?
+29163 [N] Well, if it isn't the Dam's favorite! My regulars won't shut up about you, sugar. First one's on the house for a face this welcome. What'll it be?
+29164 [N] I hear things behind this bar, sugar, and what I hear about you ain't pretty. Your caps spend like anyone's, but you mind your manners in my place. What'll it be?
+106 [+/N] What'll it be,
+108 [+/P] I'm more than just a darling; I'm
+109 [P] Beer, please.
+110 [P] Liquor, if you don't mind.
+111 [P] Nuka-Cola, perhaps?
+112 [P] Do you happen to have any snacks available?
+113 [P] I'm after some information.
+114 [P] Nothing for now, thanks.
+115 [P] I'm curious about the mutant bouncer outside.
+116 [N] You got an issue with Big Bea? Need me to referee?
+117 [P] Yeah. I can't wait to bust her last tooth out.
+118 [P] Whoa, easy there. Just wanted a drink.
+119 [P] No issue, just wondering about her backstory.
+120 [P] Sorry, no violence talk here. I'm weak and timid!
+121 [N] Alright, let's keep it civil.
+122 [P] Oh, thank you for saving my neck!
+123 [P] [Attack now, catch 'em off guard!]
+124 [N] Five caps, please.
+125 [N] That'll be five caps, ma'am.
+126 [P] Thank you. That's all for now.
+127 [P] Thanks. By the way, I heard you're the go-to for local gossip. Mind sharing some tidbits?
+128 [?] Maybe another time.
+129 [N] Fifteen caps, please.
+130 [N] That'll be fifteen caps, ma'am.
+131 [N] Four caps, please.
+132 [N] Four caps it is, ma'am.
+133 [N] Sure thing. What can I rustle up for you from our vendors?
+134 [P] An iguana on a stick, please.
+135 [P] How about some meat jerky?
+136 [P] I'll take some cookies, if you have any.
+137 [P] Got any fruit handy?
+138 [P] Actually, I'm more interested in some conversation...
+139 [?] I don't suppose you have any lasagna?
+140 [?] This ain't exactly a damn five-star joint, pal. This is a bar, a casino, and a whorehouse.
+141 [?] Sorry, this ain't a fancy restaurant, miss. This is a bar, a casino, and a whorehouse.
+142 [?] No worries. Farewell.
+143 [?] Yeah, I understand. But let's chat about something else...
+144 [N] One iguana coming right up. That'll be 20 caps, sugar.
+145 [N/P] There you go.
+146 [P] Thanks. Mind if I pick your brain about a few things?
+147 [P] Hmm, maybe later, thanks. See you around.
+148 [N] Meat jerky will be 10 caps, and don't worry, it's not made from mad brahmin.
+149 [N] Feeling rough? That'll be 4 caps for the fruit.
+150 [?] No, we don't have any of those.
+151 [P] [MORE]
+152 [+/N] We've got chocolate-chip biscuits. Interested?
+153 [P] Let me at them! I'll take a package.
+154 [+/N] The package is 50 caps.
+155 [P] Thanks! Mhm, they're delicious. Yummy! I think I'll save one for later!
+156 [P] [Munching on a cookie.] Fenhs. I whanted to ashk you about shomething. *Bite!*  *Chew!* *Gulp!* Ah, delightful. I think I'll save a cookie for later, by the way.
+157 [P] Not *that* hungry, thanks.
+158 [?] Sorry, no cookies left today.
+159 [?] Ah, shame. Let's change the topic...
+160 [?] Maybe I'll find something else to snack on.
+161 [?] I'll try elsewhere. Farewell.
+162 [N] Intrigued, huh? Beatrice came from the west, long before Dodge & Co. No love lost for her here, but I saw potential. Gave her a shot, and she's been loyal ever since.
+163 [P] What made you take a chance on her?
+164 [P] Great. Another redeemed killer mutant and a whore with a golden heart, huh? Boooring!
+165 [N] Equality's all well and good, but let's not kid ourselves. Mutants, ghouls, and humans ain't cut from the same cloth. I don't know whether the Master was right, but I know one thing.
+166 [P] What?
+167 [P] Downtown's finest, huh? That's the only thing you know, because you're stupid, as all people in Downtown are. If you were smarter, you'd be living on the Rim but you're down here in the gutter.
+168 [P] With all due respect, you're beginning to bore me.  Bye.
+169 [N] Apologize, or things might get messy.
+170 [P] [Grin, reaching for weapon.]
+171 [P] Suit yourself. Later.
+172 [N] Me? Hell, I don't just pour drinks, sugar. I own the bar, the casino and the girls, and I built it myself. Most folks around here just talk.
+173 [P] Couldn't agree more, sister! Now, about those other things I wanted to ask...
+174 [?] All right. Farewell.
+175 [N] Apologies. Let's continue our chat.
+176 [P] Great. Now, about those questions I had...
+177 [?] Just a beer, please.
+178 [?] It's refreshing to meet someone open-minded. Take care!
+179 [N] What do you want to know?
+180 [P] What can you tell me about Beatrice?
+181 [P] Got any news to share?
+182 [P] Any must-see spots in town?
+183 [P] That's all I need for now. Bye.
+184 [N] Lemme think. Beatrice showed up just before Dodge and his crew took over. Folks didn't know what to make of her. Some shot at her. Some kept their distance.
+185 [N] The ones who shot at her? Let's just say she had a snack. But she's sweet to anybody who's sweet to her. Like me. Dusty Heart.
+186 [N] So I was nice to her. She wanted to be my "bodyguard," though I don't think she knew what the word meant. I made her bouncer at my new place, Dusty's Desires, instead. She loves it. Nobody starts trouble at my door twice.
+187 [P] Fascinating. On to the next topic...
+188 [?] Looking for gear? Frieda's Firearms and the Medical Facility have you covered.
+189 [P] What else can you share?
+190 [P] Thanks for the tips.
+191 [?] Let's switch gears. I'm curious about something else.
+192 [N] The Medical Facility, situated between the North and South Gates of the Rim, is overseen by the Followers of the Apocalypse. Whether you need patching up or seeking medicinal supplies, it's a valuable resource.
+193 [N] Moving on, there's Downtown Engineering just to the west. While it may not seem like much, paying them a visit could prove enlightening. Plus, the entrance to the Baseline lies nearby.
+194 [N] Speaking of which, last I heard, Baseline's got the only two generators in the Dam still working. And the trogs. Short for troglodytes. Pale folks, keep to themselves down in those dark, damp halls.
+195 [N] You'll find the Council Hall beyond the North Gate. That's where the bureaucrats, the politicians and the army brass sit.
+196 [N] Venturing southwest of Downtown, you'll stumble upon the agricultural area. Here, Dave and his crew toil tirelessly to stave off hunger - a noble yet unglamorous task.
+197 [N] Nearby, the NCR Army has set up barracks. Seems like the Republic's always got another war going. While I avoid such places, I occasionally find myself there for boxing sponsorship matches.
+198 [N] For those seeking adventure, "Hock-it to Bob" offers bounty hunting opportunities, while caravan companies on the Rim are perpetually on the lookout for intrepid travelers.
+199 [N] Lastly, don't forget to pay a visit to Otto, the ghoul mechanic at Downtown Engineering. He's a master of his craft and might just have some special weaponry up his sleeve - assuming he's not indulging in a siesta.
+200 [N] That's all I can think of. But yeah, go out and explore on your own. It'll take you some time to learn all there is about the city.
+201 [P] Much appreciated. Have a good one!
+202 [P] Looks like we've covered it. Let's talk about something else.
+203 [P] Boy, this gab has made my mouth dry. Give me a beer. And have one on me, too.
+204 [N] Generous offer. Here you go.
+205 [P] Cheers! Now, about those other questions I had...
+206 [P] Gotta dash. Catch you later!
+207 [P] Nice chatting with you. Take care!
+208 [N] Sad news about the Major. He passed away. The town is in mourning.
+209 [P] It's a pity, yeah. Life's a bitch. Any lighter topics to share?
+210 [P] May he rest in peace. Goodbye.
+211 [P] Agreed. Let's steer to happier topics...
+212 [N] You seem like a fighter. Ever thought about joining the boxing scene? Go see Stuart in the NCR Army HQ, he's always looking for new talents.
+213 [N] You know, there's this fellow loitering around the South Gate, giving off that unmistakable military vibe. Seen my fair share of them wander through here. He appears rather eager to bid farewell to our fair city...
+214 [P] Oh, you mean Mark? I've met him. Anyways, tell me more news.
+215 [N] Bob's got his hands full, it seems. He's hunting someone who tried to assassinate our Governor twice! Talk about crazy...
+216 [N] Down below, in the ancient pre-war passages beneath our very feet, dwell the trogs. We joke that's their way of dodging taxes or they're simply too ghastly to subject us surface-dwellers to their unsightly visage.
+217 [P] You ain't winning a beauty contest neither. You've got a pretty face but loads of baggage, if you catch my drift.
+218 [N] Hey, there's a real fuss going on at the Council Hall. Council's chewing over who runs the city, maybe even the Constitution. Could be worth a look.
+219 [N] Oh, and somebody's been spreading hate fliers. A pal of mine found one calling for the execution of "waste-walkers." That's trog talk for us surface folk. Somebody wants a fight. Well, let 'em come near my place. My shotgun here's got plans.
+220 [N] Well, that's about all I've got for now. Swing by sometime later, and who knows? I might have some fresh tidbits of information for you.
+221 [P] It's about Beatrice...
+222 [N] Big Bea? What about her?
+223 [P] Since I helped her in that nasty barfight, she's been very grateful. She would like to travel with me, act as my bodyguard.
+224 [N] Hahaha! You, with Beatrice?! Now, ain't that a sight! You serious?
+225 [P] Absolutely. She's strong, loyal... I could use someone like her.
+226 [N] Well, that's a surprise. Bea's done good here, kept the riffraff out. But you ain't wrong, she's a solid rock in a scrap.
+227 [P] So what do you say, Dusty?
+228 [N] That so? Well, ain't you a sweetheart... Hmmm... not happy about it but she ain't no slave. But you gotta promise to take good care of my girl, you hear?
+229 [P] I give you my word, Dusty.
+230 [N] One more thing, darlin'. Prices may go up a tad around here for you.
+231 [P] I understand, Dusty. A small price to pay for Big Bea.
+232 [+/N] What the hell?! That son of a gun had a rifle pointed to my head! I couldn't do anything.
+233 [+/N] Anyways, thanks for helping Big Bea put that trash into the garbage can.
+234 [+/N] Poor Bea, she died protecting her family. And where's the hell is that incompetent "cop" Mitch when we need him?!
+235 [P] This is how my standard night often looks like. Violence, tears and bad language. I'm just thankful for every new sunrise that I see. Take care.
+236 [P] Oh well, life's a bitch. So long.
+237 [P] I'm looking for some company.
+238 [N] Dusty's Desires makes lonely go away, sugar. Girls, boys, dancers. Name it and Dusty'll see to it. 100 caps, paid up front. No refunds.
+1301 [N] Ten caps, sugar. Price of doing business without a bouncer.
+1302 [N] Thirty caps for the liquor, hon. Blame the empty doorway. My bouncer walked off with somebody.
+1303 [N] Eight caps for the Nuka. Everything costs more since Beatrice left, sugar. Broken furniture doesn't pay for itself.
+1305 [N] Dusty's Desires offers premium services that will make any "lonely" feelings disappear into thin air. Our girls, boys and dancers can help. It's 200 caps now, sugar, in advance, no refunds. You want to know why the price went up? Ask whoever the hell's walking around with my bouncer.
+1307 [P] Mind if I browse what you've got behind the bar?
+1310 [P] Anything I can do around the bar for some caps?
+1311 [N] Matter of fact, there is. Three of my regulars have been drinking on credit so long their tabs have grown beards. Fifty caps a head. The cheap bastards are warming my stools right now. Collect what's owed and there's three hundred in it for you when all three square up. Just keep the blood off my floor, sugar.
+1312 [P] Consider it collected. Which stools?
+1313 [P] Your tabs are collected, all three squared up.
+1314 [N] [She pays you three hundred caps.] All of them? Sugar, you're wasted on door work. That's worth more than caps. Next time Ailis McLafferty asks me who's reliable around here, your name comes up first.
+1315 [N] The three barflies holding up my bar like it owes them rent. Start with any of them, and remember, collected means *paid*, not perforated.
+239 [P] I'm looking for some female companionship.
+240 [P] I'm looking for some male companionship.
+241 [P] I just want to watch a pole dance.
+242 [P] Can you help personally?
+243 [P] Uh... actually... Forget it. Bye!
+244 [N] Follow me, darling.
+245 [P] [Follow her to the backrooms.]
+246 [N] Sorry, sugar, no. Look but don't touch. Getting too close to the customers is bad business, and I learned that the hard way. Besides, Mary-Jo and the boys are real sex bunnies. You won't miss a thing. So, what'll it be?
+247 [D] You must have passed out because you woke up all alone in a big room. The air smells of testosterone and motor oil.
+248 [D] You spent some quality time getting to know the lovely Mary-Jo better. She warned you not to say anything about your little encounter to her crazy dad, Billy-Bob.
+520 [P] About Mary-Jo... I want to buy out her contract. She belongs back with her family, not here.
+521 [D] You bought out Mary-Jo's contract. Dusty will send her back to her kinfolk.
+522 [N] Buy out my best girl? Well now. I like Mary-Jo, but I like this place standing more - her crazy Pappy downstairs gives me the shivers. Tell you what, sugar. Her contract's worth 1000 caps. Not a cap less, and I don't want to hear my name in whatever story you tell the trogs.
+523 [P] Deal. Here's the 1000 caps. Tell her to go home.
+524 [P] Well, that's steep. I'll have to think about it.
+526 [N] [She sweeps the caps off the bar.] Pleasure doing business. I'll tell her tonight the arrangement's over and her Pappy misses her - gently, mind you. She'll mope a spell, but she'll go home to her kin. And sugar? This conversation never happened.
+527 [P] Understood, thanks. Now, about those other things...
+528 [P] Never happened. Appreciate it. Goodbye, Dusty.
+529 [D] You spent some quality time with one of Dusty's girls.
+249 [F] Shake it, baby!
+250 [F] Oh yeah!
+251 [F] Mmmmm, yes!
+252 [F] Magnificent!
+253 [F] ::whistle::
+254 [F] Awoooooooo!
+255 [F] ::clap-clap-clap::
+300 [?] Greetings and salutations. What's your poison?
+301 [?] Poison? Me don't like. Feel bad after ate poison.
+302 [?] Me no want. Goodbye!
+303 [?] Oh, a slow one. Let me express myself more clearly: What do you need? A drink, a snack, a considerate person to "talk" to?
+304 [?] Hi there, Slow One. What do you want from me today?
+305 [?] Drink.
+306 [?] Snack.
+307 [?] Talk.
+308 [?] Fresh air.
+309 [?] Nuka-Cola, Beer or Booze?
+310 [?] Cola.
+311 [?] Beer.
+312 [?] Booze.
+313 [?] Uh... Me need some time to think.
+314 [?] It'll cost you four caps. The shiny bottlecaps. You have them?
+315 [?] Uh-huh
+316 [?] Nuh-uh
+317 [?] It'll cost you five caps. The shiny bottlecaps. You have them?
+318 [?] It'll cost you fifteen' ugh' FIVE and FIVE and FIVE caps. The shiny bottlecaps. You have them?
+319 [?] All right. We've got iguana and meat jerky, which do you like best?
+320 [?] Uh... Ih-guh-an-a!
+321 [?] Uh... Meat Jer-Kee!
+322 [?] Me dunno. Try both!
+323 [?] Me no want eat animal. Bye.
+324 [?] It'd cost you twenty caps. But since that's probably too much for you to even imagine, I'll be a sport and ask only five. Deal?
+325 [?] It'd cost you ten caps. But since that's probably too much for you to even imagine, I'll be a sport and ask only five. Deal?
+326 [?] Ain't you a smart one. Both would cost thirty. Big number, thirty. I'll make it easier for you and make you only pay ten. That's how many fingers you've probably got. Do you have this kind of money?
+327 [?] Right. You want to know what's in town? Too bad we don't have a school yet, because it'd be the first place I'd direct you.
+328 [?] Tell me more!
+329 [?] U bore me. Bye.
+330 [?] Shops are located up on the Rim. If you buy anything, you need just take the elevator up.
+331 [?] We don't have a hotel but we have "friend beds." It's like a normal place where you can rent a bed to sleep but someone pretty of your choice joins you and treats you very friendly. A clean, pleasant bed, I might add.
+332 [?] Also there's the Council Hall and the Army barracks beyond the South Gate, though it beats me why would you want to go there unless for a boxing match.
+333 [?] You might want to go visit Otto in the workshop west of here. He can make miracles with mechanics and widgets. Maybe he could train you to do something useful as well. You know, like an apprentice.
+334 [?] Be careful if you go to the Baseline. With your wits, you'd probably just break something. Or get electrocuted.
+335 [?] There are trogs living in the dark passages beneath us. If you find them, tell them 'Hello.'
+336 [?] Yes! Me tell! You know more?
+337 [?] That's all I wanted to tell you. Do you need anything else?
+338 [?] Yes. Me want drink!
+339 [?] Yes. Me want snack!
+340 [?] No.
+341 [?] Hi.
+400 [F] ~~~Beer, sweet beer, the elixir of life!~~~
+401 [F] One "Ground Zero" coming right up!
+402 [F] You alright, buddy? Need a doc?
+403 [F] So, a Tincan walks into a bar...
+404 [F] On the house for you!
+405 [F] Thanks for the tip!
+406 [F] Owner's always right. Disagree? Take it up with Big Bea.
+407 [F] So, what's your story?
+500 [P] Dusty, I've got a supply line for smooch. Regular weight, straight from the source. Interested in being the outlet?
+501 [P] Those NCR uniforms by the door don't look like paying customers.
+530 [N] Smooch, huh. War makes people want to forget, sugar, and forgetting is my whole business model. Booze, company... why not one more shelf? But hear me. It moves through *my* house, *my* girls stay clean, and it stays *Downtown*. The Rim's got soldiers and soldiers got officers, and officers ask questions. Deal?
+531 [P] Deal. Downtown only. I'll keep the supply coming.
+532 [Pd] Deal! Me bring the happy powder, you sell.
+533 [P] Uh, on second thought, forget I mentioned it.
+540 [N] Then we're in business, sugar. First taste is free for the regulars. Come around whenever you're carrying. And sugar? If this comes back to bite me, I'll aim Dusty Trail somewhere you'll dearly miss.
+541 [P] Understood. Pleasure doing business, Dusty.
+550 [N] Martial law, they call it. Dodge's boys 'overseeing Downtown operations': checkpoints on the lift, curfew, a uniform counting heads in *my* bar every night. Half my regulars can't stand up straight anymore and the other half are scared shitless to come in. You built this market, sugar. Hope the caps were worth it.
+551 [P] The caps were worth it. Keep pouring, Dusty.
+560 [N] How old are you, kid? No. No, don't answer. Out! This establishment has exactly one rule it never breaks, and you're it. Come back grown.
+561 [P] [Leave.]
+565 [P] My spouse could work a shift here. What's the house pay?
+566 [N] Seventy-five for the night, house rules apply, an' they walk out the same door they walked in. But I only take the willing, sugar. That part's yours to settle with them, not me.
+567 [P] [Put it to your spouse.]
+568 [?] [Morning. Your wife keeps her tips and hands over your seventy-five with one raised eyebrow. Dusty just shrugs: "Professional, that one."]
+569 [N] [Morning. He hands you the seventy-five. Dusty, for once, has nothing to say.]
+570 [N] [Xian's answer is short, cold, and in her own tongue. Dusty: "That'd be a no, then. House don't take the unwilling. Somethin' else, sugar?"]
+571 [N] [Mark goes still. "...You're askin' me that?" He steps back and waits by the door. Dusty lets it drop. "House don't take the unwilling, sugar."]
+572 [P] Put me on the floor tonight, Dusty. I'll earn my keep like the rest of your girls.
+573 [N] Well now. You've done this before, or you're a natural. House rules are house rules, though. I take my third, you keep your tips, nobody rough and nobody who won't pay up front. Cross a girl and you cross *me*. Still want the shift, sugar?
+574 [P] Point me at the stairs.
+575 [N] [Morning. Dusty pays you your cut.] Not bad for a night's work. The regulars'll start askin' for you now. Come on back when you want another turn on the floor.
+576 [P] Someone travelling with me might take a shift for you, Dusty, and they're willing. What does the house pay?
+577 [N] Well now. The house pays seventy-five for the night, sugar, same as anyone. I run men an' women both, an' I run 'em *right*. My roof, my rules, nobody gets rough. But I'll hear it from *them*, not you. I don't take a soul under this roof who ain't here of their own free will.
+578 [P] [Put it to them.]
+579 [N] [Morning. Your companion collects their own cut, then hands you the house's seventy-five.]
+600 [Pd] Bye, bar lady.
+534 [Pd] [You heave the sack of happy powder onto her bar, very pleased with yourself.] Me got *lots* of happy powder! You want? You sell, me bring more!
+900 [Pd] Okay. Bye.
+580 [N] You've earned your keep today, sugar. Nobody who don't rest is worth a thing to me tomorrow. Go on now.
+29060 [P] [Pull taps behind the bar tonight.]
+29061 [P] [Work another.]
+29062 [N] Oh, *sugar*. The floor was buyin' rounds and toastin' the keep by midnight, and the till's singin'. Here's your cut, and a fat one.
+29063 [N] Glasses full, room easy, all night long. The bar took more with you on it. Your share, sugar.
+29064 [N] Slow night, and you spilled more than you poured. Well, you learned the taps. Not much in it for either of us, sugar.
+29065 [N] Rough one, sugar. Brawl came outta nowhere, and a walkout's still bad-mouthin' my place down the road. Cost me more than you brought in. Go get some sleep.
+29066 [N] That's the night, sugar. Barrels need a day and the regulars need their beds. Come back tomorrow.
+29067 [P] [Haggle the night's rate first.]
+29068 [+/N] Mm. Fine, an extra
+29069 [+/N] % tonight, and not a cap more. Now get behind my bar.
+29070 [N] Sugar, you've barely pulled a tap in your life. Work a few honest nights, then we'll talk money.
+29071 [N] Takes one to know one. You're watchin' my pour, not my customers. There's an apron on the hook if you want a night's work, sugar.
+29072 [N] Rate's the rate tonight, sugar. Take it or leave it.
+29079 [P] [That's enough for tonight.]
+29080 [P] [Run a high-roller night at the tables.]
+29081 [N] *whistle* Sugar, I've run this floor twenty years an' I never saw a night like that. Take your cut, an' my regulars'll be back just to lose to you again.
+29082 [N] A good clean night, sugar. This floor loves a name, an' you've got one now. Your share, an' come run my tables any time.
+29083 [N] Cold cards, sugar. Happens to the best of us. The house bled a little tonight. You keep what's left of the stake, an' we'll call it schoolin'.
+29084 [N] Somebody worked you, sugar, an' worked you good. That's your bankroll gone an' a bruise on that fine reputation. Shake it off, but don't let it happen under my roof twice.
+29085 [N] A high-roller table wants a bankroll to match the whales, sugar. Come back when you're carryin' enough to cover the room.
+29086 [N] You've had your night at the tables, sugar. Let the felt cool. Run it too hard an' even the whales get shy. Tomorrow.
+29087 [N] A caravan boss. Sit, then. Your kind drinks like you've earned it and tips like there's no tomorrow, which for some of you there ain't. First one's poured, and the gossip's on the house. What's the word from the trails?
+29100 [P] [Work the door for the night]
+29101 [P] [Work another shift]
+29102 [N] Not a glass thrown, not a chair broke. Word gets round fast who keeps a room quiet, sugar. Here's your cut, and a little over.
+29103 [N] Two drunks out on their ears and a third stared down. Easy night, sugar. Fair pay.
+29104 [N] Slow night. Couple hard looks, nothin' came of it. Not much for your time, but it counts.
+29105 [N] A brawl got past you and the damn tables went over. That comes outta your name, sugar, not just your pay.
+29106 [N] That's enough door for one night, sugar. Come back tomorrow.
+29107 [P] [Set your rate before the shift]
+29108 [+/N] Fine,
+29109 [+/N] percent over the goin' rate. Don't make me regret it, sugar.
+29110 [N] Set your own rate? Sugar, nobody round here knows you yet. Work a few nights first.
+29111 [N] You didn't push, so it's the goin' rate.
+29112 [P] [Back]
+29113 [N] Well, well. Muscle for hire, and famous for it. I can always use a good hand on my door, sugar.
+29160 [N] Now *that's* a night, sugar. Easy company, a generous hand, and they'll be talkin' you up all week.
+29161 [N] Slow hours and not much coin, sugar. But you kept your name, and that counts.
+29162 [N] Rough night, sugar. One of 'em turned ugly, or skipped out on payin', and the wrong ears heard. I'll handle it.
+9850 [Pd] You want caps from drunk men? Me get.
+9851 [Pd] Me got all the caps! Drunk men pay.
+9852 [Pd] Okay. Me get caps.
+9853 [N] Well, hey there, sugar. You look like you could use a friend. What can Dusty do for you?
+7100 [P] A thousand caps? You're a crook, Dusty.
+7101 [N] Crook's an ugly word, sugar. I prefer *businesswoman*. Price is still a thousand, an' I like you a little less now.
+7102 [P] Let's talk about something else.
+7103 [P] Collect your own damn tabs.
+7104 [P] Clean? Your girls are higher than a vertibird already.
+7105 [N] *Her smile doesn't move an inch.* They're not, sugar, 'cause I see to it. You want a partner, keep that tongue civil. Deal?
+7106 [P] Cry me a river, Dusty.
+7107 [P] A third? That's highway robbery.
+7500 [Pd] Me want pretty lady. Me pay caps.
+7501 [N] A girl for the night is 100 caps, sugar. Paid up front, no refunds.
+7502 [N] Prices went up, sugar. A girl is 200 caps now. Paid up front.
+7503 [Pd] Here caps. Me go with girl.
+7504 [Pd] Me buy Mary-Jo. She go home.
+7505 [N] Her contract costs 1000 caps, sugar. Not one damn cap less.
+7506 [Pd] Here. Thousand caps.
+7507 [Pd] Big Bea want go with me. Okay?
+7508 [N] You and Big Bea? Ha! Well, she ain't no slave. You take good care of her, hear?
+7509 [Pd] Me promise. Me take care of Bea.
+7510 [P] See you around, Dusty.
+1316 [P] I need a room for the night.
+1317 [N] Rooms are upstairs, sugar. Clean sheets, a bolt on the door, and nobody comes in unless you ask 'em to. Thirty caps a night, paid up front.
+1318 [N] Rooms are upstairs, sugar. Clean sheets and a bolt on the door. Sixty caps a night, paid up front. Since Bea quit the door I pay for my own muscle, and so do you.
+1319 [P] Here. I'll take it.
+1320 [P] Maybe later.
+1321 [D] You sleep the night through in a room above Dusty's and wake rested.
+7511 [Pd] Me want bed. Me sleep.
+7512 [Pd] Here caps. Me sleep now.
+7513 [Pd] No. Too much caps.
+9000 [?] Dusty not be sad. Beatrice go see world with friend. Beatrice come back, eat whoever give Dusty trouble.
+### hddvmom | Ilsa Davidson = Ильза Дэвидсон | пол по прототипу: ?
+103 [D] You see a careworn woman in NCR homespun, holding a folded letter.
+104 [D] Her Shady Sands clothes are mended many times over. She keeps watching the north road.
+100 [N] Forgive an old woman for staring. You've the dust of the north road on you. My son is up that way. Davidson. A doctor took him to be cured, a long while back now, and I followed as far as this fort to be nearer him. The guns have gone quiet at last; maybe now I'll get word, or get through. Would you sit with me a moment?
+101 [P] Well, I can spare a moment.
+110 [N] You're kind to stay. He was always a gentle boy, my Davidson, too gentle for the world they made him grow up in. Ask me whatever you like. It does me good.
+120 [P] Can you tell me about your son?
+130 [P] That letter in your hands. What does he write?
+140 [P] Mrs. Davidson. Your son is not being cured.
+150 [P] He sounds like he's in good hands.
+160 [P] Those letters weren't written by your son.
+199 [P] Oh, sorry, I should let you rest. Goodbye.
+200 [N] He was born wrong. His muscles first, then his mind, going a little further from me each year. The doctors in Shady Sands had nothing for him. Then a Doctor Presper came through and said he could help my boy where no one else could. What was I to do, keep him home to die by inches? I gave him over. He writes that the treatment is taking. That some days his head is clear as a bell.
+201 [P] [Say nothing.]
+210 [N] [She smooths a worn printout. You have read it before, word for word, among the drafts on a holodisk General Coleridge left at The Crater.] 'Clear as a bell,' he says. 'The porch.' He always did love that porch. You see? That is how I know he is still in there.
+215 [N] He writes every season or so. Always kind, always telling me not to worry, not to spend my caps coming north. 'Clear as a bell,' he says, on the good days. I read them until they fall to pieces. As long as the letters come, I know my boy is still my boy.
+300 [N] ...Don't. Don't say another word. You think I never counted the years? A cure that never brings him home. Letters that never ask after me. A mother knows, in the end. I think I have known a long time, and made myself not know it. Thank you for not being kind about it. Everyone else was so very kind.
+301 [P] I'm sorry.
+320 [N] [You let her keep him. He is in the best hands there are, you tell her, and he speaks of you, and of sitting on the porch again.] Does he, now. Oh, that boy. Then I'll keep the porch swept for him, and the light on. Bless you for looking in on my Davidson.
+321 [P] [Leave her to it.]
+340 [N] [You tell her the letters are drafts, written by the general who took her son, signed in a hand that is not his.] ...A general. Coleridge. So it was a stranger's kindness, all along. Some soldier sat and made up my boy's good days for me, season upon season. I ought to hate him for it. I cannot. Whoever he was, he knew what a mother needs to hear, and he took the trouble to write it down. That is more than the cure ever did.
+341 [P] [Leave her with it.]
+400 [N] I am still here. Where else would I go? I will sit with it a while yet. Go on, now. You have kinder work to do than watch an old woman grieve.
+410 [N] Off to sweep that porch. If you're ever up his way, you tell him his mother is near, and waiting. Bless you.
+420 [N] If you cross that general again... no. No, leave the man be. We have each of us done our grieving in our own way. Go on, now.
+401 [P] I'm sorry. Goodbye, Mrs. Davidson.
+900 [N] Hello, dear. You look a long way from home. My boy's a long way too, up north, getting well. You've a kind face. Will you sit a moment?
+901 [P] He sound nice. He get better soon. You a good lady.
+902 [P] Bye bye.
+7100 [P] Quit staring, grandma. It's creepy.
+7520 [Pd] Bye, lady.
+### hdelise | Elise = Элиза | пол по прототипу: ?
+100 [D] You see a pretty young woman dressed in combat clothes.
+101 [D] It's Elise.
+102 [D] She's got a no-nonsense air about her, like she's used to giving orders and having folks obey them.
+103 [N] What do you want?
+104 [N] You again?
+105 [P] Kiru mentioned you defended Fort Damnation against the Legion.
+106 [P] Carib mentioned you had connections to the Desert Rangers.
+107 [P] Who are you?
+108 [Pd] Guh?
+109 [P] I'm looking for an outfit. One that hates slavery. Calls itself the New California Rangers.
+110 [P] Can you fix my broken stuff?
+111 [P] Uh - I thought this place was deserted.
+112 [N] Did he now? What did he tell you?
+113 [P] Not much. That you were good folks and I might want to hook up with you.
+114 [P] Said you'd paid good money.
+115 [N] I'm Elise. We're members of a "group" that's trying to do right for folks.
+116 [P] You don't look like a charity or a church.
+117 [P] Sounds interesting. Right in what way?
+118 [P] I just want to get my broke stuff fixed.
+119 [N] Just get yourself out of here. Saloon's further north.
+120 [N] Hates slavery, huh. Interesting. What would you do if you found this outfit?
+121 [P] I'd ask to join them.
+122 [P] I'd kick their butts.
+123 [P] Nothing.
+124 [N] None of your business. Now get out.
+125 [N] We've gotten out of the engineering business. Closed permanently. Goodbye.
+126 [N] It's not. Goodbye.
+127 [N] All right, so tell me. What's your opinion of slavers?
+128 [P] Hate 'em. Disgusting, vile scum of the earth.
+129 [P] If they leave me alone, I leave them alone.
+130 [P] Some of my best friends are slavers.
+131 [N] Money all you care about?
+132 [P] Of course not. I believe in truth, justice and fighting for the oppressed,
+133 [P] It's a start - until somebody names a better cause to fight for.
+134 [P] What else is there?
+135 [N] Don't bullshit me. I can see what kind of person you are. Goodbye.
+136 [N] If you don't know, then I'm wasting my time. Goodbye.
+137 [N] No, we are not a religious organization. But we teach scum how to pray to their gods really fast. Mind if I ask you a question?
+138 [P] No, go ahead.
+139 [N] Not so fast. You've got to pass a test to join the Rangers.
+140 [P] Fine. Just tell me.
+141 [P] Test? What is this - school?
+142 [N] There's a fanatical slaver organization just east of these lands calling themselves Caesar's Legion. Maybe you've seen them already; they're organized like an army from ancient history. Kill a Legion's "vexillarius," their standard bearer, take his flag, and then come back and talk to us.
+143 [P] I can do that.
+144 [P] No way. I don't want to make any trouble here.
+145 [N] Well, it's your lucky day.
+146 [N] That's the kind of attitude that allows the atrocity of slavery to exist in the first place. I'm sorry, but there is no place for you in our organization.
+147 [?] Ok.
+148 [N] So, changed your mind? Ready to prove your worth?
+149 [P] Sure.
+150 [P] What was it you wanted done?
+151 [N] Shouldn't you be doing something? Don't come back here until the job's done.
+152 [N] I've heard the news already. You brought back the Legion's flag. Good work! So, you ready to become a Ranger?
+153 [P] Yes.
+154 [P] No.
+155 [N] I hear you're the one who was seen showing off a Legion's flag trophy outside the city gates. That was a fine thing you did and I just want to shake your hand.
+156 [P] Thanks.
+157 [N] Simple. We believe slavery is wrong and we'll do what we must to fight it. In NCR, we got a lot of friends in high places. Thanks to them we've already banned slavery back home, but now we're hoping to spread the word east.
+158 [P] The Rangers sound like a group I'd be proud to join. Sign me up.
+159 [P] Interesting... I'll have to think about what you've said.
+160 [N] Do you swear to fight slavery whenever the opportunity arises and to help your fellow Rangers whenever they're in need?
+163 [N] Congratulations, you're now a Ranger. Wear both the armor and the pin proudly.
+164 [N] Well-met, fellow Ranger. Afraid there's not much for you to do around here at this time. Most our people are already out on patrol. I'll spread the word that you're one of us now. I wouldn't want you getting shot by one of us.
+165 [N] Well, we're always looking for good people to further our cause. If you change your mind, look me up. Are you sure you won't take the opportunity to join now?
+166 [P] I'm sure.
+167 [P] Well, now that you mention it, I think I would like to be a Ranger.
+168 [N] I see. Well, I represent a group called the New California Rangers. Someone with views such as yours could qualify for membership. You interested?
+169 [P] Great! Sign me up.
+170 [P] Sounds interesting. What can you tell me about the Rangers?
+171 [N] I see. Well thanks for stopping by but I can't see that we have anything more to say to each other. If you change your mind, come back and see me.
+173 [N] That being the case, I have to ask you to get out of my sight. Now!
+175 [N] A slaver! Get out of here before I remove that tattoo of yours with a bullet!
+177 [P] Try it!
+178 [N] We've had agents and sympathizers in Fort Aradesh, before its fall to the Legion. We're spreading the word and hitting slavers wherever we can. Fort Desolation, Fort Surrender, Fort Damnation.
+179 [N] Hello again. Have you changed your mind about joining us?
+180 [P] Never mind.
+29001 [D] You passed Elise's Ranger test with a Legion standard.
+400 [Pd] Okaaaaay. Bye, boss lady.
+401 [Pd] Okay! Me help!
+402 [Pd] Me can do that! Me strong!
+200 [N] Well-met, fellow Ranger. I've got something that wants Ranger eyes. Word's drifted out of the deep desert. A walled city the tribes call the Ouroboros. Some kind of cult. They don't deal in chains like the Legion. They take children. NCR wants to know what's out there, and whether it means to come our way. You interested?
+201 [P] I'll look into it.
+202 [P] Okay. I need to know more first.
+203 [N] Not much to tell. That's the trouble. Tribes near the mountains are birthing sick, or not at all. Strong children go missing in the night. The raiders who do the taking wear a snake eating its own tail on their shields. Whatever runs that place is organized. Find the truth of it and bring it back to me.
+204 [P] Sorry, not my problem right now.
+206 [N] The Ouroboros still stands, far as I've heard. Come back when you've got something solid, Ranger.
+207 [P] Yeah, I'll keep at it.
+208 [N] You've got that look, like you've seen the far side of the desert. What did you find?
+209 [P] [Report what you've learned about the Daughters of Hecate and the stolen children.]
+210 [P] Uh, sorry, nothing worth saying yet.
+211 [N] So it's not a curse and it's not a god. It's a machine for stealing the strong and breaking the rest. That's worse than any slaver pen!
+212 [P] Understood.
+213 [N] Any word on whether the Ouroboros still stands?
+214 [P] Not yet.
+215 [N] You've been out to the deep desert and come back breathing. Tell me straight. The Ouroboros?
+216 [P] [Report that the Ouroboros has fallen and Hecate is dead.]
+217 [P] Well... it's complicated.
+218 [N] Good. I'll send people to help whoever's left standing out there. One more thing, Ranger. If even half of what you tell me about that woman is true, whatever she was reaching for didn't die with her. Keep your eyes on the sky, and on Boulder Dome. NCR will want to know if a man named Presper is still breathing. Today you did good work.
+219 [N] Finished, then. Good. I'll send people out to help whoever's left standing. You did good work, Ranger.
+220 [P] Ranger.
+221 [N] The desert's a little cleaner thanks to you, Ranger. Anyone asks, the New California Rangers were glad to have you.
+222 [N] Changed your mind about that business in the deep desert, the Ouroboros?
+223 [P] Yeah, I'll take a look now.
+224 [P] Nah. Still no.
+225 [Pd] Me find snake-city. Bad people there. They steal little kids. Real bad.
+226 [Pd] Snake-city all gone now. Bad lady dead. Me smash it good.
+227 [P] [Report what you've learned about the Daughters of Hecate and the sickness they bring the tribes.]
+228 [N] A healer's bag, then. Roots to empty a womb, powder to sicken a child. That's worse than any slaver pen! Doesn't tell me where the strong ones go when they vanish.
+229 [N] So the children aren't just taken. They're traded. A strong baby out in the dark, a sickly one left in the cradle, and a mother who never knows. And the strong ones grow up under that snake. That's worse than any slaver pen!
+29002 [D] You reported the Ouroboros cult's true nature to Elise.
+29003 [D] You reported the fall of the Ouroboros to Elise.
+230 [N] Ranger. More than one fire burning these days. What's on your mind?
+231 [P] Caesar's Legion is marching on the Ouroboros. NCR needs to move.
+232 [Pd] Bad army coming to snake-city. Need NCR fighters!
+233 [P] About that business in the deep desert.
+234 [P] Nothing right now.
+235 [N] Caesar, marching on that cult-city? Then for once the tribes' enemy and ours are the same enemy. And the Blood War's settled at last, so I've got Rangers I can finally send east. Say the word and I'll cut orders. A Ranger contingent and what regulars I can spare, bound for the Ouroboros. Do I send them?
+236 [P] Send them east, Elise.
+237 [P] Hmm. Let me think on it.
+238 [Pd] Me find out about snake-city ladies. They make tribe babies sick on purpose. Real bad.
+239 [Pd] Yes! Send big NCR help to snake-city!
+240 [N] Caesar, marching east? I'd give my right arm to put Rangers in his path, but I can't. Not yet. Our guns are still pointed at the Brotherhood. Put an end to things between NCR and the Brotherhood, one way or the other, then come back and I'll answer.
+242 [N] Orders are cut and the Rangers know where to muster. Tell whoever's holding that city that New California stands with them. We've bled the same slavers for a generation. Now go make it count, Ranger.
+243 [P] They won't be forgotten.
+29004 [D] Elise pledged an NCR Ranger contingent to the defense of the Ouroboros.
+29005 [N] A slaver... and not just any slaver. You're the one keeping pens out at that fort, aren't you? Oh, we know. The Rangers have your walls marked, and your name sitting at the top of a list you badly do not want to be on. Get out of my Dam, right now, before I decide today's the day we start working down that list.
+7300 [P] What do you need from me now?
+7301 [Pd] What me do now, boss lady?
+7302 [N] You've earned this. But intel isn't the end of it, Ranger. I need to know that place is finished. If it falls, you make sure of it, and you come tell me.
+7100 [P] Missing kids. What's in it for me?
+7101 [N] Caps, if what you bring back is worth it. And I'll remember you asked that before you asked about the children.
+7102 [P] Rangers. Big hats, no guts.
+7103 [N] Big hats? My Rangers are bleeding against the Brotherhood while you stand there talking. End that war and I'll send them east.
+7104 [P] Fine. Something else, then.
+7105 [P] Nothing I'm telling you for free.
+7500 [Pd] Me be Ranger! Me hate slavers!
+7501 [Pd] No. Me go.
+7502 [N] That is the spirit. Rangers fight slavers and look after each other. Here. The armor and the pin. You are a Ranger now. Wear them proudly.
+7503 [Pd] Me Ranger now! Yay!
+7530 [Pd] Yes! Me want be Ranger now!

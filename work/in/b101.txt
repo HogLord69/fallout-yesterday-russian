@@ -1,0 +1,425 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Anson=Энсон; Back=Назад; Brotherhood=Братство; Can=Банка; Candice=Кэндис; Captain Andrew=Капитан Эндрю; Caulwell=Колвелл; Daniel=Дэниел; Deal=Сдать; Don't=Не пасс; Done=Готово; Even=Чёт; Excellent=Отл; Fair=Норм; Fire=Огонь; Good=Хорош; Guard=Охранник; Ivan=Иван; Jake Caulwell=Джейк Колуэлл; Leave=Выйти; Men=Мужчины; Mormon=Мормон; Otto=Отто; Papers=Бумаги; Play=Играть; Raiders=Рейдеры; Still=Самогонный аппарат; Tank=Бак; The=Автомобиль; Timmy=Тимми; Town=Город; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### jrbgd |  =  | пол по прототипу: ?
+100 [D] You see one of Krieger's bodyguards.
+102 [D] He's a broad-shouldered man in clean traveling leathers. He stands easy, but his eyes keep moving.
+150 [F] Look, Mr. Krieger does the talking. You want something, you want him.
+151 [F] I watch. He negotiates. He's the one you're after.
+152 [F] Take it up with Mr. Krieger. Right over there.
+### jrcapt |  =  | пол по прототипу: ?
+100 [D] You see an old man with a weathered, sun-tanned face and a leather waterproof hat.
+102 [D] You see the weathered old man teaching a young boy his craft. His eyes smile, but stay sad.
+103 [D] You see the weathered old man working alone now. His eyes have stopped smiling.
+110 [N] [The old man nods to you without interrupting his lesson.] "Then you thread the free end through this loop... yes, that's it... and gently pull in different directions... there you go! You did well. Now you try it yourself, and I'll watch."
+111 [P] Who are you? And what is this place?
+112 [P] Old man, take a break for a moment. Let the boy run around, and let's chat.
+113 [P] [Politely nod in return, and leave them to it.]
+250 [N] God almighty. One of the big mutants, walking upright and speaking like a man. Well. You've done me no harm, and I'll do you none. What can I do for you?
+251 [N] The glow got you, and let you keep walking. I've known good folk it did the same to. No matter to me what somebody's skin looks like, only what they do. What brings you to my cove?
+120 [N] My name is Andrew, but everyone calls me Captain. I'm a fisherman. This is Timmy, my... grandson. And this place is just a cove on the shore of the Great Salt Lake. A quiet spot, a good place to spend one's old age doing what a man loves.
+121 [P] Captain? But I don't see any vessels here. Is it because of that boat on the shore?
+122 [P] I'd like to know more about this place.
+123 [P] Fish live in saltwater? That's amazing!
+124 [P] Thank you for the story. I think I've satisfied my curiosity. Goodbye.
+130 [N] Ha-ha! You've an eye for detail! But no, it's more likely because of my appearance.
+140 [N] Now, this is a saltwater lake. Fish hardly live here, but there are plenty of shrimp. Timmy and I catch them right off the pier, in traps, and trade them in Jericho for what we need.
+141 [P] Why is the water in the lake salty?
+142 [P] But still, does any kind of fish live here?
+143 [P] You hesitated when you said Timmy is your grandson.
+150 [N] Well, as my father explained it to me, salt comes into the lake with the rivers, and no river flows out again. The water evaporates, the salt does not, so year after year the lake grows saltier. It's no hardship for us. We can boil or air-dry the shrimp just as they are, no salt needed.
+160 [N] Yes... and no. Fish do come in through the rivers. But they can't last long, let alone breed. The water's too salty for an honest fish to thrive. Once in a while we get lucky and pull up a trout or a grayling with the shrimp. And then... there's also the other thing.
+161 [P] Hm, the other thing?
+170 [N] Aye. At first I didn't credit it. Folk talk a lot of nonsense. But they were saying someone had seen a strange fish in the lake, blue-eyed and covered in sores. // Then something started breaking our traps. No man did it. The wire was bent and twisted. The shrimp inside were torn to pieces. Then the thing caught itself in a trap. All open wounds, and those blue eyes! // I dragged it ashore. Its gills weren't moving... but it was still alive. Next day, still alive! I poked it with a stick and it clamped down with a death grip. // I finished it with my knife and gutted it. The meat was foul. And the head kept gnawing the stick after I'd cut it from the body. Now I have to stand guard over the traps and take those things before they take my catch.
+171 [P] That's fascinating. How do I catch such a fish?
+180 [N] You? Oh... wait... now there's an idea! I'll show you how it's done and lend you a proper rod. And I'll pay a hundred coins for every one you bring me. There aren't many about, thank God, but you can try your luck. Deal?
+181 [P] Of course it's on. And money is never too much.
+182 [P] Are you joking? I'd pay *you* for such entertainment!
+183 [P] Hmm, maybe another time. Tell me about yourself instead.
+190 [N] Excellent! Come back with your catch, and we'll settle up.
+191 [P] I'll do that. Goodbye.
+200 [N] Yes... you're observant. This one's had a hard fate, harder than a child should. But we're together now. He helps me with the work, and I teach him all I know. He loves a story, that boy. I only wish I had a book to give him. ...That's enough of that, though.
+201 [P] Oh, of course. Let's drop it.
+240 [N] Back again. The lake been good to you?
+241 [P] I've landed some of your fish.
+242 [P] Can you tell me about that fish again?
+243 [N] [He inspects your catch and pays you.] That's the ugly devils, all right. A hundred a head, as promised. Every one you pull out is one less fouling my wire. Bring me more if the lake gives them up.
+244 [P] Glad to help.
+245 [?] The cove's been peaceful since you cleared those devils out. Timmy's back to landing shrimp without losing half the catch. Sit a while, if you like.
+260 [N] [He doesn't look up from the trap in his hands.] Timmy's dead. ...I keep tying them the way I showed him. Don't rightly know who for. What was it you wanted?
+261 [P] I'm sorry about the boy.
+262 [N] Aye. So am I. He was seven. He'd only just got the knots right. ...Sorry doesn't mend anything, but it's kindly meant, and I'll take it.
+263 [P] Is there anything I can do for you?
+264 [N] Well, there's something in the lake that's been tearing up my traps. A fish, of a sort. Blue-eyed, covered in sores, and it won't die when it ought to. Bring me those and I'll pay a hundred coins a head. I'll lend you a rod and show you how it's done. ...There's no one else to show, now.
+265 [P] [Leave him be.]
+266 [P] I'll do it.
+267 [N] Then come back with your catch, and we'll settle up.
+268 [F] You killed my boy!
+210 [N] I don't know who you are, but you'd do well to go and learn some manners somewhere far from here. Or I'll teach you a lesson myself.
+211 [P] Uh, my mistake. No offense meant.
+212 [P] And what's a old man like you going to do about it?
+220 [N] [The Captain's eyes go cold. You decide there's no sense making an enemy over nothing, and leave.]
+219 [P] [Leave.]
+221 [N] [The Captain turns away.]
+230 [N] As I said, I'm a fisherman. Have been most of my life. Fish won't live in this salt, so Timmy and I take shrimp to sell in Jericho.
+29002 [D] You delivered your first catch of mutant fish to Captain Andrew.
+9800 [Pd] What are you doing, mister?
+9802 [Pd] Teach me. Me wants to learn how.
+9803 [Pd] Okay. Me hit the bad fish for you.
+9804 [Pd] Yes! Show me! Me will do it good.
+9805 [Pd] [Go.]
+9806 [Pd] Me got your fish. Here.
+9807 [Pd] Me sorry about boy.
+9808 [Pd] Me help you?
+9850 [N] [The old man ties off the boy's line before he answers.] // Fishing, friend. This is a fishing cove, and I am a fisherman, and this small hand here belongs to my apprentice. // Mostly it's shrimp. We net them, and we trade them in Jericho, and it's a quiet life and a good one. But of late there's a wickedness in the water. A fish, if you can call it that. Blue-eyed, sore-covered, and it will not die, and it has been tearing my traps to ribbons. // I'll strike you the same bargain I'd strike any strong pair of hands. Catch me those foul fish, and I'll pay you a hundred coins a head. I'll even show you how it's done, and lend you a proper rod. What do you say?
+9851 [+/N] [The old man goes still, with the rod half-offered between you.] // Teach you. // I have made that offer to the hunters and gun-hands who've come down to this cove chasing the bounty, and do you know what not one of them has ever once wanted? To be taught. They want the trick of it. Where does it bite, what's the fastest way, hand me the rod and let me get it done, and off they go, and God speed them. // No one wants to *learn* to fish. Fishing can't be hurried, you see. It is the one craft in the world that is mostly sitting still, and paying attention, and not minding how long it takes. There's only ever been the one person who'd sit on that pier with me and want that for its own sake. // [He glances down at Timmy, mending his line, tongue between his teeth.] // ...And he's seven. // Well. Well, then. Sit yourself down, apprentice, mind the hook, and I'll start you where I start him. There's no rush. There's never any rush, out here. // [The boy shuffles over to make room for you on the boards, and looks up, and decides you'll do.]
+9852 [+/N] // [Later, he says, when the light goes, the Captain tells them a story. The Captain only knows a few, and Timmy has every one by heart. What he wants more than anything is a real book, with a story that goes on and on. The caravan men say there's a man at Hoover Dam with a whole shop of them. But you can stay for the story too, if you like.]
+9853 [+/N] // [Later, he says, when the light goes, he's going to read them a story out of his book, the one you brought him: about an old man, and the sea, and a fish that would not be beaten. He'll do the words out loud. You can stay for that too, if you like.]
+320 [N] Work? Aye, there's always work. I set lines up the shore for more than shrimp. Snares in the brush, deadfalls by the water. My leg's good but my eyes aren't what they were. Run them for a day and I'll see you paid a fair share.
+321 [P] Work a day on the lines.
+322 [P] Haggle the day's rate first.
+323 [P] Not today.
+324 [N] [A banner day: you come back at dusk with more than the lines have yielded in a month.] Well now. You've the eye for it, and the patience. Here, more than we agreed, and worth it.
+325 [N] A good day's work. The lines are full and the share is yours. My thanks.
+326 [N] A slow day. The country was quiet and the sets came up empty more than not. Still, a share for the walking. Come back tomorrow.
+327 [N] A sprung set, a catch taken by something bigger. It happens to any hunter, and folk hear of it. Shake it off, come back tomorrow.
+328 [N] You've run my lines out for the day. Let them rest. Come back when the sun's new.
+329 [P] Anything else?
+330 [+/N] Deal.
+331 [+/N] % over the day's share, then, and we'll call it square.
+332 [N] Terms? Run the lines a while and make a name first, then we'll talk shares.
+333 [P] Is there work out on the traplines?
+334 [N] A trapper. I can tell by the way you hold still, the scars on your thumbs. One hunter to another, then. Sit.
+7100 [P] That's the biggest fish story I've ever heard.
+7101 [N] Laugh if you like. That stick still has the teeth marks in it. ...I'd hoped you were one who listened.
+7102 [P] All right. How do I catch one?
+7103 [P] Shrimp? I came all this way for *shrimp*?
+### jrcarav |  =  | пол по прототипу: ?
+100 [D] You see a trail-dusted caravaner watching the brahmin and you.
+101 [D] You see one of the water-caravaners.
+102 [D] He's one of the caravaners hauling Jericho's water to the Dam, Fort Abandon and Dogtown.
+150 [?] Go bug somebody else.
+151 [?] I'm watching you.
+152 [?] Stay out of trouble in this town. The sheriff's tough on lawbreakers.
+200 [?] I need a drink.
+201 [?] Damn brahmin farted in my face.
+202 [?] Uneventful trip - just the way I like it.
+203 [?] You been to Dogtown yet?
+204 [?] Should've brought a hat. Almost died from heatstroke.
+205 [?] We need to get another brahmin. Radscorpion got one the other day.
+206 [?] I wish we were carrying booze instead of water.
+207 [?] You ever meet one of those Vipers? Scary guys, let me tell you.
+208 [?] They say Burham Springs never stops burning.
+209 [?] How come Anson never has any tribal girls?
+210 [?] You hear about the war going on back west?
+211 [?] Watch out for geckos.
+212 [?] Anyone else getting ready for the Hoover Dam run?
+400 [?] Stay out of trouble here. The Mormons don't stand for drink or brawling, and they own the water.
+401 [?] Two more days dry. Mormon country. Can't even get a beer at the plant.
+### jrcaulw | Caulwell = Колвелл | пол по прототипу: ?
+100 [D] You see someone keeping a close eye on the workers.
+101 [D] You see Caulwell.
+102 [D] He seems to keep a close eye on you as well.
+150 [?] You want a medal? Get the water flowing. Then we'll talk.
+151 [?] If you've got time to lean, you've got time to clean the damn filters!
+152 [?] This ain't a vacation. Move your ass before I move it for you.
+153 [?] Another goddamn clog? Who's the genius who thought dumping radleech eggs in the intake was a good idea?
+154 [?] You break it, you fix it. And if you can't fix it, you're outta here - feet first.
+155 [?] I don't give a shit if it's glowing. If it's water, we bottle it and ship it to the Reservation. End of story.
+156 [?] You think this is hard? Try running this place with a religious gang at your back and a broken pump.
+157 [?] If I wanted excuses, I'd hire a damn politician. Now get back to work!
+158 [?] This plant's older than your grandma, and it's held together by spit and duct tape. Treat it nice, or else.
+159 [?] You're not paid to think. You're paid to haul salt and keep the pipes clear. Got it?
+160 [?] If I hear one more damn complaint about the smell, I'll stick your head in the brine tank.
+161 [?] We're not making Nuka-Cola here, people. Focus!
+162 [?] You call that a repair? My ex-wife could do better - and she's dead!
+163 [?] If you're not sweating, you're not working hard enough!
+164 [?] I don't care if it's radioactive. If it's wet, we bottle it and sell it to the Reservation.
+165 [?] You think the wasteland's tough? Try keeping this shitty rust bucket running.
+166 [?] If you've got time to chat, you've got time to scrub the algae off Filter B!
+167 [?] This ain't the Brotherhood. We don't do shiny. We do *functional.*
+168 [?] You want a raise? Fix the damn pump first. Then we'll talk.
+169 [?] If I catch you slacking again, you'll be cleaning wasp nests for a week.
+170 [?] This plant's the only thing standing between us and dehydration. So act like it!
+171 [?] You think the Raiders are bad? Wait 'til you see me when the quotas aren't met.
+172 [?] If you can't handle the heat, stay the hell out of the boiler room.
+173 [?] I don't care if it's glowing green. If it's wet, it's gold. Now bottle it!
+174 [?] You call that a leak? I've seen Brahmin piss harder than that.
+175 [?] If you're not crying salty tears by the end of your shift, you're not working hard enough.
+176 [?] This ain't a democracy. It's my way or the highway - and the highway's full of hungry mutants.
+177 [?] You think running Hoover Dam is hard? Try keeping this pre-war junkheap running.
+178 [?] If you've got time to complain, you've got time to clean the brine tanks.
+179 [?] This plant's the heart of the wasteland. You break it, you break us all.
+200 [N] Careful! Those pipes are hot. What do you need?
+201 [P] Who are you?
+202 [Pd] Who you?
+203 [P] Goodbye.
+230 [N] Hey, there! What do you need?
+29091 [N] Well, if it isn't the one everybody's been talking up! Town thinks a lot of you. What can I do for you?
+29092 [N] I've heard about you, and keeping an eye on trouble is my job. State your business, and keep your hands where I can see 'em.
+231 [P] The sheriff told me to talk to you about the worker who escaped.
+232 [P] I built an automated pump for the plant.
+233 [P] I'm finished with the repair work.
+234 [P] Got any work for me?
+235 [P] Tell me about the job again.
+236 [P] How does the plant work?
+260 [N] You again. Do you like bothering me or something?
+261 [Pd] Tell me stuff about worker who run away.
+262 [Pd] Me want work.
+263 [Pd] How plant work?
+264 [Pd] Bye.
+290 [N] I'm Jake Caulwell, and this is my water plant. Well, technically, it's the town's plant, but I run it. I also keep on eye on the convicts, make sure they don't run off or anything.
+320 [N] Great - a moron. I'm Caulwell. I run this place and watch the bad guys who work here. Try not to touch any of the equipment, okay?
+321 [Pd] Me wanna know about worker who run away.
+350 [N] It's pretty simple, actually. Salt water gets pumped in from the lake to the boilers, the salt gets boiled out of the water, the steam condenses in those contraptions there, and the fresh water collects in the vat.
+351 [P] You're pumping in water from the lake by hand. That doesn't seem very efficient.
+352 [P] Do you have any work for me?
+353 [P] Okay, thanks for the explanation. Goodbye.
+380 [N] Uh, look, it's a long complicated process. Let's just say we can magically turn salt water into fresh water, okay?
+381 [Pd] Hah! Me like magic lots! Bye, bye, wizard man.
+410 [N] Hey, that wasn't *my* fault! I keep an eye on these guys during their shift, and after that, it's up to the sheriff's deputies.
+411 [P] What exactly happened?
+412 [Pd] What happen?
+440 [N] I'm not sure how Ivan did it. There's only one door in and out of the worker's barracks, and somehow he managed to get out without being spotted by the deputy on duty.
+441 [P] Any ideas on where he might be now?
+442 [Pd] Where he go?
+470 [N] A guy sneaky enough to get past one of the sheriff's deputies probably stowed away with one of the water caravans. I'd check out all the main caravan stops - Hoover Dam, the NCR Forts, maybe Dogtown.
+471 [P] Thanks, I'll see what I can do. Goodbye.
+472 [Pd] Tank, man. Me maybe find Ivan. Or maybe find Ivan not. Bye.
+500 [N] If you know which end of wrench to hold, you can make yourself useful by inspecting the pipework, storage vat, and filling station. Pay is 50 caps, no more.
+501 [P] Sure, I'll do it.
+502 [P] No thanks. Goodbye.
+530 [N] Like I said before, you can make yourself useful by inspecting the pipework, storage vat, and filling station. I can only pay you 50 caps, but the job really isn't that difficult.
+560 [N] Sorry, but your lack of brains probably means you think a wrench is some kind of fancy club used to smash fragile equipment. Run along and play somewhere else, okay?
+561 [Pd] Me smash *you* dead!
+562 [Pd] Ass!
+590 [N] Good. Here's the money I owe you.
+591 [P] Thanks. So long.
+620 [N] No, it's not. Even when I make sure these sorry bastards aren't slacking off, they can only pump in the water so fast. There's not much I can do about it, short of working these guys to death.
+621 [P] What about some sort of automated pump? It wouldn't replace the workers, but it could speed up production.
+650 [N] Yeah... yeah, that would work, but where would you get one, and how would you power it?
+651 [P] You'll probably need some sort of generator to power the pump. If I see anything in my travels, I'll let you know.
+680 [N] If you can bring me back an automated pump and a generator, I'll see to it that Jericho pays you a ton of caps. That equipment's the sort of thing we need to really make this town take off.
+681 [P] It's a deal then. I'll see to it.
+710 [N] Great! How do you run it?
+711 [P] I also built a generator which runs on salicornia oil, which, if I'm not mistaken, you've got plenty of around here.
+712 [P] Uh, I haven't solved that problem yet.
+740 [N] Really? Who would've thought that such a thing was possible? All right, let's get his equipment installed. Jones! Wilson! Get your sorry asses over here and help this man.
+741 [N] Really? Who would've thought that such a thing was possible? All right, let's get his equipment installed. Jones! Wilson! Get your sorry asses over here and help this lady.
+742 [P] Let's install the pump over there, and I think the best place for the generator would be over there...
+770 [N] Oh. In that case, you can just hang onto that pump for now.
+771 [P] Sure. But I'll make it run eventually.
+772 [N] Then hang onto it for now. Try the Followers at Hoover Dam. Their schoolteacher, Candice, keeps a library. Ask her about salicornia, that salty weed that grows all over out here. Folks say it presses into fuel.
+773 [P] Candice, at Hoover. I'll ask her about salicornia.
+800 [N] We're done here, and it looks like everything's working. Great! Go talk to the sheriff and let him know about the plant's upgrades. Thanks for all your help!
+801 [P] You're welcome!
+805 [P] Hoover Dam's engineers are trying to make their filtered water drinkable. Mind if I copy your filtration schematics?
+806 [Pd] You gots magic papers that make wa-wa good? Otto an' funny-talkin' man need 'em.
+810 [N] Copy my process? Jericho *sells* water. It's the reason anybody here eats. My boilers and condensers are trade secrets. Now, I'm not saying no... I'm saying it's worth something. Three hundred caps for a clean copy, drawn by me.
+811 [P] Three hundred it is. [Pay him.]
+812 [N] Papers, yeah. My water papers. Tell you what, big'un. Three hundred shiny caps, and I'll draw you a real nice copy. Even use the big letters.
+813 [P] Think it through. Hoover sits on a *dam* - fresh river water, no salt. They'll never bottle a drop for trade. But "Jericho, the town that taught Hoover Dam to drink"? That's a name caravans remember.
+816 [P] Keep your papers. Just let me eyeball the condensers - I'll draft my own tolerances.
+817 [Pd] Uh-huh. Me gots caps. Count 'em good. [Pay him.]
+818 [Pd] Me come back with caps. Bye-bye.
+819 [P] Hmm. Three hundred caps for boiled lake water? I'll think about it.
+820 [N] [He counts the caps, then spends an hour sketching the boiler staging and condensation coils.] Pleasure doing business. Tell Hoover's ghouls and scribes that Jake Caulwell drives a fair bargain.
+821 [P] That you do. Thanks, Jake.
+825 [D] You obtained Jericho's filtration schematics.
+826 [D] You studied Jericho's condensers and drafted your own set of filtration schematics.
+830 [N] "The town that taught Hoover Dam to drink." Huh. That *is* the kind of thing that gets a water contract renewed. Alright, smooth-talker. One copy, free of charge. But if I see Hoover brand water in a caravan manifest, I'm coming to find you personally.
+831 [P] Fair terms. Thanks.
+835 [N] Nice try, friend. Flattery doesn't fill boilers. Three hundred caps... *that* fills boilers.
+836 [P] Well, worth a shot. I'll be back.
+840 [N] [You spend the afternoon on the plant floor, measuring coil spacing by eye.] Well, I'll be damned. You got the staging ratios right and everything. Fine. Can't stop a mind from remembering what it saw. Just don't sign *my* name on it.
+841 [P] Wouldn't dream of it. Thanks for the tour.
+850 [N] Pump parts? Sure. This is a water plant. I keep spares milled for our own rigs. Impeller runs you 150 caps, a reinforced hose section 100. What do you need?
+851 [P] The impeller. (150 caps)
+852 [P] A hose section. (100 caps)
+853 [P] Both. (250 caps)
+854 [P] Uh, nothing right now.
+855 [D] [Caulwell hands you a freshly-milled impeller.] Try not to seize this one.
+856 [D] [He passes you a length of reinforced hose.] That'll hold pressure just fine.
+857 [N] Come back when you've got the caps.
+858 [P] Do you sell water-pump parts?
+859 [Pd] You sell parts for pump? [You mime a machine.]
+900 [Pd] Me fix all the leaky pipes! You pay caps now?
+29001 [D] You repaired and upgraded the Jericho water plant.
+29002 [D] You brought the Jericho Water Plant up to full flow.
+1200 [P] I'll escort a water run for you.
+1201 [N] Huh. You'd guard a load? Lately my drovers keep comin' back a few barrels light... when they come back. I got water bound in a few directions, an' the plant scrapes good salt out of the brine, so there's sacks of that movin' too. Which run?
+1202 [+/P] Hoover Dam: water. ~
+1203 [+/P] Reservation: water. ~
+1204 [+/P] Dogtown: water. ~
+1206 [+/P] caps,
+1207 [+/P] days,
+1208 [+/P] % risk.
+1209 [P] Damn. Not right now. [Back.]
+1210 [N] Wagons are loaded, drovers know you're callin' it. Get 'em rollin'. I pay for what arrives, not what spills in the sand. Caps'll be here when you bring 'em back.
+1211 [P] [Head out with the caravan.]
+1212 [N] Somethin's wrong with that load. Can't send you out on it. Pick another.
+1213 [P] Let me look again.
+1214 [N] Back already? That load's still out on the road somewhere. Come see me when it's had time to reach the buyer an' the wagons come home.
+1215 [P] [Step back.]
+1216 [N] Every barrel accounted for, not a drop short. That's how it's damn well done. Here's your pay, an' the town drinks another week 'cause of it.
+1217 [N] You got 'em home, though you lost a few barrels an' the guards look rougher for it. Here's your cut of what came through.
+1218 [N] Hnh. Rough haul. Half the load never made the buyer an' the drovers did worse. I pay on what arrived, an' that were thin. Better luck next run.
+1219 [N] Nothin'. No barrels, no wagons, no drovers. There's no pay for water that never showed, an' good people to bury besides.
+1220 [N] Don't even. The load come back light an' it weren't the desert drank it. Anybody who skims the town's own water don't haul another damn barrel for me, an' watches their back in Jericho. Out!
+1221 [P] I'll run another.
+1222 [P] Okay, thanks. That's all.
+1223 [+/P] Hoover Dam: salt. ~
+1224 [+/P] Blackfoot: salt. ~
+1225 [+/P] Dogtown: salt. ~
+1226 [N] Water run? Ain't no water run! Some son of a bitch tipped poison in a load out the stagin' yard. Folks downriver got sick, an' now nobody'll take a barrel with our mark on it. Not at Hoover, not anywhere. Vats are full, an' it all just sits there. I still got salt goin' out, if you'll guard a salt cart. That's all this town sells now.
+1230 [N] Ha. I've had NCR quartermasters and two Hoover engineers work that exact angle on me, and all of 'em were smoother at it than you just were. Three hundred caps. And I'm not knocking a damn thing off for the entertainment.
+901 [Pd] Me go now.
+9800 [Pd] Them your slaves?
+9801 [N] They're *workers*. ...Indentured. Convicted. Working off a sentence, most of 'em, and they get fed, and there's a date on the paper when they walk out of here free men. That is not the same thing. We had a fella from Hoover Dam say that word once. I had a speech for him. Ten minutes, chapter and verse, water rights and criminal statute, and he apologized. I don't seem to have it handy for you. Ask me about the runaway. That's why you're here.
+9802 [Pd] Okay.
+1300 [P] What's the plant taken in since I was last here?
+1301 [Pd] You got my caps?
+1302 [P] Let's talk about how this place gets run.
+1310 [P] O'Connor's dead. The plant's mine now. Say otherwise.
+1311 [Pd] Sheriff dead. Water house mine now!
+1320 [N] Nothing to give you. You emptied the box, and water doesn't sell itself overnight. Come back when the caravans have run.
+1321 [P] Right.
+1323 [+/N] [He pays you.]
+1324 [+/N] caps. That's wages shaved, rations thinned, and repairs I keep putting off because you told me to. She'll run. For now. I've worked this floor eleven years. I know what a machine sounds like when it's being run past its rating. This town's starting to make that sound.
+1326 [+/N] caps, clear, after wages, after seals and gaskets, after the boiler man. It's less than you could take. It's also why the second shift showed up sober this morning and the vat's holding pressure.
+1330 [N] Standing orders are to squeeze her. Skip maintenance, cut the ration, run the night shift long. She's your plant.
+1331 [N] Standing orders are straight dealing. Wages paid, repairs done, water sold honest. She's running sweet on it.
+1332 [P] Ease off. Pay them properly and fix what's broken.
+1333 [Pd] Be nice to workers. Fix stuff.
+1334 [P] Squeeze her. I want all she'll give.
+1335 [Pd] Take all caps! Squeeze!
+1336 [P] Leave the orders as they stand.
+1340 [+/N] I'll put the seals back on order and tell the crew tonight. They'll not thank you out loud. They'll thank you.
+1341 [+/N] It's your name on the deed. I'll do it, and I'll keep her running as long as she'll run. But when something lets go in here, it won't be because I didn't say so.
+1350 [N] Yeah. Yeah, all right. The town's got no sheriff and I've got no fight in me. She's yours. I'll mind the pressure. That's all I've ever done in here, whoever's name was on it. But everybody on this floor watched you take it, and this is a small town.
+1351 [P] Smart man. Get back to work.
+1352 [Pd] Good. Now work!
+29090 [N] Ha. Days early, and not a guard or a brahmin short. Didn't think you had it in you. Here's your pay, plus a bonus. Don't get used to it.
+29093 [N] I keep an eye on everything that moves through this yard, and now you're the one I watch hardest. Word of your body count got here ahead of you. I don't much care whether they all had it coming. Somebody who's killed that many has decided killing solves things, and I've got workers here. So get what you need and move along. We understand each other?
+240 [P] What is this place?
+241 [N] Jericho? We're a water town, plain and simple. That plant behind me turns Salt Lake poison into sweet water, and we ship it up the line to New Canaan and out to the Blackfoot.
+242 [N] Jericho? We're what's left. Used to be we just pumped water up the line to New Canaan. Then the city fell, and the ones who lived came screaming down here for the plant.
+243 [P] Oh, I see, thanks. Anything else?
+244 [P] About the leak job. A fitting sheared off on me. That section's past patching.
+245 [N] Sheared it inside the line? Wonderful. That's a crew pulling the whole run, and a damn week I don't have. The fifty caps were for a job done, and it isn't. Leave the rest of it be. My boys will get to it when the plant can spare them.
+246 [P] Understood.
+9810 [Pd] Water man need help?
+9811 [N] Fine. Here's the job, nice and simple. Right now my pumps get worked by hand. Men on a crank, all day long. I want a pump that works *itself*. The old computer upstairs in the plant has the drawings for one. Get the drawings, get the parts, bring 'em here. Then we talk caps. Lots of caps.
+9812 [Pd] Pump work itself. Computer upstairs. Got it.
+9813 [Pd] Me make man-less pump! [Show him.]
+9814 [N] Huh. You actually built it. Problem is, a pump don't run on wishes. It needs power, and I ain't got any to spare. Go to Hoover Dam. Find the Followers' schoolteacher, Candice. Ask her about salicornia oil, that salty weed that grows all over out here. She'll know how to make it burn in a generator.
+9815 [Pd] Candice. Salty weed. Fire. Okay.
+9816 [N] *whistle* Well, I'll be damned. Salicornia oil. All right, let's get this thing installed. Jones! Wilson! Get over here and help.
+9817 [Pd] Pump go by itself now!
+9818 [N] Huh. You actually built it. Problem is, a pump don't run on wishes. You already know about the salicornia oil, so build the generator that burns it, then bring the both of 'em here.
+9819 [Pd] Make fire box. Bring both. Okay.
+1303 [Pd] Me boss now. How water house run?
+247 [P] About that leak job you gave me...
+248 [N] Forget it. When the new pumps went in, Jones and Wilson ripped out the whole run of old pipe with 'em. Your leaks went out with the scrap. The job's done, just not by your wrench, so there's no fifty caps in it. No hard feelings.
+249 [P] Oh. Well, good.
+9820 [Pd] Me fix stuff. You got job?
+9821 [N] [He holds up a wrench.] Know which end of this to hold? Good. The plant leaks in three places. The pipes, the valves at the filling station where folks fill their jugs, and the big water tank, it's got cracks. Fix all three and I pay you fifty caps.
+9822 [Pd] Me fix three things!
+9823 [Pd] Me break pipe! Pipe all broke inside.
+9824 [N] Broke it *inside* the line? Hell. That's a big job now. My boys gotta pull the whole thing. No fifty caps for that. You leave them pipes alone now, hear?
+9825 [Pd] Okay. Sorry.
+9826 [Pd] What about leaky pipes?
+9827 [N] New pumps, new pipes. The old leaky ones are all gone. No more job, so no caps. Okay?
+9829 [Pd] What me fix again?
+9830 [N] Three things leak. The pipes. The valves at the filling station. And the big tank, it's got cracks. Use your tools on all three, then come get your fifty caps.
+9831 [Pd] Pipes, valves, big tank. Okay!
+9832 [Pd] No. Me busy.
+1360 [N] Slaves? No! They're *hired*. New Canaan pays 'em in water and flour every Saturday, and any one of 'em can walk off the job the day he likes. Most don't. Where would they go? And don't let Brother Lund hear that word on his floor.
+1361 [N] I'm Jake Caulwell, and this is my water plant. Well, technically it's New Canaan's plant, but I'm the one keeps it running. Brother Lund keeps the books and the hands. I keep the pumps from shaking themselves to pieces.
+1362 [N] Great, a moron. I'm Caulwell. I run the machines here. Try not to touch any of the equipment, okay?
+1363 [N] We're done here, and it looks like everything's working. Great! Go tell Brother Lund, he'll want it in his ledger, and the Prophet up in New Canaan will want to hear it from you. Thanks for all your help!
+7302 [P] Any rules I should know about?
+7303 [N] Hmm. Folks here don't ask much: keep the plant running, keep your nose clean, and Jericho'll treat you square.
+7304 [P] What did you do?
+7305 [N] Uh... we barred the gates and kept the water for our own. Not proud of it. But the plant still runs, and a town grew up around it.
+7100 [P] A salt boiler and a fence? I've seen nicer outhouses.
+7101 [N] That salt boiler's the only sweet water for days in any direction. You'll be back to buy some, smart mouth.
+7102 [P] You're gouging Hoover because they're desperate.
+7103 [N] Desperate buyers pay asking price. That ain't gouging, that's the water business. Three hundred, and quit wasting my shift.
+7104 [P] Let's go over it again.
+7105 [P] Overpriced junk. I'll scavenge my own.
+7106 [P] Guard your own damn water.
+7107 [P] Your pipes were rotten before I touched them.
+9000 [?] Water barrel. Don't tell him. I'm still proud of that.
+### jrcavein |  =  | пол по прототипу: ?
+100 [D] You pick your way across the floor, testing each step. The tunnel holds, and the quiet route skirts wide of the rats.
+101 [D] The ceiling gives way. You throw yourself clear; a few chunks of masonry clip you, but you keep your feet.
+102 [D] The tunnel comes down on top of you, leaving you half-buried in rubble.
+104 [D] This tunnel looks ready to come down, its ceiling sagging and supports cracked.
+105 [D] This sewer section will collapse under a heavy step. Tread carefully, or sneak.
+### jrdaniel |  =  | пол по прототипу: ?
+100 [D] You see a soft-handed man nursing a drink, too comfortable for a fugitive.
+101 [D] You see Daniel, the man you freed, in no hurry to be anywhere.
+102 [D] You see Daniel, who begged you to get him home to his family. He doesn't look like he's mourning.
+200 [N] Well, if it isn't my rescuer! Sit, sit. Let me buy you a drink, least I can do, eh?
+201 [N] Back again? Pull up a chair.
+202 [N] What else? Drink's not going anywhere.
+203 [N] What else, wife?
+204 [N] Something else? I'm all ears, for once.
+210 [P] I risked my neck getting you out of that camp so you could get home to your family. What happened to that?
+211 [P] What are you even doing in Jericho?
+212 [P] Thanks. Enjoy your drink, Daniel.
+220 [N] Ah. Yeah. About that. New Canaan's ash and bone now, burned before I ever got near it. No home to go to. No wife, no kids, no congregation. Terrible thing.
+221 [P] You *wept* about your wife and children in that cell. Now you're shrugging over a drink?
+222 [P] ...I see. Take care of yourself.
+230 [N] You want the truth? A man says what he needs to say to get out of a cage. The tears were real enough. I was scared. But the wife, the kids, all that Mormon praying and no drinking and no damn fun? Between you and me, I don't miss a minute of it. Here I am, free and nobody's business but my own. You did me a kindness. Just not the one you thought.
+231 [P] Let me ask you something else.
+240 [N] Jericho? Jericho's *perfect*! Anson's place for cards and company, drink no elder's going to frown at, and not a soul here who knows me or expects me to be anything. After a lifetime of somebody else's rules, I'm going to sit right here and be nobody for a while. You should try it.
+300 [N] Well now. Flattery, from the woman who dragged me out of a robot prison. Careful. I've been told I latch on. Stay awhile. I'm told I'm excellent company. Mostly by me, but the reviews are consistent.
+301 [N] Huh. All right then. First round's on me, which is to say, on a fellow named Hobb who owes me from cards, but the *sentiment* is mine, and the sentiment is what counts.
+310 [N] An evening? For you, I'll cancel both my other lies... appointments. Appointments. What'll it be?
+311 [N] We have drunk this town, dealt it, sung it, and told the truth at it, which believe me is more than Jericho usually gets. Invent me a new vice, woman, and I'll learn it for you.
+312 [N] (The stories run all night. The one about the brahmin stampede and the wedding tent is, by his own admission, "sixty percent true, and the good sixty." Past midnight you tell him one of yours, and an hour later he hands it back retold better, with you taller and the ending fixed. He's been listening the whole time.) Anybody can talk, see. I *orchestrate*.
+313 [N] (Four hands in, you catch his wrist with the queen still palmed against it. The table goes quiet.) Ha! Marry me. That was a *joke*. Mostly. Nobody's caught that since a Vegas dealer with one eye. Play it again, straight this time, I swear. Well. Straighter.
+314 [N] (Three drinks in, he sings worse than he talks and better than he has any right to. The room roars along to filthy bar songs. Then, between verses, four bars of a New Canaan hymn slip out before he buries it under a drinking song.) What? No. That was nothing. An old tune. Everything's an old tune if you go back far enough.
+315 [N] (He loses the first three on purpose: easy truths, the polished kind he keeps stocked. Then you ask what he was afraid of in Tibbets, and something else comes out: "The quiet. Nobody to talk to. A man alone with just what he actually is.") That one got away from me. Your round. Drink, and we'll say it was the liquor's fault.
+316 [N] (He takes a battered prayerbook out of his coat. Its corners are worn round by forty years of pockets.) Everything else I told you people, I said because it opened doors. The praying, the weeping, the devoted-family-man routine. This? I don't know why I keep it. I've thrown it away twice and bought it back twice, and one of those times cost me a good hat. There's your truth, free of charge. First one I've given away in years.
+320 [N] One true thing. All right. Here it is. I'm a liar. Not a tortured one, not a reformed one, a good one, and I *like* it. I liked being adored by people I was fooling. Wives, elders, God Himself if he was listening. I never once felt bad about how I got there. And here's the part I can't account for. I don't want to run that game on you. Which is new. And frankly damn inconvenient.
+321 [N] Huh. She stays. Don't tell anyone I did that. I have a reputation as a shallow man, and I've worked *hard* for it.
+322 [N] Course. Course. Smart woman. It's what I'd advise, if I were a better man, which we've established. Door's never locked, for what that's worth. Liars don't get to lock doors.
+330 [N] So I've been thinking, and you can laugh, most people would, that a woman with a fort and a reputation could use a, let's call it a house liar, someone to sing badly and cheat guests at cards... No. I'll be honest, because you've only ever asked me for plain. I have said "I love you" more times than any man in this wasteland, and meant it exactly once, and it's now. Marry me. I have no idea how to do this honestly. I'm hoping you'll teach me as we go.
+331 [N] Ha! Well. That's... yes. Good. Excellent. First promise I ever intend to keep, so witness it, whatever's listening. Her. Just her. All the way to the end of it.
+332 [N] (The room above Anson's has a bed, a lamp, and a bottle nobody opens. He talks less that night than he ever has. In the morning you wake to find him watching the ceiling with the prayerbook on his chest.) Still here. Both of us. How about that.
+333 [N] (The room above Anson's has a bed, a lamp, and a bottle nobody opens. He laughs into your shoulder and talks the whole way through it, because of course he talks, until you find several excellent ways to stop him. In the morning he's watching the ceiling with the prayerbook on his chest and the sheet lost somewhere on the floor.) Still here. Both of us. And I'd like it noted I stopped talking *twice*.
+340 [N] Wife. Married and homeless. You do keep a man's life interesting. Get us that fort of yours sorted and I'll make an honest liar of myself under your roof. Till then I'm keeping the vices warm.
+341 [N] Ah, the one that got away, or the one I got away from, I forget which way we tell it. Sit, if you like. I'm dangerous company, but you knew that ahead of everybody.
+342 [N] Wife. Or wife-of-record, or however Jeremiah's paperwork puts it now the congregation's ash. Everything I salvaged from New Canaan is standing in this room or bound in that pocket. Say the word and we make it proper, your way this time. A real roof. Ours.
+610 [P] You clean up well for a dead man, Daniel.
+611 [P] Got an evening free for me, Daniel?
+612 [P] Look me in the eye, Daniel. One true thing. That's the price of me.
+613 [P] Ask me, Daniel. Out loud. No grin, no angle. Ask.
+614 [P] New Canaan's gone, Daniel. Marry me properly this time.
+615 [P] Buy me a drink and prove it.
+616 [P] Hm, another time, Daniel.
+617 [P] Drinks. And stories, your best ones. I'll know which parts are true.
+618 [P] Deal the cards. And don't you dare let me win.
+619 [P] They say you sing when you've had a few. I intend to witness this.
+620 [P] A game. Truth for a truth. Loser drinks.
+621 [P] The book in your coat. You still carry it. Why?
+622 [P] [Stay for one more.]
+623 [P] I know what you are, Daniel. I've known for a while. I'm still here.
+624 [P] Then we're done. You're not worth the trouble.
+625 [P] Yes. God help me, yes.
+626 [P] Keep practicing. Ask me again sometime.
+627 [P] [Stay the night.]
+628 [P] Pack your cards, husband. We've a fort to get to.
+640 [N] Whoa-kay, nope, no. Look, sunshine, I lie about a great many things, my marriages included, but I do *not* flirt with kids. That's a hard floor. Forget the drink. Forget the wink. We never spoke.
+641 [P] [Change the subject.]
+350 [N] (Some weeks on, you tell him at his usual table, cards mid-shuffle, and the shuffle just... stops. For once he has nothing prepared.) A father. Done *honest* this time. Ha! Right. New priorities. Your fort wants finishing, wife, because my child is not being born over Anson's bar to the sound of losers weeping. I'll deal every card in Jericho to fund the nursery. Some of them fairly.
+351 [N] Then the arithmetic's wrong about us, and arithmetic and I have never been close. I performed at a supper table full of children for years, wife. You're the first thing I chose honest. That's all the family I need, though I warn you, I'll keep proposing the attempt. For the methodology.
+352 [N] Not this round. The good Lord loves a re-deal, and I love the dealing. Upstairs, wife. The house never wins against *us*.
+629 [P] [Take his hand.] I want a child, Daniel. Ours.
+900 [Pd] Me go now.
+7100 [P] You're a lying leech, Daniel.
+7101 [N] Leech is harsh. Liar I'll grant you, I've worked hard at it. Now sit down, you're blocking my light.
+7102 [P] I should've left you in that cell.
+7103 [N] Probably. Wiser folk have said worse. But you didn't, and here I sit, drinking to your bad judgment.
+7104 [P] Being nobody suits you. Goodbye.

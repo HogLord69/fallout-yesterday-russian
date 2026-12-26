@@ -1,0 +1,2549 @@
+{
+    "version": 2,
+    "greetings": [
+        {
+            "sfx": "pipmrfix",
+            "text": "Добро пожаловать в официальное дополнение РобКо для Lil-Pip 3000 «Мистер Чини!» Запрос к базе данных... Загрузка схем... Готово. Выберите предмет из списка, чтобы получить помощь в изготовлении.",
+            "when": "welcome",
+            "gender": "any",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "piphnyd",
+            "text": "Happy New Year's Day!",
+            "when": "day",
+            "gender": "any",
+            "month": 1,
+            "day": 1
+        },
+        {
+            "sfx": "piphvd",
+            "text": "Happy Valentine's Day!",
+            "when": "day",
+            "gender": "any",
+            "month": 2,
+            "day": 14
+        },
+        {
+            "sfx": "piphafd",
+            "text": "Happy All Fool's Day!",
+            "when": "day",
+            "gender": "any",
+            "month": 4,
+            "day": 1
+        },
+        {
+            "sfx": "piphsd",
+            "text": "Happy Ship Day!",
+            "when": "day",
+            "gender": "any",
+            "month": 6,
+            "day": 10
+        },
+        {
+            "sfx": "piphid",
+            "text": "Happy Independence Day!",
+            "when": "day",
+            "gender": "any",
+            "month": 7,
+            "day": 4
+        },
+        {
+            "sfx": "piphh",
+            "text": "Happy Halloween!",
+            "when": "day",
+            "gender": "any",
+            "month": 10,
+            "day": 31
+        },
+        {
+            "sfx": "piphtd",
+            "text": "Happy Thanksgiving Day!",
+            "when": "day",
+            "gender": "any",
+            "month": 11,
+            "day": 26
+        },
+        {
+            "sfx": "pipmc",
+            "text": "Merry Christmas!",
+            "when": "day",
+            "gender": "any",
+            "month": 12,
+            "day": 25
+        },
+        {
+            "sfx": "pipgms",
+            "text": "Доброе утро, сэр.",
+            "when": "morning",
+            "gender": "male",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "pipgmm",
+            "text": "Доброе утро, мэм.",
+            "when": "morning",
+            "gender": "female",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "pipges",
+            "text": "Добрый вечер, сэр.",
+            "when": "evening",
+            "gender": "male",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "pipgem",
+            "text": "Добрый вечер, мэм.",
+            "when": "evening",
+            "gender": "female",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "pipwbsir",
+            "text": "С возвращением, сэр.",
+            "when": "day",
+            "gender": "male",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "piphs",
+            "text": "Здравствуйте, сэр.",
+            "when": "day",
+            "gender": "male",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "pipwbm",
+            "text": "С возвращением, мэм.",
+            "when": "day",
+            "gender": "female",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "piphm",
+            "text": "Здравствуйте, мэм.",
+            "when": "day",
+            "gender": "female",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "pipfixit",
+            "text": "Дополнение «Мистер Чини!» установлено и готово помочь.",
+            "when": "day",
+            "gender": "any",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "pipdooda",
+            "text": "Doo da doo da dum dee dee doodly doo dum dum dum doo da doo da doo da doo da doo da doo da doo",
+            "when": "day",
+            "gender": "any",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "piptesla",
+            "text": "«Распространение цивилизации можно уподобить огню: сначала слабая искра, потом дрожащий огонёк, потом могучее пламя, набирающее скорость и силу». — Никола Тесла",
+            "when": "day",
+            "gender": "any",
+            "month": 0,
+            "day": 0
+        },
+        {
+            "sfx": "pipnewtn",
+            "text": "«Я могу рассчитать движение небесных тел, но не безумие людей». — Сэр Исаак Ньютон",
+            "when": "day",
+            "gender": "any",
+            "month": 0,
+            "day": 0
+        }
+    ],
+    "recipes": [
+        {
+            "name": "Dander Concentrate",
+            "item": 1033,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 276,
+                    "qty": 1
+                },
+                {
+                    "item": 125,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 4,
+            "category": "chem",
+            "skill": "SCIENCE"
+        },
+        {
+            "name": "Sharpened Spear",
+            "item": 280,
+            "speech": "pipsspr",
+            "gvar": 111,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 7,
+                    "qty": 1
+                },
+                {
+                    "item": 1164,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Molotov Cocktail",
+            "item": 159,
+            "speech": "pipmolot",
+            "gvar": 112,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 125,
+                    "qty": 1
+                },
+                {
+                    "item": 1172,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Dynamite",
+            "item": 51,
+            "speech": "pipdyna",
+            "gvar": 113,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1168,
+                    "qty": 3
+                },
+                {
+                    "item": 1172,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "weapon",
+            "skill": "TRAPS"
+        },
+        {
+            "name": "Leather Jacket",
+            "item": 74,
+            "speech": "pipltjck",
+            "gvar": 114,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 1158,
+                    "qty": 4
+                },
+                {
+                    "item": 1172,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 3,
+            "category": "armor",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Leather Armor",
+            "item": 1,
+            "speech": "pipltrar",
+            "gvar": 115,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 1158,
+                    "qty": 6
+                },
+                {
+                    "item": 1167,
+                    "qty": 4
+                }
+            ],
+            "techLevel": 6,
+            "category": "armor",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Leather Armor Mark II",
+            "item": 379,
+            "speech": "piplamk2",
+            "gvar": 116,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 277,
+                    "qty": 6
+                },
+                {
+                    "item": 1167,
+                    "qty": 4
+                }
+            ],
+            "techLevel": 6,
+            "category": "armor",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Healing Powder",
+            "item": 273,
+            "speech": "piphealp",
+            "gvar": 117,
+            "dismantle": false,
+            "components": [
+                {
+                    "anyOf": [
+                        {
+                            "item": 271,
+                            "qty": 1
+                        },
+                        {
+                            "item": 1159,
+                            "qty": 1
+                        }
+                    ]
+                },
+                {
+                    "anyOf": [
+                        {
+                            "item": 272,
+                            "qty": 1
+                        },
+                        {
+                            "item": 1159,
+                            "qty": 1
+                        }
+                    ]
+                }
+            ],
+            "techLevel": 2,
+            "category": "chem",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Antidote",
+            "item": 49,
+            "speech": "pipantid",
+            "gvar": 118,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 92,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "chem",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Stimpak",
+            "item": 40,
+            "speech": "pipstmpk",
+            "gvar": 119,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1163,
+                    "qty": 1
+                },
+                {
+                    "anyOf": [
+                        {
+                            "item": 271,
+                            "qty": 1
+                        },
+                        {
+                            "item": 1159,
+                            "qty": 1
+                        }
+                    ]
+                },
+                {
+                    "anyOf": [
+                        {
+                            "item": 272,
+                            "qty": 1
+                        },
+                        {
+                            "item": 1159,
+                            "qty": 1
+                        }
+                    ]
+                }
+            ],
+            "techLevel": 6,
+            "category": "chem",
+            "skill": "DOCTOR"
+        },
+        {
+            "name": "Super Stimpak",
+            "item": 144,
+            "speech": "pipsupst",
+            "gvar": 120,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 40,
+                    "qty": 1
+                },
+                {
+                    "item": 1163,
+                    "qty": 1
+                },
+                {
+                    "item": 1155,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 7,
+            "category": "chem",
+            "skill": "DOCTOR"
+        },
+        {
+            "name": "Psycho",
+            "item": 110,
+            "speech": "pippsych",
+            "gvar": 121,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1155,
+                    "qty": 2
+                },
+                {
+                    "item": 1163,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 7,
+            "category": "chem",
+            "skill": "DOCTOR"
+        },
+        {
+            "name": "Electronic Lockpick",
+            "item": 77,
+            "speech": "pipellck",
+            "gvar": 122,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1156,
+                    "qty": 1
+                },
+                {
+                    "item": 1167,
+                    "qty": 1
+                },
+                {
+                    "item": 1164,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 7,
+            "category": "accessory",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Electronic Lockpick MKII",
+            "item": 411,
+            "speech": "pipelmk2",
+            "gvar": 123,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 77,
+                    "qty": 1
+                },
+                {
+                    "item": 1156,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "accessory",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Wood Planks",
+            "item": 626,
+            "speech": "woodplnk",
+            "gvar": 166,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 625,
+                    "qty": 1
+                },
+                {
+                    "item": 127,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "accessory",
+            "skill": "OUTDOORSMAN",
+            "workshops": [
+                "outdoorsman",
+                "mechanics"
+            ]
+        },
+        {
+            "name": "Greater Healing Powder",
+            "item": 621,
+            "speech": "ghp",
+            "gvar": 157,
+            "dismantle": false,
+            "components": [
+                {
+                    "anyOf": [
+                        {
+                            "item": 271,
+                            "qty": 1
+                        },
+                        {
+                            "item": 1159,
+                            "qty": 1
+                        }
+                    ]
+                },
+                {
+                    "anyOf": [
+                        {
+                            "item": 272,
+                            "qty": 1
+                        },
+                        {
+                            "item": 1159,
+                            "qty": 1
+                        }
+                    ]
+                },
+                {
+                    "item": 624,
+                    "qty": 2
+                }
+            ],
+            "techLevel": 3,
+            "category": "chem",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Rat Tail Snack",
+            "item": 641,
+            "speech": "piprtlc",
+            "gvar": 186,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 632,
+                    "qty": 4
+                }
+            ],
+            "techLevel": 1,
+            "category": "chem",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Laser Pistol",
+            "item": 16,
+            "speech": "",
+            "gvar": 188,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 1164,
+                    "qty": 2
+                },
+                {
+                    "item": 1167,
+                    "qty": 1
+                },
+                {
+                    "item": 1160,
+                    "qty": 1
+                },
+                {
+                    "item": 1166,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "energy_weapon",
+            "skill": "SCIENCE"
+        },
+        {
+            "name": "Poisoned Stimpak",
+            "item": 644,
+            "speech": "pipps",
+            "gvar": 190,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 40,
+                    "qty": 1
+                },
+                {
+                    "item": 92,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 6,
+            "category": "chem",
+            "skill": "DOCTOR"
+        },
+        {
+            "name": "Poisoned Super Stimpak",
+            "item": 645,
+            "speech": "pippss",
+            "gvar": 191,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 144,
+                    "qty": 1
+                },
+                {
+                    "item": 92,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 7,
+            "category": "chem",
+            "skill": "DOCTOR"
+        },
+        {
+            "name": "Magneto-Laser Pistol",
+            "item": 402,
+            "speech": "",
+            "gvar": 312,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 16,
+                    "qty": 1
+                },
+                {
+                    "item": 1156,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "energy_weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Laser Rifle (Ext. Cap.)",
+            "item": 401,
+            "speech": "",
+            "gvar": 313,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 118,
+                    "qty": 1
+                },
+                {
+                    "item": 1160,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "energy_weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Plasma Pistol (Ext. Cap.)",
+            "item": 406,
+            "speech": "",
+            "gvar": 314,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 24,
+                    "qty": 1
+                },
+                {
+                    "item": 1160,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "energy_weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "XL70E3",
+            "item": 353,
+            "speech": "",
+            "gvar": 315,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 23,
+                    "qty": 1
+                },
+                {
+                    "item": 1164,
+                    "qty": 2
+                },
+                {
+                    "item": 1167,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Tesla Armor",
+            "item": 240,
+            "speech": "",
+            "gvar": 316,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 2,
+                    "qty": 1
+                },
+                {
+                    "item": 1164,
+                    "qty": 4
+                },
+                {
+                    "item": 1160,
+                    "qty": 2
+                },
+                {
+                    "item": 1156,
+                    "qty": 5
+                }
+            ],
+            "techLevel": 8,
+            "category": "armor",
+            "skill": "SCIENCE"
+        },
+        {
+            "name": "Brotherhood Armor",
+            "item": 239,
+            "speech": "",
+            "gvar": 317,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 17,
+                    "qty": 1
+                },
+                {
+                    "item": 1154,
+                    "qty": 2
+                },
+                {
+                    "item": 1167,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "armor",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Hardened Power Armor",
+            "item": 232,
+            "speech": "",
+            "gvar": 318,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 3,
+                    "qty": 1
+                },
+                {
+                    "item": 1164,
+                    "qty": 4
+                },
+                {
+                    "item": 1154,
+                    "qty": 2
+                }
+            ],
+            "techLevel": 8,
+            "category": "armor",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Big Book of Science",
+            "item": 73,
+            "speech": "",
+            "gvar": 378,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "SCIENCE",
+            "time": 8640000
+        },
+        {
+            "name": "Dean's Electronics",
+            "item": 76,
+            "speech": "",
+            "gvar": 380,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "REPAIR",
+            "time": 8640000
+        },
+        {
+            "name": "First Aid Book",
+            "item": 80,
+            "speech": "",
+            "gvar": 381,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "FIRST_AID",
+            "time": 8640000
+        },
+        {
+            "name": "Scout Handbook",
+            "item": 86,
+            "speech": "",
+            "gvar": 382,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "OUTDOORSMAN",
+            "time": 8640000
+        },
+        {
+            "name": "Guns and Bullets",
+            "item": 102,
+            "speech": "",
+            "gvar": 383,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "SMALL_GUNS",
+            "time": 8640000
+        },
+        {
+            "name": "Hei Gui Armor",
+            "item": 739,
+            "speech": "",
+            "gvar": 713,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 738,
+                    "qty": 3
+                },
+                {
+                    "item": 54,
+                    "qty": 1
+                },
+                {
+                    "item": 649,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 9,
+            "category": "armor",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Water Flask",
+            "item": 126,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 896,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "How to Be a World-Class Triathlete",
+            "item": 767,
+            "speech": "",
+            "gvar": 773,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "THROWING",
+            "time": 8640000
+        },
+        {
+            "name": "Painless",
+            "item": 768,
+            "speech": "",
+            "gvar": 774,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "BIG_GUNS",
+            "time": 8640000
+        },
+        {
+            "name": "Fun Facts about Ray Guns",
+            "item": 769,
+            "speech": "",
+            "gvar": 775,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "ENERGY_WEAPONS",
+            "time": 8640000
+        },
+        {
+            "name": "Medical Encyclopedia",
+            "item": 770,
+            "speech": "",
+            "gvar": 776,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "DOCTOR",
+            "time": 8640000
+        },
+        {
+            "name": "Medieval Weaponry Today",
+            "item": 771,
+            "speech": "",
+            "gvar": 777,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "MELEE_WEAPONS",
+            "time": 8640000
+        },
+        {
+            "name": "Making Friends",
+            "item": 772,
+            "speech": "",
+            "gvar": 778,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "SPEECH",
+            "time": 8640000
+        },
+        {
+            "name": "Infiltration Techniques",
+            "item": 773,
+            "speech": "",
+            "gvar": 779,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "SNEAK",
+            "time": 8640000
+        },
+        {
+            "name": "Home Security",
+            "item": 774,
+            "speech": "",
+            "gvar": 780,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "LOCKPICK",
+            "time": 8640000
+        },
+        {
+            "name": "Mystery!",
+            "item": 775,
+            "speech": "",
+            "gvar": 781,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "TRAPS",
+            "time": 8640000
+        },
+        {
+            "name": "Don't Steal This Book!",
+            "item": 776,
+            "speech": "",
+            "gvar": 782,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "STEAL",
+            "time": 8640000
+        },
+        {
+            "name": "Pugilist Quarterly",
+            "item": 777,
+            "speech": "",
+            "gvar": 783,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "UNARMED",
+            "time": 8640000
+        },
+        {
+            "name": "Big Fat Liars",
+            "item": 847,
+            "speech": "",
+            "gvar": 784,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "BARTER",
+            "time": 8640000
+        },
+        {
+            "name": "High-stakes!",
+            "item": 848,
+            "speech": "",
+            "gvar": 785,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 897,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "book",
+            "skill": "GAMBLING",
+            "time": 8640000
+        },
+        {
+            "name": "Guts Stew",
+            "item": 900,
+            "speech": "",
+            "gvar": 786,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 634,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Liver Chops",
+            "item": 901,
+            "speech": "",
+            "gvar": 787,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 635,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Mushroom Clouds",
+            "item": 902,
+            "speech": "",
+            "gvar": 788,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 623,
+                    "qty": 1
+                },
+                {
+                    "item": 624,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Desert Salad",
+            "item": 903,
+            "speech": "",
+            "gvar": 789,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 284,
+                    "qty": 1
+                },
+                {
+                    "item": 272,
+                    "qty": 1
+                },
+                {
+                    "item": 646,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Docking Clamp Chip",
+            "item": 536,
+            "speech": "",
+            "gvar": 793,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1156,
+                    "qty": 2
+                },
+                {
+                    "item": 1167,
+                    "qty": 1
+                },
+                {
+                    "item": 1164,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 7,
+            "category": "accessory",
+            "skill": "SCIENCE",
+            "workshops": [
+                "science",
+                "lillab"
+            ]
+        },
+        {
+            "name": "APOLLO Laser Pistol",
+            "item": 725,
+            "speech": "",
+            "gvar": 342,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 402,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 9,
+            "category": "energy_weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "ARES Plasma Spear",
+            "item": 743,
+            "speech": "",
+            "gvar": 346,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 402,
+                    "qty": 1
+                },
+                {
+                    "item": 7,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 9,
+            "category": "energy_weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "15mm ARTEMIS Rail Gun",
+            "item": 719,
+            "speech": "",
+            "gvar": 343,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 13,
+                    "qty": 1
+                },
+                {
+                    "item": 392,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 9,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "ATHENA Power Armor",
+            "item": 653,
+            "speech": "",
+            "gvar": 337,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 349,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 9,
+            "category": "armor",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "PPK12 Gauss Pistol",
+            "item": 394,
+            "speech": "",
+            "gvar": 375,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 1164,
+                    "qty": 2
+                },
+                {
+                    "item": 1171,
+                    "qty": 2
+                },
+                {
+                    "item": 1167,
+                    "qty": 1
+                },
+                {
+                    "item": 1160,
+                    "qty": 1
+                },
+                {
+                    "item": 1156,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "M72 Gauss Rifle",
+            "item": 392,
+            "speech": "",
+            "gvar": 376,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 1164,
+                    "qty": 4
+                },
+                {
+                    "item": 1171,
+                    "qty": 1
+                },
+                {
+                    "item": 1167,
+                    "qty": 2
+                },
+                {
+                    "item": 1160,
+                    "qty": 1
+                },
+                {
+                    "item": 1156,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "MEC Gauss Minigun",
+            "item": 696,
+            "speech": "",
+            "gvar": 371,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 395,
+                    "qty": 1
+                },
+                {
+                    "item": 1160,
+                    "qty": 2
+                },
+                {
+                    "item": 1156,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "HERAKLES Power Fist",
+            "item": 741,
+            "speech": "",
+            "gvar": 344,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 407,
+                    "qty": 1
+                },
+                {
+                    "item": 875,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 9,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "HERMES Armor",
+            "item": 746,
+            "speech": "",
+            "gvar": 345,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1167,
+                    "qty": 5
+                },
+                {
+                    "item": 1154,
+                    "qty": 14
+                },
+                {
+                    "item": 1172,
+                    "qty": 20
+                }
+            ],
+            "techLevel": 9,
+            "category": "armor",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Solar Scorcher",
+            "item": 390,
+            "speech": "",
+            "gvar": 373,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 396,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 8,
+            "category": "energy_weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Motion Sensor",
+            "item": 59,
+            "speech": "",
+            "gvar": 168,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1156,
+                    "qty": 1
+                },
+                {
+                    "item": 1170,
+                    "qty": 1
+                },
+                {
+                    "item": 1167,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 7,
+            "category": "accessory",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Geiger Counter",
+            "item": 52,
+            "speech": "",
+            "gvar": 370,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1156,
+                    "qty": 1
+                },
+                {
+                    "item": 1164,
+                    "qty": 1
+                },
+                {
+                    "item": 1167,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 6,
+            "category": "accessory",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Cattle Prod",
+            "item": 160,
+            "speech": "",
+            "gvar": 374,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 5,
+                    "qty": 1
+                },
+                {
+                    "item": 38,
+                    "qty": 1
+                },
+                {
+                    "item": 1156,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 6,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Ultrasonic Generator",
+            "item": 914,
+            "speech": "",
+            "gvar": 369,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 100,
+                    "qty": 1
+                },
+                {
+                    "item": 568,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 7,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Infrared Goggles",
+            "item": 649,
+            "speech": "",
+            "gvar": 3957,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 269,
+                    "qty": 1
+                },
+                {
+                    "item": 433,
+                    "qty": 1
+                },
+                {
+                    "item": 568,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "accessory",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "SEC Lamp",
+            "item": 1120,
+            "speech": "",
+            "gvar": 3958,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 98,
+                    "qty": 1
+                },
+                {
+                    "item": 568,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 3,
+            "category": "accessory",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Dangerous Poison",
+            "item": 584,
+            "speech": "",
+            "gvar": 828,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 92,
+                    "qty": 1
+                },
+                {
+                    "item": 1163,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "chem",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Powerful Poison",
+            "item": 334,
+            "speech": "",
+            "gvar": 829,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 601,
+                    "qty": 1
+                },
+                {
+                    "item": 1163,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "chem",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Combat Leather Jacket",
+            "item": 265,
+            "speech": "",
+            "gvar": 140,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 1158,
+                    "qty": 6
+                },
+                {
+                    "item": 1167,
+                    "qty": 2
+                },
+                {
+                    "item": 1172,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 6,
+            "category": "armor",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Xander Root Tea",
+            "item": 1012,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 272,
+                    "qty": 1
+                },
+                {
+                    "item": 126,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Mushroom Broth",
+            "item": 1013,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 623,
+                    "qty": 1
+                },
+                {
+                    "item": 126,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Roentgen Rotgut",
+            "item": 1014,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 125,
+                    "qty": 1
+                },
+                {
+                    "item": 1011,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Cooked Rat",
+            "item": 1015,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1007,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Radroach Skewer",
+            "item": 1016,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1008,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Iguana-on-a-stick",
+            "item": 81,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1140,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Scorpion Tail Stir-Fry",
+            "item": 1017,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 92,
+                    "qty": 1
+                },
+                {
+                    "item": 71,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Gecko Kebab",
+            "item": 1018,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1009,
+                    "qty": 1
+                },
+                {
+                    "item": 272,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Radscorpion Stew",
+            "item": 1019,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 285,
+                    "qty": 1
+                },
+                {
+                    "item": 272,
+                    "qty": 1
+                },
+                {
+                    "item": 126,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Brahmin Steak",
+            "item": 1020,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1010,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Iguana Gumbo",
+            "item": 1021,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 81,
+                    "qty": 1
+                },
+                {
+                    "item": 634,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Brahmin Pot Roast",
+            "item": 1022,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1010,
+                    "qty": 1
+                },
+                {
+                    "item": 271,
+                    "qty": 1
+                },
+                {
+                    "item": 272,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 3,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Wasteland Feast Platter",
+            "item": 1023,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1010,
+                    "qty": 1
+                },
+                {
+                    "item": 1009,
+                    "qty": 1
+                },
+                {
+                    "item": 71,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 3,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Irradiated Water",
+            "item": 1011,
+            "speech": "",
+            "gvar": null,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 126,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "food",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Isaac's Decryption Algorithm",
+            "item": 913,
+            "speech": "",
+            "gvar": 4239,
+            "time": 18000,
+            "dismantle": false,
+            "tools": [
+                {
+                    "anyOf": [
+                        308
+                    ]
+                }
+            ],
+            "skills": [
+                {
+                    "skill": "SCIENCE",
+                    "level": 100
+                }
+            ],
+            "components": [
+                {
+                    "item": 1025,
+                    "qty": 1
+                }
+            ]
+        },
+        {
+            "name": "Zip Gun",
+            "item": 300,
+            "speech": "",
+            "gvar": 1419,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 1164,
+                    "qty": 2
+                },
+                {
+                    "item": 1171,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 4,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "10 мм ББ (самокрут)",
+            "item": 30,
+            "speech": "",
+            "gvar": 1419,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1168,
+                    "qty": 1
+                },
+                {
+                    "item": 1164,
+                    "qty": 1
+                },
+                {
+                    "item": 1153,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 6,
+            "category": "ammo",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "10mm Pistol",
+            "item": 8,
+            "speech": "",
+            "gvar": 3134,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 1164,
+                    "qty": 2
+                },
+                {
+                    "item": 1171,
+                    "qty": 2
+                },
+                {
+                    "anyOf": [
+                        {
+                            "item": 1167,
+                            "qty": 1
+                        },
+                        {
+                            "item": 1174,
+                            "qty": 1
+                        }
+                    ]
+                }
+            ],
+            "techLevel": 6,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Musk-Root Pulp",
+            "item": 1036,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 272,
+                    "qty": 2
+                }
+            ],
+            "techLevel": 2,
+            "category": "chem",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Plastic Explosives",
+            "item": 85,
+            "gvar": 981,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 98,
+                    "qty": 2
+                }
+            ],
+            "techLevel": 3,
+            "category": "chem",
+            "skill": "SCIENCE"
+        },
+        {
+            "name": "Flamethrower Fuel",
+            "item": 32,
+            "gvar": 982,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 125,
+                    "qty": 2
+                }
+            ],
+            "techLevel": 2,
+            "category": "chem",
+            "skill": "SCIENCE"
+        },
+        {
+            "name": "Choking Gas Bomb",
+            "item": 951,
+            "gvar": 983,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 98,
+                    "qty": 1
+                },
+                {
+                    "item": 125,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 4,
+            "category": "chem",
+            "skill": "SCIENCE"
+        },
+        {
+            "name": "Dynamite Arrow",
+            "item": 953,
+            "gvar": 988,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 51,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "ammo",
+            "skill": "THROWING"
+        },
+        {
+            "name": "Freeze Gun",
+            "item": 919,
+            "gvar": 1292,
+            "time": 18000,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 968,
+                    "qty": 1
+                },
+                {
+                    "item": 969,
+                    "qty": 1
+                },
+                {
+                    "item": 126,
+                    "qty": 1
+                },
+                {
+                    "item": 39,
+                    "qty": 1
+                }
+            ],
+            "tools": [
+                {
+                    "anyOf": [
+                        308
+                    ]
+                }
+            ],
+            "techLevel": 6,
+            "category": "weapon",
+            "skill": "REPAIR",
+            "onCraft": {
+                "gvar": 1292,
+                "value": 4,
+                "xp": 300
+            }
+        },
+        {
+            "name": "Buffout",
+            "item": 87,
+            "gvar": 1640,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 318,
+                    "qty": 1
+                },
+                {
+                    "item": 106,
+                    "qty": 1
+                },
+                {
+                    "item": 125,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 3,
+            "category": "chem",
+            "skill": "DOCTOR"
+        },
+        {
+            "name": "Poisoned Sowat Fruit",
+            "item": 990,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 92,
+                    "qty": 1
+                },
+                {
+                    "item": 989,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "chem",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "item": 48,
+            "gvar": 1837,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1002,
+                    "qty": 3
+                }
+            ],
+            "techLevel": 3,
+            "category": "chem",
+            "skill": "DOCTOR"
+        },
+        {
+            "name": "Broadhead Arrow",
+            "item": 1139,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1138,
+                    "qty": 1
+                },
+                {
+                    "item": 1164,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "ammo",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "name": "Порох",
+            "item": 1168,
+            "gvar": 4274,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 1213,
+                    "qty": 1
+                },
+                {
+                    "item": 1214,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "ammo",
+            "skill": "SCIENCE"
+        },
+        {
+            "name": "SleepMaker 2000",
+            "item": 1128,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 10,
+                    "qty": 1
+                },
+                {
+                    "item": 1163,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 6,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "MiniSleepy 65",
+            "item": 1129,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 300,
+                    "qty": 1
+                },
+                {
+                    "item": 1163,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 6,
+            "category": "weapon",
+            "skill": "REPAIR"
+        },
+        {
+            "name": "Tesla Glove",
+            "item": 1136,
+            "dismantle": true,
+            "components": [
+                {
+                    "item": 1164,
+                    "qty": 3
+                },
+                {
+                    "item": 1160,
+                    "qty": 2
+                },
+                {
+                    "item": 1156,
+                    "qty": 3
+                }
+            ],
+            "techLevel": 8,
+            "category": "energy_weapon",
+            "skill": "SCIENCE"
+        },
+        {
+            "name": "Automated Water Pump",
+            "item": 1150,
+            "speech": "",
+            "gvar": 1171,
+            "time": 144000,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 89,
+                    "qty": 1
+                },
+                {
+                    "item": 98,
+                    "qty": 3
+                }
+            ],
+            "category": "accessory",
+            "skill": "REPAIR",
+            "skills": [
+                {
+                    "skill": "REPAIR",
+                    "level": 75
+                }
+            ]
+        },
+        {
+            "name": "Biodiesel Generator",
+            "item": 1151,
+            "speech": "",
+            "gvar": 1175,
+            "time": 144000,
+            "dismantle": false,
+            "components": [
+                {
+                    "item": 98,
+                    "qty": 4
+                }
+            ],
+            "category": "accessory",
+            "skill": "REPAIR",
+            "skills": [
+                {
+                    "skill": "REPAIR",
+                    "level": 75
+                }
+            ]
+        },
+        {
+            "item": 98,
+            "gvar": null,
+            "dismantle": true,
+            "salvageOnly": true,
+            "workshops": [
+                "mechanics",
+                "lilshop"
+            ],
+            "components": [
+                {
+                    "item": 1164,
+                    "qty": 2
+                },
+                {
+                    "item": 1171,
+                    "qty": 1
+                },
+                {
+                    "item": 1161,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 2,
+            "category": "salvage",
+            "skill": "REPAIR"
+        },
+        {
+            "item": 565,
+            "gvar": null,
+            "dismantle": true,
+            "salvageOnly": true,
+            "workshops": [
+                "mechanics",
+                "outdoorsman"
+            ],
+            "components": [
+                {
+                    "item": 1164,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "salvage",
+            "skill": "REPAIR"
+        },
+        {
+            "item": 625,
+            "gvar": null,
+            "dismantle": true,
+            "salvageOnly": true,
+            "workshops": [
+                "outdoorsman",
+                "mechanics"
+            ],
+            "components": [
+                {
+                    "item": 1174,
+                    "qty": 2
+                }
+            ],
+            "techLevel": 1,
+            "category": "salvage",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "item": 943,
+            "gvar": null,
+            "dismantle": true,
+            "salvageOnly": true,
+            "workshops": [
+                "mechanics"
+            ],
+            "components": [
+                {
+                    "item": 1164,
+                    "qty": 1
+                },
+                {
+                    "item": 1167,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 5,
+            "category": "salvage",
+            "skill": "REPAIR"
+        },
+        {
+            "item": 100,
+            "gvar": null,
+            "dismantle": true,
+            "salvageOnly": true,
+            "workshops": [
+                "science",
+                "lillab"
+            ],
+            "components": [
+                {
+                    "item": 1173,
+                    "qty": 3
+                },
+                {
+                    "item": 1167,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 6,
+            "category": "salvage",
+            "skill": "SCIENCE"
+        },
+        {
+            "item": 567,
+            "gvar": null,
+            "dismantle": true,
+            "salvageOnly": true,
+            "workshops": [
+                "mechanics",
+                "science"
+            ],
+            "components": [
+                {
+                    "item": 1156,
+                    "qty": 1
+                },
+                {
+                    "item": 1164,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 6,
+            "category": "salvage",
+            "skill": "REPAIR"
+        },
+        {
+            "item": 276,
+            "gvar": null,
+            "dismantle": true,
+            "salvageOnly": true,
+            "workshops": [
+                "outdoorsman"
+            ],
+            "components": [
+                {
+                    "item": 1158,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "salvage",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "item": 783,
+            "gvar": null,
+            "dismantle": true,
+            "salvageOnly": true,
+            "workshops": [
+                "outdoorsman"
+            ],
+            "components": [
+                {
+                    "item": 1158,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 1,
+            "category": "salvage",
+            "skill": "OUTDOORSMAN"
+        },
+        {
+            "item": 318,
+            "gvar": null,
+            "dismantle": true,
+            "salvageOnly": true,
+            "workshops": [
+                "medic"
+            ],
+            "components": [
+                {
+                    "item": 1163,
+                    "qty": 1
+                }
+            ],
+            "techLevel": 6,
+            "category": "salvage",
+            "skill": "DOCTOR"
+        }
+    ]
+}

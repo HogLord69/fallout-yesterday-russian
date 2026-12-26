@@ -1,0 +1,343 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Booze=Выпивка; Box=Коробка; Brotherhood=Братство; Caesar=Цезарь; Can=Банка; City=Город; Cruz=Круз; Cunningham=Каннингем; Deal=Сдать; Don't=Не пасс; Done=Готово; Draw=Замена; Excellent=Отл; Good=Хорош; Greene=Грин; Hardin=Хардин; High=Высокий; Ivory=Айвори; Leave=Выйти; Machine=Машина; None=Нет; Pal=Пал; People=Люди; Porter=Портер; Repair=Ремонт; Robot=Робот; Rogers=Роджерс; Roll=Бросок; Salvador=Сальвадор; Science=Наука; Scribe Adara=Писец Адара; Stand=Стойка; Still=Самогонный аппарат; Stone=Камень; Terrence=Терренс; The=Автомобиль; Traps=Ловушки; Wall=Стена; Well=Колодец; You=Вы
+### dtbombayj |  =  | пол по прототипу: ?
+100 [D] You see a jumpy man with a rifle at the mouth of a canyon.
+101 [D] You see Bombay Jack.
+102 [D] He's gaunt and twitchy. He keeps eyeing the ground between you, like it might go off.
+1 [?] Stop right there. Don't move a muscle. The ground between us is loaded with custom-built frag mines. One wrong step and you'll be blown to kingdom come, pendejo.
+3 [?] Why don't you scavs *listen* to me? I told Hardin before, the Box is mine. Everything that's in it belongs to Bombay Jack. You've got the rest of the city to play with. You think I *like* blowing up you clowns? Don't move, dumbass - remember, *mines*.
+8 [?] Rog- [A rifle cracks from the tower, and Bombay Jack drops where he stands.]
+12 [N] I, uh, don't know what you're talking - ah, *shit*. (He raises his hunting rifle.)
+13 [N] Shit, pal - I've got a scoped hunting rifle pointed right at you.
+16 [N] What? No - no, that's not -
+18 [N] What? No. No, I don't need a friend. This right here? This is the only friend I need.
+21 [N] Wh- no, no, no, I know what you're doing! You can't talk me down, you can't pretend there's something wrong. I'm just here for the Box. I take what's for good inside the Box, and then I leave.
+40 [N] You don't know a damn thing about me. You hear? Not one damn thing. Now get back. Get *back*, before one of us does something we regret.
+26 [N] Yes, right, frag-mines, but if you just stay still-
+28 [N] You...you what?
+30 [N] Oh, hell. You're some kind of idiot, right? Got the brain problems? I had a sister just like you. Damn - I almost shot you!
+32 [N] Listen, just...you can play here if you like, but don't touch the walls. They're electrified. Electrified. You understand?
+34 [N] Right. And don't tell Porter you saw me.
+5 [?] Funny - the ground between us looks completely undisturbed. There are even tufts of grass that must have sprouted up there some time ago. And there aren't any tell-tale lumps in the earth, either. If I didn't know better, I'd say you were trying to bluff me.
+6 [?] So I can't get any closer to you, that's what you're saying? Fine by me. Let's make this an old-fashioned quick draw.
+7 [?] Pretty impressive hunting rifle you've got there. I've got a pal who's got one just like that - and it's pointed right at you, 'pendejo'. Rogers, take the shot.
+9 [?] Wait! Perhaps we can talk this ov- ah, screw it. [Attack.]
+10 [P] You look nervous. You're sweating and shaking. Jack, wasn't it? Do you want to talk? Seems like you need a friend.
+11 [P] If the Box was yours, you'd have cracked it. You don't deserve what's inside. Any more than you deserve to go on living. [Initiate combat.]
+14 [P] Sure do. Think you'll be able to load it before I blow your head off?
+15 [P] In five seconds you'll also have a bullet in your eye. *Draw.* [Initiate combat.]
+17 [P] [Roll your eyes and open fire.] [Initiate combat.]
+19 [P] That isn't a friend, Jack. It's a gun. You've driven away your friends, haven't you?
+20 [P] I don't think that's true. What happened, Jack? Why are you hiding out here like this?
+22 [P] OK, OK, I understand.
+24 [Pd] Frag-hines? Frag-hines? Aaaah!
+25 [Pd] Me not pendeggo. Me <DUDENAME>.
+27 [Pd] AAAAH! [Run directly forward, waving your arms wildly.]
+29 [Pd] Hm? No. Me pendeggo.
+33 [Pd] Lekkifry.
+216 [P/Pd] [Leave.]
+500 [P/Pd] [Continue]
+510 [D] The ground before the Box is scorched and cratered. Among the wreckage lie the bodies of Hardin's crew: the big drinker, the one who only nodded, the old man with the tools and the welder still in his gloves. Bombay Jack moves from corpse to corpse and strips them. He mutters in Spanish.
+520 [D] Something on Jack's belt catches. His eyes go very wide, and Bombay Jack goes up like three cases of dynamite, taking a fair piece of the street with him.
+600 [P] Easy. I've been to Moletown.
+601 [N] [The rifle barrel drops an inch.] Moletown. You've been to... You didn't dig anything up, did you? Tell me you didn't dig anything up, pendejo.
+602 [P] People say you left a fortune down there.
+603 [P] I saw what's at the bottom. That's no vault.
+604 [N] Ha! A fortune. Sure. That's what they all say, right up until the walls start moving. There's no gold, man. There's a nest. Termites, big as your leg, more of them than there's dirt to dig. If they ever chew up to daylight, this whole stretch of country is done. // I spent the best months of my life boxing them in down there. Traps, tunnels, charges, the works. I put up signs! Nobody listens. They hear "Bombay Jack" and "trapped" and they think gold, and every greedy one of them goes in kicking holes in my dam.
+605 [P] So teach me how to fix it.
+606 [P] Your cordon is failing, Jack. I've seen the bulkhead. It's cracking.
+608 [N] [He stares at you for a long moment. Then the rifle goes all the way down.] ...Nobody ever asks. You know that? Every season they walk past here to go get blown up, and none of them asks. [He kneels and scratches lines in the dirt with a cartridge.] // Okay. Okay, listen close. Three charges on the left shoring, never the right; the right is what holds the roof up. Quiet as you can, because they hear you through the rock. And you blow it from outside the tunnel, never standing in it. Say it back to me.
+609 [P] Left shoring. Three charges. Quiet. From outside.
+610 [N] Cracking? How bad? [He's already stuffing sticks of dynamite into a sack.] No. No, no, no, I'm not drawing it in the dirt for this. If the dam is going, I'm going. My work, my mess. You get down there ahead of me and keep that bulkhead clear. I'll meet you at the bottom. Don't touch anything!
+611 [P] I'll see you down there.
+620 [N] [Jack waves the rifle at you without pointing it.] Hey. It's you. The one who listens. Stay off the left side of the lot, I'm serious.
+621 [P] Can you tell me about the charges again?
+622 [N] Left shoring. Three charges. Quiet. From outside. What part of that is hard, man?
+623 [N] You sealed it? You? Yourself? Ha! Ha ha! Somebody listened. Somebody actually listened.
+624 [N] There's my cover man. Perfect seal. Not one crack. And you know what they're saying in town? Crazy Bombay Jack blew up half of Moletown for no damn reason. Told you. Nobody listens.
+625 [N] Hey. My cover man.
+626 [N] [He backs away from you, rifle up and shaking.] You let them out. You let them *out*. Get away from me. Get away from me, pendejo, before I forget I ever liked you.
+630 [Pd] Me go hole-town. Bugs in walls!
+631 [N] Bugs. Yeah. Big ones, huh? Listen to me. Hole-town is bad. Don't go back. If you do go back, don't make noise, and don't touch the big wall at the bottom. The wall keeps the bugs in. You understand?
+632 [Pd] Wall broke! Wall broke!
+633 [N] The wall's broke? [He's already stuffing dynamite into a sack.] Okay. Okay. You go back down there, and you stand by the wall, and you wait for Jack. Jack fixes it. Don't touch nothing.
+634 [Pd] Okay. Wait for Jack.
+635 [Pd] Bye, bug man.
+636 [N] The wall's fixed. You kept the bugs off me the whole time. Good job.
+637 [N] Hey, it's you. Stay out of hole-town, huh?
+7500 [Pd] Rogers! Shoot him!
+7100 [P] Giant termites? Ha! Lay off the dynamite fumes, crazy.
+7101 [N] Crazy. Sure. Crazy Bombay Jack. You go down there and tell the termites, pendejo. They hear you through the rock. They're listening right now.
+### dtbos |  =  | пол по прототипу: ж
+100 [D] You see a woman in Brotherhood of Steel field robes with a scribe's satchel.
+101 [D] You see Scribe Adara. Her eyes keep drifting to the salvage heaps.
+102 [D] This is Scribe Adara of the Brotherhood. Her knight bodyguard stays close.
+110 [N] You're not one of these diggers. Good. Then perhaps you can reason. I am Scribe Adara. The Brotherhood tracked a great deal of pre-War salvage moving out of these ruins, weapons and electronics. That knowledge belongs in careful hands, not sold for scrap-caps to the first caravan through. I've come to make the salvagers an offer. Hear it?
+111 [F/N] Still here? The offer's still good, but it isn't mine to accept. Speak to your foreman, Porter, is it? Get his people's word, then bring it to me.
+112 [N] Word reached me that the foreman is willing. That surprised me; scavengers cling to their trinkets. So, shall we close the accord, you and I?
+113 [N] The accord is holding. Supplies come east with our caravans, a knight stands the camp's wall, and in return the salvage that matters reaches hands that understand it.
+114 [F/N] Your people chose their rust over our protection. We march out within the day. I hope the dogs and the dust are gentler creditors than the Brotherhood would have been.
+120 [N] Scribe Adara, of the Brotherhood of Steel. We preserve the technology of the old world so that it is never again turned against humanity by fools. Your salvagers are pulling that technology out of the ground by the crateload and trading it away like tin cans. I mean to put a stop to the waste, civilly, if I can.
+121 [N] Scribe Adara, of the Brotherhood of Steel. And let us not pretend. There is, I believe, a machine-shop buried under this city, an automated factory that can still build. *That* is why I am here, and why I will not simply ride away. A working Old-World forge cannot be left to scavengers who'd sell its output for beer money. It comes to us, one way or another. I would much prefer the civil way.
+122 [N] The terms are plain. The Brotherhood grants the salvagers our protection, and a regular share of goods and medicine off our caravans. In exchange, the high-tech finds come to us, not the barter table. Energy weapons, intact electronics, anything of the old sciences. They keep the common scrap; that's their living and I won't touch it. Keeping the crown jewels for themselves, that and only that, breaks the deal.
+123 [N] Sensible. But it is their livelihood I'm asking them to sign away, so it is their leader who must say yes, not a passing stranger, however persuasive. Square it with Porter. When his people agree, come back and we'll make it binding.
+124 [N] Then we've only to shake on it. Understand what you're agreeing to on their behalf. The good tech comes to the Brotherhood, honestly, as it's found. Do that, and we are the best friend this camp will ever have. Try to have it both ways and you'll find we are a very different sort of neighbor. So, do we have an accord?
+125 [N] Done. The Brotherhood keeps its word, and now so do the salvagers. The first supply run comes within the week; Knight Corda and a rotation of our people will stand your wall against the dog-packs. See that Porter's diggers honor their half. The good salvage, to us, as it comes up.
+126 [N] Take the shield and keep the sword too? Then you are exactly the looters I was warned this pit would breed. The Brotherhood does not haggle with thieves. It collects. Corda!
+127 [N] So be it. Let them scratch in the dirt in ignorance and sell the future for a night's drinking. We came to preserve, not to beg. The party leaves within the day.
+128 [N] (She takes the sensor and turns it to the light.) A motion sensor, pre-War, and near enough intact. Do you have any notion what this *was*? What it took to make? This is what the world lost, and what these diggers would trade for a sack of grain. Good faith noted. It will be remembered when the terms are drawn.
+129 [N] The Brotherhood's stores are open to you, within what the accord allows. Choose.
+130 [F/N] You have nothing to say the Brotherhood wishes to hear, looter.
+200 [P] Who are you, and what does the Brotherhood want here?
+201 [P] Um, can you tell me the terms again?
+202 [P] I'll put your offer to the salvagers' foreman.
+203 [P] No deal. What they dig, they keep. Ride out.
+204 [P] Porter's people agree to your terms.
+205 [P] Let's trade.
+206 [P] Here, a piece of Old-World tech, in good faith.
+207 [P] Nothing, for now.
+210 [P] Yes. They'll turn over the high-tech finds, honest. We have an accord.
+211 [P] We'll take your goods and your knights, but the best salvage stays ours.
+212 [P] On second thought, no deal. They keep their finds.
+300 [N] You look like you hit things for a living. This is a matter for minds. Go and hit something.
+310 [Pd] Me go hit thing.
+399 [P] [Back away.]
+400 [+/F] This place is a treasure-house, and they use it for a latrine.
+401 [?] (She makes another note in her ledger.)
+402 [?] A lot of what leaves this camp on a caravan is irreplaceable. It sickens me.
+403 [?] Steel is the only inheritance worth the name.
+404 [?] Corda, mark the crate by the east heap. That one's ours the moment the ink dries.
+213 [P] Is anyone else out in these ruins moving Old-World tech?
+220 [N] You have a sharper eye than most, then. Yes, there is a crew in these ruins who will sell Old-World tech to anyone with coin. And Caesar's slavers are camped not a mile from here, waiting out the storms. Sooner or later, I believe, weapons pulled from this dirt find their way into Legion hands, the very enemy we crossed a wasteland to check. Put an end to their trade, and the Brotherhood will count it a great service.
+221 [P] I'll put them out of business. Consider it done.
+222 [N] So the rival's finds flow to us now, instead of into Legion hands. Cleanly done. The Brotherhood does not forget a thing like that.
+223 [N] Salvage this accord promised us is vanishing. Old-World tech, *our* tech, sold on to a rival's hands. Look at me and tell me that is not your doing.
+224 [N] The contract stands, wastelander. That rival boss still draws breath, and the tech still bleeds out of these ruins toward Caesar. Finish it.
+225 [N] Their fence is silenced, the leak to the Legion closed. The Brotherhood pays its debts.
+226 [N] Then it is a contract. Bring me word when their camp is silent, and you will find the Brotherhood grateful.
+227 [N] See that it does. High-tech finds, to us, all of it, and no more quiet sales, or this accord is over. Do not make me say it a third time.
+228 [N] Then you are looters after all, and this parley is ended. The Brotherhood takes what it is owed, in steel.
+230 [P] You've found me out. It stops now. The rival's finds come to you, all of them.
+231 [P] The best salvage is worth more than your patronage, Scribe. Deal with it.
+410 [P] I pulled a pre-War 'Apple' mainframe core out of the Box's cold storage. Interested?
+411 [N] An intact Apple-series core. Cold-stored. <WARYEARS> years at stable temperature. Do you understand what the failure rate on these... The Brotherhood will take custody of it. Four hundred caps. We do not haggle over relics, outlander. We rescue them.
+412 [P] Well, thanks. A pleasure doing business, Scribe.
+950 [N] A fortified depot with a salvage crew attached. The Brotherhood could hardly have asked for a better arrangement. Porter's people are... easier to reason with behind walls.
+951 [P] [Leave.]
+7500 [Pd] Me go now.
+7501 [Pd] Me got old brain box. From cold box. You want?
+7502 [N] An intact Apple core. In your hands, of all hands. The Brotherhood will take it. Four hundred caps. Take them, and go.
+7503 [Pd] Caps! Me go.
+7100 [P] Kill 'em yourself, tin can. Scared to scratch the paint?
+7101 [N] The Brotherhood does its own work when it must, outlander. Pray you are not standing near when it does.
+7102 [P] Easier to rob, you mean. You're raiders with nicer boots.
+### dtbrewc |  =  | пол по прототипу: ?
+100 [D] You see a bank of dusty, dented brewing tanks and a dead control panel.
+101 [D] You see the Boardwalk Brewery's tanks, bubbling with fermenting mash.
+102 [D] You see dead brewing tanks and a card of pre-War recipes. With the right skills, they'd brew again.
+103 [D] The brewery tanks bubble away, and the place reeks of yeast. The salvagers are back in business.
+110 [D] The tanks are sound but everything else is seized and dead. Getting the Boardwalk brewing again will take patient work with Repair or Science.
+111 [D] The tanks are scoured and sealed and holding pressure now, but the feed lines and the brewhouse controls still need seeing to before anything ferments.
+113 [D] It's brewing. The place smells of hops and yeast, and the first batch is bubbling away. The camp will have beer to drink, and, more to the point, beer to sell.
+120 [D] The brewery's already up and running. Best not to jostle a good batch.
+121 [D] You scrub out the tanks, re-seal the seams, and get them holding pressure again. Halfway there. Now for the feed lines and the controls.
+122 [D] You bridge the last dead junction and the brewhouse starts up. Pumps thump and the mash tuns begin to churn. The Boardwalk Brewery lives again. The salvagers will have their beer, and with it a way to make an honest cap in this dead city. Word of this'll go down well back at camp.
+123 [D] You work at it until you're sticky with old wort, but you can't get it running this pass. Another go, or a defter hand, should do it.
+### dtbutch |  =  | пол по прототипу: ?
+100 [D] You see an NCR officer standing at parade rest.
+101 [D] You see Sergeant Butch Mariano.
+102 [D] You see a weathered NCR ranger standing at a stiff parade rest.
+10 [N] State your damn business, and be brief about it. My men have work, and none of it involves you.
+11 [N] [To his men.] You all behave yourselves while she is here. [To you.] State your business, and make it quick.
+12 [N] You again. Be quick.
+30 [N] Sergeant Butch Mariano, New California Republic. That is all the introduction you require.
+31 [N] We explore, we gather, we report. Our findings are the Republic's, and the Republic's alone. If you have concerns, take them up with NCR Command. Not with me.
+32 [N] Join? The Explorers run on training, discipline, and unquestioning loyalty, three things I see no evidence of. I need men who are good with explosives, and men who are good with machines. Now, perhaps you should tell me why I shouldn't just shove your ass off to Stone City this very minute.
+35 [N] Perhaps you can, at that. I'll keep it in mind, soldier. The Republic can always use a good pair of hands this far east. For now, we want you to keep going. We'll be watching how you do it.
+36 [N] Words. Anyone can say words. Prove it where it counts. Help these ragtag communities, show the Republic what you're worth, and perhaps there'll be a place for you. Perhaps. Until then, stay the hell out from underfoot.
+37 [N] You've a searching look about you, stranger. We are here on the Republic's business. That is the beginning and the end of it. Out here, curiosity gets a person shipped to Stone City, or buried in the dust. Let it lie.
+38 [N] I have told you once to let it lie. Push me a third damn time and I pull my squad out of this city tonight and leave you and these scavengers to whatever it is that's coming. And believe me, something is coming. We're done talking.
+40 [N] Squad, weapons free. Put this one down!
+20 [P] Who are you?
+21 [P] What's the NCR doing out here in Dogtown?
+22 [P] Any chance of joining your outfit?
+23 [P] What are you people really looking for out here?
+24 [P] Oh. Understood. Sorry to bother you. I'll leave you to your work, Sergeant.
+33 [P] Well, because I'm useful. Explosives, machines. I can do what your men do.
+34 [P] I'm loyal to the NCR. Point me where you need me.
+216 [P] [Leave.]
+500 [P] [Continue]
+25 [P] [Draw your weapon on the NCR squad.]
+45 [N] Wrong damn choice, civilian. Squad, put them *down*.
+510 [N] Stand easy. [To you.] A super mutant, walking straight into an NCR camp. That's either nerve or business. State which, and keep those hands where my men can see them.
+511 [N] A ghoul. Served alongside a few in my time; good soldiers, most of them. That buys you one civil conversation. State your business, and be brief about it.
+512 [N] Word came down the wire. The station. The rockets. Him. ...There's nobody left to give the order, so I won't give it either. State your business, then get out of my sight.
+29001 [D] You drove the NCR explorer squad out of Dogtown.
+700 [N] Civilian. And not a well one, by the look of you. This is a military position. There are dogs and worse in these ruins, and I have no men to spare minding a damn stray. Move along. That is an order, whether you understand it or not.
+701 [Pd] You a soldier?
+702 [Pd] Bye.
+703 [N] NCR Explorer Corps. Which will mean precisely nothing to you, I expect. ...Keep to the salvager camp, up high. Stay off the ground, stay the hell clear of trouble, and you may yet live to be someone else's concern. Now move. Dismissed.
+704 [Pd] Okay, soldier man. Bye.
+26 [P] Your corpsman has me fetching water samples from all over the city. Thought you should know.
+46 [N] Does he. [He holds out his hand until you give him the case.] That will be all on the subject. You did right, bringing it to me.
+47 [N] Does he. That will be all on the subject. You did right, bringing it to me.
+27 [P] Hoover's never heard of you, Sergeant. There's no Explorer Corps.
+55 [N] Salvador. Warm up the set. [To you.] You should have let it lie. [To his men.] We're pulling out. Now!
+56 [D] Salvador hunches over the field radio. You catch one word of it: "Tibbets."
+48 [N] Private Greene stands the night watch from now until this squad leaves Dogtown. Every night. It's a small camp, and the canvas is thin. I told my men to behave themselves while you were here. I did not think I would have to say it to you.
+49 [P] It was my idea. Don't punish him for it.
+50 [P] He's a grown man. What he does off duty is his business.
+51 [P] He practically begged me.
+52 [N] Noted. He still stands the watch. But it won't go in his record. Be quick with whatever else you want.
+53 [N] There is no off duty in Dogtown. The watch stands. Be quick with whatever else you want.
+54 [N] Then he stands the watch, and it goes in his record, and it follows him home. Be quick with whatever else you want.
+7100 [P] Yeah, yeah. Ra-ra Republic. Do you salute in your sleep, too?
+7101 [N] I salute when I'm told, civilian, and I answer questions when I'm told. Nobody told me to answer yours.
+7102 [P] Stone City? Try it, Sergeant.
+7103 [N] Don't tempt me. I've put harder cases than you in irons and filed the paperwork before chow.
+7104 [P] Me, prove myself to a bunch of map-makers?
+### dtcable |  =  | пол по прототипу: ?
+100 [D] You see a steel elevator cable, still spooled on its drum. Rusty, but sound.
+101 [D] You see the bare hoist drum. The cable's gone.
+102 [D] It's thick steel cable, greased and sound. Just what the Reservation ghouls wanted.
+200 [D] You work the heavy cable free of the drum, foot by rusted foot, and coil it over your shoulder. It weighs like a dead man, but it's the lift cable the Reservation needs.
+201 [D] You've already stripped the cable off this drum.
+### dtcarwrk |  =  | пол по прототипу: ?
+100 [+/D] You come upon a stripped carcass rusting in the sun, the remains of your
+101 [+/D] . Caesar's men picked it clean and left the bones. They didn't crack the trunk, though. It's still here.
+102 [+/D] . Caesar's men picked it clean and left the bones. Nothing of yours is left.
+103 [+/D] . Caesar's men picked it clean and left the bones. The sidecar lies in the dirt where they cut it loose, and whatever you stowed in it is still there.
+### dtclaim |  =  | пол по прототипу: ?
+150 [F] Don't try anything funny.
+151 [?] This is my claim.
+### dtcrbsco |  =  | пол по прототипу: ?
+101 [D] The CRB-S stops at the city limits and turns back toward its recharging cradle in Dogtown.
+102 [D] The CRB-S trots in and falls in at your side.
+110 [F] *KZZKT* QUARRY: FERAL CANINE. SWEEP CONTINUES.
+200 [N] *KZZKT* UNIT RESTORED. COMMAND NET OFFLINE. AWAITING DIRECTIVE FROM NEW OPERATOR.
+201 [N] *KZZKT* OPERATOR RECOGNIZED. AWAITING DIRECTIVE.
+210 [P] You work for me now. Follow me.
+211 [P] Hunt down the feral dogs. Drive them out of the city.
+212 [P] Stand by.
+213 [P] I'm releasing you. Go hunt the feral dogs.
+214 [P] Carry on.
+215 [Pd] Robot dog. You come with me.
+216 [Pd] Go bite dogs!
+217 [Pd] Stay.
+218 [Pd] Good dog.
+220 [N] *KZZKT* ESCORT CAPACITY EXCEEDED. UNIT WILL HOLD POSITION.
+221 [N] *KZZKT* DIRECTIVE ACCEPTED. ESCORT MODE ENGAGED. NOTICE: RECHARGE CRADLE IS IN DENVER. UNIT CANNOT OPERATE BEYOND CITY LIMITS.
+222 [N] *KZZKT* QUARRY REDESIGNATED: FERAL CANINE. COMMENCING SWEEP.
+230 [P] Good.
+### dtcrbsu | DCPD CRB-S = DCPD CRB-S | пол по прототипу: ?
+300 [F] *KZZKT* HALT. SUBMIT OR BE SUBDUED.
+301 [D] A stun-field crackles white over you, and the world folds away. You come to on the floor of a DCPD holding cell. Your weapons have been confiscated to the property locker. The CERBERUS unit took you alive.
+29001 [D] You destroyed all three CRB-S cyberdog units.
+302 [F] DISARMAMENT PROTOCOL. SURRENDER YOUR WEAPON, CITIZEN.
+310 [D] The CRB-S is a heap of buckled plating, but its control core looks intact.
+312 [D] One CRB-S already answers to new orders. What's left of this one is only good for scrap.
+313 [D] The wreck is beyond you. Somebody who really knows machines might get it running again.
+314 [D] The unit's servos are locked up, but its wiring is a maze you can't make sense of. Not yet, anyway.
+315 [D] You strip out the fused relays and wire around the dead command-net link. The CRB-S shudders, gets its legs under it and stands there, sensor eye fixed on you.
+### dtcruz |  =  | пол по прототипу: ?
+100 [D] You see a rugged-looking legionary with a runner's build.
+101 [D] You see Cruz, one of Terrence's storm runners.
+102 [D] He looks rough, but his eyes say he knows what he's doing.
+110 [+/F] Ah, they serve nothin' but piss water here.
+111 [?] Can I get some real booze here?
+112 [?] The only buzz I'm gettin' is from this damn fly over here.
+113 [?] It's already past noon and I'm not drunk yet. What kinda war is this?
+114 [+/F] Now THIS is booze!
+115 [?] I'm not as think as you drunk I am. *hic*
+116 [?] Who wantsa fight!?
+117 [?] *burp* Goes down smooth, comes up rough.
+118 [+/F] Dry as a bone. For good.
+119 [?] Ten lashes. For a damn bottle.
+120 [N] Look who's back. You still interested in my offer?
+121 [N] Hey, did you get what I asked for?
+122 [N] Hey there, fella. You a regular in this camp?
+123 [N] Well then you might want to stay away from the water barrel. The crap they ration out here won't even give you a buzz.
+124 [N] Say, can you do me a big favor?
+125 [N] Great! I need to get some real booze. I overheard one of the salvagers in the city saying they brew rotgut up in their camp. I need you to get me some.
+126 [N] All my caps are supposed to go to the vexillarius' purse, but I can give you something more valuable than money.
+127 [N] Aw c'mon, pal. It's real simple.
+128 [N] Now listen here. On my runs east, I've come across a few deathclaws. And I figured out a way to skin 'em!
+129 [N] Hey, just look around, it shouldn't be that hard to find the bottles. I don't care where you get the booze, just as long as I get it.
+130 [N] Suit yourself. You know where I'll be in case you change your mind.
+131 [N] I'm serious! There is a way to get through their tough hides.
+132 [N] Look, that's the catch. I'll tell you if you bring me the booze.
+133 [N] You bring me five bottles of rotgut and I'll teach you how to skin deathclaws. I don't care where you get the bottles from, but there should be some around town. And not a word to Terrence.
+134 [N] Let me know when you have five bottles.
+135 [N] Excellent. Now about our deal. [He teaches you how to skin deathclaws, and how a runner reads storm country and walks back out of it.]
+136 [N] And make sure you come around like this to keep the pelt intact.
+137 [N] No problem. Thanks for the booze!
+138 [N] Trust me. I've licked dew off a dead brahmin that had more kick.
+139 [N] Hey. Still got a bottle stashed, if the vexillarius ever looks the other way.
+140 [N] The boy. Yeah, I know what he wants. Everybody who's been on a march knows.
+141 [N] Next run east, he comes with me. Storm country eats men. Nobody counts the ones it eats. You never asked me. I never told you.
+142 [N] And why the hell would I put my neck on the cross for a kid who can't hold a spear? You want favors in this camp, you pay for 'em. And I'm a thirsty man.
+143 [N] [His back is striped raw under the tunic.] You. Get away from me before I forget Terrence is watching.
+144 [N] Storm country ate one on the last run. Terrence wrote him off. It happens.
+150 [P] Uh, no. I just got into town.
+151 [P] Oh well. Doesn't matter to me.
+152 [P] It can't be that bad.
+153 [P] Oh, alright. Thanks for the tip. I'll do that now.
+154 [P] Sure. Anything to help someone out.
+155 [P] That depends on what you're willing to give me.
+156 [P] I dunno. I just met you.
+157 [P] Will do.
+158 [P] What is this, an Easter egg hunt?
+159 [P] Oh? What would that be?
+160 [P] Alright. I give.
+161 [P] No way.
+162 [P] Bullshit.
+163 [P] Really? How'd you figure it out?
+164 [P] I'll do it.
+165 [P] Forget it.
+166 [P] How?
+167 [P] Hmm. Alright.
+168 [P] I dunno.
+169 [P] I'll be back with the booze.
+170 [P] I'll think about it.
+171 [P] [Done]
+172 [P] [Continue]
+173 [P] Wow. I didn't think it was possible, but you proved me wrong. Thanks.
+174 [P] See you around.
+175 [P] Yeah, I am.
+176 [P] Hell no.
+177 [P] Not yet. I'm working on it.
+178 [P] I got all five. Here.
+179 [P] [End]
+180 [P] Ivory wants out. Can you get him out on your next run?
+181 [P] [Leave.]
+182 [P] He's not worth a cross to anyone. Losing him in a storm is the kindest order you'll never be given.
+190 [N] Hey there, pal. You got any booze? No? ...Figures.
+191 [Pd] Booze good.
+900 [N] To arms! TO ARMS!
+29001 [D] You brought Cruz five bottles of rotgut.
+192 [Pd] Me got booze. Lots booze.
+193 [N] Rotgut? Five bottles of it? Pal, you're a lifesaver. Sit down. I'll show you how a runner reads storm country and gets back out of it.
+194 [Pd] Me walk good now. Bye.
+145 [N] Machines? Funny you should ask. Couple of runs back I came on an NCR courier bike, wrecked out past the storm line. The bike was scrap, but the sidecar came off in one piece. The Legion's got no use for machines, so I kept it in my kit to trade to the salvagers for booze. But you got me my rotgut, and I owe you. Take it. You didn't get it from me.
+183 [P] You runners ever come across any old machines out east?
+184 [P] Okay, thanks. Your secret's safe.
+195 [Pd] You got machine stuff?
+196 [N] Machine stuff? Yeah, I got a sidecar off a busted bike. The Legion don't want it. You got me my booze, so here, take it. Don't tell nobody where it came from.
+197 [Pd] Me go now. Thanks.
+7500 [Pd] Take gate boy Ivory with you. Far away.
+7100 [P] None of your business. Beat it.
+7101 [P] Boo hoo. Want me to tell your mommy the water's bad?
+7102 [N] Careful, pal. I've run storm country with a spear and a dry canteen. You ain't earned the right to call me soft.
+7103 [P] Fine. Go on.
+7104 [P] Whatever. I'm leaving.
+7105 [P] Unless it's caps or booze, shove it.
+7106 [P] Get your own damn booze.
+7107 [N] We shook on it, pal. A runner remembers who welshes on a deal. So does storm country.
+1122 [N] Hey there, lady. You a regular in this camp?
+### dtcsampl |  =  | пол по прототипу: ?
+100 [D] Nothing here the corpsman asked for. He wanted the salvagers' tanks, the drains under the police headquarters, and the quarantine zone.
+101 [D] You already have a sealed vial from here.
+103 [D] The case is Republic property, and the corpsman will want it back.
+110 [?] You draw off a vial from the salvagers' water tank, cap it, seal it with wax and write "TANKS" on the label. The water looks clean enough to drink.
+111 [?] You find a storm drain under the old police headquarters and fill a vial from the black trickle at the bottom. It smells of rot and old metal. You seal it, and write "DRAINS" on the label.
+112 [?] Behind the rusted quarantine fences, rainwater has pooled in a cracked pre-War decontamination basin. You fill a vial, seal it, and write "QUARANTINE" on the label.
+113 [D] That's all three sites. Time to take the case back to Cunningham.

@@ -1,0 +1,626 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Aldo=Альдо; All=Все; Angela=Анджела; Bad=Плох; Baka=Бака; Black=Чёрное; Booze=Выпивка; Can=Банка; Croz=Кроз; Deal=Сдать; Doctor=Доктор; Don't=Не пасс; Eugene=Юджин; Fair=Норм; Fool=Дурак; Gail=Гейл; Genetic Sampling=Забор генетических образцов; Good=Хорош; Labs=Лаборатории; Leave=Выйти; Luck=Удача; Magik=Мэджик; Play=Играть; Rayze=Рэйз; Robb=Робб; Robots=Роботы; Siren=Сирена; Skippy=Скиппи; Slappy=Слэппи; Still=Самогонный аппарат; The=Автомобиль; Warden=Начальник тюрьмы; Watch=Часы; Well=Колодец; You=Вы
+### tbsiren | Dr. Yvreth = Доктор Иврет | пол по прототипу: ?
+100 [D] You see a busy man in his early 30s, engrossed in his work.
+101 [D] You see Dr. Yvreth Siren.
+102 [D] Despite his prosthetic leg, the man is in excellent physical shape, much like the other doctors in the facility.
+150 [+/F] Godspeed,
+200 [N] This had better be important. I'm *quite* busy at the moment.
+201 [P] Uh, are you the doctor in charge here?
+202 [P] I was instructed to report to you.
+203 [P] Apologies for the interruption. I'll take my leave now.
+204 [+/Pd] Me
+205 [+/Pd] . You doctor?
+206 [Pd] Sorry Mr. Busy. Me let you work.
+230 [N] Is this some kind of joke?
+231 [Pd] [Stare at him silently.]
+260 [N] Yes, yes. Now, what do you want?
+261 [+/P] I'm
+262 [+/P] . I was instructed to report to you.
+263 [+/Pd] . You want talk?
+264 [+/P] . I hear you need help with something.
+290 [+/N] Ah, so you're
+291 [+/N] . Please, have a seat.
+292 [P] I'd prefer to stand, thank you.
+293 [P] I believe I will.
+294 [P] Sir, with all due respect, let's cut to the chase. Why am I here?
+320 [N] Very well. Do you know why we summoned you?
+321 [P] I was under the impression that you would explain it to me.
+322 [P] Not yet, sir.
+350 [N] I understand you've recently been a prisoner.
+351 [P] Well, yes...
+380 [N] Heh. How very... uncouth of you. Very well, I'll explain why we summoned you. What do you know about the CODE?
+381 [P] The CODE program, also known as Challenge, Opportunity, Discipline, and Ethics, is a year-long residential treatment program offered in the prison. Its mission is to foster trust, responsibility, integrity, and tolerance. Inmates enrolled in the program undergo a three-month exploration of the change process, followed by six months of daily treatment methods aimed at developing positive life skills. The final three months focus on discouraging relapse into negative patterns of thinking, feeling, and behaving.
+382 [P] I know it's a prisoner program overseen by the Warden and the robots, and not all robots are designed to handle it effectively.
+383 [P] Just the basics - it's a rehabilitation program endorsed by the Warden.
+410 [N] Sir? What a pleasant surprise. It's nice to see that at least some of the prisoners demonstrate proper respect. You'll have to excuse me, as many of your fellow inmates have quite... distasteful vocabularies.
+411 [P] With all due respect, that seems beside the point.
+440 [N] Have you had any experience with prisoner treatment?
+441 [P] No, sir. If I recall correctly, that is now handled by the robots.
+470 [N] All in due time. What do you know about the treatment program enforced in this prison?
+471 [P] The CODE program, also known as Challenge, Opportunity, Discipline, and Ethics, is a year-long residential treatment program offered in the prison. Its mission is to foster trust, responsibility, integrity, and tolerance.
+472 [P] Well, we have the robots reprogrammed to run the treatment program. Is there an issue with them?
+473 [P] It's being enforced on the prisoners, but that's all I know.
+500 [N] Yes, indeed. Which brings me to the point. What do you know about the treatment program being enforced in Tibbets?
+501 [P] Um, the robots handle that...
+530 [+/N] Hmph. Your file doesn't lie,
+531 [+/N] . You are every bit as bright as I expected.
+532 [P] So, why do you need me?
+533 [P] File? Are you saying you've been keeping records on me?
+560 [N] Well, at least I know your file is accurate.
+561 [P] Wait a second. What file are you talking about?
+562 [P] So, what is all this about?
+590 [N] I must say I am impressed. You are living up to my expectations - usually, prisoners aren't quite as... quick as your file suggests.
+591 [P] File? Since when do I have a file?
+592 [P] So, why did you want to see me?
+620 [+/N] That's very astute of you,
+621 [+/N] . The robots *are* part of the problem. However, there's more to it.
+622 [P] Please, explain.
+650 [N] Actually, the robots are at the root of the problem.
+651 [P] Go on.
+680 [N] Well, in that case, let me fill you in on the situation. I assume you know that the treatment program is currently maintained by the robots?
+681 [P] I do now.
+710 [N] As you've already pointed out, the CODE treatment program is currently maintained by robots since Tibbets was built. Several years ago, their logic circuits were re-coded, but most models were not designed for handling it effectively. They were originally equipped with the standard corrections officer operating system.
+711 [P] [CONTINUE]
+740 [N] As you've already pointed out, the CODE treatment program is currently maintained by robots. Several years ago, their logic circuits were re-coded, but most models still possess the standard corrections officer operating system. Clearly, they are ill-suited for treatment programs.
+770 [N] There's no need to be alarmed. Our files are simply used to track your medical state and determine how well you're doing. Everyone has a file, even the doctors.
+771 [P] Would you mind if I take a look?
+772 [P] I'd like to review my file, if you don't mind.
+773 [P] I see. Let's return to the matter at hand, shall we?
+800 [N] Sure. [You find mostly mundane information: birth record, medical details, and records of your work within the prison.]
+801 [P] [Handing back the file.] Let's focus on why you requested my presence.
+830 [N] Certainly. [You find a psychiatric evaluation referring to your "tractable" and "unskeptical" nature. An attached memo mentions "ideal" and "unassuming" qualities.]
+831 [P] [Handing back the file.] Let's get back to business, shall we?
+860 [N] Not sure how much you remember, but a conflict erupted between prisoners and robots a few years ago. After the death of Sheriff Rodd Mihita, a power struggle ensued that nearly led to violence. To prevent bloodshed, the cell blocks were locked down and heavily guarded. Eventually, a deal was struck between reasonable prisoners and the Warden, granting the prisoners their own armed forces within Tibbets in exchange for a safe haven. However, the Warden was cautious about granting prisoners unrestricted access to all areas of the prison to maintain control.
+861 [P] Please continue.
+862 [P] I didn't come here for a history lesson, Doctor. What do you want?
+890 [N] The Warden was left in a difficult position. The CODE, customized for increased rates of rehabilitation through the use of high-grade technology, didn't have complete neural remodulation shielding when implemented, as a measure to speed up the process and conserve energy. Until the incident, prisoners had been employing special neural interfaces to engage with the treatment program. However, all the interfaces were destroyed by the Warden during the revolution, out of fear that prisoners would use them to undermine him. The prospect of a genius connected to the network could spell disaster. It would be, in essence, game over!
+891 [P] I think I see where this is going...
+920 [N] With no neural interfaces remaining, proper implementation of the CODE became impossible. The Warden, therefore, resorted to the only other resource available: the robots. These appeared to be the ideal choice, given their lack of emotion and absolute disinclination towards revolt. Leveraging the original schematics, the Warden introduced a new function to their logic circuits. Although not initially designed for this task, the robots are now responsible for maintaining and implementing the CODE.
+921 [P] Oh god. Don't tell me...
+950 [N] As you may or may not know, the CODE program becomes fatal to living beings once it reaches its full potential. It turns individuals into mindless automatons devoid of any freedom. The program has been causing damage for years, subconsciously brainwashing anyone who enters within 15 minutes. However, the robots do not suffer from the same limitations.
+951 [P] So, what is wrong with the robots?
+980 [N] The robots were functioning fine until recently. According to some, the reprogramming of their logic circuits led to a memory leak that will eventually cause irreversible shutdown. Simultaneously, the leak impairs their ability to regulate the prison systems. Daily malfunctions occur, especially in the lower areas. At the current rate, Tibbets will become uninhabitable within a year.
+1010 [+/N] We have a solution, though. We've discovered that the memory leak caused by the reprogrammed logic circuits can be reversed by reinstalling the original corrections officer operating system. Unfortunately, we don't have access to it. The only known source is ODYSSEUS, our Warden. That's where you come in,
+1012 [P] Let me guess...
+1040 [N] Well, I... You mean you don't care about the lives of the people in this prison? You don't want to save your friends, your family, or anyone else?
+1041 [P] I didn't create this problem. You did when you revolted.
+1042 [P] It's not that. I just don't feel like I can handle the responsibility.
+1043 [P] Well... Since you put it that way-
+1070 [N] True, but nobody could have foreseen this situation. Everything was running smoothly until recently.
+1071 [P] You are the ones who revolted against the robots, not me.
+1072 [P] Do you think you can manipulate me and get whatever you want? I'm not going to be your pawn.
+1100 [N] I see... In that case, you are dismissed.
+1101 [P] [END]
+1130 [N] But-
+1131 [P] But nothing, Doctor. You got yourselves into this mess; you'll have to find your own way out.
+1160 [N] But this is too important to put on one person. So we've put together a team of qualified people to go with you. You'll meet them at the Service and Vehicle Depot Areas.
+1161 [P] Anything else I should know?
+1162 [P] Who's on the team?
+1163 [P] Doctor, I've reviewed my file. I believe I can handle this alone.
+1164 [P] I was *going* to say that you've got the wrong person.
+1165 [P] You can count on me!
+1190 [+/N] Report to Dr. Bree Drexle to receive your equipment. [He hands you several forms.] These are the forms you need to bring to her. Oh, and
+1192 [P] Yes?
+1220 [N] Oh, I almost forgot. Let's see here... Our Radiation Oncologist will serve as your medical officer. We have Gail handling security... And of course, Rake. He'll be managing the rocket launcher, you know.
+1221 [P] Sounds like we'll make a great team!
+1222 [P] Gail? The one who's in here for what she did with a meat cleaver? Are you trying to get me killed?
+1223 [P] Rake? The super mutant? You're handing a rocket launcher to a super mutant. You must be joking...
+1250 [N] Let's see here... The Radiation Oncologist will serve as your medical officer. We have Gail on security... And of course, Rake. He'll be handling the rocket launcher, you know.
+1251 [P] You're putting Gail, the cleaver woman, on *my* team? Are you insane?
+1252 [P] Rake? He's a super mutant! He'll fire that launcher at the first thing that moves... probably me!
+1253 [P] All right. Where do I meet them?
+1280 [+/N] Your team will be waiting at the Service and Vehicle Depot Areas. [He hands you several forms.] Take these to Dr. Drexle to receive your equipment. Good luck,
+1283 [+/F] Walk safe,
+1284 [+/F] . This place is the better for having you in it.
+1285 [+/F] I've no time for the likes of you,
+1286 [+/F] . Keep your distance from my patients.
+1282 [P] I'll be on my way then. See you when I get back!
+1310 [N] We need someone to venture into the lower levels to search for the original corrections officer operating system. It's vital for the survival of this prison. You are the most suitable candidate for this task, given your initiative, critical thinking skills, and leadership potential. One thing more, and hear it well. The deep levels are under the Warden lockdown. You will not simply walk into the Service and Vehicle Depot. You will need a corrections officer clearance to pass the scanner there, or the wits to slip it another way. An officer clearance would do it. So would the Warden trust, if you turned the escapees in. So might whatever you can prise out of one of his machines. However you find your way down, your team will be waiting.
+1311 [P] Thank you, sir, I-
+1312 [P] Wait. Stop right there. I'm not going.
+1340 [+/N] I'm glad to see you're confident about this. Take these forms to Dr. Drexle; she will provide you with the necessary supplies for your journey. The fate of this prison rests in your hands. Whether we live or die is up to you. Godspeed,
+1370 [N] Good luck.
+1371 [P] Thank you, sir.
+1400 [N] Manipula-? What ever gave you that idea?
+1401 [P] I saw the notes in my file, Doctor, and I don't appreciate being used.
+1430 [N] No, no. Those were just some observa-
+1431 [P] I don't need your lies. I won't be your pawn, so find someone else to do your dirty work.
+1460 [N] While your file is impressive, I don't think we can rely solely on one person. No matter how skilled you are, the projected success rate increases significantly with the addition of a team.
+1461 [P] That's not always true. Who's on my team anyway?
+1490 [N] *sigh* I suppose you know best. In that case, you'll need some extra supplies.
+1491 [P] Thank you, Doctor. I promise not to let you down.
+1520 [+/N] [He hands you a thick stack of forms.] Go see Dr. Drexle to receive your supplies. We're counting on you,
+1521 [+/N] . Failure is not an option.
+1522 [P] Failure never *was* an option. Goodbye, Doctor.
+1550 [N] Well, he came to us as the most qualified of the volunteers-
+1551 [P] The most qualified?! He's not a doctor. He's a patient who calls a geiger counter a stethoscope! And you're sending him against the robots?
+1552 [P] Huh. The most qualified? I've never even met him. Who is he?
+1580 [+/N] Oh, don't be silly. Besides, Rake's the only one who volunteered. We don't have an unlimited pool of candidates,
+1581 [P] And Gail! You're rounding out my team with a cleaver murderer?
+1582 [P] And this Gail? Who is she?
+1610 [N] Well, he did knock out a jammed wastebot once, in that one incident. He flooded its housing with his "therapy" isotopes. Pure coincidence, no lasting harm, and-
+1611 [P] Isotopes! He did it by dumping hot waste on it and nearly cooked himself!
+1640 [+/N] I see your point,
+1641 [+/N] , but Rake will surely make up for Gail's... enthusiasm.
+1642 [P] Ha! Rake's a super mutant with a rocket launcher! He isn't offsetting anything. He's the biggest problem on the list!
+1643 [P] Rake? I've never met him. Who is he?
+1670 [P] Listen, Doctor. Either I do this alone, or not at all.
+1671 [P] Fine, fine. I'll take the team, damn it.
+1760 [N] I can see that you're determined to do this alone, but I don't feel comfortable sending you off without backup. The fate of the entire prison is at stake. I think you should take the team along; it will be better for everyone in the end.
+1761 [P] I think I'll be better off *without* that team of lunatics!
+1762 [P] Bitch and moan, bitch and moan. God, if it shuts you up, I'll take the damn team.
+1763 [P] You know what? I don't think I'll go, team or no team.
+1790 [N] *Sigh* Please have a seat. Do you know why you're here?
+1791 [Pd] Uh uh. Am I in trouble?
+1820 [N] No, we need you to do something for us. Do you understand?
+1821 [Pd] [Big smile.] Yup!
+1850 [N] Let me explain the situation to you...
+1851 [Pd] Me listen good!
+1880 [N] Yes, I'm sure you do. That brings me to the point. What do you know about the treatment program enforced in this prison?
+1881 [Pd] Uhhhh... [That pen on the desk is so shiny!]
+1910 [N] I... see. In that case, let me fill you in on the situation. I assume you know that the program is being implemented by the robots?
+1911 [Pd] Okay. Me listen good! [So... shiny!]
+1940 [N] Ok. You see, the robots...
+1941 [Pd] [You can't seem to take your eyes off that shiny, shiny pen]
+1970 [N] [He's been talking for a while, mostly about a "program". You wonder if it's shiny too.]
+1971 [Pd] [You give in to your urge and reach out to touch the shiny pen. It feels smooth and cool in your hand.]
+1972 [Pd] [You struggle to pay attention to what he's saying, but that pen... it's so shiny and captivating. Your mind wanders as you imagine how it would feel to hold it.]
+2000 [N] [Now he's talking about some kind of robots, but your attention is fixated on that shiny pen. You wonder how it tastes...]
+2001 [Pd] [You can't resist the temptation any longer. In one swift motion, you snatch the shiny pen and bring it closer to your mouth, curious about its taste. Bet shiny tastes good...]
+2030 [N] The robots responsible for fixing the "prison" are malfunctioning.
+2031 [Pd] [This all seems rather funny to you.] Hahahahahahaha!
+2060 [N] And that is where... What on earth are you doing?
+2061 [Pd] Mmmff? [This pen tastes terrible!]
+2090 [N] Why are you laughing?
+2091 [Pd] You make funny!
+2120 [N] Give me that!
+2121 [Pd] Shiny tastes bad...
+2150 [N] Of course it does, you idiot. Now pay attention-
+2151 [Pd] [You try to figure out where he wants you to look.] Look where?
+2180 [N] This is no laughing matter! If you mess this up, we're all doomed!
+2181 [Pd] Beuh?
+2210 [N] Argh! Alright, here's what you need to do. You must find this. [He hands you a picture of a holodisk.]
+2211 [Pd] Ooh, pretty.
+2240 [N] We're sending some capable people with you, okay?
+2241 [Pd] Me like friends!
+2270 [N] I'm sure you do. Now, when you arrive there, make sure to retrieve the correction officer OS.
+2271 [Pd] Coreeeecti Oooooooos?
+2300 [N] Yes, Coreeeecti Oooooooos. One of your "friends" will remind you when you arrive, alright?
+2301 [Pd] Oki!
+2330 [N] Before you leave, hand these forms to Dr. Bree. [He hands you a stack of forms.]
+2331 [Pd] Miss Bree is pretty. Are we done now?
+2360 [+/N] Yup, all done. Good luck,
+2400 [N] You actually found it. [He receives the module almost reverently.] The original corrections-officer build, intact, untouched by whatever they did to the others. Leave it with me. We will flush the corrupted logic and restore every unit from this master copy. You have done what none of us could. Tibbets owes you its life.
+2401 [P] Just make it count, Doctor. Goodbye.
+2402 [Pd] Robots all better now? Good. Bye bye.
+2403 [N] You came back empty-handed? The disk is not on you. Without the corrections OS in my hand I cannot reinstall anything. Go back and find it before the CODE finishes rotting.
+2404 [P] I will go back for it.
+2405 [Pd] Uh. I losted it.
+3000 [N] Sure. [You find mostly mundane information: an intake entry, a transfer order, a copy of the sentence from the lockup you were taken from, and medical details, down to the sedative dose used for the transfer. There is little about your time inside.]
+3001 [N] You're new here, so I doubt anyone has told you yet, but a conflict erupted between prisoners and robots a few years ago. After the death of Sheriff Rodd Mihita, a power struggle ensued that nearly led to violence. To prevent bloodshed, the cell blocks were locked down and heavily guarded. Eventually, a deal was struck between reasonable prisoners and the Warden, granting the prisoners their own armed forces within Tibbets in exchange for a safe haven. However, the Warden was cautious about granting prisoners unrestricted access to all areas of the prison to maintain control.
+3002 [N] Well, I... You mean you don't care about the lives of the people in this prison? You may be new here, but you will have to live among them. You don't want to save your cellmates, your neighbors, anyone at all?
+3010 [+/F] You made your choice,
+3011 [+/F] . Let me work.
+### tbskippy | Skippy = Скиппи | пол по прототипу: ?
+100 [D] You see a ganger.
+101 [D] You see Skippy.
+102 [D] He is tossing what looks like an exotic knife up in the air.
+103 [?] [CONTINUE]
+104 [P] [END]
+105 [N] Watch out, you clod! You might get hurt, and then I would have to laugh.
+106 [P] You watch it, those things look sharp.
+107 [P] Give those things to me before you hurt someone!
+108 [P] What are you tossing around, anyways?
+109 [N] They are sharp, indeed they are sharper than your damn wit.
+110 [P] Are you challenging me?
+111 [P] Ouch, but I suppose I deserved that.
+112 [N] Me? Challenge you? Oh, the very thought makes me chuckle. No, we Fools do not partake in the code duello. It is not our style. Let us show you how we treat outsiders.
+113 [N] Indeed, you did. What can I do for you?
+114 [P] What are those things?
+115 [N] What they are is mine, what they will not be is yours. Beyond that, these cutters are a heirloom from my poor departed father. You might say he got a little caught up in them before he died! Ha-ha!
+116 [P] You're silly. Can I borrow them?
+117 [N] Well, since you asked nicely - okay. [He hands you the cutters.] Now, begone, for I must seek a new toy to pass the time.
+118 [N] I think not, at least not handle-first. You shall weep blood, or at least cry with laughter and pain when I am done with you.
+119 [N] We don't like your kind here. Leave or you'll get it in the end.
+120 [N] Well, if it isn't the latest Fool. A good sense of humor, at the very least. Perhaps some fine motor skills. We'll see. Play nice.
+121 [N] You are a lucky fellow, my friend. This day is the day I will let you live. Unless, of course, you annoy me too much. Then I will have to use my best corpse jokes.
+122 [+/F] Never steal from a Fool, you damn fool.
+123 [+/F] You've already gotten the cutters from Skippy. Quit while you're ahead.
+124 [?] You manage to steal the cutters while he isn't watching.
+125 [+/F] You insult us, and our Queen's honor. Some insults can only be paid in blood.
+200 [+/F] You think that puny leather will save you from Baka?
+201 [+/F] You're no match for us!
+202 [+/F] If I were that ugly, I'd kill myself.
+203 [+/F] You Crypts don't have a chance.
+204 [+/F] Do you like pain?
+205 [+/F] I'm going to enjoy this.
+206 [+/F] You shall die scum!
+207 [+/F] It's pay back time.
+208 [+/F] Are you ready for some pain?
+209 [+/F] The only thing stupider than you is that dipshit Rayze.
+210 [+/F] I guess afterbirth can live a little while.
+211 [+/F] The Crypts shall be buried once more!
+212 [+/F] Perish scum!
+213 [+/F] Who the hell said you could come out of your graves? Return!
+214 [+/F] Thy lowly ways shall be eradicated from the earth!
+215 [+/F] Only Fools have true knowledge to rule Scrapheap.
+216 [+/F] Begone gut slime of a three legged chicken!
+217 [+/F] What happened to you? You momma drop you on your head at birth?
+218 [+/F] Is that your face, or did your neck throw up?
+219 [+/F] You mother had to tie a steak around you so the dog would play with you
+306 [Pd] You watch, those things look pointy.
+307 [Pd] Give things to me before hurt!
+308 [Pd] What you toss?
+310 [Pd] You dare?
+311 [Pd] Ouch, but me guess me deserve.
+313 [?] Indeed. What me do?
+314 [Pd] What those things?
+316 [Pd] You silly. Me borrow?
+### tbslappy | Slappy = Слэппи | пол по прототипу: ?
+100 [D] You see a youthful individual, clearly enslaved by drink.
+101 [D] You see Slappy.
+102 [D] Every so often, he pauses to take a hefty gulp from his bottle.
+200 [F] *Whistle*
+201 [F] Gonna have to switch poisons soon.
+202 [F] Gotta bug Eugene for a fresh crate.
+203 [F] Damn barrel's almost dry!
+204 [F] *hic* Heh. Good one.
+205 [F] Where the hell's Aldo?
+230 [F] Sheriff's never around when you need him. Never!
+231 [F] Next time I'll be ready. Just watch.
+232 [F] Robbed! First time ever. I think.
+233 [F] This place used to be safe. Kinda.
+234 [F] Nobody said bartending was dangerous!
+235 [F] This place is going to hell.
+260 [F] Aw, Angela...
+261 [F] She didn't deserve that.
+262 [F] Of all the people in this dump...
+263 [F] Robb must be goin' through hell.
+264 [F] What a way to go. God.
+265 [F] Too young. She was too damn young.
+290 [F] Croz should face justice for this.
+291 [F] Life goes on. I guess.
+292 [F] At least Angela's got some peace now.
+293 [F] I'm never forgivin' whoever did it.
+294 [F] Gotta keep lookin' ahead, right? Right.
+295 [F] Poor Robb. Still carryin' it around.
+320 [F] I can't believe it - his own flesh and blood!
+321 [F] Robb fooled me good.
+322 [F] Gives me the creeps, how he kept a straight face.
+323 [F] Robb's tears were just for show.
+324 [F] What a vile creature.
+325 [F] Sheriff shouldn't have trusted that bastard with a badge in the first place.
+380 [N] Hey there! First time in the Labs? They call me Slappy.
+381 [+/P] A pleasure to meet you, Slappy. I go by
+383 [P] What's your role here?
+384 [Pd] Excuse me?
+410 [N] What can I get ya?
+411 [P] Got any liquid courage?
+440 [N] Me? I'm the grease in the machine. Keep the lab stuff runnin'. What can I do for ya?
+441 [P] Would you happen to have any spirits on hand?
+442 [P] Hand over any valuables, and you'll walk away unscathed.
+470 [N] Sorry, what?
+471 [P] Your valuables. Hand them over. Don't force me to repeat myself.
+472 [P] I said, "my throat's as dry as a desert. It's so parched it hurts."
+500 [N] Yeah, maybe you oughta leave, mister. Come back when you learn some manners.
+501 [N] Yeah, maybe you oughta leave, lady. Come back when you learn some manners.
+502 [P] Not before I take what's rightfully mine. [Attack him.]
+503 [P/Pd] [Leave.]
+530 [N] Okay, okay! No need to get rough. Lemme get the stuff.
+531 [P] Don't try any tricks, or I'll end you right here and now.
+560 [N] [Slappy slides you a bag of goods.] That's all of it. Take it and get lost.
+561 [P] [Take the items and leave.]
+562 [P] [Take the items and attack Slappy.]
+563 [P] Just pulling your leg. Keep your things.
+590 [N] [He takes his stuff back.] Real funny. Not. You can't pull that crap in the Labs. Out!
+591 [P] I'm relieved to be leaving this dump.
+592 [P] Lighten up! Can't you take a joke?
+620 [N] This again? You're a lousy bandit, mister. Try a safer line of work.
+621 [N] Aw, crap, this again? You're a lousy bandit, lady. Try a safer line of work.
+650 [N] Hey, welcome back! What'll it be?
+29080 [N] Whoa, it's YOU! Everybody 'round here says you're just about the greatest! Are the stories true? What's it like bein' famous? ...Oh, uh... what brings you here today?
+29081 [N] Oh. It's you. My friends say you're bad news, and I ain't really s'posed to talk to you. You're not gonna hurt nobody, right? Wh-what do you want?
+651 [P] Got any booze? You smell like a distillery.
+652 [P] I need information about Angela's tragic death.
+653 [P] Why are there loose wires on the floor?
+654 [P] Are you still keen on learning the ropes of repair?
+655 [P] Could you enlighten me more about this place?
+656 [P] Never mind, I think we've covered all grounds. See you around.
+657 [Pd] Buuuuuz.
+658 [Pd] Me find how Angela got deader.
+659 [Pd] Why floor sparky snakes?
+660 [Pd] Me fix things?
+680 [N] Hey, mister. No funny business this time, okay?
+681 [N] Hey, lady. No funny business this time, okay?
+710 [N] No way! You fixed the wires? Everything's runnin' again! I never thought I'd see the day!
+711 [P] It was quite straightforward. I just replaced some wires and tightened a few loose nuts and bolts.
+712 [+/Pd] Heh.
+713 [+/Pd] smart.
+740 [N] Man, I wish I could fix stuff like that. Come teach me sometime and I'll make it worth your while.
+741 [P] I'll keep that in mind.
+742 [P] I have time right now, actually.
+743 [Pd] Okay.
+770 [N] This calls for a drink! Aldo's Klamath Special, on me?
+771 [P] Absolutely.
+772 [P] No, thanks. Can I ask you a question, instead?
+773 [+/Pd] Yes,
+774 [+/Pd] like drink.
+775 [+/Pd] No.
+776 [+/Pd] want to ask a thing about other thing.
+800 [N] [Slappy absentmindedly stares into space.]
+801 [P] Hello?
+802 [P] [Leave him to it.]
+803 [Pd] *Grunt*
+830 [N] Oh! Sorry, didn't see ya. What's up?
+831 [P] Is everything okay?
+832 [P] I need to inquire about Angela's death.
+833 [P] Perhaps another time. Goodbye.
+834 [Pd] Buuuuz?
+835 [Pd] What the matter?
+860 [N] You didn't hear? Angela's dead. Robb's daughter. They found her.
+861 [P] I'm sorry to hear that.
+862 [P] Were you close to her?
+863 [P] Can I get some alcohol?
+864 [P] Goodbye for now.
+865 [Pd] You friend with Angela?
+866 [Pd] Me want alko.
+890 [N] Yeah. We all are.
+920 [N] Oh, hey. Didn't see ya there. What can I get ya?
+921 [P] You seem a bit distracted.
+950 [N] Yeah, I guess. Ever since Angela died and Robb got locked up, the place ain't the same. Like somethin's missin'.
+951 [P] Am I gonna get in trouble now? What do the other prisoners and officers think of me?
+952 [P] What's likely to happen to Robb now?
+980 [N] Don't sweat it. If Robb did it, he did it. I figure nobody's gonna blame you for catchin' him. I still can't believe it, though...
+1010 [N] Who knows? Could take months to sort out. I hope they get it right, though.
+1040 [N] Hey, um. Thanks for catchin' Angela's killer. Means a lot. To everybody.
+1041 [P] Thanks, I appreciate the acknowledgment.
+1042 [P] Just doing my job.
+1043 [P] This damn prison would have let an innocent man be blown to pieces if I hadn't intervened, so it can go to hell.
+1070 [N] Oh. Uh, need somethin'?
+1071 [P] I need to ask you a question about something.
+1100 [N] Got beer, got a mean bottle of spirits, or the house special: Aldo's Klamath Special. What'll it be?
+1101 [P] I'll take a beer, please.
+1102 [P] I feel adventurous. I'll take a bottle of spirits.
+1104 [P] I'll try Aldo's Klamath Special.
+1105 [P] Can you tell me more about Aldo's Klamath Special?
+1106 [P] Actually, I'd like to discuss something else.
+1107 [Pd] Bir.
+1108 [Pd] Bottley buzz.
+1110 [Pd] Alda Kalma Spesh!
+1111 [Pd] Me got thing me want ask.
+1130 [N] One beer, comin' up! Five caps.
+1131 [P/Pd] [Hand over five caps.]
+1132 [P] Seems my pockets are lighter than I thought. I'll pass for now.
+1133 [Pd] Can't do that.
+1134 [Pd] Me got ask for you to tell.
+1160 [N] [Slappy slides a beer across the counter to you.]
+1161 [P/Pd] [Grasp the beer and take a sip.]
+1190 [N] Somethin' stiff, huh? Ten caps.
+1191 [P/Pd] [Relinquish ten caps.]
+1192 [Pd] You answer me thing me want know.
+1220 [N] [Slappy places a bottle of strong spirits on the counter before you.]
+1221 [P/Pd] [Accept the spirits.]
+1310 [N] Ooh, fancy. Aldo's Klamath Special's ten caps, mister.
+1311 [N] Ooh, fancy. Aldo's Klamath Special's ten caps, lady.
+1312 [P] Ten caps for a drink? What makes it so special?
+1340 [N] [Slappy comes out of the back with a glass of deep red liquor.] Here. Try it.
+1341 [P/Pd] [Sample the glass of Aldo's Klamath Special.]
+1342 [P] I'm having second thoughts about this drink. That looks ominous.
+1343 [Pd] That not look nice.
+1370 [N] [The liquor proves to be one of the finest you've ever tasted.] So? Whaddaya think?
+1371 [P] Wow, that's some high-grade hooch!
+1372 [P] It's a bit bland. Could use more kick.
+1373 [+/Pd] Tasty! That make
+1374 [+/Pd] go nice!
+1375 [Pd] Yeech! Nasty.
+1400 [N] Told ya! Want another?
+1401 [P] Absolutely. Pour me another.
+1402 [P] What other drinks do you have?
+1403 [P] I'll hold off for a moment. I have a question to ask.
+1404 [P] No, I should be going.
+1405 [+/Pd] Yes!
+1406 [+/Pd] want more.
+1407 [+/Pd] want try other thing for drink.
+1408 [Pd] No, now you give me tell for my ask.
+1430 [N] Oh yeah? And I'm the Warden.
+1431 [P] Alright, you got me. Another round of Aldo's Klamath Special, please.
+1432 [P] What other drinks do you have on offer?
+1433 [P] Uh, actually, I have a question for you.
+1434 [Pd] You sell me other thing for drink.
+1435 [Pd] Me got thing to ask.
+1460 [N] Hey! Wastin' Aldo's Klamath Special is a damn sin!
+1461 [P] Fine, but first, I need to ask you something.
+1462 [Pd] Me no care. You answer me!
+1490 [N] Hell, ten caps is too much for ya?
+1491 [P] For a single glass of liquor? Yes, it does.
+1492 [P] Yeah, you're right. It's not that much. [Hand him ten caps.]
+1520 [N] Suit yourself. The Special's quality, though. You get what you pay for.
+1521 [P] Alright, let's do this. [Give him ten caps.]
+1522 [P] What's the story behind this drink?
+1523 [P] I can't spare ten caps at the moment.
+1550 [N] Oh, that. It's Aldo's little piece of home. Klamath, that's where he's from. Best stuff, old family recipe. He calls it his "medicine." Heh. If ya know what I mean.
+1551 [P] Family recipe? Whose family?
+1580 [N] Ours. My family's been distillin' as far back as anybody remembers. One sip of the Special and you're drinkin' Aldo's know-how, plus a whole lotta generations of us.
+1581 [P] I'm intrigued. I'll have one of Aldo's Klamath Specials.
+1610 [N] Anything else?
+1611 [P] Do you have anything else to drink?
+1612 [P] No, I think I'm good. Goodbye.
+1613 [Pd] Want drink.
+1614 [Pd] Got ask for you.
+1640 [N] No problem. Your drink'll keep.
+1641 [P] Do you have anything cheaper to drink?
+1642 [P] I have another question while I'm here.
+1670 [N] Sure, I'll try.
+1671 [P] Were you close with Angela?
+1672 [P] How is Angela's father coping?
+1673 [P] Did anything unusual occur on the day of Angela's death?
+1674 [P] I found this book. Did it belong to Angela?
+1675 [P] When was the last time you saw Angela alive?
+1676 [P] I'd like to change the topic.
+1700 [N] Sorry. I, uh... I don't wanna talk about Angela. Not with you. Okay?
+1701 [+/Pd] I'm just trying to help.
+1702 [Pd] Okay. Me ask other thing.
+1730 [N] Nice of ya to care, but the Sheriff's got it handled.
+1760 [N] Yeah. She was like a sister. We grew up here together, since we were little.
+1761 [Pd] Me ask other thing.
+1790 [N] Uh... Robb's a wreck. His kid's dead, and on top of that there's those nasty rumors about Angela bein' a robo-slut.
+1791 [P] How did Robb react when he first heard the rumors about Angela?
+1792 [P] How much truth do you think there was to those rumors?
+1793 [P] I need to ask something else about Angela's death.
+1820 [N] Bad. The night she disappeared, Robb came askin' if I'd seen her. Think he wanted to know where the rumors came from.
+1821 [P/Pd] [CONTINUE]
+1850 [N] He went lookin' for her, came back an hour later. Couldn't find her anywhere. He looked wrecked. Then he just went to his cell.
+1851 [P] When did you last see Angela alive?
+1852 [P] How valid do you think these rumors about Angela were?
+1880 [N] Truth? I kinda figured there might be somethin' to 'em. But I never spread 'em. I knew how bad that'd hurt Angela and Robb.
+1881 [P] What made you believe there might be truth in the rumors?
+1882 [P] How did Robb react when he first heard these rumors about Angela?
+1910 [N] Well, Angela never liked any of the guys around here. So the rumor kinda... fit, y'know? What got me was how people used it to hurt 'em.
+1940 [N] Funny you ask. Weird day. Some of Magik's goons tried to "purify" the Labs, and I had to run 'em off. And then there was Black Widow.
+1941 [P] Black Widow? Can you elaborate on her and her actions?
+1942 [P] Tell me more about Magik's people and their actions.
+1970 [N] Well, my mom always said don't speak ill of anybody. Which don't leave much to say about Black Widow. Real name's Dr. Nora Eastwood. She was my doctor back at the hospital, when I was dryin' out.
+1971 [P] What did she do on the day of Angela's death?
+2000 [N] Two years I don't see her, then outta nowhere she shows up to check on me. Sees I'm drinkin' again and chews me out for like fifteen minutes. Then storms off.
+2030 [N] Not the Medical Treatment Area upstairs, mind you. The hospital's only reachable by tram, from the Genetic Sampling level below us. Middle of nowhere. Cliffs all around.
+2031 [P] What do you think triggered her outburst?
+2060 [N] Dunno. We worked on my drinkin' for a long time, her and me. And I only slipped up lately.
+2061 [P] Don't you feel she reacted too strongly?
+2090 [N] Maybe. She's an ice queen, everybody knows that. Guess she was sore to see me back on the bottle after all that work.
+2120 [N] No clue. I just hope she don't feel like checkin' up on me again.
+2150 [N] [Slappy remains silent for a moment.]
+2180 [N] Sorry. I don't like gossip. Hard to talk about Magik and his crew without gettin' nasty.
+2181 [P] Take all the time you need.
+2182 [P] Your hesitation speaks volumes already.
+2210 [N] Okay. Magik was nuts about Angela. Lotsa guys were. He kept tryin' to get with her, and she never gave him the time of day.
+2211 [P] So she rejected him every time?
+2212 [P] Magik told me he only ever talked to her father about marrying her. He never asked her himself?
+2240 [N] Yep. Angela was way outta Magik's league. Didn't stop him, though. He even asked Robb for her hand!
+2241 [P] How did Robb respond to that?
+2242 [P] I can't imagine that went well.
+2270 [N] That's a damn lie. I know for sure Magik proposed to her once, right out in the open, at the Atom.
+2271 [P] And she turned him down then as well?
+2300 [N] I wasn't there. But I bet Robb either chewed him out or laughed in his face.
+2301 [P] What were the actions of Magik's crew on the day of Angela's death?
+2330 [N] They raided the Labs. Dunno how they got the access card. Tried to steal the good stuff, but Black Widow stepped in. Pulled her laser pistol and ran 'em off, shot one of 'em. I tightened security after that.
+2331 [P] Why were Magik's people causing such chaos?
+2332 [P] Can you tell me more about Black Widow?
+2360 [N] Yeah, they steal stuff. Magik resells it later. The Warden looks the other way, prob'ly 'cause the cons buy from him. Me too, okay? When the beer runs out.
+2390 [N] Huh. That's her book, ain't it? Where'd you find it?
+2391 [P] I found it in her cell.
+2420 [N] Huh. I thought Angela had it with her last time I saw her.
+2421 [P] It seems as if it was packed for a short trip.
+2450 [N] Kinda creepy, you goin' through her stuff, mister. No offense.
+2451 [N] Kinda creepy, you goin' through her stuff, lady. No offense.
+2452 [P] I understand. Please, continue.
+2480 [N] But if her bag was packed for a trip, why'd she leave it?
+2481 [P] Perhaps the bag was prepared for a different journey, one unrelated to her departure from the Atom on the day she died.
+2482 [P] Or it's possible she did take it, and someone returned it to her cell after her death.
+2510 [N] Maybe. Guess we'll never know for sure.
+2511 [P] Or, it's possible she did take it, and someone returned it to her cell after her death.
+2540 [N] Nah. How'd anybody do that without gettin' seen? Robb was at the Atom, then he came here that night. Somebody would've noticed.
+2541 [P] Unless you were the one responsible for Angela's death.
+2542 [P] Or perhaps it was Robb who killed Angela.
+2570 [N] Why the hell would I do that? You better have real proof before you say crap like that.
+2571 [P] You mentioned she was like a sister to you. Maybe there was more to your relationship than you admit.
+2572 [P] Or it could be that Robb was responsible for Angela's death.
+2600 [N] That's way outta line. Quit throwin' accusations around.
+2601 [P] Is it? You brought up that rumor about Angela being a "robo-bitch". Perhaps that was the final straw for you?
+2630 [N] Okay, I think we're done playin' detective, pal. Anything else?
+2660 [N] Robb? She was his daughter, for God's sake!
+2661 [P] True, but you mentioned the rumor about her being a robo-slut really bothered him, didn't it?
+2690 [N] You think he'd hurt her over that? Angela was all he had left.
+2691 [P] Possibly, possibly not. Or maybe you were involved in Angela's demise.
+2720 [N] Lemme think. The night she died. I was at the Atom on my break, 'round nine. We had a drink, then I went back to work. I was cleanin' up outside the Labs when Robb showed up a couple hours later, lookin' for her.
+2721 [P] Did she share anything unusual with you?
+2722 [P] Did anything seem off when Robb arrived?
+2750 [N] Hmm. Nothin' weird, no. Just asked if she was around, then left. Seemed lost in his own head.
+2780 [N] Hm, one thing, though. He had a backpack. That was weird, seein' him with one. I almost asked, but he'd had a rough day already. If I'd just talked to her more...
+2781 [P] Yes, perhaps you could've prevented her death. A real pity you missed the opportunity.
+2782 [P] Don't torture yourself with what-ifs. You couldn't have foreseen the events.
+2783 [P] Do you recognize this book? [Show him the book you think belonged to Angela.]
+2810 [N] That's harsh. If I could trade places with Angela, I would. In a heartbeat.
+2840 [N] Thanks. Still bugs me, though.
+2870 [N] Those wires? Nobody's ever tried fixin' 'em. Adds to the look, don't it?
+2871 [P] Have you tried repairing them?
+2872 [P] Any idea why they don't function?
+2873 [P] I have a different question for you.
+2874 [Pd] Where it from?
+2875 [Pd] Why it not work?
+2876 [Pd] Me got thing to ask about another thing.
+2900 [N] Me? Nah. Lab stuff, sure. But Tibbets' guts are a mystery to me. Two hundred years old, that tech. Pretty wild.
+2901 [Pd] Me got other ask for you.
+2930 [N] I'm not sure. If I knew, I'd have the damn thing up and running.
+2931 [P] Doesn't anyone in the prison have the know-how to fix it?
+2932 [P] Mind if I give it a try?
+2933 [P] Where did you find it?
+2934 [+/Pd] Me fix!
+2935 [+/Pd] good at thing fix!
+2936 [Pd] Where machine from?
+2937 [Pd] Me got thing about another thing for ask.
+2960 [N] Guess not. Couple regulars took a crack at it. Prob'ly made it worse.
+2990 [N] Sure, why not? Take a crack like everybody else.
+2991 [P] I'll go check it out right away.
+3020 [N] Good luck.
+3021 [P] Thanks.
+3022 [P] Luck won't be necessary.
+3050 [N] Uh... no offense, but I'd rather you didn't.
+3051 [+/Pd] Why you not want
+3052 [+/Pd] to fix?
+3053 [Pd] Me got another ask for you.
+3080 [+/N] I think that busted floor tile needs a pro,
+3081 [+/N] . It ain't a toy. Hands off, okay?
+3082 [+/Pd] make machine good. Then you look silly! You watch.
+3110 [N] If you gotta mess with it, don't break it worse, and don't fry yourself. I'd still rather you didn't, though.
+3140 [N] Sure! Why, whatcha got?
+3141 [P] I've picked up a few new tricks.
+3142 [P] I was merely ensuring you're still interested.
+3143 [P] Never mind. Can I shift the conversation to a different topic?
+3170 [N] Yeah? Show me. Right now?
+3171 [P] Not at all. [Teach Slappy about repairing.]
+3172 [P] Actually, I do. Can we discuss something else?
+3200 [N] Whoa! Can you teach me how you do that?
+3201 [Pd] [Teach Slappy about repairing.]
+3202 [+/Pd] It
+3203 [+/Pd] 's record. You answer me a ask about other thing.
+3230 [N] Huh. Different times, I guess.
+3260 [N] [Slappy takes the wrench.] Three hundred caps sound fair?
+3261 [P] Three hundred caps sounds reasonable.
+3262 [P] No, that's adequate.
+3263 [Pd] No, it OK.
+3290 [N] Here you are. [He hands over the money.]
+3292 [P] Thank you. Now, I have a question about something else.
+3294 [Pd] Now I ask something else.
+3320 [N] Thanks! I won't forget this.
+3321 [P] Can we talk about something else now?
+3350 [N] You bet! Three hundred caps for teachin' me.
+3380 [N] Sure. What do you wanna know?
+3381 [P] How long have you been working here?
+3382 [P] Are you the only one maintaining this place?
+3383 [P] I'd like to discuss something else.
+3384 [P] Never mind. Goodbye.
+3410 [N] Here? My whole life. My dad worked here till he died, when I was real little. This place is home and work both. I only took over a couple years back, though.
+3440 [N] Before that I was in the hospital, dryin' out. It's under control now... mostly.
+3470 [N] Yep, full-time. The doctors and a couple factory guys help out sometimes. Thank God.
+3471 [P] Do you ever feel burdened by working here mostly on your own?
+3500 [N] Nah. Dad was sick a long time before he died. The place went to hell while he was sick, and I was too young to fix it. Firin' his useless buddies prob'ly saved it.
+3530 [N] Well... technically it's just me full-time. The doctors and a couple factory guys help out now and then. That's it.
+3531 [P] Does the solitude of working alone bother you?
+3560 [N] Sure.
+3561 [P] Do you have any alcohol around here?
+3562 [Pd] Why wires stick out of floor?
+3570 [N] Whoa-kay! Hello, *big* stuff. First time in the Labs, I'm guessin'? They call me Slappy. Fair warning, the stools run a little small for your... everything.
+3571 [N] A ghoul, huh. Eh, long as your caps aren't glowing, we're square. Actually, even if they are. First time in the Labs? They call me Slappy.
+3572 [N] Oh, thank God, somebody who won't ask where my folks are. I'm sixteen, and I've run this bar longer than half the grown-ups here have held down a job. They call me Slappy. Pull up a stool. Near as I can tell, we're colleagues.
+3573 [N] Whoa! No offense, but you've got more years on you than anything in this bar, and the whiskey's pre-War. They call me Slappy. ...You want the good stool. I insist.
+3574 [N] You're one of the old ones, aren't you. The real old ones. I play those records like they're mine. You were walking around when somebody pressed 'em. ...They call me Slappy. First one's on the house. Just tell me one true thing about back then. Sometime. Deal?
+3600 [N] Hey. Hey, you got anything? Booze, chems, whatever. I'm not fussy. Whole damn place is comin' apart and a guy could really use a drink about now, y'know? Sixteen years old and I've seen it all. C'mon. Help a kid out!
+3601 [P] No booze. But I can take the wanting away, all of it. Hold still.
+3602 [P] [He doesn't need a cure. He needs out. Leave him.]
+3610 [N] Huh. The want's just... gone. Didn't know there was so little under it.
+3611 [P] [Lead him out.]
+3700 [N] Oh, that's adorable. You rehearsed that little speech in a mirror, didn't you? Sadly for you, I have been threatened by genuine professionals, and you, friend, are not one of them. Do come back when you've grown into it.
+3701 [P] [Continue]
+900 [Pd] Okay. Bye.
+29075 [N] Wait, YOU run a real bar? Outside? That's the dream, man, soon as I'm shut of this damn rock. C'mon, teach me one trick. Just one! I'll owe ya.
+29078 [N] You're... you're a REAL lawman! Like in the stories! Do you got a gun and everything? I ain't done nothin', honest... well, mostly nothin'. You need somethin', lawman?

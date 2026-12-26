@@ -1,0 +1,304 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Bear=Медведь; City=Город; Clean=Чист; Dome=Купол; Don't=Не пасс; Downtown=Центр города; Dram=Драм; Draw=Замена; Good=Хорош; Larkin=Ларкин; Low=Низкий; Marcus=Маркус; Mark=Марк; Mine=Шахта; More=Далее; Mountain City=Горный город; Name=Название; Pass=Пасс; People=Люди; Post=Столбик; Rim=Колёсный диск; Still=Самогонный аппарат; Sulik=Сулик; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### bdxian |  =  | пол по прототипу: ж
+732 [P] Run a production batch.
+733 [P] [Take the lab's earnings.]
+734 [P] [Draw some utility chems.]
+735 [P] [Draw combat chems from the... other line.]
+736 [P] Equip the lab properly. (600 caps)
+737 [P] There's more money in the *other* kind of chemistry.
+738 [P] Shut the drug line down. For good.
+739 [P] Something's come up at the lab.
+740 [P] [Back.]
+741 [P] It's not a request. Make the jet.
+742 [P] The wasteland *is* chems. Survive it or don't.
+743 [P] ...You're right. Forget I asked.
+744 [P] Patent it. Sell the formula.
+745 [P] Give it away. Save the strangers.
+746 [P] Price it fair.
+747 [P] Charge what they'll bear.
+748 [P] Cut him off. Get him clean.
+749 [P] Sell him his dose.
+751 [P] [Back to the lab.]
+5450 [D] Xian read the strain. This plague was made, not caught.
+5600 [N] There's a town in the backcountry, Mountain City. Old silver camp, played out years ago. The pass slid shut, a fever's eating it, and no cure's coming. A trader described the symptoms. The bleeding, the speed. I know that fever. It's kin to what I carried. // I want to go. Not out of duty. I spent two years locked away from this thing. I'd like to walk toward it for once. And I might be the only person alive who beat it and can say how. Take me there. Please.
+5601 [N] It didn't crawl up out of a bad well. The structure's too clean. Something here was cut and rejoined, on purpose. This strain was *built* and let loose. Someone looked at a town full of people and saw a market. Mine was an *accident*. Bad luck and worse judgment in a sealed lab. Find me the one who held the knife.
+5610 [N] You condemned him. I won't tell you that was wrong. He *chose*. That's the distance between him and me. // For two years my breath was a loaded weapon, and I sealed it in a suit and sat alone so it'd never go off. He got handed the same horror, and when someone offered him a way to point it at strangers, he took it. I understand why. That's what scares me. But wanting isn't doing, and doing is all the dead get to know about you. Don't ask me if I forgive him.
+5611 [N] You let him live. People think mercy's the soft choice. It isn't. You've sealed him inside what he did for as long as his heart holds out. // I caged myself so I'd never become him. Looking at him is like looking at the me that said yes. Thank you for not making me watch him die.
+5612 [N] He walked in first. He spent himself on the man who used his dead girl as a lever, and he died fighting what he'd set loose. That ending I can almost forgive. It doesn't undo a single grave he dug. // But he made himself a weapon, pointed it at the right target at the end and paid the bill himself. I never had to find out what I'd do with the weapon I was. I locked it away and called it virtue. Maybe it was just fear. He knows what he'd do. I never will.
+5613 [N] I never got to look him in the face. The one who chose. I wanted to. Strange? I spent two years terrified of doing by accident what he did on purpose. I wanted to see if he looked like me. If choosing leaves a mark, or if it's the same face and the only difference is one decision nobody can see. // The town lives. That's the answer. But I locked mine away and he fired his, and I still can't prove which of us was just lucky. Occupational hazard. Chemists always want to know what a thing's made of.
+5700 [P] You've gone somewhere behind your eyes, Xian. What is it?
+5701 [P] I've got a sample of the fever. Read it for me.
+5702 [P] That man. The one who chose to be the vector. Talk to me about it.
+5710 [P] Then that's where we're going. Gather your kit.
+5711 [P] Then we find the hand that held the knife.
+5712 [P] [Say nothing. Just stay with her a while.]
+5451 [D] Xian synthesized the real antiserum. Enough for the whole town.
+5620 [N] *She takes O'Hagan's serum and turns it in the lamplight.* Half an answer. Enough to keep a paying man breathing, not enough to save a town, which is how he wanted it. But it's a scaffold. And I know this pathogen. It's kin to what I carried for two years. I spent those days studying the thing that was going to kill me, and someone else's cure got there first. // This time I'm the physician. Give me the night. By morning there'll be antiserum for everybody in Mountain City, the ones who can pay and the ones who can't. Take it to Hefley. All of it. // And don't go getting ideas. This is cut for *this* strain. Kin isn't twin. Whatever you or anyone else is carrying, this won't touch it.
+5703 [P] I've got O'Hagan's serum. Make the real thing, Xian. Enough for all of them.
+5713 [P] Then let's get it to Hefley. All of it.
+5720 [N] Where, then? Give me the address. I'll pack the bench.
+5721 [P] Fort Abandon. Our own walls.
+5722 [P] My house in Hoover Dam, the Downtown place.
+5723 [P] The fine apartment up on the Rim.
+5724 [P] (Not yet. Let's keep moving.)
+5725 [N] Downtown. Dense, defensible, close to a market for glassware. I approve of the logic, and, privately, of the rest of it. I'll make it ours.
+5726 [N] The Rim. Look at the trajectory. I went from a sealed suit to a window and a view. Yes. I'll settle in. Come home to me.
+5730 [N] You're home. Good. I told you it wouldn't happen again, and it won't. I keep my word. I just need you to make it a word worth keeping. Stay. Talk to me. Don't leave me alone in a room long enough to forget who I am.
+5735 [P] Xian. You and Dram. Tell me the truth. You always do.
+5731 [N] Dram. The chem-cook. I've shared a workbench with that man and *nothing* else, and you won't stand in my lab and imply otherwise. I don't lie to you. I never have. That was the point of us. So ask me again, and think hard about what the asking says about you.
+5732 [N] He talks to me. About the work, the real chemistry, the stuff you stopped asking about a while back. The nights got long, and he was *there*. Nothing's happened. I swear it on the cure. But I won't insult us both by saying I haven't thought about it. You went somewhere I couldn't follow. I got lonely in the place you left.
+5733 [N] ...Yes. Once. With Dram. I've always been the one who doesn't break, the *rational* one, and I broke over something as stupid as being lonely in my own marriage. I'm so ashamed I can hardly breathe. You were away a long time, and that excuses nothing. I did it. Decide what you need to, and I'll hear it.
+5736 [P] Okay. You're right. I'm sorry I doubted you.
+5737 [P] I don't believe you, Xian.
+5738 [P] Come back to me, Xian. Only me. We can mend this.
+5739 [P] Then we're finished. I can't unhear it.
+5741 [N] Thank you. For hearing me and not the rumor. Come sit. Ask me about the work, the real work. I've missed you asking. Don't go so far again, husband. I can stand up to almost anything. Not to being forgotten.
+5742 [N] I see. Then there's nothing here I can fix, because the fault you've picked isn't one I committed. I won't spend a marriage defending myself against a verdict you've already reached. Go, if that's what you came for. But don't call it *my* betrayal. Not this one.
+5743 [N] Only you. I swear it, and I don't swear lightly. Dram was loneliness and a bad season, nothing more. I want *us*, the thing we chose with our eyes open through a foot of plague-glass. So be here more. And I'll never give you cause to doubt me in my own lab again.
+5744 [N] Yes. All right. That's fair, and I won't beg against fair. I loved you honestly for as long as I could. That I failed at it is the worst thing I've ever done, and I'll live with it. Be well. Be less alone than you left me. Goodbye.
+5745 [P] [Say nothing. Follow her tonight, and see for yourself.]
+5746 [N] [You shadow her through the fort unseen. She goes to the chem-cook's still, and you watch two bent heads over a glowing apparatus, laughing quietly together. You withdraw, and she never knew.]
+5747 [N] Dram and I have shared a fume hood and *nothing* else, and I won't be interrogated in my own lab over a fiction. And it *is* a fiction. Too clean, spread too fast to be idle gossip. Someone built it. The promoter, Larkin. He's priced my pharmaceutical stock more than once, thinking I didn't notice. A grieving woman walks away from her lab, and he gets it. Don't hand it to him by doubting me.
+5748 [N] [You shadow her three nights and find nothing. There is no affair, only a careful lie. And the man behind it, you realize, is the one who keeps pricing her laboratory: the Crier.]
+5749 [P] Xian. That child. Run the dates for me. Is it mine?
+5750 [P] That belly's further along than I've been home, Xian. I can count. Whose is it?
+5751 [N] ...I've run the dates. A hundred times. I keep hoping the arithmetic comes out different, and it doesn't. It's his. Dram's. I'm a scientist. Once I've proven a thing, I don't get to un-know it. I won't ask you to raise it. I won't ask you for anything. I just couldn't let you find out at the bedside, counting backward in front of the ward. You deserved to hear it from me. I'm so sorry. I'm so, so sorry.
+5801 [N] Xian is quiet for a moment. "It has a name. Limit-115. Two strains, really. One the engineers cooked before the war, one after they decided the first wasn't cruel enough."
+5802 [P] Made for whom? Who does that to people?
+5803 [N] A program under the military, on paper. Contracted out, deniable, the money running back to hands older and colder than any general, the kind that were already building an ark and didn't plan to share it. The Enclave, if you make me say it.
+29010 [F] You *ate* a man? Do you know what prions do to the brain? Stay away from my samples.
+29011 [F] Your blood's a catastrophe. I can smell the jet from here. Don't stroke out on me.
+5800 [P] Where does a thing like this even come from?
+9800 [Pd] You dying. Come inside with me. Me carry you.
+900 [Pd] Me go now.
+12240 [P] Xian, I'd like your opinion on a few things.
+12241 [N] A structured question. My favorite kind. Ask.
+12242 [P] The people we travel with.
+12243 [P] What do you think we're really doing out here?
+12244 [P] What do you make of this place?
+12245 [P] And what do you make of me?
+12246 [P] You so rarely talk about yourself, Xian.
+12247 [P] Never mind.
+12248 [N] Which of them?
+12249 [Pd] Smart lady. You got thinkings?
+12250 [Pd] Bye now.
+12260 [P] The medic. Ashley.
+12261 [P] Mark, the quiet one.
+12264 [P] Bear.
+12270 [P] Bajar.
+12081 [?] You pulled me out of that tunnel and I haven't forgotten the debt. But a debt isn't trust. I keep those apart. Give it time.
+12082 [?] You're careful. You listen before you decide. I like that more than I've let on. Make of that what you want.
+12083 [?] Most people I've known saw me as a resource or a risk. You've only ever treated me like a person. I trust you.
+12084 [?] I've run out of clinical distance. I keep finding reasons to close the gap to you. That's not rational. There. Now you have all my data.
+12113 [?] My history reads like a case file, and I'm not in the mood to read it aloud. Ask me about the work. That I can talk about all day.
+12114 [?] Well, I was a scientist before I was a patient. The others opened a lab that should've stayed sealed, and what was inside got into me. So I studied the thing that was killing me, because understanding it was the only power I had over it. That's me. The rest is footnotes.
+12115 [?] The real story? I caught one strain on the road before I ever reached the Dome. Then the scientists opened a sealed lab they had no business opening, and Zero got out. Into me. Two plagues, one chemist. I spent my days trying to unmake what was in my own blood. Don't pity me for it. I'm still here, and I know what I know.
+12116 [?] When I was sick, I could've burned through a town if I slipped. So I avoided touch and hid behind Latin names and cold numbers. Some of those habits are still here. And you never stood back from me. I keep waiting to want you to leave. I don't. That's my secret. Now you have it too.
+13609 [?] Purpose of the expedition: unclear. You don't seem to know either. I'd ask to see the plan, but I suspect there isn't one.
+13610 [?] As far as I can tell, you're running away from Tibbets and toward nothing in particular. It's an appalling plan. I'm enjoying it more than I expected to.
+13611 [?] You walked out of a cell and treated the world like a place to live. I still can't say what we're looking for. I've stopped minding.
+12801 [?] Smoke, dogs, one shared drinking cup. I count four transmission routes from where I'm standing. Drink from your own canteen.
+12802 [?] Their medicine is willow bark and spit. The willow bark part actually works, it's salicylic acid. I haven't told their shaman about the spit. I'm a scientist, not a monster.
+12803 [?] If the plague ever comes this far, places like this are the last to hear and the hardest to reach. I've been mapping their wells and who drinks from which. Just in case. I'll leave a copy with their healer.
+12809 [?] Before anybody drinks from that well, I test it. Twice. I don't care how thirsty you are. I care how thirsty you'll be with dysentery.
+12810 [?] Sanitation plan for the fort, draft four: latrines downhill of the well, corral downwind of the beds. Draft five adds a lab. I'm not taking questions.
+12811 [?] I sat on the tower ladder last night and listened to the wind in the struts. Nothing to measure. No sample. I just sat. If anyone asks, I was calibrating.
+13821 [?] Open ground. Nothing here, nobody around, no hazards. Moving on.
+13822 [?] Nothing much. I'll watch the water anyway. Old habit, good one. Onward.
+13823 [?] Nothing of note. I've started to like the empty stretches. It's the only time my head goes quiet. Good company helps. Where next?
+12401 [?] Ashley talks while she works. Dosages, pamphlets, the NCR, her school. I timed her once. Forty minutes without a pause, and the sutures were perfect. I don't understand how. I'd like to.
+12402 [?] The medic asks careful questions and listens to the answers. She treats the sick as people, not risks. I only wish she'd breathe between sentences.
+12403 [?] Something private. Ashley knows what I went through with the plague, and she's only ever treated me as a friend. She asked if my case could help others. Asked, like a favor. I nearly cried.
+12409 [?] Mark watches exits. He knows where every door is before he knows anyone's name, and he won't say why. I trust him that far, and no further.
+12410 [?] Mark's hiding something. But hiding isn't the same as meaning harm. Sometimes people are just ashamed of what was done to them. I think that's him.
+12411 [?] Mark? If you ask me, somebody made him a weapon and called it a kindness. Now he's trying, alone, to be something else. I won't hold his silence against him. But the day he finally talks to you, believe him. He won't do that for just anyone.
+12433 [?] Bear lets me take his pulse after a fight. Fifty beats a minute, and he'd just pulled a man apart. Most humans can't manage that asleep. I keep the notes to myself. He reads over shoulders.
+12434 [?] I love talking with Bear. He reads, he reasons, he's thought harder about freedom than most philosophers. And he turns a page more gently than anyone that size should be able to.
+12435 [?] Bear let me draw blood for my FEV work. No haggling, no fear, he just rolled up a sleeve the size of my waist and asked what I'd learn. I've learned more about engineered viruses from four vials of him than from ten years of journals. Keep him alive. I need a fifth.
+12481 [?] Bajar. Where to start. Brilliant, scary brilliant, more raw brain than anyone I trained with. And no brake. Nothing stops him doing a thing just because he can. Watch what you let him near.
+12482 [?] Bajar would study a plague just to see what it does. Curiosity with no conscience. I respect his mind. I don't trust his restraint for a second. Neither should you.
+12483 [?] Bajar's all hunger to know, no sense of consequence. His genius is real, and it's a loaded gun with the safety filed off. Use him. Learn from him. Never let him decide alone what's worth the risk.
+12065 [?] Good. I didn't expect that from you.
+12066 [?] Kind, and nobody made you do it. You're trying not to look pleased with yourself. You're failing.
+12067 [?] People will excuse almost any cruelty if they can call it the greater good. You had every one of those excuses back there and didn't use any. Thank you.
+12070 [?] That was cruel. Whatever your reasons were, I don't want to hear them right now. Sit with it tonight. Please. For me.
+12071 [?] I study poisons. I know one when it gets into a system. That was poison, and the system's you. It won't show right away. It never does. Fix it while the dose is small.
+12072 [?] You didn't give a reason. You didn't even look for one. That frightens me more than what you did. Talk to me tonight. Please.
+12075 [?] Efficient. Low exposure, objective met. If I graded fights, that's a B-plus. You'd get the A if you stopped standing in the open.
+12076 [?] We got through another one. I'd like to keep that going, so let's not go looking for the next one.
+12077 [?] Good, nobody's hurt badly. Now let me check those cuts before you tell me they're nothing.
+12208 [?] I'm fine. Better than fine. My feet hurt, but so do everyone's.
+12209 [?] A few knocks, nothing broken. I keep close track of my own body. It's doing fine today.
+12210 [?] I need to stop. Find us somewhere I can rest and check myself over. I'll be all right.
+12211 [?] Yes, the arm's bad and my aim's a danger to anyone near me. We stop, I set it, I watch it.
+12212 [?] Am I okay? Physically, yes. There's something I asked you for. I won't harp on it. It just keeps running in the back of my head. Ask me something else.
+12213 [?] I'm working. I'm also waiting, on the thing I asked you for. More than once now. I'd write it on your hand, if I thought you'd look.
+12214 [?] I'm fine. The thing I asked for... I've stopped waiting on it. It's fine. I'm fine. What did you actually want to ask?
+12321 [?] They're dead and we aren't. I'm not in a talking mood.
+12322 [?] Mors certa, hora incerta. Death is certain, the hour isn't. Today we set the hour for them. I'd rather have spent the bullets on rats, but they didn't offer.
+12323 [?] I spent years in a sealed suit keeping a plague out of people. Then I step outside, and the thing killing them fastest is other people. Epidemiologically, we're the outbreak. Pass me the canteen.
+12326 [?] Mutated. Of all the killing, that's the one I feel most. They're what the old world's poisons made of people. If we have to put one down, we do. Just don't ask me to call it anything but a tragedy.
+12327 [?] Probably FEV, radiation, or both. I'd want tissue samples. Don't make that face. Knowing what made them is the only way anyone stops it making more.
+12328 [?] Whatever did that to them, nobody asked them first. I can't get used to that part. I'd like a drink, please.
+12336 [?] Animals. Simple. No ideology, no cruelty, just hungry. There's something peaceful about an enemy that's only hungry. It doesn't lie about what it wants. We killed it because it would've killed us. Clean ethics, for once.
+12337 [?] Note for the file: specimen larger than the literature allows. The literature was written before the war, so it's mostly wrong. I'd love to measure it. I'd love more to leave before its family arrives.
+12338 [?] You know what kills more people than claws? Infection from claws. So if it touched you anywhere, show me. Don't tell me it's a scratch. I have a doctorate. You have an opinion.
+12341 [?] Vermin. Not worth studying. Worth worrying about, though. Check yourself for bites and show me any you find. The small biters out here carry more disease than you'd think.
+12342 [?] Rodents, probably, or something that used to be. They breed in eight weeks, so we've killed a fraction of a fraction. Mathematically, we lost. Let's pretend we didn't.
+12343 [?] I once spent a month in the dome tracing a fever back to one rat nest under the kitchens. One nest, forty patients. So forgive me if I stamp on that one twice. It's personal.
+13409 [?] The mutant. He told me he can taste radiation. I didn't ask how. I doubt I'd enjoy the answer.
+13410 [?] Marcus told me he's walked into worse holes than this and come out with all his fingers. Anecdotal, n of one. Unfortunately the one is very large, so I'm not arguing the methodology.
+13411 [?] I asked Marcus for a skin scraping. He laughed for a while and said no. Then he said 'maybe, when this is done.' That's the first maybe a subject has ever given me. I'm treating it as a yes.
+13417 [?] Sulik. Polite, tall, and in regular conversation with somebody I can't see. I'd have liked a blood sample. He looked at the needle, and I put it away.
+13418 [?] Sulik told me his spirits said I worry too much. I asked what else they said. He listened for a while and told me it was mostly that.
+13419 [?] I believe Sulik's people kept knowledge my field assumed died with the bombs. Antidotes. Which mushrooms kill you. I'd put his healers' methods next to my reagents any day, spirits and all.
+13997 [?] No. I don't give my real opinion to someone I haven't decided to trust. Ask me again when I have.
+13999 [?] I haven't given it any thought. Ask me something else.
+12251 [P] About what happened back there.
+12252 [P] You holding up, Xian?
+12253 [P] Ever studied one of those up close?
+12254 [P] That one back there. What did you notice?
+13612 [?] What are we doing out here? Officially, fieldwork. Unofficially, I keep finding reasons to extend the grant so I don't have to go back to the Dome without you.
+12804 [?] Their marriage custom, I'm told, is two people drinking from one cup in front of the village. Epidemiologically, appalling. I'd do it anyway. With you.
+12812 [?] I've picked our room. East wall, so the morning light lands on your side of the bed and not mine. Purely circadian. ...Mostly circadian.
+13824 [?] Nothing here. Empty road, open sky, you beside me. I'm happy. You did this in the middle of nowhere, for no reason. Where are we walking to, love?
+12404 [?] Ashley knows about us, of course. She knew before we did. She pulled me aside and said she was glad, that I deserved something soft. I nearly came apart. Nobody's told me that before. She's the truest friend either of us has. If anything ever happens to me, she'll hold you together. I already asked her. She said yes before I finished.
+12412 [?] Mark and I don't talk about it, but he sees us. Once, only once, he said quietly that it was worth whatever it costs. He barely talks, so that's practically a blessing. I'm glad he's on your side. Ours.
+12436 [?] I talk to Bear about you sometimes, when you're asleep and the fire's low. He understands how short everything is out here. A mind built to outlast a body built to be spent. He told me the only sane answer is to love loudly and to hell with the odds. I'm taking his advice. You make it easy. He's the wisest thing we've got to lean on.
+12484 [?] I'll tell you something about Bajar I haven't told anyone. I'm afraid of him. Of what I might have turned into, if I'd loved knowing more than living, the way he does. So watch him. And hold me closer tonight.
+12068 [?] That was good. The decent things you do tell me I chose right, out of everyone in this ruined world. You keep proving me right. Do you know what that's worth to me? Come here.
+12073 [?] Not as a scientist, not as a friend. As the woman who loves you. What you did back there scared me. I won't lose you a piece at a time to the worst of yourself. Come back to me. Whatever this road's doing to you, we face it together, tonight, out loud.
+12078 [?] We're both still breathing, and that matters to me more than I'd admit. Every fight you survive is another night with you. You fought well. You came back. Sit. Let me tend that, and let me be as relieved as I like.
+12324 [?] After the human ones, I check your pulse when you're not looking. It's always fine. I check anyway, and I'm going to keep doing it, so get used to my cold fingers.
+12329 [?] The mutated ones... those are the fights I need you close after. When we put one down I remember lying awake in that suit, wondering what the fever would turn me into. And you look at me after like I'm only myself. Just Xian. No lab ever gave me medicine like that. Hold me a minute. Then we walk on.
+12339 [?] When it went for you, I forgot the procedures I know. Twenty years of training, and I just shouted your name like an idiot. Don't make me do that again. It's bad for my reputation.
+12344 [?] Vermin. And even over something this small, I want to fuss over you. Show me the bites. I know, it's nothing. "Nothing" is how the slow infections start, and I plan to keep you a long time. Selfish reason to clean a scratch. I don't care. Hold still and let me be thorough. It's how I say it.
+13412 [?] Marcus is older than anyone I've met, and still out walking, still looking for somewhere to settle. I catch myself planning us old. That's his fault. Mostly yours.
+13420 [?] Sulik walked for years looking for kin he only hoped were alive. No map, no word, and he kept walking. For most people I'd give up in a month. For you I'd still be out there.
+13617 [?] Hm. Limit-115. Whoever named it had a lab budget and no conscience. I'll want samples. Your blood, specifically, under sterile conditions. Don't make that face.
+13618 [?] We match now. I've lived in a sealed suit for years because of the same strain you're carrying. Welcome to the club. Membership benefits: none. Dues: considerable.
+13619 [?] People in my field opened a door that should have stayed welded shut, and now what was behind it is in your blood. Whether I touched it or not, it's my discipline's mess. Mea culpa, collectively. I intend to clean it up, starting with you.
+13620 [?] The poison has a name now, and it's in you. So, priorities, revised. I'm curing you first and the world second, and if a committee ever asks, I'll lie about the order. Stay alive. It's the only result I'll accept.
+13625 [?] Orbital platform, pre-war, still pressurized. Remarkable engineering. I'll admire it properly once nobody's trying to launch it.
+13626 [?] Fuel load: launch and dock only. I checked the console after you did, in case you'd misread it. You hadn't. For the record, I came anyway, and I don't intend to end up as a footnote.
+13627 [?] We stop him, and somewhere on this station is a way down the console didn't mention. I haven't found it. I'm choosing to believe in it anyway.
+13628 [?] I always assumed people who see how everything breaks don't get the ordinary things. Then you. So I'm not ready to die up here, and I'm saying it out loud for the log. I want the dull years. All of them. With you.
+13633 [?] That's over. I'd like to go back to work. Real work, with samples.
+13634 [?] The plague is still out there, you know. Stopping a launch doesn't cure anybody. I've drawn up a five-year plan. You're in year one. Also years two through five.
+13635 [?] I kept a list of things I'd do if I ever stopped expecting my own blood to kill me. It was a joke list. I've started crossing things off. Number three is rain.
+13636 [?] I'd like to see you get old, fat and impossible to live with. Money, we'll manage. Don't laugh. I'm serious.
+12129 [?] Next? Wash your hands. I'm serious. After that, whatever you like.
+12130 [?] My advice is to find the biggest lever and pull it hard. We spread ourselves over a lot of small good deeds. Admirable. Not efficient. Systems break at their weakest point. Find it, push there. That's where I'd take us. Your call, though. That's my advice.
+12131 [?] What comes next? We keep showing up after the damage, cleaning up messes we could've stopped upstream. So let's get upstream. Find where the poison enters, not where it pools, and stop it there. I'd put everything I know into it. And, not my usual line, I'd rather do it beside you than alone.
+12132 [?] What's next, for me? I have a future now, and I'm scared to lose it. So we go upstream, cut the poison off at the root, and make a world with an after in it. Then we live there. Together. Everything I know goes into buying us that. Let's go earn it.
+12225 [?] Dust in the water, dust in the food, and nowhere to wash. I manage. I don't like it. I don't much like this conversation either.
+12226 [?] Travel's an excellent field study. I've catalogued nine new molds on our rations. One of them might be penicillin. One of them is definitely not. I'm keeping careful track of which.
+12227 [?] I sleep better on the bare ground beside this crew than I ever did in the Dome on filtered air. That's scientifically indefensible. I've stopped trying to defend it.
+12228 [?] Out here I can't control the weather, or the danger, or what you call cooking. I'm having a wonderful time. Lead on.
+12255 [P] What should we be doing next, you think?
+12256 [P] How are you finding life out here?
+12257 [P] Do you ever miss anyone who isn't with us these days?
+12258 [P] What do you make of who I married?
+12259 [N] Who are you thinking of?
+12280 [P] Klik.
+12282 [P] Mary-Jo.
+13161 [?] You married Klik. I noticed the scar on your thumb before you told anyone. Knife-cut, healed clean, a matched pair. Most people exchange rings. You exchanged a wound with a witness. Efficient.
+13162 [?] Klik's your wife. She told me Rad-X ate some of her head and she never found it. Clinically, she isn't entirely wrong. Then she asked me to look for it. I said I would. I'm still looking.
+13163 [?] You and Klik. I mapped her language. The heads of the words go in one, the tails in the next. A cipher. She's spoken code in plain sight her whole life, and the Post took her for mad. I find that very satisfying.
+13164 [?] I needed months to make up my mind about you. Klik did it in a week, the way she grades scrap. I'm not bitter. I'm slow.
+13177 [?] You married Mary-Jo. Not who I'd have predicted for you. She trusts everyone, on sight, with everything. But my predictions about hearts are bad. She seems to make you happy.
+13178 [?] Mary-Jo talks to everyone. I counted once, at a market. Eleven strangers in an hour. I talk to eleven people a year, and I don't like four of them.
+13179 [?] As I understand it, Mary-Jo grew up in the caves under the Dam. Pale as paper, and she sees in the dark better than I do. Adaptation. I'd love to study it. She'd love to braid my hair. We're negotiating.
+13201 [?] Ashley. Good medic, if an emotional one. We weren't close. I'm not close with many people. I hope she's well. I mean that, even if it comes out flat.
+13202 [?] I think about Ashley, yes. She asked me about disease like she actually wanted to know, and kept asking until I'd explained my whole thesis. She only yawned once. I miss that.
+13203 [?] Do I miss Ashley? I do. Every patient hurt her, and she kept working anyway. Talking the whole time, too. It's very quiet now. I keep looking up to answer her.
+13204 [?] Ashley healed with everything she had, warm and hopeful, and she did fine with her heart wide open. If we find her, I want to thank her. She'll laugh herself sick hearing that from me. Help me find her someday.
+13233 [?] Bear. I still have his blood samples in cold storage. He signed the consent form in a very neat hand. That's most of what I know about him.
+13234 [?] I think of Bear, yes. He'd sit at the end of my bench at night so nobody could knock it over, reading by my lamp. Never asked to. I'd look up at three in the morning and there he'd be. I work slower without him.
+13235 [?] Do I miss Bear? I do. He's the only one who ever asked me to explain the plague properly, start to finish, with diagrams. Three hours. Then he asked the one question my whole department missed. I'm still working on the answer. I'd like to show him when it's done.
+13236 [?] Bear knew about us before you did, I think. He started taking the far side of the fire without being asked. Once he left a poem on my bench, folded small, about two lamps in one window. I never told you. If we find him, I want to thank him. Help me find him.
+13180 [?] Mary-Jo asked me what 'hypothesis' means. I said a guess you're willing to be wrong about. She said, 'Oh! Like gettin' married.' I've been thinking about it for a week.
+29020 [?] No. A lab in the hands of someone who doesn't understand the chemistry is an incident waiting for a date. I've seen what a bad batch does to whoever takes it, and to whoever cooked it. Learn the trade properly. Then we'll talk equipment.
+29021 [?] Xian considers you the way she considers a reagent. "You don't have the training. You won't get it standing here. But a lab is glassware, power and a room, and those you can buy. Competence you can't. That part's mine."
+29022 [?] [Buy the lab outright. Xian does the chemistry.]
+29023 [?] "Recorded," she says, though nothing is written down. "You're the owner. I'm the chemist. Nobody will care about the difference until something goes wrong. Then it'll matter a lot."
+29024 [N] Xian is unmoved. "A lab is a room with power, ventilation and a door that locks. Talking doesn't build any of those. Get the structure raised at the fort and I'll make it a lab."
+29025 [N] "There's no output," Xian says, "because there's no chemist in the building. I'm standing right here. Reactions don't run themselves."
+5810 [P] Your strains, let me take a live sample. It might sharpen whatever the cure-work needs. It means breaking your suit's seal, though, even for a moment.
+5811 [N] You want a sample. I don't love cracking this suit open. If you know your way around a needle, there's a sealed port at the wrist. You can draw without opening anything. If you don't... then I'm opening up and trusting your hands. Decide which of us is the fool here.
+5812 [P] Sure. I can draw it clean through the wrist port. You won't be exposed. Hold still.
+5813 [P] It'll only take a second out of the suit. I'll be quick, I promise.
+5814 [P] No. It isn't worth the risk to you. Forget I asked.
+5815 [N] (You seat the needle in the sealed port and draw. The vial fills dark and warm.) Cleanly done. There. Everything my blood has learned fighting Zero and the one we share, in one little tube. Whoever's building a cure will thank you more for that than for another page of ZAX's archive. And thanks for not making me crack the seal. Old habit. It mattered.
+5816 [N] (She cracks the seal and lets you draw straight from the vein.) Take it. There's nothing in here anymore that the whole world isn't already welcome to. Feels strange, saying that.
+5817 [N] Quickly, then. Quickly! (You get the draw, but it goes badly: by the time the suit re-seals she's gray and shaking, a bruise already spreading at the crook of her arm.) ...There. You have your sample. And I have a hole in my arm and a very bad memory of this suit coming open. I hope it was worth it. Don't ask me to do that again.
+7900 [N] ZAX is gone. The clock ran out, *my* clock, the one I kept swearing we still had time on. Listen to me. The doors are open, the Jackals are in the dome, and there's nothing clinical I can do about being torn apart. If you can still reach the way out, take it. Someone has to get what we learned out of here. It can't all have been for a dome that ate itself.
+7901 [P] [Go, while you still can.]
+29261 [N] That's the day's production run finished. Push the reactions any harder now and you'll spoil a batch, or a lung. It'll all still be here tomorrow.
+683 [P] Stay here awhile, Xian. The dome needs your hands more than I do.
+684 [N] You're right. I know the valves and the bad welds in this place; I found most of them on my hikes. Go do what only you can do out there. I'll keep the lights on in here. Come back for me. That's not a request.
+5760 [?] Wait for me here.
+5761 [?] All right, I'll hold here. Don't be long. I get ideas when I'm bored, and my ideas usually involve chemistry and a small amount of fire. Go on. I'll be fine.
+5762 [?] Oh, you're back! Good, I was two minutes from either a breakthrough or an explosion, and I couldn't tell you which. Let's go.
+5763 [?] Come travel with me again.
+5764 [?] About time. Standing still doesn't suit me, never has. Lead on.
+5820 [N] Good. All systems nominal again. Thanks.
+5821 [N] Patched clean. My compliments to the chemist.
+5822 [N] Back to baseline. You've a surer hand than most field medics I've cursed.
+5823 [N] A trace amount. Below the threshold of concern.
+5824 [N] Barely a scratch. Don't waste reagents on it.
+5825 [N] Negligible. I've spilled worse on myself by accident.
+5826 [N] That's a significant dose of damage. I'm bleeding here.
+5827 [N] I'm hurt, properly this time. A stim wouldn't go amiss.
+5828 [N] The margins are getting thin here. Patch me before they close.
+5829 [N] That did nothing. Recheck your method.
+5830 [N] Still bleeding. Your technique needs work.
+5831 [N] No improvement. Try again, and this time read the label.
+5832 [N] All right, I'll hold here. Don't be long. I get ideas when I'm bored.
+5833 [N] Fine. I'll run some numbers in my head while you're off. Hurry.
+5834 [N] I'll wait. Try not to need me at a bad moment.
+5835 [N] Parked. If I've built something alarming by the time you're back, that's on you.
+5836 [N] Putting it away. I'm more dangerous with a beaker anyway.
+5837 [N] Away it goes. Idle, not harmless.
+5838 [N] Safety's on. Say the word and it's live again.
+5840 [N] Close, then. I'll stay in your blast radius.
+5841 [N] A measured distance. I'll keep it.
+5842 [N] I'll hang back. Mind you don't wander into my line of fire.
+5843 [N] How much distance are we talking?
+5844 [N] Set the interval. I'll keep it.
+5845 [N] Name the distance. I like a well-defined variable.
+5846 [N] Something about my kit?
+5847 [N] Have a look. It's all catalogued.
+5848 [N] Go on. Nothing volatile in there. ...Mostly.
+5849 [N] Off it comes. I never trusted it to stop much anyway.
+5850 [N] Stripping it off. I hope you've thought this through.
+5851 [N] Armor off. I'll just have to not get hit, then. Ambitious.
+5852 [N] Give me anything. I'll work out what it does fast enough.
+5853 [N] I'll use what you hand me. A tool's a reaction waiting to happen.
+5854 [N] Point me at the target. I'll break it down to parts.
+5855 [N] Back to traveling. I was getting bored, and that's dangerous.
+5856 [N] Onward. Let's go find something interesting to dissolve.
+5857 [N] Your crew's full. No room in the reaction for another reagent right now. I'll amuse myself until there is.
+5860 [F] Careful. I've got things in these pockets that don't like being jostled.
+5861 [F] Easy. Push the enemy, not the chemist.
+5862 [F] Mind the elbows. I'm the delicate, explosive sort.
+367 [?] And the Blackfoot warlord. A slaver who keeps husbands the way she keeps captives. Collected, ranked, displayed. You're a lock of hair on her wall. Don't expect me to find that flattering on your behalf.
+1700 [N] Your crew's full. Married one hour and there's no room in the reaction for your own wife. Thin the ranks, then come back and collect me. I'll be counting.
+1710 [N] No. I've run the numbers on us and the reaction doesn't take. Some compounds just won't bond. Don't take it personally. Actually, do. It might help.
+5602 [N] So this is Mountain City. A trader at the dome told me about this place. An old silver camp. The pass slid shut, and a fever is eating it from the inside. The bleeding, the speed... I know that fever. It's kin to what I carried. I spent two years locked away from this thing. Now I'm standing in it, and I don't want to run. I might be the only person alive who beat it and can say how. Let me help them.
+5714 [P] Okay, then let's get to work.
+5715 [P] Then let's get it to the ward. All of it.
+9801 [Pd] You come with me? We go outside together.
+9802 [Pd] Okay.
+9811 [Pd] Me bring stuff. You make bang powder? Bullets?
+9812 [Pd] Powder.
+9813 [Pd] Bullets for my gun.
+9803 [Pd] Xian? You look far away. What wrong?
+9804 [Pd] Me got sick stuff from the dead man. You look?
+9805 [Pd] Me got the bad man's medicine. You fix it?
+9806 [Pd] Okay. We go there.
+9807 [Pd] Okay. We help them.
+9808 [Pd] Somebody did this? We find him.
+9809 [Pd] We give it to the doctor lady.
+9810 [Pd] We give it to the robe man.
+5616 [N] He confessed, and nobody answered him. No verdict, nothing. I keep waiting to feel something tidy about that, and I don't. A man finally says the worst thing he ever did out loud, and it just hangs there in the air. Maybe that's the sentence, and nobody gets to hand it to him.

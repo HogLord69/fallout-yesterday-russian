@@ -1,0 +1,333 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Alex Barlow=Алекс Барлоу; All=Все; Back=Назад; Bomb=Бомба; Booze=Выпивка; Brie Barlow=Бри Барлоу; Can=Банка; Clean=Чист; Deke Thayer=Дик Тейер; Don't=Не пасс; Elsy Logan=Элси Логан; Ephra Barlow=Эфра Барлоу; Gate=Ворота; Good=Хорош; Henerd Fortesc=Хенерд Фортеск; High=Высокий; Leave=Выйти; Mary Coty=Мэри Коти; Nathan Barlow=Нэйтан Барлоу; Patch Coty=Пэтч Коти; Randy Thayer=Рэнди Тейер; Randy=Рэнди; Sienna Coty=Сиенна Коти; Stand=Стойка; Sugar=Шугар; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### bymain1 | MAP Belly Main 1 = КАРТА Брюхо, главная 1 | пол по прототипу: ?
+100 [D] The Logans' hollow: roofless shacks under the deep-down dark, and from somewhere below, the dry rustle of the ant farm.
+### bymain2 | MAP Belly Main 2 = КАРТА Брюхо, главная 2 | пол по прототипу: ?
+100 [D] The great square of the Belly. The Thayers' diggings on one side, the Cotys' infirmary on the other, and pale, big-framed kin in the torch-glow.
+### bymary | Mary Coty = Мэри Коти | пол по прототипу: ж
+100 [D] You see a woman listening to something you can't hear.
+101 [D] You see a lean, worn trog woman. Her gaze keeps sliding past you.
+102 [D] You see Mary Coty. She looks at you as if she already knows you.
+110 [+/F] I've seen how this ends. I've seen so many ways it ends.
+111 [?] Keep them safe. Whatever it takes, keep them safe.
+112 [?] The mountain will punish us for being different. It always punishes.
+200 [N] You. I've dreamed you, sun-walker. A face from the burnin' light, with my whole family's life in your hands. Or mebbe I'm mad. Everyone down here half-thinks so. What do you want with Mary Coty?
+201 [P] You seem terrified. Of what?
+202 [P] Um, your children aren't like the others, are they? I can tell.
+203 [P] Dreamed me? You're not well. [Leave.]
+210 [N] My children are *blessed*... or cursed, the mountain never says which.
+204 [P] Then I'll help. What do you need?
+205 [P] The surface will kill you faster than the kin ever would. This is madness.
+206 [P] Your fear's making you cruel to your own family. I want no part of this.
+220 [N] Three things, an' I can do the rest. A bomb, dynamite or plastic explosive. A 10mm pistol. An' 10mm rounds for it. Bring me those an' I'll get my children out of this mountain if I have to shoot our way into the light!
+207 [P] Okay, and the bomb, what's the bomb for?
+208 [P] All right. I'll find them. [Leave.]
+225 [N] I... don't know yet. I only know the bomb matters. Not tonight, mebbe, but someday I see it burnin', bright an' *important*. My dreams don't explain. They only insist. Bring it, sun-walker. Please.
+209 [P] Well, all right. I'll find them. [Leave.]
+230 [N] You think I don't *know* what the wastes are? I've dreamed my children dyin' out there a hundred ways. But I've dreamed what happens if we *stay*, too. The testin'. The square turnin' on us. It's always worse. At least the surface only kills the body. Please. There's no one else my dreams will trust.
+221 [P] ...All right. I'll help. What do you need?
+222 [P] No. You should stay and face this like your husband asks. [Decline.]
+240 [N] ...Then my dreams were wrong about you. Or I was. Go, sun-walker. I'll find another way, or there'll be no way. Go.
+211 [P] [Leave her.]
+300 [N] You brought 'em. Bomb, gun, ammunition. You actually brought 'em! Then it's tonight, if you've the nerve. Give 'em to me, walk us to the deep gate in the dark, an' get my children into the light. Are you ready?
+301 [P] Take them. We go tonight. [Give the items and begin the escape.]
+302 [P] Not yet. Soon. [Leave.]
+303 [P] I've been thinking. You should stay and face this. [Decline.]
+310 [N] Not yet. A bomb, a gun, ammunition. I can't run without 'em, an' every day Patch comes closer to his testin'. Hurry! My dreams are gettin' louder.
+311 [P] [Leave.]
+400 [N] [You take them to the deep gate and talk the night officers off their posts one by one, until even young Brie Barlow steps aside. Mary and her children slip into the stairway toward the surface, unbloodied.] I saw a hundred endin's to this night, sun-walker. This was the only one where nobody died. The light take you. Thank you for talkin' us free.
+401 [P] [Watch them climb into the dark, and gone. Farewell.]
+410 [N] [At the deep gate you talk the two side officers off their posts, but young Brie Barlow holds the gate and will let only *you* pass, not the family. Before you can find another word, Mary raises the pistol and shoots Brie Barlow through the chest.] It had to be. I dreamed it a hundred times. Now, the bomb. Take Brie's body to my house an' set it off. Let 'em think a gas pocket took us all. Me, the children, the poor girl caught in it. Let 'em bury an accident an' never come lookin'. Please. It's the only way we're free.
+411 [P] Give me the bomb. I'll rig it to look like an accident. (Escape clean)
+412 [P] I won't stage a bombing over a dead girl. This is where I get off.
+420 [N] [You carry Brie Barlow's body into the Coty house and set the charge, and Mary and her children climb out of sight. Behind you the house comes down, and the kin will take it for a gas pocket: a mother, two children, a young guard, all lost. No one will ever hunt them.] The light take you, sun-walker. You gave my children a sky.
+421 [P] [It is done. Leave the burning behind.]
+430 [N] [You step back from the corpse and the plan both. Mary takes her children and runs for the stairway as the gunshot wakes the deep dark. She makes it. *You* do not. The kin find you standing over Brie Barlow's body. The family reached the light. You reached exile.]
+431 [P] [Accept it. The Belly is closed to you now.]
+500 [?] [Empty air. Mary Coty and her children are gone from the mountain.]
+600 [F] Stay close, my loves. Into the dark, and don't look back.
+601 [?] [Mary raises the pistol.] Forgive me, girl. I dreamed this a hundred times.
+602 [?] [The last officer turns his back, and the deep gate stands open.]
+603 [?] The light... there's the light. Climb! Climb and don't stop!
+900 [Pd] Okay. Bye.
+910 [N] [Mary looks straight through you, to what you will do to her children. What she sees is short and simple, with no harm to them in it anywhere.] Oh, you poor thing. Listen to me. In a few nights there's goin' to be shoutin' down here, an' runnin', an' it won't be safe. Whatever you hear, you stay in your bed. Understand me? You stay right where you are.
+911 [Pd] Okay, staring lady. Bye.
+9800 [Pd] Take these. We go when it dark.
+9860 [Pd] No bomb. Not for dead girl. Me go.
+7300 [P] Blessed how?
+7301 [P] Then what are you afraid of?
+7302 [P] What are you going to do?
+7303 [N] Little Alice moves things without touchin' 'em. My Lance can lay his hands on a rad-burn or a tumor an' draw the sickness right *out*. An' I... I see what's comin', in pieces, in dreams.
+7304 [N] My husband Patch, good, weak, frightened Patch, means to *test* the children. Test them! When the kin learn what they are, they'll call it the old sin come back on us. An' they'll do to my babies what scared folk always do.
+7305 [N] I won't wait for it. I'm takin' my children to the surface. Tonight, if I can. An' my dreams say you're the one who gets us out.
+7100 [P] A bomb, on a hunch? You're cracked.
+7101 [N] Cracked. Aye, the warren says so. An' yet I dreamed your face before you ever walked in. Bring the bomb, sun-walker.
+7102 [P] Find yourself another fool.
+### bynathan | Nathan Barlow = Нейтан Барлоу | пол по прототипу: м
+100 [D] You see a jittery young trog who keeps glancing toward the guardroom.
+101 [D] You see a barely grown Barlow in a new guard's harness, sweating like he's been caught.
+102 [D] You see Nathan Barlow. He looks like a young man who did one dumb thing and can't forget it.
+110 [+/F] Oh no. Oh no oh no oh no.
+111 [?] It was *one* bottle. One!
+112 [?] If Ephra finds out I'm done for!
+200 [N] Sun-walker! You're not kin, you don't gotta tell. Listen, I need help! I made my guard's rank, right? Youngest but two ever. An' me an' the Coty boys, we... we celebrated. With *booze*.
+201 [P] Calm down. How can I help you pass a urine test?
+202 [P] You broke the rules. Maybe you should face it.
+203 [P] Not my problem, kid. [Leave.]
+210 [N] I dunno! A clean sample, somehow? Yours'd do. You ain't been near our medical booze. Or... somethin' to flush *me* clean before the test? You outsiders know things. I'll owe you my guard's career.
+204 [P] Here, I'll give you a clean sample of mine. [Sober: give urine.]
+205 [P] Give you mine? I'm chem'd to the eyeballs, but it's not booze. [High: give urine.]
+206 [P] I can brew you a cocktail to flush the alcohol out.
+207 [P] You know what? I'm telling the Barlows. [Expose him.]
+208 [P] Let me think about it. [Leave.]
+220 [N] [You fill the sample cup for him.] Sun-walker, you... you golden, sun-eyed *saint*! Clean as a cave-spring. They'll never know! I'll pass, I'll pull the deep watch... oh, thank you. A Barlow don't forget a debt.
+221 [P] Stay out of the medical alcohol. [Leave.]
+230 [N] [You hand over your sample. Nathan sniffs it.] The heck have you been *takin'*, surfacer? This'll light up their test like a Shine-flare... Wait. It ain't *booze*, though, is it? They only test for drink. Aw hell, it's perfect! My piss'd hang me; yours'll just... concern 'em. Bless your poisoned bladder, sun-walker.
+231 [P] Good luck explaining the readings. [Leave.]
+240 [N] [You mix him a flush and talk him through drinking it down and running it out over the next hour. By the time the exam comes, his own water will test clean.] You... you can *do* that? Make *me* clean? It's workin', I can feel it! My *own* sample, an' it'll pass! Sun-walker, the Barlow kin owe you one, an' I'll see they know it.
+241 [P] Learn your lesson this time. [Leave.]
+245 [?] [You try to recall a flush that'd clear the alcohol, but the chemistry slips away from you. Brew it wrong and you'd poison the boy.]
+246 [?] [Leave it.]
+250 [N] [You tell the Barlow officers exactly what young Nathan did.] You... you *said*... I asked you for *help*... [The officers haul him off for discipline. He'll remember who did it to him.]
+251 [P] [Rules are rules. Leave.]
+300 [N] Deep watch tonight, sun-walker, clean an' clear, all thanks to you. What d'you need?
+301 [P] Nothing. Stay sober. [Leave.]
+900 [Pd] Okay. Bye.
+9800 [Pd] You look scared. Me help you.
+9860 [Pd] Me tell Barlows what you do. [Expose him.]
+7300 [P] So? What's wrong with that?
+7301 [Pd] Booze bad?
+7302 [N] Uh, medical alcohol. Drink's forbidden, the Barlows'd flay me! An' now there's the security exam, an' they take a... a *piss* sample, an' mine'll come back reekin' of it. You gotta help me pass!
+### byoldgat | MAP Old Gate = КАРТА Старые ворота | пол по прототипу: ?
+100 [D] You come down into the grave hollow. The air tastes of metal. The mountain's hot breath, the kin call it. Anyone else would call it a killing dose of rads. Graves stretch back into the dark, a thousand and more. Each one is marked. You read the nearest: KESLER. AULT. VANCE. HARROW. Surface names. Not a single trog name among them. Above them all, a great gate seals the old mine mouth. It is barred shut.
+110 [D] You wake with a dry mouth and don't remember walking here. The kin's fire-cellar meal, the offered bed... and then this. Cold rock and the metal taste of the mountain's hot breath. They carried you down into the deep workings and left you. At least they set you at the hollow's cold edge, not its center.
+111 [D] You come to face-down among the graves. Your joints burn with a sick, sunburnt heat. They drugged the meal and dumped you in the deep workings, and your luck laid you right at the hollow's core, where the mountain's breath is thickest. KESLER. AULT. VANCE. Surface names, all of them. Get up. Get out of the rads, before you become one more.
+### bypatric | Patch Coty = Пэтч Коти | пол по прототипу: м
+100 [D] You see a spare, precise trog with a healer's sure hands.
+101 [D] You see a lean older trog in a stained apron sorting bloodied instruments.
+102 [D] You see Patch Coty, the Belly's surgeon and head of the healing kin.
+110 [+/F] Ah, mind the instruments. They're sharper than the kin.
+111 [?] Everybody in this mountain is dying a little slower than the last. My job.
+112 [?] Hold still if you're hurt. Get the hell out if you're not.
+200 [N] A surfacer. Well. Your kind carry interestin' diseases, so keep your distance till I know which. I'm Patch Coty. I cut, I set, I close, I bury when I've failed. Head of the Coty kin. What's your business? I've little time an' less patience.
+9821 [N] Word reaches even the Belly. The surface has no use for you. Curious. The up-there throws out its more interestin' specimens. I'll not hold their verdict against you. What's your business?
+9822 [N] The surface prizes you, I hear. Well. Up-there's favor is a symptom I've learned to distrust. Keep your distance, an' be brief.
+201 [P] Oh, you're the surgeon here?
+202 [P] Is there work I could do for your kin?
+203 [P] You seem troubled.
+204 [P] Nothing, thanks. [Leave.]
+210 [N] Surgeon, physician, midwife's overseer, undertaker. In a settlement of a hundred souls a healer wears all the hats. I keep the kin alive in a place tryin' to kill 'em.
+211 [P] "Built for the radiation"? How?
+212 [P] Is there work I could do? [Ask about the quest.]
+220 [N] Hm, generations in the deep dark, breathin' the mountain's hot breath. The kin that couldn't take it died young an' childless. The kin that could had children who took it better. A hundred an' fifty years of that, an' you get us. Pale, green-eyed, blind in your sun, an' unbothered by radiation that'd rot a surfacer off his bones in a week. Henerd calls it a blessing. Deke calls it a curse. It's just what the dark selects for. Now, did you need somethin', or is my anatomy the entertainment?
+222 [P] Just curious. Thanks for the information. [Leave.]
+230 [N] Troubled. Hm. Sharp eye, for a sun-walker. ...It's my own household, if you must know. My children, Lance an' Alice. They're... not like the other kin's young. Things happen around them that I've no medical word for.
+231 [P] What kind of "things happen"?
+240 [N] Ailments without causes. Cures without medicine. I'll say no more of it to a stranger; I've said too much already. If the mountain's kind, it's nothin'. If it ain't... well. Did you want work, or not?
+241 [P] Yes, what do you need? [Ask about the quest.]
+242 [P] I'll leave it be. [Leave.]
+250 [N] Look at my infirmary! I close deep-works wounds with boiled hide an' prayer, an' I've no love for prayer. Proper Old World medicine don't wander into a cave on its own. If you range the wastes, sun-walker, bring me supplies, two doctor's bags an' a field medic's kit. With those I could save kin I'm buryin' now.
+251 [P] Two doctor's bags and a field medic kit. I'll find them. [Accept.]
+252 [P] Where would I find those?
+253 [P] Not my problem. [Leave.]
+260 [N] Well, traders carry them. The dead don't need them. Any settlement with a real doctor'll have a bag or two, if you've the caps or the nerve. That's your art, not mine.
+261 [P] Oh, all right. I'll bring them. [Accept.]
+262 [P] [Leave.]
+270 [N] Then go. Two doctor's bags, one field medic kit. Bring them and you'll have done more for the Coty kin than a season of well-wishers. I'll be here. I'm always here.
+280 [N] Not yet, then. Two doctor's bags and a field medic kit, sun-walker. Come back when your hands are full of medicine, not promises.
+290 [N] [You set the supplies on his table.] These are real. These are *good*. Know how many kin I've put in the grave hollow for want of exactly this? You've bought lives with these, sun-walker. Not favor. *Lives.* The Coty kin owe you, an' I don't say that to many. Nor twice.
+291 [P] Glad I could help. [Leave.]
+300 [N] The infirmary breathes easier for your walking in. What is it?
+320 [P] It's about the Fortesc children, and their father. I've proven who did this to them.
+330 [N] Hugo. You needn't say it. I've seen the blood-work myself, in Bibi's ledger, an' turned away 'cause I hadn't the spine to look. His own daughters. Those ruined babies. I'm head of the healin' kin, sun-walker, an' I've watched this under my own roof an' done *nothing*. A Coty has no writ over a Fortesc. Henerd would call it holy. The square would tear itself apart. God forgive me. What do you want of me?
+331 [P] Then take the writ you *do* have. You're a surgeon. Geld him. Make certain he can never sire another.
+332 [P] Nothing. Someone strong should just know the truth. [Report only.]
+340 [N] Then it's known. For whatever that's worth in a mountain too scared to act on it. Thank you for makin' me look, sun-walker. I only wish lookin' were the same as mendin'.
+350 [N] Yes. *Yes!* You're right. I can't exile him, I can't try him, but by God I can put him under my knife for a "growth" no one'll question. When he wakes, he'll never do this to a daughter of the Belly again. It ain't justice. But it's an *end*. Go, sun-walker. Leave Hugo Fortesc to me an' my best hand.
+351 [N] I... I want to. God knows I want to. But a knife on a kin in cold blood, my name gambled on it stayin' secret... I ain't got the nerve, sun-walker. Not on my own. Bring me a surer tongue than mine to back it, an' maybe. Maybe. But not like this.
+360 [P] Listen... it's your wife. Mary is planning to take your children and run to the surface. Tonight. And there's more you should know about why.
+370 [N] Run? To the... to the *surface*? With the children? I knew somethin' was... she's been so strange, whisperin' to them in the dark. Tell me everything, sun-walker. I'm her husband an' their *father*, an' I won't let her walk my babies into the wastes to die of her nightmares. What have you seen?
+371 [P] The children are psychic. Both of them, and Mary too. That's what she's running from. Your testing. [Tell him everything. This ends the escape.]
+372 [P] ...Nothing. I misspoke. Forget I said anything. [Back out.]
+380 [N] Psychic. My children. Then the tests weren't paranoia after all... It doesn't matter now. They stay in this mountain, where I can keep 'em alive an' hidden an' *mine*, not scattered into the wastes on Mary's visions. I'll stop her tonight, gently as I can. She'll hate me. But my children will be under this roof come mornin', breathin'. Thank you, sun-walker. You've saved their lives. Mary will call it somethin' else forever, but you have.
+390 [N] A surfacer... necrotic dermis, ambulatory, articulate. Fascinating. The kins change slow, down generations. You changed in *one* lifetime an' lived. I'm Patch Coty. I cut, I set, I close, I bury. Stay where I can study you, an' we'll get along.
+391 [N] *whistle* Now *there's* an anatomy! Muscle mass like that shouldn't be possible on a human frame. Which answers itself. It ain't a human frame anymore. I'm Patch Coty. I cut, I set, I close, I bury, though on you I'd need a bigger saw. Keep your distance till I know what you carry.
+900 [Pd] Okay. Bye.
+400 [N] You're bleeding. Sit on the stone, hands where I can see the wound. Talk after.
+401 [N] Venom. I can see it in how you're standin'. Sit still! Every step moves it along faster.
+402 [N] You've taken a dose. Down here we know the signs better than most. Sit; it can be drawn out, mostly.
+403 [N] Damn, you're drunk. I've set bones on drunker men, and they healed crooked. Sit until it wears off.
+911 [P] Put me on the table with you. I'll work a shift.
+912 [N] Patch lets you close for him twice, which from him is a commendation, and pays you out of the infirmary's own thin stock.
+913 [N] A poor shift. Patch says nothing at all, just redoes what needs redoing.
+914 [N] Somebody dies under your hands. Patch finishes, washes, and then says: "Down here we lose people. The trick is to stay someone who minds."
+915 [N] Patch shakes his head. "Nothing more today. Down here you learn to stop before your hands do it for you."
+916 [N] Patch looks up from the table and takes you in properly for the first time. "You've done this," he says. Not a question.
+9820 [N] Now *that* was a piece of work! Had no right to come out the way it did, an' you made it look easy. The ward is talking. Your pay, doctor, with interest.
+9860 [Pd] Mary take kids. Run up top. Tonight.
+9861 [Pd] Kids got mind-magic. Mary too. That why she run. [Tell him everything.]
+7500 [Pd] You got work? Me help.
+7501 [N] Work. Yeah. Bring me medicine, sun-walker. Two doctor's bags and one field medic kit. Two bags, one kit. Traders carry them. Can you hold that?
+7502 [Pd] Two bags, one kit. Me get.
+7300 [P] Uh, trying to kill them how?
+7301 [N] The dark rots the lungs. The deep works crush the bone. The Shine out on the canyon floor burns anything with the sense to fear it. We're built for the radiation, we Belly folk. Doesn't mean the rest of the mountain's kind.
+7302 [P] What does their mother make of it?
+7303 [N] My wife Mary swears it's nothin'. Swears it too quick, an' too often. I've told her I mean to examine them properly. She didn't take it well. But that's family business, not yours. Was there somethin' else?
+7100 [P] Forget it. I don't trust cave doctors.
+7101 [P] Undertaker too? Business must be good.
+7102 [P] Yeah. Cave freaks are entertaining.
+7103 [N] Is it. Stand a week in the Shine beside one of us, sun-walker, then tell me which of us is the damn freak.
+### byrandy | Randy Thayer = Рэнди Тейер | пол по прототипу: м
+100 [D] You see a young man crumpled on the cold stone, barely breathing.
+101 [D] You see a young trog on the far shore of the black lake, barely alive. His leg is bent wrong.
+102 [D] You see Randy Thayer, Deke's lost miner. He lies broken on the cold rock.
+110 [?] ...the ground... it ate 'em... the ground was hungry...
+200 [N] [You pick your way across the treacherous shore to the young miner. He's alive... just. At your touch he whispers.] ...took the middle passage... looked solid, the ground did... Bax went down first, then Corrie, then the ground just... *opened*... an' the black water took what the ground gave it... Don't... don't leave me down here in the dark... please... [Then he's out cold, too broken to walk, too heavy to carry back across the hungry ground alone. You'll have to go back for help.]
+201 [P] [He needs more than you can give him here. Go back for help.]
+210 [N] [Randy Thayer lies senseless where you found him. You can't carry him across the hungry ground alone.]
+211 [P] [Go back for help.]
+900 [Pd] Okay. Bye.
+### byring | Fighting Ring = Бойцовский ринг | пол по прототипу: ?
+100 [D] You see a flat stone at the edge of the glowing sea.
+101 [D] You see the judgment-stone, a worn slab of black rock jutting over the Shine.
+102 [D] This is the judgment-stone, where a sworn kin calls the match of rights.
+110 [D] Only a sworn kin may call the match of rights from the judgment-stone.
+200 [N] [You stand on the judgment-stone. Call the match of rights on a head and you challenge them at their own craft; win, and you command them. Best all five heads, and the square must obey, even when you say: we go up. Which head do you call?]
+201 [P] Barlow. Guardian of the deep. [The trapped-tunnel ordeal.]
+202 [P] Fortesc. Keeper of the faith. [The scripture ordeal.]
+203 [P] Logan. Feeder of the kin. [The hunter's ordeal.]
+204 [P] Thayer. Digger of the deep dark. [The Reckoning Walk.]
+205 [P] Coty. Mender of the kin. [The healer's ordeal.]
+206 [P] [Call the exodus. The five are bested. Command the kin to the surface.]
+207 [P] [Step down from the stone.]
+208 [P] [Return to the judgment-stone.]
+210 [N] [The Barlow ordeal is the dark: cross a Barlow-trapped run blind and come out whole. You find every plate and wire and set each one aside, and come out the far end untouched. Ephra's craft is yours now.]
+211 [N] [You go into the Barlow dark and trip a wire, and you're limping back the way you came. Come back when your hands are surer, or your feet quieter, or your eyes keener.]
+220 [N] [The Fortesc ordeal is the Word: out-argue the clergy on their own scripture, before the assembled faithful. You do, and if you've read what their "holy text" really is, you leave them nowhere to stand. The faith bends to you.]
+221 [N] [The Fortesc ordeal is the Word, and the Word defeats you: the clergy send you from the pulpit shamed. To win you'll need a sharper mind and a surer tongue, or the truth of what that "holy text" really is.]
+222 [?] [There is no Fortesc head to face; the clergy have no champion left. The Fortesc kin concede the match.]
+230 [N] [The Logan ordeal is the hunt: bring back richer meat from the Shine's shore than their best hunter can. You come back laden, and the Logan hunters yield.]
+231 [N] [The Logan ordeal is the hunt, and you come back from the Shine's shore lighter than their hunters. Learn the wastes better and call the hunt again.]
+232 [N] [Elsy's people have wanted the surface for a generation; when you call the match, they lay down their spears. "You're pushin' at an open door, sun-walker," she says. The Logans are yours.]
+240 [N] [The Thayer ordeal is the Reckoning Walk, out into the Shine against Deke Thayer: first to turn back loses. You never turn. Deke Thayer is the one who breaks and staggers back to shore. The diggers are yours.]
+241 [N] [You walk out into the Shine, and it's *you* who turns back for the shore while Deke Thayer stands and watches. Steel your body against the rads, or your nerve against the dark, and walk again.]
+242 [N] [The Reckoning Walk should have killed you. You are far too stupid to know that, so you simply keep walking, poking at the pretty green lights, until Deke Thayer, unnerved, retreats to shore.]
+250 [N] [The Coty ordeal is the mending: save a kin the Shine has burned past saving. You pull the dying back, breath by breath. Coty's craft is yours.]
+251 [N] [The Coty ordeal is the mending, and the burned kin dies under your hands. Sharpen your healer's art and try the ordeal again.]
+260 [N] [You stand on the judgment-stone with all five heads bested, by craft, by the blade, or by the grave. You call it: the Belly ends. The kin go up. The deep-down dark empties toward the surface, and the Belly becomes only a hole in the ground.]
+261 [P] [It is done. Lead them into the light.]
+280 [D] The match is over. The kin are already climbing toward the light.
+900 [Pd] Okay. Bye.
+### bysienna | Sienna Coty = Сиенна Коти | пол по прототипу: ж
+100 [D] You see a warm-faced midwife with careful hands.
+101 [D] You see a kind-eyed older trog woman.
+102 [D] You see Sienna Coty, the Belly's midwife.
+110 [+/F] Easy, now. Everything comes in its own time.
+111 [?] Half the kin in this mountain, I was the first hands to hold 'em.
+112 [?] Alex an' me, come the next dark-tide. Can you believe it, at my age?
+115 [+/F] [She is not humming today, or doing anything at all.]
+116 [?] There was going to be a wedding. There was going to be.
+200 [N] Well, look at you, sky-eyed an' travel-worn! Sit if your feet hurt; I've mended worse than feet. I'm Sienna, the kin's midwife. Somebody down here's got to be the one who ain't scared. What can I do for you, sun-walker?
+201 [P] You seem happy. That's rare down here.
+202 [P] You're a midwife? I'd like to know about that.
+203 [P] Nothing, thanks. [Leave.]
+210 [N] Ha-ha! Happy! Aye, I've a right to be, for once. I'm to marry Alex Barlow come the next dark-tide.
+211 [P] Congratulations, Sienna. Truly. [Leave.]
+212 [P] Tell me about being a midwife here. [Ask.]
+220 [N] Hardest, gladdest work in the mountain. The kin's blood runs thin an' close. Too close, if you ask me.
+221 [P] That's a good calling, Sienna. [Leave.]
+300 [N] Oh. The sun-walker. You'll not have heard. My Alex... my Alex is dead. Found in the deep run with his throat opened, an' whoever did it just... gone, like smoke. Nobody knows why. Nobody knows who. We were to be wed come the dark-tide. My boy keeps askin' when Alex is comin' round. I don't... I don't have the words for him yet. Forgive me, sun-walker. I've no kindness to spare today.
+301 [P] I'm so sorry. [Leave her to it.]
+302 [P] [Say nothing. Go.]
+400 [N] Back again? Sit a while if you like. There's always time for one more.
+401 [P] Just passing, thanks. [Leave.]
+410 [P] You keep looking at me like a ledger entry.
+411 [N] Because you are one, stranger. The best entry to walk in since the gate shut! Five families, one well. The kins marry the kins an' the babies come stranger every year.
+412 [N] Five families, one well. The kins marry the kins an' the babies come stranger every year.
+413 [P] For the kins, then. One night.
+414 [P] That's... not a ledger I want my name in. No.
+415 [N] [After. She marks a careful line in her records.] The kins won't forget, whatever the up-there does to you. There'll be a child in the Belly with your fire in it, an' the families will argue for a generation over whose line got improved. Walk well, stranger.
+416 [P] [Take your leave.]
+900 [Pd] Okay. Bye.
+370 [N] Oh, child. You're bleeding. Sit. These hands have caught babies and closed wounds, and one's much like the other.
+371 [N] There's poison workin' in you. I've drawn worse out of a mother mid-labor. Sit, an' let me at it.
+372 [N] You've been somewhere hot. I'll not lecture, but that dose wants seeing to before it settles in your marrow.
+373 [N] You've drink in you. I've delivered by lamplight with a father drunker still. Sit; it'll pass.
+420 [P] That's a woman in a bad way through that curtain. I can hear it. I've got a healer's training. Let me help you.
+421 [N] [The two of you turn the child that's come in wrong and pack the bleed that follows, until a thin, living wail breaks out.] She'll live. They'll both live! That was your doin' as much as mine. Alone, I'd have lost one of 'em tonight. I don't forget a debt like that. The canyon won't either.
+422 [N] [You do what you can, but your hands don't know this work. Sienna moves you aside and finishes it herself.] Peace, you tried, an' tryin' counts. Go on now. I need the room.
+423 [N] [You reach in at the wrong angle. The mother cries out, and Sienna's hand closes hard over your wrist.] No. No! Out, now, you'll cost her. [She shoulders you clear and bends back to it herself until the child is crying and the danger's past.] ...She's well. No thanks to that. Leave the birthin' to hands that know it.
+424 [P] [Step back and let her rest.]
+7300 [P] Tell me about this Alex.
+7301 [N] Oh, a gate-guard, younger'n me, solid as a post an' twice as sweet. God knows why he wants an old midwife with a half-grown son! Second time lucky, mebbe. My boy adores him. Don't that beat all?
+7302 [P] Hm, too close?
+7303 [N] I've caught more'n one poor babe that never should've been made the way it was made. But I've caught the strong ones too, an' put 'em in their mothers' arms.
+7304 [P] And the gladdest part?
+7305 [N] Ain't no sight in this world or under it like a scared cave-woman meetin' the child she was sure was dead. Best part o' the job. Worst part's the smell.
+7306 [P] What does that have to do with me?
+7307 [N] *You*... changed blood, *living* changed blood, the canyon's own gift walkin' on two legs. The mothers already drew lots. I ask plain. Will you give the kins a child-line? One night. No claim on you after.
+7308 [N] Sun-walker blood is new blood, an' new blood is the only medicine I can't brew. The mothers drew lots the day you walked in. I ask plain. Will you give the kins a child-line? One night. No claim on you after.
+7100 [P] A midwife? Keep your hands where I can see 'em.
+7101 [P] Marrying Alex? Poor guy. Does he know yet?
+7102 [N] Laugh, then. I've waited long enough to be glad of somethin'. I'll not let a sour sky-face spoil it.
+### bystevie | Stevie Fortesc = Стиви Фортеск | пол по прототипу: м
+100 [D] You see a watchful boy of ten guarding the smaller children.
+101 [D] A thin, wary boy who keeps his eyes on you.
+102 [D] Stevie Fortesc, the eldest. His face is lined and guarded, too old for a child's.
+200 [N] You're the outsider. Come to look at us too? Everybody comes to look at us. I'm Stevie. I'm the biggest. If you're going to be trouble for the little ones, you be trouble for me first.
+201 [P] Your family, your mother, your father. Tell me about them.
+202 [P] Hold still a moment. I only want to look at you.
+203 [P] You're a good big brother, Stevie. I'll leave you be.
+210 [N] ...You want to know about my daddy. Everybody wants to know about my daddy. The doctors ask. Mummy Fran says never tell. Mummy Zoe cries if I even start. He's Grandpa Hugo. That's the thing nobody's allowed to say. Grandpa's the daddy. For all of us, both mummies. I worked it out myself, from how they all go quiet. Nobody asks about *me*. They only ever ask about *him*.
+211 [P] [Leave him be.]
+220 [N] We're a family. That's all. We eat and we sleep and we mind each other, same as anybody. You should go find something else to look at.
+230 [N] [The eldest of the three shows it most: crowded teeth, too-close eyes, the small malformations of a line folding back on itself again and again. It did not begin with him. He is only the latest.]
+900 [N] [You don't test or measure him. You sit down on the floor.] You're not going to look at my teeth? Everybody looks at my teeth.
+901 [Pd] Who your mummy and daddy?
+902 [Pd] [Sit with him a while, then go.]
+903 [N] Two mummies. One daddy. And the daddy's the grandpa, Grandpa Hugo. You didn't already know it. You just wanted to hear *me* say it. Nobody ever wants to hear *me*.
+### bytally | Gatekeeper's Grave = Могила привратника | пол по прототипу: ?
+100 [D] You see a grave marked with a great iron key.
+101 [D] You see the oldest grave, set apart and marked with a rusted iron key as long as your forearm.
+102 [D] This is the first gatekeeper's grave, marked with the key to the gate he held.
+110 [D] You work the old grave open. Beneath a lid of slate, wrapped in oilcloth gone black with age, lies a ledger. The first pages are a roll of the old town, in a careful gatekeeper's hand. Beside each name, a single word. DOWN. DOWN. DOWN. And then, page after page: HELD. HELD. HELD. The turned-away far outnumber the saved. At the very back, in a shakier hand, one line: "The mountain did not choose. We chose. God forgive the bar these hands held down. -- E. Barlow, first of that name."
+111 [D] Bound into the back cover are the mining company's deep-claim maps, the deep veins and low works Deke Thayer sent you for. He'll get them wrapped in the worst thing the Belly owns.
+112 [D] The grave stands open, its slate lid aside. You've already taken the gatekeeper's Tally. Only bones remain.
+### bytecam |  =  | пол по прототипу: м
+100 [D] You see a lean, quiet dog.
+101 [D] You see a desert dog with too much patience in its eyes. Its collar tag reads: Byte.
+102 [D] The dog only looks at you. It makes no sound at all.
+### bytheres | Theresa Fortesc = Тереза Фортеск | пол по прототипу: ж
+100 [D] You see a young woman with a reed pipe round her neck.
+101 [D] You see a slight trog girl holding a little reed pipe like a charm against you.
+102 [D] You see Theresa, the minstrel. Her wide green eyes watch you like you're a snake.
+110 [+/F] A *demon*, come *down* the sun-hole! Out of the burnin'! KIN! KIN, a hell-thing's crawled in!
+111 [?] It wears a man-shape but it come from the light. Don't meet its sun-eyes, don't...
+112 [?] Back up your hole, up-there-devil! Back *up* it, to the fire where you belong!
+120 [+/F] [She keeps a wall between you and her.]
+121 [?] Talk to the heads, waste-walker. Not me. Never me.
+200 [N] I... I took you for a demon, come crawlin' down the sun-hole... but you're bleedin', an' demons don't bleed. So you're the *other* thing. A livin' surfacer. What do you *want* here in the belly of the world?
+201 [P] I mean you no harm. What is this place?
+202 [P] "The belly of the world"? Is that what you call it?
+203 [P] Relax. I only want to talk.
+204 [P] [Loom over her.] I want whatever I want, cave-girl.
+205 [P] Never mind. [Leave.]
+210 [N] Uh... this is the Belly. The mountain's belly. The kin have lived here since the great burnin', five families in the deep-down dark, an' we don't none of us go up top. The heads speak for us. I only sing. Please, go talk to a head an' leave me be.
+211 [P] Who are the heads?
+212 [P] Why is everyone so frightened of me?
+213 [P] Sorry. I'll leave you be. [Leave.]
+220 [N] The Belly. Aye. Some call it worse names up top, I'd wager. It's the only home the kin ever had. Now please, the heads. Not me.
+230 [N] You... you ain't tried to touch me. Or lie pretty. That's somethin'.
+231 [P] Huh. Why would lying "pretty" matter?
+232 [P] The heads, then. Who are they?
+233 [P] [Leave her be.]
+240 [N] Because the last up-there folk that come smilin' an' talkin' pretty... some of the wanderin' kin took her in, called her Sugar, called her *kin*. An' she weren't. She wore one of us like a coat an' meant murder the whole while. Pretty talk hides teeth, my mam says. So when a surfacer smiles down here, we see the teeth.
+241 [P] I'm not like her.
+242 [P] Smart kin. Who leads here?
+250 [N] Uh, Ephra Barlow keeps us safe. Henerd Fortesc keeps us holy. He's my kin-head. Elsy Logan keeps us fed. Deke Thayer keeps us diggin'. Patch Coty keeps us mended. Go to them. They'll know what to make of you. I surely don't.
+251 [P] Thank you. [Leave.]
+260 [F] KIN! GUARDS! Barlow! A surfacer's got teeth!
+270 [N] You... you're changed. Like us. But you come from *up there*, from the burnin' light. The old songs say the light kills the changed. You walked in it an' lived? What do you want down here, in the belly of the world?
+271 [N] You're... big. Changed-big. Not like the kins, but changed all the same. The up-there made *you* an' it still hates *us*? What do you want down here, in the belly of the world?
+900 [Pd] Okay. Bye.
+7100 [P] Quit whimpering and answer me.
+7101 [N] There. There's the teeth. I knew they'd show. Go ask the heads, surfacer. Not me.

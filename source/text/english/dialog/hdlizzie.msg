@@ -1,0 +1,1 @@
+{100}{}{Lizzie licks your hand and goes on about her business.}

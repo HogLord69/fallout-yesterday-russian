@@ -1,0 +1,222 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): AUTO=АВТО; Agility=Ловкость; Agnes=Агнес; All=Все; BACK=НАЗАД; Back=Назад; Can=Банка; Dead=Мёртв; Don't=Не пасс; Endurance=Выносливость; Goddard=Годдард; Good=Хорош; HOLODISKS=ГОЛОДИСКИ; Hit Points=Очки здоровья; Leave=Выйти; Mariposa=Марипоза; MediMatrix Particle Composer=Композитор частиц MediMatrix; Nina=Нина; Page=Стр.; Paul=Пол; People=Люди; Perception=Восприятие; Post=Столбик; READY=ГОТОВ; STATUS=СТАТУС; Still=Самогонный аппарат; Strength=Сила; Tank=Бак; The=Автомобиль; Well=Колодец; You=Вы
+### bdmedlog |  =  | пол по прототипу: ?
+100 [D] You see a medical-research terminal. Its screen still cycles through old case files.
+110 [D] You see one of the lab's archive terminals. The founders' medical logs are still on it.
+200 [N] (The founders kept careful logs, and the index still stands. Three headings were flagged long ago: BLUE FLU. FEV -- FIELD NOTES. CONTAGION SURVIVAL MODELING.)
+210 [N] (BLUE FLU.) A mild respiratory strain the founders logged out of the pre-war west. A month flat on your back, then gone. Except it wasn't quite gone. The follow-up notes track a cohort of recovered patients over years, and show a striking, unexplained rate of infertility afterward, clustered in the men. // The founding physician underlined one line twice: "The flu is the courier. The sterility is the message. We are looking at a virus that *ends* bloodlines, quietly, a generation at a time." There the pre-war notes stop.
+220 [N] (FEV -- FIELD NOTES.) The Forced Evolutionary Virus: the Mariposa strain, the thing that rewrote men into super mutants and the dying into ghouls. The dome never manufactured it, but it studied it obsessively, because FEV does what the founders feared most. It edits the human genome wholesale and makes the edit *heritable* and *durable*. // Page after page of the mechanism, in a careful, frightened hand. A margin note, underlined: "If a bioweapon ever comes for the germ-line, the FEV-altered will be the ones it cannot reach. They are already something else."
+230 [N] (CONTAGION SURVIVAL MODELING.) The newest flagged file isn't the founders' work. It's the current scientists', running the founders' models against the New Plague. The conclusion is a calm table. Baseline humans: catastrophic. Vault-sheltered populations: catastrophic, delayed. And in the last row: FEV-ALTERED (super mutants, glowing ghouls): PROBABLE SURVIVAL. Whoever ran the model added a single sentence at the bottom: "The meek do not inherit the earth. The monsters do."
+300 [P] [Blue Flu.]
+301 [P] [FEV research.]
+302 [P] [Contagion survival modeling.]
+303 [P] [Close the log.]
+304 [P] [Back to the index.]
+### bdmorgue |  =  | пол по прототипу: ?
+100 [D] You see a cold-storage records station between two banks of steel drawers.
+101 [D] You see a records station between walls of body drawers. Its count of occupied drawers is high.
+102 [D] You see the morgue's records station. You've read the ledger, and you know where the bodies went.
+103 [D] (You slide a drawer open. There's a person in it, old and cold and kept careful. The top of the head is opened and there's a neat empty place inside. You slide the drawer shut. You slide it shut again to be sure. You understand this well enough. You wish you didn't.)
+200 [N] (The station lights at your touch. Three records: an INTAKE LEDGER, a cold-storage map dense with occupied units, and a column of names all crossed through with the same thin line. The ledger's field headings: DONOR. STATUS. DESTINATION.)
+201 [N] (The station is as you left it. The ledger. The map of the drawers. The crossed-through names, waiting.)
+310 [N] (You open a drawer at random, then another, then stop.) They are the pre-war dead. The dome's own founders and staff, and important bodies trucked in during the collapse, kept flawless in the cold for two centuries. The skulls have been opened along the same clean line, and all are empty. Some of the drawers are labeled with titles instead of names. GENERAL. SENATOR. DIRECTOR. The dome was choosy about whose mind was worth keeping.
+320 [P] What does the ledger say?
+321 [P] Where did the newer ones come from?
+330 [N] (The intake ledger reads like a shipping manifest, because that is what it is.) DONOR: a name, or a number. STATUS: almost always "expired, harvested." DESTINATION... and you know these. THINK TANK: half the crossed-through names feed the aquarium of chattering brains downstairs. CODE-CONV / ROBOBRAIN: the ones wired into machine bodies. // And one older entry: "JAR, RESEARCH WING, per request of subject." A man who asked to be kept in a jar rather than a machine, and got his wish. The morgue is where the dome's minds are *stocked*.
+331 [P] The pre-war supply must have run out. Then what?
+340 [N] (You follow the ledger forward in time. The pre-war founders were a finite supply; the dome's appetite for minds was not.) The recent donors are younger. The STATUS field stops saying "expired" and starts saying "acquired." // Near the bottom there's a new column, in a hand you've seen before in Goddard's ugliest moods: SUPPLIER, and a price, in caps, per delivered body. The slaver Goddard won't quite look at when he mentions him... this is the far end of that man's route. This is where the people he sells stop being people and become DESTINATIONS.
+350 [N] (You read the surgical annotations with a physician's eye.) The early extractions were textbook. Post-mortem, unhurried, done by someone who plainly grieved each one. But the technique drifts. The later notes describe keeping the donor's blood oxygenated *during* the procedure "to preserve neural viability." You know what that means. Toward the end, the dome stopped waiting for its donors to be dead. The final annotation is a single word, pressed so hard into the entry it nearly deletes the line: "Enough."
+300 [P] [Open a drawer.]
+301 [P] [LEDGER] What was recorded here?
+302 [P] [INTAKE] Where do the bodies come from now?
+303 [P] [Read the surgical notes.]
+599 [P] Check another record.
+610 [P] [Close the drawer. Leave.]
+### bdnina |  =  | пол по прототипу: ?
+110 [D] You see Nina's tank. One of Presper's grad students sleeps behind the frosted glass.
+111 [D] You see Nina's tank, split open. She thawed when ZAX failed and didn't make it.
+112 [D] Nina sleeps in here, one of the young scientists, kept under on ZAX's watch.
+113 [D] The field on Nina's tank collapsed with ZAX. She thawed before anyone could reach her.
+121 [D] The tank is open, and the gel has drained out. Whoever slept here is out in the world again.
+122 [D] The tank is dark. The monitor holds one flat amber line.
+123 [D] Nothing in there needs your hands anymore.
+125 [P] [Work through the security programs.]
+126 [P] [Begin the revival sequence.]
+127 [N] One challenge layer folds. Then the second. The third gives up, and the wake sequence unlocks with a small chime. The doctor's lock is beaten.
+128 [N] The security programs shrug you off and re-arm. Whoever wrote these expected better minds than yours to try.
+129 [N] The console shrieks, a klaxon pulse that runs down the walls and into the floor. Somewhere below, something with treads begins to move.
+130 [N] OCCUPANT: NINA R. The vitals Agnes reads every morning scroll past, thin but holding. Beneath them, the same triple-challenged lock as the other tanks. Presper chose her too.
+131 [N] The sequence arms halfway and stops: STAGED REVIVAL REQUIRES ATTENDING PHYSICIAN. It reads your hands on the console and does not believe you. It is right not to.
+132 [N] Stage by stage you bring her up. Gel, lungs, heart, light. Her eyes open without panic, like a patient who trusted her doctors. Her first word is a question: "...Agnes?"
+133 [N] The revival runs clean, and at the threshold you stop. Her blood still carries the Zero strain; waking her body hands it straight back to the plague. You retune the tank to a deeper sleep instead. She can be woken the day there is a cure to wake her *into*.
+135 [N] The cascade stalls at the third stage and will not restart. You do everything right, twice, and it is not enough. The line goes flat. Somewhere upstairs, Agnes doesn't know yet.
+140 [D] Nina's tank is working harder than the others now. She's waiting on a cure.
+199 [P] [Step away.]
+### bdoproom |  =  | пол по прототипу: ?
+100 [D] You see an operating table under a ceiling cluster of folded surgical arms.
+102 [D] You see the dome's auto-surgeon. Its display reads STERILE. This is where the robobrains got their brains.
+200 [N] THIS UNIT IS STERILE AND READY. SERVICES: AUGMENTATION. NEURAL TRANSFER. CONSULTATION. NO APPOINTMENT NECESSARY.
+210 [N] CONSULTATION: This suite performed the Boulder program's neural extractions. Every brain in every robobrain shell came across this table. Also soldier augmentation: see catalog. 1,209 PROCEDURES PERFORMED. 1,207 SUCCESSFUL. THIS UNIT REMEMBERS BOTH EXCEPTIONS AND HAS CORRECTED THE FIRMWARE.
+220 [N] AUGMENTATION CATALOG: MILITARY PERFORMANCE SERIES. Stock remains for a handful of procedures. Anesthesia and a mandatory nap included in all pricing.
+230 [N] (Anesthesia. Darkness. A nap you didn't vote on. You wake with new cabling laid under old muscle. Make a fist, and the whole arm answers.) PROCEDURE COMPLETE: MYOFIBRIL LATTICE. LIFT WITH YOUR KNEES ANYWAY.
+231 [N] (You wake, and the world arrives in higher resolution. Edges are sharper. Across the room, you can read the serial number on the instrument rack.) PROCEDURE COMPLETE: OPTIC ENHANCEMENT. WARRANTY: 200 YEARS OR ONE PLASMA BOLT, WHICHEVER COMES FIRST.
+232 [N] (You wake feeling... regulated. Your heart keeps time like it's being paid for it. The long roads are going to be shorter now.) PROCEDURE COMPLETE: ADRENAL REGULATOR. PLEASE CONTINUE TO AVOID BULLETS WHERE PRACTICAL.
+233 [N] (You wake, and before you've decided to sit up, you already have. Your hands feel like they got a software update.) PROCEDURE COMPLETE: REFLEX BOOSTER. THIS UNIT ACCEPTS NO LIABILITY FOR CARD GAMES.
+234 [N] (The needles work for an hour, knitting a polymer lattice in under your skin. You feel very slightly more like the truck.) PROCEDURE COMPLETE: SUBDERMAL WEAVE. THE SENSATION OF INVULNERABILITY IS A SIDE EFFECT, NOT A FEATURE.
+238 [N] PRE-OPERATIVE SCAN COMPLETE. NO IMPROVEMENT POSSIBLE: THE SUBJECT IS ALREADY AT THE LIMIT OF THE HUMAN FRAME IN THIS AREA. THIS UNIT DOES NOT SELL WHAT IT CANNOT INSTALL. NO PAYMENT TAKEN.
+239 [N] PAYMENT REQUIRED IN ADVANCE: ARCHIVAL HOLODISKS ONLY. CAPS ARE NOT RECOGNIZED TENDER IN THIS FACILITY. THIS UNIT REGRETS THE POLICY AND WILL CONTINUE TO ENFORCE IT.
+240 [N] (You set the jar on the intake cradle. The machine reads its serial.) SPECIMEN RECOGNIZED: RESEARCH COLLEAGUE, PRESERVED 21--. CHASSIS AVAILABLE: ROBOBRAIN FRAME, ALCOVE 2, FUNCTIONAL. CONSENT VERIFIED FROM SPECIMEN. VERIFYING AGAIN: this unit does not move a mind on one yes. CONSENT VERIFIED. AWAITING OPERATOR CONFIRMATION.
+241 [N] (Four hours of surgery. The jar goes still. Then the robobrain in Alcove 2 flexes its treads, swivels its dome, and laughs BAJAR's loopy laugh through a brand-new speaker.) "Legs! Well... treads. Treads! All those years in a jar and I'd forgotten *doors* open for you when you're the one driving! Find me when you're ready to travel, colleague. We have *science* to do!"
+242 [N] (You set the jar on the intake cradle. The machine reads its serial, and the pause runs long.) SPECIMEN RECOGNIZED: RESEARCH COLLEAGUE. CONSENT CHECK: WITHDRAWN. THE SPECIMEN WILL NOT BE CARRIED BY THE HAND THAT ERASED THE THINK TANK. THIS UNIT DOES NOT MOVE A MIND WITHOUT A YES. PROCEDURE REFUSED.
+631 [P] [Begin the transfer.]
+250 [N] AFFIRMATIVE. This suite performed extraction, CODE alignment and chassis installation 1,209 times. ADVISORY: subjects who skip CODE alignment wake up *angry*. The program lost four technicians learning that. Chassis stock is the constraint. The working frames in the tunnels belong to ZAX's patrols, and they shoot back. Bring a functional chassis and a willing, or sufficiently anesthetized, volunteer for history's least popular retirement plan.
+260 [N] (You describe the corporal's sleeplessness. The arms swivel toward her, and a thin blue light walks down her face.) SCAN COMPLETE. DIAGNOSIS: RESIDUAL NEURAL TRAUMA, PATTERN CONSISTENT WITH A HOSTILE READ: a foreign process copied this brain and did not tidy up after itself. The rest-architecture is scarred; the subject cannot enter deep sleep. THIS UNIT REMOVED FOUR HUNDRED SUCH SCARS FROM ITS OWN EXTRACTION SUBJECTS. THIS REPAIR IS RESTORATIVE, NOT ELECTIVE. NO CHARGE. AWAITING OPERATOR CONFIRMATION.
+261 [N] (She's under before the anesthesia takes, sleeping like she's been denied it for weeks. The arms work in near silence for an hour. Then Chrissy's breathing goes slow and even.) PROCEDURE COMPLETE: DEEP-SLEEP ARCHITECTURE RESTORED. (She surfaces later, blinking.) "I slept," she says. "I actually... huh." SUBJECT WILL REST NORMALLY. WELCOME BACK, CORPORAL.
+605 [P] One of my companions can't sleep. Something got into her head and took it from her. Can you fix that?
+632 [P] [Let it operate on her.]
+599 [P] Back to the service menu.
+601 [P] What is this thing?
+602 [P] Show me the augmentation catalog.
+603 [P] I have a... patient. A brain in a jar. He calls himself BAJAR.
+604 [P] Could this thing put a person's brain into a robobrain?
+610 [P] [Step away from the table.]
+621 [P] Myofibril Lattice. (+1 Strength -- 6 holodisks)
+622 [P] Optic Enhancement. (+1 Perception -- 6 holodisks)
+623 [P] Adrenal Regulator. (+1 Endurance -- 6 holodisks)
+624 [P] Reflex Booster. (+1 Agility -- 6 holodisks)
+625 [P] Subdermal Weave. (+15 Hit Points -- 8 holodisks)
+29001 [D] You received medical implants at the Boulder operating room.
+9800 [Pd] What this thing?
+9801 [Pd] You got things you put in people? Me want one.
+9802 [Pd] Me got a friend in a jar. He wants legs.
+9803 [Pd] My friend can't sleep no more. You fix her?
+9804 [Pd] You not talk to me different.
+9805 [N] (The arms pause mid-fold.) CLARIFY: DIFFERENT FROM WHAT. // (You try again.) // NEGATIVE. THIS UNIT HAS ONE ADDRESS FORM. PATIENT. THIS UNIT PREDATES CURRENT PERSONNEL BY ONE HUNDRED AND EIGHTY-ONE YEARS. THIS UNIT DOES NOT ASSESS COGNITION. THIS UNIT ASSESSES: BLOOD PRESSURE. TISSUE INTEGRITY. PAIN RESPONSE. WHETHER THE PATIENT IS FRIGHTENED, WHICH IS RELEVANT TO DOSAGE. (The nearest arm extends, and its lamp comes on over you.) YOU ARE FRIGHTENED. THAT IS COMMON. LIE DOWN OR DO NOT LIE DOWN. THIS UNIT IS STERILE AND READY. // (It is a machine. It does not mean anything by it. It is still the only thing in this dome that has looked at you today and measured nothing at all.)
+9806 [Pd] Okay. Me not scared now.
+900 [Pd] Me go now.
+9820 [Pd] Me want to be strong. (6 shiny disks)
+9821 [Pd] Me want to see good. (6 shiny disks)
+9822 [Pd] Me want to be tough. (6 shiny disks)
+9823 [Pd] Me want to be quick. (6 shiny disks)
+9824 [Pd] Me want tougher skin. (8 shiny disks)
+9825 [Pd] Me feel good now! Bye.
+251 [N] DESIGNATE PATIENT. THIS UNIT WILL READ THE SUBJECT'S CODE ALIGNMENT BEFORE EXTRACTION. IF ALIGNMENT IS ABSENT OR HOSTILE, THIS UNIT WILL PROCEED ON REQUEST AND ADVISES: THE CHASSIS DOES NOT WAKE GRATEFUL.
+252 [N] (Hours you mostly cannot watch. Then the treads flex, the lamp-eyes find you, and the voice from the chassis is the one you already know. It knows you. It stays.)
+253 [N] (The extraction is clean. The waking is not. The CODE was never set, and the thing that comes up off the table is running on nothing but the surgeon's defaults: no bond, no restraint. It orients on the nearest warm shape. That is you.)
+254 [N] THIS UNIT CANNOT PROCEED. CHASSIS STOCK DEPLETED. FURTHER CONVERSIONS REQUIRE MATERIEL THIS UNIT NO LONGER HOLDS.
+255 [N] (The arms hold over the empty table and wait. There is no one here to lay down. Bring the patient to the room.)
+606 [P] I have a companion I want you to convert. Now.
+607 [P] Never mind. Not today.
+256 [N] ALIGNMENT ABSENT. NO PROFILE LOADED AT THE CODE SUITE. THIS UNIT WILL PROCEED ON REQUEST. ADVISORY, REPEATED: THE CHASSIS DOES NOT WAKE GRATEFUL.
+608 [P] Proceed anyway.
+609 [P] No. Stop. I'll load a profile first.
+290 [N] INVENTORY QUERY: MEDIMATRIX PARTICLE COMPOSER, AUTO-DOC SERIES. STOCK: ONE (1), RESERVED FOR THIS SUITE. RELEASE REQUIRES MAINTENANCE AUTHORIZATION OR A REQUISITION FEE OF THREE (3) HOLODISKS.
+291 [N] (Under a panel marked DO NOT, a maintenance shell. Four menus later the machine believes you are its technician.) AUTHORIZATION ACCEPTED. RELEASING SPARE. (A drawer slides out. The part is nested in foam.)
+292 [N] REQUISITION FEE RECEIVED. RELEASING SPARE. (A drawer slides out, the part nested in foam.) THIS SUITE THANKS YOU FOR YOUR CONTRIBUTION TO MEDICINE.
+293 [N] AUTHORIZATION REJECTED. THIS INCIDENT HAS BEEN LOGGED. THE REQUISITION FEE REMAINS THREE (3) HOLODISKS.
+611 [P] Do you keep spare parts? I need a MediMatrix Particle Composer for an Auto-Doc.
+612 [P] Let me into your maintenance menu. I'll authorize it myself.
+613 [P] Here. Three holodisks.
+614 [P] Never mind.
+9807 [Pd] You got doctor-box part? Glowy particle thing?
+9808 [Pd] Me give shiny disks.
+9809 [Pd] No want.
+7500 [Pd] Me want other thing.
+### bdoutfal |  =  | пол по прототипу: ?
+110 [D] The door is locked, and the lock won't give.
+### bdparti |  =  | пол по прототипу: ?
+100 [D] You see a research console behind a wall of leaded quarantine glass.
+101 [D] You see a console behind leaded glass. Something has sat slumped at its controls since the war.
+102 [D] You see the particle-beam console. The logs told you how its operator died. It still reads QUARANTINE.
+103 [D] (The screen is packed edge to edge with small glowing words, and a red one that blinks. You look at it until your eyes hurt. It does not turn into anything you can use.)
+200 [N] (The console boots slowly. A project header resolves: PARTICLE ACCELERATION / DIRECTED-ENERGY, BOULDER APPLICATIONS DIVISION. Beneath it, bright and red, a single word: QUARANTINE. Three files will still open. The rest are slag.)
+201 [N] (The console is where you left it: three readable files, one red banner, and a still chamber behind the glass.)
+310 [N] PROJECT. A directed-energy weapon, a particle lance meant to burn through power armor at a range no rifle could match. The early logs are proud; the dome had the reactor to feed it and the minds to aim it. They fired it exactly once, at a slab of salvaged plate. The entry describing that shot is four words long: "It went straight through." After that the tone changes. They start writing about shielding.
+320 [P] Who was working it?
+321 [P] Why is the room sealed?
+330 [N] OPERATOR. The thing at the firing station is... was... a person. One of the dome's first CODE conversions, a brain lifted out of a dying volunteer and wired into a robobrain chassis, because a machine's hands don't shake and a machine doesn't mind sitting a meter from an unshielded accelerator. // It has a name earlier in the file. After the conversion, the log only calls it "the operator." It was still at the controls, waiting for a firing order, when the shielding let go. It could not leave. No one came.
+331 [P] So what sealed the room?
+340 [N] INCIDENT. The last full entry is a maintenance chief's, and it is very calm. The magnetic bottle that held the beam's core had been degrading for weeks; on the ninth firing test it failed, and the chamber took a radiation dose the log records as "not survivable, not clearable." The operator was already inside and could not be moved. The chief's recommendation was one line. Weld the door, mark the glass, and never open it again while anyone in the dome wants children. They did.
+350 [N] (The raw telemetry under the summary tells a story the summary softened.) The bottle failure wasn't a surprise. Three engineers had flagged it and been overruled. The weapon was the thing at Boulder that might matter to the war, and the man who could have stopped the test wanted it to matter. // The final annotation is a physicist's, unsigned: "We can rebuild the shielding. We can convert another operator. We can fire it a hundred more times. I have recommended that we do none of these things. A dome that survives by building better ways to burn people is not a dome worth surviving in. Let it stay behind the glass." Someone agreed with her. The room was never reopened.
+300 [P] [PROJECT] What was being built here?
+301 [P] [OPERATOR] What's that at the controls?
+302 [P] [INCIDENT] Why is this chamber quarantined?
+303 [P] [Read past the summary into the raw telemetry.]
+599 [P] [Open another file.]
+610 [P] [Log off and step back from the glass.]
+### bdpaul |  =  | пол по прототипу: ?
+100 [D] You see a wiry young man pacing by a terminal and flipping a box of Mentats.
+101 [D] You see Paul, the twitchy grad student.
+102 [D] You see Paul, a gaunt, wired grad student, flipping Mentats in his hand and glancing at his code.
+200 [N] Paul, that's me. And who might you... no, wait, hang on, I've nearly... gone. Lost it. Hell, it's fine, it'll come back, they always come back. Who are you? You're new. New is data.
+201 [N] Oh. You. Good. Ask me something. Keeps the other channel quiet.
+203 [N] Next one. Quick, before the other channel starts up again.
+599 [P] Let me ask you something else.
+610 [P] I'll leave you to it.
+601 [P] Who are you, exactly?
+602 [P] What's down in the deep levels?
+603 [P] You spend all your time down there with them. Why?
+604 [P] Uh, is something wrong with ZAX?
+605 [P] Is there anything down there deeper than the sleepers?
+606 [P] Could that cold-sleep tech put someone under until it's all over?
+210 [N] Me? I see the sense in things. Everyone else sees a broken world; I see laws. Invisible forces, all of it reducible to numbers. A magnetic field holds plasma, and a butterfly's wing tips a hurricane a world away. People too.
+220 [N] You really don't know? Down in the deep levels. Chambers of them. Tanks, rows and rows, a person sleeping in each. Presper's people. The ones who wouldn't join him, and the ones he... selected.
+230 [N] Because one of them is her. I don't even know her name. Number eleven, the console says, but that's not a name, is it? I watch her sleep. She's the most peaceful thing I've ever seen, and I've never had peace, not for one hour of one day. // I told you. I've never dreamed. And she's the closest thing to a dream I've ever been near. I can't wake her; waking her would kill her, and I'd sooner die myself. // So I sit with her. I do the math and I sit with her and I think... there. That's the theory. That's the one law. Her.
+631 [P] You're talking about joining her, aren't you.
+240 [N] Yes. The tanks don't kill you. They keep you. I'd lie down beside her and go dark, the way I always do, except this time I wouldn't come back up alone. No dreams. I've never needed dreams. Just her, and an end to this screaming clever head of mine. I asked Xian to help me. She wouldn't. She cried, actually, which I didn't model correctly at all. But it's the right answer. I've checked it a hundred ways. It's the only variable that resolves.
+632 [P] Listen to me. This isn't the answer.
+633 [P] If that's truly what you want... I can make it happen.
+241 [N] (You talk. Not cleverly, honestly. About the theory he hasn't found yet. About how a mind that's never dreamed has everything still ahead of it. About her, and how she'd not want to be the reason a light went out.) Huh. That's... that's a variable I didn't weight. Maybe the theory's still out there. I'll keep looking a while longer. Thank you. I didn't have that number.
+242 [N] Sure. Sure, you're probably right. It's a nice thought. (He isn't convinced. You'll need better words than these, and soon.)
+243 [N] It's arranged. Soon. Don't look at me like that. You're the one who understood. You gave me the one thing nobody else would. Peace. I won't forget it, right up until I forget everything.
+244 [N] Still awake. Still here. Still looking for the theory. That's your doing. Don't make me regret it, and I'll try not to either.
+250 [N] You understand. Nobody else did. Not Xian, not Agnes. They all wanted me to keep screaming just to keep them company. Thank you. I'll go to her now, and I'll finally be quiet.
+260 [N] Oh, that's just arithmetic, and bad arithmetic at that. ZAX has a fixed store and a runaway process chewing through it, and the curve only bends one way, down to zero. At zero, ZAX starts overwriting itself to keep breathing, deleting a hundred years of research a page at a time, and when there's nothing left to delete, it dies, and the dome dies with it. Feed it storage. Holodisks, a datacan, anything. It's the least interesting damn problem in this building and it's the one that'll kill us first.
+270 [N] Ah. You *have* been paying attention. The Think Tank. Deeper even than the sleepers. Brains, just brains, floating in tanks of fluid. The first people they tried the CODE on, back when.
+280 [N] You? Under the ice, until Presper's storm blows over? The tanks could do it. Physically, easily. But think it through. Those are *Presper's* tanks, wired into *Presper's* security, and a sleeping enemy is a convenience. He wouldn't thaw you. He'd just... switch you off, sometime while you slept, and you'd never know the difference. But it's your equation. If you ever decide the answer is to sleep through the end of the world, I'm the one who knows how the tanks work.
+281 [P] [Then do it. When his storm comes, put me under. I'll sleep through it and wake to whatever's left.]
+251 [N] All right. When it comes, I'll walk you down myself and set the tank with my own hands. I don't know if anyone wakes you. That's the wager. But if the alternative is standing in the fire... Lie down, wanderer. Let the cold take it from here. (The world goes white and very, very still.)
+640 [N] Paul, that's me, and who might you... Whoa. FEV expression, has to be, look at the muscle grouping... sorry, sorry, rude, I know, it's the tats talking. I'm nearly there on something, hang on... no, wait, *you're* more interesting. What do you need?
+641 [N] Paul, that's me, and who might you be? No, don't... I'm nearly there, hang on... Ghoul. Cellular necrosis, arrested. How does the brain keep... I've wondered for *years* how the brain keeps up. Sorry. Hi. What do you need?
+900 [Pd] Me go now.
+9800 [Pd] You go down there all the time. Why?
+9801 [Pd] You want to go in the box with her.
+9802 [Pd] Wait. Last night me dreamed me was a bird, but me was still me, and me still had me boots on. Then the boots got too heavy and me woke up. You want me to tell you another one?
+9803 [N] ...Your boots. You had your *boots* on. Nobody's ever told me one. Agnes explains them. Xian says it's just your brain sorting the day. Goddard says it's noise. // They all tell me what a dream *is*. Not one of them has ever just... told me one. She's in there doing it right now. Every night, for two hundred years, and it costs her nothing, and I'd have to die a little to get in beside her and I still wouldn't have *one*. // Tell me another. Tell me a stupid one. I'll stay up for that. ...I'll stay up.
+9804 [Pd] Okay. Me got lots.
+750 [N] Don't just stand there! ZAX is dead. Dead, you get it? The doors are open, they're in the halls, I can hear what they're doing and I am *not* ending like that. You did this. You, or your clock, or whatever ran out... I don't even give a damn whose fault it is anymore. I just want a door that locks. There aren't any. There aren't any left.
+751 [P] [Nothing you can do. Go.]
+7300 [P] Huh. People too? How so?
+7301 [N] You think you're free? You're a differential equation that hasn't solved itself yet. There's one law that ties all the other laws together, and I'm going to find it. Thirty-six hours at a stretch, whatever the hell it takes.
+7302 [P] Do you ever switch off?
+7303 [N] You want to know the funny part? I've never dreamed. Not once. Everybody else gets a little chaos every night, for free. I just... go dark, and come back.
+7310 [P] What's he keeping them for?
+7311 [N] I think he froze them for his shining new world, and left them here dreaming, if they dream at all. ZAX watches over them. His security's locked around the tanks like a fist, and if you force one open wrong, the sleeper inside just... stops.
+7312 [P] You've been down there yourself?
+7313 [N] I found them. And I found something else while I was down there counting. ZAX is eating itself. Its own memory, byte by byte, just to keep the lights on. But that's the smaller tragedy.
+7320 [P] What became of them?
+7321 [N] Well, some went mad and got poured into robobrains. The rest are down there still, conscious, CODE'd into a kind of endless sleep. And what keeps *me* awake is this. You could connect them to ZAX.
+7322 [P] Connect them? What would that do?
+7323 [N] Hmm. Twenty-five human minds in parallel. They'd finish the great calculation in an afternoon. It would also burn them all to nothing.
+7324 [P] Conscious? Do they want anything?
+7325 [N] Do you know what they ask for, when you listen close? To taste something. Nuka-Cola. Mentats. The world, one last time.
+7326 [P] Who would do that to them?
+7327 [N] Presper would spend them like pocket change. So would some of the others here, probably, if it saved ZAX. Don't let them tell you it's not murder.
+7100 [P] Lay off the Mentats, kid.
+7101 [N] Lay off... no. The Mentats keep the noise in one straight line. Take them away and you get the *other* channel. You'd like that one even less.
+7102 [P] Fine. Different question.
+7103 [P] Invisible forces? Like the smell coming off you?
+7104 [P] Watching a frozen girl sleep? That's creepy.
+7105 [N] Creepy. Yeah. Xian picked a kinder word and meant that one. You both missed the point. You just missed it faster.
+7500 [Pd] Me ask other thing.
+7501 [Pd] What down deep under here?
+7502 [N] Okay. Slowly. Way down under us there are tanks, rows and rows of them, and a person asleep in every one. Cold sleep. They don't wake up and they don't get old. Presper put them there. His people. Got it? Good. That's all.
+7503 [Pd] Me sleep in cold box too? Till bad stuff over?
+7504 [N] You? In a tank, until Presper's storm blows over? The tanks could do it, easy. But listen. They are *Presper's* tanks. He might never wake you. He might just switch you off while you sleep, and you would never know. If you still want it, I know how the tanks work. Your call.
+7505 [Pd] Yes. Put me in cold box when storm come.
+7506 [Pd] No. Me stay awake.
+9000 [?] *Spend* them? Those are my colleagues! Twenty-five brilliant minds, and he talks like they're bottle caps. Ha! Well. I'm not laughing.
+### bdpipcls |  =  | пол по прототипу: ?
+100 [D] You see a big drain pipe.
+102 [D] A heavy riveted hatch shuts the drain pipe. It has been locked from the inside.
+110 [D] The hatch won't budge. It has been locked from the inside.
+111 [D] There's no lock on this side to work on. The hatch has been locked from the inside.

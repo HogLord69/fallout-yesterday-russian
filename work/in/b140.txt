@@ -1,0 +1,330 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bear=Медведь; Beatrice=Беатрис; Black=Чёрное; Bloomfield Space Center=Космический центр Блумфилд; Bomb=Бомба; Boot=Ботинок; CONTROL=УПРАВЛЕНИЕ; COPY=КОПИЯ; Caesar=Цезарь; Canyon=Каньон; Contact=Контакт; Don't=Не пасс; Done=Готово; Exit=Выход; Gate=Ворота; Generator=Генератор; Good=Хорош; Grand Canyon=Гранд-Каньон; Guard=Охранник; Jillian=Джиллиан; Job=Джоб; LOAD=ЗАГРУЗИТЬ; Leave=Выйти; Mainframe=Главный компьютер; Otto=Отто; Raiders=Рейдеры; Reactor=Реактор; Robot=Робот; Rusty Hook=Ржавый Крюк; Sid=Сид; Start=Старт; Still=Самогонный аппарат; The=Автомобиль; Victor=Виктор; Well=Колодец; You=Вы
+### sclnccmp | Launch Code Console = Консоль кодов запуска | пол по прототипу: ?
+102 [D] The faded label next to the monitor seems to read "Mission Control".
+103 [D] The monitor displays a whimsical message: Don't forget your space suit, cowboy!
+104 [D] The monitor flashes a message: **Docking Clamp Control CRITICAL FAILURE!** Manual diagnostics required at Launchpad 01. Please perform an onsite check immediately.
+106 [D] The launch sequence halts: GUIDANCE ERROR: NO TARGET COORDINATES. The Hermes-XIII is flight-ready, but B.O.M.B.-001's orbital position is not loaded. Those coordinates were held aboard B.O.M.B.-002, the satellite lost over the Grand Canyon.
+107 [D] The launch sequence halts: GUIDANCE ERROR: NO TARGET COORDINATES. The Hermes-XIII is flight-ready, but its flight computer is still blank. The coordinates you pulled from B.O.M.B.-002 have to be loaded at the Mission Control access-codes workstation.
+230 [N] Recovering from emergency shutdown... Performing hardware diagnostics... errors found.  Checking for local boot routine... found. Checking network connectivity... no connection found. Boot? Y/N
+231 [P] [Yes]
+232 [P] [No]
+260 [N] The screen is just showing static. The power is off.
+261 [P] [Leave and find a way to restore power]
+290 [N] [The computer hums and grunts] ...Boot successful. Login?
+291 [P] [Login with your Mission Control credentials]
+292 [P] [Administrator Override]
+293 [P] [Login as Guest]
+294 [P] [Hack the Mainframe]
+295 [P] [Exit]
+320 [N] Login?
+321 [P] [Login as Administrator]
+350 [N] Welcome to Bloomfield Space Center Network. Command?
+351 [P] [Workstation Details]
+352 [P] [Enter Launch Codes]
+353 [P] [Logoff]
+355 [P] [List Launch Details]
+380 [N] Workstation ID: Mission Control Launch Codes
+381 [P] [Back]
+440 [N] Access denied.
+470 [N] The list is empty.
+500 [N] [There's a record of Hermes-14 rocket taking off for B.O.M.B.-001 space station. The passenger list includes Dr. Victor Presper and his party. It seems to have been a one-way trip.]
+530 [N] Launch requirements failure. Aborting! Please check with Mission Control Access.
+410 [N] Guest login refused. This station is for registered use only. Last Login: 00PJ@BSCnet:HQ
+356 [P] [Query: Hermes-XIII Launch Authorization]
+357 [P] [Personal Log: V. Presper]
+560 [N] HERMES-XIII LAUNCH AUTHORIZATION REGISTRY: Main engine ignition requires a two-part authorization sequence. NO LOCAL COPY RETAINED. Custodian of record: Dr. Willem CLARK, Chief Scientist, Nuclear Ordnance R&D, Los Alamos Nuclear Testing Facility, NM (cross-ref: "the Reservation"). NOTE (10/2076): facility placed on reserve status, personnel roster frozen. Direct all authorization requests to the custodian of record.
+600 [N] The codes take. Below your feet, fuel pumps shudder awake. Then the console scrolls the flight plan: FUEL LOAD: LAUNCH + DOCK ONLY. RETURN: N/A. Enough thrust to reach B.O.M.B.-001 and lock on, nothing to bring anyone home. Whoever rides this rocket up is not riding it down.
+601 [P] [Wave them aboard. Anyone who'll come, comes.]
+602 [P] [Climb up alone. No sense in all of us dying out there.]
+603 [P] [Step back from the console. Not yet.]
+604 [N] All of them fall in behind you. They'd follow you anywhere and back, if there were a back.
+605 [P] [Board the Hermes-XIII.]
+606 [N] You climb the gantry alone. Behind you the launchpad empties. Better they live out their days down here than freeze beside you in orbit. The airlock seals.
+607 [N] You put it to them plainly. This is a one-way trip. Some nod. A few hang back. You can lift off with only the willing, or hold off and let the reluctant ones say their piece, so you know who still needs bringing around.
+608 [P] [Launch with only the willing.]
+609 [P] [Hold off. Let the reluctant ones speak.]
+610 [P] [Start up the gantry.]
+611 [N] You climb the gantry stairs with the willing ones close behind. The airlock cycles and seals with a pneumatic sigh.
+612 [N] There's only so much room up there. Six seats, you and five others, and %d of your companions mean to come. Someone will have to stay on the ground.
+613 [P] [%s stays behind.]
+614 [N] The ones you've asked to stay step back from the gantry. The rest fall in behind you.
+620 [F] My vengeance belongs to this earth, not that cold void. I'll not die in the black with Caesar still breathing.
+621 [F] Nein, herr. Otto builds maschines to keep men alive, not to ride one into the grave. Otto stays on the ground.
+622 [F] I've done a lot of walkin', boss, but I ain't walkin' into a damn coffin with rockets strapped on. Go on without me.
+623 [F] Strap inta a bomb an' die for ya? Da hell I will. I never swore ta throw my life away.
+624 [F] I didn't come all this way to watch you die out there, and I'm not brave enough to die with you. Don't ask. Please.
+625 [F] Jack scared. Up there is no ground, no comin' back. Jack no wanna go where Jack can't come home. Jack stay.
+626 [F] No, no, amigo. Hell, I already half-died once. I ain't ridin' that thing up to finish the job. I stay here, eh?
+627 [F] I just got my freedom back. I'm not spending it dying in a tin can on a trip that only goes one way.
+628 [F] Mi spend years chasin' a ghost. Mi nah trade the rest o' mi life fi become one. That rocket nah comin' back.
+629 [F] Beatrice keep bad people out. Beatrice no go up in sky to die. Sky got no door to keep. Beatrice stay.
+630 [F] I've walked away from every fight that wasn't mine, and this one's a one-way ticket. Lift off without me.
+631 [F] I... I got two wives an' seven kids waitin' on me. A one-way trip to the stars ain't in the Lord's plan for me. I can't.
+632 [F] Up *there*? With no way down? I never signed on to *die* for this! No. No. I'll wait right here, thanks.
+633 [F] I clawed out of one cage; I won't seal myself in another with the fuse already lit. I stay on the ground.
+634 [F] I must decline. A one-way ascent is a debt with no repayment, and I've not decided you're worth dying beside.
+635 [F] A warrior picks ground he can fight on. Up there's only falling that never stops. My feet stay on the earth.
+636 [F] 'THE SERVANT IS NOT ABOVE HIS MASTER', yet this servant declines the appointment! No return trip is scheduled. Job stays grounded.
+637 [F] That trip's an equation that only solves to zero. Some sums I won't sit inside. Add it up without me.
+638 [F] I've already got one war I don't sleep over. I'm not dying in the next one for a mission with no ride home.
+639 [F] I have sworn one life-debt, but I'll not fling my life into the void on a road that does not return. Forgive me.
+660 [F] Die at your side? I've watched you become the very thing I hunt. Take your rocket and your rot elsewhere. I am done with you.
+661 [F] Nein. Otto has seen how you treat those who help you. Otto does not die for such a person. Go. Otto keeps a kinder memory of you than you earned.
+662 [F] I've followed some sorry-ass excuses for leaders, but I draw the line at dyin' for one. You burned that bridge yourself. Go on.
+663 [F] Die for *you*? After the way ya done me? Ha! Ya can rot up there alone, an' good riddance to ya.
+664 [F] I used to know you. I don't anymore. And I am *not* dying for whatever you've turned into. Go. Just go.
+665 [F] You hurt Jack. You be mean to Jack. Jack no die for mean person. Jack stay. Jack no like you no more.
+666 [F] Chinga, amigo. You treat me like dirt an' now you want me to *die* for you? No. Rot up there by yourself.
+667 [F] I've been owned before. I won't be spent like a thing by you, too. Die for your one-way plan? Not a chance. We're done.
+668 [F] Yuh show mi yuh true face, an' it uglier than mine. I an' I nah dead fi the likes o' yuh. Fly, an' fly alone.
+669 [F] You bad. Beatrice keep bad people out. Beatrice keep *you* out. Beatrice no die for bad person. Go away.
+670 [F] I've stuck with some cold operators, but you've got a special kind of chill. Dying for you? Nope. That's where I get off. Lift off alone.
+671 [F] The Lord says forgive, but He never said follow somebody like you into the grave. I've seen what you do. No. I won't.
+672 [F] You've dragged me through *hell* and now you want me to *die* for you?! No! Not for you, not ever! Fly your death-trap yourself!
+673 [F] I've catalogued exactly what you are, and it's not a reaction I'll give my life to. Seal yourself in that tomb alone. I'm out.
+674 [F] I extend you a last courtesy, honesty. I'd not cross the road to save you, let alone the sky. Go. Do not look back for me.
+675 [F] I watched your feet, and they walk a crooked road. I don't die for crooked. Take your rocket. Leave me the earth.
+676 [F] 'DEPART FROM ME, YE THAT WORK INIQUITY.' Matthew 7.23. This unit will *not* accompany you. No return trip, and no forgiveness.
+677 [F] I ran the numbers on you, an' you come out negative every column. I don't spend my last charge on a debt like that. Solve it alone.
+678 [F] I'm not adding my name to your body count. Go die on your own dime.
+679 [F] I swore my life-debt to someone I no longer see in you. I take it back. I'll not follow you into that dark, nor any other. Go.
+700 [N] Log Entry - Launch Authority. Date: [Date Redacted]. Tibbets burned eight days ago. The Battalion holds the road west, and Hermes-14 stands fueled on the pad. Tomorrow I go up. // The station's launch authority is the last true obstacle. It is a lattice of failsafes written by frightened men to stop a frightened man from doing exactly what I intend. It will yield. My estimate is thirteen years from the day Tibbets burned, and I suspect I am being generous to its authors. Thirteen years. I have mourned New York for two centuries; I can spare it thirteen more. Coleridge holds the ground below until then. Dr. Victor Presper out.
+### sclpctrl | Turret Control Trigger = Спуск управления турелями | пол по прототипу: ?
+100 [D] You slip through the control room door without a single turret, robot, or guard the wiser. The generator and security computer are yours. (Bonus experience)
+101 [D] You reach the control room, though after that racket, the turrets and guards on the launch pad know exactly where you went.
+### sclpsec | Launch Pad Security Computer = Компьютер охраны пусковой площадки | пол по прототипу: ?
+100 [D] You see a security computer terminal.
+102 [D] You see a hardened pre-war workstation. The screen reads: BLOOMFIELD SECURITY CONTROL: AUTOMATED DEFENSE GRID.
+104 [D] It's a hardened workstation, dead since the generator went. The screen is flat gray.
+400 [D] The screen stays dark no matter what you press. Whatever this terminal could once command died with the generator.
+200 [N] BLOOMFIELD SECURITY CONTROL. This terminal governs the automated defense grid: perimeter turrets, unit IFF, threat designation. AUTHORIZATION REQUIRED. >
+201 [P] [Jack in and go to work on the authorization.]
+202 [P] [Step away from the terminal]
+210 [D] ACCESS DENIED. The lockout resets with a little chime. You'll need to learn more before you try that again.
+211 [D] ACCESS DENIED. INTRUSION COUNTERMEASURES ENGAGED. The terminal shrieks a klaxon burst, and somewhere above you hear servos swiveling toward the control room. So much for subtle.
+212 [D] ...ACCESS GRANTED. The old military encryption gives way, and the defense grid comes up on the screen.
+300 [N] SECURITY CONTROL: Defense grid online. Turret battery: ACTIVE. IFF table loaded. Command? >
+301 [P] [Shut down the launch pad turrets]
+302 [P] [Reprogram turret targeting: designate security robots and military personnel as HOSTILE]
+303 [P] [Restore normal turret operation]
+304 [P] [Logoff]
+310 [D] One by one, five turret status lights blink from green to gray. Outside, five gatling guns sag on their mounts and go still. That's five fewer things on the launch pad that want you dead.
+311 [D] You swap two columns in the IFF table and commit. Outside, servos whine as the launch pad turrets swivel away from you, onto the security robots and the NCR patrol routes. This should be worth watching from a safe distance.
+312 [D] The IFF table reverts and the turret battery cycles back to normal operation, none the wiser.
+313 [D] You open the IFF table and hit a wall of layered military encryption, checksums nested inside checksums. Shutting the grid down is one thing; convincing it that its own robots are the enemy is quite another. This is work for a master of science.
+### scmflamr | Mega-Flamer = Мегаогнемёт | пол по прототипу: ?
+100 [D] You see the mega-flamer: a rocket engine bolted to a truck bed with a firing console.
+102 [D] It's a rocket engine, a brahmin-sized fuel tank and a jury-rigged firing console. It is aimed across the yard.
+200 [N] The mega-flamer sits half-finished. Loose hoses and an empty tank. It won't fire like this.
+201 [P] [Step away]
+210 [N] The console is scorched, and the yard beyond is gray ash and blackened bone.
+220 [N] The mega-flamer stands ready, nozzle aimed out over the Rusty Hooks' yard. The firing console is under your hand.
+221 [P] [Round up the Hooks for a "demonstration" of the mega-flamer.]
+222 [P] [Light them up.]
+223 [P] [Leave it.]
+240 [N] You call the gang over for a grand unveiling, the deadliest weapon in the wastes, first look for the loyal. They come grinning and crowd in close along the nozzle's line, elbowing for the front row. Perfect.
+242 [P] [Not yet.]
+260 [N] You start into your pitch, but the words come out crooked. "...The hell you want us all bunched up for?" One of the Hooks spits, eyeing the nozzle, then you. They drift back to their posts, muttering. They won't fall for that twice.
+261 [P] [Say nothing more]
+280 [D] You throw the switch. The rocket engine screams to life and fire roars out across the yard. Screams... brief ones. When the smoke thins, there is nothing left of the Rusty Hooks but smoldering ash. Good fun for the whole family.
+281 [?] [Step back from the console]
+282 [?] [Done]
+290 [N] The firing console is dead. Not broken. Stripped. The rocket engine's been unbolted off the truck bed and hauled away, and Battalion salvage tags are wired to the empty mounts. A garrison trooper mutters that their science officer wanted "the propulsion unit" for study. Break the Battalion's hold on this town, or their scribe, and the engine can go back where it belongs.
+291 [P] [Step back from the gutted console]
+283 [N] The Hooks crowd in close and grin up at the nozzle, waiting for the show. Your hand is on the switch.
+284 [P] [Throw it.]
+### scpexit | Parking Structure Exit = Выход из паркинга | пол по прототипу: ?
+100 [D] You emerge from the parking structure without a scratch. (Bonus experience)
+101 [D] You emerge from the parking structure, battered but through.
+### scpgen | Turret Power Generator = Генератор питания турелей | пол по прототипу: ?
+100 [D] You see a running pre-war power generator.
+101 [D] You see the blackened, smoking wreck of a power generator.
+102 [D] You see a caged generator cabled to every turret and the security computer. Kill it and they all die.
+103 [D] You see a blackened shell. Its guts are fused to slag. The turrets and the security computer are dead.
+110 [D] You rap a knuckle on the housing. Solid pre-war plate. Tools would take a week, but a charge of dynamite or plastic explosives would do the job in seconds.
+111 [D] You wedge the charge deep between the generator's coolant lines, set the timer, and get as far away as the room allows.
+112 [D] The blast folds the generator in on itself in a gout of fire and shrapnel. The room's lights die. Somewhere above, five turrets go dark, and so does the security computer.
+113 [D] The generator is already a smoking ruin.
+### scptrap | Parking Structure Trap = Ловушка в паркинге | пол по прототипу: ?
+100 [D] You spot a trap hidden in the rubble ahead.
+101 [D] A trap catches you. Steel bites into your leg.
+102 [D] You carefully disarm the trap.
+103 [D] Your hand slips and the trap snaps shut on you.
+104 [D] You see a stretch of collapsed, debris-strewn floor.
+105 [D] You see a trap, plainly rigged among the rubble.
+### scrapart | Assembly Workbench = Сборочный верстак | пол по прототипу: ?
+100 [D] You see a workbench heaped with pre-war electronic parts.
+102 [D] You see bins of salvaged radio boards and guidance modules. Most is junk, but not all.
+103 [D] The bins sit picked over where you scavenged the scrambler's parts. There's nothing more you need here.
+104 [D] Radio boards, oscillators, antenna stubs. The makings of almost anything. But without knowing exactly what signal you'd be trying to kill, there's nothing useful to build.
+105 [D] Kyle's watch broadcasts on one dirty little frequency. Somewhere in these bins is everything needed to shout it down permanently, for someone with the science to put it together.
+106 [D] You spend the better part of an hour in the pre-war telemetry parts and come away with an ugly little box, a wide-band scrambler locked on the watch's frequency. Kyle's trigger is useless on his wrist now. Bear's heart is his own again. He just doesn't know it yet.
+107 [D] You turn a radio board over in your hands. You can see roughly what's needed. An oscillator, an amplifier, a matched antenna. But the assembly is beyond your science.
+108 [D] The trap is already set on Kyle's wrist. Building a scrambler now would only jam the signal, and spoil the surprise.
+110 [D] The parts bins have been stripped. The usable radio and guidance components are gone, and Battalion salvage tags are wired to the empty racks, marked property of the garrison's science officer. Without these parts there is no scrambler to build here. Break the Battalion's hold on Bloomfield, or their scribe, and the bench might be worth working again.
+111 [D] Kyle's little watch won't send that signal again.
+112 [D] Sid's half-built jammer is missing an oscillator, a clean power lead and half its solder. Everything it lacks is sitting in these bins, for someone with a careful hand or a head for radio.
+113 [D] An hour with the soldering iron and the right pre-war parts, and Sid's half-built jammer coughs into a thin whine. The test light blinks green. It works.
+114 [D] You lay Sid's jammer open beside the bins. The missing pieces are all here, but how they go together is beyond you, for now.
+### scrhgate | Rusty Hooks Gate Guard = Страж ворот Ржавых Крюков | пол по прототипу: ?
+100 [D] You see a Rusty Hook guard.
+102 [D] You see a raider watching the way in. The rifle is held loose but ready.
+150 [F] [You slip past the guards, unseen.]
+151 [+/F] Hey! Somethin's creepin' around out here! Light the bastard up!
+200 [N] Far enough, stranger. This here's Rusty Hook ground, and we don't much like wanderers pokin' about. State your business, and keep your hands where I can see 'em!
+201 [P] Easy, friend. I'm no threat. I'm just passing through, and I'd rather do it without any trouble for either of us.
+202 [P] I'm good with machines and science. A crew like yours could use a set of hands like mine. Worth letting me in to talk it over.
+203 [P] Uh, who are the Rusty Hooks, exactly? What is this place?
+204 [P] I go where I please, and you're standing in it.
+205 [P] All right, all right. I'll leave.
+220 [N] Well, I'll be! You're the one brought our people back home. The Hooks don't forget a good turn. Go on in.
+221 [P] Much obliged.
+222 [N] Jillian?! Hot damn, girl, we figured the tin man got you for good. Go on through, the both of you. Bear's gonna want to see this. Control center, past the workshop.
+223 [P] We'll find him. Come on, Jillian.
+224 [Pd] Okay. Me bring lady home.
+240 [N] Huh. You talk straight, and we get few enough of those out here. Fine, go see Bear. Any funny business and you'll answer for it.
+241 [P] Thanks. I'll behave.
+260 [N] Machines, eh? Now that we can use! Half of what's in here don't work for shit. Go on in. See Bear first, then Sid. He's always cussin' at some busted contraption.
+261 [P] Will do.
+280 [N] The Rusty Hooks? We run this stretch of waste. Raiders, if you want the ugly word for it. We hit caravans, but we ain't stupid. We trade too, and we don't ask where a body's loot came from. That arrangement suit you?
+281 [P] Suits me fine. I don't ask questions and I don't answer them either.
+282 [P] Hmm. Maybe. Let me think on it.
+283 [P] Not interested. Now get out of my way.
+300 [N] Smart. Go on in, then. Bear'll want to size you up. Just remember whose roof you're under.
+301 [P] Understood.
+320 [N] Wrong answer, stranger. Turn your ass around and walk, while walkin's still an option. I won't say it twice.
+321 [P] Okay, fine. I'm going.
+322 [P] Make me.
+340 [N] Whoa! Put that damn thing away before somebody gets nervous. Holster it, then we'll talk.
+341 [P] [Holster your weapon.]
+342 [P] The weapon stays. Problem with that?
+360 [N] You again. Yeah, you're cleared. Go on through. Bear's in the walkway between the workshop and the homestead. And keep that weapon holstered.
+361 [P] Right.
+380 [N] Go on through, then. You'll find Bear in the main walkway, between the workshop, the big rocket building, and the homestead across from it. Keep your weapon holstered inside. We get twitchy.
+381 [P] Understood. Thanks.
+390 [N] Far enough, stran...ger. Look, big'un, this here's Rusty Hook ground, an' I'm s'posed to stop wanderers. S'posed to. State your business, an'... just, state your business.
+391 [N] Far enough, stranger. This here's Rusty Hook ground... Huh. Ghoul. Rockets an' rads... guess you'd feel right at home. Still gotta state your business, an' keep your hands where I can see 'em.
+400 [P] [Give the pair of them a slow smile.] Come on now, boys. Surely two big strong Hooks can make a little exception for me.
+401 [N] Y-yeah! Yeah, 'course, go on in! Ain't like *you're* gonna cause no... I mean, welcome to Bloomfield! [The other whispers "Kyle's gonna *kill* us," and the first whispers back "worth it."]
+402 [P] Thanks, boys.
+403 [N] [Your smile does nothing. "N-nice try, lady. Kyle skins us we let the wrong sort in on a wink. State it proper or clear off."]
+404 [P] [Fine. Have it your way.]
+410 [N] Boss. Gate's yours, same as everything else around here. Go on through.
+411 [N] Bear's friend. Go on through. He said you'd come by, and nobody stops you at this gate.
+412 [P] Carry on.
+29001 [D] You got past the Rusty Hook guards into Bloomfield.
+9810 [Pd] Who you? Why you got the big gate?
+9811 [P] Me go where me want. Move.
+9812 [P] Okay. Me go away.
+9813 [P] Okay. Me not ask. Me not remember.
+9814 [P] Me think about it.
+9815 [P] No. Move out of way.
+9816 [Pd] Gun stays. Me keep gun.
+9817 [Pd] Okay okay. Me going.
+7100 [P] Your roof? Looks more like a junkyard.
+7101 [N] Junkyard's got teeth. Keep flappin' that mouth inside and you'll find 'em!
+7102 [P] Yeah, yeah. Move.
+### scrhook | Rusty Hook = Ржавый крюк | пол по прототипу: ?
+100 [D] You see a member of Rusty Hooks.
+150 [D] You see a rugged looking gang member dressed in metal armor. Numerous scars and gunshot wounds cover his body. His armor and weapons, on the other hand, look well-maintained, almost new.
+151 [D] You see a well-armed gang member. He is scanning the area and fingering his weapon.
+152 [D] You see a rugged looking gang member dressed in metal armor. Numerous scars and gunshot wounds cover her body. Her armor and weapons, on the other hand, look well-maintained, almost new.
+153 [D] You see a well-armed gang member. She is scanning the area and fingering her weapon.
+200 [+/F] Well, look at the brass balls on this son of a bitch...
+201 [+/F] Contact!
+202 [+/F] The base's been breached!
+203 [+/F] Hooks, we got us an intruder!
+204 [+/F] Scramble, Hooks, we got an intruder!
+205 [+/F] Well, look who stopped in ta die...
+206 [+/F] Damn! Somebody found us!
+207 [+/F] You got some sand comin' in here...
+208 [+/F] You just walked into the *wrong* place.
+209 [+/F] Well, look at the swagger on this brahma dung...
+210 [+/F] Gonna make you rust away!
+211 [+/F] Fun ahead!
+212 [+/F] Don't die too quickly.
+213 [+/F] Nice you could stop by.
+214 [+/F] You have gas?
+215 [+/F] Time to raid you!
+216 [+/F] *BANG* *BANG* *BANG*
+217 [+/F] *BOOM* You're dead!
+218 [+/F] You'll regret trespassin'.
+219 [+/F] Die, worm!
+220 [+/F] I raid, therefore I am.
+221 [+/F] Die, city walker!
+222 [+/F] Flee before me, puny one!
+223 [+/F] Hooks of death! Attack!
+224 [+/F] Rusty Hooks, get that dipshit!
+225 [+/F] Hooks bring death.
+226 [+/F] When you die, hooks take you away.
+227 [+/F] Fly with us to the Moon.
+228 [+/F] Target practice!
+229 [+/F] Yeeeeeeeeeaaaaaaaah!
+230 [+/F] You trespassin'. Now you dyin'!
+250 [?] We went out drinking, and he called it "attitude adjustment hour," so we kicked his ass.
+251 [?] We need to check those funny-lookin' guys by the launch pad...
+252 [?] Almost time to do another check of the perimeter...
+253 [?] Man, the tribals *stink.* All their kind do.
+254 [?] Damn turrets and security robots...
+255 [?] Tired of polishing my gun...
+256 [?] We found this place first, get it?
+257 [?] Those Battalion people should be movin' out in a few days...
+258 [?] Can't wait ta get back on the road. *'Specially* the raids.
+259 [?] Them scorps are gettin' hungry again. Heard 'em clicking last night...*click* *clack* *click*
+260 [?] Sid's been after somebody ta look at the damn Sub-Reactor. He's over at Bomb 3, if you're any good with a wrench.
+261 [?] Kyle's breathing down my neck again cause I almost let that one merchant get away...
+262 [?] I wonder how I can get out of this metal outfit.
+263 [?] Jill's a good-looking woman. Well, in a aristocratic kind of way. Is that even a word... aristocratic?
+264 [?] ...so then *she* says, 'that's my belly button, dipshit!' Haw! That joke *always* kills me.
+265 [?] Good to go.
+266 [?] Wouldn't want to cross paths with Bear.
+267 [?] I feel like I've been standing here forever, just waiting for somebody to show. Are you that somebody?
+268 [?] Wish I had some other planet I could go to.
+269 [?] I don't like your mug.
+270 [?] I'm gonna rustle me up some possum stoo!
+271 [?] Get away from me!
+272 [?] I'll slap you so hard, your clothes will be outta style.
+273 [?] I'll throw you in the outhouse, you wimpy hick...
+274 [?] I wish you gave me a reason to kill you.
+275 [?] You with Hooks now?
+276 [?] I don't trust you.
+277 [?] You'll end up as a coyote food anyway.
+278 [?] I hope coyotes are hungry.
+279 [?] Scram!
+300 [+/F] Feeling so weak.
+301 [+/F] Damn, you're worse than I thought.
+302 [+/F] You're like a walking death.
+303 [+/F] You won't be the doom of me.
+304 [+/F] I'm sorry, 'K?
+305 [+/F] I'm just not ready yet!
+306 [+/F] It's not my time yet!
+307 [+/F] I attacked you accidentally.
+308 [+/F] Let me go and I'll put up a good word for you.
+309 [+/F] I need to lie down a bit.
+400 [+/F] You'll pay for stealing Kyle's precious dune buggy!
+290 [+/F] Yeah!
+291 [+/F] forever, boss!
+320 [?] Somebody got that reactor purrin'! Ain't had a brownout since.
+321 [?] Hell, Sid ain't shut up about the reactor since it got fixed. Grinnin' like a fool all day.
+322 [?] Nobody's touched Sid's shop since... well. You know.
+323 [?] Crap, who's gonna fix our rides now Sid's gone?
+324 [?] Still can't believe Kyle's dead. Figured that bastard'd outlive us all.
+325 [?] Kyle's gone. Ain't nobody sure who's callin' the shots now.
+326 [?] Bear's dead. Never thought I'd see the day.
+327 [?] Shame about Jill. Best wrench in Bloomfield.
+### scrpheap | Scrapheap = Куча металлолома | пол по прототипу: ?
+100 [+/D] Welcome to SimTek 5000: Black & White Edition,
+101 [+/D] . Initializing the simulation hologram, "Vault Dweller's Memoirs".
+102 [D] You come across a small town. A wall of junked cars blocks easy entrance, and a hazy smoke hangs low over the town.
+400 [D] With the generator broken, there is little reason for the gangs to fight over Scrapheap. Your job here is done.
+402 [D] With the gangs defeated, Scrapheap is a safe haven once again.
+403 [D] Shutting down SimTek 5000. Have a nice day!
+404 [?] You've gathered intelligence on the Crypts.
+405 [?] You've gathered intelligence on the Fools.
+### scsecbot | Security Robot = Робот-охранник | пол по прототипу: ?
+100 [D] This is an ancient, pre-war, security robot model. It comes equipped with dual plasma guns for maximum damage.
+150 [+/F] STEP AWAY FROM THE CONSOLE
+151 [F] [The security robot powers down and goes dormant.]
+152 [D] You watch the launch pad security. Turrets panning, robots and guards walking the same patrol loops, over and over. Someone patient could thread the blind spots all the way to the control room.
+153 [+/F] ERROR: TARGETED BY FRIENDLY EMPLACEMENT
+29001 [D] You wiped out the launch pad's security bots and guards.

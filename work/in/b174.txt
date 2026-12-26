@@ -1,0 +1,234 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Alaya=Алая; All=Все; Back=Назад; Burk=Бёрк; Can=Банка; Cipher=Шифр; Clean=Чист; Dead=Мёртв; Diana=Диана; Earth=Земля; Eldron=Элдрон; Forbidden Lands=Запретные земли; Good=Хорош; Hecate=Геката; Helea=Хелеа; Jinae=Джинэй; Leader=Лидер; Leave=Выйти; May=Май; Men=Мужчины; Mine=Шахта; More=Далее; None=Нет; Play=Играть; Raiders=Рейдеры; Rest=Отдых; Sharon=Шэрон; The=Автомобиль; Trisha=Триша; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### tmalaya |  =  | пол по прототипу: ?
+100 [D] You see Alaya, chieftain of the Twin Mothers.
+102 [D] She's calm and straight-backed, used to being obeyed and loved. She meets your eyes without fear.
+200 [N] I bid you welcome, traveler. I am Alaya, Chieftain of the Twin Mothers. Why have you come before us this day?
+201 [P] I've just been wandering the wasteland and happened upon your village. I was hoping for some hospitality. Perhaps some supplies and place to rest for the night.
+210 [N] I see. We are a peaceful people and we serve Diana, the Goddess of the Bright Moon. The goddess teaches us respect for others and their needs. If you have need of supplies, we will provide what we can. If you have need of rest, we can provide that as well. // However, our resources are limited at this time. Please understand that we may not be able to supply you with all your needs. Come, join me in our village square. There we can discuss your needs... and perhaps you can repay us with your service.
+211 [P] Sounds good. Please lead on and I will follow.
+220 [N] Here we are. May I be direct with you and discuss your service to us? We will gladly supply you with food and water. However, we are in short supply. There are some wasteland creatures that have been lured here by the smell of cooking and water. They raid our fields. If you track down these creatures and remove them, I will fill your packs as needed. What say you?
+223 [N] There are some wasteland creatures that have been lured here by the smell of cooking and water. They raid our fields. If you track down these creatures and remove them, I will fill your packs as needed. What say you?
+221 [P] I notice that you have security robots here. Can't they be used to hunt down these creatures and eliminate them?
+222 [P] I need more information. What kind of creatures are we talking about?
+230 [N] The security robots have... failed us. They no longer react to the threat of the creatures. To be honest, this is a matter of great concern to us and needs to be dealt with as well. // However, I am placing the safety of my people first. What if the creatures tire of taking our crops and livestock? Would they then attack my people for food? It is a possibility that such would be the case. So, I ask you again. Can you deal with them? In the meantime, in your absence, I will fill your packs and prepare a place for you to rest.
+231 [P] I see. I need more information. What kind of creatures are we talking about?
+240 [N] Our scout, Eldron, has been to their lair. It lies outside our canyon. Go down through the fields to where the canyon opens, then south-east along the rocks, and you will come upon a cave entrance. He reported the presence of large mutant snails and huge night-crawlers. The mutant snails attack our crops. The night-crawlers attack our livestock.
+241 [P] Well, alright. I see no reason why I shouldn't help you. You are doing me a great service by providing me with supplies and a roof over my head. One more question though. Why can't your people deal with these creatures?
+250 [N] Our goddess, Diana, has given us the name of Twin Mothers. We honor our physical mother who gave us life, and we honor the Earth mother who sustains us all. We respect life in all its forms and cannot take the lives of the creatures, even though it puts our lives in danger. We are pacifists by nature. We cannot think of a way to remove the creatures without harming them...
+251 [P] I don't mean this as a rebuke, but this is wrong in so many ways. You can't kill them, but you can send me in to 'deal' with them... But you didn't ask me to 'kill' them, did you? In any case, I'll deal with the creatures as I said I would. Personally, I feel that the survival of your tribe is of greater importance.
+260 [N] Thank you for your understanding. It pains me to ask you to do this...it is rather hypocritical but, as you said, my people come first. Before you set out, do you have other questions or concerns for me?
+261 [P] As a matter of fact, I do.
+270 [N] Feel free to ask me. I will answer as best as I can.
+271 [P] Your people seem to be an agrarian culture. But I see no machinery for aiding you in planting seed or harvesting the crops once they mature. What I do see are security robots here in your city, in the fields below, and most likely in the canyon itself. This is quite a discrepancy. Would you care to explain?
+280 [N] This is a matter of grave concern to me... and I would rather speak of it after you deal with the wasteland creatures. However, since it has come up once again, I will tell you of our predicament. // We worship Diana, the Goddess of the Bright moon. When we were a younger people, we lived in the between place. Forgive me, but I do not know what else to call it. // Over the years the goddess taught us how to tend the land, care for livestock, and survive without the dependency on technology. When the time came, she freed us from the between place and brought us here, to this land. She provided us with everything we needed to grow and prosper. She also provided us with the security robots as our protectors. // She then built her shrine and told us that her spirit dwelled within it. If we needed her to intervene in any problems that arose, she would come to us with guidance. Over the years the shamans of our tribe have, from time to time, gone to her for inspiration and guidance. True to her word, she has always manifested and provided what was needed... // Our Goddess has since gone silent and our protectors have gone dormant. We don't know if we have offended her or if she is busy or if something has gone wrong. We have looked into the situation as best we can, but we have no understanding of her divinity and do not know how to restore our connection with her.
+281 [P] Well. The fact of the matter is that I'm not all that well educated about the whims of gods or goddesses. In fact, I have trouble believing in divine powers at all. In any case, I've nothing to lose if I look into this for you.
+290 [N] My people and I would be most grateful. You would have our eternal gratitude.
+291 [P] While we're on the subject, is there anything else that I can help you with?
+300 [N] Well... Yes, there is one last thing... A raider clan has set up camp in the Forbidden Lands further up the canyon. Since our protectors have gone dormant, they've started demanding tribute in the form of food. With the wasteland creatures, and now the raiders demanding food, I have very few resources left. If this continues, my people will starve. They call themselves the Scorpion's Bite and their leader is a man named Burk.
+301 [P] Burk needs to have his head and ass re-wired. I'll take care of him after I take care of the critters. Farewell for now.
+302 [P] Burk needs to have his head and ass re-wired. I'll take care of him. Farewell for now.
+310 [N] I've received reports from Eldron that the wasteland creatures are still active. Please deal with them.
+311 [N] I've received reports from Eldron that you have dealt with the inhabitants of the caves. Good Work.
+312 [N] You have not dealt with the raiders and their leader, Burk. Please do so.
+313 [N] Well done. It's my understanding that Burk and his raiders will no longer be a problem.
+314 [N] I'm worried about our goddess. Please look into her silence soon.
+315 [N] What did you find in regard to our goddess Diana?
+316 [N] The goddess answers our call once more, and our protectors keep their watch. We thank you, <DUDENAME>.
+9806 [N] The goddess smiles on us, and so do you, <DUDENAME>. The Twin Mothers speak your name at the cook-fires now. You are kin among us. What do you need?
+9807 [N] You have done much for us, <DUDENAME>, and I don't forget it. Yet my people have grown wary of you. Speak. I will listen, as I listen to all.
+9808 [N] No road brings word of you to this valley, <DUDENAME>, and I need none. I see the light in you as plainly as the sun upon the terraces. The goddess sends us few such souls. Sit. What would you ask of the Twin Mothers?
+9809 [N] Our caravans bring more than trade back up the mountain now, <DUDENAME>. They bring word of you, and it only tells me what my own eyes have long known. A holy soul walks among us. Sit. What would you ask?
+9810 [N] I have no need of the world's judgment to know the soul in front of me, <DUDENAME>. There is good in your hands; I have watched them work. What would you ask of us?
+9811 [N] I see what rides in your shadow, <DUDENAME>. No road brought me word of it; I need none. You will not work your darkness among the Twin Mothers. Speak, and then go.
+320 [P] Yes, they will no longer be a problem for you. Now I'll deal with Burk.
+321 [P] Yes, the raiders will not bother you any longer.
+322 [P] She will be able to answer your call now and your security robots will also be functional.
+323 [P] Farewell for now.
+354 [P] Yes, they will no longer be a problem for you.
+29001 [D] You uncovered why the goddess Diana stopped speaking.
+900 [Pd] Me go now.
+9800 [Pd] Me hungry and me tired. Can me stay?
+9815 [Pd] Okay. Me follow chief lady.
+9801 [Pd] You look worried, chief lady. Something bad?
+9802 [N] [She looks at you a moment, and decides to answer simply.] // Yes. Three bad things. // Creatures from the wasteland are in our fields. They came for the smell of our cooking, and they take the crop faster than we can grow it. // Men up the canyon. They call themselves the Scorpion's Bite and their leader is named Burk. They know we will not fight, so they take our food, and each time they take more. // And our goddess has gone quiet. Diana does not answer us, and our protectors have gone still with her. // [She stops there.]
+9803 [Pd] Okay. So what you want me to do?
+9804 [N] [Silence. She waits for you to offer.] // [You wait for her answer.] // ...I. // You're not going to say it for me. // [Alaya, Chieftain of the Twin Mothers, who has never struck a living thing, hears herself say it.] // I want you to go up the canyon and kill Burk. And the men with him, if they will not go. // ...Nine travelers. I let them all say it for me, and told myself that made it theirs. // The creatures in the fields also... kill those. I am saying it. // And find out what has happened to our goddess. Please. That one I would ask of anybody.
+9805 [Pd] Okay, chief lady. Me will go do all three.
+324 [P] You have built something rare here, Alaya, but you keep it hidden. Open the pass to the caravans, and your people could trade their harvests for medicine, for tools, for everything the valley lacks.
+325 [N] You have never yet steered us wrong. We have hidden so long that we had half forgotten the world holds good as well as ill. I will send word to the crossroads that the Twin Mothers open their pass to honest traders. Diana teaches us to give freely. Let us give, then, and let the world give back.
+326 [P] Your people will prosper. You have my word on it.
+327 [P] The pass is open now. Let me take a wagon out myself. I will see the load safe to the road's end.
+328 [N] Bless you, friend. The baskets are loaded and the brahmin fed. Which road shall they walk?
+329 [+/P] The crossroads at Circle Junction -- grain. ~
+330 [+/P] The great dam in the west -- grain. ~
+331 [+/P] Your own fort -- grain. ~
+332 [+/P] The Cipher village next door -- grain. ~
+333 [+/P] caps,
+334 [+/P] days,
+335 [+/P] % risk.
+336 [P] Uh, sorry, not today. [Back.]
+337 [N] Go with Diana's blessing, and bring them home whole.
+338 [P] [Head out with the caravan.]
+339 [N] Something is wrong with that load. I cannot send it down that road just now. Choose another.
+340 [P] Hmm. Let me look again.
+341 [N] Back so soon? The wagons are still somewhere on the road. Come to me when the days have run their course.
+342 [P] [Step back.]
+343 [N] Every basket arrived, and swiftly. The traders speak of the Twin Mothers with respect now. Here is your share, and our deepest thanks.
+344 [N] You brought most of it through, though not without losses. Here is your due.
+345 [N] It was a hard road, by what limped in. I can pay only for what arrived, and that was little. Rest, and try again.
+346 [N] Oh, friend... nothing came home but the dust on your boots. The load is gone, and no coin can follow it. I do not blame you.
+347 [N] The load came back light, and not from bandits. To rob the tribe's own harvest... I had thought better of you. There is no pay for this.
+348 [N] Clean and whole, all of it. The tribe eats well tonight, and so do you. Here is your share.
+349 [P] I will run another.
+350 [P] Well, that is all for now. Thank you.
+9850 [N] I know you now. You who spill the blood of the young. We are named for what we guard, and we guard it from *things* like you. Turn around. Walk out. Do not make me call the tribe.
+9812 [Pd] Bugs in cave all dead now. Big mama bug too.
+9813 [Pd] Burk and bad men not come back. Me promise.
+9814 [Pd] Me find goddess. She talk again, and metal guards work now.
+351 [P] Those creatures, the slugs and the night-crawlers? I've already been in their cave, south-east of here past the canyon mouth. Their queen is dead. The rest won't last without her.
+352 [N] ...Dead? Already? Eldron will want to see it with his own eyes, but I believe you. You did us this service before we could even bring ourselves to ask it. Your packs will be filled, as I would have promised. Before you rest, do you have other questions or concerns for me?
+353 [N] This is a matter of grave concern to me... and after what you have already done for us, you have earned it. I will tell you of our predicament. // We worship Diana, the Goddess of the Bright moon. When we were a younger people, we lived in the between place. Forgive me, but I do not know what else to call it. // Over the years the goddess taught us how to tend the land, care for livestock, and survive without the dependency on technology. When the time came, she freed us from the between place and brought us here, to this land. She provided us with everything we needed to grow and prosper. She also provided us with the security robots as our protectors. // She then built her shrine and told us that her spirit dwelled within it. If we needed her to intervene in any problems that arose, she would come to us with guidance. Over the years the shamans of our tribe have, from time to time, gone to her for inspiration and guidance. True to her word, she has always manifested and provided what was needed... // Our Goddess has since gone silent and our protectors have gone dormant. We don't know if we have offended her or if she is busy or if something has gone wrong. We have looked into the situation as best we can, but we have no understanding of her divinity and do not know how to restore our connection with her.
+1600 [N] Before we speak. Men like the one at your back came to our fields with chains, in the years before the Mothers' walls were raised. I remember his face among them. Diana teaches respect for all souls, so he may stay. At the edge of the village. Not past it.
+1601 [P] He'll keep to the edge. You have my word.
+1602 [P] I know what he was. I'm not him.
+1603 [Pd] Him stay. Me promise.
+7100 [P] He's with me. Live with it.
+7101 [N] I have lived with it longer than you have walked. He stays at the edge. That was not a request.
+7102 [P] Fine. He keeps his distance.
+7103 [P] None of your damn business.
+7104 [P] Kill your slugs for bread and water? Throw in a night with your prettiest and we'll talk.
+7105 [P] So you'd starve before you'd swat a snail?
+7106 [N] Perhaps. But we would starve as what we are. Laugh if you like. The creatures will still be there when you stop.
+7107 [P] I'll do it. I have questions, though.
+7108 [P] Yeah, yeah. Quit nagging me.
+9000 [?] Dealt with Burk? Sweetie, I deal with Burk every night. ...Kidding!
+### tmburk |  =  | пол по прототипу: ?
+100 [D] You see Burk, the raider leader.
+102 [D] He carries himself more like an officer than a raider.
+200 [N] Burk's the name, and you're not welcome here. So, why don't you just move the hell along.
+201 [P] You want me to move along? Not going to happen, Burk. I'm here to ask you to move along. You're putting quite a strain on the food supply of the local tribe. It needs to stop. I'm only talking to you to try to keep things "friendly."
+202 [P] Easy, Burk. Look, I only came to talk.
+210 [N] Such a friendly greeting. Hmm. I think an appropriate response would be: Fuck you, asshole. What do you have to say to that?
+211 [P] Settle down. You've got information I might want - and I've got the only Pip-Boy for miles. Let's talk.
+212 [P] Nothing you'd want to hear. Enjoy the Forbidden Lands while they last.
+220 [N] I'm not here to be your friend... [Looks at your Pip-Boy and frowns.] ...but I'm not here to be your enemy either. I have some information that might benefit someone like you. It could make us both rich. Interested?
+221 [P] Interested? Yeah, I'll hear what you have to say. But first, tell me what you want here.
+230 [N] I'm the leader of the Scorpion's Bite. That would be the fifteen or so people currently surrounding you. I was formerly a member of the NCR and the Followers of the Apocalypse. They educated me and set me apart from rest of the scum wandering the wasteland. // A week or so ago, I stumbled across this place and asked their chieftain if I could spend a night or two here to rest up. That's when I noticed that things just aren't right here. Have you seen the security robots? They're pretty much everywhere but they're inactive. It piqued my curiosity as to why such a bunch of primitives would have them. It got me to wondering. Were they here before or after the natives moved in.
+231 [P] How about getting to the point before I get bored and decide to kick your ass from here to the next town over...
+240 [N] Obviously, patience isn't one of your virtues. All right, the point is that I think I've found the entrance to one of those old vaults nearby. If we can gain access to it, just think of the damn treasures it could hold.
+241 [P] And what if the vault is occupied? They're not going to be too happy if we just open the door and start grabbing their shit... Or do you think that the natives here are the descendants of this vault?
+250 [N] Bingo. You see, the natives call this area the 'forbidden lands.' And if you head further into the canyon, you'll find holo-projectors, more security robots, and what could be a vault door. You, being from a vault, you'd most likely recognize it and maybe can open it. You do have that Pip-Boy strapped to your arm...
+251 [P] Hmm. You know, this makes sense. I need to check this out. I think I'll delay your move out date while I do so. Lucky you.
+260 [N] Look, I know we didn't get off on the right foot. I'm not here to cause you trouble, vault-dweller. I just want a fair share of what's in that vault if you can get it open. Ok?
+261 [P] [Although you know that you were born in prison, you see no reason to reveal that to others. If they want to mistake you for a vault-dweller, that's fine by you.] Let's get something straight right now, Burk. I don't like you, I don't like your gang, and I don't like what you're doing to the tribe here. If I get into that vault and I find that it was once theirs, then you aren't getting shit. Capiche?
+270 [N] Fine. Fuck off then. But you better be a light sleeper... and keep an eye open at night...
+271 [P] [You give the raider leader your most threatening smile and nod.] You do the same, asshole.
+280 [N] What the fuck do you want? Get out of my face.
+281 [P] Just letting you know that I'm still here and I'm watching your dumbass. Fuck up, and you'll answer to me.
+290 [N] You know, I'm not an idiot. I know you have the better of me. But I'm not going to leave. I'll back off on the tribute, but I won't leave. In the long run, I've got a damn good thing going here and I don't want to lose it.
+291 [P] We'll see about that, Burk.
+29001 [D] You dealt with the Scorpion's Bite raiders east of the village.
+900 [Pd] Me go now.
+9800 [Pd] Okay. Hello. Me is looking around.
+9801 [N] [Burk starts to wave you off. Then his eyes go to your Pip-Boy, and stop there.] // Well. Now. I'm not here to be your friend. But I'm not here to be your enemy either. // I'm Burk. Leader of the Scorpion's Bite, the fifteen or so people currently standing around you. Formerly NCR, formerly Followers of the Apocalypse. *They* educated me. // [You say okay.] // Exactly! There are holo-projectors up that canyon. I cut the cable myself. Nobody else in eighty damn miles would have known what they were. // I think there's a vault out there. You'd know a vault door if you saw one, wouldn't you?
+9802 [Pd] Me don't know. What is a vault door?
+9803 [N] [Burk decides you are being funny.] Ha! Cagey. Play it close. // [You are still waiting for an answer.] // ...You're not... // [He looks at the Pip-Boy. Then at you.] // ...I have been talking to you for three minutes as if you were the first educated person I'd met in nine years. // [He sits down on an ammunition crate.] The Followers taught me a thing about evidence and I have apparently never once applied it to a human being. I looked at a strap on an arm and built a whole colleague out of it, because I *wanted* one. // There's a vault up there. Past the projectors. Go and look at it if you want, I don't...
+9804 [Pd] Okay. Thank you for telling me. You look sad.
+310 [P] A piece of intelligence, free of charge. That holo-disk Trisha's been cooing about, it's a complete survey of the Twin Mothers, and she's shopping it to Caesar's Legion. She asked me to escort her east to the buyer. When the Legion reads it, they don't come for the tribe alone. They come for the canyon. All of it. You included.
+311 [N] The Legion. I told her once that the Legion doesn't buy partners. They buy inventory. A clan that hands them a map has drawn its own grave on it... You've just bought yourself some goodwill here, whatever else you're after. Now walk away. What happens next is clan business, and you were never part of it.
+312 [P] It's your camp, Burk. I was never here. [Leave.]
+320 [P] More intelligence for you, Burk. Sharon tried to hire me to murder Trisha: lure her to the critter cave, snap her neck, let the slugs dress the scene. Thought you'd want to know who's contracting hits over your bed.
+321 [N] Of course she did. You know what I can forgive in this camp? Theft, stupidity, all repairable. What I cannot forgive is hiring outside talent against my own people. Thank you for the evidence. This won't take long.
+322 [P] Didn't happen on my account, Burk. [Leave.]
+9810 [Pd] Me know secret. Pretty lady have shiny disk. She sell farm-people to the spear-mans far away. She ask me walk her there.
+9811 [Pd] Angry big lady ask me make skinny lady dead in the cave. Me not do it. But you should know, because it is about your bed-friend.
+9812 [Pd] Okay. Me was never here. Bye.
+9813 [Pd] Okay. Me go stand over there now.
+9500 [P] [What you are and where you've been is none of Burk's business. If he wants to read a whole life story off that Pip-Boy, let him.] Let's get something straight right now, Burk. I don't like you, I don't like your gang, and I don't like what you're doing to the tribe here. If I get into that vault and I find that it was once theirs, then you aren't getting shit. Capiche?
+330 [P] So what's out in the Forbidden Lands that you want so badly?
+9814 [Pd] Why you keep look at me arm-box?
+400 [N] Trisha is dead. She went off toward the caves past the fields, God alone knows why, and the crawlers had her. My people found what was left. Whatever you were about to say, don't.
+401 [P] [Say nothing.]
+402 [Pd] Sad.
+7100 [P] Rich? With you? I'll pass.
+### tmcode |  =  | пол по прототипу: ?
+100 [D] You see a medical apparatus mounted above a worn patch of floor.
+101 [D] You see the CODE device.
+102 [D] A steel arm comes down from the ceiling to head height. It ends in a ring of small emitters angled inward. No couch, no restraints. Whoever stood here stood willingly. // Beneath it, one small oval of floor is worn concave. A great many people have stood still on exactly that spot.
+103 [D] The CODE device. // You have watched it work. The worn oval beneath it is the mark the goddess told her to stand on, where she asked whether she would remember. // The camera directly above you is the same camera. Look up, and you are framed exactly as she was. // One hundred and fourteen times, over sixty-one years, someone walked in here believing they had been chosen, and stood politely on that mark.
+150 [D] Medical, or near enough. There is a diagnostic bus in there, and a lot of shielding for something that isn't meant to cut. Past that, it is beyond you.
+151 [D] The device is live on the vault's own bus. The capacitors hold and the emitters are clean. It is armed and on standby, ready to run its cycle when triggered. // What the cycle does is nowhere on the housing. The manufacturer's plate has been ground off. It was not meant to be identifiable by whoever ended up underneath it.
+152 [D] The device is live. The capacitors hold and the emitters are clean. It has been armed and on standby for sixty-one years. Nobody switched it off. // The maintenance panel keeps a cycle count. One hundred and fourteen. // The same number as the archive. The security log counts intrusions, and this counts the times someone stood on the mark and the machine did its work. None of those people know it happened. // The manufacturer's plate is ground off.
+### tmcrawl |  =  | пол по прототипу: ?
+100 [D] You see a nightcrawler.
+101 [D] You see the nightcrawler queen.
+102 [D] You see a man-length worm with a ring of acid-dripping mandibles. It rears when it senses warmth.
+103 [D] You see a swollen nightcrawler queen, twice the size of the others and heavy with eggs.
+104 [D] The queen collapses. Without her, the brood will scatter and die. The tribe's fields are safe.
+### tmdish |  =  | пол по прототипу: ?
+100 [D] You see a dead satellite-dish console.
+101 [D] You see a powered satellite-dish console.
+102 [D] It's the relay station's dish console, powered now by freshly cleaned solar panels.
+103 [D] You've already read the coordinates the dish is locked onto.
+104 [D] The controls light up. You query the tracking system and a string of coordinates scrolls up. The fixed lock is decades old. That's where "the goddess's" true masters sit, the Nursery. It's on your map now.
+106 [D] You prod at the tracking controls, but you can't make sense of the pre-war menus. A better hand with computers might... or someone who can read the bearing straight off the dish mechanism's dials.
+107 [D] You examine the dead solar array. The panels are caked in hardened grit, and cleaning them by hand would crack the cells. This needs proper tools, or someone who has them.
+110 [D] The console is dark and dead. Without power to the dish there's nothing here to work with.
+111 [D] The console is running. The tracking controls will answer to a skilled hand. The dials on the dish mechanism are just numbers to you. A better navigator might read a bearing off them.
+105 [D] The menus are beyond you, but the mechanism isn't. You read the bearing off the drive's dials. The dish was locked onto one spot for decades. That's where "the goddess's" true masters sit, the Nursery. It's on your map now.
+112 [D] You see the relay station's dish console. Its solar panels are buried under inches of hardened grit.
+120 [?] You see the relay station. The solar panels on its roof are buried under inches of sand and hardened grit.
+121 [?] You see the relay station. The solar panels on its roof have been scrubbed clean.
+122 [?] The panels are clean and the batteries are charging. There's nothing here to fix.
+123 [?] You see a giant satellite dish.
+124 [?] You see the station's giant satellite dish, high up on the rock. It's dark and silent.
+125 [?] You see the station's giant satellite dish, high up on the rock. It has power again, and you can hear its motors.
+126 [?] You look up at the dish. Without power it lies flat on its back, pointing at nothing.
+127 [?] The dish's motors are trying to turn it back to its old position, but you can't tell where that is. A better navigator might, or someone good with computers could get it from the console inside.
+128 [?] You watch which way the dish's motors are trying to turn it, and work out the bearing. That's where "the goddess's" true masters sit, the Nursery. It's on your map now.
+### tmeldron |  =  | пол по прототипу: ?
+100 [D] You see a wary tribal scout.
+102 [D] He's a lean, watchful scout who keeps his distance and makes no secret of following you.
+200 [N] I greet you in the name of the goddess... friend. Welcome to the Twin Mothers tribe. I am Eldron. Forgive my rudeness, but I have no words to share with you. I am dealing with some assholes.
+201 [P] You're following me, Eldron. Surely you have something to say?
+210 [N] I follow all newcomers to the Twin Mothers. I am lacking in trust. In order to relieve myself of the barrage of questions that is likely to follow, let me offer you a concise list of who you can speak with regarding possible issues you may have. If you have questions about the Twin Mothers, see Alaya. If you have questions about Hecate, see Jinae. If you are in need of healing, see Helea.
+211 [P] Seeing how I'm already speaking with you, let's talk about the assholes you mentioned, shall we?
+220 [N] Fine. Assholes it is. Let's see, where to begin... A clan of raiders has moved into our territory and they are extorting us for food. They know that we are pacifists and will not fight them. Also, they have set up their camp in the Forbidden Lands, further into the canyon, yonder. They feel safe from us since the goddess forbids us to go there.
+221 [P] Tell me more about these raiders, Eldron.
+230 [N] Well, starting from the least important and moving up: There are about 15 of them in total. They tend to ignore us, but a few have been known to stand at the border of the forbidden lands and taunt us. // Trisha. She's... tempting our males with sins of the flesh. She's one horny bitch, uh, I am basing that on how often she shows up and displays her... assets. // Sharon. She is a foul-mouthed woman. She saunters about and takes our food when she feels the need to increase that already outstanding girth of hers. She has the nerve to call me dick-less when I refuse her challenges to my authority... Dick-less my ass... I'm hung like one of the bulls we keep in our pens...
+231 [P] Hung like... Yeah, right. She's found a way under your skin it seems.
+232 [P] Hung like... Yeah, right. It's amazing how men seem to see two inches as twelve.
+240 [N] Whatever... The last clan member is their leader, Burk. He's the one that shows up and makes demands. He has also made it a point to tell us that he has no intention of leaving the area... unless I come to his camp and make the demand in person. // I am powerless to act! I cannot defy the teachings of the goddess and that asshole knows it! So, I have to put up with his arrogant smiling face every time he shows up...
+241 [P] I understand your frustration... So, what would you like to have happen in this situation, Eldron?
+250 [N] Nothing. I cannot defy the goddess in word, deed, or thought and ask that he be dealt with. But if he were to stumble off the edge of a cliff... I would not mourn his loss. Now, I have spoken more than I intended. I'm done talking. Farewell.
+251 [P] Yes, farewell.
+260 [N] I am so sorry to hear about that poor man, Burk. Thank you.
+261 [N] I have nothing more to say to you. Please leave.
+9805 [N] The Mothers trust you, and I've shadowed you long enough to see why. Say what you need; I'll hear it as a friend, not a shadow.
+9806 [N] I've shadowed you long enough to know what the tribe already whispers. You're trouble. Speak where I can see you, and don't mistake me for a friend.
+262 [P] Yeah, it's a pity he fell down and went boom... Farewell.
+263 [P] Farewell for now.
+900 [Pd] Me go now.
+9800 [Pd] You been walking behind me since the gate. Hello.
+9801 [N] [He does not deny it.] I follow all newcomers. I am lacking in trust, and I find saying so up front saves everybody time. // In order to spare myself the barrage of questions that is likely to follow, let me offer you a concise list of who you may speak with regarding any issue you may have. // If you have questions about the Twin Mothers, see Alaya, our chieftain, in the long house. // If you have questions about Hecate, see Jinae. // If you are in need of healing, see Helea, our shaman, at the far end of the village. // [He is already turning away.]
+9802 [Pd] Okay. But me is talking to you. What is wrong with the raider men?
+9803 [N] I have just told you who to ask. // [You don't go.] // Fifteen of them, up the canyon. They take our food. They know we will not fight. One woman calls me dick-less to my face. Another tempts our young men. Burk smiles and says he will leave the day I walk into his camp and demand it. I cannot defy the teachings of the goddess. // I am powerless to act. I say that sentence to myself perhaps forty times a day. // [He stops himself.] That list is the only thing I say to anybody, and it is a list of other people to talk to. // Ask me something else. While you're here.
+9804 [Pd] Okay. Do you like being a scout?
+9807 [N] ...No one has asked me that. // A scout watches. He walks behind, he counts, he reports, and the elders decide. The goddess forbids me to act, so I chose the one work that is nothing but watching. // [He looks up the canyon.] So yes. I like it. Most days I can almost believe it is the same as doing something.
+264 [P] That fort to the west, Fort Abandon. They say your people sacked it.
+330 [N] Aye, I have heard what they whisper. Now hear what I saw, for I range that road while the elders pray. // The ones who took Fort Aradesh were no tribe. Men in metal plate, moving in step like one beast, a gold eagle beneath the ash they'd smeared to hide the paint. They marched past our fields without a glance. Whoever hung this on the Twin Mothers wanted the Basin's spears pointed anywhere but at the Eagle.
+331 [P] Thank you, Eldron. That helps a lot.
+265 [P] You read this country like a book, Eldron. Teach me enough of it that I could write one.
+270 [N] A book. You rid us of Burk, and for payment you want the goddess's hills pressed flat on paper. Very well. Walk with me a day. Watch where I put my feet, not where I point.
+271 [P] Lead the way.
+272 [N] There. Water, sign, shelter, and when to keep still. That is what I know of these hills, or enough of it. Whatever you write, write it true.
+273 [P] Er, another time, thanks.
+274 [P] Thank you, Eldron.
+7100 [P] Then stop shadowing me.
+7101 [P] Scared of one man? Grow a pair, Eldron.
+7102 [N] A pair. Easy said by an outsider with a gun and no goddess. Mine bends to her, not to Burk.
+7103 [P] So what do you want done?
+7104 [P] Go shadow somebody else for a change.
+9000 [?] Horny, sure. Bitch is a matter of taste. ...He's cute when he blushes, isn't he?
+### tmflee |  =  | пол по прототипу: ?
+100 [F] Raiders! Everyone, back to the village!

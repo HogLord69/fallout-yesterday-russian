@@ -1,0 +1,1 @@
+{200}{}{You have been gone, and the sub-levels did not wait for you. Fresh loyalist guns hold corridors that were thinner before, and Green's people have kept dying to hold the pressure on Clark without you.}

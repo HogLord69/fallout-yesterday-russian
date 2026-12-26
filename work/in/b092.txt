@@ -1,0 +1,398 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Assault Rifle=Штурмовая винтовка; Back=Назад; Bad=Плох; Battery=Аккумулятор; Bear=Медведь; Beatrice=Беатрис; Can=Банка; Chemistry Journals=Химические журналы; Clean=Чист; Combat Armor=Боевая броня; Dianne=Дайанна; Dome=Купол; Don't=Не пасс; Done=Готово; Downtown=Центр города; Draw=Замена; Endless Walker=Вечный странник; Even=Чёт; FN FAL=Винтовка FN FAL; Germany=Германия; Good=Хорош; Hope=Хоуп; Inventory=Инвентарь; Klaus=Клаус; Laser Pistol=Лазерный пистолет; Laser Rifle=Лазерная винтовка; Mark=Марк; Men=Мужчины; Metal Armor=Металлическая броня; Otto Steed=Отто Стид; Otto=Отто; Pass=Пасс; Plasma Pistol=Плазменный пистолет; Plasma Rifle=Плазменная винтовка; Plasma=Плазма; Power Fist=Силовой кулак; Powered Armor=Силовая броня; Rim=Колёсный диск; Robots=Роботы; Roll=Бросок; Shotgun=Дробовик; Spear=Копьё; Still=Самогонный аппарат; The=Автомобиль; Watch=Часы; Water=Вода; Well=Колодец; West=Запад; You=Вы
+### hdotto | Otto = Отто | пол по прототипу: ?
+100 [D] You see a ghoul in oil-stained working clothes.
+101 [D] You see a ghoul mechanic.
+102 [D] You see Otto, the foreign grease monkey and miracle worker.
+103 [D] You see the chief engineer in Downtown.
+104 [N] Wie geht es dir? How is it going? What can Otto do for you, herr?
+105 [P] Who are you?
+106 [P] It's going well. What is this place?
+107 [P] It's gotta be going, and so am I.
+108 [N] Otto is a mechanic. Makes sure every engine and maschine here is shiny, oiled, and always working well.
+109 [?] An important job, I'd better not interrupt you.
+110 [P] What machines do you have here?
+111 [P] Can you tinker with anything of mine?
+112 [P] I have this lurking suspicion that we might have met before?
+113 [P] I've got to go.
+114 [N] This - this is Otto's workshop. Here Otto Steed works with stuff all day long and earns his bread.
+115 [?] No, no, you stay all the time you want to, Otto is in no hurry. In fact, it's nickerchen time again.
+116 [?] If you say so. Could you have a look at my hardware?
+117 [N] Otto's got everything: intake towers, screens, strainers, pumps, chemicals, tanks, clarifiers, filters, membranes, disinfectants, instruments, drills, torches, multimeters, pliers - He's even got an incomplete Hydroelectric Magnetosphere Regulator!
+118 [P] What's a Hydroelectric Magnetosphere Regulator?
+119 [N] Otto is sorry, but he's got an awful lot of arbeit to do. No time. Try again later.
+120 [P] Aw, come on. Can nothing be done?
+121 [P] OK. See you.
+122 [N] Sure mann. Anything. No charge, too. What do you have for Otto? A rifle, a pistol or revolver, an armor, a melee weapon, a heavy weapon?
+123 [P] A rifle.
+124 [P] A pistol or revolver.
+125 [P] An armor.
+126 [P] A melee weapon.
+127 [P] A heavy weapon.
+128 [P] Nothing right now.
+129 [N] OK, what rifle would it be? What's your wish?
+130 [P] Expand the magazine on my Assault Rifle.
+131 [P] Put a laser sight on my FN FAL.
+132 [P] Put a scope on my Hunting rifle.
+133 [P] Amplify the capacitors on my Laser Rifle.
+134 [P] Hotwire my Plasma Rifle.
+135 [P] Saw off my Shotgun.
+136 [N] OK, what pistol or revolver would it be? What's your wish?
+137 [P] Expand the magazine on my Desert Eagle.
+138 [P] Put a speed loader on my Magnum.
+139 [P] Put a magnetic chamber on my Laser Pistol.
+140 [P] Amplify the capacitors on my Plasma Glock.
+141 [N] OK, what armor would it be? What's your wish?
+142 [P] Brush up my Metal Armor.
+143 [P] Upgrade my Combat Armor.
+144 [P] Give a hardening treatment to my Powered Armor.
+145 [N] OK, what melee weapon would it be? What's your wish?
+146 [P] Uhm - could I have my Spear sharpened?
+147 [P] Upgrade this cattle prod.
+148 [P] Upgrade this Power Fist.
+149 [N] OK, what heavy weapon would it be? What's your wish?
+150 [P] I want you to give more punch to my flamethrower.
+151 [N] Here you go. It will now carry a hundred slugs in one mag. Hope it's enough.
+152 [P] Thanks! I'll try not to fire it all on one opponent.
+153 [N] Here you go. It should be much easier to target enemies in the dark now.
+154 [P] Thanks! Those tunnel rats better beware now.
+155 [N] Otto's done it. Remember, it'll only be useful at long range.
+156 [P] Thanks! Hunting's never been so much fun.
+157 [N] Here. Otto's made it so it'll now carry twice the charge before you need to reload.
+158 [P] Like a Vault Boy. Got it. Thanks!
+159 [N] Otto's given it some extra kick, the plasma ought to be hotter and more damaging now.
+160 [P] Now they'll go down just like this: zap! Thanks.
+161 [N] Here. It'll be more effective at close quarters, but sacrificing the power at long range.
+162 [P] Whatever. It's the feel that counts. Thanks!
+163 [N] All done. Holds 20 bullets now.
+164 [P] There's never too many. Thanks!
+165 [N] There. It'll be twice as fast to replenish the ammunition.
+166 [P] It's feeling cool already. Thanks!
+167 [N] Otto really don't see how this could be useful.
+168 [P] It will come in handy, trust me. Bye.
+169 [N] Here. Otto's refitted those crude linkings and polished it up a little.
+170 [P] Now that's what I call shiny. Thanks!
+171 [N] Here. Otto's fitted it with additional plates and dissipater layers. Like to see anything pierce through that!
+172 [P] I know I wouldn't. Thanks!
+173 [N] Sure. Why not?
+174 [P] I don't know. It's a weapon. Thanks!
+175 [N] You planning to start a ranch?
+176 [P] Not at all. Thanks!
+177 [N] No problem. Just don't get carried away using that.
+178 [P] I'll be careful not to. Thanks!
+179 [N] Here. It'll be as deadly as ever.
+180 [P] I love the smell of kerosene in the morning. Thanks!
+181 [N] Otto would do it, but you need to bring some extra stuff.
+182 [P] I'll do it, what do you need?
+183 [P] Forget it.
+184 [N] A set of Chemistry Journals and a technical manual for the armor.
+185 [P] I'm yet to find those. Maybe I'll give you something else to upgrade.
+186 [P] I've got to go find them, then. Bye.
+187 [?] I've yet to find the journals. Bye.
+188 [?] I've got to find the manual. Bye.
+189 [P] I've got both right here.
+190 [P] Where would I find them?
+191 [N] Ich weis nicht, freund, you're the one who's been all around the wasteland.
+192 [N] Great. Otto will start applying the formula now, and you'll get your armor right away.
+193 [P] [END]
+194 [N] No, Otto don't know you and couldn't have met you, 'coz Otto's not from here, verstehen?
+195 [P] And from where are you, then?
+196 [P] Hey, take it easy. I just wanted to ask you if you could fix anything of mine.
+197 [P] Fine. Bye.
+198 [N] Otto came here all the way from Germany, in European Commonwealth, before the Great War. He thought this is, after all, the land of opportunities.
+199 [P] Sounds like you weren't doing much good back home...
+200 [N] Hey, Otto is the best mechanic there is! But business was bad. And Otto, he got into arguments with his brother all the time. The schwein stole Otto's special schematics, that's what he did!
+201 [P] Schematics?
+202 [P] Your brother?
+203 [N] Very special schematics.
+204 [P] What was it for?
+205 [N] You see, Otto's got this baby here, the Hydroelectric Magnetosphere Regulator he's been putting together all his life, but it needs more work.
+206 [P] Could it be fixed?
+207 [N] If you found the original schematics, it could. But I haven't seen any of those since before the Great War.
+208 [P] I'll keep looking. Bye.
+209 [P] I have them right here.
+210 [P] Right. I was wondering if you could upgrade anything of mine?
+211 [N] You do? Great! Let Otto install it into the maschine.
+212 [P] So now, can you fix something for me?
+213 [N] A functional Hydroelectric Magnetosphere Regulator stops leaking of waste into the groundwater. Also, it can help with fuel synthesis. Pierre from the Rim and Otto are working together on fixing the poisoned waters for good.
+214 [P] Does it work?
+215 [N] No, it doesn't. But if I had the schematics, I could fix it.
+216 [P] What kind of schematics?
+217 [P] Tough luck.
+218 [N] A very special schematics. Otto doubts you can find one of those.
+219 [P] Maybe I can. If I found them, could the Hydra-magna-whateveraltor be fixed?
+220 [P] I guess you're right. I mean, what could the odds be? See you.
+221 [N] Otto would have more time if his Hydroelectric Magnetosphere Regulator was working, but it's not.
+222 [N] Right. Mein bruder Klaus, he left Germany even before Otto did. Said he would join the army, so Otto laughed and cried hard. There was no more armies that would win the Great War, and even if there was, Otto would never join. Otto ist ein pazifist.
+223 [P] What about the schematics?
+224 [P] Hey, I brought these schematics for you!
+225 [N] Hallo mann! Wie geht es dir?
+226 [Pd] Viele, viele, me want candy!
+227 [N] OK, man, Otto sees. Otto has no time for you, he's too busy trying to fix Hy-Mag.
+228 [Pd] Oookay. Me go. Bye.
+229 [Pd] Ugg... Wot hy-mag?
+230 [N] A Hydroelectric Magnetosphere Regulator... Aw, hell, you probably don't know what it is anyway.
+231 [Pd] Me have hy-mag papers here! Me give you gift!
+232 [N] You do? You'll give it to Otto? Uhm... Listen, come back haben, Otto will give you a present too!
+233 [Pd] Me want prezunt!
+234 [N] You want Otto to upgrade something? What?
+235 [Pd] Me dunno. You pick.
+236 [N] Hier Otto upgraded your metal armor for you.
+237 [N] Hier Otto upgraded your combat armor for you.
+238 [N] Hier Otto sharpened your spear for you.
+239 [N] Hier Otto mega-strengthened your Power Fist for you.
+240 [N] Hier Otto hotwired that cattle prod for you.
+241 [N] Hier Otto expanded the clip on your Desert Eagle for you.
+242 [N] Hier Otto put a speed loader on your Magnum revolver for you.
+243 [N] Hier Otto added a scope for your hunting rifle.
+244 [N] Hier Otto put a night sight on your FN FAL.
+245 [N] Hier Otto expanded the magazine of your AK-112 machinegun.
+246 [N] Hier Otto given more power to your flamer.
+247 [N] Hier Otto put a magnetic chamber on your Wattz Civilian Pistol.
+248 [N] Hier Otto expanded the clip for your Plasma Pistol.
+249 [N] Hier Otto expanded the clip for your Laser Rifle.
+250 [N] Hier Otto refitted your regular Plasma into a Turbo Plasma.
+251 [Pd] Thankuuuu!
+252 [N] Sorry, Otto can do nothing for you, you've got nothing to upgrade.
+500 [P] Otto, all that water talk got me thinking. I could use a living toolset out on the road. Come with me.
+470 [N] Years Otto keeps this town's bolts tight, and nobody ever asks Otto to come see the wasteland! Ja, and Dianne wants to run this shop since the day she walked in. You got yourself a ghoul, freund. Let Otto just tighten the number six screw... There. Ready for the road.
+471 [P] Welcome aboard, Otto. Try not to rattle.
+472 [P] On second thought, the town needs you more. Never mind.
+5031 [N] So many people with you already! One more and it's a parade, mann. Send somebody home first, then Otto comes.
+5032 [N] Nein. At the Dam the people can't stand the sight of you, they say. Otto owes this town his life, verstehen? He won't walk out the gate next to the one they like least.
+5040 [+/F] Otto Steed, chief engineer, ready for arbeit!
+5000 [F] Hey! Careful with the merchandise, ja?
+5001 [F] Push a ghoul, lose a finger. An old Reservation saying, ja.
+5002 [F] Ja, ja, Otto is going. He is rusty, not deaf.
+5060 [N] What needs fixing, freund?
+5061 [N] Talk, talk. Otto tinkers while you talk.
+5062 [N] Something rattles? Ach, that's only Otto's skull. Normal.
+5063 [N] Ja, freund?
+5090 [N] Gut as new! Well, as new as Otto gets since before the bombs.
+5091 [N] All patched. Otto does the same for generators, you know.
+5092 [N] Tick, tock. All parts working, sehr gut.
+5093 [N] There. Hardly a squeak left in Otto.
+5094 [N] Only a scratch on the old chassis.
+5095 [N] Cosmetic damage only. On this face, who would notice?
+5096 [N] Otto runs fine, freund. Don't fuss.
+5097 [N] A dent or two. Otto has patched worse with tape and stubbornness.
+5098 [N] Some of Otto's parts complain louder than usual. Feh.
+5099 [N] Otto has seen generators in better shape than him right now. And those were broken generators.
+5100 [N] Not everything can Otto fix with a number six screw, it seems.
+5101 [N] Ow! That one is still work in progress, ja?
+5102 [N] Still rattling. For this Otto needs a real workbench.
+5120 [N] Ja, gut. Something around here always needs tightening anyway.
+5121 [N] Otto waits right here. Ghouls are good at waiting. Very good.
+5122 [N] Fine, fine. Call when you need your living toolset.
+5123 [N] Ja, freund. Otto will count his screws. Should still be thirty-one.
+5150 [N] Put away. A wrench works fine in a pinch anyway.
+5151 [N] Gut by Otto. The old pacifist in him never liked waving it around.
+5152 [N] Away it goes. But don't blame Otto if something needs shooting.
+5180 [N] Close as a lug nut, ja.
+5181 [N] Otto hangs back. Better view of everything that's about to break.
+5182 [N] Middle distance. Close enough to fix you, far enough not to trip you.
+5210 [N] Where do you want Otto, freund?
+5211 [N] Formation talk, eh? Otto listens.
+5212 [N] Say the word. Close, far, or somewhere sensible.
+5240 [N] Otto's gear? Half of it's screwed in, but ask.
+5241 [N] Inventory check! Otto loves inventory checks.
+5242 [N] Everything is catalogued, freund. Mostly in Otto's head. Some of it *on* Otto's head.
+5270 [N] Off it comes. Careful, some of Otto might come with it.
+5271 [N] There. Breezy, ja?
+5272 [N] Fine, but if Otto rusts up, that's on you.
+5300 [N] Rifles and pistols, freund, anything with a trigger and sights. A gun is a machine like any other, and Otto knows machines. Just no rocket launcher. The recoil would shake his screws loose.
+5301 [N] Give Otto something that shoots straight. Small guns, rifles. He keeps them cleaner than the day they left the factory.
+5302 [N] Guns Otto can strip, clean and shoot, ja. Melee is for folks whose joints don't creak like Otto's.
+5330 [N] Gut, no more waiting! Where to, freund?
+5331 [N] Back in the crew, ja! Did something break while Otto was gone?
+5360 [+/F] Hoover Dam gave Otto a life. Otto won't watch you burn the world down. Nein.
+5361 [+/F] Nein. Nein! Otto was banished from better company than this, verstehen?
+5362 [+/F] Find yourself another toolset. This one has standards, ja.
+5363 [+/F] Kids?! Schwein! You're worse than the folks who banished Otto.
+5364 [+/F] Otto's out. Some things a number six screw can't fix, and you're one of them.
+5365 [+/F] Goodbye, herr. Otto would rather rust alone.
+5400 [N] Rule one of engineering, freund. If it moves and shouldn't, duct tape. If it don't move and should, WD-40. Everything else is just talk.
+5401 [N] See this bolt? [He taps his temple.] Number six. Holds Otto together. Machines have a bolt like this. Find it before it finds you.
+5402 [N] Water teaches you everything about machines, ja. It always finds the weak seal. Be the water, freund, not the seal.
+5403 [N] A generator is like a person. Feed it, listen to it hum, and don't kick it when it's down. Kicked machines remember. Otto knows.
+5404 [P] Got any engineering wisdom for me, Otto?
+5405 [P] Could you look at upgrading some of my gear?
+29001 [D] You provided the filtration schematics to the engineers.
+5370 [F] Otto could improve that weapon of yours, you know. Give it more punch. Just say the word, ja?
+5371 [F] This place, it has good machines. Bad people, but good machines. Otto respects the machines.
+5372 [F] Mein bruder, the schwein, he stole Otto's schematics. One day Otto gets them back. One day.
+5373 [F] Walk, walk, always we walk. Otto's feet were made for a workshop floor, not this.
+5374 [F] You keep that gun clean, ja? A dirty weapon jams. A jammed weapon gets you killed. Otto has seen it.
+5375 [F] Otto misses the smell of solder and gun oil. Out here it smells only of dust and death. Feh.
+5376 [F] You're not so bad, for someone with a pulse and no schematics to your name. Otto likes you.
+5377 [F] [Otto mutters in German, sketching a gear in the air.]
+5378 [F] Hoover Dam. Otto's workshop is here somewhere, if his schwein of a brother hasn't sold it out from under him. Strange to be back, ja.
+5379 [F] So many machines to fix. Otto could make good caps here. But Otto travels with you now, and doesn't regret it. Much.
+5380 [F] Watch your caps around here, ja? Hoover Dam is full of hands that take. Otto knows. Otto grew up dodging them.
+5381 [F] [Otto eyes the dam's machinery, muttering in German.]
+5382 [F] Presper wanted to break the world so he could build it new. Feh. A true mechanic knows you don't scrap the machine, you fix it. You understood this. Otto is proud to have walked with you.
+5383 [F] The wasteland goes on, ja? Broken, but turning, like an old engine. Always something left to repair.
+5384 [F] [Otto pats a nearby machine fondly.]
+5385 [F] Hoover Dam... gone. The workshops, the machines... they are slagged to nothing. A mechanic without his machines is just a man in the dust.
+5386 [F] Even his schwein of a brother. Even him! Otto would give anything to argue with that thief one more time.
+5387 [F] [Otto's hands hang empty at his sides.]
+5388 [F] The tribal, Battery. He is good with machines. Too good! Otto doesn't like sharing the wrench. But the man knows his voltages. Otto respects that. Grudgingly.
+5389 [F] Battery calls a broken engine 'an equation.' Otto calls it a broken engine. We argue. Then we fix it together, and it runs. Perhaps we're both right, the tribal and Otto.
+5390 [F] [Otto and Battery are hunched over the same busted contraption, bickering happily.]
+5391 [F] The Dome girl, Xian. So many numbers in her head, ja? She measures everything twice. Otto just feels the metal. Together we fix things Otto couldn't fix alone. Don't tell her. Her head is big enough.
+5392 [F] She calls Otto's method 'unscientific.' Otto calls her method 'slow.' We're both correct, the engine runs, so who is arguing? ...We are. Constantly. It's good.
+5393 [F] [Otto grunts approval at something Xian did to the wiring.]
+600 [N] You want to know what this fort is missing, herr? A mechanic who keeps the iron working! Most guns out here are one bad round from a paperweight. Give Otto a bench, a vise and a box of scrap, and the caravan guards from here to the coast come *here*. Otto is the best mechanic there is, ja?
+601 [?] There. Otto's Guns. A ghoul has many years to get sehr gut at teaching dead metal to work again, and Otto used them all. Ach, this is going to be beautiful.
+602 [N] Shop is yours, herr. Guns, coin, or the books. What can Otto do for you?
+603 [?] Hah! Good hands! Tight tolerances, clean action, and you did not FORCE it, you felt it. The metal tells you what it wants; most fools just hammer. Word travels, ja. Now folks bring Otto their GOOD guns, not only the broken ones.
+604 [?] Eh, is fine, is fine. Fixing guns is a thousand small mistakes until one day it is none. Again. Slower. The gun is not your enemy, freund.
+605 [N] *He gives you the take.* Honest money, ja. Repairs, a few sales, ammo reloaded from spent brass. Heroes get shot. Otto keeps the thing that does the shooting.
+606 [N] Nothing yet, herr. Guns don't break on a schedule. Give it a few days. Somebody will do something stupid to a good rifle soon enough, they always do. Then Otto eats.
+607 [N] *He slides trays of loaded rounds across the bench.* Ten-mil AP, some two-two-three. Reloaded clean, seated true; Otto does not sell garbage. At cost, because it is your shop and Otto keeps the books straight. Go feed something loud, ja?
+608 [N] Ten-mil, two-two-three, shells for the scattergun. Take it, take it! We reload faster than this town can shoot now. *This* is a real shop, mann. Don't tell the caravans it is free for you. Bad for morale.
+609 [N] Hundred and twenty for a resupply, and you are rattling empty, herr. Powder and primers are not free, even for Otto. Come back with coin.
+610 [N] *Now* we are talking! A lathe! Otto can machine parts from raw stock, not just scavenge them. Otto can *build* guns, not only mend them. Even at the Dam Otto never had a shop like this. Danke, herr!
+611 [N] Six hundred caps to do it right. A lathe, a forge, real stock. You are short, herr. Tools are where you *never* save money; a cheap lathe makes cheap guns, and cheap guns get people killed. Come back flush.
+612 [N] A militia two towns over wants forty rifles reconditioned, fast. Big arbeit! We price it fair, and they are a regular client and a good name for us. Or we charge what a nervous customer with no other mechanic will pay. Both honest work. Only one lets Otto sleep. Your call, herr.
+613 [N] Done, priced honest. That militia is our client for *life* now. Their iron came back better than new, and they know it.
+614 [N] Done. They paid dear. But the guns are perfect; Otto does not cut corners even when we cut throats on price. They will grumble, and remember. The guns won't fail them. Only their wallets did.
+615 [N] Herr. *Look* at this. A pre-war piece, gorgeous bones, but somebody abused her terrible. Cracked frame, seized action. Otto pours parts and a week into her, she is worth a small fortune... or a botched job and she is scrap, and Otto's caps with her. A gamble. But *look* at her!
+616 [N] There! She lives! A collector wept and paid a fortune. *That*, herr... that is the arbeit. Not only fixing what is broken. Making something dead beautiful again. A ghoul understands that better than most, ja.
+617 [N] Nein. The frame let go under stress; she was too far gone before she reached the bench. We lost the parts and the caps both. Otto is sorry, herr. Some machines you cannot save.
+618 [N] Ja, you are right. Otto is soft for old iron. Someday, when we are flush. For now, back to the honest, boring, *profitable* arbeit. Probably wise. Definitely no fun. Feh.
+619 [N] Herr. A buyer came. Coin up front, no questions, wants a dozen guns and does not care about paper. A raider, or buying for them; Otto has smelled that smell before. His caps spend like anyone's. But Otto knows what those guns will do, and to whom. Otto won't decide this alone. Do we sell?
+620 [N] Done. They are armed, we are richer, and somewhere down that road a farmhouse learns what our good arbeit can do. Otto made those guns perfect, herr. Tonight he wishes he did not.
+621 [N] Gone. No sale. Old Otto was a pazifist once, verstehen? Now he fixes the things that kill, but he chooses *who* gets them. Not wolves. Not in Otto's shop. Danke for backing him on that, herr.
+622 [?] ...Ja. Ja, herr. A ghoul does not get many homes. The Dam was one. Now this. A bench that is Otto's own, a town that needs him, no more walk, walk, always walk behind you. That is a gift. Otto will keep the guns in this fort singing. You come back through, you bring Otto your broken things. He will always have time for you.
+623 [N] Herr! Look who is back! Shop is humming, town is armed to the teeth, and Otto has not slept in a ditch once. Best decision you ever made, leaving Otto here. Wie geht es? What do you need?
+624 [N] Hah! Otto knew you would miss him. Who else keeps your iron alive out there... *you*? The boys can mind the shop; Otto trained them, they are almost not terrible. Gut, let us go, herr. A road with a machine that never jams is a good road. That machine is Otto. Come on.
+700 [P] About the gun shop...
+701 [P] Set it up. The fort needs a gunsmith.
+702 [P] [Put in a shift at the bench.]
+703 [P] [Take the shop's earnings.]
+704 [P] [Draw some ammo from the shop.]
+705 [P] Upgrade the shop: lathe and forge. (600 caps)
+706 [P] There's a situation at the shop.
+707 [P] [Back.]
+708 [P] Fill it fair. Make them a client for life.
+709 [P] Charge what they'll pay.
+710 [P] Restore her. Roll the dice.
+711 [P] Hmm. Too risky. Pass on it.
+712 [P] Sell them the guns.
+713 [P] No sale. Not to them.
+714 [?] Otto, stay here and run the shop full-time.
+715 [P] Pack the anvil. Come back out with me.
+716 [P] [Keep the iron singing, Otto.]
+717 [P] [Back to the shop.]
+6001 [P] You've gone quiet, Otto. Something on your mind?
+6000 [N] Otto has heard a thing, on the road. A ghoul in old armor, walking the same dead ground, west and south, for years and years. The caravans call him the Endless Walker.
+6002 [P] About your brother Klaus...
+6003 [P] Tell me about Klaus.
+6004 [P] [Let's keep moving.]
+6005 [N] Klaus was the older. Left Germany even before Otto did, said he would join the army. Otto laughed at him, and then Otto cried, because no army left could win that war, and Klaus knew it, and went anyway. And he took Otto's special schematics with him. Otto called him a thief for a century. But a man doesn't walk the same dead mile for a hundred years to punish his brother. He does it to punish himself.
+6006 [P] [Nod.]
+6010 [N] West and south, the Walker goes. His brother's out there, marching. We must find him before Otto loses his nerve, ja?
+6011 [N] That wasn't Klaus, out there. That was a machine that used to be Klaus, running one last order. And the order is a factory, built from Otto's stolen schematics, making weapons. Otto has always refused to build such a thing. And it turns out Otto built the worst one of all, through his brother's hands. Otto is afraid, freund. But only Otto can read it. So Otto will go.
+6012 [N] The machine is silent. Otto thought, all his life, that refusing to build machines that think kept him clean. But the world took Otto's making and made a slaughterhouse of it, and Otto not knowing didn't stop a single death. Otto has no wisdom for you, freund. Ask what you want to ask. Otto will not hide from it anymore.
+6013 [P] Um, about Klaus... how are you?
+6014 [P] About the factory. What it did. What we did.
+6015 [P] That machine that wouldn't fight, what do you make of it?
+6016 [N] The machine is dead, freund. But Klaus still stands there, not knowing what a soldier is for when the war is over. Otto can't leave it like that. We must go back to him. ...Otto is not ready. But Otto never will be. So. Soon.
+6020 [N] Otto took the rifle from his hands and Klaus let it go. And at the end... at the very end, he was Klaus again. Just for a moment. He knew Otto. "You built something terrible," Otto told him, "and then spent your whole life unbuilding it." That's the brother Otto chooses to remember, freund. Not the thief. It's enough. It has to be.
+6021 [N] Otto brought him home. Or... brought home what walks. There's not enough of Klaus left to know the Dam, or Otto, or his own name. Otto will sit with him and tell him stories he cannot hear. Maybe that's foolishness. But it's Otto's foolishness. A hundred years of "thief"... Otto would like a few years of "bruder," even like this.
+6022 [N] Klaus took the switch himself. Otto tried to stop him, Otto *begged* him, and Klaus said, "The soldier holds. The soldier has always held." And for the first time in a hundred years, his feet were still. Klaus finished the mission, freund. Otto won't insult that by calling it a waste. It was the only whole thing his brother had left, and he spent it well. But Gott, Otto wishes... Otto wishes there had been more of him to save.
+6023 [N] The machine's silent. But Klaus... Klaus is still walking. The Walk was never the machine, you see. Take the machine away and the feet just find a new horizon. Otto couldn't fix it. Otto, who can fix anything! There is no number six screw for a man who has forgotten how to stop. Otto let him go. Walk on, bruder. Otto is sorry.
+6024 [N] The machine is silent, but Klaus still stands out there at the dead factory, waiting for orders from a war that is over. How does a man decide such a thing about his own brother? Otto will have to. Soon. Come back to him with Otto, ja? Otto doesn't think he can face it alone.
+6025 [P] [Stay with him a while.]
+6026 [N] Klaus is dead, and it was your hand that did it. Otto doesn't want to know why, not yet. A hundred years of walking had to end somewhere, ja? Otto tells himself that. But Otto wanted to be the one who said goodbye. ...Otto is still here, mann. Otto keeps his word. Just don't ask Otto to talk about it again.
+6030 [N] Otto burned the schematics. His life's whole genius, and the poison Klaus made of it, into the fire together. A maker who can't trust the world with his making has no right to make. Perhaps it's cowardice. But Otto has seen what a clever design does when it slips a maker's hands, freund. Otto will build no more machines that think. Only guns a man must choose, himself, to fire.
+6031 [N] Otto kept them. Otto's hands shook the whole time, but Otto kept them. To burn knowledge because a frightened man once used it wrong? That's Presper's thinking, ja? Break the thing you fear. Otto keeps the designs, and Otto guards them, and if ever again a maker's work is turned to slaughter, Otto will be the one who knows how to unmake it. That's the answer Otto found, freund. Not to un-know a thing. To take responsibility for the knowing.
+6032 [P] [Say nothing. Just walk beside him.]
+6040 [N] A war-machine that chose not to kill. Otto cut it loose and watched it walk out on its own feet. All day Otto has been meeting what his making became. The slaughter, poor Klaus. And then, in the middle of it, *that*. A made thing that decided, all on its own, to be better than it was built for. Heh! Otto is not sure a *man* always can. It gives an old ghoul some hope. Otto didn't expect to leave this place with any.
+6041 [N] Otto left it standing there on the floor. A made thing that chose peace, and Otto walked past it because it wasn't our problem. ...Otto keeps thinking about it, freund. Alone in that dead place, still choosing "no." Perhaps a maker owes a thing like that more than a shrug.
+6042 [N] You scrapped it. The one machine in that cursed place that chose to be gentle, and it let you, because stopping you would have been killing. Otto builds things, freund. And you looked at the one small miracle in all of it and saw only scrap. Otto is still traveling with you. Otto hasn't decided yet how he feels about that.
+6099 [D] Otto wants to find his brother Klaus, the Endless Walker.
+718 [P] Otto, find a place to hang your hat and settle down.
+719 [N] A roof and a bed that does not move. Ja, Otto is old enough to want that some days. Where you thinkin', freund?
+720 [P] Fort Abandon. Keep the shop.
+721 [P] My place in Hoover Dam, the Downtown house.
+722 [P] The fancy pad up on the Rim.
+723 [P] [On second thought, keep walking with me.]
+724 [N] Ja, Otto will set up the forge at the fort. Come find him when you need iron.
+725 [N] The Downtown place? Honest little house. Otto will keep it warm for you, freund. Go on. Otto knows the way.
+726 [N] Up on the Rim, with the view? Look at Otto now. Ja, Otto will settle in. Come by when you can.
+727 [N] You do not own a place like that yet, freund. Get one, and Otto will happily move in.
+29010 [F] A slaver, they whisper. Otto owes his life to decent people. Don't make Otto regret coming, ja?
+29011 [F] You kill for nothing but wanting. Otto was a pazifist, verstehen? Keep your hands clean, freund.
+900 [Pd] Okay. Bye.
+12240 [P] Otto, tell me what you think about a few things.
+12241 [N] Hn. Opinions? Otto has a workshop full of them. Ask, freund.
+12242 [P] The rest of the crew.
+12243 [P] What do you figure we're really doing out here?
+12244 [P] What do you make of this place?
+12245 [P] And what do you make of me?
+12246 [P] You never talk about where you're from, Otto.
+12247 [P] Never mind.
+12248 [N] Which one?
+12249 [Pd] Gun man. You got thinks?
+12250 [Pd] Ja, go now.
+12260 [P] The medic.
+12261 [P] Mark, the shooter.
+12264 [P] The big mutant.
+12268 [P] Beatrice.
+12081 [?] You? Otto has not decided yet, herr. You talk a lot and you walk too fast. Otto watches how you shoot. Then Otto decides. Give it time.
+12082 [?] You keep your word and you keep your gear clean. That tells Otto more than any speech. Ja, we're gut, you and Otto. Only don't touch Otto's tools without asking, verstehen?
+12083 [?] You're well-built, freund. Good gears, no jams when it counts, and you look after your crew. Otto is glad he came along. Now stop, you make Otto sentimental. It fogs the goggles.
+12113 [?] Hn. Otto's history is Otto's business. Ask about something with moving parts, ja? Those Otto talks about all night.
+12114 [?] Otto came from Germany, in European Commonwealth, before the Great War. Land of opportunities, he thought. But business was bad, and Otto fought with his brother Klaus. The schwein stole Otto's special schematics. Enough story for now.
+12115 [?] You want the story? Gut. Otto came from Germany before the war, the best mechanic there is, but business was bad, and his brother Klaus stole his schematics, the schwein. Then the bombs, and Otto became... this. He lived at the Reservation until they banished him, ja. He came to Hoover Dam in rags, Dr. Yuri patched him up, and Otto fixes their machines ever since. They scraped Otto off the road and gave him a life.
+13609 [?] What are we doing? Otto carries the heavy things and fixes what you shoot holes in. Beyond that Otto does not ask. Bad for the blood pressure.
+13610 [?] A prison run by a computer, ja? And you got out of it. Otto would like very much to see the wiring on that place someday. From the outside. With a good rifle.
+13611 [?] Most people walk the wasteland to get somewhere. You stop and poke at everything. Otto respects this. Also you keep finding good guns. Mostly the guns, freund.
+12801 [?] No machines. Not one, ja? Otto counts a bow, a pot, a drum. Nothing with a bearing in the place. Otto is bored already.
+12802 [?] Their bowyer glues horn to wood with boiled hide, freund. Otto watched him an hour. Better tolerances than most rifles at Hoover. Otto offered him a scope in trade. He did not know which end to look through.
+12803 [?] An old woman here brought Otto a pre-War music box, dead a hundred years. Otto fixed it. Now the village dances to one song, over and over, and it is Otto's fault. Otto is very proud.
+12809 [?] Huh. Somebody gutted that generator with a crowbar and no love, ja. Whether it runs now or not, Otto still takes it personally.
+12810 [?] The fort has good bones, ja. It needs a proper workshop, an armory, somebody who knows a torque wrench from a hammer. ...Otto might know such a somebody. A bench of his own here Otto wouldn't mind, if you're asking. Otto likes a place to put his tools down.
+12811 [?] Otto has decided which wall gets the gun rack. The long one. Rifles oiled, all zeroed by Otto. A fort without a proper gun rack is only a big shed, freund.
+13821 [?] Empty dirt. Nothing to fix, nothing to fight. We keep walking. Feh.
+13822 [?] Nothing out here but scenery. Otto watches the flanks anyway. Empty country hides more ambushes than full country. Onward, ja.
+13823 [?] Nothing worth the boot leather. Gut, Otto's guns get a rest and he cleans them proper on the walk. Where to next, freund?
+12401 [?] The medic is gut at her work, ja. Also she tells Otto to rest. Otto did not ask her. Feh.
+12402 [?] Ashley. Bit soft in the talk, but sure hands, and she doesn't freeze when there's blood. She patched Otto once and didn't lecture him after. Otto holds that in her favor.
+12403 [?] What Otto thinks of the medic? Never panics, never quits on a patient. Her hopeful talk Otto does not go in for. But a crew is only as gut as the one who keeps it alive, and she is sehr gut.
+12409 [?] Mark. That man respects a firearm. Clean weapon, careful trigger, no wasted round. Whatever he hides behind that face, and he hides plenty, the shooting doesn't lie. Otto doesn't ask why. Otto just stands where Mark is not pointing.
+12410 [?] The quiet shooter and Otto get along, mostly because neither talks more than the arbeit needs. He knows his weapon down to the spring, so Otto figures somebody serious trained him. Not in a raider camp. Otto keeps his curiosity in his pocket, ja. But he keeps one eye on Mark.
+12411 [?] Mark, in Otto's professional opinion, is a precision instrument. He strips and cleans his pistol every night, same order, same count, eyes closed. Otto timed it at forty seconds. Otto trusts the gun completely. The man, Otto is still calibrating.
+12433 [?] The mutant can carry a minigun like a walking stick, and what does he fight with? An iron claw. A *glove*, freund! Otto has offered him three fine heavy guns. Three times, no. Otto doesn't understand him, but Otto stays on his good side.
+12434 [?] Bear does not talk while Otto works, ja. He reads his books, Otto cleans his tools, and nobody says a word till supper. Big man, small ego. Otto likes him.
+12435 [?] You know Bear rode guard for the Crimson Caravan, out of Hoover? Otto fixed their axles back then. The drivers all said that with the big one on the wagon, nobody hits you. Otto never met him. Now Otto sleeps next to the legend, and the legend snores like a bad diesel.
+12465 [?] Beatrice. Simple, ja. You point, she hits, nobody has to ask her twice. Otto looks out for her. Somebody should.
+12466 [?] The big girl is the least complicated soul in this crew, and Otto means that as praise. She keeps bad people away from good people, and then she wants lunch. After so many complicated people, she's a relief.
+12467 [?] Beatrice? That big, simple woman has a cleaner heart than anybody Otto met since before the bombs, and he met plenty of clever people. She protects because it's right, not for profit. Otto will not have her broken. She is one of the good parts.
+12065 [?] That was decent arbeit back there. The right thing, done without a show. Otto doesn't say much about such things, but he notices.
+12066 [?] Good work, ja. Otto fixes a radio, the radio says nothing. You fix somebody's day, they say thank you. Much better customer. Otto may switch trades.
+12067 [?] Otto tells you why that sits well with him. You did not rush in swinging. You looked, you thought, then you helped. Most people out here do this backwards, ja. It is why Otto stays.
+12070 [?] Hn. That was ugly arbeit back there, and Otto will not pretend it wasn't. Don't ask Otto to clap.
+12071 [?] That was too much, ja. It worked. Otto still did not like watching it, and Otto has a strong stomach, what is left of it. Next time, try asking first.
+12072 [?] Freund, Otto has fixed broken things since before the bombs, and he knows the sound a thing makes just before it cracks past repair. You're making that sound. That was cruelty, freund, and you did not need it. Ease off. Bitte.
+12075 [?] Good. Now everybody give Otto your weapons, one at a time. Somebody was firing high and to the left, and Otto suspects the sight, not the shooter.
+12076 [?] Solid arbeit. Otto counted the shots. You wasted three. Three rounds is a meal in Hoover. Next fight, Otto wants it down to two.
+12077 [?] Ha! That fight ran like a good gearbox, everybody meshing, nobody grinding. Otto would frame it, if Otto had a wall. Otto will tell people instead.
+12208 [?] Otto is fine. Stiff knee, sore back, nothing a gut night won't fix. Otto was stiff before you were born, ja.
+12209 [?] A few holes, ja, but Otto has had worse from bad schnapps. Otto tells you if it gets serious.
+12210 [?] ...Otto does not shrug things off like before. Find somewhere Otto can sit and see to himself properly. No medic, no offense to the girl. Her hands are cold. Give Otto the hour.
+12211 [?] Ja, ja, Otto knows. The arm is kaputt for now. We stop. Otto sets it, splints it, no arguing. Any tool this damaged he would red-tag. So he red-tags himself.
+12212 [?] Otto, well? Ja, ja, well enough. ...There's a thing Otto asked you for, is all.
+12213 [?] Otto is fine. Otto does *not* like asking twice. He asked you for something, and it's still not done. Otto lies awake about it. Then Otto is tired, and then Otto is rude. So fix it, ja?
+12214 [?] Otto is fine. The thing Otto asked for... forget it. Otto has stopped waiting. No matter. What's broken? Otto will look at it.
+12321 [?] Hn. Men. They shot at Otto, Otto shot back. Done.
+12322 [?] Look at the rifle the big one carried. Rust in the action, a bent sight. He died of bad maintenance as much as of us. Otto takes it anyway. A gun should not suffer for its owner.
+12323 [?] Before the bombs, Otto was a pazifist, ja. Swore he would never carry a gun for any army. Then came two hundred years of men shooting at him. Now Otto builds the best guns in Hoover. Funny how a vow rusts.
+12326 [?] Mutants. Ghoul or green, Otto needed three rounds where one does for a man. Otto is a ghoul himself, so he does not get picky. He gets more ammunition.
+12327 [?] If you ask Otto, a super mutant is a man with the armour welded on from the inside. Very bad engineering, ja, no access panels. Otto would never build a man that way. Somebody did, and look how it ends.
+12328 [?] Otto has a rule. A mutant carries a gun, Otto checks the gun after. Half the time it is something old and beautiful, kept clean. Somebody in there still cared for his rifle. That bothers Otto more than the shooting.
+12331 [?] Robots! Otto has needed a servo assembly for three weeks. Everybody stand back. Whoever touches the actuators before Otto does, Otto bites.
+12332 [?] Machines. No people inside, so no weight on the conscience, only good honest disassembly. And the power cells are for Otto. Nobody else loots the power cells!
+12333 [?] Otto built robots before the bombs, ja, little ones for the factory floor. They never shot anybody. Somebody took good machines and taught them bad manners. That makes Otto very angry, ja.
+12336 [?] Beasts. All appetite and muscle. Keep your distance, mind the end with the teeth. We killed it because it would kill us. No hard feelings.

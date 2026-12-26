@@ -1,0 +1,140 @@
+{
+    "professionId": 18,
+    "possess": {
+        "standing": 8,
+        "berserkChancePct": 50,
+        "dailyMax": 24,
+        "hours": 2
+    },
+    "post": {
+        "standing": 20,
+        "standingPoor": 4,
+        "standingCrit": 8,
+        "critBonusPct": 150,
+        "feeBase": 40,
+        "feePerRank": 20,
+        "hours": 6,
+        "payPct": [
+            100,
+            60,
+            30
+        ]
+    },
+    "negotiation": {
+        "minRank": 1,
+        "maxPayBonusPct": 20
+    },
+    "menagerie": {
+        "activeGvar": "GVAR_BEAST_MENAGERIE_OPEN",
+        "lastDayGvar": "GVAR_BEAST_MENAGERIE_DAY",
+        "staffedGvar": "GVAR_KURISU_KEEPING",
+        "incomePerDay": 60,
+        "standingPerDay": 0,
+        "intervalDays": 1,
+        "maxPerCollect": 1400,
+        "upgrades": [
+            {
+                "key": "pens",
+                "name": "Укреплённые загоны",
+                "cost": 800,
+                "rankMin": 2,
+                "incomeAdd": 25,
+                "standingAdd": 0,
+                "capAdd": 300
+            },
+            {
+                "key": "exotics",
+                "name": "Экзотические звери",
+                "cost": 1500,
+                "rankMin": 3,
+                "incomeAdd": 40,
+                "standingAdd": 0,
+                "capAdd": 500
+            }
+        ]
+    },
+    "callofwild": {
+        "packs": [
+            16777298,
+            16777326,
+            16777225
+        ],
+        "count": 3,
+        "standing": 0,
+        "hours": 4
+    },
+    "pack": {
+        "capDivisor": 1,
+        "capMin": 1,
+        "leash": 6,
+        "stealPenalty": 20,
+        "followAt": 3,
+        "venomPct": 150,
+        "venomChanceAdd": 15,
+        "bindRadius": 8,
+        "onePerPack": [
+            16778544
+        ],
+        "npcMasters": [
+            {
+                "pid": 16778541
+            },
+            {
+                "pid": 16778542
+            },
+            {
+                "pid": 16778543
+            },
+            {
+                "pid": 16778170,
+                "beasts": [
+                    16777731,
+                    16777732,
+                    16777764
+                ]
+            }
+        ],
+        "onMasterDeath": {
+            "fleePct": 60,
+            "feralPct": 40
+        },
+        "town": {
+            "families": {
+                "livestock": "free",
+                "rodent": "free",
+                "bird": "free",
+                "large_game": "free",
+                "canine": "free",
+                "small_game": "free",
+                "big_cat": "leash",
+                "reptile": "leash",
+                "bat": "leash",
+                "giant_insect": "barred",
+                "arachnid": "barred",
+                "death_claw": "barred",
+                "bear": "barred",
+                "horror": "barred",
+                "crustacean": "barred"
+            },
+            "pids": {
+                "16777732": "leash",
+                "16778544": "leash",
+                "16778315": "leash",
+                "16778054": "leash",
+                "16778065": "leash",
+                "16778066": "leash",
+                "16778067": "leash",
+                "16778068": "leash",
+                "16778069": "leash",
+                "16777453": "barred",
+                "16778070": "barred",
+                "16778071": "barred",
+                "16778072": "barred",
+                "16778073": "barred",
+                "16778074": "barred",
+                "16777758": "free",
+                "16777759": "free"
+            }
+        }
+    }
+}

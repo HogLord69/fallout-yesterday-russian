@@ -1,0 +1,214 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Amplifier=Усилитель; Brotherhood=Братство; Can=Банка; Child=Ребёнок; Don't=Не пасс; Empathy Amplifier=Усилитель эмпатии; Leave=Выйти; Skeletal Reinforcements=Скелетные усиления; Stealth Boy=Стелс-бой; The=Автомобиль; Warden=Начальник тюрьмы; Watch=Часы; Water=Вода; You=Вы
+### mbbrkcmp | Computer = Компьютер | пол по прототипу: ?
+100 [D] Looks like all the vacuum tubes need replacing.
+110 [D] You splice Traci's forged deployment order into the morning transmission queue, checksum and all. It looks cleaner than the real thing. At dawn, Elder Deering's column will march for Coyote Gap, where the NCR will be waiting.
+111 [D] You splice the forged order into the transmission queue, but the encryption seam is ragged. A careful reader might notice signs of a second hand. The orders go out all the same. At dawn, Deering's column marches for Coyote Gap.
+### mbbrkdat | Computer = Компьютер | пол по прототипу: ?
+100 [D] You successfully recovered the data from the damaged reels and repaired the computer.
+101 [D] You failed to recovered the data from the damaged reels.
+102 [D] Looks like the reels are damaged. You will need to recover the data.
+### mbbrkfrk | Forklift = Погрузчик | пол по прототипу: ?
+100 [D] Looks like one of the cylinders broke.
+110 [D] You loosen the hydraulic feed just enough to fail within the day. Anyone else will need a week to trace the fault. The forklift's engine sputters.
+111 [D] You fumble around in the forklift's guts without managing anything convincingly deniable. This will take another try.
+### mbbrkpa |  =  | пол по прототипу: ?
+100 [D] This suit of power armor needs to be unlocked.
+101 [D] There is nothing to repair. You need security codes to unlock the suit.
+102 [D] It took some time, but you manage to crack the polymorphic encryption technique used to lock down the suit.
+103 [D] You fail to crack the security codes.
+104 [+/D] You successfully unlock
+### mbbrkvnt | Vent = Вентиляция | пол по прототипу: ?
+100 [D] Looks like the grill needs replacing. Also, there's some junk inside.
+110 [D] You bend two fan blades a hair out of true and reseat the grill. Within hours the vent will grind to a stop, and nothing will look touched.
+111 [D] You can't find a way to cripple the vent that wouldn't be obvious to the next mechanic. This will take another try.
+### mbbrkwtr | Water Control Computer Console = Консоль компьютера управления водой | пол по прототипу: ?
+100 [D] You successfully replaced and fine-tuned the water chip.
+101 [D] You failed to replace the water chip.
+102 [D] Looks like the water chip needs replacing and fine-tuning.
+104 [D] There is nothing to fit. The purifier needs a new water chip, and you don't have one.
+110 [D] You de-tune the water chip's regulator a fraction past its tolerance. It will drift out of calibration within a day, and the bunker's water will start tasting of rust and bad leadership.
+111 [D] The chip housing defeats your attempt to introduce a subtle fault. This will take another try.
+### mbchild | Child = Ребёнок | пол по прототипу: ?
+100 [D] You see one of Brotherhood's children.
+101 [D] You see a clean kid.
+102 [D] You see one of Brotherhood's military brats.
+150 [F] Don't eat me!
+151 [F] Eeeee! The boogy-monster!
+152 [F] Daddy says you're a bad person.
+153 [F] Aieeee! Run away!
+154 [F] You're scaring me.
+155 [F] Stop looking at me!
+156 [F] I'm not supposed to talk to strangers.
+157 [F] You're just like the NCR losers.
+158 [F] My mom said you'll eat me if I'm bad.
+159 [F] I'm not afraid of you!
+160 [F] Help meee!
+161 [F] It's after me!
+162 [F] Please don't hurt me!
+163 [F] Stay away from me!
+164 [F] Eeeeeeeee!
+165 [F] I hate you!
+166 [F] Mommy, mommy, mommy!
+167 [F] Leave me alone!
+168 [F] You stink!
+170 [F] Hello there.
+171 [F] Want to play house?
+172 [F] Are you really a bad person?
+173 [F] How come you're so funny looking?
+174 [F] My mom says you could be a spy.
+175 [F] Did you see the tank?
+176 [F] Who dressed you so funny?
+177 [F] I'll bet you're nicer than you look.
+178 [F] Let's play tag. You're it.
+179 [F] You don't smell that bad.
+180 [F] Have you seen my invisible friend?
+181 [F] I want to travel the world when I'm as old as you.
+182 [F] You're a nice person, not like the others.
+183 [F] I bet you do to bathe.
+184 [F] You're smarter than stupid Governor Dodge.
+185 [F] Is that blade you have really sharp?
+186 [F] I want to be just like you when I grow up.
+187 [F] I wish I had a dog.
+188 [F] I've got a shiny bottlecap.
+189 [F] Have you met my friends?
+190 [F] Uh, can I join you?
+191 [F] You're nice.
+192 [F] You look funny.
+193 [F] Whatcha wearing?
+194 [F] I want to see a brahmin! And ride it too!
+195 [F] Are you from far away?
+196 [F] Weeee! Ha Ha Ha!
+197 [F] Don't leave!
+198 [F] Do you have some sweets?
+199 [F] Am I bothering you?
+200 [F] Where ya going?
+201 [F] Can I come with you?
+202 [F] How old are you?
+203 [F] What's your name?
+204 [F] Do you like kids?
+205 [F] What is that?
+206 [F] Do you wanna play a game?
+207 [F] Whatcha doing?
+208 [F] Have you seen any radscorpions?
+209 [F] Where did you get that?
+210 [F] Can I have that?
+211 [F] What do you do?
+212 [F] I can run fast. Wanna see?
+213 [F] Watch me! Watch me!
+214 [F] Mommy says I talk too much.
+215 [F] Where is your home?
+216 [F] Heeee! Heeee!
+217 [F] Are you gonna stay here?
+218 [F] Do you have friends? I can be your friend.
+219 [F] Why did the NCR attack us?
+220 [F] I like you.
+221 [F] Do you like me?
+222 [F] Are you married?
+223 [F] One, two, three - weeeeEEEeeeeEEEeee!
+### mbcosldr | Knight-Warden = Knight-Warden | пол по прототипу: ?
+100 [D] You see a gaunt man in patched Brotherhood armor watching everything.
+101 [D] You see Knight-Warden Vox.
+102 [D] His eyes don't rest on any one thing for long. A battered Stealth Boy hangs from his belt.
+210 [N] Hold. The quartermaster walked in two nights ago with your description and a damn story about short stores. Devon vouches, so you breathe. I am Vox, Knight-Warden of the Circle of Steel. Speak your business plainly, and keep your hands empty.
+211 [N] Hold. We were told to expect you. The Elder keeps her own ledger, and your name is in it. That is the only reason you are still standing. I am Vox, Knight-Warden of the Circle of Steel. Speak your business plainly, and keep your hands empty.
+220 [P] I have questions, Warden.
+221 [P] Easy. Just getting the lay of the land. I'll be back.
+300 [N] Ask. But ask quickly. The watch changes soon, and idle talk is a damned luxury of the false Brotherhood.
+301 [N] Steel Hand. The Commander sends her dispatches under her own seal now, and the Circle packs for the bunker by squads. Home, after all these years, through the front door! Ask away. The watch is finally calm.
+230 [P] Uh, who are you, exactly?
+231 [P] What can you tell me about the Circle of Steel?
+232 [P] What happens now? What is the Circle waiting for?
+233 [P] I've brought something. [Show him the Honor Code, the signed original.]
+234 [P] That's all for now, thanks. Goodbye, Warden.
+235 [P] And the Circle? What is it really?
+236 [P] Hmm. Let me ask about something else.
+237 [P] The Stealth Boys. Did they... change you?
+238 [P] The Circle keeps its own. I'll remember that.
+239 [P] The strays are coming in, Warden. The Elder sent me recruiting.
+310 [N] I kept the armory watch at a bunker you would know, once. Then I kept watches no one was permitted to know. Now I keep this one. The Elder trusts me to hold the Circle together while she holds the Brotherhood's attention. That is all of me that concerns you.
+320 [N] We are what the Brotherhood was, before it grew goddamn soft and started dying politely.
+330 [N] Changed us? The boys opened our eyes. We wore them into the NCR's camps, night after night, invisible, and we came back seeing everything. Who watches you. Who lies. Who waits. The soft ones called that sickness and took the boys away. So we left, and we took our eyes with us. The Elder says you have promise.
+340 [N] Now? Now we do what steel does. We hold, and we sharpen. The Elder moves the pieces inside the bunker. We gather what, and who, she sends us.
+350 [N] [He takes the holodisk.] The Code. The signed original, Maxson's own hand. Do you understand what you've carried? While *this* is here, the Circle is no damn splinter. We are the trunk, and the bunker is the branch. The Elder chose her instrument well. Go back to her. Tell her the Code has come home, and the Circle counts you among its own.
+360 [N] Pierre's column reached the wash at first light, eleven Scribes and four crates of books my watch has orders not to breathe on. And a caravan rider brought a sealed cipher from the mesa, in Gant's hand. I trained under men who'd have given a limb for either. You've brought the Circle both. The Circle stops being a camp today and starts being a chapter. The Elder will hear it was your doing.
+361 [N] One answered the call. It's less than the Elder hoped, and more than the Circle had yesterday. Steel is patient. The rest will come when the bunker changes hands, begging to be let the hell back in. The Elder will hear what you've done.
+240 [P] Your sentries watch the roads. Then you already know I hold old Fort Aradesh.
+370 [N] We know. A dead Republic fort, raised up again by one hand, flying no banner. The Circle has a word for such places, keeper: *provision*.
+371 [P] The door's barred to zealots and open to travelers. Put *that* in the ledger. We're done here.
+372 [P] If the Circle ever needs walls, Warden, we can discuss terms - *my* terms.
+373 [P] The Circle can use the fort. Make it a bolt-hole for the watch.
+374 [N] Then it is settled, keeper. When the Brotherhood's wars turn on the faithful, and they will, they always do, the watch will have a wall to put its back to, far in the east where no Elder's writ reaches. The Elder will be pleased. She thinks of everything. Fly whatever rag you like over the gate. The Circle does not care for banners. Only for doors that open when the faithful knock.
+375 [P] The Circle has its door. We're done here, Warden.
+29001 [D] You brought the Brotherhood deserters into the Circle of Steel.
+401 [N] [Vox opens a battered case on the table.] The Circle does not send its own out bare-handed. Tested, and yours. The boys opened our eyes. Let us open a little more of you. Choose one. The table is warm.
+402 [P] You said the Circle looks after its own. I'm listening.
+403 [P] Thanks, but not today, Warden. My flesh and I aren't done arguing.
+420 [N] The Elder keeps the flesh honest. Speak what you want cut in, carried, or taken back out. The Circle's hands are sure, and they ask no caps of their own.
+430 [P] The surgeon's table, Warden. I'm ready for the Circle's work.
+431 [P] Install what I'm carrying.
+432 [P] That welcome the Circle offers its own, I never took it.
+433 [P] They say the Circle keeps heavier stock now. Open it.
+435 [P] Take something back out of me.
+436 [P] Something else, Warden.
+440 [N] Lay it out. I'll seat what will take.
+441 [N] Nothing in your kit the table can seat that you aren't already wearing. Bring me steel, and I'll bind it to you.
+442 [N] [Hours under the arms, and it is done.] Seated. You'll feel the cold in it before you feel the strength, and the boys warned true. Current bites a cyber-body harder than bare meat.
+443 [N] Your frame carries all the steel your endurance will answer for. Take something out before you ask it to hold more, or it holds none of it.
+444 [N] You already carry that one. The Circle does not gild what's done.
+445 [N] The table would not take it. Some flesh argues back. Later, perhaps.
+450 [N] Say which, and I'll lift it out whole. The Circle wastes nothing, least of all what it bled to reclaim.
+451 [N] [Something small and bloodied is set in your hand, intact.] Out, and yours to carry again. The body remembers the hole for a while. Mind it.
+452 [N] It's rooted deeper than the blades will follow today. It stays. We try again when the flesh is willing.
+460 [N] [He unlocks a case you have not seen open before.] The Elder's own reserve, what the Circle bled the old world to reclaim, kept for the hands that saw her cause through. This goes on no caravan manifest. Choose, and tell no one where it came from.
+500 [P] Bio-Regulators
+501 [P] Electropolymer Muscle Enhancers
+502 [P] Empathy Amplifier
+503 [P] Logic Sub-Processors
+504 [P] Reflex Boosters
+505 [P] Retinal Sharpeners
+506 [P] Rad Filters
+507 [P] Toxin Binders
+508 [P] Skeletal Reinforcements
+509 [P] NEMEAN Armor Implants
+510 [P] NEMEAN Armor Implants, Stg. II
+511 [P] PHOENIX Thermal Implants
+512 [P] PHOENIX Thermal Implants, Stg. II
+513 [P] Auto-Psycho
+514 [P] Rad Filters, Stg. II
+515 [P] Toxin Binders, Stg. II
+900 [Pd] Me go now.
+7300 [P] Dying politely?
+7301 [N] Knowledge is not preserved by waiting behind a vault door. It is preserved by taking it back. The caravans we stop, the village stockpiles we empty, that is technology saved from hands that would burn a library to boil water.
+7302 [P] In the bunker they call you deserters.
+7303 [N] The false Brotherhood calls us deserters. Steel knows its own.
+7304 [P] Hold and sharpen for what?
+7305 [N] When the day comes, the Circle walks back through those doors, and the Brotherhood is whole again. Until then, patience. It is the one discipline the boys never took from us.
+7306 [P] Provision?
+7307 [N] When the Brotherhood is made clean again, it will need walls the old order never mapped. Keep yours standing. The Circle keeps its ledger of who sheltered the faith - and of who barred the door.
+7100 [P] Empty hands? Come and make me, Warden.
+7101 [N] The rifles on this ridge are hoping you'll say that again. Slower, this time. Or state your business.
+7102 [P] Hooked on Stealth Boys? You're junkies with a vanishing trick.
+7103 [N] That is what the soft ones said, right up until they stopped watching their backs. I see you. I see you very well.
+7104 [P] Hold and sharpen. Like a pencil in a drawer.
+7105 [P] Keep your knives off me, you twitchy freak.
+7500 [Pd] Me got fort. Old army fort.
+7501 [N] We know. Old walls, one keeper, no banner. The Circle could use walls like that. A hole to go to ground in, when the bad days come.
+7502 [Pd] Circle can hide there. Okay.
+7503 [Pd] No. Me fort.
+7504 [N] So be it. When the Brotherhood turns on the faithful, the watch has a wall to put its back to. The Elder will be pleased.
+### mbcospa |  =  | пол по прототипу: ?
+100 [D] This suit of power armor needs to be repaired.
+101 [D] Looks like you'll need two things to get it working again: T-51b technical manual and systolic motivator.
+### mbcost | Laser Trip Wire = Лазерная растяжка | пол по прототипу: ?
+100 [D] You avoid the laser trip wire.
+101 [+/D] avoids the laser trip wire.
+102 [D] You step in the path of a laser trip wire.
+103 [+/D] steps in the path of a laser trip wire.
+### mbcs | Surveillance Computer Console = Консоль компьютера наблюдения | пол по прототипу: ?
+100 [D] Surveillance System access denied. Invalid code.
+101 [F] *beep*
+102 [D] You hack the Surveillance System's security chip.
+103 [D] You hack the Surveillance System's security software.
+104 [D] [CAMERA 1, NIGHT. A lone figure works at something by the General's quarters, then walks off.]
+105 [D] [CAMERA 2, MINUTES LATER. The same figure heads back toward the armory, the quartermaster's post.]
+106 [D] The console is fried. Nothing is coming back off it.

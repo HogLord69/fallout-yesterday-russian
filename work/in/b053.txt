@@ -1,0 +1,430 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Box=Коробка; Caesar=Цезарь; Can=Банка; Clean=Чист; Dogbody=Догбоди; Dome=Купол; Don't=Не пасс; Excellent=Отл; Friend=Друг; Generator=Генератор; Good=Хорош; Hospital=Больница; Leave=Выйти; Machine=Машина; Measles=Мизлс; Mine=Шахта; More=Далее; Porter=Портер; Repair=Ремонт; Science=Наука; Sign=Указатель; Still=Самогонный аппарат; Stranger=Незнакомец; Stuff=Всячина; Tala=Тала; The=Автомобиль; Union Station=Юнион-Стейшн; Victor=Виктор; Wagner=Вагнер; Watch=Часы; Well=Колодец; Wierzbowski=Вежбовски; You=Вы; Zarla=Зарла
+### dtunion |  =  | пол по прототипу: ?
+100 [D] You see a dead, rusted locomotive and a wrecked rail-yard control desk.
+101 [D] You see a dead locomotive beside a rail-yard control desk that's lit and running.
+102 [D] You see a dead pre-War locomotive. The yard controls could be fixed with the right skills.
+103 [D] The signals are green. Union Station is open to any train on the line.
+110 [D] The yard controls are a ruin. Raising them will take a real hand with Repair or Science, not just muscle.
+111 [D] The signal relays have power again, but the control desk and the points still need seeing to before any train can stop here.
+113 [D] The yard's running. Signals green, points thrown true. Dogtown's on the rails again.
+120 [D] The yard's already running. No sense tinkering with a good thing.
+121 [D] You clear the corroded contacts, splice in the feed from the station's old substation, and coax power back into the signal relays. The yard lights up. Now for the control desk.
+122 [D] You bridge the last dead circuit on the control desk and the yard powers up. Signals go green and points throw down the line. Union Station is a working stop again, and the rails run east to Boulder and beyond.
+123 [D] You work at it until your hands are black, but it won't go any further right now. It'll take another pass, or a surer hand.
+130 [D] With the yard alive, you notice the station's old telegraph office, its line strung for miles along the rails you repaired. A working wire to Hoover Dam, no radio tower needed, if someone with the science can close the circuit.
+131 [D] You trace the line, splice two centuries of breaks at the yard head and close the circuit. The sounder wakes under your hand, and twenty minutes later somebody at the Hoover Dam railhead answers. Dogtown is on the wire again.
+132 [D] The telegraph sounder clicks away, talking to Hoover Dam down two hundred miles of repaired line.
+133 [D] The telegraph gear is all here and the line runs true, but closing a two-hundred-mile circuit takes more science than you've got.
+140 [D] You crawl under the dead locomotive and work its traction controller loose, a heavy steel box of relays that fed power to the motors. The engine's finished, but the box is sound. It could bring another engine back to life.
+141 [D] You crawl under the dead locomotive and work its traction controller loose, a heavy steel box of relays that fed power to the motors. The engine's finished, but the box is sound. It's exactly what Lucky 17 is missing.
+142 [D] You crawl under the dead train and pull and pull until a big metal box comes loose. It's heavy. Maybe it makes a different train go.
+### dtvictor |  =  | пол по прототипу: ?
+100 [D] You see a salvager sitting alone at the edge of camp, watching you warily.
+102 [D] He's a gaunt loner with a scarred throat, braced like he's expecting a blow.
+110 [N] Wh-what you... want. Come to l-laugh? Everybody l-laugh at V-Victor. Go on, then. Get it... done. Get it over.
+111 [P] Take your time. I'm listening. What's your name?
+112 [P] Nobody's laughing. I just wanted to say hello.
+113 [P] Forget it. I can't understand a word you say.
+114 [N] ...Fff-friend. Good. You... you good.
+115 [N] You... you wait. You *listen*. Nobody... nobody wait for V-Victor. Not never. V-Victor. That's my name. Th-thank you. For... for waiting.
+116 [P] What happened to you, Victor?
+119 [P] It was good to meet you, Victor.
+117 [N] N-NCR. When they... when they catch me. They hurt me. In-in here. (He taps his jaw, then his throat.) Make the words... go wrong. Fff-forever, now. The others... they think V-Victor s-stupid. Not stupid. Just... br-broke. In *here*. (throat) Not up here. (He taps his temple.) You... you're the f-first one that saw that. In a long, long time.
+118 [P] [Sit with him a while.] You're not broken to me, Victor.
+120 [N] ...Yeah. Y-yeah. Same as... same as all of them. Go. Just... go.
+135 [P] Victor, there is a place for you at my fort. A fresh start, where nobody knows your name to laugh at it. Come.
+136 [N] A p-place. For... for V-Victor. Somewhere n-new. I'll come. I'll come and I'll *work*, and I'll be... be somebody there. Thank you. *Thank* you, friend.
+121 [N] Look at me. V-Victor, with a roof, and w-work my hands are good for, and... and Zarla. She talks to me like I'm a *man*. Not a joke. You gave me this. All of it.
+122 [N] I had a w-wife, once. Tala. When the NCR came for me... the raiders came for *her*. Took her. They said she died, in the b-burning. I couldn't save her. Couldn't even s-say the words to mourn her right, with this ruined mouth. Zarla is a second life I never thought I'd get. But I still see T-Tala's face, some nights.
+128 [N] Alive. You're *sure*. Tala, alive, in Legion chains all this time while I c-courted another woman and called myself happy. I can't reach her alone. Look at me. I can barely reach the g-gate alone. Help me. Please. I'm *begging* you. Bring her back to me.
+129 [N] She's *here*. You brought her back out of that place. I have no words good enough. My mouth was ruined for saying the big things, so just know it. You gave me everything. *Everything*.
+130 [N] Friend. Sit with us a while. Life is good here. Quiet. Good. I stopped looking back.
+131 [N] You did it. You *did* it. Victor won't forget. Not ever. Not for as long as I breathe.
+133 [P] You seem happy here, Victor.
+123 [P] Victor... your wife. Tala. She's alive.
+124 [P] [Say nothing. Let him keep the peace he's found.]
+137 [N] (He sees it in your face before you can say it.) She's... no. No. All those d-days I was courting, and fixing gates, and calling myself *happy*, she was there. In chains. Waiting. And I was too slow. I couldn't save her from the fire that never took her. And I couldn't save her from the one that did.
+138 [N] I m-mourn her right, this time. I say the words out loud, even when they come out b-broken. She'd have laughed at how long it takes me. She always did. ...Thank you. For not letting me mourn the wrong death.
+139 [P] Victor... your wife, Tala. She was alive, a Legion slave, all this time. She didn't live to be freed. I'm sorry.
+141 [P] [Sit with him in the dirt a while.]
+142 [P] [Leave him to his mourning.]
+143 [P] [Leave them to each other.]
+140 [N] Alive. All this t-time. And now... not. Then I grieve her twice. Once for the burning that never took her. Once for the one that did. Thank you. For not letting me l-live a lie.
+150 [N] Friend. You good friend. You not laugh at V-Victor.
+151 [Pd] Bye Victor!
+152 [N] You... you not laugh. They say V-Victor stupid. They say you stupid too, eh? Then we both okay. You and V-Victor. Both okay.
+153 [Pd] You talk funny.
+154 [Pd] We friend?
+155 [Pd] Bye.
+156 [N] Bad men hurt V-Victor. Hurt the words. Now they come out wrong, all wrong. But V-Victor still V-Victor in here. You... you know how that is. Yeah. You know.
+157 [Pd] Bad men BAD!
+158 [N] F-friend? ...You want be V-Victor friend? Nobody want that. Not in long, long time. Yeah. Yeah! We friend, you and me.
+159 [Pd] *big hug* Friend!
+160 [P] You came all this way with the camp, Victor. Stay for good. Make this place yours.
+161 [N] S-stay? For g-good? ...Yes. Victor stays. And Victor *works*, you see. Th-thank you.
+162 [Pd] You stay here? Live here for good?
+900 [Pd] Okay. Bye.
+90 [P] [Leave.]
+126 [N] T-Tala? Alive? ...In Legion ch-chains. All this time, and me here, fixing g-gates, learning to smile at Zarla. Zarla... I have to t-tell her myself. Not let her hear it in the yard. ...Mars' Glory. I can't walk in there, not like this. You got in. Get her out. Please.
+127 [N] You'd tell me. If there was... anything to t-tell. You'd tell V-Victor. ...Yeah. She's gone. Tala's gone, and Zarla's here, and I have to l-live. Stay a little. It's quiet here.
+125 [P] I'll see what I can do, Victor.
+132 [P] [Stay a while, then go.]
+7500 [Pd] Victor! Wife Tala alive!
+7501 [Pd] Tala was alive. Now Tala dead. Me sorry.
+7502 [Pd] Me help. Me go get Tala.
+7503 [Pd] You come live at my fort?
+7100 [P] Spit it out faster next time.
+7101 [N] S-sorry. Words... slow. Not V-Victor's fault. You... go, if you w-want. Everybody does.
+7102 [P] B-b-broken? Ha! Spit it out, Victor.
+7103 [N] ...Y-yeah. Laugh. Th-thought you... were different. Go.
+### dtwagner |  =  | пол по прототипу: ?
+100 [D] You see a ghoul in dust goggles tinkering with a scavenged radio.
+101 [D] You see Wagner, the salvagers' ghoul mechanic.
+102 [D] You see a grinning ghoul in dust goggles fiddling with salvaged electronics.
+1 [?] Woah! Uh...that's a ghoul you got there with you. Interesting. Hello. I'm Wagner. Welcome to Dogtown.
+15 [N] Woah! Hey! You must be the new arrival. Hello. I'm Wagner. Welcome to Dogtown. Pull up a crate, make yourself at home.
+44 [N] Oh, great, it's the new moron. Get out of here, moron! Unless you can fix a fucking radio tower, I don't want to hear from you. Go on, shoo.
+47 [N] Uh, you're back. What's up?
+77 [N] If it ain't the, uh, hero of the hour. Something I can do for you?
+82 [F/N] Seriously, you're coming to me for help now? Go fuck yourself.
+83 [N] Back again? I told you before, idiot, get lost.
+42 [N] Something else you wanted?
+313 [N] Heard your name around camp, and not in the good way. Tell you what, whatever you need, let's keep it quick and quiet, yeah? I got a reputation to not have.
+16 [P] Hey, Wagner. Nice goggles.
+17 [N] Fashionable and useful. Dust storms have a habit of flaring up around Dogtown. Get that shit in your eyes and you'll walk right off the edge of a building.
+13 [P] Did you have a problem with Measles?
+14 [N] No problem. Just startled me is all. Guess I'm used to being the only ghoul around in these parts. Measles, did you say his name was? Good to meet ya.
+3 [?] He-ho.
+4 [?] Goo?
+5 [?] Wh - oh, I think I understand. You found yourself a trained human idiot to follow around, Measles? Clever. Very clever.
+7 [?] Listen, I don't know if you came here to check up on me, or if the Reservation sent you, but the radio tower's been broken for months. Sorry I haven't made contact - look, let's talk about it in private, OK?
+9 [?] Hey. Brains. We're just going to go have a chat behind that curtain, Measles and I. Ghoul business. You understand. Wait here and I'll bring you back a nice tasty snack, OK?
+10 [Pd] Uh, OK.
+11 [Pd] Snack! Snack! Snack!
+12 [N] (Wagner and Measles slip behind the curtain, talking. The next thing you know you're blinking in the daylight with a greasy, half-eaten something in your fist and a fuzzy gray patch where the last little while ought to be. Huh.)
+45 [Pd] Aaaaghhh! Mean ghoulie!
+46 [Pd] Unh.
+84 [Pd] Me fix raid-ee tower.
+85 [Pd] Buh-bye ghoulie.
+87 [N] You, er - wait, that was you? I figured I must've done something to fix it without even realizing. Woah. I mean, uh, thanks. Guess you must be some kind of, uh, savant, right?
+88 [Pd] Snack.
+89 [Pd] Buuuuuuurp.
+90 [N] Uh, say, pal - you didn't happen to hear anything while you were up there, did you? Any messages, broadcasts of any kind?
+91 [N] Oh, uh...sure! You want a snack. Here you go.
+92 [Pd] Yum! Yum yum yum yum.
+93 [Pd] Buh.
+94 [N] Thought as much. Good to know. See you around, champ. This camp's lucky to have you.
+19 [P] So what's your story?
+20 [N] Heh. I'm sure you can fill in the gaps. Chief at the Reservation, Willem Clark, told me the smoothskins from the NCR had found an old Pre-War city called Denver. Lots of valuable junk there, he said. Weapons, security. Stuff we'd rather have than the smoothskins.
+21 [N] You think I'm going to open up to you? With your Reservation pal there hanging on my every word and reporting back to Clark? Get real. I ain't no chump. Go on, scram.
+23 [N] He said I was to reach Denver, infiltrate the NCR by any means necessary, find out what they were up to and keep reporting back. Let them know if the salvagers found anything important.
+24 [P] So you *let* yourself be caught and imprisoned by the NCR.
+25 [P] And then the radio tower broke down and you couldn't fix it. Yes, I see.
+26 [P] Willem Clark's a friend of mine. I could've helped him with this, if he'd told me.
+27 [N] Yeah, I hate to disillusion you...but to Clark, 'smoothskin friend' is just another way of saying 'useful chump'. Maybe he likes you, I don't know...but that doesn't mean he trusts you.
+29 [N] Anyway, now I'm here...and the rest, as they say, is history.
+30 [N] Not much to tell, really. I tried to rob an NCR caravan. I was stupid, I was slow, I got caught. Now I'm here.
+18 [P] I'm just trying to help out around camp. Anything I can do?
+31 [N] Depends. You any good with repairs? 'Cause I got a radio tower that needs fixing post-haste. Damn thing's been busted for months and we haven't been able to contact the NCR.
+32 [P] I can take a look at it for you if you like. Where is it?
+33 [N] Here - I'll show you on your Pip-Boy. You do this, we'll be able to contact the outside world. That changes everything. Porter might even cheer the fuck up.
+34 [P] Stranger things have happened. All right, Wagner - I'll be in touch.
+35 [P] Before I go - do you have anything I can trade for?
+37 [P] Not my thing, I'm afraid. Good luck with it, though.
+38 [N] Eh. We'll make do, I guess. Something else you wanted?
+39 [P] I'm doing a little trading. Anything you'd like to sell?
+40 [N] Sure, but, uh, I haven't quite figured out what all this junk does yet. So don't come back asking for a refund if you're silly enough to buy something worth sweet F.A., all right?
+301 [P] [Let's see what you've got.]
+48 [P] I fixed the radio tower.
+49 [N] You, uh, serious? Best news I've had since Dogbody got eaten. Here - I scraped you together a few caps, and a little something special as well.
+51 [N] I'd better go tell Porter we can call home. You done good, kid. Real good. See you around.
+52 [P] I fixed the radio tower...but you already know that, don't you, Wagner? I heard your little message to your friends at the Reservation. It was...enlightening.
+53 [N] Oh, *shit*.
+55 [N] All right, let's talk about how we can make this go away. What's it going to take?
+56 [P] The junk you've got here isn't worth shit. Which means you've got a real stash hidden away somewhere. I'd be willing to bet it's in your claim. Am I right?
+57 [P] Everything you've got, Wagner.
+58 [P] I don't want your bribe. Just get out of Dogtown tonight and don't come back.
+59 [P] I want to get into the Reservation. How about you put in a word with your pals back home and let them know that they should consider me a friend?
+60 [P] I don't want your bribe. I'm going to tell Porter right now. I just wanted to let you know.
+61 [P] Don't be ridiculous. I'm not going to tell anyone. Just be more careful next time. You could've blown your cover.
+72 [N] I...shit. OK, OK, OK. Sure, you're right. I got a stash buried under the floorboards of an upstairs apartment near the hospital in my claim. Some interesting Pre-War bits and pieces, some energy cells - I can fetch it for you, if you like.
+73 [P] I don't think so. Sign over your claim to me and I'll go have a look at your stash for myself.
+74 [N] I...all right, fine. Here. One affidavit. But the others won't like it. They'll think you're out here to, uh, buy up all their claims.
+75 [P] I'll take that chance. Thanks, Wagner.
+76 [N] Yeah, yeah. Uh, fuck you too.
+71 [N] Sure. Here. Take it. Take it all. And then we're square...I hope.
+68 [N] You want me to head out? Into the fucking wasteland? It'd kill me!
+69 [P] No, Wagner. Staying here is what's going to kill you. I'm going to be generous and give you an hour.
+70 [N] All right, I'm going. But, uh, you'd better hope you don't run into me again, smoothskin. You've gone and interfered in Reservation business.
+64 [N] Seriously? I mean...sure, I'll put a good word in for you. But listen, I can't be sure that they'll bite. Clark doesn't trust nobody.
+65 [P] So try very, *very* hard to convince him.
+66 [P] We'll just both have to keep our fingers crossed then, won't we?
+67 [N] All right. I'll send a message across during my next broadcast. Just...keep your mouth shut, right? Go on, scram. We've been talking too long.
+63 [N] Oh, fuck. I'm done.
+62 [N] I...oh, shit, you almost gave me a heart attack. Thank you. Thank you. Of course I'll be careful from now on. And listen - you've got my back, I've got yours, OK? Dogtown is yours for the taking.
+95 [?] Ahhhh, nuts.
+96 [?] I really would like to be elsewhere right now. Seriously.
+43 [P] That's it for me. See you around, Wagner.
+300 [P/Pd] [Continue]
+200 [N] The old records-bot? Down in the DCPD? Mr Handy Mk 17, 'Joint Organisational and Business.' A damn filing cabinet with a superiority complex. Corroded battery and a blown voice module, that's all that's keeping it quiet. A blessing, some'd say. // (He tosses you two greasy little components from a crate.) Here. Spare cell, spare voice unit, both'll seat in a Mk 17. On the house. // ...Word to the wise, though. Those old police 'bots stuffed their skulls full of departmental records. Classified, back in the day. All corrupted slag now, most likely. Most likely. You get the preachy thing babbling again, it's your headache, not mine.
+201 [P] There's a busted old Mr Handy slumped in the police station. You know machines. What would it take to get it running again?
+29001 [D] You exposed Wagner, the ghoul who infiltrated Dogtown.
+310 [P] The diggers keep giving my ghoul friend the cold eye. You're one of them. Square it for us?
+311 [N] Took these boys a *year* to stop checking my skin for a glow every morning, and with the glowing ones wandering down from the north, they've got their reasons, even the dumb ones. HEY! This one's with me and the stranger. Anybody's got a problem with that, they can carry their own generator! [The cold looks turn to grudging nods.] There. Camp law. Vouched is vouched.
+312 [P] Appreciated, Wagner.
+950 [N] New walls, new roof, and I can pick up three stations from up here instead of one. Not that I listen to anybody's chatter, you understand. Heh.
+951 [P] [Leave.]
+7100 [P] You smell like a corpse, Wagner.
+7101 [N] Corpses don't talk back, pal. Hell, you can find the dogs all on your own, too.
+7102 [P] They make you look like a bug.
+7103 [P] Fix your own damn tower.
+7104 [P] Sweet F.A.? Sounds like your whole stock *and* your love life.
+7105 [N] Hey, my stock's *honest* junk, and so's my love life. A scam's when I know what it does. You wanna browse, or just insult the merchandise?
+### dtwahl |  =  | пол по прототипу: м
+103 [D] You see a big salvager in a welding helmet. He doesn't look up.
+153 [N] The welder glances up, grunts, and goes back to not talking.
+199 [P] Bye-bye.
+500 [N] You're standing in my light.
+501 [P] What's with the gloves?
+502 [P] What keeps you in Dogtown?
+510 [N] NCR took the trigger finger for a thing I did in an escape. Smashed and branded the rest, so I'd remember. I weld fine. I don't shoot so good. The gloves stay on.
+511 [N] I reckon that big metal Box out there is full of the old world's best, and NCR will never see one bolt of it. My name on the biggest find in Dogtown, and their brand on the hand that did it.
+599 [P] Oh, sorry. I'll leave you to your light.
+7100 [P] Nobody'll remember your name, welder.
+### dtweap |  =  | пол по прототипу: ?
+104 [D] This rack holds a shotgun, a rifle and a pistol, all broken but fixable.
+340 [D] The pump's re-seated, the action's cleaned, the spring's wound from salvaged wire. The camp's spare arms are weapons again instead of paperweights. The salvagers sleep a little easier armed.
+341 [D] The faults are plain enough. The pump is cracked, the action fouled and a spring missing. But the gunsmithing is beyond you.
+342 [D] The repaired weapons hang oiled and ready on the rack.
+390 [D] That's the last of the camp's odd jobs. Generator, radios, recharger, safes, and the spare arms. The New Camp runs better for your hands having been in it.
+### dtwgpost |  =  | пол по прототипу: ?
+100 [D] You see a small strongbox, cunningly hidden in the rubble.
+101 [D] You see the surveillance cache you cracked open.
+102 [D] You see a strongbox hidden in a collapsed wall. Someone keeps coming back to it.
+10 [N] Inside the strongbox: a spare battery, a directional transmitter still faintly warm, and a field logbook full of hand-copied cipher. This is a listening post. Someone has been watching Dogtown and reporting to somebody far away.
+11 [N] Line after line of hand-copied cipher, and the key stays just out of reach. Whoever kept this is better at it than you are.
+20 [N] The cipher gives. Months of patient observation of Dogtown, noting which blocks the salvagers have cleared, which Pre-War caches are "of interest to the Plan," the strength and routes of the Legion's slavers, the movements of the tribal dogs. The old police station is flagged again and again as "the source, confirmed intact." They know what the plague is and where it began. And they have been sitting on it.
+21 [N] The last full entry is about you. "Subject recovered from Tibbets remains active in the sector. Handler's note: the subject does not appear to be aware that it was our operation which opened the cell. Do not engage. The subject is, for the present, useful." Beneath it, a final line in a different hand: "Report received and understood. Hold the watch. Secure the source and the salvage for the Plan. Reinforcement follows when the Dome is ready. -- the Dome." The transmitter in the box is still warm. They have not left.
+30 [N] You've already read it. Re-read, the cipher says the same cold, patient things, and the transmitter is still warm.
+40 [P] [Crack the cipher and read the logbook.]
+41 [P] [Leave it.]
+42 [P] [Try to make sense of the cipher.]
+43 [P] [Read on.]
+500 [P] [Continue]
+29001 [D] You traced Denver's plague to Boulder Dome.
+150 [N] (Tucked away in a hidey-hole is a little box. Inside: a book crammed full of tiny scribbles, not real letters, just squiggles and squiggles, and some junk, a battery-thing, a bit of wire. The scribbles make your head hurt. Boring.)
+151 [Pd] Ugh. Scribbles. Boring. Bye.
+22 [+/N] Tucked into the back of the logbook is a newer page, in the newer hand: "The corpsman's samples in hand, by our own courier. The salvagers' tanks: clean. The precinct drains and the quarantine ground: as expected."
+23 [+/N] Beneath it: "The same courier carried a sealed vial, labeled with a description of the subject. Forwarded to the Dome under seal. Of the greatest interest to the Plan."
+24 [+/N] Tucked into the back of the logbook is a newer page, in the newer hand: "The corpsman's samples in hand, by our own courier, and worthless. Canteen water, purification tablets and all. Either the man is a fool, or someone in Dogtown is playing games with the Plan. Find out which."
+25 [N] Tucked into the back of the logbook is a newer page, in the newer hand: "By our own courier: a sealed vial, labeled with a description of the subject. Forwarded to the Dome under seal. Of the greatest interest to the Plan."
+44 [P] [Turn to the back of the logbook.]
+26 [N] [A page marked with a crude eagle's head, in the same cipher.] 'Acquired: one Legion-issue .44 revolver, from the tribal who drills the slavers' camp. Arranged by notes only; he has never seen us. Collected from the rubble drop behind Lowry Hospital; paid in caps. Instruction from the Dome: leave it beside the next Republic soldier to die in the ruins. Let Caesar and the Republic bleed each other for Denver before we arrive to take it.'
+45 [P] [Turn to the page marked with an eagle's head.]
+### dtwierz |  =  | пол по прототипу: ?
+100 [D] You see a greased-up mountain of a legionary with a handlebar mustache. Classic.
+101 [D] You see Wierzbowski, doing squat-thrusts.
+102 [D] Next to him is an old fairground strength-tester: grips on a chain and a brass bell.
+103 [+/F] Step up to the challenge, dogs of Dogtown! Prove your strength!
+104 [?] Hup-hoooo!
+105 [?] Ha ha!
+106 [?] Bully!
+107 [?] The scavengers sell you junk - get yourself a REAL souvenir! Shaped iron!
+108 [?] *Flex*
+109 [?] Nothing like doing squat-thrusts with triangular weights! Hup-hooo!
+110 [N] Ha ha! Step right up, lad! Think you've got what it takes? Test your mettle against metal!
+111 [N] Well now, would the lady like to show some of these noodle-armed nancy-boys how it's done? Ha ha!
+112 [P] Mettle against metal? What the Hell are you talking about?
+113 [P] Yeah, sounds like fun. I'll give it a shot.
+114 [P] Maybe in a bit, big guy. So what's your role here?
+115 [P] Uh, no thanks. Maybe later.
+116 [Pd] Met-gull. Met-gull. Wharg?
+117 [Pd] [Stare and drool.] Gurg.
+118 [Pd] What you?
+119 [Pd] No. Me go.
+120 [N] Well now, you're a hefty lad, aren't you? Care to give my machine a spin, old boy? It'll be easy caps if those guns of yours work as well as they look!
+121 [N] Stars and thunder! Not often I see a woman who takes such pride in her physique! It'd be a genuine pleasure to see you give this machine of mine a try! A true privilege!
+122 [P] You'd better believe they do. I'll give it a try - you'd best hope I don't break the thing, though.
+123 [P] Well, thanks. I'd be happy to show the boys here a thing or two.
+124 [P] Sure, I'll give it a whirl.
+126 [P] No thanks. I don't think I need to prove myself to anyone. Bye!
+127 [Pd] Strong me? Hit thing.
+128 [Pd] Who you?
+129 [Pd] You big! Me go!
+130 [N] Ha ha! The strength machine, chap! This isn't some namby-pamby squat-thrust contest, no! The machine never lies! Come now, be a sport and give it a go! Just ten caps!
+131 [P] Sounds like fun. I'll give it a try!
+133 [P] In that case, no thanks. I'm out.
+134 [Pd] Okay.
+135 [Pd] Hnng? Who you?
+136 [Pd] Machines scary! I go away from machine now!
+140 [N] Just give it all you've got!
+141 [P] Hnng! [You give it your best shot, and after a few seconds of straining, a bell on the machine chimes!]
+142 [P] Here I go... [You strain and strain, giving it your best, but you just can't quite make it. It seemed very close, though.]
+143 [P] Okay... here I go. [Your arms are just too frail to handle this to an even minor degree. The machine barely budges, and you think you might have torn something in the effort.]
+144 [P] Watch me. [Your muscles bulge and strain as you pour all of your strength into the machine. In seconds, there is a loud chime, which is soon drowned out by the sound of wrenching metal. Congratulations, you broke it - a lot.]
+145 [Pd] Urk! [You give it your best shot, and after a few seconds of straining, a bell on the machine chimes!]
+146 [Pd] Hnnnfff... [You strain and strain, giving it your best, but you just can't quite make it. It seemed very close, though.]
+147 [Pd] Pfffft. [Your arms are just too frail to handle this to an even minor degree. The machine barely budges, and you think you might have torn something in the effort.]
+148 [Pd] GRAAAAAAAH! [Your muscles bulge and strain as you pour all of your strength into the machine. In seconds, there is a loud chime, which is soon drowned out by the sound of wrenching metal. Congratulations, you broke it - a lot.]
+150 [N] Fifty caps, minus the ten to use the machine! Clean money - won by the strength of your arm and the sweat of your brow! I say friend, there's no sweeter thing!
+151 [P] Sounds like easy money to me. I'll give it a go.
+152 [P] What do you do here again, Wierzbowski?
+153 [P] More like clean pocket change. Is there any way I could get more?
+154 [P] Still not interested. Thanks anyway. Later, Wierzbowski.
+155 [N] You want more? Ha ha! I admire your ambition. There is a greater reward for those up to the challenge, of course! Break my machine, and I'll triple the prize!
+156 [P] I take it no one's broken it before?
+157 [P] Damn! That's more like it. Let me at that thing!
+158 [P] Actually, could I ask you something else?
+159 [P] Naah, no thanks. I'm outta here.
+160 [N] Wierzbowski, the strongest arm in Caesar's Legion, at your service! Hooo!
+161 [P] So, what does a strongman do? Aside from be strong, of course.
+162 [P] I think I'd like to test my strength, Wierzbowski.
+163 [P] That's good to know, thanks. I've got to get going, though. Stay strong!
+164 [Pd] Ya! Hurt machine now!
+165 [Pd] Veer-boss-key! Funny name! Bye bye!
+166 [N] Ha ha! What do I do aside from bend iron bars with my bare hands, lift brahmin over my head, and pull apart chains?
+167 [P] Right. I'd call those 'strong' things. What do you do aside from that?
+168 [P] You can bend iron bars?! I've got to see that.
+169 [P] I was wondering why that brahmin was standing over there. Care to demonstrate?
+170 [P] Pull apart a chain? That seems unreal.
+171 [P] Aside from those things, you brag a lot, obviously. I've got to get going. Bye.
+172 [N] Take a look for yourself! I manage this fine attraction! The storms keep us here, and idle men go soft - so we test ourselves! No luck involved at Wierzbowski's machine - none at all! Prove your strength and be rewarded!
+173 [P] Really? How much do I get?
+174 [P] I guess I'll give it a shot when you put it that way.
+175 [P] Well, no thanks, I'm still not interested. Later.
+176 [N] Astute! No one but myself has ever come close to rendering the strength machine inoperable! It is a feat I would PAY to see, though! HAHAHA!
+177 [P] I figured as much. I suppose I'll give it a whirl anyhow.
+178 [P] I'd rather not bother, then. Can I ask you something else?
+179 [P] I bet you would. I'm going to go pay to see something else, though. Bye.
+180 [N] Say no more! [Wierzbowski takes an iron rod from a nearby pile and bends it into a crude loop.]
+181 [P] Holy crap! That was amazing!
+182 [P] Pfft. That was alright, I guess.
+183 [P] Pretty neat. I think I'll go check something else out.
+184 [N] Ha ha! One of my more minor feats, to be sure! Care for a souvenir?
+185 [P] Sure. [He hands you the bar. It's definitely heavy!]
+186 [P] Actually, that's got me in the mood to test my strength. Let me at that machine of yours!
+187 [P] Uh, no thanks. I've got enough junk as it is.
+188 [N] With pleasure! Ellie here hasn't had a good lifting in an hour or so! [Wierzbowski squats under the squad's pack brahmin and lifts it above his head.]
+189 [P] Holy cow! Er... holy crap! That's incredible!
+190 [P] Eh. That's not as amazing as I thought it'd be.
+191 [N] A trifle! Why, I could press Ellie all day!
+192 [P] Um, that sounds disturbing. Can I try the machine now?
+193 [P] I imagine that would get very smelly after a while. Mind if I ask you about something less gross?
+194 [P] And here I thought cow-tipping was where the buck stopped for brahmin games. I have been enlightened. Later, strongman.
+195 [N] Do these arms look 'unreal' to you? See and believe the strength of Wierzbowski! [Wierzbowski wraps a length of slave chain about his fists and pulls until a link snaps.]
+196 [P] Wow. I was convinced you were just going to end up hurting yourself, there. That was amazing, Wierzbowski!
+197 [P] I'd be more impressed if you didn't look like you were going to bust a gut that whole time. Yawn.
+198 [N] Ha ha ha! Yes, I'll admit, that one is no small task! But I am a strongman, and I'll take no guff from a lowly chain!
+199 [P] Alright, I have to admit, that was just crazy. Are you sure you're not on buffout or something?
+200 [P] If that doesn't get the blood pumping, I don't know what does. I've got to try my hand at that strength machine now.
+201 [P] No small task is a bit of an understatement. Can I ask you something else, though?
+202 [P] Uh huh. Still not impressed, Wierzbowski. Maybe we can relate when you get a real job or something. Later.
+203 [N] Ha ha! Bravo! A truly mighty feat! [Wierzbowski presents you with a small bag of caps.] Well earned!
+204 [P] That wasn't so hard. Can I try it again?
+205 [P] Thanks! I think I'll go spend this right now.
+206 [P] Piece of cake. Later, big guy.
+207 [Pd] Haaa haaa. Machine easy. Me want again.
+208 [Pd] Shiny! You friend. I like money for being strong. I go show people!
+209 [Pd] MINE! [Grab the caps and run! Run away!]
+210 [N] Almost! A truly mighty effort, friend, but not quite! I'd head off and do some squat-thrusts, get into shape, then give it another go! Ha ha!
+212 [P] Uh, squat-whats? That sounds suggestive and strange.
+213 [P] Almost had it. Can I try again right now, though? I was just warming up!
+214 [P] Uh, sure thing. Bye.
+215 [Pd] Squat... hurg? What that?
+216 [Pd] Machine CHEATED! Me go again!
+217 [Pd] Grruuu! [Leave]
+218 [N] Ha ha ha! What's the matter, slim? Those towel-arms of yours can't seem to handle Wierzbowski's machine! I'd clap you on the back for a good effort, but I'm afraid it might break you! Ha ha!
+219 [P] I wasn't expecting to win, I just wanted to try it out. In fact, I think I'll try again. That was just a warm up!
+220 [P] We can't all be strong like you, Wierzbowski. Or can we? What's your secret, anyways?
+221 [P] Gee, thanks for the consideration. Bye.
+222 [Pd] Ha ha ha. Towel. Bite towel. Me want use towel arm again.
+223 [Pd] Me not smart. Me not strong. Make sad. Me want be one.. how be strong?
+224 [P] ... GRAAAAAAAAAHH!! [Attack!]
+225 [Pd] You mean. [Leave.]
+226 [N] I'll not ask how it was done. I saw it with my own two eyes. Here's your prize - triple the money. 150 caps! If that's all, I'll be getting someone out here to fix this contraption.
+227 [P] Excellent. Mind if I ask you something else before I go?
+228 [P] Thanks. I'm out, then.
+229 [P] Very nice. Much obliged. Good luck getting that thing fixed.
+230 [Pd] Big shiny! Big man! ... Who big man again?
+231 [Pd] Mine, mine, mine. Mine. Ha ha. Bye!
+232 [Pd] Caps good! Bye good!
+233 [N] Very kind of you, my burly friend! I will accept your offer. You are as honorable as you are strong! I am humbled to know that there is at least someone in this dog-town to match my strength! Bravo!
+234 [P] No problem. Can I ask you something else?
+235 [P] Sure thing. See you around.
+236 [N] [Wierzbowski stands in silence, his eyes darting between your arms and the twisted remains of his machine.]
+237 [P] Well then... do I get anything extra for the effort?
+238 [P] Looks like you've got some competition, Wierzbowski! *Flex*
+239 [P] You can keep the caps. You'll need them to fix this thing, I imagine. I proved my point anyways: I am strong!
+240 [Pd] Smash big! Me win big?!
+241 [Pd] Ha ha ha! I big too! Bigger than you!
+242 [Pd] Noo! NOOO! Me sorry! I not mean break like mouse! No hurt, no yell! Keep shiny caps! Me sorry! You fix?
+243 [N] I won't stop you! But I can only reward you once! It's no game of chance, after all! Those muscles of yours are sure and true winners!
+244 [P] I'll do it for fun anyways. Let me at it.
+246 [P] Ah, never mind in that case. Later.
+247 [Pd] Me not want shiny. Me want HURT MACHINE.
+248 [Pd] Uhhh. Uh... 'kay. Who you again?
+249 [Pd] No more shiny! No more me!
+250 [N] Buffout?! Ha ha! Caesar would have my hide for it, and rightly! These muscles are home-grown! Built by sweat and dedication! You could be like this yourself with a bit of discipline!
+251 [P] Discipline? Is there an exercise I should do every day or something?
+252 [P] Good to know. Can I ask you something else?
+253 [P] Big muscles just aren't my thing, Wierzbowski. They seem to be working for you though. See you around!
+254 [Pd] Big arm... good. Me go.
+255 [N] Squat thrusts! Any brute can build the strength in his arms, but a true strongman has strength in his backbone as well! Here, let me show you how to do a proper squat thrust. Just like this, now... Hup, hooo!
+256 [P] [Continue]
+257 [P] Um... no thanks. I have shame. Can we change the subject?
+258 [Pd] Haaa... say ho. [Continue.]
+259 [Pd] Noo! Other thing want!
+260 [N] [After five minutes of squat-thrusting, Wierzbowski stops. Your body aches a bit.] Now you're on the trolley! Just keep up on your squat-thrusts, and never be afraid to test your limits! The rest will come in time! Hooo!
+261 [P] Hell of a workout, that is. Thanks. Can I ask you something else before I go?
+262 [P] I feel stronger already! Let me at that machine!
+263 [P] Thanks, I'll try to keep up on these. When no one is looking, that is. [Leave.]
+264 [P] I feel sore and incredibly stupid. Thanks. I guess.
+265 [Pd] Good squat-thing! Who you again? You squat-thing?
+266 [Pd] Now strong. Want hurt machine.
+267 [Pd] Haaa, good hurt. Bye good.
+268 [Pd] Squat duh. Bye squat.
+270 [N] Bully! Deposit the caps and just step right up!
+271 [P] [Strike the machine.]
+272 [P] You know, on second thought, this is kind of silly. I'm out of here.
+273 [Pd] No want! Me go!
+274 [N] Get the hell out of here with that cheater armor! If you can't hold up with your own strength, then I'll have nothing to say to you! Come back when you're ready to play fair.
+275 [P] Screw that. I don't like taking this armor off. [Leave]
+276 [P] Alright, I'll come back when I've taken it off.
+277 [Pd] Hnng. [Leave]
+278 [Pd] Hnng! [Leave]
+280 [N] Ahh, a bit dull-minded, my friend? Worry not, I judge by the strength of one's arm and character! Your grunts and gurgles are as clear to me as any words!
+281 [Pd] Hurt machine now.
+282 [Pd] Grnng. Wep. You wep?
+283 [Pd] Haaa... no wep. [Leave]
+284 [N] Are you daft? You broke the damn machine! I'm not about to let you tear it apart any further, whether you pay or not!
+285 [P] Oh, right. Can I ask you something else, then?
+286 [P] Fine, whatever. I just wanted to finish the job. [Leave.]
+287 [Pd] Ma? Want you tell ma.
+288 [Pd] No smash machine?! SMASH YOU!
+289 [Pd] *whimper* [Leave.]
+290 [N] Ha ha! Well done, once again. If I paid you for each show of strength, however, this camp's purse would be empty in no time!
+291 [P] I think I'll do it again for good measure.
+292 [P/Pd] [Leave.]
+293 [Pd] Want more.
+295 [N] Ha ha! Empty pockets? The machine takes no charity! Come back when your purse is as heavy as your arm!
+900 [N] Ha ha! A fighter! Come then - let's see those arms!
+29001 [D] You broke Wierzbowski's strength machine.
+297 [P] Then I'll go through you to get to it.
+7500 [Pd] Big arms! You eat buffout?
+7100 [P] I don't play games with Legion grunts.
+7101 [N] Grunt? Ha ha! I've carried grunts like you two at a time, one under each arm! Careful, friend. Wierzbowski laughs easy, but he remembers.
+7102 [P] Fine. What's this machine?
+7103 [P] Eyes up here, meathead.
+7104 [P] Strongest arm, weakest brain, I'd guess.
+7105 [N] Ha ha! Brains don't lift brahmin! But mind that tongue. Caesar's men have long memories, and I have the longest arms.
+7106 [P] So what do you do, then?
+7107 [P] Whatever. I'm going.
+7108 [P] Ring a bell for ten caps? I've seen chickens do that for free.
+7109 [N] Chickens! Ha ha! Bring me a chicken that rings it, friend, and I'll pay the chicken! Ten caps, and we'll see who clucks.
+7110 [P] Fine. I'll pull it.
+7111 [P] Ha. Not worth ten caps.
+7112 [P] Fifty caps? I've found more on a dead dog.
+7113 [P] Home-grown? Sure. And I'm Caesar's mother.
+7114 [N] Ha ha! Caesar's mother would lift more than you! Sweat and dedication, nothing else. You'd know, if you'd ever lifted anything heavier than your opinions.
+7115 [P] Whatever. Something else, then.
+7116 [P] I'm done here.

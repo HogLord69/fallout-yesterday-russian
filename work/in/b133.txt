@@ -1,0 +1,316 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Amplifier=Усилитель; Back=Назад; Bear=Медведь; Children=Дети; Clean=Чист; Done=Готово; Draw=Замена; Empathy Amplifier=Усилитель эмпатии; Good=Хорош; Guard=Охранник; Kurisu=Курису; Leave=Выйти; Long=Долгое; Marcus=Маркус; Marty=Марти; Measles=Мизлс; Men=Мужчины; More=Далее; People=Люди; Skeletal Reinforcements=Скелетные усиления; Stand=Стойка; Still=Самогонный аппарат; Sulik=Сулик; The=Автомобиль; Watch=Часы; You=Вы
+### remeasle | Measles = Корь | пол по прототипу: ?
+385 [F] She don' laugh, that one. Too much iron in her. But she listens when I talk, an' she never looked at my face like it was gonna fall off. In my book, that make her alright.
+386 [F] [Measles gives Kurisu a crooked grin. She almost returns it.]
+900 [N] Ay... you are a *gift*. Come here, let Measles look at you. Strong. Willin'. An' you will not ask me what for, si? We are goin' to travel together, amigo, an' I will ask you to do many things, an' you will not need one reason for any of them. You would like that. I think you would like that.
+901 [Pd] Okay! Me help scabby man!
+902 [Pd] Me go now.
+903 [N] Not yet. Not jus' yet. Go an' see the town. Then come back to Measles.
+904 [Pd] Okay. Bye.
+905 [Pd] Me found bad man. Here is his head. An' box.
+906 [N] [He lifts the head by the hair and turns it to the light.] Ay, you did it. An' you did not even ask me why. [He hands you caps.] Come, amigo. The doctor, he will want to meet you.
+907 [N] Ay. You come back to Measles carryin' somethin' heavy, eh?
+9900 [N] [He falls into step beside you, which he only ever does when he wants something.] // Walk with me a little. // I have been thinkin' about the last place. The people, the walls, how they keep their water. You walk in an' out of that town a dozen times, an' not one time do I hear you say what you make of it. // So. Tell me. // [He is watching your face, not the road.] Are they strong? // [You think about this seriously, because he asked seriously.] // [The blacksmith is strong. He carried a whole anvil.]
+9901 [Pd] The blacksmith is strong. He carried a whole anvil by himself.
+9902 [Pd] Me is tired of walking. Talk later.
+9903 [N] [Measles does not answer for about thirty paces.] // The blacksmith. // I walk beside you since the spring. Hoover Dam, the canyon road, the canaanite place with the bells. Four months. // [The next part is not said to you.] The doctor asks three questions, only three. How many are they. How well are they organized. Are they a threat. That is what Measles is for, amigo. I stand next to somebody who deals with these people, an' I learn the town off of *them*. How they haggle, who they go quiet around, where they look for the leverage. Four months of that is worth more than a year countin' doors on a wall. // An' you, you do not do it. Not in any town. You do not weigh people. // Four months of notes, an' they are full. Full. An' not one line in them answers the doctor's third question, because I take my readings off an instrument with no scale on it. // [The road goes on for a while.] I know what those towns are, comprende? I could write it myself. I *have* written it, in my head, a hundred times on this road. They are ordinary. Farmers with a fence. Nobody is comin' for us. // Heh. That is not an answer he will accept, so it is not an answer. He will want a number an' a weakness, an' when I get home I will find him one. That is what I was made in a jar to do. // [He drops back to his usual place, three steps behind and to the left.] // Forget I asked. You are poor company for the work, amigo, an' I am better for it than I like.
+9904 [Pd] Okay. You is still my friend.
+9905 [N] [He falls into step beside you, pleasant as ever.] // Nothin' yet, smoothskin. I am only here to see the world. That was the arrangement, an' Measles keeps his arrangements. // [He glances at the horizon, and then at you.] Tell me when we reach someplace that matters.
+12240 [P] Measles, what do you think about a few things?
+12241 [N] Heh-heh. Somebody want the opinion of the skinny one at the back? Ask, amigo. I have nothin' but time.
+12242 [P] The others in the crew.
+12243 [P] What do you figure we're really doing out here?
+12244 [P] What do you make of this place?
+12245 [P] And what do you make of me?
+12246 [P] You never talk about yourself, Measles.
+12247 [P] Never mind.
+12248 [N] Si, si... which one? So many new faces out here, I lose the thread.
+12249 [Pd] Rot-man. You got thoughts?
+12250 [Pd] Later, then.
+12262 [P] The one in the noose.
+12264 [P] The mutant.
+12266 [P] Kurisu.
+12081 [?] Hmm. You? Ask me in a year, amigo. Out here it is all new to me, the people too. You are not bad, so far. But I been fooled by 'not bad' before. Heh-heh.
+12082 [?] You do not spend my life cheap, amigo. You listen, too, maybe half the time. We understand each other, si?
+12083 [?] Out here they look at the rot an' reach for a gun. You, amigo, you look an' you do not flinch. Measles would take a bullet for you. Do not make me bury you.
+12113 [?] About me? Nothin' to tell, amigo. A tunnel, a door, a doctor. You are the first interestin' thing that happen to Measles.
+12114 [?] Me? Born in the tunnels, raised behind the doctor's door. Twenty-six years I look at the same walls. The doctor give me the road, an' the road give me you. Is a good trade, I think.
+12115 [?] The long story is a short one, amigo. Born ugly, raised in the dark, an' never one step past the trading post until you came. Now I would not go back to that door for anythin'. Do not make a liar of me.
+13609 [?] Ah, Tibbets. I know the name. Ghouls know many names nobody should. What you do now is your business. I walk.
+13610 [?] Out here I never know what is behind the next door. Is the best way, amigo. You find more when you got no list.
+13611 [?] Most smoothskins who walk out of a prison, they drink, they steal, they die in a ditch by spring. You keep walkin' like somebody owe you money. I want to see if it pay. Measles is curious, is all.
+12801 [?] The little ones point at Measles an' make the sign against ghosts. Is okay, amigo. Some mornings I make it too.
+12802 [?] Quiet place, amigo. Children stare, old ones sit in the shade, nobody reach for a gun. The food smell better than ours, too. We stay for supper, si?
+12803 [?] Old woman here give Measles a blanket an' ask nothin' for it. It smell like brahmin. I keep the blanket.
+12809 [?] This fort, she has plenty of dead in her already. I count them on the way in. Somebody should sweep.
+12810 [?] Give Measles the damp corner nobody want, amigo. Dark, cool, nobody snorin' in my ear. Best room in the house.
+12811 [?] All my life the doctor's door is the only door I know, an' it was never mine. Then you build a place with a spot in it for Measles, no fuss. I guard this fort till my legs quit.
+13821 [?] Empty. Dust an' bones, an' nothin' I did not see already this mornin'. Keep walkin', amigo. I tell you if the dust move wrong.
+13822 [?] Bare country. Nice view, if you like dirt. Eyes open anyway. Empty land is where the hungry ones wait.
+13823 [?] Nothin' out here but the walkin'. No drunks, no fights, jus' good company. Lead on, amigo. The skinny one keep up.
+12417 [?] The hanged one, he hate me for breathin'. Keep him where I can see him. He start with me, then he work down the line.
+12418 [?] Him an' me, we understand each other. He put me down for sport if you do not watch, an' I let the desert have him if you do not watch. Cut him loose, amigo. I know how this story end.
+12419 [?] Listen to me. The hanged one ask me last night how much a ghoul hide fetch, tanned. He smile when he ask. Put Measles between him an' the others. No. Put the others between him an' Measles.
+12433 [?] The mutant, he is okay. Big hands, soft voice, an' he did not step on me yet. I respect him, amigo.
+12434 [?] Bear tell me a ghoul teach him to read, long time back, in a little school. So when he look at this face, he think of a teacher. Most people think of a grave. I like him for it.
+12435 [?] Bear remember the Master, the Unity, the cathedral. At night he tell it, an' Measles listen like a boy at the fire. He laugh slow, like the ground clearing its throat.
+12449 [?] Kurisu an' me, we get along. She do not talk much, an' when she talk, people move. I hold a line with her.
+12450 [?] The warlord an' me, we know each other. She make choices she cannot unmake. Iron where it count, amigo. She is still standin' when the fight is done.
+12451 [?] Kurisu, she carry somethin' heavy. I do not ask what. When she laugh, I think is a good week.
+12065 [?] Heh. A good turn, an' no pay for it. I do not see that so much, Senor. You keep surprisin' the skinny ghoul.
+12066 [?] Bueno. A good turn, an' I did not even have to shoot nobody. Is a nice change, amigo. My knees thank you.
+12067 [?] Ay. In the tunnels there is an old woman who do things like that. Feed the stranger, mend his coat. The nearest thing I have to a mother. She would like you.
+12070 [?] Heh. That was ugly. Measles don' preach. Jus'... ugly things, people remember. People talk. Do it where nobody is lookin', si?
+12071 [?] Cruel, what you did. The cruel ones, they always think they are clever. Not judgin', Senor. Jus' sayin' they make enemies faster than friends.
+12072 [?] Listen to me, amigo. At the Reservation there was a man who did what you just did. The town hung him in the end. I help carry the rope. I do not want to carry yours.
+12075 [?] Done. Measles still standing. Every fight, I am a little surprised. Is good for the heart. What I have of one.
+12076 [?] Good scrap. You know the secret of the skinny ones? Stand behind somebody bigger. Today that was you. Gracias.
+12077 [?] You fight like Pancho Villa, amigo. No, is a lie. I never see Pancho Villa. He is dead before I am born. But you fight good like I imagine him.
+12208 [?] Me? Heh. Senor, I am born fallin' apart. A little more, who notice? Worry for the soft ones.
+12209 [?] Took some hits. It knit, slow an' ugly, like everythin' on a ghoul. Do not fuss, amigo. Fuss over you. You break easier.
+12210 [?] Ay... this one is bad, even for a ghoul. Somethin' in here do not want to close. Find us somewhere quiet. I jus' start seein' the world. I am in no hurry to leave it.
+12211 [?] The arm, she is done. A skinny ghoul who cannot swing is jus' a slow target, si? Help me splint it, amigo. Ghoul bones knit ugly, but they knit.
+12321 [?] Smoothskins. They come at us, we answer. Measles do not lose sleep. Maybe I lose one bullet. Two. Heh.
+12322 [?] Human dead. They choose it. They shoot first, an' they miss. Leave them for the buzzards.
+12323 [?] Smoothskins killin' smoothskins. All the deathclaws in the world, an' they waste the bullets on each other. More boots for the buzzards.
+12326 [?] Ghouls, mutants. That is kin, near enough. When we put one down, Measles do it quick an' quiet.
+12327 [?] Ghoul, mutant, smoothskin, the bullet do not ask. Measles neither. Only, if is a ghoul, I take his hat. A ghoul hat fit a ghoul head. Is practical, amigo.
+12328 [?] If is a ghoul, I look close first. Sometimes one from the Reservation wander off an' go feral, Senor, an' then is me who must do it. Today I know nobody. Good day, then.
+12336 [?] Beast. Tough meat, but meat. You cook, amigo. When I cook, people get very quiet.
+12337 [?] Big beasts like that, they do not ask who you are, amigo. They jus' start chewin'. Next one, I stand behind you.
+12338 [?] Hm. Before, I only see these in the pictures the doctor keep. In the pictures they are smaller. I am glad I see one. I am more glad it is dead.
+13409 [?] The big mutant. He say nothin' to me, an' I say nothin' to him. With hands like that, is a good conversation.
+13410 [?] Marcus tell me mutants don't ghoul out easy. Heh. Good for him. He still have all that skin in a hundred years, an' nobody brave enough to say it look nice.
+13411 [?] Marcus is old. Old for a mutant. An' still he stand at the edge of that hole where the young ones go to die. Stupid. Is nice to have company in stupid.
+13417 [?] The tribal, Sulik. He talk to his bone more than to me, an' the bone answer better. Good sort. He wait until I finish talkin', too. Nobody do that.
+13418 [?] Sulik tell me his hair start to fall out. Heh! He think he turn ghoul. The old ones tell me, amigo, the hair is only the *first* thing. Then the nose. He keep that bone, he be fine.
+13419 [?] Twenty years Sulik walk for his family. Twenty! I complain after one hill. After two, I sit down.
+13997 [?] No, Senor. I do not know you, an' already you want my opinion. Earn it, an' ask me again.
+13999 [?] Heh-heh. So much new out here, amigo, an' that one fell out the back of my head. Ask me somethin' else.
+12251 [P] About what happened back there.
+12252 [P] Still in one piece, Measles?
+12253 [P] Ever killed one of those before?
+12254 [P] That one back there, what did you think of them?
+12341 [?] Rats. Rats yesterday, rats today. The whole world belong to the rats. They are the real winners of the war.
+12342 [?] Mangy dogs, rats, whatever. Always they go for the ankles. I have only two, amigo, an' I use both.
+12343 [?] Rad-rats do not bother a ghoul so much. They bite me, they get sick. Is the one advantage of this face. The critters learn it once.
+13617 [?] A plague, eh? You did not ask for it, Senor. I am not gonna run. Stand where you like. Only, do not drink from my cup.
+13618 [?] Cough on Measles all you like, amigo. I do not catch nothin'. Is the others you should worry for.
+13619 [?] Towns spit on the sick, amigo. Nobody spit on you while Measles is standin' here. They try, I spit back, an' I have good aim. Comprende?
+13625 [?] Space, amigo. No air, an' every button is red. Do not take it personal that I am here. I am here for the view.
+13626 [?] Rockets, space stations, little men in suits. Is a comic book, amigo. Now I am in one, an' nobody pay me for the reprint.
+13627 [?] All my life the doctor is the only one I stand in front of a bullet for. Then you come along an' ruin it. So now Measles has to keep you breathin'. Is a lot of work for a skinny ghoul.
+13633 [?] So. Is finished. The world is still here, an' so is Measles. Two survivors. Heh.
+13634 [?] You go up there an' come back, an' the world is still turning. I do not know what to do with this. I go have a drink.
+13635 [?] Measles thinks now, maybe a little more walkin'. See places that do not want to blow up. You come, amigo? Somebody has to carry the water.
+12129 [?] Next? Next we sit. Five minutes. The world, she will still be ending when we get up.
+12130 [?] If it was up to Measles? We pick our fights an' outlast the rest. The loud problems mostly solve themselves if you do not die runnin' at them.
+12131 [?] Pick what you cannot leave undone, amigo. We finish that, together, proper. The rest, we let be.
+12225 [?] Travelin'? This one is fine, Senor. Long. Out here they are all long. My boots have a complaint, but nobody ask the boots.
+12226 [?] Towns have too many people, amigo. The road, she just lies there an' lets you walk on her. Best company out here. Until you, maybe.
+12227 [?] Out here, with you, I start to give a damn about things. Do not go dyin' on Measles, amigo. I am only just started.
+12255 [P] What should we be doing next, you think?
+12256 [P] How are you finding all this traveling?
+12257 [P] Do you ever miss anyone who isn't with us these days?
+12258 [P] What do you make of who I married?
+12259 [N] Who you thinkin' of, amigo?
+12280 [P] Klik.
+12282 [P] Mary-Jo.
+13161 [?] You marry Klik. The rag-picker queen. The tribe I offer you caps to be rid of. That is some joke, smoothskin. But Measles swallows it. Enjoy your little herd of scavengers. We do not speak of it again.
+13162 [?] Klik. Of all the beds in the waste, you crawl into the rag-picker queen's. Still, runaway stock that claws up to a crown an' holds it, that is not nothin'. Keep her leash short. She is your problem now.
+13163 [?] You an' Klik. I offer you caps to bury her people an' you let their queen carve a scar on your thumb. Heh. Escaped stock that crowns itself, amigo, that is a will like a blade. You did not marry weak. Watch her knife hand.
+13233 [?] Bear? He gone, eh. Big, quiet, eat for three. He give me his water ration once, for no reason. I still not figure the angle, Senor.
+13234 [?] Bear an' me, we stand watch for hours an' say nothin', an' both of us content. Good company. I miss it.
+13235 [?] Si, I miss Bear. He tell good stories, an' he walk slow. The rest of you walk too fast, amigo.
+13249 [?] Kurisu. Hard woman, hard past. Not easy company, that one. But nobody sneak up on the camp when she have the watch. Dios knows she carry a load.
+13250 [?] Kurisu. Most folk who did bad things, they drink or they lie to themselves. She jus' carry it, eyes open, an' try to pay it down. I respect that, amigo.
+13251 [?] Si, I miss her. Kurisu, she know the look of someone carryin' somethin' he does not say. She had it too. We never explain nothin'. If you find her, tell her Measles hopes she got lighter.
+13177 [?] You marry the Dam girl, Mary-Jo? Heh-heh. Sweet thing, amigo.
+13178 [?] Mary-Jo, she give the ugly ghoul the first plate at supper. Nobody give the ghoul the first plate. Not ever.
+13179 [?] You an' little Mary-Jo. She ask Measles if it hurt, when the skin go. I tell her I was born so, an' she ask did it hurt then. Nobody ask that. They ask is it catching.
+14300 [P] Measles, hold still. I can put an implant in.
+14301 [N] "Si? Huh." Measles shrugs and sticks an arm out. "Is not like I use it careful anyway. Go on, amigo."
+14302 [N] "Full up," he says, thumping his chest. "Somethin' has to come out before somethin' goes in. Is jus' math."
+14303 [N] "You have nothin' on you, amigo," Measles says. "Come back when you do."
+14304 [N] He waves the arm about experimentally, then grins. "Ay. *Ay!* That is somethin'."
+14400 [P] Bio-Regulators
+14401 [P] Electropolymer Muscle Enhancers
+14402 [P] Empathy Amplifier
+14403 [P] Logic Sub-Processors
+14404 [P] Reflex Boosters
+14405 [P] Retinal Sharpeners
+14406 [P] Rad Filters
+14407 [P] Toxin Binders
+14408 [P] Skeletal Reinforcements
+14409 [P] NEMEAN Armor Implants
+14410 [P] NEMEAN Armor Implants, Stg. II
+14411 [P] PHOENIX Thermal Implants
+14412 [P] PHOENIX Thermal Implants, Stg. II
+14413 [P] Auto-Psycho
+14414 [P] Rad Filters, Stg. II
+14415 [P] Toxin Binders, Stg. II
+14305 [P] Measles, hold still, I'm takin' one back out.
+14306 [N] "Ay, what? Fine, fine." He sticks the arm out again. "Which one you want?"
+14307 [N] "Huh," says Measles, poking the extracted implant where it sits in your hand. "Smaller than I figured."
+14308 [N] It won't come. Measles takes this about as seriously as he takes everything. "I think it likes me. Leave it."
+14310 [?] Measles, siddown, let me patch ya up.
+14311 [?] "Si, all right." He flops onto the nearest thing. "It is not goin' to hurt worse than it already does, right? ...Right?"
+14317 [?] "Hey, that is better," Measles says, surprised. "You are all right, amigo, you know that?"
+14318 [?] There's nothing wrong with him that medicine can fix. "I tol' you I was fine," he says, wrongly.
+14319 [?] You can't do it. Measles shrugs it off before you've finished the sentence. "Eh. Been worse, amigo. Been much worse."
+14320 [?] Nothing in your training covers that.
+14312 [?] [Patch the wounds.]
+14313 [?] [Draw the poison out.]
+14314 [?] [Flush the radiation.]
+14315 [?] [Set what's broken.]
+14316 [?] [Treat the sickness.]
+29010 [P] There are ghouls living under Jericho. In the old fallout shelters, in the sewers.
+29011 [N] Under it. Not in it, under it. In a hole for <WARYEARS> years, waitin' for an all-clear that was never comin'. Somebody tell them hold, an' nobody tell them stop. The doctor will hear it from me. He is many things, but he does not spend our people. Whatever that town has comin', it will not come from us.
+29012 [N] Were. There *were* ghouls under Jericho. I will pass it along anyway. The doctor keeps a census of what is left of us, an' it is shorter than it was this mornin'. You can take some comfort, they would have shot at you either way. Me, I do not.
+29013 [P] [Say nothing.]
+5600 [P] Stay at the fort and run the post office for me.
+5601 [N] A post office. Now that, Measles can do. I walk the roads worth walkin', an' plenty that are not. Who better to sort the mail? An' a man who reads every letter that passes learns a lot about a place. ...To serve it better, of course. Heh-heh. Go on, amigo. I keep your counter warm.
+5602 [N] Back among the livin', an' the mail. It has been good. Runners in an' out, the rails busy. What you need?
+5603 [P] Let's settle the till. What has come through?
+5604 [P] Grab your gear. I need you on the road again.
+5605 [P] Good, keep at it. I'll be back.
+5606 [N] Nothin' yet, amigo. The road is quiet, or the runners are slow. Come back when there is coin to count.
+5607 [N] [He hands it over.] The post office earnings, less what I skim for lamp oil an' tea... which is nothin', before you ask. There.
+5608 [P] There is one more thing that came up.
+5609 [N] Travelin' again, then. Si, I miss it. Measles was not made to sit behind a counter forever, no matter how much he learns there.
+5610 [P] Then let's go.
+5611 [N] A family came by, refugees, thin as rails, the mother holdin' a letter for kin two towns over that she cannot pay to send. The tariff is the tariff. But I know hunger like that, si. Your call. It is your post office.
+5612 [P] Carry it free. Nobody starves over a letter on my watch.
+5613 [P] The post is not charity. Rules are rules.
+5614 [N] It goes tonight. You are a soft touch, amigo. The waste does not often pay for that. I hope it pays you.
+5615 [N] I would say yes with you, but there is not one spare cap in the drawer to cover a free run this week. She will have to try again when the till is fuller.
+5616 [N] The tariff is the tariff. I will remember you said so, amigo. Measles remembers most things.
+5617 [N] The client's coin... came apart in transit, an' the client will never know how much was in it. There is a nice little sum here could vanish, an' no ledger would miss it. What do we do with it?
+5618 [P] Count it and return every cap. It's his.
+5619 [P] He'll never miss the difference. Pocket some.
+5620 [N] Every cap, eh? Word of a post office that gives back what spills, it travels farther than any advertisement. You jus' made us a name people trust.
+5621 [N] [He gives you the skimmed caps and reseals the rest.] As you like. It is your name over the door, not mine. But a post office lives or dies on trust, amigo, an' trust has a long memory. I would know.
+5622 [N] A trader wants a rush run to the next town before dawn, double the usual, if you promise it gets there. He is desperate, so the terms are yours to set, if your tongue is quick enough to close it.
+5623 [P] Let me handle the terms.
+5624 [P] Not tonight. Let it wait for a regular run.
+5625 [N] *whistle* Smooth. You talk him up an' make him thank you for it. Is a rare gift, an' it jus' made this counter a small fortune. The post office thanks you, an' so does Measles.
+5626 [N] Ay. You promise him more than we can keep, an' now he tells anybody who listens this post office reaches too far. Words are like pouches, amigo. Once they are out, you cannot seal them back. That will cost us some standin' to fix.
+5627 [N] No harm done. He keeps his coin, we keep our name, an' the mail goes out on the usual run tomorrow.
+5628 [N] Smart. A rush promise you cannot keep is worse than no promise at all. The regular run gets it there soon enough.
+6700 [N] The doctor has spoken. You are cast out. Me, I would have done it cleaner, but he says you walk, so you walk. Buy nothin'. Ask nothin'. If I see you past that gate, smoothskin, the doctor's mercy will not reach you in time. Comprende?
+6701 [Pd] [Leave.]
+6710 [P] You should know one of your ghouls is running a drug racket. Marty, in the chem lab. He's cooking something called smooch, and he means to spread it to the outside towns.
+6711 [N] Heh-heh-heh-heh-heh. Marty. *Marty.* Smoothskin, I know that ghoul ten years. He can barely organize his own lunch. A cartel? He forgets what he is stirrin' halfway through stirrin' it. Now here is what I am really hearin': a smoothskin walks into *my* post, with no proof, tryin' to feed one of the doctor's own to the fire. That, Measles remembers. Anything else?
+6712 [P] Forget it. About that other business...
+6713 [P] Nothing else. I'm leaving.
+999 [P] [He's right that you won't. Prove him wrong. Go for your weapon.]
+6541 [N] [You are not fast. He was never slow. Something bright is already in his hand, and he is already inside your reach.] Ah, amigo. You should have let it lie.
+6542 [P] [Fight.]
+5630 [P] Head to the fort and hold there. Keep the post office shut.
+5631 [N] Si, si. I go warm a chair at the fort. No mail, no drunks hollerin' for a letter that has not come. Jus' me an' my thoughts, an' that is a scary place, amigo, believe me. You want the post open again, you holler.
+5632 [N] Hola, jefe! Here an' idle, jus' like you said. The post office is shut. Say the word an' I have the window open an' the routes runnin'.
+5633 [P] Open the post office after all.
+5634 [P] Shut the post office. Just hold at the fort.
+6560 [F] Watch the elbows, smoothskin. These bones, they bruise easy, an' a ghoul holds a grudge longer than you live.
+6561 [F] Easy. Push a ghoul too hard an' somethin' might fall off... an' then you are the one carryin' it.
+6562 [F] Hey, shove the enemy, not the bodyguard. I am on your side, amigo, remember?
+6563 [F] Huh. The rot got you too, eh? Stick close. Measles keeps his own kind.
+6564 [F] Cuttin' loose good stock? Somebody's out the caps now. Is your business.
+6570 [F] Rag-pickers. Look at 'em, amigo, scuttlin' through other folk's leavin's like roaches in a dead man's coat. *These* are what I want gone. You see now why Measles pays?
+6571 [F] Careful what you touch here, frien'. Everything these Scaven-pickers own, they lifted off a corpse or a caravan. Vermin don' make. They only take.
+6572 [F] Runaways, the old rumor says. Escaped stock that never made it to the block. Should've stayed property. A slave with no master is just a rat that learned to want things.
+6573 [F] [He keeps one hand near his weapon, countin' the vermin like a man pricin' a cull.]
+6574 [F] So *this* is your wife's people, eh? A queen of roaches, an' you her king. Dios. Measles still says cull the lot, but you go on, play house in the trash. I will be watchin' how long the notion lasts.
+6575 [F] Your in-laws, smoothskin. All these rag-pickers, family to you now. Funny. I put a bounty on this nest, an' here you stand, one of 'em by marriage. The offer is still open, you know. Blood's cheaper than you'd think.
+6576 [F] Pretty little kingdom of thieves she built. Enjoy it while it stands. Nothin' Measles wants gone stays standin' forever.
+22065 [?] A good turn nobody paid you for. Smoothskins, they do not do that, mostly. You do. I do not understand it. Is a compliment, si?
+22066 [?] Mercy, an' no show. Smart. The loud ones get a parade, then they get shot. Stay quiet, amigo.
+22067 [?] That cost you, an' you did it for a stranger who give nothin' back. Dios, I do not get it. I hate smoothskins. All of them. Almost all. You keep makin' a liar of me.
+22070 [?] Ugly. Me, I do not mind ugly. But you do it loud, in front of people, an' people remember. Cruel is fine. Sloppy is what get you killed.
+22071 [?] Cruel. I do not lose sleep over it, amigo; I am no saint. But people talk. The doctor hear about it too. I make sure he does.
+22072 [?] Listen, amigo. I do not care about the blood. I care that you are becomin' a man nobody can trust. I like you. Do not make me write you down as a problem.
+22075 [?] Clean. They are down an' we are breathin'. Loot the bodies. The dead do not need boots, an' mine have a hole.
+22076 [?] Good scrap. You finish the wounded, smart. Sit, let Measles look; I am a fair medic. You do not heal like me. A scratch today, a grave next week.
+22077 [?] Not bad, amigo. Me, I let them think I am slow, then I cut. Next time we do it my way.
+22081 [?] Hmm. You? I am still writin' you down. Not bad, so far. But you are a smoothskin, an' smoothskins, they turn. The doctor will want to know which way you go.
+22082 [?] You talk to me like I am a man, an' you fight dirty when you need to. Most smoothskins only do the second one. So I like you some.
+22083 [?] I hate smoothskins, amigo. Born to it. An' still, here I am, would take a bullet for you. Dios, the doctor will laugh. I stand at your shoulder. An' I still write it all down.
+22113 [?] About me? Twenty-six years behind the doctor's door, an' now these months behind you. Not much of a story, amigo. Is why I like yours.
+22114 [?] Me? Six-and-twenty, born in the tunnels, the doctor's first success. He send me to watch, an' I watch you. Somewhere in the watchin', I start to like you. Estupido, si? But true.
+22115 [?] The long story? It is short, amigo. Born in the dark, raised to watch, sent to count smoothskins for the doctor. Causes lie, saviors are hungry. Him I trust. An' now, Dios help me, you too. Do not make a liar of me.
+22129 [?] What next? You decide, Senor, you are the one with the plans. Me, I walk behind an' complain. I am very good at it.
+22130 [?] If it was up to me? Somewhere with shade an' a bottle, heh-heh. But it is not up to me. So we pick our fights, we let the loud fools kill each other, an' we keep movin'.
+22131 [?] Pick what you cannot leave undone, amigo, an' we finish it together. If you pick stupid, I will tell you true. An' I will still walk with you. That is the best Measles can give.
+22208 [?] Me? Is a scratch. Born a ghoul, amigo; I do not die easy. Worry for yourself. Soft skin, short life.
+22209 [?] Took some hits. It knit, slow an' ugly. Do not fuss, amigo. Fussin' make me itchy. You are the one who break easy, not Measles.
+22210 [?] This one is bad. I am a medic, I know bad. Somethin' in here do not want to close. Find us somewhere quiet. I am not finished livin'.
+22211 [?] The arm is finished. Help me splint it, amigo; I set it myself, I am good with bones. Then I go back to standin' between you an' trouble. Hand or no hand, I still bite.
+22225 [?] The road is fine. Long, hot, full of smoothskins. Two out of three I can live with.
+22226 [?] I like travelin'. From the back I see everythin', amigo, an' mostly it is your boots. The waste, she is big, empty, an' full of things want to eat you.
+22227 [?] I was sent out here to watch, an' I still watch. But somewhere on this road I start to like it, walkin' next to you. Do not go dyin' on me, amigo. I would have to explain it to the doctor.
+22241 [?] Heh-heh. You want what Measles really think, now the tourist show is over? Ask. I answer true, as near as a spy can.
+22248 [?] Which one, amigo?
+22259 [?] Who you thinkin' of? Measles is listenin'.
+22321 [?] Men dead. Smoothskins. They come at us, we answer. You want me to be sad, amigo? I am not. I am glad it was them an' not you. That is as sad as I get.
+22322 [?] Human dead. They choose it. You think I mark every one? No. I mark the ones who carry somethin' worth takin'. Check their pockets.
+22323 [?] You feel the human kills. I see it on your face, after. Me, I feel nothin' for them, amigo; I am honest. But I feel somethin' for you, so I sit with you.
+22326 [?] Ghouls, mutants. Those are my people, amigo, not yours. When we put one down, I do it quick an' I do not talk after. Do not ask me to laugh about it.
+22327 [?] My people want only a corner the smoothskins leave alone. The ferals we stop, si. But anybody make sport of a dead ghoul in front of me, I make sport of him. Comprende?
+22328 [?] The ghouls we put down could be me, amigo. Could be my brothers from the tunnels. An' you give me the moment over them. A smoothskin, givin' me that. Is why I would die for you. Is true.
+22336 [?] Beasts. Jus' hunger, no lies in it. I like that better than most people I meet. No weight on this one.
+22337 [?] Deathclaws, honest killers. No preachin', no politics. It would eat you an' me the same. Maybe you first, amigo. More meat. Heh.
+22338 [?] I like the big beasts. A deathclaw do not smile while it gut me. It jus' come, teeth first. That is the only kind of enemy I respect. You fight it smart. Good.
+22341 [?] Vermin. Not worth the bullet. But the bite carries fever, an' fever I know. Mind your hands. I would hate to waste good medicine on you.
+22342 [?] Rats, geckos, the little biters. No sport, jus' infection. I study the fevers they carry, you know. Very interesting, the small sicknesses. Burn any bite you take, or I study you too. Heh-heh.
+22343 [?] Critters. Small teeth, big fevers. Clean every bite proper, amigo, an' let Measles look at it. You do not heal like me. An' I do not want to lose you to a rat. Funny, no?
+22417 [?] The hanged one hate ghouls. Good. I hate him back, an' I am more patient. Keep him where I can see him. Somethin' bad happen to a man like that, nobody ask questions. Heh-heh.
+22418 [?] Him an' me, we understand each other. He put me down for sport if you do not watch. I am more careful. I let the desert have him, an' nobody find a mark. Cut him loose, amigo, or I do it my way.
+22419 [?] Listen. The hanged one turn on you some night, an' I like you too much to let that happen. Send him off while it is a choice. Or leave him to me. I know where the soft parts are. Heh-heh.
+22433 [?] The mutant, he read his books an' keep his temper. I respect him, amigo. He is no smoothskin, an' he is very big. I stay on his good side.
+22434 [?] Bear is good people. Folk run from him, an' he do not hate them back. I tell him he should hate them a little, for the exercise.
+22435 [?] Bear make me think, amigo. Made to kill, an' he choose gentle. He is the best of us.
+22449 [?] Kurisu, for a smoothskin, she is solid. She hit what she aim at an' she do not brag after. I hold a line with her. Respect, not trust.
+22450 [?] The warlord, she is iron where it count, an' she do not spook. I value iron, amigo. Soft people get killed. When she give an order, even I stand up straight.
+22451 [?] Kurisu think her grief make her unforgivable. Me, I do not care what she did. I care that she is useful an' she stay.
+22801 [?] Nice little place. Soft smoothskins, no walls. Places like this, they do not last, amigo. Enjoy it. Me, I am countin' the guards for the doctor.
+22802 [?] Kind folk, happy, no guards. Dios, they make it easy. I like it here more than I want to. Let them be happy. I keep one eye on the horizon.
+22803 [?] People here share, tend each other, do not ask what you are. Guard this one hard, amigo. I want it still standin' when we come back.
+22809 [?] Walls goin' up, water sorted, people stayin'. That is how a place last. Get the defenses right.
+22810 [?] Here, nobody run me off, so I guard that gate proud. Put a roof over it, amigo. Proud still get wet.
+22811 [?] I have the tunnels, an' the doctor, an' that is all. Then you build a place with a spot for a ghoul in it, no questions. I guard this fort till my legs quit, amigo. Do not let anythin' take it.
+23161 [?] You marry Klik. The vermin I pay you to clear out. Human, an' runaway stock at that. Dios. You are still useful, so I swallow it. We do not speak of it again.
+23162 [?] Klik. The vermin I want gone, an' you take her to bed. But I grant it, runaway stock that takes a crown an' holds it, that is not nothin'. Keep her leash short. Rag-pickers steal. She is your problem now.
+23163 [?] You an' Klik. By rights I should hate you for it. Heh. But she claw up from nothin' to a crown, amigo, an' that is a will like a blade. You did not marry weak. To her face, I still say vermin.
+23177 [?] Mary-Jo is your wife now? Sweet thing. They call her slow an' keep talkin' in front of her. She hear plenty, Senor. Mind what you say at breakfast.
+23178 [?] I like your Mary-Jo, amigo, an' Measles do not like many. She give me the first plate at supper, every time.
+23179 [?] You an' little Mary-Jo. She ask Measles if it hurt, when the skin go. Nobody ask that. In my reports to the doctor, she is jus' a happy trog girl. Always. Some things the doctor do not need.
+23233 [?] Bear? Big, quiet, an' no smoothskin. I like that in a fella. He watch me like I watch him. Ask me about somebody else.
+23234 [?] Bear an' me, we stand watch for hours an' say nothin'. He is no smoothskin, an' he does not need talkin'. Good company, amigo. I miss it.
+23235 [?] Si, I miss Bear. He saw through the wide-eyed act the first week, I think, an' never said a word. That is a friend. If you find him, tell him Measles says it is not the same without him.
+23249 [?] Kurisu. Hard woman, carryin' somethin' heavy. Smoothskin, but not estupida. We do not cross much. I keep an eye on her anyway.
+23250 [?] Kurisu. She did bad things an' she does not lie about it. Me, I lie for a livin', so I notice the ones who do not. I respect it, amigo.
+23251 [?] Si, I miss her. Kurisu always look at me like she knew the tourist story was a coat I wear. She never ask what is under it. Tell her Measles hopes she got lighter.
+23409 [?] The big mutant. Large, polite, an' I do not want to fight him. So I stand on the side he do not swing from. Is enough planning, amigo.
+23410 [?] Marcus tell me mutants don't ghoul out easy. He look proud of it, too. I say congratulations, amigo. What else you say to that?
+23411 [?] Seems like Marcus want a home for his people. The doctor want the same for ours. One of them ask nicely. I am not sayin' which, but is not the one I work for.
+23417 [?] Sulik. He look at the ghoul face an' do not care. Good sort. He go in my report as 'friendly, big arms, no threat to the doctor'.
+23418 [?] Sulik tell me his hair start to fall out. Heh! He think he turn ghoul. I put it in the report: 'smoothskin almost join us, then change his mind.' The doctor will laugh. He do not laugh much.
+23419 [?] Twenty years Sulik walk for his family. Me, I walk for the doctor, an' I tell you lies the whole way. His walk is cleaner, amigo. You already know which of us you trust more.
+23609 [?] Somethin' big an' rotten up there. Good. Big rotten things fall loud, an' I like to watch. Point me where to stand.
+23610 [?] They say somebody up ahead got too much power an' too many smoothskins with guns. Me, I like it when they knock each other down. We end this one, the rest fight over his chair. I approve.
+23611 [?] Big cruel thing, think it own the world. Smoothskins make one every generation. You are a fool to walk at it, amigo, an' you are my fool. I walk beside you. Let us go end somethin'.
+23617 [?] A plague. Ay, now you are interestin'. Sickness I know, it is my hobby. You carry it, I do not mind. Stand where you like. Jus' do not cough on Measles.
+23618 [?] A plague you carry an' did not choose. I do not spook. I would very much like to see how this one is made. Then we kill the man who made it.
+23619 [?] I like you, amigo. I will help you burn this sickness out of you. An' I will tell the doctor everythin' about how it works, because he would want to know. Now we go kill the fool who made it.
+23625 [?] Top of the sky, eh. Somethin' is tickin' down, Senor. You an' me, we are not friends right now, but blowin' up with you is worse. Point me at the trouble.
+23626 [?] So this is the last of it. A smoothskin who think he gets to remake the world, hidin' up in the sky. I have killed his kind before, jus' smaller. Tell me where to stand.
+23627 [?] No tourist talk now, amigo. I am six-and-twenty, an' I do not want to die up here, an' I do not want you to either. I did not plan to like a smoothskin. So we stop his clock an' we both walk down. Stay close.
+23633 [?] Is over. My report to the doctor say 'world saved, by smoothskin'. He will hate it. I write it anyway.
+23634 [?] The doctor will want to know everything you did up there. I tell him half. The other half I keep. Is mine now, amigo.
+23635 [?] I think maybe I stop the reports. Not today. But I think on it. A ghoul can change, slow. Like everything else about us.
+23821 [?] Empty. Dust an' bones, an' the bones picked clean. Keep walkin', amigo. I tell you if the dust move wrong.
+23822 [?] Bare country. Nothin' here need us, but empty land is where the hungry ones wait. Eyes open.
+23823 [?] Nothin' out here but the walkin'. Jus' you an' me, amigo, an' nobody want nothin' from us. I like it more than I say. Lead on.
+23997 [?] No. What I think of people, I keep. It is not for you, not yet. Earn it, an' ask again.
+23999 [?] Heh. Nothin' worth the breath on that one. Ask me somethin' else, maybe one with blood in it.
+6577 [N] Amigo. I was out east, near your fort. Riders from the Battalion's side, meetin' a man by your wall at night, then gone. Somebody inside is sellin' you, smoothskin. Better you hear it from Measles than from the knife.

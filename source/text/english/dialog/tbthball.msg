@@ -1,0 +1,46 @@
+{100}{}{A squat orange security robot stands guard here.}
+{101}{}{The Thunderball crouches at its post, chest lens turning.}
+{102}{}{A round orange hull on bent legs, one long arm ending in a heavy cudgel. The lens in its chest never stops moving.}
+{105}{}{Target identified. Engage and neutralize.}
+{106}{}{A pre-war riot-control robot. Heavy armour, no gun mounts. It is built to close in and hit.}
+{107}{}{There's nothing to strip off this one. No gun mounts, and the armour plates are welded shut.}
+{200}{}{Halt! Identification required. Who is the entity in motion?}
+{201}{}{It's the Warden. I've arrived to inspect this cell block.}
+{202}{}{It's me, Prisoner 13! Just taking a walk to stretch my legs.}
+{203}{}{Does it matter who I am? I'm a new inmate heading to the kitchen. Starving as usual.}
+{204}{}{You'll never capture me alive!}
+{205}{}{Ghhuugh.}
+{206}{}{Gish. Gish. Giiiiiiiiiiiiish.}
+{207}{}{Me Boss! That me!}
+{230}{}{Does your spatial orientation module malfunction, Prisoner 13?}
+{231}{}{Not really.}
+{232}{}{Aren't we all?}
+{233}{}{Gurbu. Gaaaaaaaaah.}
+{234}{}{Yes, I am. I need to speak to the Warden.}
+{260}{}{Are there additional requests I can process for your assistance?}
+{261}{}{How can I reach the kitchen?}
+{262}{}{How can I communicate with the Warden?}
+{263}{}{I'm good. That's all, officer.}
+{264}{}{Freeedom! Death to robots!}
+{265}{}{You're not much of a talker, are you?}
+{290}{}{[The lens in the robot's chest fires a blinding white flash. Your vision deteriorates; you should seek medical attention.]}
+{291}{}{What the...}
+{292}{}{Motherfucker... you'll pay for this!}
+{293}{}{Uggggggh!}
+{294}{}{Nooooooooooooooooooo!}
+{320}{}{Your information has been logged into my data repository for future analytical processing.}
+{321}{}{[CONTINUE]}
+{350}{}{To initiate communication protocol with entity designated as "Warden", navigate to location: Courtroom. Ascend via the transport unit identified as "Elevator" to the Security Hub situated on the superior level. From this location, engage the southwestern elevator to reach your target destination. Please comply.}
+{351}{}{Tell me something else.}
+{352}{}{Thank you! I'll let you carry on with your duties now.}
+{353}{}{Understood. It's time to uncover what's happening.}
+{380}{}{Your designated living quarter, referred to as "Cell Block", is equipped with an exercise facility. You may utilize this at any time according to your desire.}
+{381}{}{Tell me something else, officer.}
+{382}{}{Certainly. I'm leaving now.}
+{410}{}{Ascend via the transport unit identified as "Elevator" to the Security Hub situated on the superior level. From this location, engage the southeastern elevator to reach your target destination. Please comply.}
+{411}{}{Excellent! Let's see what culinary delights await in the prison menu today.}
+{440}{}{My communication interface operates on a basic level. My superior protocols are tailored for tactical assault operations.}
+{900}{}{Me go now.}
+{9500}{}{Does it matter who I am? Just another inmate heading to the kitchen. Starving as usual.}
+{9501}{}{What's the quickest way to the kitchen from here?}
+{902}{}{Yes, officer. Me good.}

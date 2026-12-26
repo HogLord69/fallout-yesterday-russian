@@ -1,0 +1,3816 @@
+{
+    "markerPid": 33560972,
+    "buildables": [
+        {
+            "id": "shack",
+            "name": "Деревянная хижина",
+            "tier": 1,
+            "tags": [
+                "housing"
+            ],
+            "cost": {
+                "caps": 500,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 2
+                    }
+                ]
+            },
+            "requires": [],
+            "objects": [
+                {
+                    "dr": 0,
+                    "dc": 0,
+                    "pid": 33554493,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "ant_trophy_mount",
+            "name": "Giant Ant Trophy",
+            "tier": 1,
+            "tags": [
+                "decor"
+            ],
+            "cost": {
+                "caps": 0,
+                "items": [
+                    {
+                        "pid": 1026,
+                        "qty": 1
+                    }
+                ]
+            },
+            "requires": [],
+            "objects": [
+                {
+                    "dr": 0,
+                    "dc": 0,
+                    "pid": 33554516,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "clinic",
+            "name": "Форт: клиника",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2500,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_ASHLEY_CLINIC",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 3,
+                    "pid": 33554444,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0,
+                    "script": 6414
+                }
+            ]
+        },
+        {
+            "id": "schoolhouse",
+            "name": "Форт: школа",
+            "unique": true,
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 1500,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "requireAny": [
+                {
+                    "gvar": "GVAR_ASHLEY_DEAD",
+                    "value": 1
+                },
+                {
+                    "gvar": "GVAR_ASHLEY_MISSED",
+                    "value": 1
+                }
+            ],
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 3,
+                    "pid": 33554444,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0,
+                    "script": 4060
+                }
+            ]
+        },
+        {
+            "id": "saloon",
+            "name": "Форт: салун",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2500,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_BAR_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "tannery",
+            "name": "Форт: дубильня",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2400,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_TANNERY_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "post-office",
+            "name": "Форт: почта",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2200,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 3
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 5
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_COURIER_POST_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "security-post",
+            "name": "Форт: пост охраны",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2400,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_SECURITY_FIRM_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "raider-camp",
+            "name": "Форт: лагерь налётчиков",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2400,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_RAIDER_CAMP_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "menagerie",
+            "name": "Форт: зверинец",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2400,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_BEAST_MENAGERIE_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "workshop",
+            "name": "Форт: мастерская",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2600,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 2
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 10
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_OTTO_GUNSMITH",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "farm",
+            "name": "Форт: ферма",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2400,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_BEAR_FARM",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "yard",
+            "name": "Форт: свалка утиля",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 3000,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 2
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 10
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_KLIK_YARD",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "lab",
+            "name": "Форт: лаборатория",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2800,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 2
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 10
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_XIAN_LAB",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "depot",
+            "name": "Форт: караванная станция",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 9000,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 8
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 15
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setSfall": "CvnOwned",
+            "setSfallValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "cookhouse",
+            "name": "Форт: кухня",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2400,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_FOODVENDOR_STALL_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "sheriff_office",
+            "name": "Форт: контора шерифа",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2600,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_SHERIFF_OFFICE_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "slave_pen",
+            "name": "Форт: загон для рабов",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2600,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_SLAVE_PEN_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "fence",
+            "name": "Форт: скупка краденого",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2400,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_FENCE_OP_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "sacred-grounds",
+            "name": "Форт: священная земля",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2000,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 3
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 5
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_TRIBAL_GROUNDS_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        },
+        {
+            "id": "brothel",
+            "name": "Дом",
+            "tier": 2,
+            "tags": [
+                "business"
+            ],
+            "cost": {
+                "caps": 2400,
+                "items": [
+                    {
+                        "pid": 625,
+                        "qty": 4
+                    },
+                    {
+                        "pid": 98,
+                        "qty": 6
+                    }
+                ]
+            },
+            "requires": [],
+            "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+            "requireGvarValue": 1,
+            "setGvar": "GVAR_ESCORT_HOUSE_OPEN",
+            "setGvarValue": 1,
+            "objects": [
+                {
+                    "dr": 8,
+                    "dc": 4,
+                    "pid": 33558332,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 6,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 7,
+                    "dc": 11,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 6,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 7,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 8,
+                    "dc": 10,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 5,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 8,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                },
+                {
+                    "dr": 9,
+                    "dc": 9,
+                    "pid": 33554499,
+                    "frame": 0,
+                    "rotation": 0,
+                    "flags": 0
+                }
+            ]
+        }
+    ]
+}

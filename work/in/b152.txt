@@ -1,0 +1,620 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Angela=Анджела; Automap=Автокарта; Back=Назад; Can=Банка; Carmichael=Кармайкл; Command Seat=Командирское кресло; Croz=Кроз; Doctor=Доктор; Don't=Не пасс; Draw=Замена; FEB=ФЕВ; Feeding Machine=Кормящая машина; Fergie=Ферги; Fess=Фесс; Field=Поле; Floating Eye Bot=Парящий глаз-бот; Frank=Фрэнк; Gabrielle=Габриэль; General=Генерал; Good=Хорош; Junktown=Джанктаун; Leave=Выйти; Machine=Машина; Magik=Мэджик; May=Май; Reena=Рина; Repair=Ремонт; Robot=Робот; Seb=Себ; The=Автомобиль; Warden=Начальник тюрьмы; Waste Disposal=Утилизация отходов; Well=Колодец; You=Вы
+### tbeyebot | Floating Eye Bot = Летающий глаз-бот | пол по прототипу: ?
+100 [D] You see a Floating Eye Bot.
+101 [D] You see the order-keeping bot of Tibbets.
+102 [D] Presenting the Floating Eye Bot, a silent and vigilant security backup.
+150 [D] This is an ancient, but well-maintained bot. Its upper portion houses the CPU, motivator and the sensors. The extending arm below is equipped with a low power energy prod.
+200 [+/F] I'm not here for idle conversation.
+201 [+/F] I'm not a service bot. I don't answer to you.
+202 [+/F] Move along, Number 13.
+203 [+/F] *bzzzzzzt*
+204 [+/F] Please refrain from patting me or referring to me as cute.
+### tbeyebrk | Floating Eye Bot = Летающий глаз-бот | пол по прототипу: ?
+100 [D] You see a Floating Eye Bot.
+101 [D] You see a Floating Eye Bot in the vicinity.
+102 [D] You see a FEB-II Floating Eye Bot.
+150 [D] FEB-II successfully repaired the malfunctioning generator.
+151 [+/D] You critically fail to repair
+152 [+/D] and cause it damage.
+153 [+/D] You fail to repair
+154 [D] This is a brand new FEB-II. Its upper portion houses the CPU, motivator and the sensors. The extending arm below is equipped with a low power energy prod.
+155 [D] This is a brand new FEB-II but looks like something's wrong with its motivator. Its upper portion houses the CPU, motivator and the sensors. The extending arm below is equipped with a low power energy prod.
+200 [+/F] REPAIR REQUEST INITIATED.
+201 [+/F] UNABLE TO PERFORM PATROL DUTIES AT THE MOMENT.
+202 [+/F] CRITICAL DAMAGE DETECTED! I REPEAT, CRITICAL DAMAGE!
+203 [+/F] MALFUNCTION DETECTED. WARNING!
+204 [+/F] FURTHER REPAIRS NECESSARY FOR OPTIMAL FUNCTIONALITY.
+205 [+/F] SYSTEMS CHECK COMPLETE. PROCEEDING WITH PREVIOUS DIRECTIVE. VAULT POWER LEVEL AT 0%. MOVING TO REPAIR GENERATOR.
+206 [+/F] GENERATOR ROOM DOOR LOCKED. REQUESTING ASSISTANCE TO GAIN ACCESS.
+207 [+/F] GENERATOR FUNCTIONING AT FULL CAPACITY. VAULT POWER LEVEL RESTORED TO 100%.
+208 [+/F] WARNING! LIFE SUPPORT SYSTEMS NOT DETECTED.
+209 [+/F] PATROLLING THE AREA FOR POTENTIAL HOSTILE INTRUDERS.
+210 [+/F] PRIORITY 1 PATROL IN PROGRESS.
+300 [D] You successfully repair the damaged Floating Eye Bot.
+### tbfeedmc | Feeding Machine = Кормовой автомат | пол по прототипу: ?
+100 [?] You see the Feeding Machine.
+101 [?] You spot a machine equipped with robotic arms that handles prisoner meals.
+102 [D] You successfully hack the Feeding Machine. It will now dispense substantial meals without requiring a password.
+105 [F] Duh! They updated my password again. The holodisk should be somewhere around here.
+106 [F] *burp*
+107 [F] Yuuuuuck! That was a dreadful meal, and it seems to be the only option available.
+108 [F] Considering it's prison food, that was surprisingly satisfying.
+109 [F] I feel like I'm about to burst!
+110 [F] I've had worse meals before. Can't really complain.
+111 [F] I'm not hungry at the moment so I'll save this for later.
+112 [F] Hmm. Nothing. It already gave me today's ration.
+113 [D] The Feeding Machine is jammed. It won't give you anything until it's repaired.
+### tbfergie | Fergie = Ферги | пол по прототипу: ?
+100 [D] You see a tomboy.
+101 [D] You see Fergie.
+102 [D] A very handsome tomboyish woman.
+230 [N] Hey there! Welcome to Fergie's Lost-and-Found. What can I help you with?
+231 [N] Hey there, darlin'! Welcome to Fergie's Lost-and-Found. What can I get for you?
+232 [P] I'd like some information.
+233 [P] What do you sell here?
+234 [P] Nevermind, forget it.
+260 [N] Hey again! What can I do for you this time?
+261 [N] Hey again, darlin'! What can I offer you now?
+262 [P] I need some information.
+263 [P] I'm looking for something specific.
+264 [P] Well, Fergie, how about some company?
+290 [N] What do you want now? All I've got is stuff.
+291 [P] That's why I'm here, dumbass.
+292 [P] Answer my questions now!
+293 [P] Oh, nevermind then.
+320 [N] Hey there, darlin'! How you doin' this fine, fine day? I was hoping you'd come by today.
+321 [+/P] Well, how sweet! My name is
+322 [+/P] . What's yours?
+323 [Pd] Tankie!
+350 [N] Oh, well nevermind, darlin'. I would feel bad taking advantage of someone with special needs. Run along now.
+351 [Pd] Ook!
+380 [N] Well, alright. I've got a few minutes to spare.
+381 [P] What's your name?
+382 [P] I'm looking for a way to get into the hospital, or the asylum, whatever it is.
+383 [P] What can you tell me about Tibbets?
+384 [P] Where are you from?
+385 [P] I heard that you're Tibbets' resident femme fatale. Is that true?
+386 [P] You're a handsome gal. Can you entertain me?
+387 [P] Actually, forget it.
+410 [N] I've got a variety of things. Feel free to trade with me. I'd love to see what interesting things you have too.
+411 [P] Well, uh... What do you have?
+440 [N] What's next?
+441 [P] Sorry, what was your name again?
+442 [P] Could you remind me how to get into the hospital?
+443 [P] Where are you from, by the way?
+444 [P] Tell me more about Tibbets.
+445 [P] I have some bad news. I feel like taking it out on someone, and you've just been nominated.
+446 [P] Actually, I should get going.
+470 [N] I'm Fergie.
+471 [+/P] Hi Fergie, I'm
+472 [+/P] . What can you tell me about Tibbets?
+473 [+/P] I'm
+474 [+/P] . I'm looking for the hospital. How do I get in?
+476 [+/P] . Where are you from, Fergie?
+478 [+/P] . Amuse me?
+500 [N] Oh, the hospital? Just climb the stairs outside, and you should be able to get in. It's technically an asylum, but most people prefer to call it a hospital. Just be careful not to do anything foolish, or Seb will shoot you. And be prepared for some weirdos wandering around.
+501 [P] Thanks a lot. I'll head there now.
+502 [P] Thanks, but before I go, can I ask you a few more questions?
+530 [N] Alright, here's what I've got.
+536 [P] Actually, I have a few more questions.
+537 [P] I need to get going. Thanks.
+590 [N] I've been living in Tibbets for years, but I moved here about two years ago. It's a nice place, quite bustling. I've seen all kinds of prisoners passing through.
+591 [P] Where do these prisoners come from?
+620 [N] Sure, darlin'. Here, have a beer from my personal stash.
+621 [P] Thanks a lot. Can I ask you some more questions?
+650 [N] Sorry, darlin'. I can't do that. I have better things to do.
+651 [P] Oh, okay. Do you have anything to trade, then?
+652 [P] Alright, then. Can I ask you some more questions?
+653 [P] Alright, I'll check back later.
+680 [N] I grew up in Junktown, west of here. When I was about 22, my daddy died during a caravan trip. He was a guard. Shortly after, my momma passed away. She grieved herself to death, lost the will to live. I lived there for a few years, trying to survive. But when I heard about a big junkyard to the east, I came here to find a place of my own. Unfortunately, I got ambushed by robots and couldn't escape.
+681 [P] Whoa now, I didn't ask for your complete history. I just wanted to know where you're from.
+682 [P] Oh, that's sad... Hey, um, I'd like to buy a drink.
+683 [P] Oh, that's sad... Can I ask you some other questions?
+684 [P] Oh, that's very sad. I need to get going, though. I'll come back when I get thirsty.
+710 [N] All right, smartass, from now on, let's keep things strictly business.
+711 [P] Ah, come on now, don't be like that.
+712 [P] Whatever, loser. I'll catch you later, cocksucker.
+740 [N] I told you, we're strictly business now.
+741 [P] All right, fine. Let's trade.
+742 [P] Either you talk to me, or I'll paint this place with your blood.
+743 [P] Fine, goodbye.
+770 [N] All right, here's what I found.
+776 [P] Nevermind, bye.
+800 [N] I hope you're prepared to back up your words 'cause I'm gonna spill your guts on the floor!
+801 [P] I am. Get ready to die.
+802 [P] Hold on now! I'm sorry! I didn't mean that...
+830 [N] No, I hate a smartass. You can go fuck yourself. Since it's my job, I'll still sell you stuff, but that's all you'll be getting from me.
+831 [P] Okay, fine. Show me what you have.
+832 [P] I'll tell you what, either you talk to me like normal, or I'll smack you around like a bitch until you do.
+833 [P] Alright, if I need anything, I'll come back later.
+860 [?] Is there anything else I can help you with?
+861 [?] Actually, yes.
+862 [?] No, that's all for now.
+890 [?] Good, now please leave.
+891 [P] [END]
+920 [N] Heh... Where did you hear that? Well, it doesn't matter. It's true though. When it comes to men, I know exactly what to do, when to do it, and how to do it. With my smooth moves and dashing good looks, any man becomes putty in my hands.
+921 [P] Can you share some secrets with me?
+922 [P] Interesting. I'd like to trade with you.
+950 [N] No, I don't want to give out my secrets just yet. Maybe later.
+951 [P] Oh, well, okay. Can I ask you something else then?
+952 [P] Tell me your secret now, or I'll force it out of you.
+953 [P] Alright, keep your secrets. I'm leaving.
+980 [N] Normally, I wouldn't do this, but for some reason, I like you. So, here's the first tip: when you see a man you like, walk up to him and start a conversation. Don't be nervous; it turns them off. Be friendly, give compliments, and most importantly, focus your attention on them and avoid distractions.
+981 [P] Okay, but what should I do to make them bedazzled by me?
+1010 [N] Alright. Here are a few things you can say and do... [After a few minutes, you've learned a lot about engaging with men.]
+1011 [P] Thanks a lot, Fergie. I really appreciate your help. Before I go, would you like to trade?
+1012 [P] Thanks, Fergie. Before I go, could you provide me with some information?
+1013 [P] Thanks, Fergie. I'm going to try these out right away.
+1040 [N] You're very welcome. A charming man like yourself deserves to be complimented often.
+1041 [P] My, you're quite the sweet talker. Keep them coming. [You give Fergie a smile.]
+1042 [P] My, aren't you the smooth talker? I see where this is going. You talk a good game, but I know your tricks.
+1070 [N] Huh? What are you talking about?
+1071 [P] You're trying to sweet talk your way into my jumpsuit, you whore. I'm leaving.
+1072 [P] You're trying to talk your way into my jumpsuit. I loathe your methods, but I'm feeling horny and you're cute so I'm going to allow this to continue.
+1073 [P] Don't play dumb with me! I know what you're up to, and now I'm going to stop you from manipulating another man ever again.
+1100 [N] It's been ages since I saw such a stunning man entering my little store. Please, stand there for a moment while I admire you.
+1101 [P] Oh, stop. I'm just being myself, heh.
+1102 [P] Your "little store"?
+1103 [P] Actually, I have to go now.
+1130 [N] I'm sorry, but I can't resist your allure. I find myself wanting to get to know you better. What's your name? Where are you from? How old are you? Tell you what, I'm going to close the store for a while. I'd like you to join me so we can become better acquainted.
+1131 [P] Oh, of course. Lead the way, then.
+1160 [N] [After hours of intense sex.] So was it good for you?
+1161 [P] You... were... incredible! I still can't believe how good that was! I came eight times. It's going to be days before I can recover.
+1162 [P] To be honest, I've had better, but I've had worse too.
+1163 [P] Oh my god! That was awful! I could fuck a brahmin and get better pleasure! It's no wonder you worked up your sweet talkin' skills. You're a horrible fuck! It's probably the only way you can get laid because no man would sleep with you more than once. Loser!
+1190 [N] It was great, wasn't it? Well look, I need to get back to my pastime. Feel free to come by again. If you want, we can do this again sometime.
+1191 [P] Oh, you better believe it!
+1192 [P] If I find the time, I will.
+1220 [N] Hmm... Well it was good for me. Anyways, I need to get back to my usual pastime. I've been gone for too long now. You're more than welcome to come by the store and we can do this again.
+1221 [P] Umm... Well, I might. Goodbye.
+1222 [P] I don't think so. I have some very important things to do.
+1250 [N] You bastard! How dare you?! I gave you the best that I have and this is how you treat me?! To hell with you then! If you come back by the store the only thing you're getting out of me will be trash. Now if you'll excuse me, I'm going back to work. You can show yourself out.
+1251 [P] Fine! Loser!
+1252 [P] Just wait 'till I tell the other guys about you. You'll never get a date again!
+1280 [N] No! You can't do that to me! I'll be ruined! This is why I left home to begin with.
+1281 [P] Fine, I won't. But I want a free item every time I come by or I'll talk!
+1282 [P] I can and I will. Unless you have something to buy my silence.
+1310 [N] Buy your silence... Fine! How much do you want?
+1311 [P] 10 caps every day that I visit you.
+1312 [P] 50 caps every day that I visit you.
+1313 [P] 100 caps every day that I visit you.
+1340 [N] Fine. I'll give you one free item every day you visit my store. Now get the hell out of here, you bastard!
+1370 [N] Fine, I'll pay you 10 caps every day I see you. Now leave. Get the hell out of my store!
+1400 [N] Fine, I'll give you 50 caps every time you come in. Now get your ass out of my store!
+1430 [N] No way!
+1431 [P] Alright, fine, 10 caps every day then!
+1432 [P] You'll give me 50 caps every day or I'll tell everyone about your shitty "horizontal performance!"
+1460 [N] Alright! Fine! 100 caps every time you come in! Now, get the hell out of my store! I need to work so I can pay you!
+1490 [N] No fuckin' way!
+1491 [P] Fine, make it 50 caps every time I see you.
+1492 [P] You'll give me 100 caps every day or I'll tell everyone about your shitty "bedroom skills!"
+1520 [N] You know what? I just realized, why should I pay you when I can shut you up by killing you? I'll just tell everyone that you tried to rob me.
+1550 [N] Ok, let's go behind.
+1551 [P] [Follow her.]
+1580 [N] Oh, they come from all over the damn place. Hoover Dam, Fort Damnation, Ouroboros, tribals... from all corners.
+1581 [P] Can you give me directions to these places?
+1582 [P] I see. So, where are you from?
+1583 [P] Thanks, but I have to be on my way now.
+1610 [N] Hmm. I can tell you how to get to Fort Damnation, but I ain't been to the others. The best I can do for them is point you in a general direction, which wouldn't be very helpful.
+1611 [P] Alright, how do I get to Fort Damnation?
+1612 [P] I already know how to get to Fort Damnation. Let me ask you something else.
+1613 [P] Let me ask you something else.
+1640 [N] If you have an Automap feature, I can mark it for you. That would be much easier.
+1641 [P] I have this. [You hand her your Pip-Boy.]
+1670 [N] I bet we could get a hefty sum outta' this.
+1671 [P] I'd say so. Maybe I'll sell it one day. But for now, can you mark Fort Damnation for me?
+1700 [N] Yeah, okay. [She presses a few buttons, then a few more.] Ah... There you go.
+1701 [P] Thanks. Can I ask you something else now?
+1702 [P] Thanks. Now, I need to buy something.
+1703 [P] Thanks, Fergie. I'm going to head that way now. Goodbye.
+1710 [N] Ha! Almost didn't clock it. You're green as spring grass, kid. Fergie's got rules, an' rule one is no children. Scoot.
+1711 [P] [Leave.]
+900 [Pd] Okay. Bye.
+9801 [Pd] Me thirsty. Me want a drink.
+9802 [Pd] Show me your shiny stuff.
+9803 [Pd] Bye bye.
+9850 [N] [Fergie takes one good look at you, and she never starts the *say, sugar, I happen to know a thing worth knowing* patter. You want a drink and a look at her shiny things, and that is all.] // (She sets a cup down in front of you, and her working grin turns into a tireder, realer one.) Tell you what, darlin'. This one's on Fergie, and you'll get my straight prices on the goods. No fixer's tax. // (She waves a hand at the shelves behind him.) I have skinned smarter folks than you will ever be, for a whole lot less than they could spare, and slept fine after. Cain't quite make myself do it to YOU, though. // Go on. Have a look. Take all the time you like.
+9804 [Pd] Bye bye, drink man.
+### tbfess | Mr. Wiry = Мистер Уайри | пол по прототипу: ?
+100 [D] You see an elderly man.
+101 [D] You see Fess Wiry.
+102 [D] Before you stands an old man, balding and bent with age.
+200 [F] Why are you in our cell?
+201 [F] Please leave us alone.
+202 [F] Troublesome youngsters...
+203 [F] Those damn noisy robots...
+230 [F] Such a tragedy for that poor girl.
+231 [F] Croz should face consequences for his actions.
+232 [F] A murder right under our noses...
+233 [F] I'm relieved we apprehended that drunk before he harmed anyone else.
+260 [F] I knew it was Croz all along.
+261 [F] I hope Croz spends the rest of his life behind bars. Oh, wait...
+262 [F] That drunk won't get away with it.
+290 [F] I was so certain that Croz was the killer...
+291 [F] Perhaps the Sheriff made a mistake.
+292 [F] I saw Croz with my own eyes, attacking that girl!
+320 [N] What brings you here, barging into an old man's cell at this hour?
+321 [P] May I ask who you are?
+322 [P] I'm investigating Angela's murder. Could you share what you witnessed?
+323 [P] Apologies for the intrusion. Goodbye.
+324 [Pd] You see bad man kill Angela? Tell what you see.
+325 [Pd] Me not mean barge. Me sorry, bye-bye.
+350 [N] I'm Fess Wiry. Now, will you continue standing there all day, pestering an old man, or will you grant me some rest?
+351 [P] This won't take long. I'd like to know what you saw on the night of Angela's murder.
+352 [P] Very well then. I shall take my leave.
+380 [N] I witnessed that drunken Croz killing Angela, right in front of my eyes! You might as well inform Carmichael or the Warden that there's no need to look any further. Unless he thinks I'm going senile, that nincompoop! Doesn't he believe what I told him?
+381 [P] I'm sure he does, but could you please go over the details once more for me?
+382 [P] I'll ensure that he knows you're certain Croz did it. Goodbye.
+410 [N] If you insist... Well, my wife woke me up just after midnight. I know because I checked the clock. She was frantic about some noise outside and asked me to investigate. I assumed it was that damn robot again...
+411 [P] Robot?
+440 [N] Yes, the robots running this place come and go as they please. Their noises often disrupt our sleep at night. We've even found marks on the gym equipment from their nocturnal maintenance. Who knows why they choose the middle of the night for that?
+441 [P] I see. Now, if you could return to the moment your wife woke you up...
+470 [N] Well, I knew it wasn't the robot because I could hear it for myself. It sounded like a fierce altercation outside. I felt compelled to do the right thing, so I grabbed my Pip-Boy and rushed outside. And let me tell you, what I witnessed was unbelievable.
+471 [P] What did you see?
+500 [N] It was Croz, without a doubt. He had his hands wrapped around a helpless woman's throat, who turned out to be Angela. I immediately confronted him, warning that I would blow his brains out if he didn't stop. I was so close to doing it, but it slipped my mind that I didn't have a gun on me. You see, I used to be a gecko hunter back in the day. Those little creatures were quite a handful. Reminds me of the time when we...
+501 [P] Enough about the geckos! What happened next?
+530 [N] I was just about to tell you! I confronted Croz and ordered him to back away from the girl, threatening to blow his brains out. I figured the darkness would make it hard for him to tell if I was bluffing or not. Surprisingly, he immediately stopped and stared at me, shouting, "I didn't kill her! She's already dead! It wasn't me!"
+531 [P] What did you do next?
+560 [N] Well, I stood my ground and instructed my wife, Reena, to fetch Carmichael. I knew he would know how to handle the situation.
+561 [P] I see. Thank you for your time.
+590 [N] It's difficult to believe that Carmichael would hire someone like you to be a detective. Are you just playing games here?
+591 [Pd] This no game. Me find who kill pretty girl.
+592 [Pd] Yep, you catch me! Bye!
+620 [N] If you really want to find him, he's in CB30. I don't know what Carmichael is up to, or if he even sent you in the first place, but Croz is the killer. Now, please leave. I understand you may not be all there, but you can't just barge into someone's cell and annoy them.
+621 [Pd] Maybe you wrong. Maybe you blame wrong person.
+622 [Pd] Okay, me go now.
+650 [N] I witnessed Croz strangling Angela outside the gym, as clear as day. He was shaking her and screaming! How dare you suggest that I could be wrong, you ignorant fool?
+651 [N] I witnessed Croz strangling Angela outside the gym, as clear as day. He was shaking her and screaming! How dare you suggest that I could be wrong, you ignorant girl?
+652 [Pd] What he scream?
+653 [Pd] Me sorry. Don't get mad, I go so you not angry.
+680 [N] If you really want to know, he was saying something about how he didn't do it. And if you believe that, you'd believe anything. Are you quite finished interrogating me now? I thought I had seen it all, but being questioned by a simpleton like you is beyond belief!
+681 [Pd] Me done. Thanky. Bye-bye.
+### tbffcons | Console = Консоль | пол по прототипу: ?
+100 [D] You manage to get a grasp of how this console functions.
+101 [D] You manage to rewire the interface and disable the forcefield.
+102 [D] The field controls are locked. Only the intercom light is blinking.
+### tbffemit |  =  | пол по прототипу: ?
+100 [D] You see a force field emitter.
+101 [D] You see a field emitter. Someone with the know-how could work its service panel open.
+102 [D] The emitter is on standby. Its field is not active.
+103 [D] You reroute the emitter's power. The force field collapses.
+104 [+/D] reroutes the emitter's power. The force field collapses.
+105 [D] You restore the emitter's power. The force field snaps back on.
+106 [+/D] restores the emitter's power. The force field snaps back on.
+107 [D] You can't make sense of the emitter's circuitry.
+108 [+/D] gets nowhere with the emitter.
+109 [D] The emitter is dead. There is no field left for it to drive.
+### tbffield |  =  | пол по прототипу: ?
+100 [D] You see a force field.
+101 [D] A sheet of crackling blue energy seals the cell block entrance.
+102 [D] The field throws you back with a jolt of electricity.
+103 [+/D] is thrown back by the field.
+### tbffody2 |  =  | пол по прототипу: ?
+100 [D] The console is offline.
+101 [D] You manage to get a grasp of how this console functions.
+102 [D] You manage to rewire the interface and disable the forcefield.
+103 [D] The housing is loose. You could tear it off and rip the leads out, but they are live.
+104 [D] You tear the housing off and rip the leads out. The current throws you against the wall, and the forcefield dies.
+110 [D] You see a forcefield control console. Its housing is stencilled: Security Field 1.
+### tbffody3 |  =  | пол по прототипу: ?
+100 [D] The console is offline.
+101 [D] You manage to get a grasp of how this console functions.
+102 [D] You manage to rewire the interface and disable the forcefield.
+103 [D] The housing is loose. You could tear it off and rip the leads out, but they are live.
+104 [D] You tear the housing off and rip the leads out. The current throws you against the wall, and the forcefield dies.
+110 [D] You see a forcefield control console. Its housing is stencilled: Security Field 2.
+### tbfldred | Forcefield = Силовое поле | пол по прототипу: ?
+100 [?] You see no apparent way to utilize the emitter.
+101 [?] There doesn't seem to be any means to manipulate the forcefield.
+102 [?] You're shocked by the weakened forcefield.
+103 [?] is shocked by the weakened forcefield.
+107 [?] You're shocked by the forcefield.
+108 [?] is shocked by the forcefield.
+109 [?] Your attempts to affect the forcefield prove unsuccessful.
+110 [?] fails in their attempt to lower the forcefield.
+111 [?] A warning blares over the loudspeaker: "Security breach detected. Activate all defense systems. Alert ARGOS!"
+112 [?] You successfully deactivate the forcefield.
+113 [?] successfully deactivates the forcefield.
+114 [?] You activate the forcefield.
+115 [?] activates the forcefield.
+116 [?] You obliterate the forcefield emitter.
+### tbfollo2 | Robed Figure = Фигура в мантии | пол по прототипу: ?
+100 [D] The woman closes her eyes and bows her head, appearing deep in prayer or meditation.
+101 [D] A sense of tranquility emanates from this person.
+102 [D] She reminds you of individuals affiliated with cults you've encountered in the past.
+103 [+/F] Why would you harm an unarmed Initiate?
+104 [+/F] Why were you sneaking around me?
+105 [+/F] Soldiers!
+106 [+/F] A spy! Soldiers!
+200 [F] May peace guide you in this desolate wasteland.
+201 [F] I can hardly contain my excitement! Oh, forgive me. This situation is quite thrilling.
+202 [F] If I can't be a Scholar, I'd aspire to be a Scribe.
+203 [F] Eventually, I hope to become a Scholar.
+204 [F] Those robots should cease their combat. We acted in self-defense only.
+205 [F] I wonder what the world would be like if peace prevailed.
+206 [F] These robots frighten me.
+207 [F] Only Scouts are permitted to venture out after sunset.
+208 [F] I've always wondered where the Scholars obtain their new books.
+209 [F] We've suffered significant losses due to that colossal robot.
+210 [F] You are now liberated.
+211 [F] I've acquired extensive knowledge of medicine from the Doctor.
+212 [F] Go in peace.
+213 [F] Do you require medical assistance?
+214 [F] Fear not, we are here to help.
+215 [F] You should depart from here.
+216 [F] Kyrie eleison.
+217 [F] We're not here for idle conversation.
+218 [F] I will faithfully follow the General until the end.
+219 [F] This mission holds significant importance.
+220 [F] The General insists we inflict as much damage as possible.
+221 [F] Who will be my next target?
+222 [F] Why are you engaging in small talk with me?
+223 [F] I hold great disdain for these mechanical shitheads, thank you very much.
+224 [F] This could prove hazardous.
+225 [F] It's time to depart.
+226 [F] This place is utterly wretched.
+227 [F] I fear I may become nauseous.
+9500 [D] She has the serene, faraway calm of someone who belongs to a cult.
+### tbfollow | Robed Figure = Фигура в мантии | пол по прототипу: ?
+100 [D] The man closes his eyes and bows his head, appearing deep in prayer or meditation.
+101 [D] A sense of tranquility emanates from this person.
+102 [D] He reminds you of individuals affiliated with cults you've encountered in the past.
+103 [+/F] Why would you harm an unarmed Scholar?
+104 [+/F] Why were you sneaking around me?
+105 [+/F] Soldiers!
+106 [+/F] A spy! Soldiers!
+200 [F] De profundis clamavi ad te, Domine!
+201 [F] Silence, please. I'm in the midst of meditative contemplation.
+202 [F] We pursue wisdom as our shield against peril.
+203 [F] The Doctor insists that knowing our foes will be our key to triumph.
+204 [F] Greetings.
+205 [F] Domine, exaudi vocem meam!
+206 [F] A glorious day to you.
+207 [F] All wisdom holds sanctity.
+208 [F] Our self-defense is paramount.
+209 [F] Who can truly comprehend the happenings in the lower echelons?
+210 [F] Knowledge equates to life itself.
+211 [F] The Doctor aids us in comprehending the sanctity of knowledge.
+212 [F] The Doctor fuels our quest to restore what has been lost.
+213 [F] I need to discover a new tome.
+214 [F] One day, we will safely unearth the wisdom necessary to reestablish civilization.
+215 [F] Isn't it splendid that the robots no longer pose a threat, albeit temporarily?
+217 [F] We're not here for idle chatter.
+218 [F] I would follow the General to the end.
+219 [F] This mission carries significant weight.
+220 [F] The General insists on inflicting maximal damage.
+221 [F] Who's the next adversary to meet their end?
+222 [F] Why are you engaging me in conversation?
+223 [F] I have no fondness for these mechanical shitheads, to put it mildly.
+224 [F] This situation could turn treacherous.
+225 [F] It's time to depart.
+226 [F] This place resembles a dreadful display of decay.
+227 [F] I feel a wave of nausea coming on.
+### tbfrank | Frank = Фрэнк | пол по прототипу: ?
+100 [D] You see a visibly anxious Vault dweller.
+101 [D] Frank, a Vault dweller, appears extremely nervous.
+102 [D] He holds the position of Underseer, second in command in Vault 1.
+105 [D] You reported Dr. Moreau for selling the Vault's medical supplies.
+106 [+/F] Overseer?!
+200 [N] Are you the Overseer?!
+201 [+/P] No, I'm
+202 [+/P] . Who are you?
+203 [P] Yes, I am the Overseer, and I am now in charge here.
+204 [Pd] Me Ovi-seeeeeeeer. Hughhn.
+205 [Pd] Me no Ovi.
+206 [Pd] No sure.
+207 [P] Maybe. Honestly, I'm not sure.
+208 [P] Dr. Moreau is selling the Vault's medical supplies!
+229 [N] Really? Well, I'll leave that matter to the Overseer. Currently, we have an emergency here! I'm Frank, the Vault's Underseer. Until the Overseer arrives, it's my responsibility to oversee operations. Unfortunately, things aren't going well.
+230 [N] I'm Frank, the Vault's Underseer. Until the Overseer arrives, it's my responsibility to oversee operations. Unfortunately, things aren't going well.
+231 [P] What's wrong? Can you tell me more?
+260 [N] We're facing multiple issues! The generator is malfunctioning, but I can't fix it because I'm locked out! I tried to retrieve the floating eye bot to repair it, but something's wrong with the bot too!
+261 [P] Please continue.
+290 [N] We can't activate the life support systems until the generator is fixed. It's getting unbearably hot in here!
+291 [P] Where can I find the generator room?
+292 [P] Where is the computer room located?
+293 [P] How can I activate the life support systems?
+294 [P] Goodbye.
+320 [N] The generator room is at the end of the hall to your left. However, you'll need the security kit from the storage room behind me to unlock the door. It's essential.
+350 [N] The computer room is down the hall to your right. Remember, the computer won't function until the generator is fixed. You can use a tool kit from the storage room to repair the generator or fix the eye bot and have it assist with the repairs.
+380 [N] Once the generator is operational, you can use the computer to activate the life support systems. Additionally, we need to repair the eye bot so it can patrol the Vault and keep intruders out. You know, just in case any commies try to break in!
+410 [N] Have you fixed the life support yet?! It's getting increasingly hot in here. Repair the generator and activate the life support systems through the computer. Hurry!
+440 [N] Thank you for restoring the life support systems. I already feel relieved! You might have saved me from getting fired as the Underseer.
+441 [P] Will I be rewarded for my efforts?
+442 [P] You're welcome, Underseer. Goodbye.
+443 [Pd] Reeev-ard?
+444 [Pd] [Shamble off]
+445 [P] Yeah, okay. Bye.
+470 [N] Oh, I almost forgot. Here is your Pip-Boy. Take good care of it. The Living Quarters are on the second floor, and your room is located there. It's a bit cramped up due to the excess water chips we received with no storage space.
+471 [P] Thank you.
+472 [Pd] Pip!
+500 [N] I'll make sure to speak highly of you to the Overseer. Now, go to your room and rest. Well done, citizen!
+501 [P] Thank you, Underseer.
+502 [Pd] Heheeeeeee...
+503 [P] So cheap.
+530 [N] Thank goodness you're here! We're facing a multitude of technical problems, and we're at a loss on how to resolve them. I've reviewed the Vault Dweller's Survival Guide, but it doesn't cover situations like these. We desperately need your help, Overseer!
+531 [P] Alright, let's calm down. Can you explain what's happening?
+532 [P] I'm sorry, but I don't have time for this. I just want to take my place in the Command Seat.
+560 [N] Wait a minute, you're not fit to be an Overseer. Please, just go to your room and rest.
+561 [Pd] [END]
+590 [N] Did you manage to fix... Oh, it's you. Nevermind then.
+591 [Pd] Hnnnrm.
+620 [N] I understand. Please be cautious and refrain from pressing any buttons or causing any damage. Your room is prepared and waiting for you on the second floor.
+900 [Pd] M'kay. Bye.
+### tbfucker | "Fucker With Knife" = «Ублюдок с ножом» | пол по прототипу: ?
+100 [D] You see a sickly man cringing against the wall. He's gripping something.
+101 [D] You see the muttering prisoner with the shiv. His fear doesn't sit right.
+102 [D] You see a man jumping at the smallest sound. His eyes stay fixed. They measure the distance to his knife.
+150 [D] You talked the Fucker out before he could put the shiv in you.
+200 [+/F] The mutants are closing in...
+201 [+/F] Come closer... they can't reach you over here...
+202 [+/F] I won't hurt you. I won't, I won't.
+203 [+/F] Stay a while. Keep me company.
+204 [+/F] Heh. Heh heh.
+230 [N] No... no. Stay back. Stay where I can see you.
+231 [P] Why? What's the problem?
+232 [P] I don't take orders from the likes of you!
+233 [P] If you can't stand being around others, then leave!
+234 [P] Alright, goodbye.
+235 [Pd] Whyuu?
+236 [Pd] 'K.
+260 [N] They're coming. They always come. [He unwraps a long, honed shiv.] So I keep this close. For protection. It's kept me safe through... so many visitors.
+261 [P] What are you rambling about?
+262 [P] That's no scared man's grip. You've used that thing. A lot.
+263 [P] They? In that case, I better make my exit. Farewell.
+264 [Pd] Uh-huh.
+265 [Pd] Me go, crazy man.
+290 [N] Closer. Come closer and I'll show you where they hide. I've shown so many. Right up close.
+291 [P] Show me, then.
+292 [P] You're the only monster in this room. [Attack.]
+293 [P] I've only seen one mutant here. Okay, maybe there was another.
+294 [P] You're sick, dude. I'm outta here.
+295 [Pd] Me mutant! Me best mutant!
+296 [Pd] Me go.
+320 [N] [He cowers, but he's herding you back into the corner.] No no no, don't let them take me, don't, don't-
+321 [P] Enough. [Catch his wrist before the shiv can rise.]
+322 [P] Calm down!
+323 [P] Run! Save yourself!
+350 [N] Ahh. You've done wet work too. I can always tell. Then you know how quiet the quiet ones go.
+351 [P] Save the sales pitch.
+352 [P] I've heard enough. [Leave.]
+380 [N] Leave? No. This place feeds me. All these frightened little rabbits, nowhere to run. The mutants can't reach me here - and neither can anyone else.
+381 [P] You're not frightened at all, are you. You're hungry.
+382 [P] Put. The shiv. Down.
+383 [P] Whatever.
+410 [N] Fine. Fine. Take it. We'll talk again, you and I. When you're not looking.
+411 [P] Try it.
+440 [N] No. No, I need it. You don't know what they do to me in the dark. Tsk. Tsk. Tsk.
+441 [P] Have it your way, then. [Punch him in the stomach.]
+442 [P] Drop the act. I can see you grinning.
+443 [P] Whatever, loser. Goodbye.
+470 [N] Hah... there it is. There's the real one.
+471 [P] Last chance. Drop the shiv.
+472 [P] Some things you just put down. [Attack.]
+473 [P] [Back away slowly.]
+500 [N] [The whimpering cuts off. For one second something patient stares out through his eyes. Then the mask slides back on.]
+501 [P] Yeah. I see you.
+530 [N] A mutant. A real one. [The act falls away and the knife comes up.] Hold still. This is the part I like.
+531 [P] Wrong move. [Draw.]
+532 [Pd] Khe?!
+600 [N] You're fucking bluffing, little rabbit. I can hear it under your voice. Come take it, if you think you can.
+601 [P] [Continue]
+### tbgabrie | Gabrielle = Габриэль | пол по прототипу: ?
+100 [D] You spot a young woman observing the robots from the shadows.
+101 [D] You see Gabrielle Wiry, the watchful observer of robots.
+102 [D] A confident teenage girl, though she appears smaller than her age suggests.
+200 [F] No way, I didn't do anything! Swear on my life!
+201 [F] I didn't off Angela, man, I'm telling you the straight truth!
+202 [F] Please, you gotta believe me, I'd never lay a finger on Angela!
+230 [F] Told ya, didn't I? I didn't have anything to do with it!
+231 [F] So they finally nabbed the creep who did Angela in, huh?
+232 [F] Of course I'm not the killer! You never thought it was me, right?
+260 [F] These robots are total snorefests, aren't they?
+261 [F] One day, I'm gonna have my own crib.
+262 [F] I won't be stuck in this dump forever.
+320 [N] [The girl watches the robots intently.]
+321 [P] Um, hi?
+322 [Pd] Hello!
+350 [N] Dude! What are you doing, creeping up on me like that? Never seen your face before. What's your deal?
+351 [+/P] I'm
+352 [+/P] . Who are you, and what's with all the robot-watching?
+353 [P] Anything interesting happening in Tibbets?
+354 [P] Look, kid. I'm tired, I stink, and I'm dying of thirst. So, please, point me to the nearest bar.
+355 [P] Nothing. Sorry to bother you. Goodbye.
+356 [Pd] Me sad about Angela. Where you when she die?
+357 [Pd] Me like robos. You too?
+358 [Pd] Nothing. Bye-bye.
+380 [N] Sup?
+381 [P] About Angela...
+382 [P] Where were you on the night Angela died?
+383 [P] What do you do here, exactly?
+384 [P/Pd] That's all. Goodbye.
+385 [Pd] Nothing. Me go.
+410 [N] What do you wanna know?
+440 [N] I'm Gabrielle Wiry, just chillin' watching these robots. They're kinda boring, but they kill time. Plus, Magik doesn't come around here, so he can't bug me or my folks.
+441 [P] Really? How old are you, Gabrielle? 15, 16? Shouldn't you be more interested in boys or playing with dolls at your age?
+442 [P] There's something else I wanted to ask you.
+443 [P] Interesting. See you around.
+470 [N] There's basically three groups here: the bots, the jailbirds, and the Sheriff's crew. They're what makes this place tick.
+471 [P] Tell me more about the robots.
+472 [P] What can you tell me about the prisoners?
+473 [P] What's the deal with the Sheriff's people?
+474 [P] I had another question, actually.
+500 [N] Oh, the Atom is where it's at. The robots run the joint, but it's kinda meh. Angela's always around there. [She blushes.]
+501 [P] Angela, huh? Do you have feelings for her or something?
+502 [P] As long as there's booze, who cares about the staff? See you later, kid.
+530 [N] Hey, I might look like a kid, but I got a pretty old soul! I have big plans for the future. Just surviving for now, but you'll see, I'm busting out of here someday.
+531 [P] Well, good luck with that. Let me ask you something else.
+532 [P] Sure, keep dreaming. See you around.
+560 [N] The robots take a ton of pride, if that's even a thing for them, in their work. They've been at it for years, and it's like a real tradition. The Warden keeps things on track, and the Sheriff and his crew help out too. They're way better with people than the bots.
+561 [P] What exactly do they do?
+562 [P] That's all I needed to know. Thanks, kid.
+590 [N] Well, there's always fresh meat getting thrown in here. Some were even born in this joint. But only a handful have ever made it out. But then again...
+591 [P] But then again?
+620 [N] All I know is, don't break the law when they're around. If you really wanna know more, go check out cell block 30.
+621 [P] Maybe I will. Let me ask you something else.
+622 [P] Thanks. Goodbye.
+650 [N] I think they're like prisoners who got a second chance. They're given the opportunity to work and make a living instead of being caged like us. I'm determined to make something out of my life, not end up like those poor suckers in there.
+651 [P] What can you tell me about the Warden and the robots?
+652 [P] Okay, sounds good. Thanks for your time. See you later.
+680 [N] The Warden's got all the answers. No one really knows what happens to the reformed prisoners. Only the Warden knows for sure.
+681 [P] Hopefully, I won't have to deal with that. Tell me about something else.
+682 [P] Thanks for the information. I'll definitely need to speak with the Warden. Take care.
+710 [N] So, like, I totally think the Warden knows every single thing that goes down here. The bots? They're basically his fan club. I peeped one of them, like, pulling apart a screen and guess what? Cam on the inside. They're doing all sorts of stuff, like babysitting the factories, playing teacher, slinging drinks, playing tough guy, and fixing stuff. Yeah, the factory gig is hard, but at least they're banking more than we are.
+711 [P] I'm not really into robotics, but tell me more about this place.
+712 [P] Good pay, huh? I might consider checking them out. Thanks, kid. See you around.
+740 [N] So, like, for real, I think Angela kinda digs robots too. But it's not the same as my obsession, y'know? She's always hanging at the bar, and I've tried to roll up there, but I just keep getting booted. Probably doesn't even know I'm on this planet, honestly. Wish we could be buds, though.
+741 [P] Sorry, kid, but hanging out in bars isn't suitable for someone your age.
+742 [P] Well, I suppose I could talk to her and put in a good word for you...
+743 [P] Maybe she's not worth your time anyway. Let me ask you something else.
+744 [P] Life isn't always fair, but keep your spirits up, kid. Take care.
+770 [N] What!? For real? You're gonna, like, hook us up? Would you seriously do that?
+771 [P] I guess I could give it a shot. Who knows, maybe it'll work out.
+772 [P] On second thought, maybe it's not a good idea. I have another question for you...
+773 [P] Actually, no. It doesn't seem like a good match. See you later.
+800 [N] Thanks a ton! You're totally awesome!
+801 [N] Thanks a bunch! I owe you big time.
+802 [P] I'll let you go, but I have one more thing to ask.
+803 [P] Sure thing. Take care now.
+830 [N] What's up?
+831 [P] Sorry, pal. Looks like Angela isn't interested in being your friend. It happens, don't worry.
+832 [P] Unfortunately, Angela doesn't seem to have the same feelings. Keep your head up, kid.
+833 [P] Well, guess what? Angela is actually *really* into robots. It's a bit strange, but hey, there are plenty of other potential friends here.
+834 [P] No worries. Let's talk about something else.
+860 [N] Oh, I get it. Well, thanks for giving it a shot anyway.
+861 [P] Oh. Tough break. Take care.
+890 [N] Seriously, don't give me that crap. We have a ton in common. What is she? Some kind of robot freak?
+891 [P] Actually, yeah. But keep it between us. She doesn't want everyone in Tibbets to know.
+892 [P] Believe what you want. Take care.
+920 [N] Well, I'm not too busted about it. Now I can focus on my weird love for watching bots!
+921 [P] Attagirl! See you around.
+922 [P] Yeah, whatever. Goodbye.
+950 [N] What the hell? Are you trying to pin something on me? I was in my cell all night. Don't you dare pin that robo-bitch's mess on me.
+951 [P] You seem quite hostile towards her "fascination" with robots. Is there something you want to share?
+952 [P] Alright then, goodbye for now.
+980 [N] Well, okay, it did bug me more than I let on. It's just really weird to have these strong feels for bots. But accusing me of murder? That's bonkers!
+981 [P] I'm not sure what to believe. I'll return if I have further questions.
+982 [P] No, I believe you. Goodbye for now.
+1010 [N] No! Well, yeah. I enjoy watching them - they do all sorts of funny things when they think we're not watching. Hehehe.
+1011 [Pd] You in love?
+1012 [Pd] Me go watch robo some more.
+1040 [N] No, I mean, I'm not in love with them. They just help me forget about this dump.
+1041 [Pd] Me need fun. Maybe me watch with you?
+1042 [Pd] Ah, me see now. Bye-bye.
+1070 [N] As you wish. You know, you can work with them in the factories or at Waste Disposal if you're looking to earn some caps. The elevator pass is "SCRUBBA-DUBBA".
+1071 [Pd] Okay - me do that. Bye-bye.
+1072 [Pd] Me just watch for fun. Me go.
+1100 [N] Huh? No offense, but you don't really seem like the detective type. But for what it's worth - I was in my cell all night. My mom and dad can vouch for me.
+1101 [Pd] Me think you lying. You kill Angela?
+1102 [Pd] Okay - you in clear now. Me go track down real killer.
+1130 [N] No! Just drop it, alright? I've humored your questions, but this is crossing a line. Just focus on watching the robots - you enjoy that, right?
+1131 [Pd] That true - me like robo. Bye bye.
+1132 [Pd] You no distract me - if me find you do it, you in big trouble. Me go now.
+1200 [N] Come on, don't play me. I can tell when someone's feeding me a line, and you're pouring it on thick. Nice try, though.
+1201 [P] [Continue]
+1300 [Pd] You like bar-lady Angela? Me tell her you nice!
+1301 [Pd] Yes! Me go tell her.
+1302 [Pd] Angela say no. She say find friends your own age.
+1303 [Pd] Me thirsty. Where drink place?
+900 [Pd] Me go now.
+29001 [D] You told Gabrielle what Angela said.

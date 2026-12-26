@@ -1,0 +1,351 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Alex Barlow=Алекс Барлоу; All=Все; Bad=Плох; Battery=Аккумулятор; Black Box=Чёрный ящик; Black=Чёрное; Bones=Кости; Box=Коробка; COPY=КОПИЯ; Can=Банка; Church=Церковь; DATA=ДАННЫЕ; Dead=Мёртв; Deal=Сдать; Doctor=Доктор; Don't=Не пасс; Draw=Замена; Fire=Огонь; Gabriel Logan=Габриэль Логан; Gabriel=Габриэль; Good=Хорош; Hope=Хоуп; Leave=Выйти; Long=Долгое; Mark=Марк; Mine=Шахта; NAME=ИМЯ; Name=Название; New Canaanite=Новохананеянин; Phil=Фил; Play=Играть; Sienna Coty=Сиенна Коти; Sparky=Спарки; Stand=Стойка; Still=Самогонный аппарат; The=Автомобиль; Vesna=Весна; Well=Колодец; You=Вы
+### bsnccar |  =  | пол по прототипу: ?
+100 [F] A New Canaanite caravan comes down the south road. It expects a deal that was not made.
+101 [F] Rifle-fire cracks from the dead town.
+102 [F] The faithful crumple in the dust, dead for a convenient lie.
+103 [F] Their bodies will be found by the south road. The Prophet will demand answers.
+### bsphil |  =  | пол по прототипу: м
+100 [D] You see a tall, lanky man with a shotgun leveled at you.
+101 [D] You see Phil.
+102 [D] You see a rawboned man in a dented safety helmet and sooty armor, his shotgun like part of his arm.
+103 [D] Phil's shotgun roars. Shot rips up the ground in front of your boots.
+104 [D] You put your weapon away.
+110 [N] PUT YOUR FUCKING WEAPONS AWAY AND DON'T TRY ANYTHING STUPID, ASSHOLE! This ain't a place for sightseers. You got business, you state it slow, hands where I can see 'em.
+120 [N] Smart. Keep it that way and we'll get along. Name's Phil. What do you want?
+111 [N] You again. What is it?
+112 [N] What else?
+9851 [N] You. What's left of Burham speaks well of you, and that's worth more than caps to us. What do you need?
+9852 [N] I've heard about you, and my finger's stayin' right where it is. We're down to three as it is. Whatever it is, say it from right there.
+130 [N] Wrong answer.
+200 [P] Easy, easy. No trouble here. I'm just passing through.
+201 [P] Point that thing at me again and I'll feed it to you.
+210 [P] What is this place?
+211 [P] Who are you?
+212 [P] I'd like to see your goods.
+213 [P] What's with all the geckos?
+214 [P] Anything I should know about that mine?
+215 [P] Goodbye.
+216 [P] Okay, thanks for the information. Let me ask something else.
+220 [P] I'll clear the geckos out for you.
+221 [P] Got any traps I could use on them?
+230 [P] The Mormons of New Canaan want to open a trade with you: coal for food and water.
+231 [P] Your geckos are dealt with. Will you hear New Canaan out now?
+232 [N] You cleared my runs and didn't come back whining for more caps. Fine. Somebody who finishes a job, I'll listen to. Tell your prophet we'll trade, honest, and his people come down with their hands where I can see 'em.
+300 [N] Burham Springs. Used to be a coal town. Good coal, NCR money. Then the Republic pulled out and the powder gangs moved in.
+301 [N] The mine? The mine is *death*, friend. Fire, smoke thick enough to chew, and worse... gehennas. Burned-up men that came back wrong, still burning. NCR looked at that mine and decided it wasn't worth saving, and NCR'll strip a corpse for its fillings. That tell you anything? Go down there if you're tired of breathing. Me, I've got a map of the traps on the first level. It don't come cheap, and I don't hand it to folk I just met.
+302 [N] Phil. Ran a railway crew, back when there were railways. When NCR killed the line, I hunted bounties a while, tracked down my own old crew, some of 'em. Not proud of all of it. Sparky in there was one I ran down. Now we watch each other's backs in the one place nobody's fool enough to follow us into.
+303 [N] Here's what we've pulled out of the fire. Guns, ammo, odd bits of pre-war tech. I don't haggle much, so don't insult me.
+304 [N] The mine? Fire's out, and the gehennas went out with it. I went down and looked. They're lying where they dropped. It's still a hole full of traps and bad air, and there's things down in the caves that never needed the fire. Me, I've got a map of the traps on the first level. It don't come cheap, and I don't hand it to folk I just met.
+320 [N] You want to make yourself useful? There's a mess of geckos been creeping the edges of town, working up their nerve. Me and Sparky could put 'em down, but I'm not wasting the shells or the daylight on damn vermin. You clear 'em out, all of 'em, and I'll pay you in something a lot more fun than caps. Nitro, nitrocellulose, a few sticks of dynamite. Deal?
+321 [N] Still hear the little bastards hissing out past the foundations. Job's not done till they're *all* gone.
+322 [N] Good. Whole nest of 'em, out past the burned buildings. Don't come back till it's quiet out there.
+323 [N] Quiet out there now. Damn nice work. Here. Nitroglycerin, nitrocellulose, and some dynamite, like I said. Handle it careful; it doesn't forgive clumsy. You're all right, for a sightseer.
+330 [N] Fine. [He hands you six heavy bear traps.] Set 'em out in the gecko runs. Thing steps in one, it snaps a leg, and a gecko that can't run is a gecko that's already dead. Just don't step in one yourself, and don't you dare lose 'em.
+331 [N] My traps? No. Those are worth more than you are, and I've watched greenhorns lose a foot to 'em. Kill the geckos your own way, or don't. Not my goddamn traps.
+340 [N] Mormons, huh. Praying folk. But they've got corn and clean water, and we've got coal rotting in a hole nobody'll buy it from. And I'm tired of eating gecko. ...All right. You tell your prophet we'll trade honest, and if his people come down shooting first, that's on them. But you vouched for 'em, so if this goes bad, I know whose door to kick in. Deal.
+341 [N] Trade? With a bunch of holy-rollers who'll want us to pray before every deal and quit drinking besides? Not interested. We do fine on our own. Tell 'em thanks, but no.
+350 [P] Have you worked that mine? Anything to keep me from dying in it?
+351 [N] Maybe. Sparky mapped the traps on the first floor before his head went bad, charges, wires. I kept it. Four hundred caps, and don't haggle. That map's the only reason I still have both legs.
+352 [P] [400 caps] Deal.
+353 [P] Hmm. That's steep. Maybe later.
+354 [N] [He hands you a creased sheet covered in careful marks.] Where it says X, you don't step. Try not to die anyway. The fire and the gehennas ain't on the map.
+355 [N] Come back when you've got the caps. I don't run a charity.
+356 [N] [He hands you a creased sheet covered in careful marks.] Where it says X, you don't step. Fire or no fire, that stuff still goes bang. Try not to die anyway.
+360 [N] (Phil's warning shot still rings in the air. "Weapons away," he snaps, but the Hanged Man only gives a dry, rattling laugh and keeps his gun up. Phil's shotgun swings off you and onto him.) Call off your goddamn pet. Now! Or I put it down and you with it.
+361 [N] (You get between them, talking fast: the Hanged Man is mad, not hostile; lower the gun and no one dies today. For a long moment Phil doesn't move. Then the shotgun drops a few degrees.) ...Keep it on a short leash. I mean it!
+362 [N] (The words don't land. The Hanged Man laughs again. Phil's shotgun roars.)
+363 [P] [Get between them, talk Phil down.]
+370 [N] (He racks the slide with unsteady hands.) HOLY... STAY RIGHT THERE, BIG MAN! I mean it! Maybe I ain't got slugs enough to drop you, but I will surely *blind* you! You got business in Burham, you state it slow!
+371 [N] Christ on a crutch... thought you was one of them gehennas come crawling up out the mine. You ain't burning, so you ain't one of *them*. Weapons away anyhow, dead man. Slow. Then state your business.
+29001 [D] You cleared the geckos out of Burham Springs for Phil.
+372 [N] I worked that line eleven years. Then a man in a clean shirt stood right about where you're standin' and talked, talked real good, and now there's a hole under this town that's been burnin' longer than you've been walkin'. So don't. Whatever it is you're windin' up to say. Don't.
+900 [Pd] Me go now.
+9800 [Pd] Me put it away! Me no want trouble!
+9801 [Pd] Show me your stuff.
+9802 [Pd] The little lizards? Me can get them for you.
+9803 [Pd] Me will get all the lizards.
+9804 [P/Pd] [Okay.]
+9850 [N] [Your hands go up, both of them, fast as they'll go, and you tell him you don't want any trouble.] // [Phil keeps the shotgun on you. He was a bounty hunter a long time. He has watched a lot of men put their hands up.] // [You stand there with your hands up, a little worried, waiting to be told what happens next. It is a very big gun.] // [The barrel comes down.] // (He blows a breath out his nose.) Hands down. You're gonna put an eye out.
+380 [P] Any quieter way to do it?
+382 [N] [He sighs and talks slow.] Lizards like sweet fruit. Put scorpion poison in fruit. Lizards eat. Lizards die. Got it?
+381 [N] Oh, geckos'll eat anything sweet. Sowat fruit's candy to 'em. Lace one with scorpion venom, toss it in the runs, and they do the rest. I keep a few fruit in stock if you're buying. The venom's your problem.
+9805 [Pd] Lizards like food?
+9806 [Pd] Church people want trade. Your black rocks, their food. Okay?
+9807 [Pd] Me killed lizards. Now trade with church people?
+9860 [N] Heard the fires went out. Real nice. You know what a burning town's good for? Keeping folks out. Now every scavver in the wastes'll come sniffing around here. Hope you're damn proud of yourself.
+390 [N] Geckos? ...That was you? Huh. Quiet out there for the first time in weeks, and I never even had to ask. Here. Nitroglycerin, nitrocellulose, and some dynamite. I pay for work done, asked or not. Handle it careful.
+7300 [P] And the fire?
+7301 [N] Way I heard it, some dumbass NCR major decided the tidy way to flush 'em was to blow the mine with the gang still down it. Whole place has been on fire underground ever since. Ten years, more. Us three are all that's left, picking coal and old tech out of hell to trade. It's a living, just about.
+7100 [P] So you sold out your own crew for caps.
+7101 [N] Yeah. I did. Caps spent the same as anybody's. You got a point, or you just like the sound of it?
+7102 [P] Scared of a few burned men?
+7103 [N] Damn right. Anybody who ain't has never seen one. Go on down and look, if you're so brave.
+7104 [P] You pulled this junk out of a fire? Should've left it there.
+9808 [Pd] Mine got traps? You got map?
+9809 [Pd] Too many caps. No.
+9810 [Pd] Me ask other thing.
+### bspump |  =  | пол по прототипу: ?
+100 [D] You see a rusted, silent water pump.
+101 [D] You see a big industrial pump, seized and cracked. Its impeller is shattered.
+102 [D] The pump runs smooth again, drawing water up from the caves below.
+110 [D] The pump is already running fine.
+111 [D] The pump is dead. It'll take some mechanical know-how, or a replacement impeller from a working water plant, to bring it back.
+112 [D] The pump is wrecked past repair. Only a new impeller will get it running.
+120 [D] You strip the shattered impeller, fit and true up the mechanism, and throw the lever. With a shuddering groan the pump kicks to life and begins to draw water. Somewhere far below, the flooded caves start to drop.
+121 [D] You tinker with the seized impeller, but it's beyond a field patch. You can't get it turning.
+122 [D] You pull the seized impeller and drop the milled Jericho replacement into its seat. It fits true. You throw the lever and the pump starts up, drawing water. Somewhere far below, the flooded caves start to drop.
+123 [D] Ashley nudges you aside, "lemme, lemme", pops the housing, and gives the mechanism a whack in exactly the right spot. The pump rattles and starts with a roar, drawing water. Somewhere far below, the flooded caves start to drop.
+130 [F] Ha! Told you all that reading would pay off. There she goes!
+132 [F] Flow's just area times velocity. Your dead term here was the impeller. Substitute... and solve.
+133 [D] Battery circles the pump twice, reciting rates and cross-sections, then strips the shattered impeller and trues the mechanism. He throws the lever and the pump kicks on with a roar, drawing water. Somewhere far below, the flooded caves start to drop.
+134 [F] Stand back. I've read my share of pre-war manuals on hydraulics. Admittedly, mostly the footnotes.
+135 [D] Mark strips the shattered impeller and has the mechanism trued and turning before he's finished the lecture on pre-war pump maintenance. Somewhere far below, the flooded caves start to drop.
+### bsrpool |  =  | пол по прототипу: ?
+110 [D] Your skin prickles with a dry heat that has nothing to do with the fires. Something in this water is hot.
+### bssign |  =  | пол по прототипу: ?
+100 [D] You see a battered population sign.
+101 [D] The old highway sign reads EAGLE ROCK, POP. 160. EAGLE ROCK has been slashed out and BURHAM SPRINGS painted over it in dripping red, and the 160 has been crossed out and rewritten again and again, each figure smaller than the last. The final one reads: 3.
+102 [D] The old highway sign reads EAGLE ROCK, POP. 160. EAGLE ROCK slashed out, BURHAM SPRINGS painted over it, the number rewritten down to a final 3. Now that 3 has been struck through too. No new number has been written.
+110 [?] You see a hand-painted board.
+111 [?] Crude red letters, three feet tall, painted straight onto a sheet of scrap: KEEP OUT!
+120 [?] You see a warning sign nailed to the wall.
+121 [?] A makeshift sign lashed to the side of the house: WARNING: KEEP OUT OF MARKED AREAS. Below it, a second, shakier hand has added: (we mean it).
+130 [F] This land is sick, all the way to its roots. The spirits here are angry, or dead, or worse. Nothing that breathes should breathe here, only the mad, and the burned things that used to be men. We should not stay.
+131 [F] "...and he burned incense in the valley of the son of Hinnom, and burned his sons as an offering..." Hinnom. Ge-Hinnom. *Ge-henna*. Heh-heh. They named their monsters truer than they knew. This is the valley of burning, and someone's been kind enough to put up a sign. Welcome, welcome, to the mouth of hell.
+### bsspark |  =  | пол по прототипу: м
+100 [D] You see a short, twitchy man fiddling with an arc welder.
+101 [D] You see Sparky.
+102 [D] You see a wiry man turning an arc welder over, dynamite close by. He doesn't hear you.
+110 [N] W-w-who's there?! P-Phil? Phil, is that... Oh. You're n-not Phil. D-don't sneak up like that. M-makes me jumpy. Wh-what do you want? Speak up, my ears ain't... ain't good.
+111 [N] Oh. Y-you again. H-hi.
+112 [N] Wh-what else?
+200 [P] You worked the mines?
+201 [P] You and Phil look out for each other?
+202 [P] What happened down in the mine?
+203 [P] Goodbye.
+204 [P] Let me ask you something else.
+205 [P] I'm sorry about Phil.
+300 [N] Th-the mines? Y-yeah. Railway, first... laid the charges, b-blasted the rock. G-good with the b-booms. Then the railway d-died and I... I went with a p-powder gang. Made 'em traps. L-lots of traps. That was b-before. Before it all... all w-went up.
+301 [N] P-Phil. He found me. After the... after. I was h-half dead, ears r-ringing like I was still in the b-blast. He was h-huntin' bounties. C-coulda turned me in. D-didn't. T-took me in. I w-watch his back now. It's about all I'm g-good for.
+302 [N] The b-b-blast. The soldiers, they... they put the charges in the m-mine while we were d-down there. To g-get the gang. To get... us. Everything went w-white. And loud. So l-loud. And then n-nothing, for a long time. When I woke up my ears were g-gone and my head was... ...I don't hear the fires anymore. Small m-mercy. Don't... don't make loud noises near me, okay? Bad things h-happen when it gets loud.
+303 [N] Ph-Phil's... gone. I know. I kn-know he is. I still t-turn around to say th-things to him. He took me in when n-nobody else would. Now it's j-just quiet. I d-don't like it quiet n-neither.
+210 [P] [Lean in close and shout as loud as you can, right in his ear.]
+310 [N] (He recoils like he's been hit. The welder comes up. He is not seeing you anymore. He is seeing the blast.) NO, NO, NOT AGAIN --
+320 [F] N-N-NOT AGAIN! NOT AGAIN!
+321 [F] S-sorry... th-the noise... I th-thought I was b-back down in the m-mine...
+9860 [N] Th-the smoke's... it's thinning. Phil says the fires are out. Is that... is that good? I d-don't know anymore. The fire was the only thing that kept the bad ones away.
+9861 [N] Th-the smoke's... it's thinning. The fires are out. Phil would've... he'd have known what to make of it. I d-don't. The fire was the only thing that kept the bad ones away.
+9800 [Pd] Why you talk funny?
+9801 [Pd] Bye, shaky man.
+9802 [Pd] Oh. Okay.
+7100 [P] Made traps, huh? Looks like one went off in your head.
+7101 [N] Wh-what? Sp-speak up. ...Heh. Y-yeah. S-something like that.
+### bssupport |  =  | пол по прототипу: ?
+100 [D] You see a heavy mine support pillar.
+101 [D] You see a timber-and-steel pillar bracing the mine entrance. A charge at its base would bring the tunnel down.
+102 [D] You see a mine support pillar with a primed radio bomb strapped to its base.
+110 [D] This pillar's already got a charge on it.
+111 [D] You'd need a real explosive charge to do anything to a pillar this size.
+120 [D] You strap the radio bomb to the base of the pillar and prime it. One down. Once the second one is set, you'll have fifteen seconds to get clear.
+121 [D] You set the second charge, and both bombs start counting down. Fifteen seconds. Run!
+### bxbody |  =  | пол по прототипу: ?
+100 [D] You see a body laid out under a stained sheet.
+101 [D] You see a body filed as a staircase suicide. A doctor might see more in it.
+102 [D] The "suicide." You've examined her: she was dead before she hit the ground.
+150 [+/D] You kneel and lift the sheet, looking the corpse over the way you were trained to.
+200 [N] Ruled a staircase suicide. The staff want the sheet put back and the matter closed. Nothing stops you giving the body a proper look.
+201 [P] Perform an autopsy.
+202 [P] Let her rest. [Step away.]
+210 [N] You work slowly and you are certain. The neck was broken cleanly *before* the fall. No fall does that and leaves the rest of her intact. There are defensive marks on the forearms, healing gone wrong, and the lividity is all wrong for a body that landed as this one supposedly did. She was killed, and dropped after.
+211 [N] It doesn't take long. The injuries don't add up to a fall. The wrong bones broke, the wrong way, and too little of the rest. Whatever killed her happened first. The staircase was staging. This was no suicide.
+29001 [D] Your autopsy proves the "suicide" was a staged murder.
+212 [P] Cover her back up.
+213 [N] You press too hard on ground you don't understand, shift her, second-guess what you've already moved. Whatever the body could have told you, you've muddied it.
+214 [N] The trauma is a ruin. The fall, if it was a fall, tore up everything you'd want to see. You turn it over twice and can't call it. Maybe with a sharper eye.
+215 [?] [Take another pass at it.]
+220 [N] You've already examined this body. The story it tells hasn't changed. She was killed, and the staircase was a lie told afterward.
+900 [N] [Somebody who knew what they were looking at would see that this is not how a body lands when it falls.] [There is a person on the ground. They are the wrong shape and they are not going to get up.] [You kneel down for a while, touch nothing, and go quietly.]
+901 [Pd] [You leave them be.]
+902 [Pd] Okay. Bye.
+151 [+/D] [Doctor
+### bxdoss |  =  | пол по прототипу: м
+100 [D] You see a tall figure in mortician's black.
+101 [D] You see a tall man in undertaker's black, flanked by collectors in grave-masks.
+200 [N] Ah. A new face, still full of blood and time. They call me the Pallbearer, and I carry only one thing. The bill that comes due for any living body. My associates and I offer a simple product. Long Life. You get the regimens, the anti-rad, the Auto-Doc hours that keep the reaper waiting at the door. We sell it dear. Death always collects; we merely... reschedule.
+201 [P] Um, dear how? What does it cost?
+202 [P] I'm not buying. Goodbye.
+203 [N] Everything. In installments. We find a man who wishes to live, our friend Kitts, say, up in his tower of cards, and we discover, together, exactly what a month is worth to him. Then we raise it. A monopoly is such an honest thing, don't you find? Only the one true price, and no other door. The House bleeds beautifully. Now, unless you've come to schedule, the living bore me.
+204 [P] [Leave.]
+210 [N] You have the look of someone holding a card they think is high. Play it. [You lay it out: the murder, the staged fall, the price that drove Kitts to it, his price.] Mm. A woman I never touched, killed by a man I merely squeezed. I am the weather, friend, not the lightning. But... I see by your face you think the weather can be arrested. How will it be?
+211 [P] Your collectors are in that recording. I break your hold here.
+212 [P] Maybe there's a number where this recording disappears.
+213 [P] [Draw.]
+214 [P] [Say nothing. Leave.]
+215 [N] The recording names my associates at the scene, accessories after a murder, not honest collectors of an honest debt. That is a different rope entirely. Word of this, and the debtors in this house stop paying and start thinking. You've cost me what I sell. The certainty that there's no other door. I won't forget you for it.
+216 [P] [Leave him to the wreck of it.]
+217 [N] A fellow merchant after all. [Caps change hands.] The recording sleeps. My collectors keep their masks. And the price of Long Life goes up again next month, as it must. Someone has to cover the cost of your discretion. Death is patient, but it does so appreciate a prompt payer.
+218 [P] [Pocket the caps and go.]
+219 [N] How theatrical. I did so hope you were the practical sort. Very well. Death comes to collect... and today, it seems, it has come for you.
+220 [P] [Ready yourself.]
+234 [N] I heard your remarkable little machine met with an accident. A pity. It asked such pointed questions. Without it you have a story and no proof, and a story is worth precisely nothing at my table. Do come again, friend, when you've something to trade besides stories.
+230 [N] My parlor empties by the hour. The debtors have found the other door, the one you pried open. Turns out a monopoly is only a monopoly until someone proves it can bleed.
+231 [N] A pleasure doing business. The ledger goes on, the price goes up, and the living keep paying for one more month.
+232 [N] She's back. The real one. The one lever I could squeeze a whole city with, and never buy for myself. My prices mean nothing against her. You didn't break my racket. You brought back the one person who could. That's worse.
+235 [N] Kitts is dead, they tell me. Messy... and you the last one seen walking out. Well. The House owed me, and dead men pay poorly. But a corpse signs no testimony either. That record you carry is a ghost story now, with nobody to pin it on. Enjoy the rest of your evening.
+900 [N] And how may I ease your... no. Nothing here for you. Move along.
+901 [Pd] Okay. Bye.
+903 [Pd] Me go now.
+7100 [P] A bill for my body? I'll pay you in lead, gravedigger.
+7101 [N] Lead is a currency too, friend. Everything in this house has a price, and I believe I've just raised yours.
+### bxkitts |  =  | пол по прототипу: м
+100 [D] You see a gaunt, well-dressed old man.
+101 [D] You see a shaking old man in a loose good suit. He smells of sickroom under the cologne.
+29001 [D] Cain Kitts, the dying casino boss, is hiding something about the "suicide."
+200 [N] Welcome to my house. Play, drink, forget the world outside for an hour. That's what I sell. Cain Kitts. I own the tables, the walls, and, for the moment, this failing body. What can the House do for you?
+201 [P] Anything happen around here lately?
+202 [P] Uh, you don't look well, Mr. Kitts.
+203 [P] Uh, nothing. Goodbye.
+204 [N] Radiation. It gets in the marrow and it doesn't leave. There is an... arrangement that slows it. A regimen. It costs me more each month than the last, and lately the price has not tripled so much as multiplied. So I keep dealing, because the day I stop paying is the day I die. Everyone's dying. I just got the bill early.
+205 [P] Has anything else happened here lately?
+206 [P] [Leave him to it.]
+207 [N] A tragedy. One of my floor girls. She went up to the top of the grand staircase and she jumped, left a note, poor thing. These things happen in a house full of desperate people. I gave her a decent burial. Now. Was there anything else?
+208 [P] [Let it go, for now.]
+210 [N] So. The box reads. I had heard the salvage in the mines could do that. I told myself it was a story. You've come to say a word to me. Say it.
+211 [P] She didn't jump. You had her killed, and painted over it. It's all here.
+212 [P] [Say nothing yet, and leave.]
+213 [N] Her name was Perdita. A grifter, the best I ever saw. She could wear any face, any voice, down to the eye. When the racket's protector vanished and my price tripled, I had her put on that protector's face and bargain in her stead. // Buy me a season. It didn't hold. The collectors weren't fooled, and if they knew I'd tried to counterfeit their leverage, they'd have collected me. So I panicked. // I had her silenced, the staircase staged, and the record scrubbed. I killed a girl to live a month. And the face she wore... God help me... it was her own sister's. The fake I threw away, and the real one I could never find.
+214 [P] [Wait for what he offers.]
+215 [N] So there it is. The whole rotten hand, face up. You have a machine that cannot forget and a truth that could hang me. I am a dying man. Hanging is a formality. But I have caps, and a regimen that could buy someone years, and I would give a great deal for that recording to stay quiet. Or you can drag it into the light. Your deal. Name it.
+216 [P] This doesn't stay buried. She gets her name back.
+217 [P] Name your price. It stays quiet.
+218 [P] [Say nothing. Leave.]
+219 [N] Then I answer for it. Perdita gets her name on the stone instead of a lie. It's more than I gave her living. Do what you have to do. I'm too tired to run.
+220 [P] [Leave him with it.]
+221 [N] [The caps change hands.] Wise. Sentiment is a luxury for people with time. She'll stay a suicide in the ledger. The recording stays dark. And you and I will both know, from now on, exactly what we are. Enjoy the house. First round's on me.
+222 [P] [Take the caps and go.]
+234 [N] The clever little box that read what it shouldn't, I'm told it won't be reading anything more. Whatever it thought it saw, it took with it. We'll leave it there, you and I.
+230 [N] The house is finished, and so am I. But the truth stands where a lie was, and I can breathe around it.
+231 [N] Borrowed time, bought with borrowed silence. It spends the same. Don't tell me it doesn't.
+232 [N] They tell me she's surfaced. The real one. The racket that owned me is coming apart at the seams, and I never had to lift a finger. There's a justice in that I don't deserve to enjoy. But I'm going to.
+233 [P] [Leave him to his cards.]
+900 [?] Huh. No. Go on, friend. Go and enjoy yourself somewhere.
+901 [?] Okay. Bye, tired man.
+902 [Pd] Okay. Bye.
+903 [N] [The little box rolls right up to the dying man and plays its sounds at him, pictures flashing across its screen.] The salvage machine. The one that reads. It's showing everything I painted over. And it brought you to watch.
+904 [Pd] [The box says he did the bad thing to the lady. Point at him.]
+905 [Pd] [This is loud and boring. Go.]
+906 [N] Her name was Perdita. I had her killed and called it a jump. I don't suppose you followed a word of that. It doesn't matter. It followed. And it doesn't forget, and it doesn't lie. Go on. It's out.
+907 [Pd] [The box beeped the true thing. You pointed. The sad man said it back. Good box.]
+240 [P] The body says otherwise. Whatever killed her happened before the fall.
+241 [N] [His glass stops halfway to his mouth.] You've been handling my dead. How thorough. Bodies fall badly, friend. I'm told they do all sorts of strange things on the way down. A broken woman tells you she's broken. She doesn't tell you whose hands, or why. Now, if you'll forgive me, I'm tired.
+908 [N] You came without your little machine. Whatever it was going to show me, I don't think you can say it yourself. Go and fetch it.
+909 [Pd] [Go get the beepy box.]
+### bxrec |  =  | пол по прототипу: ?
+100 [D] You see a wall-mounted security recorder.
+101 [D] You see a casino security recorder. Its footage index is a jumble you can't make sense of.
+102 [D] The recorder's index makes sense now that you know what someone painted over.
+200 [N] You pull up the footage. It scrolls past in a hash of corrupted frames and dead timestamps, overwritten and scrubbed, locked behind checksums you can't begin to untangle. You'd need something that reads machine-truth the way you read a face. You'd need Black Box.
+201 [P] [Step away.]
+210 [N] Black Box rolls up to the recorder and interfaces with a soft chain of clicks. [PARTIAL RECORD DETECTED. THREE TAMPER SIGNATURES PRESENT. UNIT CAN AUTHENTICATE EACH. QUERY: WHERE SHALL UNIT BEGIN?]
+211 [P] The footage itself.
+212 [P] The "suicide" note and its signature.
+213 [P] The deleted logs.
+214 [P] Not now, Black Box.
+221 [P] Keep going.
+230 [P] Put it all together.
+220 [N] [ANALYSIS: THE STAIRCASE FEED WAS OVERWRITTEN. THESE FRAMES CARRY A SOURCE TIMESTAMP FROM AN EARLIER HOUR, PASTED OVER THE REAL ONE. THE "FALL" YOU ARE SHOWN NEVER HAPPENED WHERE IT IS SHOWN. UNIT DOES NOT APPROVE OF REPLAYS WORN AS TRUTH.]
+222 [N] [ANALYSIS: THE SUICIDE NOTE CARRIES A VOICE-AND-RETINA SIGNATURE. IT IS FORGED. THE WAVEFORM IS A SPOOF: A MIMIC'S RIG, IMITATING A SIGNATURE THAT BELONGS TO ANOTHER PERSON ENTIRELY. THE HAND THAT "SIGNED" THE DEATH WAS NOT THE HAND THAT DIED.]
+224 [N] [RECOVERY: THE DELETED ACCESS LOGS ARE NOT GONE. DELETION IS ONLY A LABEL, AND THEY WERE HASTY. RECONSTRUCTING... A NAME SURFACES IN THE ENTRIES. AND A SECOND NAME, NEARLY IDENTICAL. SISTERS. UNIT WILL HOLD THESE.]
+29001 [D] Black Box reconstructed the truth. The "suicide" was a staged murder.
+226 [N] Black Box goes still. [RECONSTRUCTION COMPLETE. THE WOMAN DID NOT JUMP. SHE WAS KILLED, AND THE FALL WAS STAGED AFTER. SHE WAS A MIMIC, HIRED TO WEAR HER OWN VANISHED SISTER'S FACE AND BUY THE HOUSE TIME AGAINST THE RACKET. THE DECEPTION FAILED. SHE WAS SILENCED, AND THE RECORD PAINTED OVER. THE FLAWLESS COPY, DISCARDED. THE REAL ONE, STILL MISSING. UNIT HAS THE TRUTH NOW. IT WILL NOT DECAY AGAIN.]
+227 [P] [Take it in.]
+900 [N] [The box on the wall has a screen full of small orange writing.] [Somebody who could read would find the gaps in it: the hours that were wiped, the entries out of order.] [You touch it to make the writing move. Then you get bored.]
+901 [Pd] [You wander off.]
+902 [Pd] Okay. Bye.
+910 [N] [Black Box beeps at the box on the wall. It already read all this, and made the sad true story out of the broken orange writing.]
+911 [Pd] [Nod at the boxes. Go.]
+912 [N] [You can't read the orange writing, so Black Box does it for you. It plugs itself into the wall-box, and its lights go bright and fast for a long time. When it's done, it gives one low, certain tone.]
+913 [Pd] [Wait for the box to tell it.]
+240 [N] Black Box rolls up to the recorder, extends a probe... and stops short of the port. [DATA PARTIAL. CONTEXT ABSENT. QUERY: WHO FILED THIS DEATH, AND WHAT DID THEY CLAIM? A RECORD IS READ AGAINST A STATEMENT. UNIT REQUESTS: SPEAK TO THE HOUSE FIRST.]
+241 [P] All right. We'll hear the House's version first.
+242 [N] Black Box stops in front of the recorder. [THE HOUSE IS DECEASED. HE FILED NO STATEMENT, AND NOW HE NEVER WILL. A RECORD IS BEST READ AGAINST A CLAIM. LACKING ONE, UNIT WILL READ IT AGAINST SILENCE. SILENCE IS ALSO DATA.]
+243 [P] Then read it.
+244 [N] Black Box stops in front of the recorder. [THE HOUSE WILL NOT SPEAK WITH US NOW. HE FILED NO STATEMENT. A RECORD IS BEST READ AGAINST A CLAIM. LACKING ONE, UNIT WILL READ IT AGAINST SILENCE. A MAN WHO REACHES FOR A GUN INSTEAD OF A STORY HAS ALSO FILED SOMETHING.]
+917 [N] [Black Box turns its little lights toward the big room where the sick boss man was. It gives one flat, low beep. Then it plugs itself into the wall-box anyway, and its lights go bright and fast for a long time. When it's done, it gives one low, certain tone.]
+915 [N] [The little box beeps at the wall-box, then points its little arm toward the big room where the sick boss man sits. Not yet. Go talk to the sick man first.]
+916 [Pd] [Go find the sick man.]
+### bxvesna |  =  | пол по прототипу: ж
+100 [D] You see a watchful woman keeping to the shadows.
+101 [D] You see a careful woman living rough. You've seen her face in a dead woman's photograph.
+102 [D] You see Vesna, the woman whose face a forger died trying to wear.
+200 [N] You have me confused with someone. There's no one here worth finding. Move along, and forget you saw a shadow.
+201 [P] Oh, sorry. My mistake.
+210 [N] [She studies the little robot at your side.] So it read the truth. I'm Vesna. The name on that forged suicide note, that's mine, not hers. She died with my face on and my name signed to a lie. You've come a long way to find a ghost. What do you want with me?
+211 [P] What can you tell me about her? Your sister.
+212 [P] Why did you vanish?
+213 [P] Sorry. Nothing. Goodbye.
+214 [N] Perdita. My little sister. She could be anyone. She thought if she could just be a perfect enough copy of me, she could stand in for me for a season and I could stay hidden and safe. She was flawless. She fooled everyone but the people who mattered, and they killed her for the try. Don't you dare tell me the copy wasn't real. She was more real than I've managed to be since.
+215 [P] Then let's make it count. Here's what I'm offering.
+216 [P] [Leave her to her grief.]
+217 [N] [You lay it out: she is the one lever the racket could never buy back, and surfaced, she can break the monopoly.] You're right. I ran to keep the lever safe, and it cost me her. // If you can get me out of this house alive, I'll stop hiding it and start using it. I'll break the Pallbearer's monopoly at the root, and I'll put my sister's real name over her, and her killer's under him. Can you get me clear?
+218 [P] I'll get you out. Stay close.
+219 [P] [Not yet. Leave.]
+220 [N] Then it's done hiding. I'll surface where it counts, break his hold, and see the truth entered where a lie was buried. Perdita gets her name. He gets his reckoning. And I get to stop being a ghost. Thank you, and thank the machine. It knew what I was before it knew who.
+221 [P] [Get her clear.]
+230 [N] I heard. You dragged it into the light without me. Then I can stop running. The truth did the work I'd have spent my life on. She has her name back. That's all I ever wanted.
+231 [N] So the House paid, and the recording sleeps, and my sister stays a suicide in a ledger for the price of a purse. You had her truth in your hands and you sold it. I won't forget that. Neither will the machine. It can't. Now go, before I decide what I do about it.
+232 [P] [Say nothing.]
+233 [N] Dead. All of them, by your hand. I wanted him to answer for her, to stand in the light and say her name, and what he did to it. Not this. This is just more bodies on the pile that started with hers. It's over. But it isn't justice.
+240 [N] The Pallbearer's prices are collapsing by the day. Turns out a monopoly hates a witness with leverage. Perdita's name is on the stone. The work isn't finished, but it's finally mine to do. You gave me that back. Both of you.
+241 [P] [Nod, and go.]
+300 [D] [She catches your wrist without looking.] Careful. I've stayed alive this long by noticing hands.
+900 [N] [She asks one question about everyone who gets near her: could this one describe me to somebody?] [You could not describe your own boots.] You have no idea how nice it is to meet you. [She tells you nothing, kindly.]
+901 [Pd] Bye, hiding lady.
+902 [Pd] Okay. Bye.
+250 [N] So the salvage machine read the truth. I'm Vesna. The name on that forged suicide note, that's mine, not hers. She died with my face on and my name signed to a lie. You've come a long way to find a ghost. What do you want with me?
+7500 [Pd] Me get you out. Me keep you safe.
+7501 [N] [She looks you over, and something in her shoulders comes down.] You could not describe me to anyone. Good. Then get me out of this house alive. I will surface, and I will break his hold. Stay close.
+7502 [Pd] Okay. Come. Stay by me.
+### byalex | Alex Barlow = Алекс Барлоу | пол по прототипу: м
+100 [D] You see a nervous trog guard.
+101 [D] You see a broad young trog guard who keeps glancing over his shoulder.
+102 [D] You see Alex Barlow. He looks like a man sitting on a secret.
+110 [+/F] ...I should say something. I should. Shouldn't I?
+111 [?] A family costs, sun-walker. A family costs.
+112 [?] I know a thing I wish I didn't.
+200 [N] Sun-walker. You've... you've an outside eye, ain't you? You don't owe the kin your silence like we do. Can I ask you a thing? Suppose a man saw somethin' terrible. Somethin' about another kin. An' suppose that man had a family to feed an' a weddin' comin'. What *should* he do with a thing like that?
+301 [P] What did you see?
+302 [P] You're a guard? Tell me about yourself.
+303 [P] Sounds like your problem, not mine. [Leave.]
+210 [N] Gabriel. Gabriel Logan. I pull the night gate, an' three times now I've seen him come in from the wastes before dawn carryin'... carryin' *people*, sun-walker. Parts of people. Wrapped up careful an' cold. He eats 'em. I know he does!
+211 [N] Gabriel. Gabriel Logan. I pull the night gate, an' three times now I've seen him come in from the wastes before dawn carryin' grave-things. Bones, trinkets stripped off the dead, wrapped up careful an' cold.
+304 [P] Take it to the kin. Testify. Don't blackmail him. Do the right thing.
+305 [P] A rope like that's worth pulling. Blackmail him. Get what you can for your family.
+306 [P] Who is Gabriel, exactly?
+307 [P] Do what you like with it. [Leave.]
+220 [N] ...You're right. You're right, an' I knew it, an' I hated knowin' it. It ain't a rope. Rope's a coward's word for a *duty*. I'll stand before the kin an' say what I saw, plain. Bring your proof an' I'll back it. Thank you, sun-walker.
+309 [P] [Leave him to it.]
+230 [N] Aye. *Aye!* Why should my family starve on principle while Gabriel walks free an' fed? I'll squeeze him quiet-like. He'll pay in meat an' goods to keep his secret, an' the kin need never know. Bless you, sun-walker. I'll go to him tonight.
+310 [P] [Wish him luck. Leave.]
+240 [N] Barlow born. I pull gate-watch, mostly the night turn, which is how I come to see what I saw. I'm to marry Sienna Coty come the next dark-tide; she's a midwife, Coty kin, best woman in the mountain. That's the trouble, see.
+308 [P] Let's go back a step. What did you see? [Ask.]
+311 [P] Nothing. [Leave.]
+250 [N] Uh, Logan kin. Young. Goes out huntin' alone every week, says he's after the golden gecko lair for the larder. Brings a chest of "gecko meat" home cold. Only it ain't gecko, sun-walker. It ain't gecko at all. Ask Elsy Logan where he keeps that chest, if your stomach's strong.
+312 [P] Okay, thanks. I'll look into it. [Leave.]
+260 [N] Bring your proof to the kin an' I'll stand an' swear. Thank you again, sun-walker.
+313 [P] [Leave.]
+900 [Pd] Okay. Bye.
+920 [Pd] What you see? You saw something. What you see?
+7500 [Pd] You tell kin what you see.
+7300 [P] Well, why not just tell the kin?
+7301 [Pd] Why you not tell kin?
+7302 [N] I reckon nobody'd believe it of a kin. They'd sooner believe it of *me* for sayin' it.
+7303 [N] He's been robbin' the dead an' worse, I'd swear it! Nobody'd believe it of a kin. They'd sooner believe it of *me*.
+7304 [P] What are you going to do with it?
+7305 [Pd] What you do now?
+7306 [N] A man who *knows* a thing like that... he holds a rope on Gabriel Logan. A rope worth good meat an' goods, for a family just startin' out.
+7307 [P] Huh. How is that trouble?
+7308 [N] A man about to have a family looks at a rope like this an' sees a dowry. Never mind. What was it you wanted?
+7100 [P] Grown man asking strangers for a conscience?
+7101 [N] Aye. Laugh, then. Ain't nobody in the damn mountain I can ask without it gettin' round. Thought an outsider'd at least hear me out.
+7102 [P] Wedding plans? I'm leaving before you show me the dress.

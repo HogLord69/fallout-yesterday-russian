@@ -1,0 +1,224 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Bone=Кость; Bones=Кости; Children=Дети; Daughter of Hecate=Дочь Гекаты; Dead=Мёртв; Don't=Не пасс; Even=Чёт; Fast=Быстро; Fire=Огонь; Friend=Друг; Good=Хорош; Hecate=Геката; Kurisu=Курису; Leave=Выйти; Merrin=Меррин; Raiders=Рейдеры; Still=Самогонный аппарат; Sulik=Сулик; The=Автомобиль; Town=Город; Train=Поезд; Watch=Часы; Water=Вода; You=Вы
+### bhsilver |  =  | пол по прототипу: ?
+100 [D] You see a rock face threaded with veins of silver ore.
+101 [D] You see a worked-out rock face. Its silver has been picked clean.
+102 [D] You chip at the vein and free a good haul of raw silver ore. It'll fetch a fair price. You pocket its worth.
+103 [D] The vein's played out. There's nothing left here but bare rock.
+104 [D] You chip at the rock but make no real headway. Prospecting silver takes a better hand at the outdoors than you've got.
+105 [D] You've worked this vein hard today and the loose ore is all out. Give it a day for the dust to settle and come back.
+106 [D] You pry the last worthwhile ore free. The vein's just about spent now, a haul or two more at most.
+107 [D] That skill won't pry silver out of solid rock. Try prospecting it, an outdoors hand.
+110 [D] You see a rock face veined with silver ore. It would take skill to work.
+### bhslave |  =  | пол по прототипу: ?
+100 [D] You see a slave, penned behind store fencing.
+101 [?] You see one of the Blackfoots' captives.
+102 [D] You see a slave chained to a shelf-rack. Wary eyes follow you across the pen.
+110 [N] You're no Blackfoot. You walk like someone the guards don't own. There's twenty of us in here. Get us *out*. However you know how.
+111 [N] Still breathing. Still in here. Whatever you're going to do, do it soon. They march a coffle north when the pen gets full.
+120 [N] *The whisper runs the pen faster than fire: THE GATE. NOW.* *Chains come off, the fencing goes over, and twenty people run for the wall. The guards in the yard turn toward the one thing standing still: you.*
+121 [N] *The stew goes around at shift change, and by moonrise the watch is snoring. The pen walks out over them single-file. One woman stops to spit on a sleeping guard's boots. They're in the hills long before anyone wakes.*
+122 [N] *You plant yourself in the middle of the yard and become the most interesting thing in the Save-Mart. By the time the guards remember they were guarding something, the pen behind them holds nothing but chains and one shoe.*
+123 [N] *The old loading dock, the dead storeroom, the gap under the fence where the runoff goes. You walk it once at dusk and lead them down it at midnight, single-file. The last one through squeezes your arm hard enough to bruise. Then they're gone, and free.*
+124 [N] *It almost works.* *One shout goes up, then ten, but the pen is already over the fence and gone into the dark. No Blackfoot in the yard is looking at them. Their eyes and spears are for you.*
+130 [D] The alarm-horn screams across the village. The Blackfoots know what you did, and slavers do not forgive the freeing kind.
+131 [D] The pen is empty. By the time the shift changes, the trail is cold, and nobody knows whose work it was.
+140 [+/F] [Rattles the ankle-chain, slow.]
+141 [?] Water... just water...
+142 [?] *watches the gate without blinking*
+143 [?] They took us near the river. Three days' walk. Might as well be the moon.
+150 [+/F] RUN! Everyone RUN!
+151 [?] The gate's open! GO!
+152 [F] Run! Don't stop for nothing!
+153 [F] Please... I'm chained, I'm CHAINED...
+300 [P] I'll hold the gate. When I start swinging, run, all of you, and don't look back.
+301 [P] I'll dose the guards' stew-pot tonight. When they're snoring, walk out over them.
+302 [P] I'll keep the yard's eyes on me. You just walk out quietly.
+303 [P] There's a sneaking way out of this store. Tonight I'll lead you down it.
+304 [P] [Not yet. Stay quiet.]
+305 [P] [Meet them steel-first.]
+306 [P] [Continue]
+9810 [Pd] Me break cage. You run fast.
+### bhson |  =  | пол по прототипу: м
+100 [D] You see a Blackfoot boy, ten or eleven, all elbows.
+101 [D] You see a Blackfoot boy with a gun he is too young for.
+102 [D] You see a Blackfoot boy holding a weapon the way you hold one.
+103 [D] Fast-Hands' son has whacked the same post with a stick all morning, watching you sideways.
+104 [D] Fast-Hands' son stands like you now. He has your grip and guard, even habits you didn't know about.
+110 [N] *He stops hitting the post, then starts again, harder.* I'm not doing anything.
+111 [N] My papa said he was going to ask you a thing. Did he ask you the thing yet? He said not to pester you about it. I'm not pestering.
+112 [N] Papa's leg is set, so he'll be up by the cold. He says he'll teach me himself then. That's a long way off, though.
+113 [P] Keep at it, then.
+120 [N] Papa said you'd come. He said I'm to do exactly what you do, and not to argue, and not to cry. I already said I wouldn't cry.
+121 [P] Put the stick down. Watch my hands, and copy them.
+122 [P] Not today.
+123 [N] *An hour in, you see the problem. You only half know this yourself, and he copies your mistakes perfectly. You stop before you teach him something that gets him killed.*
+124 [P] Hmm. Sorry, I'll come back when I'm better at this myself.
+125 [N] *By the third hour he stops thinking about it, and it arrives. The shift of weight, the short economical movement. It is an old sight in this valley, and a crowd has drifted over to watch. His father, lying in the shade where he cannot see any of it, has gone very quiet.*
+126 [N] *He learns fast, and that is the frightening part. By dusk he can load it, clear a jam, and put four out of five into a fence post at thirty paces. Somewhere behind you, someone who was not there when you started says something approving.*
+127 [P] Who's been watching us?
+128 [P] Keep it pointed at the ground. Always. Say it back to me.
+129 [P] Practise until it's boring. Then keep practising.
+130 [N] Uh, Craig's men. They came to watch on the second day and they never went away. The big one says a boy who can shoot eats first. Papa doesn't know they come around.
+131 [P] I think your father should know.
+132 [N] I did forty out of fifty yesterday. Forty. You said boring. It's not boring.
+133 [N] They're letting me carry it on the next ride. A real one. Don't tell papa. He'll say I'm too small. I'm not too small. You saw.
+134 [N] *He shows you a movement, yours down to the little flourish at the end you never managed to drop.* Papa watched me do it from the shade. He didn't say anything for a long while. Then he said I have good hands.
+135 [P] You do. Don't waste them.
+140 [N] Look! Look what I can do now! You showed me that one!
+141 [Pd] You do good.
+142 [N] Papa says you teach me fight. You teach me now?
+143 [Pd] Me show you. Watch hands.
+144 [Pd] Not now.
+145 [N] You're big. Did you fight lots of things? Papa fought a bear once. Probably.
+146 [Pd] Bye, kid.
+150 [+/F] *click* *click*. He is dry-firing at a fence post.
+151 [?] Thirty paces. Watch this one.
+152 [+/F] [He runs the movement again, slower.]
+153 [?] *thock*. The post takes another one.
+29001 [D] Quest updated: Train Fast-Hands' Son.
+7500 [Pd] Me no good yet. Me learn more.
+7501 [Pd] Good. Gun point at ground. Always.
+7502 [Pd] Good. You hit post more.
+### bhspore |  =  | пол по прототипу: ?
+100 [D] You see a spore plant.
+101 [D] You see a squat, fleshy plant bristling with needle-tipped pods that twitch toward any warm body that comes near.
+112 [D] The last of the spore plants is torn out, root and stalk. The garden rows are safe for the women and children again.
+### bhstill |  =  | пол по прототипу: ?
+100 [D] You see a heap of salvage that badly wants to be a still.
+101 [D] You see a smashed still.
+102 [D] You see a working still, bubbling away.
+103 [D] You see most of a still. A good chemist with a few parts could finish it.
+104 [D] Someone took a maul to the still. It's wrecked, but a stubborn person could rebuild it.
+105 [D] The still burbles away, making the village very happy and one person very angry.
+110 [N] *The parts are all here, pot, coil, condenser, barrel, laid out unfinished. The tribe wants booze they don't have to raid for. They just don't know how to close the last ten percent. You do.*
+111 [N] *You seat the coil and light the burner, and within the hour the first clear drops tick into the catch-jar. By nightfall most of the village has found a reason to wander past the shed, and Craig's raiders are notably harder to muster in the morning.*
+112 [N] *The still runs strong. Too strong, maybe. Up at the Leader's House, Kurisu is watching the drunks stagger past with a face like a coming storm. This won't last unless somebody softens her up.*
+113 [N] *Smashed to scrap. Kurisu's work, by the maul-marks. The parts are salvageable if you've the chemistry and the pieces to rebuild it.*
+115 [N] *The still runs, and runs safe. Word is Kurisu herself takes a nip at the end of a hard day now, so nobody's maul is coming for it. The village has never been so mellow.*
+200 [P] [Build the still.]
+201 [P] [Rebuild it.]
+202 [P] [You'd need spare parts and real chemistry to finish it. Leave it.]
+205 [P] [Step away.]
+### bhsulik |  =  | пол по прототипу: ?
+100 [D] You see Sulik, and he's staring across the hall at Kurisu.
+102 [D] Sulik stands frozen, staring at the woman in the leader's chair: the sister he's searched for.
+200 [N] Bones... Bones! Kurisu? Little sis? It... it be you?
+210 [N] ['...Sulik?' Kurisu says. 'Sulik. Yuh came. After all this time, yuh finally...'] We and I never stop looking, sis. Grampy Bone know it. Trader Vic come to the village, say he know about slavers. We follow him to Klamath, no find him, get mad. We went drinking, then went breaking. Then Maida run our life, paying off the debt. Then the whole cursed world need saving from the sky-devils. But we never, never stop looking for you.
+220 [N] [Kurisu is on her feet now. 'Mi hated yuh,' she whispers. 'Mi hated yuh so long it become who mi is. Mi build all a this, the chains, the whip, on hatin' yuh. An' the whole time yuh was lookin'... yuh was...'] No more chains, Kurisu. No more waiting. Come home, sis. Come home.
+230 [N] [They hold each other a long time. Whatever Kurisu was before, slaver, warlord, something in her has fallen away. She looks at you over Sulik's shoulder: a debt she'll never say aloud.]
+232 [N] We and I done walkin' now, sis. Twenty years walkabout, and it give back what we walking for. We go home. Umbra, or the bones of it. Plant something in the ground. Maybe find a woman fool enough to want a wore-out old wanderer. A hearth. A quiet year or ten. Walk good, fren. You give two tribe-children back their blood this day. The spirits no forget it. And neither will we and I.
+240 [N] Bones, fren! You give we and I back our sis. We think the spirits take her forever, but you bring her back. We and I owe you more than we can ever pay. The spirits smile on you this day, fren. Grampy Bone smile too.
+201 [P] [Continue]
+231 [P] [Leave them to it.]
+### bhtent |  =  | пол по прототипу: ?
+100 [D] You see the birthing tent's stores, baskets and jars the Daughter keeps to herself.
+101 [D] You see the birthing-tent stores you've already searched, and the poisons hidden among the herbs.
+102 [D] These birthing-tent stores are for the Daughter of Hecate only: swaddling, dried herbs, and maybe worse.
+110 [D] You've already found what Merrin hides here. The proof is with you.
+120 [D] You go through the stores Merrin keeps from other hands. Beneath the swaddling and the dried broc-flower there are other jars. A bitter root that empties a womb, a grey powder that wastes the strong to sickness, and a tally-hide marking which family was given which, and when. There is no goddess in this basket. Only a woman, and her poisons.
+122 [D] You go through the stores the Daughter keeps from other hands. Swaddling, dried broc-flower, jars of roots and powders, a tally-hide of marks you can't read. A healer's stores. If anything here is wrong, you don't know enough to see it.
+123 [D] You roll up the tally-hide and take it with you.
+121 [D] You know these preparations cold. The "barren-womb curse" is an abortifacient steeped into the birthing-water; the "fevered young" are dosed with the grey wasting-powder in their first milk. The curse comes out of these jars.
+140 [F] The grey powder goes in the first milk. I know the dose. I was taught it.
+141 [F] Not that basket. This one. I packed them the same way, once.
+130 [D] The baskets and jars hold a healer's stores and swaddling. Whatever is wrong in this place, that skill won't be what uncovers it.
+### bhtownsp |  =  | пол по прототипу: ?
+100 [D] You see a Blackfoot tribal.
+101 [D] You see a wary tribal.
+102 [D] One of the Blackfoot tribe, going about the day's work with a hunter's watchfulness.
+110 [F] I've work to do. Take it up with Kurisu if you've got business here.
+111 [F] Chaka. Move along.
+200 [+/F] The devil walks among us... Bones shield us.
+201 [?] That beast is a bad omen. It has no place inside these walls.
+202 [?] Keep it away from me. Keep it *away*!
+203 [?] The spirits are angry. Why would you bring that thing here?
+204 [?] *makes a warding sign and edges well away from you and the hound*
+205 [?] Walks-with-the-Devil, they're callin' you. I want no part of that curse.
+210 [F] I'll not stand close to that... that *devil* at your heel. Tell me what you want an' be gone.
+220 [+/F] Bad spirit... walkin' where the livin' walk...
+221 [?] Why does the chief let a demon past the gate? It'll curse the young ones...
+222 [?] Dead things should stay dead. Go on. Go *on*.
+223 [F] I've no words for the walkin' dead. Keep your curse away from me.
+310 [+/F] You walk with a demon at your heel. The spirits have marked you.
+311 [?] That is no man beside you. Keep it away from our fires.
+312 [?] *will not look at the giant, and edges wide around you*
+313 [+/F] The metal-spirit follows you. A bad omen walks with a bad omen.
+314 [?] *stares at the walking machine and mutters a ward against it*
+315 [+/F] Your hound has good eyes. The spirits favor a true dog.
+316 [?] A dog that minds its master. That is a small blessing, at least.
+320 [+/F] So young, to walk the wastes alone. The spirits watch the young close.
+321 [?] A child with a warrior's road ahead. Brave, or foolish, or both.
+322 [+/F] Grey hairs. You have out-walked many winters. The elders will want your words.
+323 [?] Many seasons show on you. Wisdom, or luck. Both are welcome here.
+330 [+/F] You walk like a warrior. The old mothers were so.
+331 [?] *watches you pass with a wary kind of respect*
+332 [+/F] A stranger with hard hands. We have seen your kind come through before.
+333 [?] *keeps one eye on you until you are well past*
+340 [+/F] The shamans say the great fire-omen passed over us. Passed *over*. First omen in years that did.
+341 [?] Fire-spears from the sky, the traders say. Some tribes are ash now. The spirits chose strangely.
+342 [?] They say one walker stood among the sky-spears and turned them. *That* is a spirit story worth keeping.
+345 [F] Huh. That one's got a blood-name. A *big* one. Don't crowd them.
+346 [F] Oh, the soft-hearted one from the stories. Watch your purse-strings, they'll *give* them away.
+347 [F] The chiefs marked you enemy of the tribe. I'd not sleep inside our fences, were I you.
+348 [F] Friend of the Blackfoots walks here. Their fights are our fights.
+350 [?] That's... that's Granny Spider's boy. Sulik. The one Kurisu swore was dead. He *lives*.
+351 [?] The lost son. Kurisu's own blood, come home at last.
+352 [?] Sulik walks with the outlander! The old ones will want to hear of this, an' quickly.
+370 [F] Yuh bleed like a beast run down. The spirits smell it on yuh, wanderer.
+371 [F] Snake-spit in yuh veins. Yuh walk with death ridin' yuh shoulder.
+372 [F] The sky-poison glows in yuh. Yuh been where the old gods burned.
+373 [F] Firewater got yuh legs. Even the dogs step wide o' yuh.
+374 [F] Yuh limb hang broke. A hunter so marked, the pack leave behind.
+375 [F] One who walk with yuh bleeds. Bad omen. Carry death, an' death follow.
+380 [F] Yuh was raised under sky, not under roof. It sit in how yuh walk. Town-folk never learn it an' never lose the lack.
+381 [F] Raiders took yuh people. Yuh carry it same as a scar carry a knife. An' yuh walkin' through *our* camp with that on yuh face. Brave, or stupid.
+390 [F] A face off our own dust, come back to the camp. The tribe don't forget its blood. Walk easy, you're known here.
+391 [F] You wear the wild the way we do, some camp's child, not ours. Kin enough I'll not spit. Not kin enough I'll turn my back.
+230 [+/F] *cough* *cough*
+231 [?] The water tastes wrong. Everybody says it. Nobody stops drinkin' it.
+232 [?] Three more down sick this mornin'. The shaman's out of herbs.
+### bhwall |  =  | пол по прототипу: ?
+100 [D] You see a rough section of cave wall.
+101 [D] You run a hand along the rock and stop. A two-foot stretch rings hollow and loose, with a draft coming through. Something's behind it. A charge set right against it would bring the whole section down.
+102 [D] You see the loose, hollow-ringing section of wall you spotted. Explosives would open it up.
+103 [D] You see the blasted-open gap where the wall was. Beyond it, a rough pocket in the rock.
+110 [D] You see a rough, dark section of the Storage Cave's back wall. Nothing about it stands out.
+112 [D] This hollow-sounding section of wall would give way to dynamite or plastic explosive.
+113 [D] A ragged hole blown through the cave wall, opening onto the silver-streaked pocket beyond.
+120 [D] Solid rock. There's nothing here to do... unless you can spot a weakness in it.
+121 [D] The rock here is loose and hollow. You'd need explosives to open it up, dynamite or plastic explosive.
+122 [D] You step through the blown-open gap into the mined-out pocket beyond.
+123 [D] You set the charge against the hollow section, back off, and blow it. The wall caves in with a roar and a cloud of dust. In the fresh rock face, silver glints.
+124 [D] That's not going to do anything to a wall of solid rock.
+### bhwater |  =  | пол по прототипу: ?
+100 [D] You see a rain barrel under a roof drainage spout.
+102 [D] You see a rain barrel. Children, slaves and dogs all drink from it.
+103 [D] The poisoned water looks no different. Nobody will notice.
+105 [D] To foul this properly you'd need real venom, a radscorpion's tail would do, and the chemistry to refine it into something that keeps in water. And a reason. You'd need one of those.
+106 [D] You work the refined venom into the water a little at a time. It has no color or smell and leaves no ripple. Nobody sees. The water looks like water.
+107 [D] The venom's in, and so is a witness. A woman fetching water rounds the corner mid-pour. She sees you with the vial over the barrel, and her scream raises the quarter. Whatever you were to this tribe, now you're the poisoner.
+108 [D] The last dose goes in. All the tribe's barrels and pools carry slow venom now. In a few days the coughing starts, in a week the weakness. Warriors and children drink it. So do slaves and dogs.
+109 [D] The village is hunting you. There's no time for careful chemistry now.
+110 [D] The tribe's water is already fouled. Another dose would only waste the venom.
+### bl003 | B.O.M.B.-003 Archive Terminal = Архивный терминал B.O.M.B.-003 | пол по прототипу: ?
+100 [D] You see a huge curved cylinder of riveted steel.
+101 [D] You see one of three great steel cylinders with a terminal built into its flank.
+102 [D] These three curved steel segments would close into a ring. The most finished is stencilled B.O.M.B.-003.
+200 [N] The terminal is dead: no power. It draws from the site's sub-reactor, and there isn't enough to wake it.
+210 [N] [The screen blinks on.] B.O.M.B. PROGRAM ARCHIVE: RESTRICTED. Authorization required.
+211 [P] [Bypass the lockout.]
+212 [P] [Enter Dr. Clark's authorization code.]
+213 [P] [Leave it.]
+214 [N] ACCESS DENIED. The lockout holds; you can't talk your way past a dead man's password.
+215 [+/N] [The archive unlocks.] Authorization accepted. Displaying B.O.M.B. Program records.
+220 [+/N] B.O.M.B. PROGRAM ARCHIVE. Select a record.
+221 [P] > Program origin
+222 [P] > The orbital bases
+223 [P] > The third base
+224 [P] > Final entries
+225 [P] [Log off.]
+226 [P] [Back to the archive.]
+230 [N] PROGRAM ORIGIN: In 2073, with nuclear war looming, the government completed the Ballistic Orbital Missile Base, B.O.M.B.-001, a space station carrying two dozen nuclear missiles. It wanted for only two things: a main power reactor, and its launch codes. Bloomfield's near-finished Mars rocket, Hermes-13, was seized and converted to carry both aloft. Its sister, Hermes-14, was tasked to the second station.
+231 [N] THE ORBITAL BASES: Two stations were built and carried to orbit. B.O.M.B.-001 rode a completed cargo rocket up and holds its station there, armed and dark. Its twin, B.O.M.B.-002, reached orbit likewise. Between them they were meant to hold the whole arsenal.
+232 [N] THE THIRD BASE: A third station, B.O.M.B.-003, was ordered but never flew. Its ring was to be assembled here, on the ground, and lifted in sections. Three of those sections lie in this hangar. The program died before the war it was built for ever came.
+233 [N] FINAL ENTRIES: 10/2076: funding diverted to Vault technology; Hermes-13 launch held indefinitely. 11/2076: facility control transferred to [ENCLAVE]. Attempt logged to refit Hermes-13 for off-world evacuation of selected personnel; abandoned. Last entry, 2077: sub-reactor shut down, doors sealed. No records follow.

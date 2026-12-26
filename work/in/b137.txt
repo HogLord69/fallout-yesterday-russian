@@ -1,0 +1,343 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Black=Чёрное; Bloomfield Space Center=Космический центр Блумфилд; Boot=Ботинок; Brotherhood=Братство; COPY=КОПИЯ; Canyon=Каньон; Captain Pierce=Капитан Пирс; Crater=Кратер; Doctor=Доктор; Don't=Не пасс; Draw=Замена; Even=Чёт; Exit=Выход; Fair=Норм; Friend=Друг; Good=Хорош; Grand Canyon=Гранд-Каньон; Hecate=Геката; Leave=Выйти; Mainframe=Главный компьютер; More=Далее; Mormon=Мормон; None=Нет; People=Люди; Porter=Портер; Presper's Battalion=Батальон Преспера; Roxanna=Роксана; Stand=Стойка; The Crater=Кратер; The=Автомобиль; You=Вы
+### ruinooze |  =  | пол по прототипу: ?
+100 [D] You see a colony of caustic green ooze. Best left alone.
+101 [D] It clings the instant you touch it, a cold, wet grip that turns to fire. You tear your hand back with a strip of skin the poorer.
+102 [D] The ooze swallows it whole. A curl of acrid smoke rises, and then it's gone.
+103 [D] You see a plate-sized green ooze pulsing on the counter, ringed by the pits it's eaten.
+### ruintrap |  =  | пол по прототипу: ?
+100 [D] The dust here lies wrong: brushed flat, then settled again over a seam. A pressure plate.
+101 [D] The floor gives a flat metallic clack, and rusted darts hiss out of hidden ports at ankle and throat.
+102 [D] You work your fingers into the seam, find the tension bar, and pin it. The plate settles, dead under your hand.
+103 [D] Your pick slips. The plate drops a hair's width, and the walls open up on you.
+104 [D] Your hands come away with nothing but grit. Whatever holds this rig, it isn't where you're looking.
+105 [D] A dart-trap, sprung from a pressure plate set into the floor. You've marked it now.
+106 [D] More of the same grey dust, ground into the cracks of an old stone floor.
+### rvbloom |  =  | пол по прототипу: ?
+100 [?] You approach Bloomfield. The launch gantry throws its long shadow across the yard... and there are soldiers standing under it who weren't here before.
+101 [?] Battalion scouts have slipped into Bloomfield, nosing around the rocket works and the fuel lines. The technicians make a point of not noticing them.
+102 [?] The Battalion has occupied the launch facility. An officer bars the road to the gantry, and Presper's colors hang over the fuel depot.
+103 [?] Bloomfield is Presper's now. The rocket is his prize, ringed with troops, the launch codes and the fuel under lock and key. If he means to reach B.O.M.B.-001, it begins here.
+113 [?] Bloomfield is Presper's now. His own rocket is long gone. The troops ringing the one he left behind aren't here to launch it; they're here to make sure no one else ever does. Launch codes, fuel, the gantry itself. All under their guns.
+110 [?] The Battalion's hold on the launch facility is broken. The troops have fallen back to the pad itself. Only Presper's handful of guards still watch the rocket.
+120 [?] The Battalion has thinned its lines at Bloomfield, pulling back from the fuel depot to the pad itself. Presper's guards still hold the rocket, but no more than that.
+### rvcmdr |  =  | пол по прототипу: ?
+200 [D] You see a Battalion officer in salvaged power armor, standing like he owns the ground.
+201 [D] You see a Battalion cell commander, the fist that closes once the recruiters turn a town.
+100 [N] Far enough. This ground answers to Presper's Battalion now. The scouts have been sending your description up the line for weeks. That ends here. Kneel to the future that's coming, or be buried under it. Which is it?
+101 [P] Your war's already lost. The Battalion's broken and you know it. Pull your squad back and live to hear how it ends.
+110 [N] You've seen the reports too, then. The Crater. The lines that don't hold anymore. We fall back. This ground isn't worth your life or mine today. Remember that I let you walk. Not many will.
+111 [P] [Say nothing, and let them go.]
+102 [P] Look, I'm not here to fight your war. I'll stand aside, move on.
+120 [N] Wise. Cheap, but wise. Walk on, then, and remember whose road you walked it on. When Presper's day comes, the Battalion will remember the ones who knelt early.
+121 [P] Whatever you say.
+103 [P] Then we finish it here.
+104 [P] [Say nothing.]
+130 [N] So be it. Battalion, open fire.
+131 [P] [Draw.]
+105 [N] [He watches you pass and says nothing.]
+106 [P] [Leave it.]
+140 [N] So. You are the one. Coleridge set your name on Presper's own desk as the hand unpicking the Plan thread by thread, town by town, until even a man building the end of the world had to stop and learn a stranger's name. // Yesterday you were friction. Today you are a *priority*, and Presper's priorities have a way of not outliving him. Soldier to soldier, then. Stand down. Leave the Plan alone and it leaves you alone. Refuse, and the road-patrols stop coming, and I start coming, and men like me, until one of us finishes the arithmetic.
+141 [N] You had your warning. You heard it out of my own mouth, and then you went right on unpicking the Plan like it was a knot in your bootlace. Presper does not send me twice to say the same thing. Stand aside, or draw steel. I have stopped minding which. Only that the arithmetic gets finished today.
+300 [D] You see a slave dealer in power armor. A ledger is clipped to his gauntlet.
+301 [D] You see the Battalion's dealer, buying Presper the ghouls' goodwill with fairly priced labor.
+302 [N] Business or trouble? I sell hands to people who need them, and the ghouls need a great many. The Legion's men cheated them; I don't. That's about all my politics, unless you've come to make it more.
+303 [P] The ghouls will learn whose men you really are. Pack up your pens before they do.
+304 [N] You'd tell them, too. And the ghouls don't forgive being used. Fine. The trade post was never worth a war with the Reservation. We'll be gone by morning, and you can explain to the doctor where his labor went.
+310 [D] You see a Battalion quartermaster weighing scrap like gold.
+311 [D] You see the Battalion's salvage buyer. The crates he ships east feed Presper's war.
+312 [N] Selling? I pay better than anyone in Dogtown, and I pay on time. The salvagers know it. Whatever else you've heard about us, out here we're just good customers.
+313 [P] The salvagers will learn what their scrap is building. Close your books before they do.
+314 [N] They would stop selling, wouldn't they. And a buyer with nothing to buy is just a target. Fine. We're done in Dogtown, and you can explain to Porter where his best customer went.
+320 [D] You see a Battalion quartermaster with a water ledger and a tin cup on a chain.
+321 [D] You see the Battalion's water buyer, shipping Jericho's barrels east to Presper's soldiers.
+322 [N] Selling water? Everyone in this town is, and I buy all of it. Fair price, paid on time. Whoever runs that plant never had a better customer, and Jericho knows it.
+323 [P] Hoover Dam drinks Jericho's water too. What do you think the NCR does when it hears an army bought it out from under them?
+324 [N] They'd come for it, and for us. Fine. No barrel's worth a war with the Dam. We'll be gone by morning, and you can explain to the plant who's paying for its water now.
+330 [D] You see a Battalion captain checking the refugees at the gate.
+331 [D] You see the Battalion's gate captain. The gate opens on his word now, not the Prophet's.
+332 [N] Coming in? Hands where I can see them. The sheriff had six men for this gate and a town full of hungry strangers. I have forty. Nobody's been knifed in the street since we came, and the Prophet knows it.
+333 [P] The Prophet will hear whose army is keeping his door. New Canaan doesn't let the Battalion's dogs guard its flock.
+334 [N] He'd believe you, too. These people would sooner starve than kneel to the wrong master. Fine. A gate isn't worth a holy war. We'll march out by morning, and the sheriff can have his six men back.
+340 [D] You see a Battalion sergeant with a pocketful of caps, waiting for off-duty soldiers.
+341 [D] You see the Battalion's recruiter, paying the soldiers what the Republic owes them.
+342 [N] Off duty? Me too, in a manner of speaking. I was NCR once. Six years on that wall, and the Republic paid me in promises. Presper pays in caps, and his war has an end to it. I only tell the boys what nobody else will.
+343 [P] The Major will hear who's been buying his men. The Republic still hangs deserters, and the men who make them.
+344 [N] He would, too. Fleming's a hard man, and the boys know it. Fine. There's no recruiting a man who's watching the gallows. I'll be gone by morning, and you can tell the Major his wall is his again.
+150 [P] You're a long way from home, commander, and getting home gets harder by the day. Pull your men back while you still can.
+151 [N] Maybe. I've lost enough men on roads like this one. We fall back. I can't spare the men.
+160 [Pd] You bad army. Me fight you!
+161 [Pd] Me no fight. Me go 'round.
+### rvdogtn |  =  | пол по прототипу: ?
+100 [?] You return to Dogtown. The packs still roam the ruins, but so do armed men in clean fatigues, and the two give each other a wide berth.
+101 [?] A Battalion cell has staked out a block of Dogtown, feeding the strays to keep them off and paying the local scavengers to look the other way.
+102 [?] The Battalion now buys all of Dogtown's salvage at a fair price. It pays on the nail. The scavengers have stopped asking what Presper builds with the city's bones.
+110 [?] The Battalion's salvage factor is gone from Dogtown. The scavengers sell to whoever pays again... and some of them have started asking what they were selling for.
+120 [?] Fewer Battalion buyers work Dogtown's salvage now. The old traders are drifting back to the scrap heaps.
+121 [?] The last of the Battalion's men have left Dogtown. Their block is empty. Their strays have gone feral again. The city belongs to its dogs and its scavengers once more.
+### rvfabnd |  =  | пол по прототипу: ?
+100 [+/D] You return to Fort Abandon. There are more sentries on the walls than you remember, and none of them is a local face.
+101 [?] Strangers in matched fatigues have thrown up a checkpoint at the gate. They wave you through, watching your hands the whole time.
+102 [?] The fort's old banners are down. Soldiers of the Battalion drill in the yard while an officer runs the gate. The townsfolk keep their heads low and their mouths shut.
+103 [?] Fort Abandon has fallen. It is a Battalion garrison now. Gates barred, Presper's men in the doorways. Whoever ran this place answers to them, or is already dead. Taking it back would mean a fight.
+105 [D] The troops drill in regulation kit. Officers wear the two-headed bear. This is no raider band. A battalion of the New California Republic has made Fort Abandon its headquarters.
+110 [D] Fort Abandon flies no Battalion colors today. The garrison is broken. The gates are thrown wide. The fort is free again, and its people are already hauling the dead out of the yard.
+111 [D] Word of the defeat will run back down the line to Presper. His eastern strongpoint is gone, and whatever timetable he was keeping just slipped.
+120 [+/D] You're back at Fort Abandon... and something's off. The settlers are too watchful, and little knots of them stop talking as you pass.
+121 [D] Rumors are running the walls that the stores are being poisoned, that one of the claimant factions means to make a grab. Someone is stirring this fort up on purpose. Best find out who, before it blows.
+122 [?] Too late for whispers now. Roxanna is dead, knifed and left for the fort to find, and they're saying one of the claimants did it. The settlement is one wrong word from tearing itself apart. Whoever really did this wanted exactly that.
+130 [D] Fort Abandon flies your banner again, and, beside it, the Brotherhood's. Elder Traci's knights came up the eastern road in power armor and took the walls back from Presper's garrison in a single bloody morning.
+131 [D] The Battalion's dead are being hauled out of the yard. Knights stand watch on your ramparts now, and they salute you when you pass, but they take their orders from the bunker.
+140 [D] The fort's own people come out of hiding. Farmers and salvagers with crossbows and bad nerves, but they came.
+141 [D] Hollis's watch falls in beside you. "We held it once from the inside," one of them mutters. "We'll take it back from the outside."
+142 [D] The security firm's guns turn up at the gate, shotguns racked. Their contract says they protect your property. They mean to.
+143 [D] The arena's fighters shoulder in, blades out, grinning.
+144 [D] An NCR squad and a Ranger fall in on your flank. Whatever Presper's men once were, the Republic wants its fort back.
+145 [D] A Hangdog runs up with his dogs straining on their ropes. The pack remembers who stood with it.
+146 [D] Blackfoot warriors come down to fight at their chief's side, spears ready.
+147 [D] Black Canyon's gunmen ride in, owed a fight and glad to pay it.
+149 [D] Fighters from free Ouroboros are with you, one of Yvana's Vipers and a Daughter who no longer answers to Hecate.
+150 [D] The Circle's survivors come up from the old fort, weapons ready. They owe you a door; they mean to pay for it.
+160 [D] There are fresh bullet scars on the gate and spent brass in the yard. The Battalion came for the fort while you were away, and Hollis's watch was waiting for them. They pulled back east. They'll be back.
+161 [D] A Battalion banner lies trampled in the mud by the gate. Presper's men tried the walls while you were away, and the knights on the ramparts sent them back east. They'll be back.
+162 [D] The knights who held your walls are gone. When the Battalion came back, it came in strength, and the Brotherhood's detachment died at the gate.
+### rvhoovr |  =  | пол по прототипу: ?
+100 [?] You come up on Hoover Dam. The turbines still roar, but the gate watch is thinner than it was, and nobody on the wall will say where the missing men went.
+101 [?] A Battalion cell has come to Hoover Dam, buying drinks at Dusty's for tired soldiers and talking about a war that might actually end.
+102 [?] Hoover Dam's garrison is bleeding men to the Battalion. Whole squads have gone over the wall in the night, rifles and all, and some of those who stayed take Presper's caps to look the other way. Dodge counts his soldiers every morning and comes up short.
+110 [?] The Battalion's recruiters are gone from Hoover Dam. The men who stayed have stopped watching the wall for friends going over it.
+120 [?] Fewer of the dam's soldiers are slipping away to the Battalion now. The recruiters at Dusty's have gone quiet.
+121 [?] The last of the Battalion's recruiters have left Hoover Dam. The garrison is small and tired, but it's the Republic's again.
+### rvjrco |  =  | пол по прототипу: ?
+100 [?] You return to Jericho. New men with guns wait at the water plant's gate now. They pay caps by the barrel.
+101 [?] A Battalion cell has come to Jericho, buying water at the plant gate and asking the caravan drivers where they're bound.
+102 [?] The Battalion buys Jericho's water now, as much as the plant can pump, at a price no one else can match. The pumps run for Presper, and the caravans that used to carry Jericho's water to other towns stand empty in the yard.
+110 [?] The Battalion's buyers are gone from Jericho's plant gate, and the water goes wherever the townsfolk want to sell it.
+120 [?] Fewer of the Battalion's buyers wait at the plant gate now. A caravan or two is loading for other towns again.
+121 [?] The last of the Battalion's buyers have left Jericho. The water is the town's to sell again.
+### rvncan |  =  | пол по прототипу: ?
+100 [?] You return to New Canaan. Battalion men stand the gate watch beside O'Connor's deputies now, and they're the ones checking the refugees' hands for weapons.
+101 [?] A Battalion cell has come to New Canaan, offering the elders rifles against the 215 gang and order among the refugees outside the walls.
+102 [?] The Battalion keeps New Canaan's gate now. Its soldiers decide which refugees come in and which go hungry outside the walls, and O'Connor's deputies stand aside. Jeremiah tolerates it for the flock's sake; Bishop Mordecai's people call it the first good sense the town has shown in years.
+110 [?] The Battalion's men are gone from New Canaan's gate. O'Connor's deputies keep it again, and the refugees come and go as Jeremiah would have them.
+120 [?] Fewer Battalion men stand New Canaan's gate watch now. O'Connor's deputies are taking back their posts.
+121 [?] The last of the Battalion's men have left New Canaan's gate. The townsfolk keep their own door again.
+### rvproph |  =  | пол по прототипу: ?
+200 [D] You see a mild-mannered preacher holding a weeping Mormon woman's hands.
+201 [D] You see a gentle preacher who came while the protectors were raiding, and stayed.
+202 [D] You see a preacher holding a coughing plant worker's hands.
+203 [D] You see a gentle preacher outside Jericho. The plant's sick come to him after each shift.
+204 [D] You see a preacher speaking from a crate. A few ragged listeners sit at his feet.
+205 [D] The gentle preacher has moved into town. The sick, the street girls and the drunks flock to him.
+100 [N] You don't kneel. You listen for the weak spots. Then let us not waste each other with sermons. Speak.
+110 [N] Peace, traveller. You've found a frightened little flock. Their shepherd rode off to make war on strangers and left them alone. I only sit with them. I tell them there is One coming who does not abandon his people to raid and ruin. Who gathers *all* the lost under one roof, and shuts the door against the night for good. Would you like to hear of him?
+113 [N] Peace, traveller. They walk out to me from the plant, coughing, used up. Jericho takes their lungs and pays them in water. I only sit with them. I tell them there is One coming who does not spend his people like coal. Who gathers *all* the lost under one roof, and shuts the door against the night for good. Would you like to hear of him?
+114 [N] Peace, traveller. You'll have heard. Their prophet came home with his rifles, and his flock remembered whose they were. But Jericho is full of people no shepherd ever counted. The sick from the plant. The girls on this street. I sit with them now. There is One coming who counts every one of them. Would you like to hear of him?
+120 [N] Ah. You heard the recruiter's cadence under the psalm. You're no lamb. A pity. I do my finest work on the frightened. What do you want of me?
+130 [N] Yes. I am the voice that keeps Presper's house from flying apart. Brotherhood, Enclave, deserter, all of them made brothers by one faith. You imagine I deceive these people. I do not. I give them the only thing this dead world withholds. A reason the suffering *means* something. A savior at the end of it. // Take your factions, your medicines, your little kindnesses. None of them ever made a grieving woman unafraid to die. My word does. Belief is the last real power left standing. I am simply the last man honest enough to wield it.
+140 [N] ...No. No, they don't... they *need* it, you've taken the only... You've made them *see*. [He flees.]
+150 [N] So you'd rather spill blood than hear the good word. Then let the faithful show you what belief is worth. I'll pray for you. I always do.
+160 [N] Bless you. Bless you for leaving the frightened their comfort. Even a lie, if it's kind, is kinder than your cold little truths. Go in peace. When the door shuts against the night, there will have been a place set for you too.
+101 [P] I know what you are. You're a cult's prophet, the man who keeps its faithful believing.
+105 [P] [Say nothing.]
+111 [P] That "comfort" has a recruiter's cadence under it. Word for word. Who sent you to these people?
+112 [P] [Let him preach, and move on.]
+131 [P] [Show the flock what their savior really is: the plague, the fraud, the poisoned faithful.]
+132 [P] Then we finish it, here.
+133 [P] [Walk away. Leave him his flock.]
+141 [P] [Leave.]
+161 [P] Enjoy it while it lasts.
+134 [P] [Ask the flock, out loud, what their savior has ever healed.]
+106 [Pd] You fake holy man. Me fight you!
+### rvquart |  =  | пол по прототипу: ?
+100 [N] Road's closed, wanderer. Battalion business. Keep walking, and we both live to see nightfall.
+101 [P] Those crates arm the Battalion's war. Not one more reaches the front.
+102 [P] Here's the deal, quartermaster. Turn this convoy around and disappear, or I make sure the caravan roads from here to the coast learn exactly where the Battalion's supply lines run. You'll be hunted before you reach the next waystation.
+103 [P] [Eye the crates.] Or... pay me to forget I saw this convoy, and we both walk away richer.
+104 [P] Battalion business. Not mine. [Leave.]
+110 [N] You've no idea what you've just cost them. Or me. [By the hour's end the crates lie scattered down a dry wash, and the front goes hungry a while longer.]
+111 [P] [Leave.]
+112 [N] You've no idea what you've just cost them. Or me. [By the hour's end the crates lie scattered down a dry wash, and the front goes hungry a while longer. The footlocker from the east road lies among them, and you take it back.]
+120 [N] Ha! Smartest thing anyone's said to me all week. The Battalion never misses what it doesn't know it lost, and neither will you. Off you go.
+121 [P] A pleasure. [Leave.]
+130 [N] Then you die on this road with the rest of the fools who thought they could starve the future.
+131 [P] [Fight.]
+200 [D] You see a Battalion quartermaster.
+201 [D] You see a man in BoS plate over NCR fatigues, checking a convoy's manifest. He feeds Presper's coalition.
+105 [N] You're the one who's been sniffing my shipments back at that fort. Traced the cutting agent in their larder to my wagons, did you? Efficient. Then you already know what I move and why. What is it going to be?
+140 [N] The footlocker on the east road. Yeah, my outriders cleared it. Salvage rights, far as the Battalion's concerned. It's packed on a wagon three back. You want it, we can talk... or you can try your luck.
+141 [P] It's not worth a firefight over one crate, quartermaster. Hand it back and we both keep our powder dry.
+142 [P] Then I'll take it off your wagons myself.
+143 [P] [Let it go.]
+144 [N] [A footlocker thumps down at your feet.] Fine. One crate's not worth bleeding my escort over. Take it and clear the road.
+106 [P] [Nod at the wagons.] Your convoy stripped a cache back down the east road. I have come for what you took.
+900 [Pd] Me go now.
+901 [Pd] Me take wagons. Fight!
+7500 [Pd] You give me caps. Me forget wagons.
+7501 [Pd] You took my box! Give back!
+7502 [Pd] Then me take box. Fight!
+7503 [Pd] Me rich. Bye.
+### rvrecr |  =  | пол по прототипу: ?
+200 [D] You see an easy-smiling man working the crowd, remembering names.
+201 [D] He calls himself an organizer, though the story keeps changing. He courts the people this town overlooks.
+100 [N] Ah. You've been to the fort, haven't you? Or somewhere like it. You have that look, the one that's stopped believing the nice version. Talk, then. I've nothing to run from and nowhere to be.
+110 [N] There you are! You've got the walk of someone this place never made room for, am I wrong? I represent people who make room. Who look at the ones a town forgets and say, come and be someone. Shall I tell you about it?
+120 [N] There it is. You caught the seams. Most don't. They're too busy being flattered. You're not a mark, then. Pity. You'd have been a wonderful one. So, what can I do for you?
+130 [N] Yes. I'm the one they'll call the Recruiter, when they finally have a name for me. I don't take these people. I offer, and they run to it. Because Presper offers a reason to matter, which none of your factions ever bothered to. You call it a lie. I call it the only mercy left out here. I have made more men whole with a promise than your medicine ever did with a needle.
+140 [N] Belief. You turned their faith. That's... that's a crueler trick than any of mine. [He's gone into the press of bodies.]
+150 [N] So it's the loud, stupid way. A bullet's never changed a believer's mind, friend. But you're welcome to try teaching me otherwise.
+160 [N] Now *that* is a wise head. Leave the man his work and the world its comforts. When Presper's day comes, and it comes, remember there was a place for you in it. There always was. Go on, then. I've a town to make whole.
+101 [P] I know what you are. You're a recruiter, and you're out here turning towns.
+105 [P] [Say nothing.]
+111 [P] Something about that pitch is rehearsed. Word for word. Who taught it to you?
+112 [P] [Let him talk, and move on.]
+131 [P] [Expose him: turn the people he's courting against him.]
+132 [P] Then we finish it, here.
+133 [P] [Walk away. Let him work.]
+141 [P] [Leave.]
+161 [P] Don't push your luck.
+300 [N] Ah. So it *is* you. Let me be honest, friend. I did not come to this crossroads by chance. I came for *you*. Word of your works reached a man named Coleridge, who took it to Presper himself, who sent me to find you. // We do not court the forgotten this time. This time we court a *force*. You have made the wasteland fear the sound of your name. Do you have any idea how rare that is? How *useful*? Presper is building a thing that will outlast the sun, and there is a seat in it shaped exactly like you. Shall I tell you what it offers?
+301 [P] I'd like to know what the Battalion offers.
+302 [P] I don't take orders. Not from Presper, not from anyone.
+303 [P] You're a recruiter. I think I'll end you instead.
+305 [N] Good. *Good.* Then hear the single condition, for Presper opens his hand not to a name, but to a proven hand. I keep people at Fort Abandon, doing the slow work of turning that fort to us from the inside. // Go to them. Tell them the Recruiter sent you, and lend them your hand. Further what they are building, don't break it. Do that, and I will take your name to Coleridge with my own mouth. Should the fort's Fifth Column already be scattered, then simply let your legend grow blacker still, and return to me regardless.
+306 [P] [Consider it done.]
+307 [N] Of course. A force does not leap at the first hand extended to it. The offer will not expire. Presper is patient, and I have learned patience from him. When the loneliness of your own power grows heavy on you, and it will, you will remember where the door stands. We will speak again.
+308 [P] [We'll see.]
+310 [N] Not yet. My people at Fort Abandon have sent me no word of you, and I would have heard if you had lent them your hand. Go and *do* the thing I asked. Further their work at the fort. Or, if that door is already closed to you, let your legend grow so black even Coleridge cannot look away. Then come back, and we will finish what we've begun.
+311 [P] [Fine.]
+315 [N] There it is. People speak your name now the way they once spoke of the bombs. Friend, you are one of us. I have already sent word up the line. Coleridge will know your name before you ever reach him, and Presper soon after. When the day comes to choose your side, at the Crater, at the end of all things, you will find your place already prepared. Warm. Waiting. Welcome to the future. It has been expecting you.
+316 [P] [I won't forget this.]
+320 [N] The vouched one. Coleridge's word for you travels ahead of you these days. Presper's door stands open. Walk through it whenever you are ready. We will be waiting on the far side of the end.
+321 [P] [Good.]
+106 [Pd] You bad-army talk man. Me stop you!
+330 [Pd] Me join! Me be somebody big!
+331 [Pd] No. Me not want join.
+309 [N] Back again, friend. The offer's still where I left it. I don't withdraw it and I don't raise the price. Say the word when you're ready.
+### rvresbuy |  =  | пол по прототипу: ?
+100 [D] You see a buyer in a sealed radiation suit haggling patiently over the slave pens.
+110 [N] Looking to sell? No? Then you're in my light.
+111 [P] You don't buy like a trader. You buy like a quartermaster.
+112 [P] Oh, sorry. I'll get out of your light.
+120 [N] Careful. Some questions get answered by people who don't use words.
+121 [P] Hey, everybody! Your new friend here isn't buying for a stall. He's buying for an army.
+122 [P] Then we finish it, here.
+130 [N] [Heads turn across the trade post. He backs off.] Fine. Fine. Plenty of other pens in the wasteland.
+### rvresv |  =  | пол по прототипу: ?
+100 [?] You return to the Reservation. At the trade post, new faces work the slave pens, armored against the radiation and standing like soldiers.
+101 [?] A Battalion cell has slipped in among the slave traders at the Reservation's trade post, buying where the Legion's men sell and asking about everyone who passes through.
+102 [?] The Battalion runs the Reservation's slave trade now. The Legion's dealers are gone from the trade post; Presper's men sell the ghouls their labor, and the ghouls, who need the hands, have stopped asking where it comes from.
+110 [?] The Battalion's dealers are gone from the Reservation's trade post, and the pens are back in the hands of whoever the ghouls will buy from.
+120 [?] Fewer of the Battalion's dealers work the trade post's pens now. The old traders are drifting back to their stalls.
+121 [?] The last of the Battalion's dealers have left the Reservation's trade post. The pens belong to the old traders again.
+### rvscout |  =  | пол по прототипу: ?
+110 [F] Battalion business. Move along.
+200 [F] Keep walking.
+201 [F] Nothing to see out here.
+202 [F] Note the time. Note the direction.
+### rvscrib |  =  | пол по прототипу: ?
+200 [D] You see a precise figure in a scribe's coat, checking the launch crew's work.
+201 [D] This is the Battalion's chief scribe, archivist and weapons-lab director. Everything here answers to his ledger.
+100 [N] You shouldn't be on my pad. But since you are, nothing here is cruelty. The wasteland is chaos. Thirty years of little kings and their little wars. Your NCR and your Brotherhood squabble over ruins. Presper offers what none of you will. An END to it. A single order, imposed once and cleanly. The strain, the rocket, these are instruments. Regrettable, but they close the ledger for good. I sleep quite well.
+110 [N] ...No. Show me the... [He reads it a third time.] An order that rests on a lie is not order. It is only slaughter with better paperwork. And I... I balanced the slaughter against the mercy. If there is no mercy... Then I have been the instrument, and he the chaos. Go. Take the pad, take the codes. I have a rocket to make certain never flies. That much of the ledger I can still close myself.
+120 [N] Then you're simply one more variable I'll resolve. Do close the door behind you. The noise upsets the crew.
+101 [P] [Show him the proof.] The cure is a fraud. Presper poisoned his own faithful. There is no mercy at the end of your ledger. Only the dying.
+102 [P] Then this ends here, on your pad.
+103 [P] I'm going.
+104 [Pd] You talk too much. Me hit you.
+105 [P] Your ledger has a cure on one side and a plague on the other. Have you ever seen the cure work? Not the reports. The people.
+112 [N] The trials were Presper's. The reports were Presper's. I never... An order that rests on a lie is not order. It is only slaughter with better paperwork. And I balanced the slaughter against the mercy. If there is no mercy... Then I have been the instrument, and he the chaos. Go. Take the pad, take the codes. I have a rocket to make certain never flies. That much of the ledger I can still close myself.
+111 [P] [Leave him to it.]
+121 [P] Sure. I'll close it.
+### scacccmp | Mission Control Console = Консоль управления полётами | пол по прототипу: ?
+102 [D] The faded label next to the monitor seems to read "Mission Control".
+150 [D] You have entered legitimate Mission Control Access Codes.
+230 [N] Recovering from emergency shutdown... Performing hardware diagnostics... errors found.  Checking for local boot routine... found. Checking network connectivity... no connection found. Boot? Y/N
+231 [P] [Yes]
+232 [P] [No]
+260 [N] The screen is just showing static. The power is off.
+261 [P] [Leave and find a way to restore power]
+290 [N] [The computer hums and grunts] ...Boot successful. Login?
+291 [P] [Login as Dr. Willem Clark]
+292 [P] [Administrator Override]
+293 [P] [Login as Guest]
+294 [P] [Hack the Mainframe]
+295 [P] [Exit]
+296 [P] [Login as Hadrian Voigh]
+297 [P] [Login as Robert Taylor]
+320 [N] Login?
+321 [P] [Login as Administrator]
+350 [N] Welcome to Bloomfield Space Center Network. Command?
+351 [P] [Workstation Details]
+352 [P] [Enter Access Codes]
+353 [P] [Logoff]
+354 [P] [Hack Access Codes]
+355 [P] [Mission Control Status]
+380 [N] Workstation ID: Mission Control Access Codes
+381 [P] [Back]
+410 [N] Guest login refused. This station is for registered use only. Last Login: 00PJ@BSCnet:HQ
+440 [N] Access denied.
+470 [N] B.O.M.B.-001 target coordinates: NOT LOADED. Source telemetry not recovered.
+471 [N] B.O.M.B.-001 target coordinates: LOADED. Guidance target lock acquired. OK.
+472 [N] B.O.M.B.-001 target coordinates: LOADED. OK.
+483 [N] B.O.M.B.-001 target coordinates: NOT LOADED. No target lock. Coordinates must be recovered from the computer core of B.O.M.B.-002, down in the Grand Canyon to the southwest.
+473 [N] Hermes-13 engine fault detected. NOT OK. Hermes-14 engine in running state. OK.
+474 [N] Hermes-13 engine fault detected. NOT OK.
+475 [N] Hermes-13 engine in running state. OK.
+476 [N] Hermes-13 fuel tanks empty. NOT OK. Hermes-14 fuel tanks 52% full. WARNING! ONE-WAY TRIP.
+477 [N] Hermes-13 fuel tanks empty. NOT OK.
+478 [N] Hermes-13 fuel tanks 49% full. WARNING! ONE-WAY TRIP.
+479 [?] Mission Control Launch Codes absent. NOT OK.
+510 [?] Mission Control Launch Codes on file. OK.
+511 [?] Docking Clamp Control unreachable at Launchpad 01. Please perform an onsite check. NOT OK.
+512 [?] Docking Clamp Control responding. OK.
+480 [P] [Continue]
+481 [P] [Load the B.O.M.B.-001 coordinates recovered from the B.O.M.B.-002 core]
+484 [P] [Radio your rail crew: rail a consignment of rocket-grade fuel from the Boulder depots down to the Hoover Dam railhead, then wagon it the last stretch to Bloomfield.]
+485 [P] [Send word to Fort Abandon: muster a wagon convoy and haul the fort's old fuel stores to Bloomfield.]
+486 [P] [As leader of the Blackfoot, call up a brahmin caravan to freight fuel drums from Boulder to Bloomfield.]
+487 [N] Five days pass. The locomotive runs the fuel down to the Hoover Dam railhead, and a wagon team carries it on to the pad. Hermes-13 fuel tanks 49% full. WARNING! ONE-WAY TRIP.
+488 [N] Ten days later, the convoy from Fort Abandon rolls in, and the tanks take everything it carried. Hermes-13 fuel tanks 49% full. WARNING! ONE-WAY TRIP.
+489 [N] Two weeks on, the Blackfoot caravan brings its drums onto the pad without a single loss. Hermes-13 fuel tanks 49% full. WARNING! ONE-WAY TRIP.
+496 [P] [Put your name on it as a caravaneer: organize a caravan to run the fuel to Bloomfield yourself.]
+497 [N] You call in your road contacts. A caravan forms, takes on the fuel, and twelve days later delivers it to the pad. Hermes-13 fuel tanks 49% full. WARNING! ONE-WAY TRIP.
+499 [D] The console's service bay takes the B.O.M.B.-002 memory slab with a clunk. The drive chatters, and the slab stays in the machine.
+498 [N] Hermes-13: LAUNCHED. Launchpad 01: VACANT. Flight telemetry: NO SIGNAL.
+356 [P] [Query: Hermes-XIII Launch Authorization]
+490 [N] HERMES-XIII LAUNCH AUTHORIZATION REGISTRY: Main engine ignition requires a two-part authorization sequence. NO LOCAL COPY RETAINED. Custodian of record: Dr. Willem CLARK, Chief Scientist, Nuclear Ordnance R&D, Los Alamos Nuclear Testing Facility, NM (cross-ref: "the Reservation"). NOTE (10/2076): facility placed on reserve status, personnel roster frozen. Direct all authorization requests to the custodian of record.
+29001 [D] You load the recovered B.O.M.B.-001 coordinates into the flight computer.
+29002 [D] You repaired Hermes-13's engine fault.
+29003 [D] Hermes-13 fuel tanks filled.
+298 [P] [Enter the Mission Control access codes you obtained at Boulder.]
+495 [P] [Attempt a field repair of the engine fault yourself.]
+491 [N] Control assembly accepted. Maintenance units seating replacement in engine controller... fault cleared. Hermes-13 engine in running state. OK.
+492 [N] The fault is buried in the engine's control logic, but the architecture is old and simple. You strip the burnt controller down and rebuild the dead stage by hand. After a long while, the board comes back green. Hermes-13 engine in running state. OK.
+493 [N] The engine controller is fried past hand-repair. It needs a compatible replacement part, hardened pre-war work with no delicate microchips. Word is the old Poseidon industrial sites used that sort of gear.
+494 [P] [Have the maintenance bots seat the salvaged Poseidon control assembly.]
+500 [P] [85% output: query the deep ground-control archive.]
+501 [N] ARCHIVE (HIGH-POWER PARTITION). Most recent event log: full pre-launch sequence, Pad B, vehicle HERMES-14: cold-start authorization accepted under override credentials, crew ingress logged at fifteen souls, ascent nominal, docking confirmed by relay: TARGET B.O.M.B.-001. Four ground personnel retained on-site post-launch. Prior entry: 176 years of automated station-keeping beacons.
+502 [P] [Jack the electronic lock pick into the console's maintenance port and let it hammer the access layer.]
+### scbatt | Battalion Trooper = Боец батальона | пол по прототипу: ?
+100 [D] You come across a soldier clad in unfamiliar advanced armor.
+101 [D] You spot a soldier in an enigmatic suit of advanced armor, adorned with an unfamiliar insignia on the breastplate.
+102 [D] The combat armor being worn boasts impressive features like gas and radiation filtration, along with enhanced night vision goggles.
+103 [+/F] CONTACT!
+104 [+/F] Someone is sneaking around!
+105 [+/F] DIE, IDIOT!
+106 [+/F] You dirty little rat!
+107 [+/F] The turrets! The turrets have turned on us!
+200 [F] You! It's your kind that brought ruin upon this once great nation.
+201 [F] You're done for.
+202 [F] Captain Pierce is a badass.
+203 [F] Got a light? Oh, never mind. I've got one.
+204 [F] Who the...? *zzzztt*
+205 [F] Apologies, no time for idle talk.
+206 [F] Have you met the Doctor yet?
+207 [F] *zzzztt*
+208 [F] Nothing personal, but I don't trust your face.
+209 [F] When in doubt, just empty the magazine.
+210 [F] We're not known for our tidiness.
+211 [F] You can never have too much ammo.
+212 [F] Even smart bombs have their bad days.
+213 [F] Nothing that an airstrike couldn't solve.
+214 [F] *zzzztt* Copy, over. *zzzztt*
+29001 [D] You wiped out the launch pad's security bots and guards.

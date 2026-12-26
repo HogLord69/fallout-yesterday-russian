@@ -1,0 +1,1 @@
+{100}{}{You find a lonely street lamp in the middle of nowhere. There's a loud drunk and a crate of beer nearby.}

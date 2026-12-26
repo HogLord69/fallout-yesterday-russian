@@ -1,0 +1,346 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Agnes=Агнес; All=Все; Back=Назад; Banshee=Банши; Beatrice=Беатрис; Blood=Кровь; Brotherhood=Братство; Can=Банка; Crazy Bitch=Безумная стерва; DONE=ГОТОВО; Daughter of Hecate=Дочь Гекаты; Doctor=Доктор; Dome=Купол; Don't=Не пасс; Donald=Дональд; Done=Готово; Energy Weapons=Энергооружие; Field=Поле; Goddard=Годдард; Good=Хорош; HELP=ПОМОЩЬ; Hecate=Геката; Intelligence=Интеллект; Jackal=Шакал; James=Джеймс; Larsen=Ларсен; Leave=Выйти; Machine=Машина; Mine=Шахта; Name=Название; None=Нет; People=Люди; Perception=Восприятие; READY=ГОТОВ; Repair=Ремонт; Scaffolding=Строительные леса; Science=Наука; Small Guns=Лёгкое оружие; Strength=Сила; The=Автомобиль; Well=Колодец; You=Вы
+### bdbanshe |  =  | пол по прототипу: ?
+100 [D] You see a thin raider with a receding hairline and cold, clever eyes.
+102 [D] You see Banshee, the Jackals' chief: lean, sharp-eyed, and fussing with his thinning hairline.
+200 [N] Ah, it seems a short-hair from Larsen's camp has decided to pay us a visit. Name?
+601 [P] <DUDENAME>.
+602 [P] None of your business.
+603 [P] Short hair? At least I've still got hair, chief.
+210 [N] What the hell brings you to my humble camp of cannibals?
+901 [N] Word travels even to my hills. The Dome has no love for you. How intriguing. Speak. Let us see what you are made of.
+902 [N] The Dome's own darling, at my fire. They sing your name down in that glass coffin, don't they? That makes you my enemy. Be quick, before I remember it.
+903 [N] Now here is a rare guest. The wasteland's own bogeyman, come to sit at my fire! We shall be great friends, you and I... or you will be the most interesting enemy I ever make. Sit. Talk.
+904 [N] Your reputation precedes you, and it is a black one indeed. Good. I have never had any use for the clean. Speak, kindred spirit.
+905 [N] Ah. One of the *shining* ones. How damn disappointing. You will lecture, I will yawn, and in the end one of us will try to kill the other. Well? Speak, paragon.
+604 [P] Larsen heard you intercepted a shipment of RadAway. He wants five units of it.
+605 [P] That bald spot's getting hard to miss, chief. Ever think of a crown? Might cover it.
+610 [P] Uh, nothing. I'll be going.
+220 [N] Wants? What a lovely choice of word. Let me think... yes. In the interest of our precious friendship, I, Banshee, will graciously part with five units of RadAway for good old Larsen. Here. (He hands you five bags.) Take them to him right away, would you? Chop chop!
+606 [P] Hold on. These don't look right. The color's off. This isn't like any RadAway I've seen.
+607 [P] "Chop chop," eh? [You let your hand drift to your weapon.]
+230 [N] Our respected wise woman, and camp whore, Crazy Bitch inspected every bag herself. You'll take her word, or a strung-out soldier's? But please. If you're so certain, take a dose yourself. Right now. Find out.
+608 [P] [Inject a little of it into your arm.]
+609 [P] ...Fine. I trust you. I'll take it to Larsen.
+240 [N] (A warm, heavy wave rolls up your arm. Your eyelids drag and your knees want to fold. It passes, slowly. That was no RadAway. It's a sedative, and a heavy one.) Enough of this to drop a grown man where he stands. Five bags of it, in a camp of half-starved soldiers who'll gulp it gratefully. They'll sleep. And then they'll feed us for a season. Now, are you going to be a problem, short-hair, or a good little errand-boy?
+250 [N] Well, well. You survived, you bastard. Thanks to you, we have more meat than we can eat before it turns, and no pesky alliance left to slow us down. Your reward? I let you walk out of my camp with your skin still on. And do not come back.
+611 [P] So be it.
+612 [P] You used me, you balding motherfucker. You're going down.
+260 [N] You were warned not to come back here, short-hair. Time for dessert.
+261 [P] [Defend yourself.]
+270 [N] HAHAHA! Ah, lovely. Larsen saw fit to send me a retard. Dance for me! Dance!
+650 [P] [Dance.]
+651 [P] You're ugly.
+652 [Pd] Your shiny head is scary.
+271 [N] Ah ha ha! You are, by far, my favorite of Larsen's men. Now, tell me. What did he send you here for?
+653 [Pd] Larsen want RadUhway.
+280 [N] Fun time is over, I suppose. Yes, five units of RadAway for Larsen. Here. (He hands over five bags.)
+654 [Pd] Ugh! Smell funny!
+655 [Pd] RadUhway sloshy! Slosh, slosh, slosh! [Walk away shaking the bags.]
+900 [Pd] Me go now.
+660 [P] [Look him over, slowly.] They say a chief's strength lives in his hair. Yours must be... considerable.
+661 [N] Considerable. The strongest in the pack wears it longest. The pack knows. The tribes know. (He holds the tent flap open.) Come tell the chief more about his hair.
+662 [P] [Follow him into the furs.]
+663 [P] Another time, chief. Keep the mane brushed for me.
+664 [N] (The furs smell of smoke and dog and blood. What follows is rough, wordless, and quicker than his swagger promised. After, he sprawls across the bedding, hugely pleased with himself, and becomes something no Jackal has ever accused him of being: talkative.) The pack will know you, long-hair. The chief's guest walks where she wants. You have good taste in strength.
+665 [N] (The furs smell of smoke and dog and blood. He is exactly what the camp promised: a hard, filthy, biting animal of a man, sharp teeth at your shoulder. When it's finished he lies back panting, hugely pleased, and becomes something no Jackal has ever accused him of being: talkative.) The pack will know you, long-hair. The chief's guest walks where she wants. You have good taste in strength.
+666 [N] The soldier-men. Larsen's starving dogs. They begged the pack for their precious medicine... and the pack *gave* it. The Hecate woman cooked it special. They drink, they sleep... and then the pack eats. Clever chief. Say it.
+667 [N] The dome. The buried den full of soft ones in their white skins. Meat for a whole winter of winters! The doors will open. Doors always open, long-hair. The pack just has to stay hungry longer than the meat stays clever.
+668 [P] [Leave the tent.]
+669 [P] So talk, chief. What's the pack's next feast?
+670 [N] (The pack rings you three deep, until their chief barks once and the spears come down. He circles you, unhurried.) Not meat yet, this one. Speak, long-hair. What does a woman want, walking *into* the pack on her own legs?
+671 [P] Wrong camp. I'll show myself out.
+110 [F] Look what wandered in. Boys... dinner!
+7500 [Pd] [Shamble off.]
+7501 [Pd] Me in wrong camp. Me go.
+9000 [?] Cannibals! Beatrice eat people before. Only bad ones. You eat good ones?
+### bdbillie |  =  | пол по прототипу: ?
+100 [D] You see a wiry twelve-year-old girl with a card-sharp's eyes.
+110 [D] Billie is twelve and mean as a cornered cat. She keeps rolling a bottlecap through her fingers.
+210 [N] You look like somebody with caps to lose. Bet you a cap I can guess the card you're thinkin' of. Easy money. For me.
+211 [P] Okay, go on, then. Guess.
+212 [N] (You think of a card. She names it dead wrong, insists you must've *changed* it, cites three rules she just made up, and somehow you're a cap lighter.) Pleasure doin' business. Come back when you got more caps and less sense.
+610 [P] [Leave them to it.]
+616 [P] Not today, kid.
+900 [Pd] Me go now.
+9800 [Pd] Okay. Me think of a card.
+9801 [N] (She names a card. You tell her that isn't it. She starts to say you must have changed it, then stops and really looks at you.) You don't remember which one you picked, do you? That's no good. That's not *winnin'*. That's just takin'. (She flicks the cap back to you.) Keep it. Come find me when you got somethin' I gotta actually work for.
+9802 [Pd] You a good kid.
+### bdbosknt |  =  | пол по прототипу: ?
+102 [D] You see a Brotherhood of Steel Knight.
+200 [F] The panels in this place are lessons. Presper hoarded them. We will share them.
+201 [F] The reactor's still warm. Whoever built this knew their craft.
+202 [F] ZAX has forgotten more than the bunker remembers. We tread carefully around it.
+203 [F] Careful with that console. It's older than the Brotherhood itself.
+204 [F] A whole dome of working pre-war tech, and it nearly fell to a madman.
+205 [F] Elder Brixley was right to send us. This is worth a dozen field victories.
+206 [F] Don't touch anything you can't name, wastelander.
+207 [F] I could spend a lifetime in these labs and die happy.
+208 [F] We catalog, we preserve. That is the creed, right here.
+209 [F] The scientists cooperate. They'd rather serve knowledge than a dead man's ego.
+210 [F] Feels like a cathedral, doesn't it? All this old machinery.
+211 [F] Half these systems, I've only ever read about. Now I get to lay hands on them.
+212 [F] We hold this Dome for the Brotherhood, and for whatever comes after us.
+213 [F] Keep clear of the reactor housing unless you fancy glowing in the dark.
+214 [F] The AI watches everything. Unnerving. But it's on our side now, more or less.
+### bdbospal |  =  | пол по прототипу: ?
+102 [D] You see a Brotherhood of Steel Paladin.
+200 [F] This Dome is under Brotherhood protection. State your business.
+201 [F] Move along. The scientists are not to be disturbed.
+202 [F] I hold this door. That is all you need to know.
+203 [F] Keep your weapon holstered inside the perimeter.
+204 [F] We took this place clean. Let's keep it that way.
+205 [F] Nothing gets past me that shouldn't.
+206 [F] The Brotherhood keeps its word and its posts.
+207 [F] You're free to look. You are not free to touch.
+208 [F] Stay where I can see you, wastelander.
+### bdbossc |  =  | пол по прототипу: ?
+102 [D] You see a Brotherhood of Steel Scribe.
+200 [F] Hm, the archives here... centuries of research, and almost none of it copied.
+201 [F] I've been cataloging the plague data for a week. It will take a year.
+202 [F] So much knowledge, so very nearly lost to one man's obsession.
+203 [F] ZAX indexes faster than I can transcribe.
+204 [F] A disk recovered is knowledge saved.
+205 [F] The Boulder scientists were doing real work here. We mean to finish it.
+206 [F] Knowledge must be preserved. That is why we came.
+207 [F] Do not disturb the terminals. This data is irreplaceable.
+208 [F] I have found references to programs the bunker never dreamed of.
+209 [F] Presper used these labs to build a weapon. We will use them to understand one.
+210 [F] A scribe could lose herself in an archive like this.
+211 [F] The reactor logs alone will keep the bunker's engineers busy for years.
+212 [F] We answer to Elder Brixley, and Elder Brixley answers to the creed.
+213 [F] Careful. Some of what's stored here was never meant to leave a sealed room.
+### bdcode |  =  | пол по прототипу: ?
+100 [D] You see a row of reclined wall-beds with eye-cups on jointed arms.
+102 [D] You see the CODE rig: couches with eye-cups that beam data into the eye. It reads READY.
+200 [N] HELLO. SCAN RUNNING... SCAN DONE. NEURAL PATHING DEFECT DETECTED. THIS UNIT CAN REPAIR IT. (The chair unfolds itself, pats its own seat with a little mechanical arm, and waits.) SIT? YES? SIT.
+201 [N] (You sit. The cups come down over your eyes, and the whole world goes white. Warm white, like the inside of a blanket. Something in your head that was always tangled gets... untangled.) REPAIR COMPLETE. HAVE A NICE DAY. (You stand up. The thoughts come easier now. They line up and wait their turn instead of all shouting at once. You know more words. You know that you know more words.)
+620 [Pd] Okay. Machine fix head. [Sit in the chair.]
+621 [Pd] No! Machine no eat my head! [Back away.]
+210 [N] VISUAL STANDARD INTERFACE v9.61 -- BOULDER DOME COGNITIVE SCIENCES. ARCHIVE COURSES / DIRECT INTERFACE / DIAGNOSTICS. READY.
+220 [N] ORIENTATION: This facility developed CODE, Challenge, Opportunity, Discipline, Ethics, a behavior-and-learning technology carried on the Visual Standard optical protocol. Begun for coma and seizure patients; matured aligning robobrain candidates; weaponized against Communist brainwashing; and in its gentlest form, the fast-stream tutor you are looking at. The wrist-unit you carry has a cousin of this interface in it. WARNING (mandated, Colorado Statute 44-12): long-term direct-interface use is associated with visual artifacts, seizure events, and retrograde overwrite. The archive courses carry no such warning.
+230 [N] ARCHIVE COURSES: screen, keyboard, and six honest hours apiece. No optical streaming, no listed side effects. What you learn arrives slowly, and it stays. A small archive-maintenance fee applies per course. CATALOG: Foundations of Pre-War Science. Dome Systems Maintenance. Field Medicine for Technicians.
+231 [N] (Six hours of coursework: lectures by professors two centuries dead, problem sets that mark themselves, a final that congratulates you in a burst of confetti pixels.) COURSE COMPLETE: FOUNDATIONS OF PRE-WAR SCIENCE.
+232 [N] (Six hours of pumps, filters, load balancing, and the immortal first law of maintenance: it is always the gasket.) COURSE COMPLETE: DOME SYSTEMS MAINTENANCE.
+233 [N] (Six hours of splints, pressure points, and cheerful pre-war illustrations of injuries you hope never to meet.) COURSE COMPLETE: FIELD MEDICINE FOR TECHNICIANS.
+234 [N] ARCHIVE FEE REQUIRED: ONE HOLODISK, BLANK OR EXPENDABLE.
+631 [P] Enroll: Foundations of Pre-War Science. (1 holodisk)
+632 [P] Enroll: Dome Systems Maintenance. (1 holodisk)
+633 [P] Enroll: Field Medicine for Technicians. (1 holodisk)
+240 [N] DIRECT INTERFACE: the eye-cups, the white flash, and a discipline installed in minutes instead of months. EFFICACY: EXCELLENT. CUMULATIVE NEUROLOGICAL COST: DOCUMENTED. Repeated sessions correlate with visual artifacts, seizure events, and retrograde overwrite. The more you streak, the more the interest compounds. The mind, the manual notes, was not designed for write access.
+241 [N] DISCIPLINE MENU.
+250 [N] (The cups come down, the world goes white, and knowledge arrives: not learned, *delivered*. You surface gasping. It's there, all of it, in handwriting that isn't yours.) SESSION COMPLETE. THANK YOU FOR CHOOSING VISUAL STANDARD.
+641 [P] I understand the risks. Show me the disciplines.
+642 [P] Applied Sciences. (+Science)
+643 [P] Systems Engineering. (+Repair)
+644 [P] Trauma Medicine. (+Doctor)
+645 [P] Marksmanship Conditioning. (+Small Guns)
+646 [P] Directed-Energy Doctrine. (+Energy Weapons)
+647 [P] Target-Acquisition Rewiring. (+1 Perception, once. The menu entry has three warning glyphs.)
+648 [P] Cognition Scaffolding. (+1 Intelligence, once. The menu entry has four warning glyphs.)
+400 [F] The walls are breathing. The walls are breathing!
+401 [N] (Something goes wrong on the way out of the white. The room fills with things that are not there: pre-war students at the couches, a lecturer made of static, your own hands trailing afterimages like wet paint. It takes minutes to end. When it does, the machine prints, in small type:) ARTIFACT EVENT LOGGED. HYDRATION RECOMMENDED.
+402 [F] Your muscles seize all at once...
+403 [N] (All your muscles fire at once, and you come to on the floor beside the couch with a bitten tongue and your heart going like a trip-hammer. The screen has the decency to look concerned:) SEIZURE EVENT LOGGED. THIS UNIT RECOMMENDS AGAINST FURTHER SESSIONS TODAY. OR THIS WEEK.
+404 [F] ...what was I just thinking about?
+405 [N] (You surface from the white and something is *missing*. You can feel the hole but not what filled it. Some skill you'd earned the slow way has been partly written over. The machine prints:) RETROGRADE OVERWRITE EVENT LOGGED. THE MANUFACTURER APOLOGIZES FOR ANY INCONVENIENCE.
+260 [N] DIAGNOSTIC: neural instability LOW. Residual flicker in the visual field is normal and will pass. You may resume sessions... the machine pauses... if you must.
+261 [N] DIAGNOSTIC: neural instability ELEVATED. Expect artifacts: lights that aren't, voices from empty couches, small absences. RECOMMENDATION: rest. Days of it.
+262 [N] DIAGNOSTIC: neural instability SEVERE. STOP. No further sessions. Stay away from the eye-cups, stay near people you trust, and let the mind knit. It will knit. But the next flash may cost you something with a name on it.
+270 [N] ALIGNMENT SUITE. A mind moved into a robobrain wakes with nothing to hold it but the surgeon's defaults. An ALIGNMENT PROFILE gives it something to hold, a bond to its keeper, and a reason to want the body it wakes in. The profile is built here and read by the surgery suite next door, one profile per patient. Requirements: a working grasp of the Visual Standard parameters, two holodisks of scratch storage, three hours.
+271 [N] ALIGNMENT PROFILE LOADED. The surgery suite will read it on the next extraction. One profile, one patient.
+272 [N] (Three hours of numbers: a mind's worth of small preferences, written out in light. The disks spin up, fill, and stop.) ALIGNMENT PROFILE BUILT AND LOADED. The surgery suite will read it on the next extraction.
+273 [N] (You feed the scrap to the scanner a line at a time. The archive matches the cramped letters to a font it remembers.) DOCUMENT CLASS: MILITARY PRIORITY DISPATCH, PRE-WAR. RECONSTRUCTED TEXT: "EMERGENCY POWERS INVOKED. SENATE DISSOLVED BY EXECUTIVE ORDER. CONTINUITY-OF-GOVERNMENT PROTOCOLS ACTIVE. ALL RESERVE UNITS TO FALLBACK POSITIONS." (No scripture, then. The last days of the Old World, and a preacher in the Belly waiting to hear what it says.)
+599 [P] Back to the main menu.
+601 [P] What is this machine?
+602 [P] What are the archive courses?
+603 [P] And the direct interface? The flash-learning?
+604 [P] Run a diagnostic. How's my head holding up?
+605 [P] [Load a CODE alignment profile for the operating room.]
+606 [P] Build the profile. [2 holodisks]
+607 [P] I can't make sense of these parameters.
+608 [P] I don't have the disks to spare.
+609 [P] [Run a hand-copied Old World text through the archive.]
+610 [P] [Leave the terminal.]
+29001 [D] You let the CODE machine repair your neural pathing.
+29002 [D] You took computer classes at the Boulder Dome.
+### bdcrazy |  =  | пол по прототипу: ?
+100 [D] You see a woman in stained robes, with a knife and a healer's bag.
+102 [D] You see a ragged young Daughter of Hecate. The camp calls her Crazy Bitch.
+105 [D/F] Get the hell out of here.
+200 [N] Who are you?
+601 [P] <DUDENAME>. That's all you need.
+602 [P] I'm from Larsen's group.
+603 [P] Just a stranger passing through.
+604 [P] None of your business.
+210 [N] What do you need?
+605 [P] You're the camp healer?
+606 [P] I need healing.
+607 [P] I'd like to trade for medical supplies.
+608 [P] Where are you from?
+609 [P] Banshee gave me some RadAway to take to Larsen's crew.
+610 [P/Pd] Um, nothing, thanks. Later.
+599 [P] Let me ask something else.
+220 [N] What gave you that idea? The bloodstains? The smell of crushed herbs and piss? Yes, I'm the healer. Lucky me.
+611 [P] Sorry. Thought I'd wandered into the camp brothel.
+612 [P] Sorry, I just don't usually expect a healer to be so young. Or so easy on the eyes.
+613 [P] Banshee said you provide... other "services."
+222 [N] It always comes down to that, doesn't it? The Jackals stop seeing each other as comrades the moment one of them's too hurt to be useful. So I keep my place in the ways that are left to me. Don't look so pious about it.
+614 [P] So. How much for a toss?
+226 [N] A hundred caps.
+615 [P] Done. Let's get to it.
+616 [P] A hundred? I don't suppose my credit's any good here?
+227 [N] (Later.) Was it as good for you as it was for me? ...No, don't answer that. Just get dressed and get out.
+260 [N] No, you don't. You're fine. Quit screwing around and wasting my time.
+261 [N] You look like hell warmed over and left out. Three hundred caps, and I'll put you back together.
+262 [N] A hundred caps and I'll patch you up.
+263 [N] (Fade.) There. I've done all I can for you. Try not to undo it before you're out of the camp.
+617 [P] Here, three hundred.
+618 [P] Well, I don't have that kind of money on me right now.
+619 [P] Here, a hundred.
+270 [N] You done? Or are you gonna keep pawing my medicine and haggling me down to nothing?
+230 [N] Ouroboros. Formerly of the Daughters of Hecate.
+620 [P] Huh. Ouroboros? Where is that?
+621 [P] "Formerly"?
+622 [P] Who are the Daughters of Hecate?
+232 [N] (She glances at your map.) Hm, about here. You can trade there for medicine and supplies, but don't piss anyone off, understand? They've got long memories and short tempers.
+233 [N] Mind your own damn business.
+234 [N] Yes. Formerly. I hope to regain Hecate's grace one day, but... never mind. It's not a story for strangers.
+236 [N] Followers of Hecate. We advise the people of the Wastes on medicine and knowledge, such as it is out here. Any town or tribe can ask for a Daughter. That's how I ended up in this... charming... place.
+240 [N] And? Spit it out!
+623 [P] These are clearly discolored. You looked them over, supposedly, so what did you actually do to them?
+624 [P] Banshee said you inspected them and passed them clean. But you're a bad liar, Daughter. What did you do to them?
+242 [N] Fine. Banshee ordered me to drug them. A sedative. Larsen's men shoot up their precious RadAway, they drop like stones, and then the Jackals gorge on the lot of them. Strength for the taking, as they'd put it.
+625 [P] That's awfully honest. Why tell me? I'm supposed to be one of Larsen's men.
+626 [P] Thanks for the confession. I'll go tell Larsen all about it right now.
+256 [N] Wait... you can't. You *can't*. He finds out we drugged him, he'll come down on this camp and kill us all. Just listen to me. Please!
+627 [P] Fine. Talk fast.
+628 [P] No. I'm telling him now. Later, Daughter.
+257 [N] HELP! Someone help me! He's trying to *kill* me! (All around you, filed teeth and blades turn your way.)
+629 [P] [The Jackals close in.]
+244 [N] I don't know anymore. I just don't. Banshee wants into that Dome more than he wants his next meal. So does Larsen. They're meant to be working together to crack it, but neither can breathe without the other pouncing. And me? I sit in the middle, mixing poisons I don't believe in.
+630 [P] Why does Banshee want into the Dome so badly?
+631 [P] Why don't *you* want the Jackals getting into the Dome?
+632 [P] So what do you actually want to do about it?
+633 [P] I've talked to Larsen. There's no chance he throws in with Banshee. It'd be best not to slaughter his men.
+634 [P] Larsen's too much of a threat to leave breathing. Better to finish him.
+635 [P] Why not just convince Banshee to pack up and leave?
+636 [P] Let me ask something else about all this.
+245 [N] All-you-can-eat buffet. Banshee is a great many dangerous things, but complicated isn't one of them. There's a building full of soft, well-fed people in there, and he's hungry.
+246 [N] Because the Dome contains the poison of the old world. It's bleeding into the soil under our feet. If the Jackals get inside, they *will* be corrupted by it. That, I cannot allow.
+637 [P] I've been in there. The radiation's contained, mostly. It's not really a threat inside.
+638 [P] And why would you care if the Jackals got a little more powerful?
+247 [N] The poison I mean is subtler than radiation. The technology in there. The secrets. Put *that* in the hands of a pack like this one, and you don't get stronger cannibals. You get something the Wasteland will regret.
+248 [N] You're lying. With all the radiation pouring off that place, how could it *not* hold the poison? Don't insult me!
+249 [N] Because Hecate wills it so. I may have fallen from her favor, but that much is bone-deep. Beyond that... I can't say. Not even to myself.
+250 [N] And if they attack us anyway, what then? (You lay it out: Larsen's men are too few and too hooked on RadAway to mount an assault on anything.) ...Okay. Okay. Let me have a look at that RadAway.
+640 [P] Here. All five.
+251 [N] And if they attack us anyway? You can't promise me they won't. Come back when you can, and maybe I'll listen.
+252 [N] There. The sedative thins right out; the RadAway itself was never touched. It's clean now. Take it to Larsen. Then go collect your reward from Banshee, and for the love of Hecate, play dumb. He'll assume Larsen simply got lucky. Neither of them will ever compare notes.
+254 [N] You're right. We can't just cross our fingers and hope. Take the RadAway to Larsen, exactly as Banshee gave it to you. And let's be done with this crap.
+253 [N] Convince Banshee to leave? Ha. Right now he's deep in a damn bloodlust. There's no talking him out of a banquet this size. Maybe in time his hungers will point somewhere else. But not now. Not while the meat's this close.
+280 [N] Sorry. I don't do matters of the brain. That's clearly a job for a shaman, or a miracle. What do you want?
+650 [Pd] I got an owie.
+651 [Pd] I got RadAway! [You proudly wave the bags.]
+654 [N] Yes, you sure do. You should...hm...never mind.
+284 [N] Let me have a look... Ohhh, that's a bad one. Five hundred caps and I'll make it aaaall better.
+652 [Pd] Here's 500 shinies!
+653 [Pd] No.
+285 [N] (Fade.) Okay. And how do we feel now, hm?
+286 [N] You don't have enough shinies. I need the shinies to make the magic work. Come back with more shinies.
+660 [P] I need another blade for my pack.
+661 [P] These killers of yours, I could use them.
+662 [P] Then they're mine to lead.
+663 [P] I'll take one now.
+664 [P] Done.
+360 [N] You want to borrow my madmen? Hecate might even smile on that one. Better they hunt at your heel than rot waiting on Banshee's banquet. But understand me. They follow strength, and they follow meat. Nothing else. Run short of both, and they'll turn on you. Mind that, and they're yours.
+361 [N] You? Lead this pack? They'd have you jointed and on a spit before first light. Come back when you can talk them round. Or when the Wastes have taught you our appetites.
+362 [N] Blood of the pack, then. Come to me when you want a blade. There's always another crawling up out of the pits. Feeding them is your problem, not mine. Try not to get too attached.
+364 [N] You've got all the pack I'll cut loose at once. Lose one, bury one, send one home, then come back and I'll find you another.
+365 [N] Your string's full up. No room for another mouth, and I'm not sending one to squabble over your scraps. Thin the herd first.
+366 [N] Meat isn't free, and neither are they. A hundred and fifty caps feeds the pack for the trouble, and one of them walks with you. Come back when your pouch is heavier.
+367 [N] A hundred and fifty, and I'll cut one loose to follow you until it stops one for you. Try to bring the knife back, at least. Blades don't grow on the pits. The bodies do.
+368 [N] (She gives a low whistle. One of the crazies peels away from the firelight and falls in beside you.) He's yours. Keep him fed and pointed at someone else's throat. When he dies, and he will, come see me.
+369 [N] No. Not now. The pack's blood is up tonight; I'll not pull a blade out of it and have him gut you on principle. Come back.
+287 [N] Perhaps. The soldiers' business is finished, one way or the other, and Banshee's blood has cooled to plain hunger. But the tribe doesn't move because a chief decides. It moves because the spirits decide, and the spirits speak through me. So give me a reason the spirits would accept.
+288 [N] Yes. That will do nicely. There will be a great vision tonight, outsider. Much wailing. Very impressive. By dawn the pits will stand empty, and the Jackals will be somebody else's nightmare. You were never here... and soon enough, neither were we.
+655 [P] The dome is old-world poison, your own words. The soldiers' business is done. And the herds are west. Tell them Hecate wills it.
+665 [P] I don't talk killers round. I show them. Point me at your best, and I'll teach your pack a new appetite.
+666 [N] [She jerks her chin at a slab of a man by the fire. You put him in the dirt bare-handed and hold him there until the camp goes quiet.] Well. The Wastes taught you our appetites after all. Blood of the pack, then. Come to me when you want a blade. Feeding them is your problem, not mine.
+667 [N] [Their best puts you on your back in front of the whole camp, and only Crazy Bitch's raised hand keeps a bone knife out of you.] Not yet, meat. They don't follow a thing they can beat. Go get harder somewhere that won't kill you for the lesson. Then come back.
+670 [P] Was there a healer here before you?
+671 [N] The mutie. Yes. They fed him, let him paw the sick with those slaughterhouse hands. A beast playing medicine woman. I told them what Hecate does to tribes that let outsiders hold their strength, and I kept telling them until he walked. Good medicine, they still say. Feh. His medicine *worked*. That was the obscenity of it. Mine comes from the goddess. His came from those hands. Where does a thing like that get the right?
+668 [Pd] Me fight your best guy.
+669 [Pd] Me want knife guy.
+7100 [P] Slaughterhouse hands? He still healed more than you, witch.
+7101 [N] He's gone and I'm still here. That's the only measure this pack keeps. Now, did you want something healed, or just poked?
+7102 [P] Poison in the soil? Lady, you live in a cannibal camp. Worry about that.
+7103 [N] I *do* worry about it. Every day. You're mocking the one person here who still believes in something. Ask, or go.
+7104 [P] So they shipped you off to get rid of you.
+7105 [N] (Her hand drops to her knife and stays there.) Careful. I stitch up whatever the pack leaves of people. I can also decide not to.
+7106 [P] Your medicine's half piss anyway.
+7500 [Pd] Somebody heal here before you?
+9000 [?] I have seen sisters try to earn back her grace. Hecate remembers, and she does not forgive.
+### bddecon |  =  | пол по прототипу: ?
+100 [F] The outer door grinds shut behind you and seals. Vents along the tunnel walls begin to hiss.
+101 [F] A cold chemical spray fills the tunnel. Your eyes water and your skin burns.
+102 [F] The spray stops. A relay clicks, and the far door slides open.
+103 [F] Only later will it come to you who all that spray was for. The people in this dome are as sick as anything they feared you might be carrying.
+110 [F] Suited figures are waiting at the inner airlock. They pull Xian off your arm before you can speak, then they take you too.
+111 [F] A heavy door seals behind you both, and a cold chemical mist sprays from the ceiling. Through it you see her slide down the wall in her sealed suit, breathing again.
+112 [F] The chamber cycles open. They hurry her off toward the labs and wave you through after her, without a word of explanation.
+### bddome |  =  | пол по прототипу: ?
+300 [D] WARNING: reactor containment failing. Core breach in approximately five minutes. Evacuate the dome immediately.
+301 [D] WARNING: reactor at critical. Core breach in approximately three minutes. Evacuate the dome.
+302 [D] DANGER: core breach imminent. One minute of containment remaining. GET OUT.
+303 [D] DANGER: containment lost. Thirty seconds to core breach.
+305 [D] The reactor lets go. For one white, soundless instant the dome is a second sun... and then it is gone, and so are you.
+310 [D] The lock is fused shut from the inside. The Boulder Dome is closed, and it will stay closed.
+311 [D] The lock is a sheet of warm slag, and your skin prickles this close to it. There is nothing left inside to reach.
+312 [D] The ground bucks under you. Behind you the Boulder Dome burns from the inside out, and everything in it burns with it.
+313 [D] The way through has been plated over and welded from the far side. The dome is sealed.
+314 [D] Heat pours out of the dark ahead, and the air tastes of metal. Nothing lives in there now. You turn back.
+### bddonald |  =  | пол по прототипу: ?
+100 [D] You see a stiff young man taking small, precise notes on a clipboard.
+101 [D] You see Donald, the one who keeps watching and writing things down.
+102 [D] You see Donald, a stiff grad student with a clipboard. He stares too long at certain people.
+200 [N] I'm Donald. I optimize efficiency. It's what I do, and it's more than most in here can say. State your business or move along. You're standing in my sightline.
+201 [N] You again. Be quick. I'm mid-observation.
+203 [N] Next item. Quickly.
+599 [P] Let me ask something else.
+610 [P] Oh, sorry. I'll get out of your sightline.
+601 [P] Who are you?
+602 [P] What's inefficient around here, in your expert opinion?
+603 [P] Who do you answer to here?
+604 [P] You and James seem close.
+605 [P] What do you make of Xian?
+210 [N] Donald. Efficiency expert. You observe, you measure, you eliminate waste. That's the only discipline in this dome worth the name.
+220 [N] Where do I begin? Item: the trucker's six children. Sick, unproductive, consuming medicine and physician-hours that could sustain the working population. Sentiment keeps them; arithmetic says otherwise.
+230 [N] Goddard sets the objectives. I execute them. That is not servility, whatever Agnes whispers. It is the correct allocation of authority. He's the only other person here who understands that the dome is a system to be run, not a family to be coddled. He relies on me. He'd never say so. He doesn't have to.
+240 [N] James is the sharpest mind in this building, and the only one honest enough to admit what the rest won't. The scientists play at nobility while ZAX bleeds us dry and Goddard smothers the hard decisions. James understands that the strong carry the weak only as long as it's efficient to do so, and no longer. He's been... clarifying my thinking. On a number of matters. You'd do well to hear him out, before you side with the sentimental ones.
+250 [N] Xian. Superior specimen. Wasted on chemistry, but capable. She keeps irregular hours; I have most of her patterns recorded. For scheduling purposes. When she takes her hikes, when she returns, which corridors she favors. She doesn't converse with me. That's... an inefficiency I intend to correct, given time. She'll come to value how much I notice. They always do, eventually.
+620 [N] Hm. Twice the caloric intake, four times the work output. Net positive. The dome could use six of you. I'm Donald; I optimize efficiency. State your business... and you're *still* standing in my sightline, incidentally.
+621 [N] I'm Donald. I optimize efficiency. A ghoul. No rad-shielding requirements, negligible food draw, indefinite service life. On paper you're the most efficient organism in this dome. State your business or move along.
+900 [Pd] Me go now.
+9800 [Pd] Who you?
+9801 [Pd] What you writing on the board?
+9802 [Pd] You can keep talking. Me got nowhere to be.
+9803 [N] Nowhere to be. The drainage runs on a nine-day cycle but the filters foul at seven, which nobody sequenced, so every second week we lose four man-hours to a job that ought to take forty minutes, and I've written it up twice, twice, and Goddard signs it and files it and does the thing his own way, and that's fine, that's his prerogative, I am not complaining, I am *describing*. // I grew up in the squatters outside Fifteen. You learn to count what there is. Who ate, who did not, how many days the water lasts if two people leave. Counting kept eleven of us alive and it's the only thing I've ever been any good at and in here it makes me a doofus with a clipboard. // ...Agnes once told me I was lecturing her. I thought I was answering her. I've never worked out where the line is. You haven't once told me to get to the point. Nobody lets me finish. Xian doesn't... That's enough. Thank you. Go away now, please.
+9804 [Pd] Okay. Bye, Donald.
+750 [N] Item: ZAX. ZAX is... the screen went dark, and then the doors unlocked at once. I heard them all pop. Item: that noise. Do you hear it? That isn't us. That isn't anyone on the roster. Agnes said the machine kept us safe. She said if it ever died we'd... she didn't say *today*. There's no procedure. I don't know what to do. I never know what to do. You shouldn't be here either.
+751 [P] [Go.]
+7300 [P] Where did you learn that?
+7301 [Pd] Where you learn that?
+7302 [N] I learned it the hard way, in the squatter camp outside Vault 15, where a wasted hour or a wasted calorie was the difference between eating and not. People in here, born soft, don't understand that.
+7303 [P] Can we just talk a while?
+7304 [Pd] We talk more?
+7305 [N] Conversation is mostly noise. Necessary for coordination, wasteful beyond it. So let's not.
+7306 [P] What else is on your list?
+7307 [Pd] What else on board?
+7308 [N] Item: the exiled soldiers. Locking them out was the single most efficient decision made in this dome, whatever Agnes's hand-wringing.
+7309 [P] What about ZAX?
+7310 [Pd] ZAX bad too?
+7311 [N] Item: that machine, ZAX, incinerating irreplaceable holodisks by the hour to run a calculation nobody sanctioned. James is entirely correct about that one. I could optimize this operation in a week, if anyone had the sense to let me. They don't. So I document.
+7100 [P] You're a waste of my time, Donald.
+7101 [P] That's not scheduling. That's stalking, creep.
+7102 [N] Incorrect. It is observation. Documented, timestamped, accurate. Your term is imprecise. I have written down that you used it.
+9000 [?] The Squat. Huh. I grew up three shacks from that kind of talk. Nobody there ever called a meal a calorie.

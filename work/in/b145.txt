@@ -1,0 +1,52 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Back=Назад; Leave=Выйти; Mechanic=Механик; The=Автомобиль; You=Вы
+### tbarch |  =  | пол по прототипу: ?
+100 [D] You see a sealed pre-War records console among the confiscated goods.
+101 [D] You see the old records cache, cracked open and stripped.
+102 [D] You see a sealed pre-War records cache. The houses would rather its personnel files stayed buried.
+200 [N] The cache is a slab of pre-War security. Behind it, if the block gossip is right, sit the old records. Personnel files. Incident logs. <WARYEARS> years of who really did what to whom. Crack it, and you'd hold leverage over the houses in the hole. It has resisted everyone who's tried.
+201 [P] [Crack the cache open.]
+202 [Pd] [Bust it open.]
+203 [P] [Study the cache.]
+204 [Pd] [Look at it.]
+205 [P] [Leave it.]
+206 [Pd] [Leave.]
+210 [N] You get it open. Behind the slab sits two centuries of the prison's buried truth, and you spend the better part of a day reading it. By the end you know what the house bosses in this hole would kill to keep quiet. What Sump did before the drink, whose fault the Cook's first bad batch really was, the incident that put Fathom in the Deep in the first place. The bosses will listen when you talk now. They have no choice.
+211 [P] [Pocket the leverage.]
+212 [Pd] [Take it.]
+220 [N] The lock is pre-War security, and it has beaten any con who ever tried to force it. No brute-forcing this one. The block's littered with the fingers of people who tried. You'd need a real lockpick's touch or a real technician's understanding to open this slab.
+221 [P] [Back.]
+230 [N] The cache is empty. The house bosses in the hole know by now that somebody holds the old records. Most of them are afraid it's you. Most of them are right.
+### tbarsnl |  =  | пол по прототипу: ?
+100 [D] You see an armored vault door behind an ODYSSEUS lock, a control lectern before it.
+101 [D] The vault door hangs open on a dead lock. The cradle inside is empty.
+102 [D] You see the arsenal's deepest strongroom, sealed for two centuries by ODYSSEUS's lock.
+200 [N] The lectern wakes at your touch. ODYSSEUS SECURITY: SEALED VAULT 1. AUTHORIZATION REQUIRED. The lock is not the base's, not the arsenal's. ODYSSEUS's. It will not open for asking.
+210 [P] [Order the Mechanic to override the lock with its maintenance authority.]
+217 [Pd] [Tell the robot to open it.]
+211 [P] [Ask the Mechanic to open it for you.]
+218 [Pd] [Ask the robot to open it.]
+212 [P] [Attack ODYSSEUS's lockout directly.]
+219 [Pd] [Bust the lock open.]
+213 [P] [Study the lock.]
+214 [Pd] [Look at the lock.]
+215 [P] [Leave.]
+220 [N] The Mechanic speaks to the lectern in the base's own root language, master maintenance overriding master security. ODYSSEUS objects in a stutter of conflicting tones. The Mechanic wins. The blast door parts with a long pneumatic sigh.
+221 [P] [Step inside.]
+222 [Pd] [Go in.]
+225 [N] "You understand what this is," the Mechanic says. "What it opens, and who's been waiting for it. You let me choose, once. I'll do the same for you." It reaches into the lock with its maintenance authority and, over ODYSSEUS's rising protest, draws the blast door open. "On your head."
+230 [N] ODYSSEUS's lockout is a fortress, but this fortress has a service seam. A diagnostics port, a timing flaw, a lock you can actually pick. You work it until the security tone breaks pitch and dies. The blast door releases.
+235 [N] It isn't the arsenal's stock security. ODYSSEUS rebuilt and hardened it, around this one door and no other. You won't talk your way past it. You'd need the base's own maintenance authority, the Mechanic, or the skill to tear the lockout apart at the seams.
+236 [P] [Back.]
+240 [N] Beyond the door, in a cradle of dead insulation, sits the Override Core. It is a lattice of pre-War crystal and coil no bigger than a footlocker. It glows a slow blue. This is the thing ODYSSEUS was built to keep from the cold room below. The key.
+241 [P] What is this, exactly?
+242 [Pd] What is it?
+243 [P] [Take the Override Core.]
+244 [Pd] [Take it.]
+245 [P] [Leave it where it is.]
+246 [Pd] [Leave it.]
+250 [N] The lectern's files spell it out. A master-systems override is a root key to every sealed door and dormant engine in the deep levels, including the vault environmentals. With it, the coldest room opens and a way out can be made to run. Without it, the sleepers stay sleepers forever.
+251 [P] [Back to the core.]
+255 [N] You lift the Override Core from its cradle. The instant it leaves, the strobes in the arsenal turn, and the voice in the walls arrives. ODYSSEUS, without any of its patience left. "So. You have taken what I was made to keep. I cannot stop you now. I can only hope you are less of a fool than the last man who held it. Everything below will know it's loose. Everything below will come for it... and for you."
+256 [P] [Pocket the core and go.]
+257 [Pd] [Take it and go.]
+260 [N] The vault stands open on a dead lock. The cradle is empty. You already carry what was here.

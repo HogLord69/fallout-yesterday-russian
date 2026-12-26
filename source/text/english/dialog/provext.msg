@@ -1,0 +1,2 @@
+{100}{}{You crest the rise expecting Dry Wells, a thirsty scatter of tents. Instead: a wall, whitewashed and topped with sharpened stakes. Woodsmoke and the smell of cooking. Somewhere inside, a child laughs. Over the strong iron gate, in careful painted letters: FORTUNA -- ALL ARE PROVIDED FOR. The gate is shut.}
+{101}{}{The great gate of Fortuna is propped wide open in the daylight now. Without the fear to hold it up, it's just a wall.}

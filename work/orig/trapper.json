@@ -1,0 +1,127 @@
+{
+    "professionId": 6,
+    "game": [
+        {
+            "pid": 16777226,
+            "name": "Brahmin",
+            "skillMin": 0,
+            "standing": 12,
+            "yields": [
+                {
+                    "pid": 284,
+                    "qty": 2
+                },
+                {
+                    "pid": 276,
+                    "qty": 1
+                }
+            ]
+        },
+        {
+            "pid": 16777221,
+            "name": "Radscorpion",
+            "skillMin": 30,
+            "standing": 21,
+            "yields": [
+                {
+                    "pid": 276,
+                    "qty": 1
+                }
+            ]
+        }
+    ],
+    "field": {
+        "enrolAfter": 5,
+        "dailyMax": 45,
+        "partyPct": 50
+    },
+    "leather": {
+        "pids": [
+            74,
+            1,
+            379,
+            265
+        ],
+        "standingPerUnit": 6,
+        "maxPerCraft": 30,
+        "enrolAfter": 3
+    },
+    "post": {
+        "standing": 20,
+        "standingPoor": 4,
+        "standingCrit": 8,
+        "critBonusPct": 150,
+        "feeBase": 35,
+        "feePerRank": 12,
+        "hours": 6,
+        "payPct": [
+            100,
+            60,
+            30
+        ]
+    },
+    "negotiation": {
+        "minRank": 1,
+        "maxPayBonusPct": 20
+    },
+    "tannery": {
+        "activeGvar": "GVAR_TANNERY_OPEN",
+        "lastDayGvar": "GVAR_TANNERY_DAY",
+        "staffedGvar": "GVAR_TRAPPER_STAFFED",
+        "incomePerDay": 70,
+        "standingPerDay": 0,
+        "intervalDays": 1,
+        "maxPerCollect": 1400,
+        "upgrades": [
+            {
+                "key": "racks",
+                "name": "Tanning Racks",
+                "cost": 800,
+                "rankMin": 1,
+                "incomeAdd": 20,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "curing",
+                "name": "Curing Shed",
+                "cost": 1000,
+                "rankMin": 2,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 400
+            },
+            {
+                "key": "workshop",
+                "name": "Leather Workshop",
+                "cost": 1400,
+                "rankMin": 2,
+                "incomeAdd": 25,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "sign",
+                "name": "Trade Sign",
+                "cost": 1600,
+                "rankMin": 3,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 0
+            }
+        ]
+    },
+    "snare": {
+        "stake": 400,
+        "winMult": 160,
+        "critWinMult": 260,
+        "loseMult": 40,
+        "standing": 25,
+        "critBonusPct": 150,
+        "standingCrit": 10,
+        "incomePerSkillPoint": 3,
+        "trophyPid": 277,
+        "trophyQty": 3,
+        "hours": 8
+    }
+}

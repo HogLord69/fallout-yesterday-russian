@@ -1,0 +1,133 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): AUTO=АВТО; Amplifier=Усилитель; Back=Назад; Bench=Лавка; Books=Книги; Can=Банка; Dead=Мёртв; Don't=Не пасс; Draw=Замена; Empathy Amplifier=Усилитель эмпатии; Good=Хорош; LOAD=ЗАГРУЗИТЬ; Leave=Выйти; Mark=Марк; Measles=Мизлс; Mine=Шахта; More=Далее; READY=ГОТОВ; Roll=Бросок; Skeletal Reinforcements=Скелетные усиления; The=Автомобиль; Yale=Яйл; You=Вы
+### animbnch |  =  | пол по прототипу: ?
+100 [?] Animation Bench
+### ashby |  =  | пол по прототипу: м
+100 [D] You see a mild man behind a wall of salvaged books.
+102 [D] You see a soft-spoken, ink-stained man behind a lean-to stacked with warped paperbacks.
+110 [N] Ah, the owner. Welcome. Yale. I gather facts; I give them away. Don't look so suspicious. Yes, away, for free! A fact you hoard rots. A fact you share breeds. Ask me something.
+111 [P] What can you tell me?
+112 [P] This shack could be a real archive. Let me fund it.
+113 [P] Eh, some other time. [Leave.]
+114 [P] Can I look through your books? [Trade]
+115 [N] Ah, a little of everything and not enough of anything. I know which roads have gone bad this season, which caravan bosses pay and which bastards cheat, an old rad-shelter or two the maps forgot. Scraps.
+116 [P] [Back]
+117 [N] You... you mean it? Shelves. A roof that doesn't leak on the disks. Runners to fetch and copy. Do you know what that *is*? I'll build you the truest archive between here and the coast, and any lead that comes through these doors comes to you first. Bless you! Now, let me get to work.
+119 [N] Ambition outrunning the purse, I see. Shelves and light and runners don't come cheap. Come back when the caps are there. The books will keep.
+120 [N] The owner. The archive's breathing, thanks to you. What do you need to know?
+121 [N] Here's what's come in since you built me these walls. A shelter the raiders never cracked, two roads worth avoiding, and a name or three worth chasing. Ask, and it's yours.
+130 [N] Trade freely. What catches your eye?
+200 [P] Yale. What is between you and my wife?
+201 [N] Klik? Ahh. She brings me such treasures from the deep-glow places... and such stories. A mind like that, under all that scav-plate... a man could listen to her a hundred years an' never be bored. Purely professional, you understand. She trades; I catalogue. What else would an old bookworm be to a woman like that?
+202 [P] You're an old man leering at another man's wife.
+203 [N] Old, yes. Frail to look at, certainly. But the wasteland has a way of preserving what it does not kill, friend. I am not so... catalogued... as I appear. Do give my regards to your wife. Good day.
+300 [F] [He peers over his spectacles at you.]
+301 [F] Ahh. Now *there* is a chapter I would happily reread...
+302 [F] [He beams far too widely as you pass.]
+303 [F] A mind *and* a figure. The wasteland does occasionally get one right.
+304 [F] [His gaze drifts to the young woman at your side.]
+305 [F] Your companion is welcome at my shelves *any* hour, you understand. Any hour at all.
+306 [F] Such a lovely thing to bring into an old man's dusty little library...
+307 [F] [He watches a young woman cross the yard and sighs.]
+308 [F] So many bright young faces at this fort now. A scholar does love new material.
+309 [F] [His eyes follow someone half his age across the square.]
+210 [P] You're leering, old man.
+310 [N] Ah, and who is *this* delightful creature? Such healing hands... an old man could think up any number of ailments, given a physician so easy on the eyes. Purely academic admiration, of course.
+311 [N] Forgive an old scholar, but you are, if I may say so, the most agreeable thing to walk through that door in a great many years. I collect what is rare and fine, you see. Occupational hazard.
+312 [N] I was merely admiring your companion. A frail old bookworm is permitted his small pleasures, surely? There are few finer than a lovely face come to visit the archive.
+313 [N] Can you blame me? So many bright young women drifting into this place lately, and here I sit, an old man with excellent eyesight and nothing but time.
+211 [P] Behave yourself, old man.
+212 [P] [Roll your eyes and change the subject.]
+315 [N] Behaving, behaving. An old man may *look*, may he not? The looking is free. Besides, more than one soul has made the mistake of thinking "old" and "harmless" the same word. I would not, myself. The books are always here. So am I.
+221 [N] Between me and your wife? Hell, friend, she hauls me salvage and I trade her books, and once in a while I make her laugh. That is the truth of it, on my life. Someone has been pouring poison in your ear, and I think I can guess whose voice it wears. A marriage is a useful thing to break, if a man wants what stands behind it.
+222 [N] So. You know. I'll not insult you with denials. She came to me. I did not go hunting a scav-queen half my age. But I did not send her away, either. An old man takes the sweetness the world still offers him. Now. What would you like to do about it?
+223 [P] There's no call for blood or caps here. You're a reasonable man. Step back from her, for all our sakes.
+224 [N] You are right, of course. It was a foolish thing for an old man to let himself want. I'll keep to my shelves and my dust, and trouble your marriage no further. Go on, then. Mend it.
+225 [P] Here. Caps, enough to move your library to the far end of the fort. Take them, and take the hint.
+226 [N] [He counts the caps and pockets them.] Practical. I respect practical. A man my age learns which fights are worth the having, and a jealous husband with a full purse is never one of them. I'll be gone from her road by week's end. No hard feelings, friend.
+227 [N] Ah. The spirit is willing but the caps are weak. Come back when your argument has some damn weight to it, hm? Until then, I'll be right here. As will she, I expect.
+228 [P] Stay away from my wife, old man, or being frail to look at won't save you.
+229 [N] Threats? From a man who cannot keep his own wife's eye at home. But I am old, and I am tired, and I have had my fill of duels. She is not worth dying over. I'll keep my distance. See that you make it worth her while that I do.
+230 [P] Then we settle it the old way. On your feet, book-man.
+231 [N] The old way. Son, I was killing men over women before your mother knew your father's damn name. But if you insist, come and be catalogued.
+232 [P] [Draw.]
+233 [P] About you and Klik. Now that it's settled...
+234 [N] Ahh, the man of the hour. Or the man of the arrangement, I should say. You are wiser than most. A woman like that was never going to be caged in one man's tent. She keeps her strong young thing *and* her old fool both, and everyone sleeps content. To modern marriage! You'll not hear me complain.
+235 [P] Klik gave her word she's done with you.
+236 [N] She told me herself. She chose her hearth, and she chose it whole. I'll not be the crack in it. An old man knows when a chapter has closed. It was a fine one while it lasted. Mind you keep her worth the keeping.
+237 [P] The Crier's frame is exposed. Your name's clear.
+238 [N] I had begun to think the fort believed it. That I... that *she* and I... You dug for the truth when it would have been easier to swing at the nearest old man. [He hands you a worn book.] Take this. It is the only thanks a librarian has to give. As for the Crier, I shall file him where he belongs. Under fiction.
+239 [P] ...then someone's been lying to me. And I think I know who.
+240 [N] You've had my thanks already. That little book cost me nothing. The truth you dug up cost you a great deal more. Read it. It's about men like the Crier.
+400 [N] Ah! A fellow lover of books, I see. You can't read a lick of it, can you... no, no, don't fret, that's no matter at all. It's the *pictures*, isn't it? [He draws down a picture-book and holds it open for you.] There. Isn't that a fine thing? Knowledge should be free to everyone, and that includes the pictures.
+401 [Pd] Me look books! Pretty pictures! More!
+402 [Pd] Bye, book man.
+403 [N] [He presses a little picture-book into your hands.] The looking's always free, friend. Take that one, it's yours, go on. Books are for everybody. You come back and look at more whenever you please.
+404 [N] [He holds a book open on the counter for you.] Back again! You've your own picture-book now, so these are just for looking. Take all the time you like. The looking's always free.
+220 [P] No more books, Yale. It's you. Say it to my face.
+7300 [P] Hmm. What would make it more than scraps?
+7301 [N] Give me shelves, light and a few runners to copy and fetch, and scraps become a *library*. Until then, ask small.
+7100 [P] Save it, you dirty old goat.
+7101 [P] Scraps is right. You're no use to me.
+7102 [N] A library begins as scraps, friend. Mine will outgrow them. I wonder if your manners will.
+7103 [P] Mind your own bed, you old lech.
+### asylum | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] A rusty building stands to the south, encircled by a crackling electric fence.
+### asylumun | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You descend into what seems to be an underground parking structure, entombed beneath tons of solid rock.
+### autodoc |  =  | пол по прототипу: ?
+100 [D] You see an Auto-Doc: a padded table under arms that have gone unsterilized for decades.
+101 [D] A pre-war surgical unit. The console still lists procedures with names you can't pronounce.
+102 [D] Sparks. The arms twitch once and go still. Whatever you just cost yourself, it was more than the shot was worth.
+110 [N] The console comes on with a chime that was probably reassuring in 2077. AUTO-DOC READY. PATIENT DETECTED. AWAITING INSTRUCTION.
+111 [P] [Query: current augmentation load.]
+112 [P] [Query: compatible augmentations in inventory.]
+113 [P] [Request: extraction.]
+114 [P] [Step away from the console.]
+120 [?] NO AUGMENTATION DETECTED. SUBJECT IS FACTORY STANDARD. The machine manages to sound faintly disappointed.
+121 [?] AUGMENTATION LOAD: AT CAPACITY. FURTHER IMPLANTS WILL BE REJECTED BY HOST TISSUE.
+122 [?] AUGMENTATION DETECTED. CAPACITY REMAINS. The machine seems pleased, insofar as a machine can be.
+123 [P] [Back.]
+130 [+/N] SCANNING SUBJECT INVENTORY FOR COMPATIBLE HARDWARE...
+131 [+/N] NO COMPATIBLE HARDWARE PRESENT. The Auto-Doc won't sell you one, either.
+150 [N] INSUFFICIENT FUNDS. PROCEDURE REQUIRES PREPAYMENT. Somebody, somewhere, is still collecting.
+151 [?] You misread a prompt and the arms move before you are ready. Something goes badly wrong, loudly. The machine bills you anyway, and spits the implant back out unspent.
+152 [?] You drive the console like you built it. The arms work fast and clean, and you are sitting up before the anaesthetic properly lands. PROCEDURE NOMINAL.
+153 [N] The arms come down and the world goes away. You surface most of a day later, sore in a place you didn't know you had. It took.
+154 [N] REJECTED: HOST AT CAPACITY. Something would have to come out first.
+155 [N] REJECTED: DUPLICATE HARDWARE PRESENT.
+156 [N] REJECTED: NO VIABLE PROCEDURE.
+160 [N] EXTRACTION MENU. SELECT HARDWARE FOR REMOVAL.
+161 [N] The arms go in and come back out holding something bloodied and expensive. The machine cleans it, and returns it to you as though handing back a coat.
+162 [N] EXTRACTION FAILED. The arms retract. Whatever is in you is staying there for now.
+200 [P] Bio-Regulators
+201 [P] Electropolymer Muscle Enhancers
+202 [P] Empathy Amplifier
+203 [P] Logic Sub-Processors
+204 [P] Reflex Boosters
+205 [P] Retinal Sharpeners
+206 [P] Rad Filters
+207 [P] Toxin Binders
+208 [P] Skeletal Reinforcements
+209 [P] NEMEAN Armor Implants
+210 [P] NEMEAN Armor Implants, Stg. II
+211 [P] PHOENIX Thermal Implants
+212 [P] PHOENIX Thermal Implants, Stg. II
+213 [P] Auto-Psycho
+214 [P] Rad Filters, Stg. II
+215 [P] Toxin Binders, Stg. II
+103 [D] You see a dark Auto-Doc that smells of burnt insulation. Something inside let go, hard.
+104 [D] Nothing wrong with it. The arms track your hand quite happily.
+105 [D] You get the housing open, find the fused board, and bring it back. The console chimes its 2077 chime.
+106 [D] You can't find the fault. Whatever burnt out is deeper than your hands can reach today.
+115 [P] [Select patient.]
+116 [N] WHO IS ON THE TABLE?
+117 [P] [Myself.]
+124 [?] ADDITIONAL: SURGICAL SCARRING DETECTED. PRIOR PROCEDURE FAILURE. FURTHER WORK CARRIES ELEVATED RISK.
+157 [N] POWER INSUFFICIENT. ARMOR-CLASS IMPLANTATION REQUIRES MICRO FUSION CELLS.
+158 [N] POWER INSUFFICIENT. PROCEDURE REQUIRES SMALL ENERGY CELLS. The reserve gauge sits flat at zero.
+159 [N] The arms come down wrong. A long shriek of servo and bone, then the console blows its board in a spray of sparks and goes dark. The patient is alive. The implant is ruined. So is the Auto-Doc, until somebody with a sure hand and a set of tools gets the housing open.
+170 [N] Dead console. No power light, no chime, just the smell. Somebody will have to repair it before it cuts anyone again.
+180 [P] [Ashley.]
+181 [P] [Mark.]
+182 [P] [Alkaya.]
+183 [P] [Measles.]

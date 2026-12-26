@@ -1,0 +1,430 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Agatha=Агата; All=Все; Back=Назад; Bad=Плох; Blood=Кровь; Bone=Кость; Bones=Кости; Caesar=Цезарь; Can=Банка; Chain=Цепь; Child=Ребёнок; Dead=Мёртв; Dinah=Дина; Don't=Не пасс; Done=Готово; Draw=Замена; Even=Чёт; Fast=Быстро; Good=Хорош; Hollis=Холлис; Kurisu=Курису; Leave=Выйти; Long=Долгое; Lucia=Люсия; Men=Мужчины; Pal=Пал; Porter=Портер; Rio=Рио; Roxanna=Роксана; Scout=Разведчик; Stand=Стойка; Still=Самогонный аппарат; Straight=Число; Sulik=Сулик; Tandi=Тэнди; The=Автомобиль; Victor=Виктор; Watch=Часы; Well=Колодец; Whitlow=Уитлоу; You=Вы; Zarla=Зарла
+### farunner |  =  | пол по прототипу: ?
+100 [F] Something moves in the broken gate.
+101 [F] A man runs out of it, past you and down the street, without looking back.
+102 [F] The fighting here ended days ago.
+### fasafe |  =  | пол по прототипу: ?
+100 [D] You see a pre-War safe.
+101 [D] You see a squat pre-War safe under torched paperwork. The fire didn't touch it.
+102 [D] The old safe hangs open on ruined hinges. Only dust is left inside.
+110 [D] You spin the dial and try the tricks you know, but the pre-War lock won't give. Without the combination, better picks, or something that explodes, this door isn't moving.
+111 [D] You carefully dial the numbers from the quartermaster's manifest. On the last digit something old and heavy surrenders inside the door.
+112 [D] Inside lies a Scout guide in wax paper, "SURVIVAL AND ORIENTEERING, NCR RANGER PRESS", and the marshal's cashbox, 350 caps he didn't live to spend. There's a felt-lined slot for a compass, but someone beat you to that years ago.
+113 [D] The last tumbler resists for a solid minute, then gives with a loud click. The door swings open.
+114 [D] Whoever built this box was proud of it. Your picks get nowhere with the tumblers. A surer hand might manage it, or a stick of something persuasive.
+115 [D] Whatever you were trying to do to the safe, the safe remains unmoved.
+116 [D] You already emptied it. The dust declines to be looted twice.
+117 [D] You wedge the charge against the hinges and take cover. The boom rolls around the fort walls like thunder in a bucket, and the door leaves on its own terms.
+118 [D] That accomplishes nothing against a pre-War safe door.
+### fasalv |  =  | пол по прототипу: ?
+100 [D] You see a hard-bitten salvager.
+102 [D] You see one of the Dogtown salvagers, a scrap-hook on the belt.
+110 [N] Dug my whole life for other men. NCR, the camps, whoever held the whip that week. Now I dig for us, behind your walls. Funny old world.
+111 [N] Dogtown was a grave waiting to close over us. You gave us a gate that shuts. Anything you need pulled out of the scrap, you ask.
+112 [N] Porter says the fort's ours to work now, so long as we pull our weight and mind your rules. Safest scrap-run I ever ran. Straight through your front gate, and nobody shooting.
+113 [P] Appreciate it. Keep at it.
+150 [N] Big walls. Good walls. We safe now. We dig, you keep the walls up. Good deal.
+151 [Pd] Dig dig! Bye!
+### fasarah |  =  | пол по прототипу: ж
+100 [D] You see a warm-faced woman with kind eyes.
+101 [D] You see a gentle woman, the kind who notices who hasn't eaten.
+110 [N] There you are. You know that poor drifter, Pal, out in the entrance shack? Everybody walks past him like he's furniture. I brought him a bowl the other night and sat a while. He's got more kindness in him than most folk with twice his wits! This fort you made is a good place for that. Thank you for it.
+120 [P] Oh. Thank you. Be well.
+150 [N] (She smiles at you, easy and warm, with no pity in it. She sets a bowl of something hot down in front of you and sits beside you on the bench, in no hurry at all.)
+151 [Pd] [eat eat] Mmm! Nice lady! Bye!
+7100 [P] That bum? Let him feed himself.
+7101 [N] He would, if anybody here gave him the chance. One bowl cost me nothing, and it was the best thing I did all week. Try it sometime.
+7102 [P] Maybe I will.
+7103 [P] Spare me.
+### fascav | Scavenger = Мусорщик | пол по прототипу: ?
+100 [D] You see a starving wild dog with a dark, wet muzzle.
+101 [D] You see a rat grown bold on a week of easy meals.
+102 [D] The last of the scavengers is dead. Whatever is left of Fort Abandon belongs to the dead - and to you.
+110 [D] The pack came for the corpses and stayed. Now it's defending its larder, which is the fort.
+111 [D] It has eaten better this week than most people east of the Divide eat in a year.
+200 [F] [It snarls a warning over its meal.]
+201 [F] [It freezes, whiskers working, deciding if you're food or competition.]
+### fasulik |  =  | пол по прототипу: ?
+100 [D] You see Sulik, and he's staring at Kurisu.
+102 [D] Sulik stands frozen, staring at the woman he searched the wasteland for: his lost sister.
+200 [N] Bones... Bones! Kurisu? Little sis? It... it be you?
+210 [N] ['...Sulik?' Kurisu says. 'Sulik. Yuh came. After all this time, yuh finally...'] We and I never stop looking, sis. Grampy Bone know it. Trader Vic come to the village, say he know about slavers. We follow him to Klamath, no find him, get mad. We went drinking, then went breaking. Then Maida run our life, paying off the debt. Then the whole cursed world need saving from the sky-devils. But we never, never stop looking for you.
+220 [N] [Kurisu is on her feet now. 'Mi hated yuh,' she whispers. 'Mi hated yuh so long it become who mi is. Mi build all a this, the chains, the whip, on hatin' yuh. An' the whole time yuh was lookin'... yuh was...'] No more chains, Kurisu. No more waiting alone. Come home, sis. Come home.
+230 [N] [They hold each other a long time. Whatever Kurisu was before, slaver, warlord, something in her has fallen away. She looks at you over Sulik's shoulder: a debt she'll never say aloud.]
+232 [N] We and I done with wandering now, sis. Twenty years walkabout, and it give back what we walking for. We go home. Umbra, or the bones of it. Plant something in the ground. Maybe find a woman fool enough to want a wore-out old wanderer. A hearth. A quiet year or ten. Walk good, fren. You give two tribe-children back their blood this day. The spirits no forget it. And neither will we and I.
+240 [N] Bones, fren! You give we and I back our sis. We think the spirits take her forever, but you bring her back. We and I owe you more than we can ever pay. The spirits smile on you this day, fren. Grampy Bone smile too.
+201 [P] [Continue]
+231 [P] [Leave them to it.]
+7100 [P] Then pay me. Caps work fine.
+7101 [N] Bones. Caps we and I no have, fren. Grampy Bone say you got a cold heart. Grampy Bone not wrong much.
+### fatoby |  =  | пол по прототипу: м
+100 [D] You see a grubby, restless child.
+101 [D] You see a boy of eight or nine. He keeps wandering off to poke at things.
+110 [N] You're the *boss* of the fort! Did you really kill all the monsters that were here before? Roxanna says I'm not to bother you but I'm not bothering, I'm just *asking*. Is it true there's a whole flooded cellar down under us, full of old warehouse stuff? Bet I could find the way down. Bet I could.
+111 [N] You came down after me. Into the dark, with all the... all the biting things. Nobody else would've. Mama says I'm to stick to you like a burr from now on and never, ever go near that hole again. I'm gonna stick to you. Okay?
+120 [P] Stay out of trouble.
+150 [N] Hee-hee! ...do it again! Do the funny face again!
+151 [N] You wanna *play*? A grown-up who wants to *play*?! Nobody plays with me, they're always *too busy*, but you're not busy, are you! Come on come on come *on*, I'll show you the best hiding spots in the fort! ...just, um, not the big hole. Roxanna says stay away from the big hole. But *everywhere else*!
+152 [Pd] Ha ha! We play! We play! Bye!
+### fatwosn |  =  | пол по прототипу: ?
+100 [D] You see a fidgety tribal with sandy hair tied back in a tail.
+101 [D] This is Two-Suns, who runs two days and sleeps two. He keeps his fingers off the pouch at his hip.
+200 [F] [He looks through you at the burned walls.]
+201 [F] The dogs talk before I do.
+202 [F] Talk to Cut-Nose. Fast.
+### fauncle |  =  | пол по прототипу: ?
+100 [D] You see a paunchy old tribal with a road shield marked "55".
+101 [D] You see Uncle Five-Five, the peacemaker if trading goes bad. He doesn't look like he rates his chances.
+200 [F] Easy words. Easy words and nobody's dogs get loose.
+201 [F] Let Cut-Nose talk. Then everybody walks home.
+202 [F] Bad day. Don't make it worse.
+### fawarct |  =  | пол по прототипу: ?
+100 [F] Drums. Not the trading kind. The road fills from edge to edge and keeps filling.
+101 [F] Painted braves with spears and rifles, and war dogs running low ahead of them. The Hangdogs sent warriors this time.
+102 [F] Blood for blood. The nation takes the posse you killed as a feud, and here is the feud coming up your street.
+### fawarpty |  =  | пол по прототипу: ?
+100 [D] You see a Hangdog war-brave.
+101 [D] You see a Hangdog brave in war paint, carrying no trade goods. His beads are strung in mourning knots.
+102 [D] You see a Hangdog war dog.
+103 [D] You see a painted war dog off the leash. It has your scent.
+104 [D] The war party is broken. The last brave falls, and the dogs that remain slink for the hills. The Hangdogs will not forget this day.
+110 [F] The dead fort called you back! The bones knew!
+111 [F] Cut-Nose watches from the hills of the dead. Watch with him!
+112 [F] No words, killer. The dogs are owed.
+### fawatch |  =  | пол по прототипу: м
+100 [D] You see a broad, watchful man with a militia sash and tired eyes.
+101 [D] You see Hollis, the fort's watch-captain. He looks like he's counted the walls twice tonight.
+110 [N] Glad you're back. Something's rotten in the fort. Stores going bad that damn well shouldn't. Ugly rumors on the walls. And those faction envoys we let in are at each other's throats. That didn't come out of nowhere. Somebody's working us.
+111 [N] It's gone bad. They killed Roxanna! Knifed her in her own doorway and left her for the fort to find. Now they're screaming it was one of the claimants, and half the settlement's ready to shoot the other half. Whoever really did this wanted exactly that. We prove who, and fast, or the fort tears itself apart before Presper even has to knock.
+112 [N] Not a who yet, a what. This is outside work. Presper's people, reaching into my fort with dirty coin, playing my settlers and those claimant envoys against each other. A cell. Undercover, and good at it. We drag it into the light or we lose the damn place.
+113 [N] Two threads. One, somebody's poisoning our own stores on purpose, to stoke the panic. Two, somebody at my gate is on the take, skimming and passing word out. Pull either and it'll lead you up the line.
+114 [N] That's no damn spoilage! That's a cutting agent, added by hand. Somebody poisoned our own stores. That's proof the panic is manufactured, and proof I can put in front of the claimants.
+115 [N] Tainted or just turned? I can't tell, and neither can you by eye. Take someone with a real head for medicine or chemistry to it. Then we'll know.
+116 [N] So it's one of ours at the gate after all, skimming and passing word out to whoever's paying. No mastermind, just some lonely damn fool they've bought. But he's the loose thread.
+117 [N] You watched, but you caught nothing worth swearing to. Whoever it is, is careful. Take a keener eye, or a smoother tongue, and try again.
+118 [N] Then it's time. We rally the settlers who'll stand and haul those claimant envoys into one room to see the proof before they murder each other. Then we cut the cell out. It'll cost us, but it beats waking up to Presper's goddamn flag. You with me?
+119 [N] [Later.] The rot's cut out, the claimants stood down, and the fort held, because you didn't let it fester. They'll come again, you understand. Presper doesn't quit. He just picks another road. But today the wall's ours.
+130 [N] The fort holds, thanks to you. We keep our eyes open now, all of us.
+120 [P] Who's behind this?
+121 [P] What can I do?
+122 [P] I know enough. Let's end this.
+123 [P] [Examine the sabotaged stores.]
+124 [P] [Watch the gate; question the settlers.]
+125 [P] [Rally the fort and break the cell.]
+129 [P] Later.
+139 [P] We'll stay ready.
+131 [N] We held. The cell's broken, the claimants stood down, the gate's ours. It came too late for Roxanna, though. That's a bill I'll be paying in my sleep a good long while. ...But the fort stands, and the ones who had her killed don't. It'll have to be enough.
+140 [P] So who really sent them? Someone gave that cell its orders.
+141 [N] One of those claimant envoys knew the type on sight. Presper keeps a man for exactly this work. They call him the Recruiter.
+200 [N] There's bad business in the fort right now. Grown-up trouble, no work for you. You go find Roxanna, keep close to her, and keep your head down till it's past. Go on now.
+201 [Pd] Okay. Bye, watch-man.
+150 [?] We're on half rations. Whatever they cut into the stores is still in there, and now it's in the people. We buried two this week. Nobody trusts a bowl they didn't fill themselves, and I can't say they're wrong.
+151 [N] Word is the Battalion's taken a whole town and moved right in. The loudmouths don't whisper any more. They say it in the yard, at supper. Join the winning side while there's still a place at the table. And, hell, people are listening.
+152 [?] They're close now. Riders at night, a lantern answering from inside my own walls. Whatever this cell's been building toward, it's nearly built. If you mean to break it, it has to be soon!
+210 [N] Hold on. What've you got there? ...That's their work, sure as sunrise. Got it the hard way, didn't you? Well, proof's proof. That's enough to rally the walls. Stand with me.
+211 [Pd] Me find bad men stuff. You take. We fight!
+212 [Pd] We win! Bye, watch-man.
+7300 [P] Oh? What kind of work?
+7301 [N] Far as I know, he goes settlement to settlement, finds the sore spot, and presses on it till the place turns. Same play he ran on us.
+7302 [P] Where's he headed next?
+7303 [N] That envoy says his next mark is the Reservation. Slave pens, old grudges... it's made for him. He won't be there yet. But when the Battalion moves on Willem's town, he'll be in the crowd.
+7100 [P] Presper walked right past you? Were you asleep or just drunk?
+7101 [N] Neither. I was watching the wrong door, and I'll live with that. Insults won't find the bastards. Are you helping, boss, or just keeping score?
+7102 [P] Let him come. I'll hang his head over the gate.
+9000 [?] Poisoned stores and a bought man at the gate. That's a siege by the book, stranger. Somebody's read a good one.
+### fawell | Well = Колодец | пол по прототипу: ?
+100 [D] You see a well dug down through the old latrines.
+101 [D] The well water runs clean now. A small mercy east of the Divide.
+102 [D] Dead rats ring the well, and the water smells bitter and green. Someone poisoned it on purpose.
+103 [D] The water down there is murky and smells like a latrine, which it is.
+104 [D] You drink. It tastes like rust, rot, and somebody's bad intentions. Your ghoul constitution files it under "seasoning."
+105 [D] You drink. Almost immediately your stomach knots. The bitter taste under the rot wasn't the latrine. The water was poisoned.
+106 [D] Cold, clean water. Out here that's worth more than the rifle on your back.
+107 [D] You trace the poison, haul up bucket after bucket, and boil and filter until the test comes back clean. The well runs clear. If anyone ever lives here again, they'll owe you a drink.
+108 [D] Whatever the tribals brewed, it laughs at your chemistry. The water stays foul.
+### fawhitlo |  =  | пол по прототипу: м
+100 [D] You see Whitlow.
+101 [D] You see a thin, tidy man with inky fingers, adding up everything he looks at.
+102 [D] You see a thin man with ink on his fingers.
+110 [N] Whitlow. I keep figures for folks who'd rather not. You read your own books, so I'll mind my own.
+111 [N] ("You read your own books now, boss," Whitlow says. "I'll still be here if that changes.")
+120 [P] Fine by me.
+150 [N] (The thin man nods at the big book on the desk. "That's the ledger, boss. Open it up and I'll show you what I can do.")
+151 [N] ("Boss." Whitlow taps the ledger. "Book's on the desk. Open it and I'll read you any page that's fit to read.")
+152 [Pd] Okay, ink man.
+130 [N] You're from the fort? Finally! I'll get my coat.
+131 [N] Whitlow. I kept the books for the garrison here, back when there was money to keep. Word is Fort Abandon has a new owner and nobody to read the owner's book for them. If their job board ever asks for a man to be brought over, I'm the man.
+132 [F] I count the miles, boss. You count the raiders.
+133 [P] Yeah, let's go.
+134 [Pd] We go fort.
+135 [P] Huh. Good to know. Thanks.
+136 [Pd] Okay.
+### fawindml | Windmill = Ветряная мельница | пол по прототипу: ?
+100 [D] You see a leaning radio tower with a dead windmill on top.
+101 [D] The windmill turns in the wind, pumping the sumps and trickling power down the tower.
+102 [D] The windmill's gearbox is jammed. Someone would have to climb the tower and free it by hand.
+103 [D] From the tower you can see the flag over the fort. You know that weave and those dyes: Twin Mothers.
+104 [D] A story up, your arms give out. The ground is exactly as hard as it looks.
+105 [D] Halfway up, the tower shrugs in the wind and shrugs you off with it.
+106 [D] You wedge yourself into the frame at the top, free the gearbox, and straighten the bent vane. The blades catch the wind and start to turn.
+107 [D] Below, in the radio shack, something crackles to life.
+108 [D] The gearbox is seized solid. Up here in this wind, with what you've got, it beats you. You need better tools, better hands, or both.
+109 [D] The broken part is at the top. The only way to fix it is to climb.
+### fazarla |  =  | пол по прототипу: ж
+100 [D] You see a slight woman with quick, wary eyes.
+101 [D] You see a slight young woman watching the gate. Lately her eyes keep drifting to a quiet newcomer.
+102 [D] You see a slight young woman watching the gate. She keeps her eyes off one corner of the commons.
+110 [N] You. You told him, didn't you? About her. His wife. No... no, you did right. She's his wife. Of course he had to go. I just... I let myself believe, for a little while, that I was allowed to keep something good. Foolish.
+111 [N] Have you seen him? Victor? He fixed the corral gate this morning, and he brought me a flower he found growing in the rubble, and he was so *proud* of it. Ha-ha! Everyone here spent years looking straight through that man. And I look at him and I see... everything. Whatever you did to bring him to us, thank you.
+112 [N] Is it that obvious? Victor. He's... he's not like anyone. The others, back where he came from, they mocked the way he speaks. I could listen to him talk all day. He's careful with words. They cost him. I think... I think he might feel it too.
+113 [N] You came all the way up into the mountains for me. Dinah wouldn't come. She's got the wildness in her too deep now, she'd sooner bite the hand than take it. But I was just... scared. Scared this place would break like other places break. It hasn't. Thank you for coming after me. I'm staying.
+114 [N] You're the one whose fort this is. It's a good place, mostly. Quieter than I'm used to. Quiet's alright. Quiet means nobody's coming over the wall tonight.
+115 [N] He found out his wife was alive. And then that she wasn't. He sits by the wall now and says words over her in that careful, broken voice of his. I bring him water. I don't ask him for anything. When he's ready, he knows where I am. And if he's never ready... well. He'll still have had someone who waited.
+120 [P] Yeah. Take care.
+130 [N] You came. Oh, thank every star, you came! When Dinah bolted I ran with her, I don't even know why, I just *ran*. And then we were up here and she started... changing. Getting wild. She won't come near me now. I was never like her. I was just scared the fort would break like everything breaks. But it didn't, did it? Please. Please tell me I can come home.
+131 [P] Come home, Zarla. It's over. Nothing up here for you but cold and Dinah.
+132 [P] [Leave her here a while longer.]
+133 [N] Home. Yes. Home. I can't help her. Nobody can, now. But I can go where the fires are. Lead on. I'm not looking back up this mountain ever again.
+29001 [D] You brought Dinah and Zarla back from the mountains.
+150 [N] Oh. Oh, it's only you. You're not... you're not going to hurt me, are you? No. No, of course you're not. Look at you.
+151 [Pd] Come home. Safe now. Me walk you. Me hold your hand.
+152 [Pd] Bye.
+153 [N] Hello. You keep well, now. It's a good fort. We look after each other here.
+154 [Pd] Nice lady! Bye!
+155 [N] (She looks at your outstretched hand for a while, and then she takes it. Her fingers are cold and shaking, but she holds on tight and lets you lead her down out of the rocks, toward the fort.)
+156 [Pd] We go home now! Come on! Bye!
+7100 [P] You ran off. Why should I bother?
+7101 [N] Because I'm *asking*. I know I ran. I know what that makes me. I'm asking anyway. Please.
+### fdagatha | Agatha = Агата | пол по прототипу: ?
+100 [D] You see a very aged woman. Her wrinkles tell tales of time.
+101 [D] You see Agatha, a wise and weathered soul.
+102 [D] She's very old, but there's real vitality in her.
+150 [+/F] You are a troubled soul. I cannot engage with such negativity.
+200 [N] Ah. You're the stranger everyone's talking about. Come, sit. What can an old woman do for you?
+201 [P] Who are you?
+202 [P] You look tired. Something bothering you?
+203 [P] You haven't been sleeping, have you?
+204 [P] Ignore me, old woman.
+205 [Pd] Hmph.
+230 [N] Oh, dear one. You need more help than I can give. Dharma guide you.
+231 [Pd] Baba.
+260 [N] I am Agatha, the storyteller of Fort Damnation. It is my duty to preserve our history so that we may remember and never forget.
+261 [P] Can you tell me a tale?
+262 [P] All right, then.
+263 [P] Sure. Somebody has to remember.
+290 [N] Forgive me, child. I'm so tired just now. I need my rest. Come back later.
+291 [P] What's wearing you out?
+320 [N] Yes, it's true. The young should remember. But it's hard to swim against history, child. Old things push us where they please. Dharma guide you. Now let me rest. Come back when I'm stronger, and we'll talk.
+321 [P] All right.
+350 [N] Thank you for inquiring. It is simply the toll of age, my dear. Sleep evades me at night. I close my eyes... Yet find no respite. Please, attribute it to my old weary bones...
+351 [P] I have a question.
+380 [N] My apologies, but exhaustion overtakes me. Could you please return later?
+410 [N] Hello, my child. You look happy today. You remind me of my own little one.
+412 [P] Then tell me a story.
+413 [P] Good to see you feeling better.
+414 [P] Thanks. Take care.
+440 [N] You look just like my baby did, when she was a few months old.
+470 [N] Thank you. Dharma always professed that the farmer who sows kindness will reap an easy harvest.
+471 [P] Then how about a story?
+472 [P] This Dharma sounds like a fool.
+500 [N] You show disrespect to your elders. You should know better.
+501 [P] Uh, sorry, Agatha.
+530 [N] I can't sleep at night anymore, dear one. Old bones, I suppose.
+560 [N] Allow me to recount the tale of Aradesh and his daughter, Tandi.
+561 [P] That's it?
+562 [P] Okay, go on.
+590 [N] Long ago, Aradesh held great affection for his daughter. It was this love that shaped him into the remarkable man he was - a pillar of our community. Without that love, he would have been adrift, and Shady Sands would have surely faltered. The NCR might never have come to be...
+591 [P] Hm. Maybe that wouldn't have been so bad...
+592 [P] Go on.
+620 [N] But the memories of that time reopen old wounds... Young Tandi vanished. I felt she had been abducted. Aradesh was consumed by anguish. It was a dreadful ordeal...
+621 [P] Wait, you "felt" it? Just how old are you?
+650 [N] You should know better than to ask a woman that, dear. But... it breaks the heart when the young are in danger. Losing Tandi would have been terrible.
+651 [P] Yeah, it would.
+680 [N] A hero came to our little town once. A Vault Dweller. I remember what I told him: "Dear one, do your very best. Find Tandi, get her away from those monsters, and bring her home to Aradesh. You'll do the village good, and your karma too."
+681 [P] Oh? A stranger, like me?
+710 [N] I sensed that Tandi was held captive, targeted by hatred. That malevolence emanated strongly from the southeast.
+711 [P] Hmm. How can you feel something that far away?
+740 [N] I simply do, my child. And so, the hero returned with Tandi safe and unharmed. It was the righteous course of action. Their karma was strong. I held high hopes for them and our shared future. My faith was rewarded, for Aradesh and Tandi went on to become the founders and leaders of the NCR.
+741 [P] Huh. Good story. Thanks.
+742 [P] Dull story. You left out all the good parts!
+206 [P] There's a girl here I don't know. The one with the settler couple. Who is she?
+800 [N] Ah. The young one... Lucia, they call her. The settlers took her in near a year past. An orphan, they said. The family loves her dearly, and she is sweet to them. You will think me a foolish old woman, my child.
+801 [P] [Back.]
+9800 [Pd] Me don't need help. You know any stories? Can me have one?
+9801 [N] [Agatha had already turned back to her fire. She turns round again.] // A story. // Child, I keep the history of this fort. It is not entertainment. Every name in it is a person who is dead, and I say them so that they are not gone twice. // [You would still like one.] // [She moves the pot off the heat and sits.] // Then sit, and I will tell you about the year the water came up. // [And she tells it: the three families who went out to the ridge and the two who came back, what old Marren said at the top of the wall, why the eastern shrine is where it is. It takes a long time. You listen to all of it.]
+9802 [Pd] [Come back the next day.] Can me have the water one again? Me lost it.
+9803 [N] [Agatha goes very still.] // You lost it. // [Yes. There was water, and it was bad, and you liked the bit with the wall. You would like the rest back, please.] // [She laughs, once, and puts her hand over her eyes.] // Fifty-one years I have told these tales at that fire, and the fort *nods*. And next winter they ask me who Marren was. I have lain awake for a decade, afraid it will be lost when I go. // It was lost forty years ago. They were only nodding. // You came back and admitted the bucket has a hole in it. // Then it was never a handover. It is a thing I do, and I am good at it, and there is somebody sitting here who wants it. // Sit down, child. I will tell you about the year the water came up. // [She tells it again, slower this time. She sleeps that night.]
+9804 [Pd] Me will come back tomorrow. Me will lose it again.
+7300 [P] What makes you so sure?
+7301 [P] What troubles you about her?
+7302 [P] What do you want me to do?
+7303 [N] These old bones have felt things before. I felt young Tandi taken, all those years ago, and the hatred that held her. When I look upon that girl, something in me goes cold.
+7304 [N] I close my eyes at night and find no rest, and I no longer believe it is only my age. There is a wrongness in her that wears a child's face.
+7305 [N] I have no proof, dear one. Only these bones. Watch her, when she believes no one does.
+7100 [P] Spooky feelings? Granny, the only spooky thing here is your face.
+### fdbeast |  =  | пол по прототипу: ?
+100 [D] You see a lean man with an odd pack at his heel.
+101 [D] You see Rio in a coat of stitched pelts, a giant rat and a grey wolf at his heel.
+200 [N] [The wolf rises, hackles up.] Easy. Easy. [To you:] You're walking through a fort full of things that want you dead, and you're still walking. That's worth a conversation. What do you want?
+29362 [N] Even my beasts know you. They smell what you are, and so do I. The wasteland keeps a name for you, the kind mothers use to frighten their whelps quiet. Speak. My pack will heel for you the same as for me.
+29363 [N] There's blood on your name, and my wolf likes the smell of it well enough. Speak, then. You're among your own kind, in here.
+29364 [N] My wolf doesn't care for you, and neither do I. A do-gooder, walking into a fort full of killers? That kind never lasts long out here. Say what brought you, and step clear of my pack before they decide you smell like trouble.
+201 [P] Uh, what are you? What are you doing here?
+202 [P] I've got a clutch of eggs. Interested?
+203 [P] Can you teach me? Whatever it is you do, I want to learn it.
+204 [P] The girl, Lucia. She's using you. This was her idea, not yours.
+205 [P] [Attack.]
+206 [P] Uh, nothing. Forget it.
+210 [N] I am a beastlord. I take the things with teeth and claws that men fear, and I make them mine, to kill on a word. This ruin is thick with beasts gone masterless. Scorpions, rats, worse. Easy pickings. But they're not why I stayed.
+211 [P] [Back.]
+220 [N] You have them. I can smell the mother's musk on you from here. That's why she wants you dead. Give the clutch to me and your troubles end. She hunts whoever holds them, and once they're *mine*, she'll hunt me instead. Though I rather think she and I will come to an understanding. What do you say? I can pay in caps, or in something far rarer.
+221 [P] [Give him the clutch.] Take them. Bind them.
+222 [P] [Sell him the clutch.] Caps. Now.
+223 [P] Hm. I'll hold onto them, I think.
+230 [N] [He takes the clutch.] Yesss. Go now. Get clear of the fort before I wake them. When the wasteland speaks of the man with the unseen pack, remember whose hands you put them in. There's a good brood. There's my good, terrible brood.
+231 [P] [Leave him to it.]
+240 [N] [Caps change hands, a heavy purse.] A pleasure doing business. The mother will follow her young to me now. Your trouble solved, and mine begun. Spend it somewhere far from here. When these hatch, you won't want to share a territory with them.
+241 [P] [Take the caps and go.]
+250 [N] You have it. The stillness. The eye. Most men look at a deathclaw and see their death. You looked at one and began to think. Then learn. Master one beast, and you have begun. Master enough, and the wasteland kneels. You are a beastlord now, in your first and smallest measure.
+251 [P] [Something has changed in you.]
+260 [N] Ha... ha. The settlers' girl? The sweet one who brought me water and asked such clever little questions about my work? ...She did ask. She did keep asking. And the notion of the clutch came to me the very day after she... No. *No.* The idea was mine! ...Get the hell out. I need to think.
+9800 [Pd] [Sit down on the ground and say hello to the animals.]
+9801 [N] [You sit down in the dirt, which nobody does in front of Rio, and hold your hand out low to the giant rat. You tell it that it is a very good dog.] // [It comes over, sniffs your hand, and settles against your leg. Then the grey wolf comes, the one that bites, and shoves its head under your other hand.] // I broke that wolf over nine days. Nine days of hand and voice and hunger, until she knew where she stood and what standing there cost her. That is the *work*. Every beast in this ruin either knows I am above it or it is dead. // [The wolf groans and rolls over.] // How did you do that.
+9802 [Pd] Me didn't do anything. Me just said hello.
+9803 [N] No. No, you didn't do anything. // A beast looks for one thing before it looks for anything else. Not fear. Not kindness. *Where it stands.* Any creature that walks up to that animal is telling it something about rank, and the animal answers the telling. Men who want to be obeyed. Men who want to be liked. Even the frightened ones are saying it. I am below you, do not hurt me. // You are not saying it. // Thirty years at this, and I did not know a person could simply not be *anywhere* on the ladder. There is nothing for her to answer. So she lay down. // [He whistles. The rat and the wolf go back to him; the wolf looks back at you twice.] // We're done talking. Go on. Before I decide you're worth measuring properly.
+9804 [Pd] Bye. Your doggies is nice.
+29340 [N] Ha! They moved like one animal for you today, even the mean ones. Word of a hand like that travels. Here's your share, and then some.
+29341 [N] Good work. The pens are calm, the sick ones fed, the biters gentled. Here's your share.
+29342 [N] Slow going today. A few wouldn't settle for you, and the light ran out. Still, you learned their moods a little better. Little pay for a little name.
+29343 [N] A big one slipped its tether and went through the damn fence before you cornered it. No one hurt, but that's a mark against your name here. Walk it off.
+29344 [N] The pens are handled for today. Come back tomorrow and there'll be beasts wanting a firm hand again.
+29345 [P] Let me work the pits.
+29346 [P] Another round.
+29347 [P] Let's settle my cut first.
+29348 [+/N] Hmph. Done. We'll add an extra
+29349 [+/N] % to your cut today.
+29350 [N] You've not earned the standing to name your price with me yet. Work first.
+29351 [N] No, the cut stands as it is.
+29360 [N] The beasts I keep are broken to the whip. You want to learn what real mastery is? Then bleed for it in the pits. They'll fear you or they'll die. Either serves.
+29361 [P] Enough.
+7300 [P] Then why did you stay?
+7301 [N] There's a clutch of eggs somewhere in these walls. Deathclaws that cannot be seen. A pack of *those* at my heel? I wouldn't be a beastlord then. I'd be a king!
+7100 [P] A rat and a wolf? That's your army? I've seen scarier picnics.
+7101 [N] [The wolf's lip peels back.] Say it again, slowly. She likes to learn a voice before she learns the throat.
+7102 [P] Whip your own dogs. I'm done here.
+7500 [Pd] Me have eggs. Funny eggs.
+7501 [N] You have the clutch? Here, in a sack? Give it to me. Or sell it to me. I pay well.
+7502 [Pd] Okay. You take eggs.
+7503 [Pd] Me want caps for eggs.
+7504 [Pd] No. Me keep eggs.
+### fdboat |  =  | пол по прототипу: ?
+100 [D] You see a log raft lashed to empty barrels, with a mast and a patched sail.
+101 [D] You see a log raft with a patched sail. It's chained to the dock. The padlock bears the Legion eagle.
+102 [D] You see a log raft with a patched sail. It's chained to the dock. Your brass key looks made for its padlock.
+110 [D] The raft is chained to the dock, and the Legion padlock won't budge. Its key opens the way to the island.
+111 [D] Raft tied with big chain. Lock need key.
+120 [D] The brass key turns in the padlock and the chain slithers off. You cast off, the patched sail fills, and the raft creaks across the black water to the island.
+121 [D] Key go in lock. Chain fall off. You ride raft to island!
+### fdbook | Logbook = Журнал записей | пол по прототипу: ?
+100 [D] You see: Logbook.
+101 [D] You see the fort's logbook of every NCR soldier stationed here. The latest entry is Private Rhynn.
+### fdc10 | Chief-of-Ten = Вождь десяти | пол по прототипу: ?
+100 [D] You see a menacing figure radiating an aura of authority.
+101 [D] You see Chief-of-Ten, a commanding officer of Caesar's Legion.
+102 [D] His prominent upper incisors give him a rat-like appearance.
+200 [N] Ave Caesar, and fuck this dump! Something's been taking my men in the dark, no track, no blood-trail, nothing a blade can find. Whatever's in these walls can keep this ruin. We're departing immediately!
+240 [N] Ave Caesar... and by the Eagle, I know that face. They carve your name into crosses as a warning, degenerate. If the likes of *you* can stomach this place, it is cursed indeed. Or you are. We are leaving regardless. Walk out with us, or stay and be eaten. I care not which.
+241 [N] Your name has a stink of blood I know well. My own kind of stink. A pity we meet as I am quitting this shithole. Speak quick, degenerate. The Legion does not waste time where the blade finds no purchase.
+242 [N] A hero. Of course. Come to save this cursed heap out of the goodness of your shining heart? Take it, with Caesar's compliments. We leave it to whatever the hell eats my men in the dark. With any luck it will choke on something so righteous. Stand aside, do-gooder.
+201 [P] If you insist.
+202 [P] Shut your mouth, slaver. You've got NCR blood on your hands, and you're going to pay for every drop.
+203 [Pd] Farewell.
+204 [Pd] Me hurt you like you hurt others.
+230 [N] Ah, we have a hero among us! Let us dance, boy. I shall personally present your severed head to Caesar on a platter!
+231 [N] Ah, we have a hero among us! Let us dance, girl. I shall personally present your severed head to Caesar on a platter!
+232 [P] I'll be dancing on *your* grave.
+233 [Pd] Me dance on *your* grave.
+234 [N] Ah. Now *here* is a waste the profligate west should answer for. A body like that, running *loose*. Ungoverned. Unbred. In Caesar's Legion you would have a master by nightfall, girl, and you would come to *thank* the collar. But we are leaving. Pity. You would have fetched a Centurion's price.
+235 [P] I'm nobody's property, and you're the one running, little man.
+236 [N] A woman, loose and armed, with no man and no Legion to answer to. In Caesar's domain you would have been taught your place, and quickly. But we are leaving. Pity. You would have been worth something to the right buyer.
+237 [N] They *all* say that, at the block. [He backs toward his men, blade half-drawn.] Enjoy your freedom, girl. Caesar is patient, and Caesar is coming east. Perhaps I shall bid on you myself.
+238 [P] [Let him run.]
+239 [P] [Draw on him.]
+250 [D] On his way out, the Chief of Ten tosses something into the dirt: a small brass key on a cork float.
+### fdchild | Child = Ребёнок | пол по прототипу: ?
+100 [D] You see one of Fort Damnation's children.
+101 [D] You see a dirty but happy kid.
+102 [D] You see one of Fort Damnation's rugrats.
+150 [F] Don't eat me!
+151 [F] Eeeee! The boogy-monster!
+152 [F] Daddy says you're a bad person.
+153 [F] Aieeee! Run away!
+154 [F] You're scaring me.
+155 [F] Stop looking at me!
+156 [F] I'm not supposed to talk to strangers.
+157 [F] You're just like the raiders.
+158 [F] My mom said you'll eat me if I'm bad.
+159 [F] I'm not afraid of you!
+160 [F] Help meee!
+161 [F] It's after me!
+162 [F] Please don't hurt me!
+163 [F] Stay away from me!
+164 [F] Eeeeeeeee!
+165 [F] I hate you!
+166 [F] Mommy, mommy, mommy!
+167 [F] Leave me alone!
+168 [F] You stink!
+170 [F] Hello there.
+171 [F] Want to play house?
+172 [F] Are you really a bad person?
+173 [F] How come you're so funny looking?
+174 [F] My mom says you could be a tribal.
+175 [F] Has your tribe stopped eating people?
+176 [F] Who dressed you so funny?
+177 [F] I'll bet you're nicer than you look.
+178 [F] Let's play tag. You're it.
+179 [F] You don't smell that bad.
+180 [F] Have you seen my invisible friend?
+181 [F] I want to travel the world when I'm as old as you.
+182 [F] You're a nice person, not like the others.
+183 [F] I bet you do to bathe.
+184 [F] You're smarter than raiders.
+185 [F] Is that blade you have really sharp?
+186 [F] I want to be just like you when I grow up.
+187 [F] I wish I had a dog.
+188 [F] I've got a shiny pebble.
+189 [F] Have you met my friends?
+190 [F] Hey, can I join you?
+191 [F] You're nice.
+192 [F] You look funny.
+193 [F] Whatcha wearing?
+194 [F] I want to see a brahmin! And ride it too!
+195 [F] Are you from far away?
+196 [F] Weeee! Ha Ha Ha!
+197 [F] Don't leave!
+198 [F] Do you have some sweets?
+199 [F] Am I bothering you?
+200 [F] Where ya going?
+201 [F] Can I come with you?
+202 [F] How old are you?
+203 [F] What's your name?
+204 [F] Do you like kids?
+205 [F] What is that?
+206 [F] Do you wanna play a game?
+207 [F] Whatcha doing?
+208 [F] Have you seen any radscorpions?
+209 [F] Where did you get that?
+210 [F] Can I have that?
+211 [F] What do you do?
+212 [F] I can run fast. Wanna see?
+213 [F] Watch me! Watch me!
+214 [F] Mommy says I talk too much.
+215 [F] Where is your home?
+216 [F] Heeee! Heeee!
+217 [F] Are you gonna stay here?
+218 [F] Do you have friends? I can be your friend.
+219 [F] Why did the raiders attack us?
+220 [F] I like you.
+221 [F] Do you like me?
+222 [F] Are you married?
+223 [F] One, two, three - weeeeEEEeeeeEEEeee!

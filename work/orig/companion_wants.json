@@ -1,0 +1,144 @@
+{
+    "wants": [
+        {
+            "pid": 16777445,
+            "type": "item",
+            "item": 80,
+            "gvar": 2951,
+            "reward": 8,
+            "penalty": 3,
+            "ask": "Ashley frowns over a patient she couldn't quite save. \"I keep hitting the edge of what I know. If you ever turn up a First Aid Book -- a proper field manual -- I'd study it cover to cover. Better odds for all of us.\"",
+            "yes": "Ashley devours the First Aid Book by firelight, mouthing the steps back to herself. \"...that's the bleed I lost last month. Won't happen again.\" She holds it to her chest. Thank you.",
+            "no": "Ashley stops mentioning the manual. She just sets her jaw a little tighter the next time someone bleeds out under her hands.",
+            "nags": [
+                "Ashley catches your eye across the camp. \"That First Aid Book -- still keeping an eye out? No pressure. It'd just help.\"",
+                "Ashley's voice tightens. \"I asked about that medical manual a while back. I hate nagging -- but people are counting on my hands, and my hands could be better.\"",
+                "Ashley plants herself in front of you. \"The First Aid Book. Yes or no. If it's no, say so, and I'll stop hoping every time we hit a trader.\""
+            ]
+        },
+        {
+            "pid": 16777445,
+            "type": "state",
+            "gvar": 3196,
+            "gateGvar": 1050,
+            "gateMin": 1,
+            "reward": 12,
+            "penalty": 4,
+            "ask": "Now that the fort is ours, Ashley keeps pacing its empty rooms. \"This place needs a clinic -- a real one. Beds, clean water, a cabinet that locks. Get it built and I'll run it myself. Nobody should have to bleed out on the road because the nearest doctor was four days away.\"",
+            "yes": "Ashley walks the finished clinic twice without saying anything -- touching the door frame, the cots, the cabinet with the lock on it. \"We're really doing this.\" For the first time in a long while, she looks like someone who is home.",
+            "no": "Ashley quietly folds away the clinic plans she'd sketched. She doesn't raise it again -- but she still looks into that empty room every time the two of you walk past it.",
+            "nags": [
+                "Ashley lingers in the empty room again. \"Still thinking about that clinic. Whenever the fort can spare the work -- I'm ready.\"",
+                "Ashley's patience thins. \"I asked for a clinic. The fort's ours, we have the hands, and people are still dying of stupid, fixable things a day's walk from here.\"",
+                "Ashley stands in the doorway of the room that was going to be a ward. \"Last time I'll ask. Build it, or tell me to let it go, but don't leave it sitting empty like this.\""
+            ],
+            "stateGvar": 2363,
+            "stateMin": 1
+        },
+        {
+            "pid": 16777429,
+            "type": "item",
+            "item": 73,
+            "gvar": 2952,
+            "reward": 8,
+            "penalty": 3,
+            "ask": "Bajar taps his skull, manic and bright. \"There is a GAP, you see, right HERE -- a Big Book of Science would fill it, oh yes, plug it right up. Find me one? For science?\"",
+            "yes": "Bajar snatches the tome and vanishes into it for a day, cackling at the diagrams. When he surfaces he looks at you like you handed him the sun.",
+            "no": "Bajar stops asking. The manic light dims a notch, and he mutters about the GAP a little more bitterly now.",
+            "nags": [
+                "Bajar rattles his jar at you, bright as a struck bell. \"The GAP, yes? The Big Book of Science? Still open, still HUNGRY back there. No rush, no rush -- but oh, how it itches.\"",
+                "Bajar's fluid churns, his tapping faster. \"I have asked, and asked, and the GAP does not fill itself, does it? A Big Book of Science. You DO remember. Tell me you remember.\"",
+                "Bajar goes very still in his jar, which is far worse than the rattling. \"I shall ask ONE more time, and then I file you under Disappointing Data and stop asking. The Big Book. Yes, or no.\""
+            ]
+        },
+        {
+            "pid": 16777439,
+            "type": "state",
+            "stateGvar": 2369,
+            "stateMin": 1,
+            "gvar": 3552,
+            "gateGvar": 1050,
+            "gateMin": 1,
+            "reward": 12,
+            "penalty": 4,
+            "ask": "Xian sets down her instruments. \"I have been working out of a footlocker and good intentions. If we are keeping this fort -- give me a proper laboratory. Sealed, powered, a fume hood that actually vents. I could get upstream of half the deaths in this wasteland instead of arriving after them, notebook in hand, too late. Build me that, and I will show you what prevention looks like.\"",
+            "yes": "Xian walks the finished laboratory slowly, running a hand along the clean benches, the sealed cabinets, the hood humming as it should. \"Do you know how long it has been since I worked somewhere the work itself could not kill me?\" She does not finish the thought. She does not need to.",
+            "no": "Xian folds the schematics she drew for the lab and files them, precisely, in a footlocker. She does not raise it again. She goes back to arriving after the harm, notebook in hand, the way she always has.",
+            "nags": [
+                "Xian catches your sleeve. \"The laboratory -- I have the layout finished, down to the wiring. Whenever the fort can spare the build. Upstream is where the lives are.\"",
+                "Xian's voice flattens to the register she keeps for data. \"I asked for a laboratory. We are still cleaning cascades we could have stopped at the inlet. I dislike repeating myself, but: the lab. Please.\"",
+                "Xian sets down her instruments and looks at you directly. \"I will say this once more, then let it go. Give me a real place to work, or tell me to stop drawing plans for one. Either is an answer. Silence is not.\""
+            ]
+        },
+        {
+            "pid": 16777444,
+            "type": "item",
+            "item": 287,
+            "gvar": 3553,
+            "reward": 8,
+            "penalty": 3,
+            "ask": "Mark cleans his sidearm without looking up. \"You want to get ahead of a thing that plans in decades? Then stop trading shots at spitting distance. There's a scoped rifle out there -- a DKS, or glass as good -- and in the right hands it ends a fight before the other side knows there's one to have. Get me that, and I'll show you what a step ahead looks like.\"",
+            "yes": "Mark works the bolt of the scoped rifle once, sights down a far wall, and something in his shoulders settles that you have not seen settle before. \"Now we pick our ground,\" he says. It is nearly a smile.",
+            "no": "Mark never brings up the rifle again. He goes on trading shots at spitting distance, the way you apparently prefer it, and says nothing about the men it costs.",
+            "nags": [
+                "Mark catches your eye across the fire. \"That scoped rifle. Still worth having. A man who can reach out and touch a problem at four hundred yards doesn't have to wait for it to reach him.\"",
+                "Mark's tone goes flat and even. \"I asked you for a scoped rifle. I don't ask for much, and as a rule I don't ask twice. Consider this the exception. It matters.\"",
+                "Mark stops cleaning the gun and looks at you straight. \"Last time I raise it. Get me the rifle, or tell me to drop it -- I can work with either. What I can't work with is a question left hanging.\""
+            ]
+        },
+        {
+            "pid": 16777428,
+            "type": "item",
+            "item": 76,
+            "gvar": 3555,
+            "reward": 8,
+            "penalty": 3,
+            "ask": "Battery turns a dead circuit board over in his hands, wistful. \"You know what I keep coming back to? Every fixed thing is a term added back to a world that's been bleeding terms for two hundred years. If you ever turn up a copy of Dean's Electronics -- the real one, not the water-stained pages I've been rationing -- I could add a great deal more than I do. For the sum, friend.\"",
+            "yes": "Battery works through Dean's Electronics in a single night, muttering equations, and by morning has three dead things at camp humming again. \"See? Terms. Added back. This is the whole of my faith, and you just funded it.\"",
+            "no": "Battery stops bringing up the book. He goes on rationing his water-stained pages, adding what terms he can, and never once holds the gap against you -- which is somehow worse.",
+            "nags": [
+                "Battery catches your eye, gentle. \"That copy of Dean's Electronics -- still on the list? No pressure. The sum keeps either way. It would just let me add a little faster.\"",
+                "Battery's tone stays kind, but there's a number behind it now. \"I asked about Dean's Electronics a while back. Every day without it is a handful of terms I couldn't add. I try not to dwell on subtraction. But I notice it.\"",
+                "Battery sets down his tools. \"Last I'll raise it: Dean's Electronics. Yes, and I add more; no, and I make peace with the pages I have. Either is a real answer, friend. An open variable just sits there, unsolved.\""
+            ]
+        },
+        {
+            "pid": 16777438,
+            "type": "state",
+            "stateGvar": 2380,
+            "stateMin": 1,
+            "gvar": 3556,
+            "gateGvar": 1050,
+            "gateMin": 1,
+            "reward": 12,
+            "penalty": 4,
+            "ask": "Bear speaks slowly, as he does when a thing matters. \"I was built to break. It is the one thing my makers were certain of.\" He turns a seed over in one enormous palm. \"If we hold this fort, let me put a farm in the ground. Not for the yield -- though there will be yield -- but because a thing my hands GREW would be the loudest argument I have yet made that I am more than my making. Give me the field. I will feed this place.\"",
+            "yes": "Bear stands a long while at the edge of the finished field, watching the first green come up, and says nothing. When at last he speaks, his voice is not quite steady. \"I unmade a great deal, in my time. This is the other thing. I did not know a pair of hands could do both.\"",
+            "no": "Bear never raises the farm again. He goes on mending what small things he can with the hands he was given, and does not speak of the field he wanted to grow. It is the quietest disappointment you have ever caused.",
+            "nags": [
+                "Bear catches you in passing. \"The field. I have not forgotten it, and I do not think you have either. Whenever the fort can spare the labor. A thing that grows is worth the waiting.\"",
+                "Bear's formal calm has a weight under it now. \"I asked you for a farm. Every season it does not exist, this fort eats another town's grain instead of its own. I would rather grow than take. You know this of me.\"",
+                "Bear sets down what is in his hands and faces you squarely. \"I will ask once more, then let it lie, as I have learned to let things lie. The farm. Yes, and I feed us; no, and I make my peace. But do not leave the field empty out of forgetting. That I could not bear.\""
+            ]
+        },
+        {
+            "pid": 16777414,
+            "type": "state",
+            "stateGvar": 2375,
+            "stateMin": 1,
+            "gvar": 3557,
+            "gateGvar": 1050,
+            "gateMin": 1,
+            "reward": 12,
+            "penalty": 4,
+            "ask": "Otto wipes his hands on an oil-rag, gruff. \"You want the honest truth? I have been patching your crew's guns on a rock, with a rock. It is embarrassing. Give me a proper workshop at the fort -- a bench, a vise, a lathe that runs true -- and I keep every barrel in this company straight and every action clean. A man fixes what he can, PROPERLY. Ja? So let me fix it properly. Build me the shop.\"",
+            "yes": "Otto walks the finished workshop touching everything -- the bench, the vise, the rack of files -- and for once the gruffness is gone. \"Now THIS,\" he says quietly, \"is a place a thing can be mended all the way. No half-jobs. Danke.\" He is already reaching for the nearest broken thing.",
+            "no": "Otto stops asking about the workshop. He goes back to patching guns on a rock with a rock, muttering in German, doing the half-jobs he despises because you left him no way to do otherwise.",
+            "nags": [
+                "Otto taps a bent barrel at you. \"The workshop, ja? Still no bench, still no vise. I do what I can with what I have -- and what I have is a rock. Whenever the fort can build it.\"",
+                "Otto's gruffness sharpens. \"I asked you for a workshop. Every gun in this company I fix HALF, because I have no place to fix it WHOLE. You know what I think of half-jobs. Do not make me keep doing them.\"",
+                "Otto sets down his few tools and looks at you flat. \"Last time, ja? The workshop. Build it and I mend properly, or say no and I make my peace with rock-and-rock. But a request left to rust -- that is the one repair even I cannot make.\""
+            ]
+        }
+    ]
+}

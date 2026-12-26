@@ -1,0 +1,464 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Agatha=Агата; All=Все; Back=Назад; Black=Чёрное; Brotherhood=Братство; Caesar=Цезарь; Can=Банка; Canyon=Каньон; Clean=Чист; Deal=Сдать; Don't=Не пасс; Elise=Элиза; Even=Чёт; Fast=Быстро; Friend=Друг; Good=Хорош; Grand Canyon=Гранд-Каньон; Green=Зелёное; Kiru=Киру; Leave=Выйти; Long=Долгое; Lucia=Люсия; Mara=Мара; More=Далее; Optio Gratus=Опцион Грат; Paula=Пола; Rest=Отдых; Road=Дорога; Stand=Стойка; Still=Самогонный аппарат; The=Автомобиль; Tomas=Томас; Train=Поезд; Velox=Велокс; Watch=Часы; Well=Колодец; You=Вы; Ziggy=Зигги
+### fdlegion |  =  | пол по прототипу: ?
+200 [F] True to Caesar.
+201 [F] The new slave girls are quite beautiful.
+202 [F] Caesar has been seen walking among the troops.
+203 [F] The camps are getting crowded.
+204 [F] Slaves aren't much of a challenge in the arena.
+205 [F] All that Caesar promised will come true.
+206 [F] Many warlords thought themselves beyond Caesar's reach. And now they are dead.
+207 [F] Our hounds are bred to kill.
+208 [F] Most idiots try to defy the Legion.
+209 [F] Most are forced to serve.
+210 [F] We each serve the Legion, in our way.
+211 [F] Degenerates like you belong on a cross.
+212 [F] Move along.
+213 [F] Hold your tongue, wastrel.
+214 [F] When the time comes, I'll be the one to kill you.
+215 [F] Attack me. Give me license to kill you.
+216 [F] You aren't trusted here.
+217 [F] You serve yourself, not the Legion.
+218 [F] Why is your degeneracy tolerated?
+219 [F] How are we to trust one such as you?
+220 [F] Who knows what you'll do next?
+221 [F] You're a crazed one. I'll not talk to you.
+222 [F] You'd do well to serve the Legion.
+223 [F] You'd be wise to serve the Legion by choice.
+224 [F] You must prove yourself useful.
+225 [F] Wretched thing. Try making some trouble.
+226 [F] You belong on a cross, degenerate.
+227 [F] I'd rather kill you than talk to you.
+228 [F] Caesar is to be feared and worshipped.
+229 [F] Caesar is a great man!
+230 [F] Hail Caesar!
+231 [F] *Shh* I'm not supposed to say anything.
+232 [F] No talking in the ranks.
+233 [F] Move along, degenerate.
+234 [F] Free clothes and free food. It sure beats Brahmin herding.
+235 [F] We bring order to this chaos.
+236 [+/F] For Caesar!
+237 [+/F] Crumble before Caesar's might!
+238 [+/F] You'll be a slave or you'll be dead.
+239 [+/F] Just die already.
+240 [+/F] Charge!
+241 [+/F] Steady advance men.
+242 [+/F] Right flank advance.
+243 [+/F] Form ranks!
+244 [+/F] Left flank advance.
+245 [+/F] Stand fast.
+246 [+/F] Weapons to the ready.
+247 [+/F] Wait for my command! Nevermind.
+248 [+/F] There's no glory in death.
+249 [+/F] Screw Caesar!
+250 [+/F] Time to go.
+251 [+/F] I give up.
+252 [+/F] Don't hurt me!
+253 [+/F] I've had enough.
+254 [+/F] Retreat!
+255 [+/F] I'm going to get reinforcements.
+256 [+/F] Protect the standard bearer.
+257 [+/F] I'll be right back.
+258 [+/F] Parley! Parley!
+259 [+/F] No one's gonna scum us anymore!
+260 [F] I'm hurt.
+261 [F] Oh god! I'm bleeding!
+262 [F] I'm hit.
+263 [F] Hey! Watch it!
+264 [F] Is that blood?
+265 [F] Enh. That's going to hurt tomorrow.
+266 [F] You're going to regret that.
+267 [F] Now I'm mad.
+268 [F] It's only a flesh wound.
+269 [F] Stop it! That hurts!
+270 [F] That was a close one. Oh wait, I'm bleeding.
+280 [F] Word is, some thief took the Velox right off the lot. Under the dogs' noses.
+281 [F] When we find whoever took the Velox, they go up on a cross.
+282 [F] The Velox is gone. The Chief-of-Ten will have our hides for this.
+283 [F] Who steals a cart from the Legion? Someone who wants to die slowly.
+### fdmara |  =  | пол по прототипу: ?
+100 [D] You see a careworn settler woman.
+101 [D] She's Mara, a Dharma settler worn thin with fear. She's holding together for the children.
+200 [N] You're the one from outside? Bless you. Bless you for coming. We'd near given up that anyone would.
+201 [P] Um, who's the girl I've seen with you?
+202 [P] Hey. Stay strong. Farewell.
+210 [N] Lucia? She's a gift from Dharma, that girl. We found her on the north road, near a year back, half-starved, no kin and no memory of where she'd come from.
+211 [P] [Back.]
+230 [N] Don't. Don't say it to me. She's my daughter. She's... she never slept, you know. A whole year under my roof, and I never heard that child cry, nor watched her flinch at the screaming beyond the walls. I told myself she was brave. I told myself Dharma had sent us a strong one. Oh, Dharma forgive me. What did we take into our home?
+231 [P] [Say nothing.]
+900 [Pd] Me go now.
+9800 [Pd] Your girl don't sleep. Me was up in the night and she was sat outside looking at the wall.
+9801 [N] She's a poor sleeper, that's all. // [You are still standing there. She says the rest quickly, like a thing she has explained to herself many times.] // She had a fever as a babe. Took the early years clean out of her. A child that's been through that don't sleep like other children. It stands to reason. // [She goes back to the washing. You have not gone anywhere.] // ...And she's brave. She's braver than any of us, and I'll not have a word said against that. There's screaming beyond that wall most nights and I have my hands over the little ones' ears and I'm shaking, and Lucia just sits. Doesn't flinch. Never has. // [She stops. She has heard herself say it.]
+9802 [Pd] Okay. Me just thought you would want to know.
+9803 [N] [She looks at you. She has just said all her reasons out loud.] // You needn't look at me like that. // [You are just waiting to see if she is all right. Mara wrings the cloth out hard.] // She is my *daughter*. Whatever else. Whatever... // Go on with you. Go on. I've work.
+9804 [Pd] Okay. Sorry, missus. She seems nice.
+7300 [P] Huh. No memory at all?
+7301 [P] What's she like?
+7310 [N] A fever as a babe, we reckoned, that took the early years from her.
+7311 [N] We took her in, and I've not once regretted it. So calm, so good with the little ones! I don't know what we'd have done without her.
+7100 [P] Don't get your hopes up, lady.
+7101 [N] No. No, I've learned not to. I'm sorry I troubled you.
+### fdmongre | Mongrel = Дворняга | пол по прототипу: ?
+102 [D] The Legion's mongrel is wearing a pre-war police dog vest.
+200 [D] The dog's fever breaks under your hands. The red rage drains from its eyes. It licks your wrist once, then lopes off into the dunes, free of the Legion.
+201 [D] You try to hold the thrashing dog still, but your hands aren't sure enough. It twists free and snaps an inch from your face, then reels away, still sick.
+### fdmother |  =  | пол по прототипу: ?
+100 [D] You see a ripple in the air, like heat off the oil, but there's no heat.
+101 [D] You see nothing, and then the nothing moves.
+102 [D] Scales bend the light around a body you can only half-see. Something vast and grieving, very close.
+### fdmrchna | Merchant = Торговец | пол по прототипу: ?
+100 [D] You see a wiry trader perched behind a counter of ammo crates.
+101 [D] He's the fort's munitions sutler, belts of brass and loose rounds stacked at his elbow.
+102 [+/F] Powder and brass, friend! Step up to the counter!
+103 [+/F] Hey! Running light on rounds? I can fix that before you hit the ruins.
+104 [+/F] You packing anything to trade? Spent brass, a spare clip, anything.
+105 [+/F] Desert's quiet today. Come see what came in on the last NCR wagon.
+106 [+/F] Looking for a particular caliber? I've likely got it.
+107 [+/F] Caps in your pocket and an empty magazine? That's a problem I solve.
+108 [+/F] Come on over. Let's talk grains and prices.
+109 [+/F] Heading out past the wire? Don't do it under-loaded.
+110 [+/F] Best rounds in Fort Desolation, and I'll say it to any quartermaster's face.
+111 [+/F] Trading? You found the right counter, partner.
+112 [+/F] Fresh crates straight off the Hoover run. Clean powder, fair prices.
+113 [+/F] Everything from BBs to rockets, if the caps are right.
+114 [+/F] Let's make a deal before the next patrol clears me out.
+115 [+/F] Feeling lucky? Some of this surplus is older than the fort.
+116 [+/F] Caps burning a hole? Trade 'em for something that goes bang.
+117 [+/F] A wanderer with full pouches sleeps easier out there. Stock up.
+118 [+/F] Welcome to Fort Desolation's only honest ammo counter.
+119 [+/F] Need rounds for the run through the Vegas ruins?
+120 [+/F] You won't find better brass this side of Hoover Dam, partner.
+121 [+/F] Step up and browse: NCR surplus, salvage reloads, the works.
+122 [+/F] Troopers, drifters, raiders gone straight. Caps all spend the same here.
+123 [+/F] Don't let the ruins catch you dry. Top off before you march.
+124 [+/F] Long walk to the next town. Carry enough to argue your way there.
+125 [+/F] Eyeing that magnum load? Good eye. It isn't cheap.
+126 [+/F] Got a rifle that eats a rare caliber? Ask. I might surprise you.
+127 [+/F] Spent casings, dud shells, bent clips. Bring 'em, I reload.
+128 [+/F] Geckos, raiders, the odd thing that shouldn't be walking. Gear up for all of it.
+129 [+/F] Everything a shooter needs to last a week in this desert.
+130 [+/F] Welcome to the fort. Let's keep your guns fed.
+200 [N] Care to trade?
+201 [N] Good to see a paying face at the counter. Want to trade some things?
+202 [N] Can I interest you in a little ammunition?
+250 [P] That'd be good.
+251 [P] Sorry, have to keep moving.
+252 [Pd] Yah. Me got stuff!
+253 [Pd] Me go.
+260 [N] Good trading. Watch your back out there.
+261 [P] Bye.
+270 [N] Back again? Good. Something else catch your eye?
+### fdpaula | Paula = Паула | пол по прототипу: ?
+100 [D] You see the leader of the bounty hunters.
+101 [D] You see Paula, the bounty hunter.
+102 [D] She's trembling occasionally. Something's not right.
+200 [N] Well, well, what do we have here? Another damn fool tempting fate?
+201 [P] I could say the same about you.
+202 [P] Oops, wrong room.
+230 [N] I assume you're not with those Legion fools. Things are about to get pretty damn ugly for them soon.
+231 [P] Oh, you're going to fight the Legion?
+232 [Pd] Legi?
+260 [N] No need to worry - they're neck deep in a shit pool of their own making. I'm Paula, by the way. We're bounty hunters from Hoover Dam, tracking these fools all the way from the Grand Canyon.
+261 [P] Huh. I'd like to know more.
+262 [P] Why were you tracking them?
+290 [N] It's simple. The Desert Rangers pay us well to hunt down any slaver scum, especially Legion scouts who get too close to Hoover Dam. We may not be rangers, but we'll gladly take down anyone for a good bag of caps.
+500 [P] The Desert Rangers aren't your only paymaster, though, are they? Someone in the NCR is paying you to hunt down the ones running for help.
+510 [N] You've been talking to someone you shouldn't have. Fine. A crew's got to eat. The Rangers pay us for the Legion. Somebody else... I didn't ask his name, and I don't want it... pays us extra to see that no weeping settler ever reaches Hoover Dam bleating about a fort the Republic would rather forget. // It isn't personal. Cleanest contract I've had in years. Not one complaint. You gonna be a problem about that? Problems, out here, have a way of stopping breathing.
+511 [P] [Leave it, for now.]
+512 [P] And the settlers themselves, how does half a fort's worth of them wind up at a place the Legion holds? Nobody wanders out *here* by accident.
+520 [N] Ha! By accident? Half of them *paid* to get here. You'd be amazed what a Hoover Dam clerk will do for coin, and what folk will pay to vanish off the draft rolls.
+521 [P] [Leave it there.]
+320 [N] We've tracked them back to the Fort. It wasn't too hard, just followed their tire tracks across the desert. You can see for yourself the brutality and carnage these bastards are capable of, but...
+321 [P] But what?
+350 [N] But we just lost Ziggy while he was out in the park disabling their vehicles. Look at him, torn in two like a ragdoll. It seems we weren't the only ones stalking those fools back from their little trip to the Grand Canyon.
+351 [P] What could have done that to Ziggy?
+380 [N] You've heard about the deathclaw, right? Big and deadly. Now imagine one, but this one you can't see. It's a chameleon deathclaw, native to the Grand Canyon. The Legion must have done something really bad to have one of these stalking them. Judging by the state Ziggy ended up in, it's completely pissed off. Maybe they killed its mate or destroyed its nest... I don't know, and I don't intend to find out!
+381 [P] Uh, a chameleon deathclaw?
+410 [N] That's the nightmare we're dealing with here, or rather, running away from. We don't have the experience or equipment to handle it. We'll give Ziggy a quick burial and head back to Hoover Dam pronto. Everyone is getting more nervous with each passing moment.
+411 [P] Well, thanks for the warning. And where are the Legionnaires now?
+440 [N] They're holed up on a small farm west of here. We've heard their mongrels barking nearby too... Everyone, we're getting ready to move out. Good luck.
+441 [P] Thanks.
+442 [P] Hold on a second, I couldn't help but notice your impressive equipment. Hand over everything you've got, or else!
+9800 [Pd] Me can help carry your friend. Me is strong and he looks heavy.
+9801 [N] [Paula is already turning away, already getting the crew moving.] // [She stops mid-word. Behind her, two of her hunters stand over what is left of Ziggy with a tarp between them, arguing over who takes the heavier end.] // Say again? // [You say it again. He looks heavy, and you are strong, and you can take an end.] // Everyone I have talked to since it happened has wanted to know what killed him. What was it, how big, is it still out there? I don't blame them. It *is* out there, and nobody is safe. // Not one of them has asked about the carrying.
+9802 [Pd] Me will take the heavy end.
+9803 [N] [She swears quietly and rubs her face with the back of her wrist.] // Right. Yeah. // [She does not thank you. But she takes an end herself, and the two who were arguing over the tarp take a corner each. Nobody speaks the whole way.] // Ziggy did the vehicles. Any wheels within a hundred miles, he'd have the guts out of them in an hour, whistling the whole time, badly. You wanted to hit him. Nine years. // We're still going. We haven't the gear for what's out there, and I'm not burying anybody else to prove I'm hard. // You want to be somewhere that isn't here by dark, friend. And... thanks for the heavy end.
+9804 [Pd] Okay. Bye. Me is sorry about your friend.
+7300 [P] Who'd pay to vanish like that?
+7301 [P] And who arranges all that?
+7302 [P] Why set them down here, of all places?
+7303 [N] Oh, boys who'd sooner not die for the Republic against the Brotherhood. Families sick of ration cards and checkpoints.
+7304 [N] The same man who pays us to keep this place quiet pays us to run the willing ones *out* of Hoover, past the recruiters, past the border pickets, and set them down somewhere the Republic won't come looking.
+7305 [N] This dump was perfect, off the maps, off the books. Coming and going, that man's got the sweetest little racket on the river, and we are just the mules. 'Course, then the big invisible lizard turned up and complicated everybody's arrangements.
+7100 [P] Hunting refugees for coin. Bet you sleep like a baby.
+7101 [N] Like a baby. Fed, paid and dreamless. You wanna lose sleep over it, be my guest. Just do it somewhere else.
+7500 [Pd] Uh. Wrong place.
+9000 [?] All the way from the Grand Canyon? Damn! That's a hunt, pardner. I's almost jealous.
+### fdpeaon | Peasant = Крестьянин | пол по прототипу: ?
+100 [D] You see a Fort Damnation inhabitant, a religious peasant.
+101 [D] You see the local one of the local folk.
+102 [D] There is nothing mentionable about the way this person looks.
+103 [+/F] Ahhh, leave me.
+104 [+/F] I am sorry. I won't do it again.
+105 [+/F] I was just leaving.
+106 [+/F] Help, someone!
+107 [+/F] Please leave me alone.
+108 [+/F] Look, I don't want to be around you either.
+109 [+/F] You are just evil. Please don't talk to me.
+110 [+/F] Leave our children alone.
+111 [+/F] You're some kind of sick criminal. I hope the rangers get you.
+112 [+/F] Just go away, okay?
+113 [+/F] Hey, you shouldn't kill anyone - especially kids.
+114 [+/F] I don't think I like you.
+115 [+/F] Hey, just let me know when you are going to go postal.
+116 [+/F] I have to go.
+117 [+/F] Dharma doesn't approve of so much death.
+118 [+/F] No one else needs to get hurt.
+119 [+/F] I don't like you. Dharma protect me.
+120 [+/F] They will just kill all like you.
+121 [F] What the hell's your problem?
+122 [F] Can't we all just get along?
+123 [F] Don't talk to me.
+124 [F] Whatever it is tell someone else.
+125 [F] I don't think you're all that tough.
+126 [F] Why don't you just leave?
+127 [F] Well I have to get some milk.
+128 [F] Do you know how to put tin siding up?
+129 [F] Hello, there. Dharma's blessings upon you.
+130 [F] Please don't bother me, I am really busy.
+131 [F] I wonder how the refinery looked like when it was new.
+132 [F] Me? Paid a bounty crew half my savings to get out of Hoover Dam. Then the damn raiders came.
+133 [F] Umm, thanks, I really have to be going.
+134 [F] Maybe later we can talk more.
+135 [F] Ohh, yeah, you are the helpful wanderer.
+136 [F] You should talk to Kiru.
+137 [+/F] Hey, they're raising new houses by the west wall. We're staying. We're home.
+138 [+/F] Not one Legion boot in the dust since you came. Dharma sent you, I swear it.
+139 [+/F] Good day to you, wanderer. You are the reason my children sleep easy.
+140 [+/F] Quiet, now. Blessed quiet. You forget how loud fear is until it's gone.
+141 [+/F] We laid our dead to rest proper at last. Dharma keep them.
+142 [+/F] Free people rebuilding a free town. Never thought I'd say those words.
+143 [+/F] The refinery's still cold, but Kiru swears he'll wake it. Dharma willing.
+144 [+/F] They called this place Fort Damnation. Doesn't feel half so damned now that we're free, does it?
+145 [+/F] No time to chat. There's a whole town to rebuild!
+146 [+/F] Trade caravans are coming back. Feels like the world remembered we're here.
+300 [+/F] A mutie, free and armed. The bosses will probably want you dead or collared. Watch yourself.
+301 [?] You here to kill the bastards? Please say yes.
+302 [?] Big one. If you are turning on the bosses, we are with you. Quiet, now.
+305 [+/F] A ghoul walks in free. They will try to chain you like they chained us.
+306 [?] The glow does not scare me half as much as the boss does.
+307 [?] You are rotted, but you are free. That is more than we are.
+310 [+/F] You brought a giant? Maybe... maybe you are here to break this place.
+311 [?] *eyes the big one, hoping*
+312 [?] Look, keep that thing pointed at the bosses, not at us.
+313 [+/F] A war-machine at your side. Point it at the guards, for pity's sake.
+314 [?] *stares at the machine, afraid to hope*
+315 [+/F] Even a dog gets to walk free at your heel. More than I can say.
+316 [?] *scratches the dog's ear when the guards are not looking*
+320 [+/F] So young, and still free. Run, kid, before they collar you too.
+321 [?] A child with a gun. They will break you here same as the rest. Go!
+322 [+/F] Huh. Grey hairs and no chains. How did you manage that trick?
+323 [?] Old and free. Out here that is a small miracle. Do not lose it.
+330 [+/F] A free woman. They will want you for the pens. Do not let them take you.
+331 [?] *gives you a look full of warning and pity*
+332 [+/F] Hmm. Another armed one. You with the bosses, or against them?
+333 [?] *will not meet your eye while a guard is watching*
+340 [+/F] Even the bosses went quiet when the news came. Seems like the whole world almost got the collar.
+341 [?] They say the sky burned east of here. The bosses laughed. The rest of us didn't.
+342 [?] Somebody up there stopped the rockets. Somebody *can* stop things. Remember that, stranger.
+345 [F] Not you. Please. We've heard.
+346 [F] Oh, it's you! The one who helps people. Please don't forget us.
+347 [F] [Even the thralls turn their backs on you.]
+348 [F] [A quick, hidden nod.]
+370 [F] You're hurt... don't let the masters see it. They feed on weakness.
+371 [F] Poisoned? Some of us keep a little antidote hid. Ask quiet.
+372 [F] The glow's got in you. Down here, that only makes you one of us.
+373 [F] Drunk. Careful. A slave who stumbles gets the lash. You ain't one... but they forget.
+374 [F] You're crippled up. Still walkin' free, though. That's more'n we got.
+375 [F] Uh, your friend's bleedin'. I didn't see nothin'. Get 'em out of here.
+### fdpeaon2 | Peasant = Крестьянин | пол по прототипу: ?
+100 [D] You see a Fort Desolation inhabitant, a religious peasant.
+101 [D] You see the local one of the local folk.
+102 [D] There is nothing mentionable about the way this person looks.
+103 [+/F] Ahhh, leave me.
+104 [+/F] I am sorry. I won't do it again.
+105 [+/F] I was just leaving.
+106 [+/F] Help, someone!
+107 [+/F] Please leave me alone.
+108 [+/F] Look, I don't want to be around you either.
+109 [+/F] You are just evil. Please don't talk to me.
+110 [+/F] Leave our children alone.
+111 [+/F] You're some kind of sick criminal. I hope the rangers get you.
+112 [+/F] Just go away, okay?
+113 [+/F] Hey, you shouldn't kill anyone - especially kids.
+114 [+/F] I don't think I like you.
+115 [+/F] Hey, just let me know when you are going to go postal.
+116 [+/F] I have to go.
+117 [+/F] Dharma doesn't approve of so much death.
+118 [+/F] No one else needs to get hurt.
+119 [+/F] I don't like you. Dharma protect me.
+120 [+/F] They will just kill all like you.
+121 [F] What's your problem?
+122 [F] Can't we all just get along?
+123 [F] Don't talk to me.
+124 [F] Whatever it is tell someone else.
+125 [F] I don't think you're all that tough.
+126 [F] Why don't you just leave?
+127 [F] Well I have to get some milk.
+128 [F] Do you know how to put tin siding up?
+129 [F] Hello, there. Dharma's blessings upon you.
+130 [F] Please don't bother me, I am really busy.
+131 [F] There's no news from Shady Sands anymore. I wonder why.
+132 [F] Sometimes I wonder where I am headed.
+133 [F] Umm, thanks, I really have to be going.
+134 [F] Maybe later we can talk more.
+135 [F] Ohh, yeah, you are the wanderer.
+136 [F] You should talk to Dharma from time to time.
+137 [F] Mending the walls today. Building instead of hiding behind them... feels good.
+138 [F] No screaming in the night anymore. Just wind and brahmin. Bless you for that.
+139 [F] Good day. The fort knows what you did for us.
+140 [F] We stopped waiting on the NCR. We look after our own now.
+141 [F] My cousin's opening a little shop by the gate. Come see it sometime.
+142 [F] Hard times still, sure, but they're *our* times now. Free times. Dharma provides.
+143 [F] You from the north? Tell them Fort Desolation is still standing.
+144 [F] Folks said the wasteland was all savages. You proved them wrong.
+145 [F] Can't stop to chat. There's a home to rebuild.
+146 [F] Heard the caravans are routing through us again. About time the trade came back.
+### fdpump |  =  | пол по прототипу: ?
+100 [D] You see the refinery's fuel terminal.
+101 [D] You see a pre-War terminal in the pump house. Its plate reads TANKER LOADING - DIESEL. Empty canisters stand by the spout.
+110 [D] The screen is dark and the spout is dry. Nothing flows while the refinery sleeps.
+111 [D] The screen is dark, and someone has cut the feed to the spout. Whatever the refinery makes now, it isn't for you.
+120 [D] You key in one canister. Somewhere below, the pumps thump to life, and a steel canister fills with diesel.
+121 [D] You push the buttons. The box goes THUMP, and a heavy can fills up with stinky train juice.
+### fdpumpm |  =  | пол по прототипу: ?
+100 [D] You see a Legion optio with a ledger.
+101 [D] You see Optio Gratus, the Legion's pump-master.
+102 [D] He counts the diesel for Caesar, ledger in one hand and whip in the other.
+200 [N] Halt! The fort is Caesar's now, and so is what it pumps. You want diesel, you pay the Legion's price. Strangers pay double.
+201 [N] A friend of the Legion. Caesar's diesel flows for those who serve him, and you pay the fair price. What do you need?
+210 [+/P] Fill my train's tank. [Pay
+211 [+/P/Pd] caps.]
+212 [+/P] A canister of diesel. [Pay
+214 [P] Uh, nothing. I'm leaving.
+215 [+/Pd] Train drink. [Pay
+216 [+/Pd] Can of drink. [Pay
+217 [Pd] Bye.
+219 [P] Good.
+220 [N] Her tank is full. Caesar thanks you for your coin.
+221 [N] Her tank is already full. Don't waste my time.
+223 [N] You can't pay. Then you get nothing.
+224 [N] There. Don't spill it. It belongs to Caesar until you burn it.
+225 [+/P] Another canister. [Pay
+226 [+/Pd] More. [Pay
+230 [N] You crossed the Legion. Not one drop of Caesar's diesel for you. Get out before I have you whipped.
+231 [N] You. Want train drink? You pay. Caesar's drink.
+232 [N] You Legion enemy. No drink. Go.
+### fdpvthdy | Pvt. Handy = Рядовой Хэнди | пол по прототипу: ?
+100 [D] This is a specialized military version of the civilian model Mr. Handy. It generally comes equipped with a heavy weapon.
+### fdranger |  =  | пол по прототипу: ?
+100 [D] You see a lean man in a Ranger duster.
+101 [D] An NCR Ranger weathered dark by the badlands sun. His rifle is clean, but his coat is not.
+110 [N] Ranger Boris, NCR. I hold this post. Before you ask, yes, one man. The Republic drew a line on a map out here and put me on it. So far the line has held, mostly. State your business.
+111 [N] Back again. Road still open, then. What is it?
+112 [N] What else? I've a road to watch.
+120 [P] I brought a caravan in. Somebody has to sign for it.
+121 [P] What is the NCR doing this far out?
+122 [P] What is on the road?
+123 [P] What about Black Canyon?
+124 [P] Nah, nothing, thanks. Keep your eyes open, Ranger.
+130 [N] Officially? Securing a trade corridor for the Republic. In practice, one Ranger, one rifle, and a fort named by somebody with a sense of humor. Out here the road is everything: caravans, water, news. They just have not worked out yet that wanting a road and manning it are different budgets.
+131 [P] Okay, thanks for the information. Something else.
+132 [N] Nail Gunners. They work the fork between here and the Canyon. They come out of the rocks, take what is portable, leave the rest for the buzzards. Opportunists. Worse than soldiers. Soldiers you can predict. If you are traveling that way, travel armed and do not stop for any bastard waving you down. I have buried the ones who stopped.
+133 [N] A sore the Republic keeps meaning to lance and never does. The raiders and chem-runners between here and the river end up in that canyon eventually. My report's said the same thing for years, and nothing ever comes of it. If you go in, expect the worst. Ranger Elise at the Dam reads my reports, for whatever that is worth.
+135 [N] Somebody put their name on that canyon. Word reached me inside a week. I have filed it, and the Republic will have opinions eventually. Me, I only care whether the road runs quieter under new management. So far it does. Do not make me revise the report.
+140 [N] This load has been opened. I have signed enough of these to know a robbed manifest from an unlucky one, and this is not unlucky. I am not the law out here, but I write reports, and yours just got interesting.
+141 [N] There is nothing here to sign for. Whatever you set out with, it did not arrive, and paper does not care whose fault that was. Go and square it with whoever hired you.
+142 [N] Half a load and half the men. I will note it arrived, because it did, and I will note what it cost, because somebody should.
+143 [N] You lost some. Everybody loses some on this damn stretch. That is why the pay is what it is. It came in, and it came in with you standing next to it. Signed.
+144 [N] Clean. All of it home, and nobody left in a ditch behind you. You do not see that often on this road. I will say so in the report, for whatever a Ranger word is worth to a caravan boss.
+145 [N] Nothing here of mine to sign. If you are carrying for somebody, you are carrying it somewhere else.
+900 [Pd] Me go now.
+29090 [N] Fast and clean. Not a man lost, not a head of stock, days ahead. I'll put it in the report, and I don't write that often. Your pay, plus a bonus.
+7100 [P] One man out here? The Republic must hate you.
+7101 [N] Or trust me. The pay's bad either way. You have business, state it. Otherwise you're standing in my light.
+7102 [P] Fine. I've got questions.
+7103 [P] One Ranger, one rifle. The Republic's really scraping the barrel.
+### fdrefine |  =  | пол по прототипу: ?
+100 [D] You see the refinery's control console.
+101 [D] You see the refinery's pre-War control console. Its screens are dark. Its keys are worn smooth.
+102 [D] You see the refinery's pre-War console. Green readouts crawl across its screens. The turbines are running.
+110 [D] The refinery runs. The console has nothing more to ask of you.
+111 [D] The screen flickers: CRUDE DELIVERY SYSTEM DISABLED. ISLAND FEED SWITCH OPEN. RESTART SEQUENCE LOCKED OUT.
+112 [D] The screen blink big red words. There a picture too. The island, and a big handle pointing up.
+120 [D] You spend most of a day at the console and down among the ancient turbines. Then the refinery wakes.
+121 [D] You push buttons. Many buttons. Long, long time. Then big machine wake up and go BRRRM!
+122 [+/D] You stand back while
+123 [+/D] spends most of a day at the console and down among the ancient turbines. Then the refinery wakes.
+124 [+/D] Friend
+125 [+/D] push many buttons. Long, long time. Then big machine wake up and go BRRRM!
+130 [D] You work at the console for hours, but the old machine won't wake. Someone who knows old machines better might manage it.
+131 [D] Many buttons. Many lights. Nothing happen. Need smart friend.
+132 [D] One line on the screen never changes: COLD START PROCEDURE NOT LOADED. REFER TO OPERATIONS MANUAL, ISLAND PUMP STATION.
+133 [D] One picture keeps blinking. The island again, and a little shiny disk.
+140 [D] You load the cold-start procedure. The Dharma gather round, and together you work through it step by step, for three long days. Then the refinery wakes.
+141 [D] You put the shiny disk in. Many people come and push buttons with you. Three days. Then big machine wake up and go BRRRM!
+142 [D] You load the cold-start procedure and work through it alone, step by step. After three long days, the refinery starts up.
+143 [D] The shiny disk shows too many words. Nobody here to help read them.
+### fdrope |  =  | пол по прототипу: ?
+100 [D] You could descent with the help of a rope.
+### fdscorp | Bodhi's Pet Radscorpion = Ручной радскорпион Бодхи | пол по прототипу: ?
+100 [D] You see a radscorpion.
+200 [D] The wounded radscorpion shrills a piercing note, and from the pipes and drains of the fort, the swarm answers.
+### fdvelox |  =  | пол по прототипу: ?
+100 [D] You cast off the tie-downs and haul the sail up its mast. The Velox is yours now.
+101 [D] Not with the dogs on you. Deal with them first.
+102 [D] The Velox has one seat, the driver's. Nobody else can come along.
+### fdwitns |  =  | пол по прототипу: ?
+100 [D] You see a wounded man, half-hidden and watchful.
+101 [D] He's a gaunt Dharma settler, one arm in a filthy sling. He watches the shadows more than you.
+200 [N] You're not one of them. Not Legion. Not the hunters. Thank Dharma. I'd near given up on a friendly face.
+201 [P] Who are you? What happened to you?
+202 [P] Let me get you to the others. You'll die out here.
+203 [P] Rest easy. I'll come back for you.
+210 [N] Tomas. From the fort, Fort Damnation, before the Legion came. When the Rangers fell and no help came, some of us drew lots to slip out and reach the NCR ourselves. Beg them for soldiers. I was one. We never made it. // There were hunters on the roads. A bounty crew, a woman named Paula leading them. They took us one by one. Not raiders after coin, understand. They were *paid*. // Paid in NCR silver. I lay in the brush and heard them count it at their fire. Paid to see that word of this fort never reached the Republic. Someone back there wants us to have simply... vanished. No massacre, no scandal, no rescue owed. // They had me cornered two nights back. Then something none of us could see tore through them, screaming, and scattered them into the dark. It should have taken me too. It did not. It was hunting *them*. It is the only reason I am breathing.
+211 [P] [Back.]
+220 [N] You would... yes. Yes. Get me to Agatha. She'll know me. And when this is over, if it is ever over, someone has to *know*. Some bastard with NCR coin left us here to die quiet. Don't let them have their silence. Please.
+221 [P] [Help him up.]
+230 [N] Bless you. I'll make it now, I think. Agatha has seen to the arm. Whatever becomes of this place, there is one of us left who knows the truth of it. That is your doing. Don't forget it, when you are standing before the NCR.
+231 [P] Take care, Tomas.
+900 [Pd] Me go now.
+9800 [Pd] You is hurt. What happened to your arm?
+9801 [Pd] Me don't understand the silver part. Or the man. Sorry.
+9802 [N] [Tomas stops. He looks at your face properly and sees that none of it has stuck.] // No. No, of course you don't. Ha... // Do you know what I have been doing for two days? Lying under a rock rehearsing it, so a Ranger captain would believe me. And I've said it now, to someone who cannot take one word of it out of this valley. // ...I don't mind as much as I thought I would. // [He sits forward, urgent again.] Wait. Wait, you can still do it. Not the telling. *Me.* // I'm the proof. Not the story, *me*, breathing, with the sling on. Get me to Agatha. She keeps what happened here. She's been keeping it fifty years, they say. // Can you do that? Can you just... carry me up the hill?
+9803 [Pd] Yes. Me can carry you to your people.
+9804 [Pd] Me got to go first. Me come back.
+7100 [P] Quit sniveling. I'm not here to nurse you.
+7101 [N] No. Nobody is. I thought for a moment... Never mind what I thought.
+7102 [P] [Leave him.]
+### fortdeso | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You come across an old train station repurposed into a fort with towering walls. The area is strewn with remnants of intense shelling.
+### fqboard |  =  | пол по прототипу: ?
+100 [D] You see a job board, plastered with notices and bounties.
+101 [D] A weathered board where the town posts work for hire.
+102 [D] There's no work posted here right now.
+### fqrescue |  =  | пол по прототипу: ?
+100 [D] You see a bound captive watching you.
+101 [?] Bruised and badly used, but still on their feet.
+102 [?] Thank you. I can find my own way home from here.
+103 [?] Thank you. Nobody sent you, but I'll not forget it.
+104 [?] Go on - I'll be all right now.
+110 [F] Thank you! Please, get me home.
+111 [F] I'm right behind you.
+112 [F] [It falls in behind you.]
+113 [F] Well, I'll make my own way from here.
+### fscaptive |  =  | пол по прототипу: ?
+100 [D] You see caravan folk bound in a pen, kept alive to be sold.
+101 [D] You see caravan drivers and guards roped together, filthy from the road.
+102 [D] You see an empty pen and cut ropes. They got away alive.
+110 [F] "Bless you. We're getting clear while we still can!"
+120 [N] The nearest is a grey-haired woman with a driver's callused hands. "You're... not one of them. Are you here to sell us on, or...?" Behind her a child has started to cry, very quietly, the way you learn to cry when noise gets you hurt.
+121 [P] You're safe. The ropes come off. Go. Make for the fort.
+122 [P] [Leave them, for now.]
+130 [N] You cut them loose. For a heartbeat none of them move... then all at once, whispering thanks. The grey-haired woman grips your wrist, hard. "Halloran's people. You tell the corporal... tell her somebody finally came." They melt away into the dark, toward the road, toward home.
+123 [P] [Let them go.]
+9810 [Pd] Me cut ropes. You go home now.

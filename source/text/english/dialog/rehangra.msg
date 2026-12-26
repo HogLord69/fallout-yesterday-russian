@@ -1,0 +1,1 @@
+{100}{}{A helicopter hangar, mostly caved in. Its western face is charred black by a bomb that fell a mile away <WARYEARS> years ago. Somebody has dug through the rubble here and there and picked the choppers to the frame.}

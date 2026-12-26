@@ -1,0 +1,114 @@
+{
+    "professionId": 7,
+    "field": {
+        "enrolAfter": 5,
+        "dailyMax": 45,
+        "partyPct": 50,
+        "ejectStanding": 6
+    },
+    "threats": [
+        {
+            "pid": 16777941,
+            "name": "Raider",
+            "standing": 8
+        },
+        {
+            "pid": 16777816,
+            "name": "Slaver",
+            "standing": 9
+        },
+        {
+            "pid": 16777817,
+            "name": "Slaver",
+            "standing": 9
+        }
+    ],
+    "troublemakers": [
+        16777303,
+        16777340,
+        16777341,
+        16777483,
+        16777484,
+        16777707,
+        16777708,
+        16777709,
+        16777710,
+        16777711
+    ],
+    "post": {
+        "standing": 20,
+        "standingPoor": 4,
+        "standingCrit": 8,
+        "critBonusPct": 150,
+        "feeBase": 35,
+        "feePerRank": 12,
+        "hours": 6,
+        "payPct": [
+            100,
+            60,
+            30
+        ]
+    },
+    "negotiation": {
+        "minRank": 1,
+        "maxPayBonusPct": 20
+    },
+    "firm": {
+        "activeGvar": "GVAR_SECURITY_FIRM_OPEN",
+        "lastDayGvar": "GVAR_SECURITY_FIRM_DAY",
+        "staffedGvar": "GVAR_SECURITY_STAFFED",
+        "incomePerDay": 70,
+        "standingPerDay": 0,
+        "intervalDays": 1,
+        "maxPerCollect": 1400,
+        "upgrades": [
+            {
+                "key": "gate",
+                "name": "Укреплённые ворота",
+                "cost": 800,
+                "rankMin": 1,
+                "incomeAdd": 20,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "patrol",
+                "name": "Расписание патрулей",
+                "cost": 1000,
+                "rankMin": 2,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 400
+            },
+            {
+                "key": "armory",
+                "name": "Оружейная компании",
+                "cost": 1400,
+                "rankMin": 2,
+                "incomeAdd": 25,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "watchtower",
+                "name": "Watchtower",
+                "cost": 1600,
+                "rankMin": 3,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 0
+            }
+        ]
+    },
+    "detail": {
+        "stake": 400,
+        "winMult": 160,
+        "critWinMult": 260,
+        "loseMult": 40,
+        "standing": 25,
+        "critBonusPct": 150,
+        "standingCrit": 10,
+        "incomePerSkillPoint": 3,
+        "hours": 8
+    }
+}

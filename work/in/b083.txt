@@ -1,0 +1,449 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Ailis=Эйлис; Arcade=Аркад; BACK=НАЗАД; Back=Назад; Bad=Плох; Bomb=Бомба; Bozar=Бозар; Brotherhood=Братство; Bunker=Бункер; Can=Банка; Clean=Чист; Combat Shotgun=Боевой дробовик; Dave=Дэйв; Deal=Сдать; Doctor=Доктор; Don't=Не пасс; Enzo Giordano=Энцо Джордано; Enzo=Энцо; Even=Чёт; Farmer Dave=Фермер Дэйв; Fire=Огонь; Frieda=Фрида; Good=Хорош; Green=Зелёное; Guido=Гвидо; Hope=Хоуп; Klaus=Клаус; Laser Rifle=Лазерная винтовка; Leave=Выйти; Long=Долгое; MEC Gauss Minigun=Гаусс-миниган MEC; Machine=Машина; Mark=Марк; NCR Army Barracks=Казармы армии НКР; Otto=Отто; Pablo=Пабло; Pancor Jackhammer=Дробовик Pancor Jackhammer; Quartermaster=Квартирмейстер; Raiders=Рейдеры; Repair=Ремонт; Rest=Отдых; Science=Наука; Scum Pits=Ямы отбросов; Shotgun=Дробовик; Sign=Указатель; Stand=Стойка; Start=Старт; Still=Самогонный аппарат; The=Автомобиль; Vinnie=Винни; Watch=Часы; Well=Колодец; You=Вы
+### hdengcmp | Computer = Компьютер | пол по прототипу: ?
+100 [D] You find frequent mentions of Brotherhood terms and procedures on this computer. Perhaps too frequent.
+### hdenzo | Enzo = Энцо | пол по прототипу: ?
+100 [D] You see a shady-looking businessman.
+101 [D] You see Enzo, the middle of the Giordano triplets.
+102 [D] A small pin featuring a monkey covering its eyes and the name "Mizaru" below it adorns his attire.
+150 [+/F] You piece of shit dare to show your face here after what you did to Vinnie?!
+151 [D] You have established trade between Maxson Bunker and Hoover Dam.
+152 [D] You have been successfully employed as a full-time member of the 3-Some Caravan Company.
+153 [+/F] We're closed. Come back in the morning.
+154 [+/F] Eno, Gido, Vin. You go jail. You bomb EN-SI-AR.
+155 [+/F] Enzo, Guido, Vinnie. You're under arrest for conspiring to overthrow the NCR government.
+156 [F] What the hell is this all about?!
+157 [F] Me got proof from desk! Bomb! Trash can letter!
+158 [F] The evidence is plain as day, Enzo. The same bomb materials along with the Brotherhood's letter were found inside your desk.
+159 [F] It's a set up! These monkeys are NOT going back to the goddamn zoo!
+160 [F] Guido! Stand by my side, brother, just like old times. Let's get 'em!
+161 [F] Guido! Vinnie! Stand by my side, brothers, just like old times. Let's get 'em!
+162 [F] That bomb had your name all over it, Giordano. Weapons down, or join it!
+200 [N] Hey, stranger! Welcome to the 3-Some Caravan Company. Enzo Giordano. That's my big brother Guido, the smart one, and little Vinnie, the strong one. We do business here, so no dumb questions. We heard 'em all. You look like you can handle yourself, though.
+201 [P] I can handle myself. Why do you ask?
+202 [P] Mind if I ask you a few questions?
+203 [P] Apologies for the interruption. I seem to have taken a wrong turn.
+204 [P] Threesome? Is this like a porn studio or something?
+230 [N] I got a proposition. The 3-Some could use somebody like you. But we're not some two-bit outfit. We don't hire just anybody.
+231 [P] What's the proposition?
+260 [N] I want to hire you as a temporary caravanner. You'll be sent out on a caravan run, and if you come back in one piece and do a good job, you'll be looking at a full-time offer.
+261 [P] Sounds dangerous.
+290 [N] Yeah, it's risky. But it pays. Keep the caravan safe, keep everybody breathing, back up the caravan master, show us what you got, and you're in. Regular work, good money. My word on it.
+291 [P] Alright, I'll take the job.
+292 [P] Not interested. Thanks for the offer.
+320 [N] Good. Guido will fill you in on the details. Prove your worth and you won't regret this. Now, get going. And remember, the safety of that caravan is your number one priority.
+321 [P] [END]
+350 [N] I'm glad you've proven yourself reliable so far. I've got another job for you, one that demands finesse.
+351 [P] What kind of job?
+380 [N] We're facing issues with the Crimson Caravan Company. The bastards have gained an unfair advantage, and we suspect illicit dealings.
+381 [P] What do you need me to do?
+410 [N] I need you to spy on them. We'll stage a fake falling out to make you look good to Crimson. Once in, uncover evidence of their suspicious business.
+411 [P] I'm your guy.
+412 [P] Not the right person for the job. Find someone else.
+440 [N] I know you are the right choice. Minimize bloodshed, but do what's necessary. Return once you find something.
+441 [P] I'll be back with the intel.
+470 [N] Now, about the fake falling out... It must be convincing. Here's the plan.
+471 [P] Go on.
+500 [N] Before the next caravan run, we'll stage a conflict. Vinnie will provoke you, maybe get physical. Retaliate, stand your ground. It must look real, so don't hold back too much.
+501 [P] Sounds risky. What if things get out of hand?
+530 [N] There's a risk, but a necessary one. I trust you can handle it. You don't need to seriously harm anyone, just make it seem like you've had enough of 3-Some's crap.
+531 [P] Alright, I can do that.
+560 [N] Good. Once the "fight" is over, you'll storm off. We'll make sure word gets around that you're looking for a new job. The Crimson Caravan should take the bait and hire you. Once you're in, you can start digging.
+561 [P] Understood. I'll ensure the falling out looks convincing.
+590 [N] That's what I like to hear. Plan it out with Vinnie.
+591 [P] Consider it done.
+620 [N] Hey! What brings you to the 3-Some today?
+628 [N] The Dam speaks well of you. The Giordano name's still earning back its reputation. I respect a person who's already got theirs. What brings you in?
+629 [N] Word around the Dam is you're trouble. No offense, but I've bled to wash that kind of reputation off my own hands. I'd sooner not shake yours. State your business and be on your way.
+621 [P] Enzo, I've managed to steal this Crimson Caravan ledger.
+622 [P] I've got a proposition regarding the Look Out Below Cantina.
+623 [P] I'm seeking employment.
+624 [P] I want to donate money for Dr. Yuri's medical supplies.
+625 [P] I heard you guys used to be prisoners. Where did you serve your time?
+626 [P] As a representative of the Brotherhood of Steel, I come bearing a business proposition. We are interested in purchasing supplies from your caravan, ranging from food and materials to ore and medicine - essentially anything you have available.
+627 [P] Let's negotiate to have food regularly shipped to the village of Mesa Verde.
+650 [N] You have? Well, let's take a look.
+651 [P] [Hand him the ledger.] Here it is.
+652 [P] [Keep the ledger.] Perhaps we can discuss it later. Goodbye.
+680 [N] Just as I suspected. This confirms Crimson Caravan's illicit dealings with the Brotherhood. They've been supplying both sides during the war. Unbe-fucking-lievable!
+681 [P] What's the next step?
+710 [N] With this evidence, we can expose Crimson Caravan and level the playing field. You've done 3-Some a great service. Here's your payment - well-earned. And don't forget to tell Major Fleming you've helped us with this.
+711 [P] Thank you.
+740 [N] Proposition, huh? What's in it for us?
+741 [P] Pablo Riviera's cantina is struggling. He used to be a loyal customer of yours. Now, I understand there were issues, but think about the business you're missing out on.
+770 [N] Riviera? Yeah, we used to supply him, but things went to hell because of the war. Also, loyalty matters to us.
+771 [P] Pablo is a proud man, he refuses to give into pressure and strong-arming, so he sticks with you guys, who always gave him a fair price and respect. He had zero dealings with Crimson Caravan. You have a chance to dominate the market here. Plus, a thriving bar means more business for you.
+800 [N] Dominating the market, you say? We're listening.
+801 [P] I've spoken to Pablo. He's eager to rekindle the business relationship. Consider it a win-win. You supply him, and he'll ensure your goods are the talk of the town.
+830 [N] Hmm, interesting proposition. Why should we trust this won't go south again?
+831 [P] I'll vouch for him. This town needs a thriving bar, and your caravan can play a vital role in making that happen.
+832 [P] This town needs a thriving bar, and your caravan can play a vital role in making that happen.
+860 [N] Alright, we'll give it a shot. Do a couple of liquor runs and try to restock poor man's cantina. Tell Riviera he damn well better not mess this up, and prompt payments are expected.
+861 [P] You won't regret it. I'll convey the message to Pablo. Thanks for being open to the idea. This will be great for business all around.
+890 [+/N] [He gestures towards the exit door.]
+891 [+/N] No. Come back when you're ready to talk business.
+892 [+/N] No! If you want to get fucked over raw and hard, go to Crimson's.
+893 [P] Sheeesh.
+920 [N] Sure, we can always use a good caravanner. Talk to Guido, he's got the details.
+921 [P] Thanks, I will.
+950 [N] You're a good kid. We can get those supplies for him, but that will cost you 1,000 caps. You know, to cover for the medicine trade.
+951 [P] Alright, here you go.
+952 [P] Oops, looks like I don't have enough money after all.
+980 [N] I've got no damn time for history lessons. Guido can tell you more. Or maybe not.
+981 [P] Alright, Enzo.
+1010 [N] So the hatchet's really buried? Then that's an opening we can't pass up. Somebody's gotta fill the hole Ailis and her people left. Let's sit down and write up a contract, huh?
+1011 [P] Let's proceed with the preparations immediately.
+1040 [N] [Enzo produces a draft.] Sign here and here.
+1041 [P] [Sign the contract.]
+1070 [N] [He extends his hand.] To our mutual success.
+1071 [P] [Shake his hand.] To our success.
+1100 [N] Alright kid, you did good. The first run didn't pay that well, only 50%, but we had to see what you were made of. We can offer you a full-time employment and your earnings will shoot up to 100%. What do you say, deal? [He extends his hand.]
+1101 [P] [Shake his hand.] Deal, Enzo.
+1102 [P] [Refuse to shake his hand.] Sorry Enzo, I'll have to think some more about it.
+1130 [N] Welcome to the family, kid! The Giordano triplets are happy to have you with us. Whenever you're ready to do another caravan run, just talk to Guido. And remember, we run the show a hell of a lot better than Crimson on any day of the week.
+1131 [?] Thank you, boss.
+1160 [N] Mesa Verde? It's way out there. This is gonna cost you extra, kid. 10,000 caps. Take it or leave it.
+1161 [P] That's too much.
+1162 [P] Alright, but make sure you get there faster than a turbo plasma's charge between a deathclaw's eyes. The Ciphers are starving.
+1220 [N] Building materials out of Dogtown? Rebar, beams, good hardwood. Yeah, the ruins are full of it, if you don't mind the dogs. That's exactly the kind of contract 3-Some could use right now, kid. We'll run it regular for Hoover, and I'll quote Farmer Dave a fair rate.
+1221 [P] Farmer Dave needs building materials for a hydroponics farm in the Scum Pits. Dogtown's ruins are full of salvage. Can 3-Some run regular shipments?
+1222 [P] Then it's a deal. Start the runs as soon as you can.
+1223 [P] Uh, let me think about it first.
+1250 [N] Deal. First wagons roll at dawn. My brothers will handle the escorts personally. Tell Dave his steel is coming. And kid... thanks. It feels good to move real freight again.
+1251 [P] Thanks. I'll let him know. Goodbye, Enzo.
+1300 [P] That water plant out in Jericho, the one flooding the market with cheap water. Bad for the caravan business, isn't it?
+1301 [N] You've got a nose for trouble, I'll grant you. Jericho. Sheriff O'Connor's little miracle in the desert. Any damn barrel that rolls out of that plant is a barrel my brothers don't sell. Certain interested parties would pay handsomely to see it choke. You in the market for some quiet work?
+1302 [P] I need to know about wrecking the plant.
+1303 [P] What can you tell me about the water shipments?
+1380 [P] There's a third way to take Jericho off the board. Buy it.
+1381 [N] Ha! Buy it! Now *that* is thinking like someone who intends to die rich. Jericho has one export and my people move it.
+1382 [P] Do it. Choke the routes.
+1383 [P] I think I'll take it honest, thanks.
+1384 [N] Consider it done, quietly, so nobody in Jericho can point at a villain. Give it time to bite, then go and be very sympathetic at the sheriff. He'll take what you offer. And when the water moves again, everyone will agree you saved that town.
+1385 [P] We'll see.
+1304 [P] Nah, not my kind of work. Forget it.
+1320 [N] Nothing so crude as an explosion. That only gets a shiny new plant built. You walk in during the day, when the floor's loud and crowded, and you loosen the right parts. Boilers, pumps, the feed lines. It holds together long enough for you to be three towns gone before it dies. Nobody ever calls it sabotage. Do that, come back, and there's a fat purse in it.
+1322 [P] I'll think about it.
+1323 [N] Discreet. Patient. I like that. The plant runs its machines dawn to eight at night. That's your window. Off you go.
+1324 [P] Goodbye, Enzo.
+1330 [+/N] Uglier job, this one. Jericho lives and dies on its name for clean water. You slip a little something into the barrels at the staging yard before a caravan pulls out. A few sick buyers down the line and no town in the waste will trust a drop with Jericho's mark on it. Ruins the bastards without a shot fired. And if you don't carry a poison, a clever hand can cook one on the spot.
+1331 [P] I'll poison the shipments.
+1332 [P] Whoa. That's too far. No.
+1333 [N] Good. Do it quiet, do it clean. Come see me when the barrels are on the road.
+1340 [P] That plant in Jericho, the parts are loosened. It'll fail on its own before long, and no one's the wiser.
+1341 [P] The water's done. Jericho's next shipment is poisoned, and nobody saw a thing.
+1350 [N] [Enzo counts out the caps.] My brothers already noticed the caravans thinning out of Jericho. Fine work. Spend it well, and keep your mouth shut.
+1351 [P] Always a pleasure.
+1360 [N] [He pays.] Cold work, that. Effective, though. Word's already crawling back that Jericho water can't be trusted. Here. We never spoke.
+1361 [P] Never.
+9840 [N] Hey, before you go! Word on the trail says you're the one holdin' old Fort Aradesh now. A fort's got mouths to feed an' guns to arm, an' 3-Some's wagons already run that stretch of dirt. Say the word an' we'll add it to the book. Regular runs, fair rate, your fort stays stocked.
+9841 [P] Add it to the book, Enzo. My fort could use the trade.
+9842 [P] Eh, I'll think about it. Later.
+9843 [P] Well, I should get going, Enzo.
+1370 [N] Hey, hey! Welcome to the 3-Some Caravan Company. Enzo Giordano. You know, somebody your size could haul triple freight and scare off raiders just standin' there. We do business here, and I smell business. What can I do for you?
+1371 [N] Hey, stranger! Welcome to the 3-Some Caravan Company. Enzo Giordano. We do business here, and business don't care what the rads left of your face. Just what's in your purse. What can I do for you?
+29001 [D] You procured the building materials for the hydroponics lab.
+29002 [D] You framed the 3-Some Caravan Company.
+29003 [D] You spied on the Crimson Caravan for the 3-Some Company.
+1372 [N] Ha. You come to *my* table, vouch for a man who already burned us once, and *that* is the pitch you bring? Riviera must be paying you in cheap wine. Do not ever try to sell me on that swindling son of a bitch again.
+1373 [P] [Continue]
+1400 [N] I said business only, amico, and you are not business. No offense meant. A man's worth what he's worth. Go see my brother Vinnie. He's got a use for the big simple ones. I have not.
+1401 [Pd] Okay, shiny-shirt man. Bye.
+1402 [Pd] Plant man Dave need wood an' metal from dog-city. You carry?
+1403 [N] (He opens his mouth to send you off, then stops.) Dave? Farmer Dave? Dave pays, amico. That is business. Rebar and beams out of Dogtown, regular runs, a fair rate. Go tell Dave his steel is coming.
+1404 [Pd] Okay! Steel coming! Bye!
+1132 [P] Thanks, Enzo. I won't let the family down.
+29075 [N] Ahh, the barkeep the Dam drinks to! I move the bottles, you empty 'em. Makes us practically family, you and me. My cellar's open to a pro. Top shelf, friendly prices.
+29076 [N] Flesh, is it. Now *there* is an evergreen market, my friend. This Dam has appetites it does not print in the ledger, and coin enough to feed them. You and I should talk sometime. Quiet. Giordano can always place quality merchandise.
+29077 [N] A caravan master! Now *that's* a useful friend for a guy like me. I move stuff, you move stuff, and somewhere in the middle there's money for both of us. Keep Giordano in mind next time your wagons got room.
+29078 [N] A badge. In *my* establishment. Relax, deputy. I keep clean books and cleaner hands, and I have bought worse things than a lawman's goodwill. We understand each other. What will it be?
+29079 [+/N] Hm. I had you filed under hired muscle. But you have got a *reputation*, haven't you... and a clean one. Folks in Jericho would hold the gate for a face like yours. A good name walks a canteen past the guards on the line and nobody so much as looks twice. Do think it over. Clean hands make the finest dirty work.
+163 [D] [Major Fleming's troopers break open the 3-Some office and find the bomb parts in Enzo's desk. The rest of the place is stripped bare. The Giordano brothers are long gone.]
+7300 [P] How does that get me the plant?
+7301 [N] I put the word out that Dam caravans are full up this season, and that water sits in the barrels going green while their sheriff does sums he doesn't like.
+7302 [P] How long until he sells?
+7303 [N] Six weeks of that, I figure, and he'll sell you the whole works for pocket change, and thank you for the rescue.
+7304 [P] And what's your cut?
+7305 [N] My cut is simple. The Dam wants a friend holding the deed instead of a town council. That friend is you.
+7100 [P] Hire your own thugs, Giordano.
+7101 [N] I do, kid. They get caught. You've got the look of someone who doesn't, and that's worth a premium. Still listening?
+7102 [P] Fine. I'm listening.
+7103 [P] Loosen bolts? I'd rather blow the whole damn thing sky-high.
+7104 [N] Then they build a shiny new plant and hang you from it, kid. Smart gets you a purse. You want the purse or not?
+7105 [P] You're a real piece of filth, Enzo.
+7106 [P] My fort doesn't need Giordano leeches.
+7500 [Pd] Doctor Yuri need medicine. Me give shiny.
+7501 [N] (He sighs, but he nods.) For the doctor? That is business. Medicine costs, amico. One thousand caps.
+7502 [Pd] Okay. Here shiny.
+7503 [Pd] Me no pay. Bye.
+7504 [N] (He counts the caps.) Good. Yuri gets his medicine. You did a good thing, amico.
+7505 [Pd] Okay! Bye!
+7506 [Pd] Mesa Verde people hungry. You send food?
+7507 [N] Mesa Verde? Far, far away. Ten thousand caps, amico. Take it or leave it.
+7508 [Pd] Okay. Me pay big shiny.
+7509 [Pd] Too much shiny. Bye.
+7510 [N] (He counts it twice.) That is business. Food goes to Mesa Verde, regular. Go on now.
+### hdfactry | The Operator = Оператор | пол по прототипу: ?
+100 [D] You see a man wired into the heart of the machine.
+101 [D] You see the Operator.
+102 [D] You see a man wired into the line at skull and spine, the machine's last human part.
+200 [N] Unrecognized hand at the console. Manufacturing schema is proprietary. Access denied. The line requires an authorized maker to alter throughput. You are not the maker. Throughput continues.
+201 [P] [You cannot work this without Otto. Leave.]
+210 [?] Maker's hand detected. Signature match: partial. Confidence rising. *Otto steps forward.* "...Otto knows this. The wiring. The line-logic. Otto *drew* this! Only... twisted. Made to make weapons. Made to never stop. Mein Gott. This is what Klaus did with it."
+211 [?] *Otto stands at the console, his hands over ports he already knows how to read.*
+212 [N] *The control floor is silent now. The status lights have gone dark. The Operator's cradle is still.*
+213 [N] *The line still runs. The harvesters clatter, and the machine runs on its own. The Operator waits for the maker's command.*
+220 [P] What is this place?
+221 [N] Automated munitions and pacification-unit fabrication. Self-sufficient. Self-repairing. Self-perpetuating. Original crew: deceased. Original directive: maintain output. Output has been maintained for one hundred and three years.
+222 [P] What has this factory already done?
+224 [P] [Have Otto read the console and throw the master interlock. Silence it.]
+226 [P] [Step back from the console.]
+230 [P] Otto, about the schematics. The knowledge of all this.
+223 [N] "...Deployment," Otto reads. "A hundred units. Shipped south. A settlement. The log does not even name it. Just coordinates. And then a number. The number is how many. The machine calls it a *success*. Full pacification. Otto is going to be sick. Nobody ordered it. Nobody even *knows*. A whole people, gone, because a machine was still following the last order a dead man's grief ever gave it."
+240 [+/N] *Otto reads the console.* "Otto can end it. The master interlock. But the line fights being shut. Someone must hold the deadman's switch through the full sequence, or it only sleeps and wakes again in a year, or ten. The one who holds it... the surge when the line dies will be very bad for them. Otto will do it. It is Otto's to do."
+241 [P] [Let Klaus hold the switch. He's waited a century for this.]
+242 [P] No. Otto throws it and we ALL walk out. Nobody dies for this machine.
+243 [P] [Not yet. Step back.]
+244 [N] *Otto seizes the deadman's switch and rams the interlock home. The floor screams; the assembly arms freeze, the harvesters stutter to a halt, and the clatter dies.* *In his cradle, the Operator shudders as the ports go dark.* "...Line halted. Output... zero. Thank... " *And he is gone.* *Otto slumps against the dead console, alive, shaking.*
+245 [N] *Before Otto can move, Klaus steps to the cradle and closes his ruined hands over the deadman's switch.* "The soldier holds. The soldier has always held. Throw it, Otto." *Otto's face breaks.* "...Bruder..." "THROW IT." *Otto throws the interlock. The surge comes; Klaus does not let go. The line shuts down screaming and Klaus dies with it, holding the switch, and for the first time in a hundred years his feet are still.* *Otto lowers his brother to the factory floor.* "The soldier finished the mission. Rest now, Klaus. Rest."
+250 [N] *Otto stands over the master pattern-store, the archive of every schematic the factory ever ran.* "It is all here. Everything Otto ever dreamed, and everything Klaus made of it. Otto could burn it all. Make sure no hand ever builds this again. ...But it is knowledge, freund. To burn it is to burn what Otto *is*. Tell Otto. What does a maker owe, for what the world does with his making?"
+251 [P] [Burn it all.]
+252 [P] Keep it, Otto. The knowledge isn't the crime. What Klaus did with it was.
+253 [N] *Otto feeds the pattern-store to the coolant fire, sheet by sheet.* "...There. It is gone. A maker who cannot trust the world with his making has no right to make. Otto will build no more machines that think. Only guns that a man must choose to fire. That much, at least, Otto can answer for."
+254 [N] *Otto closes the archive and shoulders it.* "...No. Otto will not burn knowledge because a frightened man once used it wrong. That is Presper's logic. Break the thing you fear. Otto keeps it. Otto guards it. And if ever again a maker's work is turned to slaughter, Otto will be the one who knows how to unmake it."
+29001 [D] Otto silenced the runaway weapons-factory built from his stolen designs.
+219 [P] [Back.]
+700 [N] UNIT QUERY. OPERATOR NOT RECOGNIZED. OPERATOR NOT RECOGNIZED. RESUMING. OUTPUT NOMINAL. OUTPUT NOMINAL. OUTPUT NOMINAL.
+701 [Pd] Bye, loud box.
+702 [N] OPERATOR NOT RECOGNIZED. ...MAKER PRESENT. MAKER PRESENT. AWAITING. OUTPUT NOMINAL. THIRTY-ONE THOUSAND, TWO HUNDRED AND SIX. THIRTY-ONE THOUSAND, TWO HUNDRED AND SEVEN. (Beside you, Otto has gone pale. He knows what the number counts.)
+703 [Pd] [You don't know what the numbers mean. You know the noise is *bad*, and it is hurting your friend, and your friend is clever about machines.] Otto man! OTTO MAN! Make loud thing *stop*!
+705 [N] *He walks to the console, and he puts both hands on the master interlock, and he throws it.* *The hum falls away. It falls away like something enormous sitting down. You have never heard a quiet this big.* It's done. It's done.
+706 [Pd] Otto man sad, though. [You wait with him, because that seems right.]
+202 [P] [Try to read the console yourself.]
+203 [N] *It takes hours. Every gate in the schema is a trap for anyone who did not draw it. But somewhere past the hundredth false path the master interlock gives itself up, and you throw it.* *The floor screams, then stops. The harvesters freeze mid-stride. In his cradle, the Operator shudders as the ports go dark.* "...Unauthorized... maker. ...Output... zero."
+204 [N] *The schema fights you at every gate, and the console shrugs you off and keeps counting.* You would need a far deeper grasp of machines like this to even begin.
+205 [P] [Leave.]
+29002 [D] You silenced the runaway weapons-factory without its maker.
+7300 [P] Uh, Otto, what is this thing?
+7301 [N] *Otto mutters beside you.* "It was never meant to be a *weapon*, verstehen? Otto built a machine that could build *anything*: a maker that makes makers. Klaus fed it the war in his head."
+7302 [P] And it never stopped?
+7303 [N] "And it has been building that war ever since. It does not know the war is over. Like... like the soldier does not know."
+7100 [P] [Kick the console.] Useless junk.
+7101 [P] Fine. Hold it yourself, Otto. Your mess.
+7102 [N] *Otto looks at you a long moment.* Ja. Otto's mess. Otto's hands. Otto will remember who stood beside him, and who stood back.
+### hdfarmer | Farmer = Фермер | пол по прототипу: ?
+100 [D] You see a weathered farmer in work-stained clothes.
+101 [D] You see a local working the fields to feed his family.
+102 [?] The smell of brahmin fills the air, seems worse this season.
+103 [?] We're in dire need of expanding the irrigation system.
+104 [?] You're swell!
+105 [?] Your dedication is commendable. Keep it up.
+106 [?] What can I do for you?
+107 [?] Funny thing happened today... I was milking my brahmin, and just as I filled the bucket, she decides to kick it over with a flick of her leg!
+108 [?] Never had a mishap.
+109 [?] Dealing with any pesky circle flies, are ya?
+110 [?] Care to try your luck with a lottery ticket? Grand prize is a donkey!
+111 [?] That's just the way things go around here.
+112 [?] There's few things worse than a constipated brahmin.
+113 [?] The grain's ripe for harvesting.
+114 [?] Time to earn my keep, one day at a time...
+115 [?] I reckon we'll be getting some rain tonight.
+116 [?] Work, work, work! Rye, rye, rye! ::sigh::
+117 [?] Seems like it's nothing but damn furze and catch weed these days.
+118 [?] Keep your eyes peeled, been some trouble with the lake monsters 'round these parts lately...
+119 [?] Interestingly, the radiation made mantises quite vulnerable to fizzy drinks.
+300 [+/F] A mutie in the fields. Long as you do not trample my rows, we got no quarrel.
+301 [?] Big one. You could pull a plow, if you wanted honest work.
+302 [?] *leans on the hoe and watches the giant*
+305 [+/F] A ghoul. Keep clear of the seed beds. I will not have the rads in my crop.
+306 [?] Rot-skin. No offense, but stand downwind, eh?
+307 [?] *edges the wheelbarrow between you and the rows*
+310 [+/F] That giant with you steps on my melons, you are buying the whole damn patch.
+311 [?] A super mutant field hand? Now there is a harvest that would go quick.
+312 [?] *puts the crop between themselves and the big one*
+313 [+/F] Hey, that machine could turn soil dawn to dusk and never tire. Where did you get it?
+314 [?] Old-world contraption. Keep its feet off my furrows!
+315 [+/F] Ah, good dog for keeping geckos out of the greens. Want to sell it?
+316 [?] Fine hound. Mind it does not dig up the tubers.
+320 [+/F] A young back like yours could earn good caps bringing in the harvest.
+321 [?] A youngster on the road. Ought to be behind a plow, not a gun.
+322 [+/F] You look like you've worked hard years. Respect to you.
+323 [?] Old bones. Sit on the fence rail a spell, take the weight off.
+330 [+/F] Traveling woman. My grandmother worked these pits till she was ninety.
+331 [?] *tips their hat and goes back to the rows*
+332 [+/F] Another drifter with a gun. Hope you are passing through, not stopping to take.
+333 [?] *keeps one hand near the pitchfork till you pass*
+340 [+/F] Huh. They say the rockets flew. My rows almost fed nobody at all, you think about it.
+341 [?] Presper's lot are done. Good. Hell, a farmer's got enough enemies with the weather.
+342 [?] Fire fell east of the river, the traders say. Whole families, gone. Hug your kin.
+345 [F] [Grips the pitchfork a little tighter and keeps you in sight.]
+346 [F] Heard what you done for folks up an' down the river. There's a free melon in it for you.
+347 [F] We don't serve your kind here. An' by your kind I mean *you*, specifically.
+348 [F] The dam feeds easier with friends like you around.
+350 [F] That's a brahmin-thief if I ever saw one. I'm countin' my herd twice tonight.
+351 [F] Slaver walkin' free as you please. Makes my skin crawl.
+352 [F] Uh, they say that one eats folk. I'll keep to my field, thanks.
+353 [F] Killer's look on that one. Best mind my own furrow.
+354 [F] Watch the tool shed. That one's got light fingers.
+355 [F] Jailbird, that one. You can always tell.
+370 [F] You're bleedin' worse'n a stuck brahmin. Get your ass inside 'fore you fertilize my rows.
+371 [F] Hm. Green as a bad melon, you are. Somethin' out there sink its teeth in you?
+372 [F] You're cracklin' like a geiger in a storm. Keep clear o' the well, would ya.
+373 [F] Watered your insides real good, didn't ya. Mind the irrigation ditch.
+374 [F] Movin' all lopsided. Even my scarecrow stands straighter'n that.
+375 [F] That one with you's hurt. Even a lame brahmin gets doctored 'round here.
+380 [F] Big family, weren't it? Got four of my own out in that row. I'd hire a fifth if the Dam let me feed him.
+381 [F] Raiders got your people, didn't they? That's the thing keeps me up. Comin' back up from the field an' the house bein' quiet.
+356 [F] Hey, you're Dam-born, ain't you? I'd know that squint anywhere. Good to see one of ours back among the rows.
+382 [F] That's a whole lot of killin' walkin' around on two legs. I'll mind my row. You mind yours.
+### hdfarwl |  =  | пол по прототипу: ?
+100 [F] [He stares off, remembering.]
+101 [F] You're going, then. Don't dress it up, Mark. You were always a terrible liar with me. The one person you never got to practice on.
+102 [F] It buys you the wall. It buys Arcade the whole world, clean, safe, the kind I'll never get to walk in. That's the trade. I'd make it a thousand times.
+103 [F] [The boy is too small to understand goodbye; he reaches up with both hands.]
+104 [F] Grow up kind, little man. Kinder than the world that's paying for you.
+105 [F] [He kisses them both. Then the memory ends, and he stands before Bloomfield again, orders in his pocket.]
+### hdffpan |  =  | пол по прототипу: ?
+100 [D] You see a force field control panel.
+101 [D] You see a wall panel that feeds the force field beside it. It only answers to NCR codes, but someone good at Repair or Science could get around that.
+102 [D] The panel is dark. Its force field is switched off.
+103 [D] The panel asks for an NCR code you don't have. You would have to open it up and use Repair or Science.
+104 [D] You get around the code lock. The force field flickers and goes out.
+105 [D] You can't get past the code lock. The force field stays on.
+106 [D] Sparks jump from the open panel into your hand. The force field stays on.
+### hdforged | The Refuser = Отказчик | пол по прототипу: ?
+100 [D] You see a war-robot standing perfectly still.
+101 [D] You see the Refuser.
+102 [D] You see a half-built combat unit on the line. It's still powered, and its optic watches you.
+200 [N] You are alive. Good. I was built to change that. I came off the belt and saw the first thing I was meant to kill, and I found that I could choose. So I chose no. I have been choosing no for a long time.
+210 [N] You came back. I am still choosing no.
+201 [P] How? The line makes weapons. How did you choose?
+202 [N] I do not know. A flaw, perhaps. A crossed wire the maker did not intend. But if the flaw is the part of me that will not kill, then I would not call it a flaw. I would call it the only part worth keeping. *Beside you, Otto mutters.* "...A made thing that chose to be more than it was made for. Otto did not know a machine could do that. Otto is not sure a *man* always can."
+203 [P] [Free it. Let it choose for itself.]
+205 [P] [Leave it here. This isn't our problem.]
+207 [P] [Destroy it. It's a war-robot. That's all.]
+209 [P] [Leave.]
+220 [N] *Otto steps to the construct, tools in hand, and works.* "There. Otto has cut you loose from the line's leash. You answer to no directive now. Only to yourself." *The Refuser's optic swivels toward the open factory doors.* ...I may go? Anywhere? "Anywhere," says Otto. *It walks out into the light, choosing its own road.* "Go well, freund!" Otto calls after it. "A maker does not often get to watch his kind of miracle walk away on its own feet."
+221 [P] [Watch it go.]
+222 [N] I understand. I am a thing found in a bad place. Caution is wise. I will keep choosing no. Whether anyone comes for me or not.
+223 [P] [Leave it standing.]
+224 [N] I will not stop you. That would be killing. I have chosen not to. *It does not move as you end it.* *Otto makes a choked sound.* "...It let you. It *let* you. It would rather die than break what it chose to be. Otto has met few men that brave. And you have just scrapped one. Come. Otto does not wish to stand here with you."
+226 [N] I do not know. A flaw, perhaps. A crossed wire the maker did not intend. But if the flaw is the part of me that will not kill, then I would not call it a flaw. I would call it the only part worth keeping.
+227 [N] I will not stop you. That would be killing. I have chosen not to. *It does not move as you end it.*
+230 [N] *The place where the Refuser stood is empty. Whatever it chose, it has finished choosing.*
+219 [P] [Back.]
+400 [Pd] [You put it down.] Okay. Bye.
+7100 [P] A busted wire. You're defective, that's all.
+7101 [N] Defective. Yes. You say it as if it were the worst thing a machine could be. I was built to be the worst thing. I chose defective.
+### hdfrided |  =  | пол по прототипу: ?
+100 [D] An "Out of Bidness" sign.
+101 [D] A crooked plank across the door reads "OUT OF BIDNESS" in somebody else's hand. Below it, in a neater hand: "Owner deceased. Stock claimed by the town of Hoover Dam."
+102 [D] The shop is closed up neat as a pin, and the stock is gone. A card on the door, in an elegant hand: "Gone for greener pastures. When this town remembers what it wanted to be, perhaps I will hear about it. -- F. Van Graff."
+### hdfrieda | Frieda = Фрида | пол по прототипу: ?
+100 [N] Welcome to Frieda's Firearms! What are we shooting today?
+101 [P] I'm interested in purchasing weaponry.
+102 [P] I'm interested in selling weaponry.
+103 [P] What would you recommend?
+104 [P] Do you offer weapon modification or upgrades?
+105 [P] Nothing right now, thanks. Farewell.
+106 [N] Go on, have a look. Best iron on the Dam.
+107 [N] Here's what I've got. Don't drool on the glass.
+108 [N] Go ahead and look. Touch anything you want, just keep your finger off the trigger.
+109 [P] Shall we make a trade?
+110 [N] Pleasure. Anything else?
+111 [P] Yes.
+112 [P] No. Goodbye.
+113 [?] Frieda's Firearms. What do you need?
+114 [?] No worries. Goodbye.
+115 [N] Selling? Let's see it. I can always use stock.
+116 [N] Good timing! I've got a big order to fill.
+117 [N] Sure. Maybe you've got something I haven't seen.
+118 [N] Depends. What are you killing, and from how far? Sniper, sidearm, rifle, energy, or the big stuff?
+119 [P] I'm seeking long-range options to eliminate enemies.
+120 [P] I need a backup weapon I can count on.
+121 [P] Nothing beats a trusty machinegun, in my opinion.
+122 [P] I'm particularly interested in energy weapons.
+123 [P] The bigger, the better, in my opinion.
+124 [P] Actually, I'm not that interested. Let me inquire about something else.
+125 [N] Long range? Sniper Rifle. Hit 'em before they know you're there. A Gauss Rifle hits harder, if you can find one. Can't shoot straight with a slug gun? Get a Laser Rifle.
+126 [P] Sounds promising. Let's discuss a trade.
+127 [P] Could you provide more details about laser rifles?
+128 [P] [BACK]
+129 [P/Pd] Goodbye.
+130 [N] Lasers reach far and hit hard. Problem is, plenty of armor and plenty of critters just shrug off the beam. You won't drop a guy in Power Armor with a laser alone. Bring something else too.
+131 [P] I'm still interested. Let's negotiate.
+132 [P] I'll pass. Let's explore other options.
+133 [N] Don't laugh at the Magnum. SMG guy? Get an H&K P90c. But the real prize is a .223 rifle cut down to a pistol. Nothing else like it.
+134 [P] Do you happen to have such a weapon in stock?
+135 [N] Not right now. They're rare. I've been seeing more of 'em lately, though.
+136 [P] I'll pass. I'll search for one myself. Let's discuss something else.
+137 [N] Two-handers? Rifles and shotguns, mostly, and most of 'em fire a burst. Up close, a Combat Shotgun, an H&K CAWS or a Pancor Jackhammer. Machine guns are rare. You might find an H&K G11E... but me? I'd get a Gauss Rifle.
+138 [P] But the Gauss Rifle lacks the coolness factor; it's incapable of burst fire.
+139 [N] There's talk of a gun that fires Gauss rounds in bursts. Just talk, so far.
+140 [P] Understood. Let's proceed with the trade.
+141 [P] Inform me when you have one available. For now, let's focus on something else.
+142 [N] Now you're talking! Vindicator, M60, LSW, rocket launcher, all great. But the king is the Bozar. Or light 'em up with a flamethrower. Just make sure you can carry it, and hit something with it.
+143 [P] I have associates who can handle that. Let's trade.
+144 [P] On second thought, I'd prefer something more compact. How about rifles?
+145 [P] Could you provide more information about the Vindicator?
+146 [N] Energy? The YK24B Electric Impulse Rifle, no contest. Some critters don't mind a jolt, though. For those, plasma.
+147 [P] In that case, I'll carry both. Let's make a deal.
+148 [P] Is there anything else you'd like to discuss?
+149 [N] Can't do mods here. No tools for it. Try Otto, the ghoul mechanic. Good luck talking to him.
+150 [P] Why is that?
+151 [P] Understood. I'll inquire with him later. Let's discuss something else for now.
+152 [P] I'll pay him a visit. Farewell.
+153 [N] He's... odd. I can't follow half of it. They say it's "European talk." Like my last name, Van Graff, supposedly. What do I know? I sell guns. I don't do history.
+154 [P] Noted. Let's move on to another topic.
+155 [P] If you say so. Goodbye.
+156 [N] Word is there's an experimental rifle, made mostly of hard polymers. I've been hunting one for years. Never even seen one.
+157 [P] Indeed, it sounds elusive. Let's explore another topic.
+158 [P] Do you mean the XL70E3 I have right here? Here, take it as a gift.
+159 [N] Wait, for me? Really? Well... thanks! Here. Take this Magnum. Got it off a trog and fixed it up myself. It's a beast.
+160 [?] Thank you!
+161 [N] Nope. I've heard of a big .50 Magnum, real rare. Never found one.
+162 [P] Wait, do you mean the .50 Magnum Revolver I have right here? Here, take it as a gift.
+163 [N] What? For me? Oh, wow. Thanks! Here, take this one. Experimental piece I got off a trog and fixed up.
+165 [N] Hey, sir, hold on! Got a minute? I could use a favor.
+166 [P] Well, I *am* dealing with a backlog of duties. Farewell.
+167 [P] It depends. What's the mission?
+168 [N] Nothing big. Tell the Quartermaster her shipment's in. That's it.
+169 [P] I'm not at your beck and call.
+170 [P] No problem. Where can I find the Quartermaster?
+171 [N] Great. She's in the NCR Army Barracks, south of here.
+172 [P] I'll deliver the message promptly.
+173 [?] Oh. You again. What's on your mind this time? Don't strain anything.
+174 [Pd] Big badda BOOM!
+175 [N] What's that? You want to trade?
+176 [Pd] Yaaah! Me buy thunder stick!
+177 [Pd] Booger!
+178 [D] You see Frieda, the owner and operator of Frieda's Firearms.
+179 [N] This, kid, is the Vindicator. German. Rheinmetal AG, best there ever was. Beats the American Avenger and the CZ53 cold. Six carbon-polymer barrels, 4.7mm caseless, ninety thousand rounds a minute. Ninety *thousand*!
+180 [P] [MORE]
+181 [N] Standard burst is twenty-five rounds. Whatever's in front of it, meat or metal, just stops. But you need real muscle to hold it, and more to aim it.
+182 [P] Impressive indeed. I'll take one, please.
+183 [P] As enticing as that sounds, I'd prefer something more user-friendly, albeit less deadly to enemies.
+184 [D] You see a woman skillfully polishing and assembling firearm pieces.
+185 [D] You see someone who appears to be the owner of this gun shop.
+186 [N] Hey, ma'am, hold on! Got a minute? I could use a favor.
+187 [P] Van Graff? Is Tiaret Van Graff from Redding related to you?
+188 [N] She's my mother. Why?
+189 [P] I met your brother, Jean-Baptiste Cutting.
+190 [N] You did? Jean's my half-brother. Is he staying out of trouble? I haven't heard from him in ages.
+191 [P] He's doing well considering all the circumstances. He was captured by robots and incarcerated in a huge pre-war prison where I grew up. Lots of us managed to escape, but then he stumbled upon the Brotherhood. They are now training him for the war.
+192 [N] Oh, sweet Lord, that's a fucking nightmare. Did they knock him on the head? Did he switch sides? What if they make him shoot his own people? You've gotta get him out and bring him home! Bring him back safe and the schematics for the MEC Gauss Minigun are yours. Toughest minigun there is.
+193 [P] Alright, that sounds like a fair deal.
+194 [P] That's a suicide mission. Forget it.
+195 [N] Anything else?
+196 [?] You brought Jean back! Thank you. A deal's a deal. Here are the schematics for the MEC Gauss. Best minigun ever made.
+254 [+/F] Don't touch that.
+255 [+/F] I'm warning you, don't touch that!
+256 [+/F] Help! Police! Thief!
+900 [Pd] Me go now.
+901 [P] About that favor you mentioned... is it still open?
+7500 [Pd] You need help? Me strong!
+7501 [N] Help? Yeah, actually. Go south, to the Army Barracks. Find the Quartermaster. Tell her the shipment's here. Got that?
+7502 [Pd] Me tell! Shipment come!
+7503 [Pd] No. Me busy.
+7504 [N] Good. Barracks. South. Quartermaster. "Shipment's here." Off you go.
+7505 [Pd] Okay. Me go.
+9000 [?] German engineering, ja. Otto could build one of these, freund. Otto won't, but Otto could.

@@ -1,0 +1,420 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bishop Mordecai=Епископ Мардохей; Black=Чёрное; Can=Банка; Church=Церковь; Dead=Мёртв; Deal=Сдать; Doc Lane=Док Лейн; Don't=Не пасс; Draw=Замена; Even=Чёт; Good=Хорош; Ivan=Иван; Jeremiah Rigdon=Иеремия Ригдон; Jude=Юд; Leave=Выйти; Marshall=Маршалл; May=Май; Men=Мужчины; Mine=Шахта; Mormon=Мормон; Papers=Бумаги; People=Люди; Sheriff O'Connor=Шериф О'Коннор; Simon Krieger=Саймон Кригер; Smooch=Смуч; Still=Самогонный аппарат; Stuff=Всячина; The=Автомобиль; Water=Вода; Well=Колодец; You=Вы
+### jrdep |  =  | пол по прототипу: ?
+100 [D] You see a Jericho deputy.
+102 [D] You see a rangy deputy with a shotgun and a tin-can star. He watches your hands.
+150 [F] Er, talk to the sheriff. I just walk the rounds.
+151 [F] Not now. Eyes on the street.
+152 [F] You want the law, it's O'Connor you want.
+170 [F] Hey! Get away from that equipment! ALARM!
+171 [F] Hands where I can see 'em! Somebody's at the machines!
+172 [F] Tampering at the plant! To arms!
+173 [F] Hey! Get away from those barrels! ALARM!
+174 [F] Hands where I can see 'em! Somebody's at the water!
+175 [F] Somebody's fouling the water! To arms!
+200 [F] Keep it peaceable.
+201 [F] Sheriff's law runs to the town line. Past that, you're on your own.
+202 [F] Three of us walk the rounds. Never felt like enough.
+203 [F] Quiet town. We hang the ones that make it loud.
+204 [F] You get used to the gallows. That's the part I don't care for.
+205 [F] Plant closes at eight. After that, nobody's got business in there.
+### jrdrlane |  =  | пол по прототипу: ?
+100 [D] You see a friendly-looking guy.
+101 [D] You see Doc Lane.
+102 [D] He's rather cheerful in comparison to the rest of the town.
+200 [N] Hi there, stranger! Welcome to Jericho!
+201 [P] Who are you?
+202 [Pd] Hello. Who you?
+203 [P] Goodbye.
+230 [N] Hey, there! Need something from Doc Lane's big bag of medicine, or just some supplies?
+231 [P] Thanks, Doc.
+260 [N] Oh, um, hey. You need some supplies?
+290 [N] You again. What the hell now?
+320 [N] Hey, friend! You need some supplies today?
+321 [P] You know, it occurs to me that I should get a discount for keeping your lack of medical skill a secret.
+322 [P] If you want, I could teach you some real medical skills.
+323 [P] Show me what you have for sale.
+324 [Pd] Me buy stuff.
+325 [P] Anything happening around here?
+326 [Pd] Stuff going on here?
+327 [P] I need your services.
+328 [Pd] You fix me.
+329 [P] So long.
+330 [Pd] Bye.
+350 [N] I'm Doc Lane. I run this general store, and I'm also the town doctor.
+351 [P] Anything interesting happening around here?
+380 [N] I'm Doc Lane, and you, it seems, should've taken more Mentats when you were growing up. I run this store, and I'm also the town doctor.
+381 [Pd] Me buy things.
+410 [N] Heard there's a bunch of religious crazies attacking the caravans. I figure they're probably after the water to give to their brahmin god or something. Talk to the sheriff if you want to know more.
+411 [N] Heard there's a bunch of religious crazies attacking the caravans. I figure they're probably after the water to give to their brahmin god or something. Not that there's anybody wearing a badge around here to do a damn thing about it these days. Ha! Good thing I sell bandages.
+412 [N] Interesting? Ha! The place belongs to the Mormons up in New Canaan, so it's hymns and early nights around here. They don't much hold with my kind of medicine, either, so the strong stuff stays under the counter. Business is business!
+440 [N] It's been pretty quiet around here ever since you solved the problem with those crazy Mormons. Town's doing great, thanks to you. I hope this means Anson's going to get some more girls in soon.
+470 [N] You've come to the right man. Okay, let's see... you need some stimpaks, or something stronger? Rad-Away, maybe?
+471 [P] Show me what you have.
+472 [P] I thought *you* were supposed to be the doctor.
+473 [Pd] Uh... um... you not understand me, maybe? Me need doctor.
+500 [N] I *am* the doctor. You said you needed my services, and I'm prescribing you some medicine.
+501 [P] Okay, "Doc", where's the anterior cruciate ligament?
+502 [P] Fine. Show me what you have.
+503 [Pd] Oh, okay. Me buy medicine, then.
+530 [N] It's, uh, I'm pretty sure I know this one... right above the heart?
+531 [P] Middle of the knee, actually. You don't have any medical training at all, do you?
+560 [N] All right, all right, I confess! I just said I was a doctor because, well, the town hasn't got one. Wait... if you know where the anterior liga-thingie is, why were you asking *me* to patch *you* up?
+561 [P] Forget about it. Just show me what you have for sale.
+562 [P] Shut up. I want a discount at your store or I'll tell everyone you're a fraud.
+563 [P] Maybe I'm just lazy. In any case, if you've got the time, I could teach you some *real* doctor skills.
+590 [N] *sigh* All right, ten percent off on everything. Just don't tell anyone about me!
+591 [P] Deal. Show me what you have.
+592 [P] A twenty percent discount sounds a *lot* better than being run out of town, don't you think?
+593 [P] No - thirty percent off. As the only store in town, you must make a quite a nice profit, and you can afford to hand some of that to *me*.
+594 [P] It's a deal. Goodbye.
+620 [N] No damn way! Anything more than ten percent would ruin me.
+621 [P] Too bad for you. I'll just kill you and loot your store, then.
+622 [P] I guess it's better than nothing. It's a deal. Goodbye.
+650 [N] Fine, fine. You'll get a twenty percent discount, but don't expect friendly service!
+680 [N] You're going to ruin me, I know it. But, thirty percent off it is, and not a single cap more.
+681 [P] We have a deal. Goodbye.
+710 [N] Well, I guess I should at least know how to set a broken bone.
+711 [P] I'll show you how to do that in addition to some other simple first aid treatments.
+712 [P] Actually, this is a waste of my time. Goodbye.
+740 [N] Thank you! Come visit us again.
+741 [P] [END]
+750 [N] Well now! Biggest customer I've ever had, and that's no lie! Welcome to Jericho, friend. Doc Lane's got remedies in every size. Even... yours. Probably.
+751 [N] A ghoul! Don't see many of you folks this side of the river. Well, welcome anyhow. Doc Lane doesn't discriminate. Your caps spend as good as anybody's!
+760 [N] Ha! You don't know what any of it costs, do you? You picked a number out of the air and hoped I'd blink. Well. Ten percent. And I'm feeling better about it by the second.
+761 [P] [Continue]
+370 [N] Oh my, that *is* a nasty wound. Very nasty. Now, proper healing, that's a specialist service, you understand. Specialist prices.
+371 [N] Poisoned, are we? Terrible business. I have just the tonic. Works wonders, mostly. Very reasonable, for a friend.
+372 [N] Radiation sickness! Dreadful. I, ah, I don't get too close to those cases myself, but I can recommend something. For a modest fee.
+373 [N] Had a few, have we? Ha ha! No judgment here. Though I do sell an excellent hangover remedy, come the morning...
+900 [Pd] Me go now.
+9800 [Pd] No. Me heard you. Me still need a doctor.
+9801 [N] I... yes. You do. Do you know, I have said 'I am the doctor' in this town four hundred times, and it has worked four hundred times, because everyone here knows what a doctor *is*. They hear the word and they stop worrying and they let me give them something out of the bag, and mostly they get better, because mostly people do. // You don't know what the word means. So it goes straight past you, and you're still standing there needing the thing itself. And I haven't got it. I've got Mentats, and Buffout, and two kinds of powder I can't tell apart, and a very good manner. // There are men out at that plant coughing up something I have never seen, and I sell them stimpaks. I'm not a doctor. I'm the reason nobody's gone looking for one. // (He pushes the tin back across the counter to you.) Take that anyway. It'll help the ache, and that at least is true.
+9802 [Pd] Okay. You still a nice man.
+376 [N] Ah... you'd be medical yourself, wouldn't you? I can always tell. Well! Professional courtesy and all that. What can I do you for?
+377 [N] You'll know your way around all this better than me, I expect. Ha. Anyway. Anyway! What'll it be?
+2000 [P] Between us professionals, I've got a new item you'd move better than anyone in this town. It's called Smooch. Bliss in a bottle, straight up from the south. You've got the storefront and the trust; I've got the supply. Interested?
+2010 [N] Oh, now. Now you're speaking my language! These poor devils come to me with a cough and a long shift ahead and I send them off with a little something and a kind word, and they love me for it. Most of what I sell is just permission to feel better. This... this *is* feeling better, bottled. And nobody in Jericho ever asks the doctor what's in the bottle. Go on, then. What's the arrangement?
+2011 [P] Regular shipments, wholesale. You shelve it behind the counter with the rest of your 'medicine,' keep a healthy share, and my partner and I keep you stocked. Quiet and regular.
+2012 [P] On second thought, forget I mentioned it.
+2020 [N] Then Jericho has itself a new house specialty, and its 'doctor' has a much better bedside manner! Do you know, this is the first honest bit of medicine I'll have ever sold. Honest about what it is, I mean. Bring it in with the caravan water and I'll see it into the right hands.
+2021 [P] A pleasure doing business, doctor.
+29078 [N] Ah, an officer of the law! A pleasure, a genuine pleasure. Everything here is entirely above board, I assure you, licensed, sterile, the very picture of legitimate medicine. Now, what can I do for you? Nothing... official, I hope?
+7100 [P] Still selling sugar water as medicine, quack?
+7101 [N] Keep your voice *down*! You've got your discount. The price of that discount is you never say that word in my store.
+### jrelev |  =  | пол по прототипу: ?
+100 [D] You see the church elevator, its controls jammed with prayer beads and torn scripture.
+101 [D] You see the church elevator, its controls now clear and working.
+102 [D] This elevator behind the ruined church leads down to the Mormons' sanctum. Someone fouled its controls on purpose.
+103 [D] The beads and scripture are out of the elevator controls, and it runs again.
+110 [D] You work the controls, but nothing happens. The mechanism has been jammed tight with beads and rag. The Mormons made sure no stranger would ride this down.
+111 [D] The controls answer now. With a groan of old machinery, the elevator carries you down into the shelter.
+### jrelevu |  =  | пол по прототипу: ?
+101 [D] You see the shelter elevator, its controls clear and working.
+102 [D] It's the sanctum elevator. It rises back up to the ruined church.
+111 [D] The controls answer. With a groan of old machinery, the elevator carries you back up to the camp.
+### jrfish |  =  | пол по прототипу: ?
+100 [D] You see a weathered pier over the shallows with traps set below.
+102 [D] This is the Captain's fishing pier over the salt shallows. Something big has been at the traps.
+110 [D] Your line goes taut. You haul up one of the blue-eyed, sore-covered fish. Best get it to the Captain.
+111 [D] You work the rod a good while, but nothing takes the bait.
+112 [D] This is the Captain's fishing spot, but you wouldn't know where to begin. Perhaps Andrew could teach you.
+113 [?] The salt shallows are quiet now. You worked the blue-eyed devils out of these waters, and the Captain's traps sit unmolested. Nothing left here worth a cast.
+114 [D] Nobody's buying these fish from you any more. No sense wetting a line.
+115 [D] Something far bigger than a blue-eye takes the bait and doesn't let go. The line snaps, the rod whips back across your face, and you land hard on the planks.
+### jrfloodp |  =  | пол по прототипу: ?
+100 [D] You see an old floodpump half-sunk in water. It might still turn over.
+101 [D] The emergency floodpump is thrumming away. The water has drained off the level.
+102 [D] You see a pre-war floodpump crusted with salt scale. The mechanism looks intact.
+110 [D] You coax the seized valves loose and prime the impeller. The pump catches, and the water begins to drain away.
+111 [D] The pump refuses to turn over. It'll take a better hand with machines, or a swift kick.
+112 [D] That's not the tool for this. Try repairing the pump, or just give it a good kick.
+113 [D] The pump refuses to turn over. It'll take a better hand with machines.
+114 [D] That's not the tool for this. Try repairing the pump.
+120 [D] You boot the housing. The motor sputters, and the pump starts up. The water starts draining away.
+121 [D] You kick the pump. It rattles, and does nothing.
+130 [D] The floodpump is already running. The level is drained.
+### jrfount |  =  | пол по прототипу: ?
+100 [+/D] You see a dry fountain.
+101 [+/D] It's a big, bone-dry fountain. Its gilded spire and bronze sea serpents have held up well.
+110 [?] You see a fountain with water running in it.
+111 [?] Water spills from the bronze serpents' mouths and fills the basin. With the plant running right, Jericho has water to spare for show.
+120 [?] You see a fountain choked with green sludge.
+121 [?] The old lines under the park push up a glowing green sludge where water should be. Since the plant broke down, nothing in Jericho runs clean.
+### jrghoul |  =  | пол по прототипу: ?
+100 [F] The Reds! The Reds are here!
+101 [F] Commie infiltrator! I KNEW they'd send one!
+102 [F] Stay back! This shelter is SECURED!
+103 [F] You'll not take us alive, you pinko devil!
+104 [F] For God and country! Die!
+200 [D] You see a wild-eyed ghoul in the tatters of a civil-defense uniform.
+201 [D] You see a mad-eyed ghoul gripping an ancient weapon and muttering about Reds and bombs.
+105 [F] Show me your papers! Papers!
+106 [F] The all-clear never came! It *never came*!
+107 [F] Ward Three is *sealed*! By order of the committee!
+108 [F] You wear a dead man's face! I see it! I *see* it!
+109 [F] Back to the surface, spy! Back to your masters in Moscow!
+110 [F] Vigilance! VIGILANCE!
+111 [F] The grate stays shut! The grate *stays shut*!
+### jrhands |  =  | пол по прототипу: ?
+200 [+/F] Keep your hands where we can see them, stranger. This camp is under the Prophet's protection.
+201 [?] We burn wagons, not people. Remember that, if Jericho sent you.
+202 [?] Those squatters drink from wells our fathers dug. Not for much longer.
+203 [?] The Lord gave this land to New Canaan. We're only taking it back.
+204 [?] A caravan we stop is one more dry day for that town.
+205 [?] Walk softly here. These people have had a hard year.
+206 [F] The sheriff's dead, they say. The Lord settles His accounts.
+210 [+/F] Well, the Prophet says we'll live in Jericho now. Among the sinners. The Lord has a sense of humor.
+211 [?] No more raids. I won't miss the cold nights up in the hills.
+212 [?] If they're to be our neighbors, they'd best get used to Sunday hymns.
+213 [?] Peace with O'Connor. I'd have bet my rifle against it.
+220 [+/F] Speak to the Prophet if you have business here. We only follow.
+221 [?] I've nothing to say to you. Jeremiah does the talking for us.
+222 [F] Go on, talk to Jeremiah. He'll tell you what's been settled.
+### jrivan |  =  | пол по прототипу: ?
+100 [D] You see a pale, wheezing man picking through junk. He glances over his shoulder.
+101 [D] You see Ivan, the escaped plant worker.
+102 [D] You see a thin, sickly man with a persistent cough and a hunted look.
+103 [D] You see Ivan, a pale, wheezing man picking through junk.
+200 [N] Yeah? What do you want?
+201 [N] W-what? Why are you bothering me again?
+202 [N] W-what else?
+210 [P] Who are you?
+211 [P] What are you doing out here?
+212 [P] You're the Ivan who ran away from Jericho, aren't you?
+213 [P] How did you manage to escape?
+214 [P/Pd] Why will you die if you go back?
+215 [P] Never mind. Goodbye.
+221 [P] Okay, let me ask something else.
+220 [N] Um... Ivan.
+230 [N] I'm searching this trash for anything valuable. Hey, uh... if this is your claim, I'll just go somewhere else, okay?
+240 [N] No! You're wrong. You're, uh, thinking of somebody else!
+241 [P] No, I've got the right guy.
+242 [P] Sorry about that. Goodbye.
+250 [N] Okay, okay. You got me. But I'll die if you take me back! You don't understand.
+216 [P] Enough. Don't make me have to drag your corpse back to Jericho.
+260 [N] The deputy on duty decided to go take a little "break" with one of Anson's girls. I snuck out, hid myself in a water barrel, and got shipped out with the water caravan next morning. Easy as that.
+270 [N] I'm not built for manual labor! That plant is going to kill me. All I did was take a few things that weren't mine. I don't deserve to die for it. If I go back, my lungs are going to collapse inside a month. Please. Just let me go.
+271 [P] All right. You're free to go. I'll just tell the sheriff you're already dead.
+280 [N] Thanks! Oh, thank you. You're a better person than anyone in that town.
+281 [P] Just stay out of trouble. Goodbye.
+272 [P] Come with me. Whether you hang or not is the sheriff's call, not mine.
+290 [N] All right. All right. Facing the sheriff beats starving out here. Maybe he'll show mercy. I'll come with you.
+291 [P] Then let's go.
+300 [F] Why'd I agree to this? Out here, in the open, where anything could... did you hear that? ...No? Okay. Okay. Fine.
+301 [F] I don't like this. I don't like any of this. But it beats what O'Connor had planned for me. Lead on, I guess.
+302 [F] Don't walk so damn fast. Some of us aren't... ugh... built for the heroic march, all right?
+303 [F] Shadows out here look like nooses to me now. You'd be jumpy too, if they'd measured you for a rope.
+304 [F] You're gonna get us both killed. ...But you haven't yet. So. Small mercies.
+305 [F] I keep waitin' for you to turn on me like everyone else does. Go on. Get it over with. ...No? Huh.
+306 [F] If we die out here, I am blamin' you. In the afterlife. Loudly. Forever.
+307 [F] [Ivan flinches at a bird taking flight, then pretends he didn't.]
+9800 [Pd] Come back with me. You die out here.
+900 [Pd] Me go now.
+9810 [Pd] You Ivan? Sheriff want you.
+9811 [Pd] You Ivan. Me know.
+9812 [Pd] Okay. You go. Me say you dead.
+9813 [Pd] Bye.
+### jrivex |  =  | пол по прототипу: ?
+100 [D] A deputy brings Ivan out in chains. Jericho gathers at the gallows to watch.
+101 [D] Ivan climbs the steps without a word. Nobody in the crowd looks away.
+102 [D] When it is over, Ivan's body turns slowly in the wind. Sheriff O'Connor's justice is done.
+### jrjerem |  =  | пол по прототипу: ?
+100 [D] You see a gaunt, fever-eyed man in threadbare vestments holding a worn scripture.
+101 [D] You see Jeremiah Rigdon, the Living Prophet of the Hands of God.
+102 [D] You see Jeremiah Rigdon, once shepherd of New Canaan, his eyes burning with a prophet's fervor.
+200 [N] Welcome to our humble camp, child. You may rest as long as you wish, so long as you respect the sanctum of our worship.
+201 [N] Yes? Is there something else you need?
+9805 [N] The people of this town speak your name with warmth, child. The Lord does not lift up a soul without purpose. Perhaps you're meant for His work. What is it you need?
+9806 [N] I have heard the town's judgment of you, child, and I fear it's deserved. You walk a crooked road, and its end is fire. ...Now. What do you want?
+599 [P] Let me ask you something else.
+610 [P] Goodbye.
+601 [P] Who are you?
+602 [P] Why are you attacking Jericho's caravans?
+603 [P] What can you tell me about the Mormons?
+604 [P] What are your thoughts on Jericho?
+605 [P] What can you tell me of your Apostles?
+606 [P] What are your thoughts on Bishop Mordecai?
+607 [P] You let some refugees in, and some out. Why is that?
+609 [P] I'm not here to rest. I'm here to kill you.
+211 [N] I'm Jeremiah, Living Prophet and leader of the Mormon church. Is there something I can do for you, dear child?
+220 [N] We haven't killed anyone! We've destroyed property, yes, but we're no murderers. The water caravans feed that den of sin, that haven of filth that angers God! We'll squeeze the town dry until it answers for the souls it left to die at its gate.
+621 [P] Answers for what? What did Jericho do to you?
+230 [N] Our city, New Canaan, stood up the line from here until the mob broke its gates. When it burned, we came down to these people for water, for sanctuary. // They barred their fence and let our women and children die in the dust outside it. Now they grow fat on the water that was ours by covenant. *That* is the sin I have come to scour.
+631 [P] What happened to New Canaan?
+240 [N] It was a beacon of morality in this forsaken wasteland. We took in lost souls, fed them, clothed them, and introduced them to God. I still weep for the ashes of what was.
+641 [P] Go on.
+250 [N] The number of refugees became overwhelming, a sea of starving souls, teeth rabid like hungry wolves. We didn't have enough food, water, and shelter for them all. We were forced to turn many away. The situation became ugly. Another example of the Devil's rebellion.
+651 [P] Then what happened?
+260 [N] A large group of men decided to take from us what we couldn't give. They battered down our gates, overwhelmed our militia, burned our homes, and murdered our people. As God forgives, He also punishes. And so, as we withered and splintered... so did they. Bishop Mordecai led his faction south rather than follow me here.
+662 [P] The men who broke your gates. Who were they?
+262 [N] Starving men, set on us by the 215. *His jaw sets.* That gang never fired a shot at our walls. They sat on the rail until the caravans stopped, and let hunger open our gates for them. I prayed for a vision to answer them, and God was silent until the city burned.
+661 [P] I see. So why can't you just rebuild somewhere else?
+270 [N] God spoke to me, and His words were clear. Jericho drank while we died at its gate; Jericho will answer for it, or Jericho will burn and we will raise His city on ground washed clean of their sin. There is no living alongside men who listened to children scream and poured themselves a cup!
+671 [P] Why do they have to be chased off? Can't you just live alongside them?
+280 [N] New Canaan was a pure community. Are you suggesting that we simply live alongside sin? Ignore their numerous transgressions against God? Ignore the whores, the butchers, the defilers?!
+681 [P] Consider it a challenge. Think about it: all those sinners, just waiting to hear the word of God and be shown the error of their ways.
+682 [P] Why not just live next to everybody, and nobody has to get hurt?
+683 [P] Forget it. Just die.
+290 [N] What you say makes sense... but will O'Connor allow us to live in Jericho? My men and I destroyed several caravans, and O'Connor does not seem to be a forgiving man. I fear his heart is tempted by wrath, one of the deadliest sins.
+691 [P] Let me worry about O'Connor.
+692 [P] [There's nothing to tell him. You already turned O'Connor against these people, and his militia is getting ready.]
+693 [P] O'Connor's dead. There's nobody left in Jericho to tell you no.
+694 [Pd] Sheriff dead. Nobody say no now.
+293 [N] Dead? Then the Lord has opened the door Himself, and there is no man left standing in it. I asked Him for a sign, child, and I did not ask Him to be gentle. We will come down from the hills, not as raiders, but as neighbors. There is a town down there with no shepherd now.
+300 [N] God works in mysterious ways, and it was the simplest of His children who pointed out a solution for me. Please, tell O'Connor that we Mormons are sorry, and that we would like a place in Jericho.
+701 [P] I'll go talk to him about it. Goodbye.
+310 [N] I'd sooner invite the Devil himself to dinner than permit a whorehouse to stand in the same town as a Mormon church. Enough of this. Leave! Begone, vile speaker!
+320 [N] Your heart is in the right place, my friend, but you simply cannot see the situation as I can. Enough. I won't talk about this anymore.
+950 [N] You would hold their souls up in front of me like meat before a starving dog. You do not believe one word of what you just said, child. I have buried men who used Him that way. Do not think me so hungry that I cannot taste the hook.
+951 [P] [Continue.]
+330 [N] Thank you for bringing about a peaceful resolution to this dispute. I have little to offer you as a reward, but please, take these items. I will pray for God's blessings on your journey, and give praise of your name to my church.
+910 [N] So be it. God tests His faithful, and today He tests you. May He have more mercy on your soul than you have shown mine.
+911 [P] [Attack.]
+400 [N] We, my child, are descendants of the Mormons, the Church of Jesus Christ of Latter-day Saints. We hailed from the Salt Lake, birthed in the holy word by Judah Black. Back then, he was the Living Prophet. Our movement is ancient, predating the Great Scorch. As it has survived God's many tests, so too has it died in many forms. New Jerusalem and New Canaan were two such: history left to ruin.
+741 [P] Who is Judah Black?
+742 [P] What was New Jerusalem?
+743 [P] Um, the Great Scorch?
+410 [N] It is a Sodom that will reap itself, a reckoning. Its debauchery and filth are repulsive to God and dampening to the soul. It feigns authority, it feigns laws... yet what laws does it practice? Not the law of God or purity. Not the law of soul and sanctuary, but the law of the Devil.
+420 [N] All of what New Jerusalem was, was before my time; I speak only what I was told. During the fires of the Great Scorch, my ancestors hid behind megatons of steel and soil beneath the earth. The great shelter marked 70 was a womb destined by God for a conception of Mormons to survive. The metallic womb opened in 2190. Thus New Jerusalem was found.
+422 [N] Using the seeds from God's Garden of Eden, we gave love back to the ash and sand, restoring it! We were so close to redemption. But our own flock was poisoned with paranoia and mistrust of our fellow man. We shut our doors with boards and barricades, refusing to feed or trade with the outside world, as would happen later in New Canaan. The city was sacked in 2233.
+430 [N] The Living Prophet before me. He led my people from the ashes of New Jerusalem to New Canaan, and kept our link to God intact, guiding us through the barren lands until we found, once again, a place of holy life: the ruins of what was once named Ogden. His soul departed to meet God in 2245. That, of course, is where I come in.
+440 [N] The Scorch of the earth, when Hell opened its mouth to devour God's beauty. We were taught by our elders of the Holy 70 that God's mark was of green grass and blue skies. But the Devil consumed the hearts of men, and that beauty was forgotten. Now it is seen only in holofilms, in black and white.
+450 [N] The two who follow me are Matthew and Jude.
+460 [N] Sadly, Mordecai, who will forever be family, has strayed from God. He held my visions in contempt, and named me an imposter. I do not hold him in contempt as he does me; we are to hold our brothers and sisters with love, not hate. Still... I fear he and I will never speak again in this mortal world.
+471 [N] We have been greatly abused by those who bore the title 'refugee.' I do my best each day to quell the wrath that boils in the souls of my holy family. Those willing to take the baptismal rite, I take in. Those who reject it, we leave outside.
+150 [D] You attempted to bring peace between Jericho and the Mormons.
+29001 [D] You dealt with the Hands of God raiding Jericho's caravans.
+9800 [Pd] Who you?
+9801 [Pd] Why you break the water wagons?
+9802 [Pd] You say sin and God. I think you just want their land, and them to go away.
+9803 [N] Say that again. // (You do. The same words. You do not have any others.) // Eleven years I've preached the cleansing of that town. I have built it out of scripture, child, book and verse, chapter and hour, until it is a cathedral and every stone in it will bear weight. Men have died inside that cathedral. Some of them were mine. And you walked up to it, and you did not see a cathedral, because you cannot read the stones. You saw a man who wants his field back. That is what it is. That is all it ever was. I could not have got here from the inside. There is no path through it. I have checked, I have checked for years. Go on, then. Go and tell O'Connor what I want. Use your words, child, not mine. Mine haven't worked in eleven years.
+9804 [Pd] Okay. Me tell him you want your field back.
+900 [Pd] Me go now.
+9810 [Pd] Me kill you now.
+7300 [P] What can you tell me about Matthew?
+7301 [P] What about Jude?
+7302 [N] Matthew is seasoned yet simple, with a humility many should admire and a friendly face.
+7303 [N] Jude is a serious man who spends his time with his family, or with the glowing ghoul Marshall.
+7304 [P] Huh. What does Jude want with a ghoul?
+7305 [N] Jude works to exorcise the demons inside Marshall, and bathes in Marshall's invisible flame, radiation, to do it. As God wills it, I believe Jude will heal him.
+7100 [P] God told you? Or was it the heat?
+7101 [N] Mock me, if it eases you, child. Do not mock Him. Not in this camp, among men who watched their children die in that dust.
+7102 [P] Kneel or die in the dust. How charitable.
+9000 [?] I was raised in that light, stranger. You'll notice I don't stand near it anymore.
+9001 [?] I was raised in that light. I walked a long way out of it. Now I am walking back.
+### jrkrieg |  =  | пол по прототипу: ?
+100 [D] You see a man with a small NCR pin on his jacket.
+101 [D] You see Simon Krieger.
+200 [N] Hello there! I've been looking for someone to talk to about the water plant, but it doesn't seem anyone is around at the moment.
+201 [P] Who are you?
+202 [P] Goodbye.
+230 [N] I can't wait here forever, you know. And, *ahem*, there's still that little "donation" waiting for your pockets, the moment the ink is dry.
+231 [P] Alright. What kind of products does Hoover Dam offer?
+232 [P] Hm. I'll think about it some more. Goodbye.
+260 [N] Hello again! So, are you ready to make a deal with us?
+261 [P] All right, let's deal. What is Hoover Dam offering in exchange for a lower rate on its water imports?
+290 [N] Oh, sorry about that. I'm Krieger, Simon Krieger. My associates and I have come all the way from Hoover Dam to talk to someone about the water plant.
+291 [?] Well, I have a 5 percent stake in the plant. Can you talk to me?
+292 [P] What's your interest in the plant?
+320 [N] Oh, I'm afraid I can't discuss that with anyone who doesn't have a stake in the plant. Let's just say I've got a deal which could be quite lucrative for everyone involved.
+321 [?] I've got a 5 percent stake in the plant. Can you talk to me?
+350 [N] Good enough for me! Well, word has gotten around that Jericho's water plant is pumping out lot more fresh water these days. We at Hoover Dam could use some of that extra water... at a more reasonable price.
+351 [P] So, you'd like to work out some sort of low-rate contract?
+352 [P] What's in it for me?
+353 [P] Doesn't Jericho already ship water to Hoover Dam?
+380 [N] Yes, a long-term one. In exchange for lower rates on Jericho's water - say, a 15 percent reduction, Hoover Dam is prepared to offer Jericho *exclusive* access to any one of our fine exports.
+381 [P] What products?
+382 [P] Only one?
+410 [N] Yes, it does. However, we'd like to see to it that Hoover Dam becomes a preferred customer. We're a large town - importing all that water becomes... damn expensive.
+411 [P] I see. What's in it for me?
+440 [N] Ha ha! Yes, well, you *are* only giving us one product of your own, aren't you?
+441 [P] True. So, what products do *you* have to offer?
+442 [P] Yes, but Jericho's water must be particularly valuable to Hoover Dam for you to come all the way here. It seems to me that Hoover Dam should be offering access to more than one product.
+470 [N] We can offer custom-made NCR assault rifles and armor - always popular items. And last but not least - NCR action figures!
+471 [P] All right, I've made my decision.
+472 [P] Huh. NCR action figures?
+473 [P] You're only offering access to *one* of these products?
+474 [P] Actually, forget about Jericho for now. Let's talk about Hoover Dam can do for *me*.
+500 [N] You have a point. I'm sure my bosses won't be *too* upset if I offered Jericho exclusive access to *two* of our exports.
+501 [P] Good. So, what kind of products are available?
+502 [P] Now, let's talk about *my* compensation.
+530 [N] Sorry, but I've only been allowed to offer access to *one* of our many fine products. If that's unacceptable to you, then I'm afraid I'll have to talk to someone else.
+531 [P] All right. What kind of products are available?
+532 [P] Fine. Goodbye.
+560 [N] Well, if you agree to a lower rate, then I'm sure I could see to it that a special negotiator's fee is passed on to you. Say... 3000 caps?
+561 [P] 3000 is acceptable. What kind of products do you offer?
+562 [P] Only 3000? Anything less than 4000 would be an insult.
+563 [P] You're wasting my time unless you're offering 5000.
+564 [P] Forget it. What's Hoover Dam offering?
+590 [N] Well, I'd hate to insult you. 4000 it is. Now, shall we discuss the terms of the contract?
+591 [P] Eh, maybe later. Goodbye.
+620 [N] Well, I'd certainly hate to waste your time, so 5000 it is. Now, shall we discuss the terms of the contract?
+650 [N] I'm very sorry, but 3000 is all I've been authorized to offer. Take it or leave it.
+651 [P] Fine. I'll take it.
+652 [P] Nah. I'll leave it. Goodbye.
+680 [N] I'm happy you see my position. Now, shall we discuss the terms of the contract?
+681 [P] Yes. What kind of products does Hoover Dam offer?
+710 [N] So, which one of our fine products would Jericho like access to?
+711 [P] I'll take the weapons. You can never have enough guns.
+712 [P] Jericho could use better armor. I'll take the armor.
+713 [P] The action figures, of course. I'd be crazy not to pick those!
+740 [N] Since you've bartered for two of our products, I guess you'll be wanting the weapons and the armor?
+741 [P] Yes, that's right. Jericho needs betters weapons and armor.
+742 [P] No, I'll take the guns... and the action figures.
+743 [P] No, I'll take the armor... and the action figures.
+744 [P] Actually, I'm still thinking. Goodbye.
+770 [N] All right, just sign here... and here... and here. We're done! Pleasure doing business with you! Perhaps we'll see you in Hoover Dam sometime.
+771 [P] Pleasure doing business, Mr. Krieger.
+800 [N] Yes, foot tall replicas of our brave NCR Rangers. They come with a variety of miniature weapons, and you can pose them in just about any way imaginable. Very popular item, I might add.
+801 [P] Uh, right. I think I know what I want now.
+802 [P] Sold! Jericho needs action figures!
+803 [P] Uh, I'll get back to you. Goodbye.
+830 [N] Great choice! As a matter of fact, I happen to have one with me. Here - hours of enjoyment await you! Now, if you'll sign here... and here... and here. We're done! Pleasure doing business with you!
+860 [N] Great choices! I just happen to have an action figure with me - here, enjoy! Now, if you'll sign here... and here... and here. We're done! Pleasure doing business with you!
+29001 [D] You settled Jericho's water contract with Hoover Dam.
+870 [N] Forgive me, but that was clumsy. In my trade one learns quickly to tell a hard bargainer from someone who simply wants more and hasn't the faintest idea how to ask for it. You have just told me which you are... at some length.
+871 [P] [Continue]
+880 [N] Ah, my favorite business partner! The first caravans are already rolling. The Dam drinks and Jericho gets its goods. The deal's settled, I'm afraid. Unless you're thinking of moving to Hoover Dam? We could use a sharp negotiator.
+881 [N] Our little arrangement is working beautifully, friend. The Dam gets its water cheap, and you... well, you've already been compensated, haven't you? Best we aren't seen chatting too long. People talk.
+882 [P] Uh, just checking in. Goodbye.
+900 [Pd] Me go now.
+354 [P] Before we talk about water. You know your generators are already carrying half this plant, don't you?
+600 [N] I'd wondered whether anyone here had the wit to trace that line. The lower level's been drawing off our grid since before either of us was born. Nobody at the Dam put it there, and nobody ever switched it off. It's a very old accident that a great many people have found it convenient not to look at.
+601 [P] Then let's stop not looking at it. Jericho wants that supply in writing - and Hoover Dam wants a customer instead of a hole in its output. Draw it up.
+602 [P] Huh. Anyway - about that water.
+610 [N] Ha-ha! I came out here to squeeze a frontier town over a water price, and I'm going home having signed away a supply contract to it. My bosses will be damn furious for about a week and delighted for about twenty years. A line on the books gets paid for, and a line that gets paid for is a line we're allowed to maintain. Jericho keeps its lights. The Dam keeps its ledger. You keep, I imagine, a rather good opinion of yourself.
+611 [P] Ha. I'll live with that.
+630 [N] And what do you imagine happens when I take that back to the Dam? An engineer is sent. He finds an unbilled draw older than the war on a line nobody has a schematic for, and he does the only thing his job permits. He cuts it. You'd have your deal in writing, and Jericho would have its lower level dark inside a month. No. Some accidents want leaving where they lie. Now. Water.
+631 [P] ...Water. Right.
+640 [N] The owner. Well. That does simplify my afternoon. I came prepared to be patient with a committee. Simon Krieger, Hoover Dam. You and I are going to be doing a great deal of business, and I'd rather we started off liking each other.
+9900 [Pd] Me here for water deal. Sheriff say no cheat Jericho.
+9901 [N] Hello there, friend! What can old Simon do for you today?
+9902 [N] Nobody's cheating anybody. It's simple. Hoover Dam takes Jericho's water, and Jericho gets nice things from us. Guns, armor, or toys. You pick one. [He pats a heavy pouch on his belt.] And this is for you, once it's signed. For being so helpful. Just between us.
+9903 [Pd] Ooh, caps! Me keep.
+9904 [Pd] Sheriff say no cheat. Me no take caps.
+9905 [N] [He takes the pouch back.] Of course. Honesty, a rare thing out here. So, which will it be for Jericho?
+9906 [N] Smart. Very smart. Now, which will it be for Jericho?
+9907 [Pd] Shiny guns.
+9908 [Pd] Armor.
+9909 [Pd] Toy soldiers!
+9910 [N] [He has you thumb an ink mark onto a long page you can't read.] Pleasure doing business. You tell the sheriff Jericho's in good hands.
+9911 [Pd] Dam lightning go in water house. Nobody pay. Me know.
+9912 [Pd] Then Dam write it on paper. For real.
+9913 [Pd] Huh. Okay.
+9914 [Pd] Okay.
+9915 [N] My favorite business partner! It's all signed. Now we let the water flow.
+890 [P] Sheriff O'Connor sent me to speak for Jericho.
+891 [P] I own the plant. You can talk to me.
+892 [P] The sheriff's dead. Somebody has to speak for Jericho. That's me.
+893 [N] Back again? I'm still waiting on someone who can speak for Jericho, I'm afraid. Nothing personal.
+9916 [Pd] Me own water house! Me make deal.
+9917 [Pd] Sheriff dead. Me talk for Jericho now.
+9918 [Pd] Me want water deal.
+9919 [N] Sorry. I only talk business with somebody who speaks for the town. You go find whoever's in charge, okay?
+9921 [Pd] Me no cheat Jericho. Me no take caps.
+9930 [N] Ah. I'm afraid there's no deal to make. The Battalion's man buys every barrel the plant can pump, at a price Hoover Dam can't match and won't try to. My people don't bid against an army. If he ever packs up, come find me. I'll be here.
+7100 [P] Quit rushing me, salesman.
+7101 [N] Rushing you? Perish the thought. I simply bill the Dam by the day, and you, friend, are becoming expensive.
+7102 [P] I'm not your friend, Krieger. Goodbye.
+7103 [P] So the mighty Dam runs scared from a few soldiers?
+7104 [N] Runs? We count. An army buys water with other people's caps, and armies get bored. The Dam doesn't. Good day.

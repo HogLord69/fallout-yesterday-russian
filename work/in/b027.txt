@@ -1,0 +1,364 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Big Book of Science=Большая книга по науке; Blood=Кровь; Books=Книги; Brotherhood=Братство; Can=Банка; Dean's Electronics=«Электроника Дина»; Don't=Не пасс; Draw=Замена; Gabriel Logan=Габриэль Логан; Gabriel=Габриэль; Gate=Ворота; Gerd Logan=Герд Логан; Good=Хорош; Guard=Охранник; Henerd Fortesc=Хенерд Фортеск; Hugo Fortesc=Хьюго Фортеск; Jack Fortesc=Джек Фортеск; Kali Thayer=Кали Тейер; Lago Thayer=Лаго Тейер; Lance Coty=Лэнс Коти; Leave=Выйти; Lorraine Fortesc=Лоррейн Фортеск; Merrin=Меррин; More=Далее; Old Gate=Старые ворота; Pass=Пасс; People=Люди; Play=Играть; Science=Наука; Scout Handbook=Справочник скаута; Scout=Разведчик; The=Автомобиль; Train=Поезд; Well=Колодец; You=Вы
+### byfranc | Francesca Fortesc = Франческа Фортеск | пол по прототипу: ж
+100 [D] You see a stern woman who keeps a child within reach.
+101 [D] She's a hard-handed woman gone grey early, keeping herself between you and the children.
+102 [D] Francesca Fortesc, the elder of the two mothers. Her eyes stay on your hands.
+110 [+/F] Whatever you're selling, we're not buying, and we're not for sale.
+111 [?] Stay where I can see you.
+112 [?] The little one doesn't need to hear you.
+200 [N] You're the outsider the warren's cluckin' about. Well, look your fill an' move on. My family's business is my family's. We don't need doctorin', an' we sure don't need your opinion. Was there somethin'? Or did you just come to gawp at us like the rest of 'em?
+301 [P] Your children, who is their father?
+302 [P] Nothing. Sorry to have troubled you.
+206 [N] You've been in the old medical stores. Pawed through what's left of us an' added it up on your fingers. Then you already know, or think you do. Come to hear a monster say it aloud, so you can walk out feelin' clean? Go on, then. Ask me plainly... if you've the spine.
+304 [P] Then I'll ask it plainly. The children's father is your own father, isn't he?
+305 [P] ...I don't think I've any right to ask this. I'll go.
+210 [N] Yes. Hugo. My father, an' Zoe's father, an' the father of every child in this room. There. You've heard it. Now put that look away. When the sickness came up the shafts an' the world sealed the gates on us to rot in the dark, there was Hugo, an' the deep, an' each other, an' *nothin'* else. No strangers to marry. No roads to walk. We didn't lie down an' die polite. We kept the line breathin' with what we had, an' what we had was ourselves. The children here are loved an' fed an' defended, which is more than your bright clean world ever gave any of us. So judge me, stranger, if it makes you feel tall. I kept my family alive. I'd do all of it again tomorrow.
+211 [N] Yes. Hugo. My father, an' Zoe's, an' theirs. The tangled line of us, kept breathin' the only way there was. Say what you think of us an' be done. These children are loved an' fed an' safe. The world above never gave us that. I'd not change one hard thing I did.
+306 [P] [Say nothing. Leave her with her children.]
+220 [N] I've said it the once. I'll not perform it again for you. They're fed. They're loved. Leave us be.
+307 [P] [Leave.]
+9810 [N] I know what you are. Word runs even down here. You'll not get one breath closer to mine. You so much as look at the little one sideways an' I'll open you from throat to belt. Get. *Out!*
+900 [Pd] Baby! [You wave at the little one, and wander back out.]
+400 [N] The preacher's dead. Thirty years he told us what the dark meant, and the children slept easier for it. Whatever you said to him, you took that from them too. Don't expect thanks in this house.
+401 [P] [Go on.]
+7100 [P] Gawp? You're not that interesting, lady.
+7101 [N] Good. Then you've no reason to stay. Out of my door, an' keep your eyes off my children on the way.
+7102 [P] Gladly.
+### bygabrie | Gabriel Logan = Габриэль Логан | пол по прототипу: м
+100 [D] You see a young trog with a strange, contented smile.
+101 [D] You see a wiry young trog with a bright, too-happy grin.
+102 [D] You see Gabriel Logan. His eyes are too bright, and his smile is too wide.
+110 [+/F] Well, beautiful night for a hunt, ain't it?
+111 [?] The wastes sing, if you know how to listen.
+112 [?] I never used to feel so *alive* down here.
+200 [N] A sun-walker! Down here in the dark with the rest of us moles. You've been *up* there, out in the wastes. Ain't it somethin'? Ain't it the most beautiful, singin' thing you ever saw? Most kin don't understand. But you've walked it. You *know*.
+201 [P] You seem awfully happy for a man who lives in a cave.
+202 [P] What do you hunt, out there?
+203 [P] Well, the wastes are a lot of things. "Beautiful" isn't the first word I'd pick.
+205 [P] [Examine him with a healer's eye.]
+204 [P] [Say nothing and leave.]
+210 [N] Wasn't always. Used to be I hated it down here. The dark, the same gray faces, the mountain sittin' on my chest like a dead thing. Wanted to die. Then I started huntin' the deep wastes alone, an' I *found* somethin' out there. A secret! The world ain't bleak at all, sun-walker. It's a feast, an' it's *laid* for us, if we've only the belly to take it. I feel strong now. Like my ancestors must've felt.
+211 [P] What secret? What did you find?
+212 [P] What exactly do you hunt out there?
+213 [P] [He's unwell. Say goodbye and leave.]
+220 [N] I'm Gabriel. Logan kin. Elsy's my head, feeds the Belly, all that. I go out huntin' weekly. Say I'm lookin' for the golden gecko lair, the big rich one, for the kin's larder.
+221 [P] A chest of meat? Can you show me? [Ask about the chest.]
+222 [P] "Where you're really you." What do you mean by that?
+223 [P] [Leave him to it.]
+230 [N] The secret is the eaters were right all along. The carrion birds. The gecko that cracks a dead man's bones. Nature don't waste the dead, sun-walker. Nature *feasts* on 'em, an' grows strong, an' sings! I just stopped pretendin' I'm better'n a gecko. You should try it. You'd never fear the wastes again.
+231 [P] [He's confessed. You have what you need.] I see. [Leave.]
+232 [P] You're sick. You need help.
+240 [N] [A healer's eye finds it quickly: the too-bright stare, the sweet rot on his breath. Whatever Gabriel is doing out there is poisoning his mind. This is delusion, advancing fast.]
+241 [P] [Note it and continue.]
+300 [N] So you *saw*. Good. Good! I'm tired of keepin' it alone. Yes, it's people. The dead ones, the lonely ones the wastes leave lyin'. I don't kill 'em, mostly. I just don't let 'em go to waste. An' oh, sun-walker, the *strength* of it! The visions! My ancestors did it in the hungry years, an' I understand 'em now. It ain't a sin. It's the oldest sacrament there is.
+301 [N] So you *saw*. Good! I'm tired of keepin' it alone. Yes, I go among the dead. I take from 'em. I keep 'em close. An' oh, the *strength* of it, the visions! The dead got so much to give, if you've only the belly to take it. It's the oldest kinship there is.
+310 [N] So what happens now, sun-walker? Will you cure me of my joy? Or set me loose in the wastes where I belong? Either way, I'll thank you. I'm past being ashamed.
+311 [P] Hold still. I can treat this, your mind, the sickness.
+312 [P] You can't stay among the kin. You'll be exiled. [Exile him.]
+313 [P] [Decide later. Leave.]
+320 [N] [You talk him down, naming the sickness, holding him through the shaking as the false joy drains away.] ...Oh. Oh, God. What have I... what did I... The singin's stopped. I'm just... me again. Just Gabriel, down here, an' ashamed, an' *alive*. Thank you. I don't deserve it, but thank you. I'll spend my life earnin' it back to the kin.
+321 [P] Live well, Gabriel. [Leave.]
+325 [N] [You try to talk him back from the edge, but the words don't reach. To cure a mind this far gone, you'd need a real healer's hands *and* a silver tongue.]
+326 [P] [Leave it for now.]
+330 [N] Out there? For *good*? Ha-ha! You think you're punishin' me. Bless you, sun-walker! You're settin' me *free*. No more pretendin' under this mountain. Just me an' the singin' dark an' the feast that never ends. I'll think of you kindly, out there, over my meals.
+331 [P] [Let go of his hand and watch him go.]
+340 [N] Sun-walker. I owe you the rest of my life. I mean to make it a long apology. What do you need?
+341 [P] Nothing. Be well. [Leave.]
+900 [Pd] Okay. Bye.
+9860 [Pd] You not stay with kin. You go. [Exile him.]
+7300 [P] Do you ever bring anything back?
+7301 [P] Is it really the lair you're after?
+7302 [N] I do bring things back. Got a chest of good meat in my place, cold-kept.
+7303 [N] But the findin'... the findin's the thing. Out there alone in the singin' dark. That's where I'm really me.
+7100 [P] You sound like a lunatic.
+7101 [N] Lunatic. Yeah, that's the word the kin use behind my back. You'll come round, sun-walker. Everybody does, once they're hungry enough.
+7102 [P] A feast? You've lost your damn mind.
+### bygate | Old Gate = Старые ворота | пол по прототипу: ?
+100 [D] You see a massive gate of welded scrap, barred shut.
+101 [D] You see the old blast-gate sealing the mine mouth, an iron bar dropped across it.
+102 [D] The gate's locking bar and its brackets are on this side, the inside.
+103 [D] The gate stands open. Behind it is the old mine mouth, and the rock that came down in it.
+104 [D] You see a massive gate of welded scrap, standing open.
+110 [D] You run your hands over the old gate. The bar is seated from the inside, dropped into brackets a child could lift. There was no lock, only a choice. And on the far face, through the seams... scratches. Hundreds of them, low to the ground, overlapping. Fingernails, not tools. Something out there in the fire clawed to get in. Not out. In.
+111 [D] [You study the gate.] This gate opens only from the inside, and it was held shut. The bar is polished by hands that gripped it hard and long. Someone stood here on the safe side and kept the bar down against the people outside until the pounding stopped.
+112 [D] The barred gate, and the claw-marks on the far side. You've seen all there is to see here.
+113 [D] You lift the bar out of its brackets with one hand. The gate swings outward, into the dark.
+114 [D] The mine mouth runs back a few yards and ends in fallen rock. People left things here. Suitcases. A lamp. A child's rag doll.
+115 [D] The gate is open. You leave it that way.
+### bygerd | Gerd Logan = Герд Логан | пол по прототипу: м
+100 [D] You see a heavyset trog with a smith's forearms.
+101 [D] You see a scarred Logan striking slow, precise blows at a hanging slab of hide.
+102 [D] You see Gerd Logan, who handles spear and hammer like part of his arm. He's watching yours.
+110 [+/F] Grip's wrong. Half of 'em, the grip's wrong.
+111 [?] Iron don't lie. It does what your hands tell it, no more.
+200 [N] Sun-walker. You carry a close-up weapon like you've used it in anger, but rough. All strength, no craft. That's how strong folk die against clever ones. I train the Logan hunters to swing true. Want me to show you a thing or two? It'll cost ya time an' sweat.
+201 [P] Show me. Train me with melee weapons.
+202 [P] What makes you such an authority?
+203 [P] I do fine on my own. [Leave.]
+210 [N] Thirty years puttin' meat on the Logan table with a spear, and the last raider who thought a sun-walker's guns beat a cave-man's hammer is fertilizin' the deep moss. That authority enough? Now, you want to learn, or admire me?
+204 [P] I want to learn. Train me.
+205 [P] Yeah, I believe you. Another time, thanks. [Leave.]
+220 [N] [He puts you through it: grip, footing, the economy of a strike. An hour later, you're better with a close weapon.]
+221 [P] Again. [Train more.]
+222 [P] Okay, thanks. That's enough for now. [Leave.]
+230 [N] No. No, I'm done teachin' you. Your hands know what mine know now, maybe better. That's the first time I've said that to anybody, let alone a surfacer. Go swing it at somethin' that deserves it.
+231 [P] [Thank him and leave.]
+240 [N] Changed, an' still quick. That's the thing about your kind the up-there never learns. The rot takes the pretty an' leaves the fast. You carry a close-up weapon like you've used it. We should spar, you an' me.
+241 [N] *whistle* Reach like a cave-in an' shoulders to match. Forget the haft. You *are* the haft. I train the kins to fight close; you, I'd train the kins to *run* from. What brings you to my floor?
+900 [N] [He puts a stick into your hands, closes your fingers around it properly, and moves your arms through the swing. Again. Again.] Again. You do it. [You do it.] [Good.]
+901 [Pd] Me learn hit! Me learn good!
+902 [Pd] Bye, stick man.
+903 [Pd] Okay. Bye.
+7100 [P] Neither. You talk too much, old man.
+7101 [N] Hah! An' you swing like you talk. All wind. Lesson's still on offer. Costs ya more pride now.
+7102 [P] Fine. Train me.
+7103 [P] Forget it. [Leave.]
+### byguard | Barlow Guard = Стражник Барлоу | пол по прототипу: ?
+100 [D] You see an armed Barlow guard watching the dark.
+101 [D] You see a pale trog guard, weapon ready and eyes fixed on the deep run.
+102 [D] You see a Barlow gate-guard, one of the kin who keep the trapped tunnel.
+110 [+/F] Halt. State your kin an' your business.
+111 [?] The run's watched. Always watched.
+112 [?] Barlow holds this tunnel. Nothing passes we don't allow.
+113 [?] Hands where I can see 'em, waste-walker.
+114 [?] Mind the deep run. It bites the careless.
+120 [+/F] Kin. Pass an' welcome.
+121 [?] The dark keeps you, kin.
+130 [+/F] Huh. Strange days. The heads talk of the *light* now.
+131 [?] What's a gate-guard, when the kin's leavin' the gate?
+300 [D] Barlow holds this run, waste-walker. Keep your hands slow an' your business short, or keep 'em somewhere else. The heads speak for the kin; I just keep fools from gettin' eaten. Move along.
+301 [D] Kin business ahead. Keep to the lit ways an' we'll have no quarrel, sun-walker.
+310 [D] The run's clear, kin. Walk it easy. Anythin' moves in the deep dark, Barlow's watchin' it.
+320 [D] They say the kin are leavin', sun-walker. Up, or down, or both. The square can't stop talkin' of it. What's a gate-guard for, when there's no gate left to guard? Scares me worse'n any raider ever did.
+400 [+/F] A mutant on the rim. State your business or turn back.
+401 [?] Far enough.
+402 [?] We get few of your kind out here. Keep it that way... peaceful.
+405 [+/F] A ghoul's walkin' the canyon. The deep's got enough changed ones already.
+406 [?] Keep your distance, glow-touched. I mean it kindly.
+407 [?] *watches the ghoul with a hunter's stillness*
+410 [+/F] That giant answers to you? Then you answer for it out here.
+411 [?] Big one stays where I can see it.
+412 [?] *never lowers the rifle while the giant is near*
+413 [+/F] A machine that walks. Old-world make. Keep it out of the caves.
+414 [?] *eyes the walking machine, thumb on the safety*
+415 [+/F] Ah, good canyon dog. Keeps the deep things off your scent, one of those.
+416 [?] Fine hound. It'll smell the trogs 'fore you do, I reckon.
+420 [+/F] Hm, young to be this far out. The canyon ain't no place to learn hard lessons.
+421 [?] A kid on the rim. Go home while you still can.
+422 [+/F] You got the years to know better'n to wander here. An' yet, here you are.
+423 [?] Gray hairs out this far. You outlived plenty. Mind you keep it that way.
+430 [+/F] A woman alone on the rim. Iron nerves, or none. Which is it?
+431 [?] *gives a short, respectful nod and resumes the watch*
+432 [+/F] Another armed drifter. The canyon keeps what it takes, friend. Mind yourself.
+433 [?] *keeps you in the corner of their eye*
+440 [+/F] Traders say the sky burned past the rim. The canyon didn't even shake.
+441 [?] The up-there nearly ended itself, we hear. The kins voted the gate stays open anyway, by a hair.
+442 [?] Word is one soul up among the rockets turned most of them aside. The deep remembers names like that.
+445 [F] I know the stories about you. Rifle stays in my hands the whole visit, understand?
+446 [F] Huh. You're the one the traders speak well of. Rare thing. Pass easy.
+447 [F] You're one wrong step from being canyon-banned. I count *your* steps personally.
+448 [F] Gate's open for you day or night. Guard's honor.
+370 [F] You're bleedin' out on my canyon rim. Bandage up or move along.
+371 [F] Whatever bit you's still workin' in there. Sit in the shade 'fore you go over the edge.
+372 [F] Glowin' like the deep tunnels, you are. Keep your distance from the water barrels.
+373 [F] Drunk on the cliff path? One wrong step's a mighty long way down.
+374 [F] Movin' all broke. The canyon don't forgive a slow leg.
+375 [F] One o' yours is hurt bad. This ain't the country to haul wounded through.
+449 [F] That's the one that leaves bodies wherever it walks. Keep movin'.
+### byhenry | Henerd Fortesc = Хенерд Фортеск | пол по прототипу: м
+100 [D] You see a lean trog in a hide robe, eyes bright with certainty.
+101 [D] You see a trog preacher in a hide robe. He stands very straight.
+102 [D] You see Henerd Fortesc, head of the clergy kin, his green eyes with no room for "maybe."
+110 [+/F] The mountain chose us. Praise the deep-down dark.
+111 [?] The stone above us is a mercy, waste-walker.
+112 [?] The light is where the sin is. Remember that.
+200 [N] A child of the burnin' light, come down into the mercy of the mountain! You don't frighten me, surfacer. Nothin' frightens me. I know, *know*, I stand in the right. Speak. What brings a creature of the sun into the Belly of the faithful?
+901 [N] The sun's world casts you out. Yes, I heard it whispered down the tunnels. Don't you *see*? The light throws out what the mountain may yet claim! Mebbe you were driven down to us for a purpose. Speak, child of the dark-to-come.
+902 [N] The sun's world loves you, they say. Beware such love, surfacer. The light flatters hardest what it means to keep. You reek of its favor. State your business, an' don't think to preach the up-there's gospel in the Belly of the faithful.
+201 [P] What can you tell me about your faith?
+202 [P] Is there work I could do for your kin?
+203 [P] You seem very sure of yourself.
+204 [P] Nothing. [Leave.]
+210 [N] When the world above burned in its sin, the mountain opened its belly an' took in the righteous. It *chose* us, surfacer! Kept the kin in the blessed dark while the up-there folk stayed in the light to die of their wickedness. Our strange flesh, our green eyes, the dark we can't leave... them's the marks of the chosen. I read it so in the holy text, an' I am never wrong.
+211 [P] Hm, this "holy text", what is it?
+212 [P] You truly believe your suffering is a blessing?
+213 [P] A fascinating faith. [Leave.]
+220 [N] Doubt is the sun's disease, surfacer. I never caught it. The Fortesc read the text an' lead the kin in thanks. If the mountain willed you here, it willed it for a reason. Mebbe you got work to do for the faithful.
+221 [P] What work?
+222 [P] Hmm. Perhaps. [Leave.]
+230 [N] I am *certain* of all things, surfacer. But... there's one thing the mountain has withheld from me. The holy text. Our most sacred relic, carried down at the great burnin', written in the tongue of the Old World. We revere it, but we can't *read* it. Thirty years I've preached its meaning by my own certainty. To hold the true words at last... that I'd trade much for. You're of the up-there. Mebbe you know its letters?
+231 [P] Um, could I see this text?
+232 [P] What would you give to have it read?
+233 [P] I'll consider it. [Leave.]
+240 [N] [He holds out a brittle laminated card edged with a coat of arms.] Here. The holy text. Read it true for me, surfacer, an' you'll have done the Fortesc a service no kin could repay. Tell me what the mountain meant for us to know.
+241 [P] I'll study it and return. [Accept.]
+242 [P] [Study it now, if you can.]
+243 [P] Uh, sorry, not now. [Leave.]
+250 [N] Bring me its true words, then. I've waited thirty years; I can wait a little more.
+251 [P] [Leave.]
+260 [N] [You turn the card to your torchlight. It is no scripture. It is a pre-War command bulletin. You read: emergency powers invoked... the Senate dissolved by executive order... continuity-of-government protocols active... all reserve units to fallback positions.]
+261 [P] [Tell him the truth: it is not holy at all.]
+262 [P] [Tell him it confirms everything he believes.]
+263 [P] [Say nothing yet and leave.]
+270 [N] No. No, you... you read it *wrong*! You must've read it wrong. The mountain don't... it *chose* us. It chose... Leave me. *Leave* me! I must pray.
+271 [P] [Leave him to it.]
+280 [N] I *knew* it! Thirty years I preached it true by certainty alone, an' now the words themselves confirm me. Bless you, surfacer! The kin'll hear that even a child of the light was made an instrument of the deep-down dark this day.
+281 [P] [Accept his thanks and leave.]
+290 [N] Have you the words yet, surfacer? The true words of the holy text?
+291 [P] Not yet. [Leave.]
+292 [P] [Try to read it now, if you can.]
+293 [N] Your copy of the holy text... has it found its reader yet? A machine of the Old World, you said. Go on, then. The mountain's kept those words thirty years. It'll keep 'em till you return.
+295 [N] You have them! The true words. A machine of the Old World spoke 'em to you. Tell me, surfacer. What did the mountain mean for us to know?
+300 [N] The mountain's peace on you, surfacer.
+310 [N] [You squint at the faded letters, but the Old World script slips away from you. Someone sharper of mind, or a machine that remembers the Old World, might make them out.]
+311 [P] [Return it and leave.]
+312 [P] [Copy the letters onto a scrap, stroke by stroke, to take to someone, or something, that can read them.]
+313 [N] A copy. Yes! The Old World left its thinkin'-machines in the places it built. The surface-traders speak of the scholars' dome at Boulder, an' the steel monks' bunker the Brotherhood calls Maxson. If any can still read the old script, it's one of those. Bring me back its words.
+320 [P] Your faith is built on a misreading, preacher, and I can prove it. You have preached thirty years of lies without knowing it.
+330 [N] A misreading? Impossible! I am never wrong. The mountain speaks *through* me. You're a creature of the sun, come to sow doubt, an' doubt is the sun's own disease. I won't hear it. I WILL NOT.
+331 [P] The "holy text" is a soldier's bulletin, a dead government's paperwork. The mountain never chose anyone. You have knelt your whole life to a filing error, and led your kin to kneel beside you.
+332 [P] ...You know what? Keep your faith. It's all you have. [Relent and leave.]
+333 [P] And the rot is in your own kin, preacher. Hugo Fortesc fathered children on his own daughters, under your holy roof, and you blessed it because you were too certain to look. Your church is rotten from the roots up.
+340 [N] ...Thirty years. Thirty years of certainty, and it was... a filing error. I led them. I told them their green eyes were a blessing. I told the dying their agony was a mercy. And I was... I was just a frightened man who could not read. Thank you for the truth, surfacer. I cannot bear it. Leave me. There is one last thing a fraud can do honestly.
+341 [P] [Leave him.]
+342 [F] [Henerd Fortesc will not preach in this chapel again.]
+321 [P] You can't read it. So the meaning you've preached for thirty years is your own.
+336 [N] My own? No! The mountain put the meaning in me before ever I held the holy text. What need has a certain man for letters?
+334 [P] Then why beg a stranger to read it? You're afraid of what it says.
+343 [N] A certain man wouldn't need it read. And I wanted it read so badly. I told the kin their green eyes were a blessing. I told the dying their agony was a mercy. All of it from my own mouth, never the mountain's. Leave me, surfacer. There's one last thing a fraud can do honestly.
+350 [N] Ahhh. A child of the burnin' light, wearin' the mountain's own mark! The light punishes its children too, you see? You're a sign, changed one, that the mercy of the mountain reaches even up there. I've read the signs. Nothin' frightens me.
+351 [N] Great an' changed, come down into the mercy of the mountain! The old world made giants to punish itself, so the signs say. You don't frighten me, vast one. I've read the signs. Nothin' frightens me.
+900 [Pd] Okay. Bye.
+7100 [P] Marks of the chosen? Looks like plain mutation.
+7101 [N] Mutation. A sun-word for what the sun can't understand. You see sick flesh, surfacer. I see the hand that marked it. Pity you're blind.
+7102 [P] Whatever you say. [Leave.]
+### byhugo | Hugo Fortesc = Хьюго Фортеск | пол по прототипу: м
+100 [D] You see an old man who watches you like you're trespassing.
+101 [D] You see an aging, thick-necked trog, eyeing the Fortesc quarters as though he owns them.
+102 [D] You see Hugo Fortesc. His mouth makes you want to stand between him and the young women here.
+110 [+/F] Mind your business, sun-walker. Mine's mine.
+111 [?] This is *my* line. My blood. My house.
+112 [?] The kin are soft. Somebody has to keep the blood strong.
+200 [N] A surfacer pokin' round the Fortesc quarters. I don't like it. These are my people, my daughters, my grandchildren, an' I keep 'em close an' I keep 'em pure. Whatever you're sniffin' after, sun-walker, sniff it somewhere else.
+201 [P] "Keep them pure"... what do you mean by that?
+202 [P] Yeah, just passing through. [Leave.]
+210 [N] The blood, pup. The Fortesc blood's the oldest an' truest in the Belly. The others let their lines thin. Marry out, mix with Logans an' Cotys, water it down till it's nothin'. Not mine. I keep my blood in my house where it belongs. Pure. That ain't a sin, whatever the soft ones whisper. That's *husbandry*. Now, was there somethin', or you just here to judge a better man?
+203 [P] [Leave him.]
+220 [N] [You lay it out: the records, the mothers' confession, the children's ruined blood, and name what he did to Francesca and Zoe, his own daughters. He does not deny it.] So. The sun-walker's been countin' bloodlines. An' what of it? They're *my* daughters. My blood, to keep in my house as I see fit. The kin are too weak to say it an' too weak to stop it. An' you're a stranger with no say an' no idea what happens to strangers who meddle in a man's house. I'll lie with whoever I please, pup. An' you'll be dead before you tell a soul that matters.
+221 [N] [You lay it out: the records, the mothers' words, the children's ruined blood, and name him the man who forced the Fortesc line back on itself by his own hand.] So. The sun-walker's been countin' bloodlines. An' what of it? It's *my* line, to breed as I see fit. Pure. Strong. The kin are too weak to say it an' too weak to stop it. An' you're a stranger with no say an' no idea what happens to strangers who meddle. I'll keep my blood as I please, pup. An' you'll be dead before you tell a soul that matters.
+301 [P] I'm sworn kin, Hugo. I call the match of rights on you.
+302 [P] You'll answer for this. Here and now.
+303 [P] Not here. But this doesn't end. [Leave.]
+230 [N] Ha! The match? *You?* Fine. But I'll not go Walk the Shine an' pray with a meddler. Too old for the mountain's games. Blood, then. Knife an' knife, here on my own floor, an' when you're coolin' on it the kin'll call it rights. Come on, sun-walker. Come an' take your judgment!
+304 [P] [Draw. The blood-match begins.]
+240 [N] Wrong answer, pup. Guards won't save you in here. The Fortesc keep their own. This is *my* house, an' you'll die in it!
+305 [P] [Defend yourself.]
+250 [?] You. Get out of my house.
+306 [?] [Leave.]
+310 [N] A surfacer... changed. The light did to you what the dark did to us, an' still you walk for *them*. These are my people, my daughters, my grandchildren, an' I keep 'em pure. Whatever you are, you'll not bring the up-there near 'em. What do you want here?
+311 [N] Big an' changed. Not smooth-skin. Not kin neither. My people, my daughters, my grandchildren, I keep 'em close an' I keep 'em pure, safe from *everything* that comes down from the light. That means you too, till you prove otherwise. State your business.
+900 [Pd] Okay. Bye.
+400 [N] Henerd killed himself, an' the kin are howlin' about sun-poison in his ear. Yours, I'd wager. Useful man, the preacher. Blessed what was put in front of him an' never looked too close. Whoever comes after him might look. You've cost me, pup. I don't forget a cost.
+401 [P] [Go on.]
+9860 [Pd] You pay for this. Now.
+7100 [P] Back off, old man. I go where I like.
+7101 [N] Do you, now. The deep tunnels are full of folk who went where they liked, pup. Ask 'em, if you can find 'em.
+### byjack | Jack Fortesc = Джек Фортеск | пол по прототипу: м
+100 [D] You see a tiny boy who lights up the moment he sees you.
+101 [D] A small, sunny child, already tugging at your sleeve before you've said a word.
+102 [D] You see Jack Fortesc, the littlest, happy and unaware anything's wrong at home.
+200 [N] Hello! You're new! Stevie says don't talk to Outside people but Stevie's not the boss of me, he only *thinks* he is. Are you going to play? Do you want to see where I sleep? I have a rock that looks like a *frog*!
+201 [P] In a moment. First, tell me about your mummy and daddy.
+202 [P] Hold still one second, little one. Let me look at you.
+203 [P] Oh, sorry, maybe later. Go on and play.
+210 [N] I've got *two* mummies! Mummy Fran and Mummy Zoe. And *one* daddy, and my daddy is *also* my grandpa, his name is Hugo, and he's everybody's daddy *and* everybody's grandpa, isn't that funny? Stevie gets cross when I say it but I don't know why, it's just true. Do *you* have two mummies? ...Why do you look sad? Did I do a wrong?
+211 [P] [No. You didn't do a wrong. ...Go and play. Leave.]
+230 [N] [Under your hands, the little signs are already there in the smallest one: the line has folded back on itself so many times that even the newest branch is born marked. He is five.]
+900 [N] Hello! You have a nice face! Are you going to play with me? Everybody down here is *busy* and *sad* but *you* don't look busy! Play with me!
+901 [Pd] Who your mummy and daddy?
+902 [Pd] [Play with him a while, then go.]
+7500 [Pd] No wrong. You good. Bye.
+### bykali | Kali Thayer = Кали Тейер | пол по прототипу: ж
+100 [D] You see a young woman surrounded by scratched slates and rapt children.
+101 [D] You see a young trog with chalky hands teaching pale children their letters by torchlight.
+102 [D] You see Kali Thayer, trying to build a school with two books.
+110 [+/F] A, B, C... no, Merrin, C, like a hook...
+111 [?] The children down here deserve to *know* things.
+200 [N] A surfacer! You'd have seen the world, then. Read things. I envy you that. I teach the kin's young with exactly two books to my name, the same two, over and over. You range the wastes. If ever you found *books* out there, real teaching books... you can't know what they'd be worth to these children.
+201 [P] As it happens, I'm carrying a book. Here. [Give a skill book.]
+202 [P] What sort of books do you need?
+203 [P] Books are worth caps out there, teacher. [Leave.]
+210 [N] Anything that teaches! The old skill-manuals, mostly. A Big Book of Science, a Dean's Electronics, a first aid guide, a Scout Handbook, a Guns and Bullets. Any of them. Bring me even one, sun-walker, and the school will thank you.
+204 [P] Take this one, then. [Give a skill book.]
+205 [P] I'll keep an eye out. [Leave.]
+220 [N] This... oh, this is *real*! Do you know what I can do with this? And you... teaching a thing teaches you it twice. Sit with the young a while and you'll find you know it better yourself. Thank you, sun-walker!
+221 [P] Teach them well. [Leave.]
+222 [N] Five. Five books, sun-walker. Do you know what that is? That isn't a girl with two tired books and a lot of chalk any more. That's a *school*! The little ones squabble over whose turn it is to read, and the grown kin come and stand at the back and pretend they aren't listening. Ha-ha! The heads have heard of it, too. Whatever else they say about surfacers, they'll say one of them gave the kin's children somewhere to start. Thank you. And if the wastes give you more, I'll still take them.
+230 [N] More books, sun-walker? I'll never stop being greedy for them, not while there's a child down here who can't read.
+231 [P] Oh, sorry, not today. [Leave.]
+232 [P] Here, another one. [Give a skill book.]
+240 [N] You've no book on you just now. I looked, God forgive me, I always look. Bring me one when the wastes are kind. I'll be right here, wearing this chalk.
+241 [P] [Leave.]
+250 [N] A surfacer... changed, like us. You'd have seen the world, read things, learned things, an' it burned you for the privilege. Was it worth it? Truly? I ask because I teach the young ones the world is poison, an' here you stand, poisoned an' full of it anyway.
+251 [N] A great changed one, down among the kins. You'd have seen the world, more of it than any book I own. Sit, if the bench holds you. Tell me one true thing about the up-there an' I'll count today a good day.
+900 [N] Right. Different. [She holds up her hands, a foot apart.] Flat. Square. Heavy, heavier than they look. Some have pictures on the front. If you find one out there, in the ruins, in a box, *anywhere*, you don't have to know what it is. You just bring it to Kali. That is the whole job, and it is a good job, and nobody else is doing it.
+901 [Pd] Me find flat square things! Me bring!
+902 [Pd] Me got a flat square thing! Here! You take!
+7100 [P] Cave kids with books? Waste of good paper.
+7101 [N] Then it's lucky the paper isn't yours. These children will read, sun-walker. I'd hoped you'd be part of that.
+7102 [P] Fine. What books do you need?
+### bylago | Lago Thayer = Лаго Тейер | пол по прототипу: м
+100 [D] You see a lean young trog who watches you with open, hungry curiosity.
+101 [D] This young Thayer looks at you like you might be his way out.
+102 [D] You see Lago Thayer leaning close, hungry for any word of the light you came from.
+110 [+/F] Hey, what's it *like* up there? Really?
+111 [?] Deke says the light is death. But he's never seen it.
+200 [N] You're really from up top. From the light. Look, us Thayers, we're taught the Surface is nothin' but sin an' death, an' the only clean road is *down*. Deke preaches it like scripture. But he's never *seen* it, none of 'em have. So is it true? What's it really like up there, sun-walker?
+201 [P] You want the truth? It's brutal. Let me tell you how the wastes really are.
+202 [P] Huh. Why do you want to know so badly?
+203 [P] Some things you're better off not knowing, kid. [Leave.]
+210 [N] [He listens to all of it: the raiders, the radiation, the thirst, the things worse than deathclaws.] So it's hard. People die of it. But people *live* of it too! They fail an' try again under an open sky, as themselves. That ain't the death Deke preaches. That's just... *life*, with the roof off. Thank you. You gave me an honest answer, an' I'll not forget it, whichever way the square turns.
+204 [P] Whichever way it turns. [Leave.]
+220 [N] The surfacer. My one honest source on the whole wide world. What is it?
+221 [P] Nothing, thanks. [Leave.]
+230 [?] I know the truth of it now, and I still want the sky. Maybe more, knowing. Is that mad?
+231 [?] Not mad, Lago. Human. [Leave.]
+240 [N] You're changed. Changed, an' you *live* up there, in the light! Then it's true! The up-there takes changed folk, an' they live. Look, us Thayers, we're diggers, but I always wanted... tell me everything. Please.
+241 [N] You're from up top. An' you're... you're a mountain that walks! Do all the changed grow so big in the light? I always figured the up-there would kill somethin' like me quick. But look at *you*. Tell me about it. Please.
+900 [N] [You tell him that the sun is warm. That it is warm on your *face*, and too big to look at, and that sometimes it goes away behind the grey and everything gets cold, and then it comes back.] ...say the bit about your face again.
+901 [Pd] Sun is warm. On your face. You should see sun.
+7100 [P] Go up and look for yourself.
+7101 [N] Up into the light, alone, with my kin cursin' my name? You think I ain't dreamed it? That's why I asked *you*.
+### bylance | Lance Coty = Лэнс Коти | пол по прототипу: м
+100 [D] You see a gentle-faced boy with unusually warm hands.
+101 [D] You see a calm Coty child among the fretful sick ones. He watches you kindly.
+102 [D] You see Lance Coty. When his eyes rest on you, old aches ease a little.
+110 [?] You got a hurt in you. I can feel it.
+111 [?] It's okay. Hurts don't scare me.
+200 [N] You've walked a long way, an' you got hurts in you. Old ones, deep ones. I can feel 'em from here, like a cold spot in a warm room. Want me to take one out for you? I can. Mama says I shouldn't tell folk, but you feel safe.
+201 [P] You can "take a hurt out"? Can you show me?
+202 [P] Uh, what do you mean, you can feel it?
+203 [P] Keep that to yourself. [Leave.]
+210 [N] [He takes your hand and closes his eyes, and a gentle heat flows up your arm. An old scar fades. A deep ache you'd stopped noticing simply... stops.] There. That one was sad. It didn't want to leave. Mama says if I held the sick long enough, maybe I could pull the green right out of a body. The green that makes us cave-folk. Maybe out of *all* of us, someday, an' we could go up top an' not burn. Papa says don't talk like that. But I dream about it. A real sky. Do you think it's true?
+204 [P] Oh. Thank you. Maybe it is, someday. [Leave.]
+205 [P] The sun isn't as kind as your dreams. But hold onto them anyway. [Leave.]
+220 [N] Hello again, sun-walker. Your hurts are quieter now. Good.
+221 [P] [Leave him be.]
+900 [N] [He reaches up and puts one small hand flat on the side of your head.] [What he finds is old: something that happened a long time ago and healed as best it could. It is not a sickness, and there is nothing in it for him to pull.] That's all right. You're all right.
+901 [Pd] Warm. Nice. Bye, soft boy.
+### bylorrn | Lorraine Fortesc = Лоррейн Фортеск | пол по прототипу: ж
+100 [D] You see a small girl drawing the same shape in the dust.
+101 [D] She's a dreamy child who looks slightly past you, as if listening to the walls.
+102 [D] You see Lorraine Fortesc, smiling at nothing. Her eyes take a moment too long to find you.
+200 [N] [She keeps drawing a circle, over and over.] You came from Outside. Outside is the flat part, where things go in a line and don't come back. Down here everything goes in a circle. Round and round. I'm Lorraine. Do you want to see my circle?
+201 [P] Can you tell me about your family, Lorraine? Your mummy, your daddy.
+202 [P] Hold still a moment, sweetheart. I only want to look at you.
+203 [P] ...Maybe another time. You take care, Lorraine.
+210 [N] *This* is my family. Look. Mummy Fran and Mummy Zoe are here, and here, and they're sisters, so their daddy is the same daddy. And their daddy is Grandpa Hugo. And Grandpa Hugo is *our* daddy too. See? The line goes out, and comes back to the same place. That's what makes it a circle instead of a line. Everyone always looks funny when I explain it. You look funny too.
+211 [P] [Say goodbye gently, and go.]
+220 [N] You're asking it like it's a secret. It isn't a secret. Secrets are things nobody knows. Everybody knows. It's just Tuesday.
+230 [N] [Under your hands, the same old story: the too-fine bones, the soft places in the skull, the eyes set a fraction wrong. And the mind itself has grown as folded-in as the blood.]
+900 [N] Oh. You're like me. You see the circles too, don't you. Sit. You can help me draw.
+901 [Pd] Who your mummy and daddy?
+902 [Pd] [Draw circles with her a while, then go.]
+903 [N] Two mummies. One daddy. And the daddy is the grandpa. Round and round. You don't do the funny face. I like you.

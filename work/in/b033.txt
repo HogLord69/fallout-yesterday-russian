@@ -1,0 +1,596 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Black=Чёрное; Caesar=Цезарь; Can=Банка; Caravan Driver=Погонщик каравана; Centurion=Центурион; Chowitzer=Чаубица; Corvega=Корвега; Don't=Не пасс; Done=Готово; Draw=Замена; Even=Чёт; Fast=Быстро; Fool=Дурак; Good=Хорош; Leave=Выйти; Lucius=Луций; May=Май; Men=Мужчины; More=Далее; Mutant=Мутант; Optio Denter=Опцион Дентер; Palm=Пальма; Play=Играть; Quartermaster Proculeius=Квартирмейстер Прокулей; Quartermaster=Квартирмейстер; Rat=Крыса; Road=Дорога; Roan=Роан; Straight=Число; The Trough=Корыто; The=Автомобиль; Traveler=Путник; Watch=Часы; Well=Колодец; You=Вы
+### cjcaravn |  =  | пол по прототипу: ж
+100 [D] You see a broad woman with a ledger and a caravan-master's eye.
+101 [D] She watches the freight yard gate. Carts and strangers alike go into her ledger.
+110 [N] Looks like you've bossed a line. Welcome to the crossroads, then. Roan. And I'm always short a damn good escort. Road work or rail, which is it?
+111 [N] New to the caravaneer's trade? Well, Circle Junction's the place to learn it. Road one way, rail the other. Name's Roan. I run the yard. What can I do for you?
+112 [N] Traveler. This is Circle Junction, where the road crosses the rail. Roan keeps the tangle moving. Looking for honest work hauling freight? Then you've come to the right gate. What do you need?
+113 [N] Hey, you're back! Yard's busy as ever. What do you need?
+120 [N] Well, there she is! The whole load with her, not a crate short. That's a damn clean run! Here's your pay, and my thanks. I'll be telling the other bosses you're worth hiring.
+121 [N] You made it. Took some knocks on the way, though, and lost a little of the load. Here's your share of it.
+122 [N] Rough run, huh? Half the load never made the gate, and the guards look worse. I can only pay on what came through. Wasn't much. Better luck on the next.
+123 [N] There's no caravan left. The load's gone, most of the hands with it. There's no pay for a run that doesn't arrive.
+124 [N] Don't. I already heard. The load came up light, and it wasn't raiders that lightened it. A caravaneer who robs their own damn freight doesn't work my yard again. No pay. Get gone!
+125 [N] Back already? Your caravan's still out on the road. Can't pay you for a run that's not finished. Come see me when they've had time to reach the far gate and back.
+126 [P] [Step back.]
+127 [P] Something else.
+128 [P] Thanks. Good doing business. [Leave.]
+130 [P] I want to escort a road caravan.
+131 [P] Let me crew the rail line.
+132 [P] How's my engineer doing?
+133 [P] What can you tell me about this crossroads?
+134 [P] Oh, just passing through. [Leave.]
+135 [N] Hold on there! I don't hand my freight to just anyone. Run enough caravans to make Caravan Driver and I'll trust you with a load.
+136 [P] All right. Something else.
+137 [P] Ah. Understood. Thanks anyway. [Leave.]
+140 [N] Good. I've loads waiting on an escort in a few directions. You take the caravan out and bring her through. Keep the guards and brahmin alive and you keep your pay. Which run?
+141 [+/P] Dogtown run -- ~
+142 [+/P] New Canaan run -- ~
+143 [+/P] Fort Abandon run -- ~
+144 [+/P] caps,
+145 [+/P] days,
+146 [+/P] % risk. You take her out and see her through.
+147 [P] Hmm, none of those right now. [Back.]
+148 [N] One caravan at a time! You're already working a run. Finish that one and come see me.
+150 [N] Done. The caravan's yoked and ready. Get her rolling, and stay close! The road's no place for a lone guard. Bring her through and there's pay waiting when you're back at my gate.
+151 [P] [Head out.]
+152 [N] Hm. Something's snarled with that load. Can't send you out on it just now. Try another.
+159 [N] Can't crew the rail just now. The train's been called out over the Fort Abandon radio. No freight runs till she's back in the shed.
+160 [N] Rail work, then. Somebody from your fort takes the cab. Has to be somebody with nothing on their plate, because they stay with that engine till you send them home. Who's it to be?
+161 [+/P] Send for
+162 [+/P] at the fort.
+163 [P] Nobody right now. [Back.]
+165 [+/N] climbs into the cab and takes her out in a cloud of diesel smoke. They'll work the line and the take goes in the book. Send them home from here or from Tabor's desk in Dogtown when you're done with them.
+166 [P] Well, good luck to them. [Step back.]
+170 [N] Which line should they work? A longer haul pays better but spends more time out where the trouble is.
+171 [+/P] Dogtown-Circle Junction line -- ~
+172 [+/P] The grand loop -- ~
+173 [+/P] Dogtown-Fort Abandon line -- ~
+174 [+/P] Fort Abandon-Circle Junction line -- ~
+175 [+/P] caps/run,
+177 [+/P] % risk.
+178 [P] Never mind. [Back.]
+181 [+/N] is out working the line. Runs finished:
+182 [+/N] . Next payout in about
+183 [+/N] days.
+184 [N] Last I heard, your engineer's out on the line somewhere. Want me to signal them in?
+185 [P] Call off the run.
+186 [P] No, leave them to it. [Back.]
+190 [+/N] The train rolls into the Junction shed and
+191 [+/N] shuts her down and waits in the cab for your word.
+192 [N] The train rolls in empty. Nobody's aboard. You'll want to look into that.
+195 [N] The Junction? It's the buckle on the belt. Everybody's freight crosses somebody else's. Let it choke, and towns starve a week's ride in every direction. That's why I don't sleep much.
+196 [P] Ha. Good to know, thanks. Something else.
+197 [P] Okay, thanks, Roan. [Leave.]
+199 [N] Safe roads! Mind the crossings.
+900 [Pd] Me go now.
+950 [P] I am carrying a dispatch pouch out of Hoover Dam. It has your name on it.
+951 [N] [Roan takes the pouch, checks the Dam seal, and scrawls a mark in the ledger.] Straight through and still sealed. You'd be amazed how rare that is on this road! Here, that's yours. The Junction thanks you for it.
+952 [N] And where the hell is it? A pouch you can't produce is a pouch you didn't deliver. Go find it, or square it with dispatch back at the Dam.
+953 [N] Nope. Nothing routed to me right now. Come back when the Dam sends something down the line.
+954 [P] Okay.
+955 [N] Late. Freight lives and dies on schedules. Dispatch already docked you for it, so I won't labor the point. Make the next one on time.
+956 [N] On the nose, and not a crease in it! That's freight done right. I run a whole yard that can't always manage it. The Junction could use more legs like yours.
+957 [N] [She takes the pouch from your battered hands.] Somebody worked you over out there. I've lost drivers to that stretch. You brought it in anyway! Get yourself patched. A pouch delivered by a dead courier is worth nothing. I'd rather keep the courier.
+970 [P] My engineer brought the train in. What now?
+971 [P] Settle the book. What is the outfit holding for me?
+972 [+/N] [She nods toward the locomotive in the shed.] Came in on her own steam two days back.
+973 [+/N] is still sat with her. I don't send anybody back down that line on my own say-so. What's your call?
+974 [N] Nobody's in that cab. That's a cold engine and an open order, and nobody to hang either on. Say the word and I'll strike it.
+975 [P] Send them back out. Another run.
+976 [P] No. Send them home.
+977 [P] Hm. Let me think about it.
+978 [+/N] [Roan checks the ledger, counts, and pushes the stack across the table.] Freight pays to whoever comes and asks for it. Not one cap before. That's
+979 [+/N] . Count it yourself. I would.
+980 [N] Nothing owing. The runs you've had off this road are paid and squared. I don't pay a debt twice, not even a friendly one.
+981 [P] Eh, just checking.
+990 [+/N] The engine won't make that line. It wants about
+991 [+/N] units of cell charge for the round trip. Bring energy cells or fuel her up first.
+992 [P] Right. [Step back.]
+29090 [N] Fast *and* clean! Not a guard lost, not a brahmin, and days ahead of the reckoning. A run like that gets a caravaneer *talked* about. Here's your pay, and a fat bonus riding on top of it.
+400 [+/P] Send
+401 [+/P] home to the fort.
+402 [N] Nobody free at your fort to send. Everybody there's running something, or there's nobody there at all.
+404 [+/N] is on the way from your fort. She rolls when they reach her, about
+405 [+/N] days from now.
+407 [+/N] is off the train and headed back to your fort.
+409 [+/N] takes her home to your fort. About
+410 [+/N] days on the rail.
+411 [+/N] Line to your fort's out, so the engine stays where she is.
+412 [+/N] walks home, about
+413 [+/N] days on foot.
+414 [N] That one isn't at your fort anymore. Pick somebody who is.
+416 [+/N] hadn't reached her yet. They'll turn around and head back to your fort.
+7100 [P] Nothing. Just came to watch you sweat, Roan.
+7101 [P] I've hauled more freight than your whole yard.
+7102 [N] Is that so? Then the line would know your name. It doesn't. Come back when you're more than a story you tell yourself.
+7103 [P] Those wages? Hire somebody desperate.
+7104 [P] Buckle on the belt? It's a dirt crossing full of brahmin crap.
+7105 [N] A crossing your last meal came across. Say that again the week it chokes and you're the one going hungry.
+7106 [P] Fine. Something else.
+7107 [P] I'm done here. [Leave.]
+417 [+/N] Her tank's too dry for the run home, so the engine stays where she is.
+### cjchainw |  =  | пол по прототипу: м
+100 [D] You see a ghoul in rusted prison chains.
+101 [D] You see a feral ghoul in prison irons. Its chain is worn bright by two centuries of walking.
+200 [+/F] *a long, low moan*
+201 [?] *chains drag through the dust*
+202 [?] *iron rattles against iron*
+203 [?] *a wet, wordless groan*
+210 [F] [The irons fall open. He takes a few steps on his own, and lies down in the dust.]
+### cjchowitz |  =  | пол по прототипу: ?
+100 [D] You see a filthy chrome food-fabricating machine, still running.
+101 [D] You see the Chowitzer, blessedly dead.
+102 [D] You see a chrome food-fabricator wheezing grey sausages into a hopper. It is piped to a reeking vat.
+11 [D] You trace the feed logic and reroute it. The fabricator floods itself with caustic and grinds to a dead stop.
+12 [D] The ancient control logic is a mess of dead menus and corroded relays. You can't make it do anything useful.
+10 [N] [The Chowitzer is dead. Whatever drew the scorpions here is gone.]
+20 [N] [The machine grinds grey sausages into a hopper, fed by a pipe from a vat of swill. *This* is what the glowscorpions keep coming back for.]
+21 [N] [Stenciled on the vat: FILLED 05-1987, BEST BEFORE 12-2211. Irradiated protein slurry, and the scorpions have learned to make the machine serve it up.]
+22 [N] [You invert the feed valves and the fabricator seizes solid.] No more sausages. No more reason for the shining ones to come.
+23 [N] [The control logic defeats you. It locks you out before you can find the failsafe.]
+24 [N] [You pour the shaman's poison into the swill vat.] The next batch the scorpions come for will be their very last meal.
+25 [N] [You pack the charges into its guts and step back. The Chowitzer dies in a gout of fire, and the tribe's 'curse' dies with it.]
+200 [P] Inspect the swill vat.
+201 [P] [Rework it to spoil its own output.]
+202 [P] Tip See-The-Sky's poison into the vat.
+203 [P] Rig your explosives and blow it apart.
+204 [P] [Back]
+399 [P] Leave it for now. [Leave]
+29001 [D] You cleared the glowscorpion infestation in the hotel basement.
+9899 [Pd] Me leave pot alone.
+205 [P] Tip the warehouse Rat-Away into the vat.
+26 [N] You empty the tin of Rat-Away into the swill. The next batch the machine grinds out will be the scorpions' last meal.
+206 [Pd] Wot in stinky pot?
+207 [Pd] Me pour bad-juice in stinky pot.
+208 [Pd] Me pour rat-stuff in stinky pot.
+209 [Pd] Me blow up sausage-box! Boom!
+### cjcorvega |  =  | пол по прототипу: ж
+100 [D] You see a tribal woman skinning an animal.
+101 [D] You see Corvega, the tribe's skinner.
+102 [D] You see a stocky tribal woman working a blade through a hide with quick, expert strokes.
+9 [?] Corvega skin *you* now!
+10 [N] Slaver. Took mama. Took papa. You go. *Go*.
+11 [N] Corvega work in cook-room now. Smells better. You right, friend. Hello.
+12 [N] Yeah? Corvega busy. Skin not skin itself.
+13 [N] You again. What you want, friend?
+20 [N] Corvega. Skin animal good. Best in tribe. One time, my brahmin skin go on big crane! Whole tribe see it. Corvega not good-for-nothing. Not.
+21 [N] Why? Good light here. Good table. Le Cheete close. Corvega like here. What wrong with here?
+22 [N] ...Tiny bugs? In sick people? From Corvega skin? No. *No*. Corvega not make Le Cheete's people sick. Never. Corvega go to cook-room. Right now. Meat go to cook anyway. Is better! You smart, friend. Thank you.
+23 [N] Un-hi-jeen. Big word. Corvega not know it. Floor wipe clean after. Is fine. Le Cheete not complain to Corvega.
+24 [N] Le Cheete good. Best. Give Corvega knife when brother say Corvega no good. Give Corvega place. Le Cheete like... like mama. Yeah.
+25 [N] Sometime. Corvega hunt now, too. Kill deathclaw for skin! Scary. But good. Maybe Corvega be warrior, like Alkaya... No. Then who skin? Tribe need skin. Corvega stay skinner. Is enough.
+400 [+/F] Skin, skin, skin. Good skin.
+401 [?] This one make fine coat.
+402 [?] Corvega best skinner. Everyone say.
+403 [?] Brother wrong. Brother gone now.
+404 [?] Le Cheete like Corvega's work.
+405 [?] Sharp knife happy knife.
+420 [+/F] You go now.
+421 [?] Corvega busy!
+422 [?] No more talk.
+423 [?] Shoo.
+424 [?] Bad friend. Go.
+200 [Pd] Hoo you? Me like knife!
+201 [Pd] Yucky in here. You skin other place?
+203 [P] Who are you?
+204 [P] You really shouldn't skin animals here in the infirmary.
+205 [P] I'd like to know about Le Cheete.
+206 [P] Do you ever want to be a warrior?
+207 [P] The blood and guts breed tiny bugs that get into Le Cheete's patients' wounds and make them sicker.
+208 [P] It's a place for healing the sick, not gutting animals. It's unhygienic.
+399 [P] Never mind. [Leave]
+29001 [D] You got Corvega to stop skinning her kills in the infirmary.
+9899 [Pd] Me go now.
+9800 [Pd] Le Cheete go quiet when you cut in here. Her face go sad.
+9801 [N] Sad? Le Cheete sad? Nobody say Corvega make her sad. They say dirty. They say wrong place. Corvega hear that and Corvega get angry, because Corvega work *good*. Nobody say sad. Corvega go cook-room. Now. Meat go cook anyway. Is better. You not tell Corvega she stupid. You just tell Corvega what you see. Corvega like that.
+9802 [Pd] Corvega good at knife.
+7100 [P] Because it stinks. So do you.
+7101 [N] Corvega stink of work. You stink of talk. Go stink somewhere else.
+26 [N] Draw? On skin? Huh. Take this one. Knife slip, make hole. No good for coat.
+209 [P] Do you have a brahmin hide I could draw on?
+### cjcrane |  =  | пол по прототипу: ?
+100 [F] You come up on the turntable in the low morning light... and the great totem crane is *moving*.
+101 [F] Deep in its belly a pre-war diesel coughs, catches, and *roars* awake. Black smoke belches from the stacks.
+102 [F] With a screech of bearings the arm swings out, the first time since the war. Below, an Iron Rivers mother and her children cheer.
+103 [F] [The chains rattle down, loop the ruined engine, and draw taut. Slowly, impossibly, El Loco rises off the ring.]
+104 [F] [The wreck swings clear, and the way to the turntable is open at last. Somewhere behind you, a child is laughing.]
+### cjdenter |  =  | пол по прототипу: м
+100 [D] You see a Legion officer in a dark helm and armor cut from old tires.
+101 [D] You see Optio Denter, the Legion commander.
+102 [D] You see a rigidly straight Legion optio. His armor is only tire rubber and scrap, but it is scrupulously kept.
+9 [?] Degenerate. The Legion does not negotiate with the profligate. Cut them down!
+10 [N] You. We are leaving. Do not imagine that makes us afraid of you. The Legion goes where it wills. Out of my way.
+9900 [N] I know your face, slave-thief. Caesar keeps a cross with your name already carved. Give me the excuse. ...Or state your business, and pray I stay bored.
+1000 [N] Get away from me, you revolting cadaver!
+1001 [N] It has manners. However, the likes of *you* do not startle the likes of *us*. Disgust is what you inspire.
+1002 [N] Insolence! I'd have the skin lashed from your hide if it hadn't rotted off already. Men! Make ready. There may be more of them.
+1003 [N] Hell's teeth, its mind has rotted, too. I would end its misery, but for leaving its taint on my blade.
+1004 [N] Get away from me, you disgusting abomination!
+1005 [N] What?! No! Get gone!
+1006 [N] Ave, wanderer. Make it quick. The Legion has business here.
+1007 [N] Legion business, that's what.
+1008 [N] My men could use a little entertainment. [He turns to the others.] Kill him.
+1009 [N] My men could use a little entertainment. [He turns to the others.] Kill her.
+1010 [N] Fit only for the mines. Get gone, simpleton, or be enslaved, like the rest.
+1011 [N] I thought your failed breed had died out long ago. We're not intimidated by your size, greenhide. Circle Junction is no place for you.
+1012 [N] The foul taint of mutation left your brains untouched. A weaker man would pity you. I do not.
+1013 [N] You will be the first of your kind that I've killed. I honor you with my blade.
+1014 [N] All muscle but no brain to back it up. You'd have made a fine slave, but for the contamination your kind represents.
+1015 [N] How can I make this clearer? Go. Away. You disgusting. Walking. Abomination. Got it?
+1016 [N] I can tell you that you have no business here. Begone and join the rest of your failed kind in the footnote of history.
+1017 [N] Watch your tone, greenskin. Your size is no match for years of Legion training and weaponry.
+1018 [N] You have caps? We have weapons. Your money is confiscated in the name of Caesar. Hand it over.
+1019 [N] Despite your repulsive appearance you speak sense. Very well. 300 caps and I will educate you.
+1020 [N] This is not a 'deal'. This is a demand. Trust me, it's all I can do not to decapitate you on the spot. Don't try my generosity any further.
+1021 [N] In that case, we're back to square one. Whatever you do have will have to suffice. Hand it over.
+1022 [N] Consider this a tithe to Caesar. In his name, I suffer you to live. I will also educate you as to his plans, as you wanted.
+1023 [N] In the name of Caesar I sentence you to death for impertinence towards a superior race. Men! To arms!
+1024 [N] Yes?
+1025 [N] This place, Circle Junction, is a protectorate of Caesar. It owes a yield of slaves to the empire.
+1026 [N] Correct. Count yourself lucky you will not be included in their number - this time.
+1027 [N] The tribe that lives here is of good, hardy stock. We take enough slaves for the empire's needs, leaving enough to breed future generations.
+1028 [N] Moral bleating from a weaker time. If I were not otherwise occupied I should have you shackled and enslaved as well.
+1029 [N] I'm not so busy I can't punish open insolence. Men! Make ready.
+1030 [N] The word explains itself: we protect this place from raiders and other degenerate factions. In return, the empire demands tribute in the form of slaves.
+1031 [N] That... remains to be seen. Not as many as we'd hoped.
+1032 [N] Is that a challenge, lowlife?
+1033 [N] Watch your mouth around Legion soldiers, all the same.
+1034 [N] We have suffered... a few losses since arriving here in Circle Junction. Not enough to break our strength, though.
+1035 [N] Some of our best fighters, yes. But we remain strong and expect to be reinforced soon enough.
+1036 [N] Our orders and our plans remain plenty clear, wasteling. Have no fear about that.
+1037 [N] Someone or something sent a great, iron chariot to smash through our ranks, like that one, over there. [He points to the derailed train not far away.]
+1038 [N] Two of them. So far. [He glances at the railroad to the west, then turns to the derailed train.] This was the second one.
+1039 [N] Do you see any other foes around here?
+1040 [N] Don't try to make a fool of me, worm. You have your name for them, I have mine.
+1041 [N] The bravery and discipline of my men is second to none, as you will find out if you continue bleating craven mockery.
+1042 [N] I've never seen a train running and you've never felt The Legion's wrath. *Your* education will be just as brief and painful.
+1043 [N] North. After hitting us, the attackers stopped their machine in the round area. They knew how the circle works. They turned the... "train", went back inside it, then rolled away.
+1044 [N] Correct.
+1045 [N] We were not fooled twice. We were away from the iron road when it struck. The turning circle was still facing north, so the second metal beast plowed through its side like a charging bull.
+1046 [N] A good third of our number had just been wiped out, including our commander! By the time I had the men back under control, the juggernaut-riders had made their escape.
+1047 [N] Of a sort. Some kind of degenerate metal spider crawled out. No doubt a relic of the decadent world before the Great War.
+1048 [N] As long as Circle Junction continues to provide slaves, what else occurs here is insignificant.
+1049 [N] I am. As Optio, I was second in command after my Centurion. As I say, he was killed by the cowards who hid in their rail machine.
+1050 [N] We made ready to defend ourselves, but, no. It showed no interest in us and left the village in the direction it came.
+1051 [N] Continue to follow Caesar's orders, what else? I have them in written form, taken from Caecilius' fallen body.
+1052 [N] Of course! Those who do not hope to be flogged, at least!
+1053 [N] [His eyes narrow with suspicion.] Exactly.
+1054 [N] Exactly.
+1055 [N] Must I spell out everything, dullard? Yes, our former centurion.
+1056 [N] Nothing that concerns you. Change the subject, wasteling, or better yet, disappear.
+1057 [N] Enough about the damn orders. Move along, mongrel.
+1058 [N] No, you cannot! Another word and I'll have you eviscerated.
+1059 [N] What about our mission?
+1060 [N] Why should I entertain this prattle?
+1061 [N] Given recent developments, I have come to the same conclusion. If not for your obvious shortcomings, you might have had a modest career in the Legion.
+1062 [N] We will move out and regroup with the contingent I sent north. Be warned, stranger. We *will* return and Caesar will have his slaves.
+1063 [N] I have been re-evaluating our position and come to the same conclusion. You are more perceptive than you appear, which is not saying much.
+1064 [N] We will withdraw and await reinforcements or a more favorable strategic opportunity. Be warned, wasteling. We *will* be back, and Caesar will have his yield of slaves.
+1065 [N] It will be a cold day in hell before I take military advice from the likes of *you*. Would that I had a pack of dogs that I could throw you to.
+1066 [N] Precisely. It details how many slaves we are to take and that I am to assume command in the event of Caecilius' death. What of it?
+1067 [N] What?! Where did you get that?! Give it to me!
+1068 [N] [His eyes dart from you, to his men, and back again.] You may not see it! Official Legion documents do not concern you!
+1069 [N] Legion soldiers have no secrets! I'm warning you, drop this matter now, or I'll have you butchered on the spot!
+1070 [N] [You notice some of his men are following the exchange.] That document contains confidential Legion information! Return it at once!
+1071 [N] That document contains confidential Legion information! Return it at once!
+1072 [N] [He snatches the paper from you.] For having the wits to return Legion property, thief, you'll be granted a swift death.
+1073 [N] [He lowers his voice.] Shut up! Just shut up!
+1074 [N] Fine. We'll be back, though, thief. Make sure you're not here when we return.
+1075 [N] [He draws his weapon.] You find this foolish repetition amusing. Let's see how funny you find your spilled intestines.
+1076 [N] You didn't convince me last time and I'm not convinced now. Don't waste my time with that drivel again.
+1077 [N] Why in Hades' name would you want to help us gather slaves?
+1078 [N] Ha! Figures. Very well. As it turns out, you may be of some use to us.
+1079 [N] If only the rest of the wastes had as much sense. Very well, I have an opportunity for you to prove your loyalty.
+1080 [N] The Iron Rivers - the name the local savages have given themselves - have found a way to avoid paying their debt to Caesar. This place, Circle Junction, empties faster than their coward warriors' bladders, whenever we arrive.
+1081 [N] Even if it were that simple, for Legion soldiers more used to fighting than running, that would be a cause of no shame. However, the savages disappear so fast, they must have developed some sort of trick.
+1082 [N] Have you been listening to a damn word I've been saying? Slaves! Caesar demands slaves to work his dominion and form his armies. Circle Junction is imperial property and thus owes us its people.
+1083 [N] Yes. The sooner the better. I want some slaves to take back, even if our numbers are reduced.
+1084 [N] This isn't my first slaving mission to this place. I know this land. There's nothing but wasteland and iron roads all around.
+1085 [N] Good. Time is of the essence.
+1086 [N] You?! What can a simpleton like *you* do to help us?
+1087 [N] Wait. There is something. I need help finding some of the people that live here.
+1088 [N] Some of the sava... I mean tribals who live here.
+1089 [N] Some people who think we mean them harm. But we don't. I want to find out where they went so I can tell them myself.
+1090 [N] You may find some. However, I want to find them all. They're in a special hiding place. Yes, that's right. They're playing a game.
+1091 [N] Good boy. Come back when you've found their hidey-hole.
+1092 [N] Good girl. Come back when you've found their hidey-hole.
+1093 [N] Pfft. It's of no consequence. Begone, moron. Can you understand that?
+1094 [N] Spit it out, then.
+1095 [N] So *that's* how they're doing it. Caecilius dismissed that tunnel exit as our scouts spotted glowscorpions nesting in the area. The savages must be desperate to try that route.
+1096 [N] Well done, wasteling. You have Caesar's gratitude - and mine.
+1097 [N] Hail Caesar! [His men crash to attention.]
+1098 [N] Damn mercenary. How does me not having you impaled and staked at the side of the road sound?
+1099 [N] Maybe you are more use to me alive than dead. So be it. I'll have Quartermaster Proculeius pay you one hundred caps for good information.
+1100 [N] Keep flapping your fool's tongue like that and you will find that I do.
+1101 [N] What breed of fool are you? We are a slaving expedition. Why would we carry that much money with us?
+1102 [N] Of course not, worm! And since you've proven your stupidity once again, you shall give us that information freely or die where you stand.
+1103 [N] Good. Report.
+1104 [N] This information had better be worth it. Very well, 200 caps. Now tell me what I want to know.
+1105 [N] I almost admire your bravery. Very well, 500 caps. I would advise you not to push your luck with The Legion in the future, however.
+1106 [N] How dare you?! Your foolishness is matched only by your greed. Unless you want to be tied to a rock and flayed, you'll give us what you know freely.
+1107 [N] I am satisfied. Collect your fee from Quartermaster Proculeius.
+1108 [N] Good. I will overlook your criminal attempt to extort money - this time. Now, get out of my sight.
+1109 [N] No you cannot! Another word, and I'll have you disemboweled!
+1110 [N] The hotel. What of it?
+1111 [N] Never you mind. Well done, however.
+1112 [N] Don't be ridiculous. Be glad that I don't clap you in irons and drag you away to a life of drudgery. Now disappear!
+1113 [N] How you have stayed alive so long is a mystery. *Go away*!
+1114 [N] Be quick about it. I've wasted enough time with you already.
+1115 [N] We are here to make prisoners, not to gather up escapees.
+1116 [N] Our prisoners - which is to say our slaves - have more sense than try to escape. Those who don't end up on a cross, so the rest can watch them die - slowly.
+1117 [N] What do you mean, 'might'? Are they or not?
+1118 [N] Do I *look* like a merchant? Speak to our quartermaster, Proculeius. He may have what you need.
+30 [N] [The paper's already in your pocket.] You have what you came for. Best not push your luck a second time.
+31 [N] [You slip the folded paper free. He never breaks his sentence. Later you unfold it. A dull census of villages and head-counts. *This* is the 'authority' he rules his men with.]
+32 [N] A *thief*. In a Legion camp. You have no idea the mistake you've just made. Take him!
+36 [N] A *thief*. In a Legion camp. You have no idea the mistake you've just made. Take her!
+35 [N] At last. Something a soldier understands. Legionaries, to me! *Form up*!
+28 [N] ...Two iron beasts. Out of a clear sky. One killed Caecilius; one shattered these very tracks beneath us. You've walked with their shaman. You have *seen* it. // I am a soldier of Caesar, not of ghosts... but I will not stand on cursed ground and wait for the third beast to come. We break camp. Tonight.
+29 [N] Spirits. Trains. Coincidence and bad track. I am not some emberling to be frightened by a shaman's smoke, wanderer. Go and try that on the tribals.
+420 [N] You take me for one of my own illiterates, to be herded along with clever words. Out of my sight, before I collar you.
+7301 [N] I was a slave in these very fields. Then an optio named Mortifer saw I was worth more standing than kneeling, and beat a soldier out of the wretch I'd become.
+7303 [N] Now I speak with Caesar's authority. Remember that, and we'll get on well enough.
+7501 [N] I've sent Lucius north to run down the runaway. We are fewer than we were. But we are *Legion*, and that has always been enough.
+400 [+/F] Hold the line. Hold, and be Legion.
+401 [?] Illiterate to a man. Good. Exactly as I arranged it.
+402 [?] Lucius had better bring back that train, or my head.
+403 [?] This town breeds slaves. Nothing more.
+404 [?] Caecilius, you fool, dying and leaving me this.
+405 [?] Two iron beasts. It means nothing. Track and chance.
+406 [?] Discipline is the only god that never fails a man.
+430 [+/F] Discipline is mercy. *Never* forget that.
+431 [?] You're either useful, or you're carrion.
+432 [?] I don't tolerate weakness. Not in my men. Not in myself.
+433 [?] That turntable? Legion property, earned with blood.
+434 [?] We'll do Caecilius proud.
+435 [?] The Legion doesn't forgive. It forgets... by burning.
+436 [?] I earned this rank with blood. Mostly not mine.
+437 [?] When Caesar speaks, men march.
+438 [?] Whoever sent that train-machine will pay hundred-fold.
+439 [?] Circle Junction belongs to Caesar now. End of story.
+440 [?] Watch these tribals and their wanton ways.
+441 [?] We're far from Caesar, but remember - his eyes see all.
+442 [?] I don't tolerate weakness. Not in my men, not in anyone.
+450 [+/F] Die screaming!
+451 [?] You face Legion steel now!
+452 [?] Weakness deserves the blade!
+453 [?] Caesar watches! I will not fail!
+454 [?] You call that resistance? Pathetic!
+455 [?] You won't live long enough to beg!
+456 [?] This is the discipline you lack!
+457 [?] I'll carve the fear back into you!
+458 [?] Slaves die quiet. You'll be no different.
+460 [+/F] We leave today. But make no mistake - we will return.
+461 [?] Circle Junction belongs to Caesar. You're just keeping it warm.
+462 [?] Enjoy your freedom while it lasts. Slavery is patient.
+463 [?] Our numbers are thinned, not broken. You'll see us again.
+464 [?] Cowards flee. Strategists regroup. Guess which we are.
+465 [?] Every step we take away is one closer to our next conquest.
+466 [?] You've bought time, not peace.
+467 [?] Caesar's will can be delayed - never denied.
+470 [+/F] You should have burned with the world.
+471 [?] Keep your stink downwind.
+472 [?] Putrid, rotting thing.
+473 [?] Don't look at me, husk.
+474 [?] You should have been burned away along with the old world.
+475 [?] Most corpses are honorable enough to stay dead.
+480 [+/F] Mutant beast.
+481 [?] You shame the earth by standing on it.
+482 [?] Back to your pit, brute.
+483 [?] You're a remnant of a failed creed.
+484 [?] You think size makes you worthy?
+485 [?] You're a stain on conquest.
+486 [?] Not worth the iron to bind you.
+490 [+/F] You're spent. Be gone.
+491 [?] Out of my sight, simpleton.
+492 [?] Your task is done. Crawl away.
+493 [?] Even slaves serve better.
+494 [?] Useful once. Worthless now.
+495 [?] I'm not wasting any more breath on you.
+496 [?] You think your service earned favor? Fool.
+497 [?] You are beneath further command.
+498 [?] The Legion has no room for spent mongrels.
+2000 [P] I'm sorry. I didn't mean to startle you.
+2001 [P] Relax. I wouldn't eat your brains if a smoothskin maiden brought them to me on a silver tray.
+2002 [Pd] Why army man so rood?
+2003 [P] Be that as it may, could you tell me what you are doing here, please?
+2004 [P] You're no centerfold yourself.
+2005 [P] It's going to be one of those days. [Leave]
+2006 [P] Wait, we've gotten off on the wrong foot.
+2007 [P] [Combat]
+2008 [Pd] Help me.
+2009 [P/Pd] [Leave]
+2010 [Pd] Grarrghh!
+2011 [P] I have caps. All I want is a little information.
+2012 [P] I'm going, I'm going. [Leave]
+2013 [P] Greetings, I'm <DUDENAME>. What's going on here?
+2014 [P] It's *my* business now. What are you clowns doing here?
+2015 [Pd] Wot biz-niss?
+2016 [P] Business right here?
+2017 [P] It looks like there's been a massacre here. What happened?
+2018 [P] What's the matter, can't you take a joke?
+2019 [Pd] But me want help you.
+2020 [P] Please, I'm not like the others. I just want to know what's going on.
+2021 [P] Big words for a puny man in a silly costume.
+2022 [Pd] But me want be here.
+2023 [P] Now you know I'm no threat, what can you tell me about this place?
+2024 [P] I don't need anyone's pity. Just answers.
+2025 [P] You're not the first pretentious wind-bag I'll have killed. Get over yourself.
+2026 [Pd] Duh, dat not nice, right?
+2027 [Pd] [Sniff] O-kay.
+2028 [Pd] Die!
+2029 [P] Would money help? I can pay for information.
+2030 [P] I've had enough of your arrogance, human.
+2031 [P] Have it your way. [Leave]
+2032 [P] I take it back. What can you tell me about this place?
+2033 [P] Let's see about that.
+2034 [P] Wouldn't it be better if we traded caps for information? If you kill me, I'll get my rotting gunk all over the caps. They'd be no use to you.
+2035 [P] I'll grant you could probably take me in a fight, but not before losing several of your men. Do you want to take that risk?
+2036 [P] [Give him all your money]
+2037 [P] No.
+2038 [P] Fat chance, smoothskin.
+2039 [P] Come and take them, puny man.
+2040 [P] You can give me a better deal than that.
+2041 [P] Fine, I'll pay 300 caps.
+2042 [P] I don't have 300 caps.
+2043 [P] Shove your demand where the sun doesn't shine.
+2044 [P] Get lost. I'm not wasting that much money on your self-important nonsense.
+2045 [P] What are you doing here?
+2046 [P] I sentence you to suck my mutant chubby. Let's get on with it.
+2047 [P] I sentence you to suck my rotten chubby. Let's get on with it.
+2048 [P] Less talk, more *kill*!
+2049 [P] I need to talk to you about something.
+2050 [P] Never mind. [Leave]
+2051 [Pd] Nuh. [Leave]
+2052 [Pd] Me found hidey-place.
+2053 [P] You're here to gather those slaves?
+2054 [P] What slaves are those?
+2055 [P] What do you mean by a "protectorate"?
+2056 [P] Slavery is an abomination.
+2057 [P] How many slaves do you plan on taking?
+2058 [P] Do you want any help gathering the slaves?
+2059 [P] You couldn't enslave me if your life depended on it.
+2060 [P] You're here to take them?
+2061 [P] You're here to take the slaves away?
+2062 [P] Occupied or not, you wouldn't stand a chance, little man.
+2063 [P] Not so much fun when the other guy fights back, is it?
+2064 [P] You're here to take those slaves away?
+2065 [P] Why not?
+2066 [P] Your plan doesn't seem all that clear.
+2067 [P] No offense intended. You'll find others easier to take, that's all.
+2068 [P] For me, no. For you, yes.
+2069 [P] How many slaves do you intend to take?
+2070 [P] What happened?
+2071 [P] "A few losses"? There's enough corpses around here to fill a graveyard.
+2072 [P] What happened to your men?
+2073 [P] So why are you taking fewer slaves?
+2074 [P] There was more than one of these "iron chariots"?
+2075 [P] Did this iron chariot cause all your casualties?
+2076 [P] You're telling me you don't know what a train is?
+2077 [P] Where did the other one go?
+2078 [P] [Point west.] They came from that direction?
+2079 [P] [Point to the derailed train.] So that isn't the train that killed your men. How many trains have come through here?
+2080 [P] So you just stood around on the rail line as this thing pulled in, waiting to get hit?
+2081 [P] I get it - you've never seen a train running before, so you stand there like a bunch of idiots thinking you can take it in a fight.
+2082 [P] Wait, can't you take a joke?
+2083 [P] You've tasted iron, now taste lead.
+2084 [P] What about the second train?
+2085 [P] Did you counter-attack whilst they were outside, turning the train?
+2086 [P] Where did the first train go?
+2087 [P] Were there any survivors on the train?
+2088 [P] What will your superiors where you come from say about the destruction the train caused?
+2089 [P] So you're in charge of the Legion forces here now?
+2090 [P] Did it attack you?
+2091 [P] What do you intend to do now?
+2092 [P] Do all your men accept you as their new leader?
+2093 [P] Presumably those orders are to take slaves from Circle Junction.
+2094 [P] Caecilius being your former centurion?
+2095 [P] Do the orders say anything else?
+2096 [P] Why so defensive of a sudden?
+2097 [P] Presumably the written orders are to take slaves from Circle Junction.
+2098 [P] As it happens, I did have another question.
+2099 [P] Can I ask about something else?
+2100 [P] I've had enough of your arrogance.
+2101 [P] You don't have enough men to hold Circle Junction. You should retreat to a stronger position.
+2102 [P] You mentioned a piece of paper that entitles you to carry out Caesar's orders.
+2103 [P] Never mind. I need to ask you about something else.
+2104 [P] Forget it. [Leave]
+2105 [P] You sent a detachment to the north to find the train which killed your commander. You should regroup with them to stand a chance of holding this place.
+2106 [P] Face it: this is your first command and you don't have the men to hold on, let alone take enough slaves to keep your superiors happy.
+2107 [P] [More]
+2108 [P] Typical for a coward to hide behind stronger animals.
+2109 [P] Sounds like I better change the subject.
+2110 [P] I hope for your sake you're making the right decision. [Leave]
+2111 [P] [Show him the Legion census.] Except that's not what this says. It's just a head-count of all the settlements within your empire's influence.
+2112 [P] May I see it?
+2113 [P] Can I ask you about something else?
+2114 [P] You must have dropped it or something. A bit careless, if you ask me.
+2115 [P] [Give the paper to him]
+2116 [P] You're hiding something. What is it?
+2117 [P] Can I ask you something unrelated?
+2118 [P] No offense intended. [Leave]
+2119 [P] You're definitely hiding something. Show me the paper, otherwise your men will get suspicious, too.
+2120 [P] Fine, let's change the subject.
+2121 [P] Better yet, I'll be on my way. [Leave]
+2122 [P] It contains information, alright. Just nothing about you being in charge or orders from Caesar. I wonder if your men would like me to read what it does say, instead?
+2123 [P] Fine, take it. [Give the document to him]
+2124 [P] Wait, what?
+2125 [P] You're a fool as well as a fraud.
+2126 [P] Here's what's going to happen. I'm going to hold onto this piece of paper and you and your merry band of slavers are going to leave this place and not come back. That's the only way I'm going to shut up.
+2127 [P] [Wave him farewell with the sheet of paper.]
+2128 [P] Wait, I still think you should consider the suggestion.
+2129 [P] It'll still be 'amusing' when I'm pissing on your lifeless corpses.
+2130 [P] One word: money.
+2131 [P] The Legion is the future of the wasteland. I wish to prove my loyalty to Caesar.
+2132 [P] You mean the Iron Rivers can outrun you?
+2133 [P] What do you mean by 'a debt'?
+2134 [P] You want me to find that trick.
+2135 [P] They live here, so they're bound to know the surrounding land better.
+2136 [P] The tribals have found a way to outrun you?
+2137 [P] I'll return once I've found out how the Iron Rivers are escaping.
+2138 [P] I know how the Iron Rivers are escaping.
+2139 [P] Whatever trick they're using, you want me to find it.
+2140 [P] Now we're agreed on that, can I ask about something else?
+2141 [Pd] Wot you need?
+2142 [Pd] 'Kay. 'Bye.
+2143 [Pd] Rude armor man! Me learn you manners!
+2144 [Pd] Wot peepel?
+2145 [Pd] Why?
+2146 [Pd] tri-bulls?
+2147 [Pd] So no peepel here?
+2148 [Pd] Me like game! Me find!
+2149 [Pd] Me no trust you.
+2150 [Pd] Yah, me un'stand. [Leave]
+2151 [Pd] Me un'stand *fight*!
+2152 [P] There's a tunnel under the hotel in the middle of Circle Junction. It runs to an exit west of the town.
+2153 [P] Not so fast. How much is it worth to you?
+2154 [Pd] Big bill-ding. Word H-O-T-E-L on it. Me read. Me smart.
+2155 [P] Hail Caesar!
+2156 [P] Kill me and you won't have your answer.
+2157 [P] You don't have the manpower to take me on.
+2158 [P] Done.
+2159 [P] I want 200 caps.
+2160 [P] I want 500 caps.
+2161 [P] I want 1,000 caps.
+2162 [P] You could kill me, but dead you'll be none the wiser about how the Iron Rivers are escaping.
+2163 [P] I've had enough of your arrogance. Play time's over, soldier boy.
+2164 [P] So you don't have it?
+2165 [P] Okay, fine. There's a tunnel under the hotel in the middle of Circle Junction. It runs to an exit west of the town.
+2166 [P] You forgot the third option: *you* die.
+2167 [P] Fine. There's a tunnel under the hotel in the middle of Circle Junction. It runs to an exit west of the town.
+2168 [P] No. What I know is too valuable to you. You'll pay good, hard caps and we both know it.
+2169 [P] Your arrogance is matched only by your ugliness. Let's see who flays who.
+2170 [P] Pleasure doing business. [Leave]
+2171 [P] Can I ask you something else, first?
+2172 [P] You know what: fuck you and all your little tin soldiers all at once.
+2173 [Pd] Under H-O-T... hotel dere's a tunnel. Tri-bulls use tunnel to 'scape.
+2174 [Pd] Huh?
+2175 [Pd] Soldier man give me prezzie now?
+2176 [Pd] Soldier man me friend now?
+2177 [Pd] Soldier man trick me!
+2178 [Pd] Me know how make shouty soldier man hurt bad!
+2179 [P] Why are there so many casualties here?
+2180 [P] I'm looking for some escaped prisoners. Have you seen any?
+2181 [P] It looks like you've got your hands full holding this position. Maybe I can help you assess your mission's situation.
+2182 [P] Do you want any help gathering slaves?
+2183 [P] Do you have anything to trade?
+2184 [P] That's all for now. [Leave]
+2185 [P] So you haven't seen any?
+2186 [P] They might be wearing a blue jumpsuit with the number thirteen on it.
+2187 [P] Delightful. Let's change the subject.
+2188 [P] I'll take that as a "no". [Leave]
+2189 [P] Let's try it another way. Have you seen anyone who you suspect might be a prisoner?
+2190 [P] Never mind. Let's talk about something else.
+2191 [P] I'll do just that. [Leave]
+2192 [P] Can I ask you about something else, first?
+2193 [P] That paper in your belt. Caesar's orders, is it?
+207 [P] [Palm the folded paper tucked into his belt.]
+209 [P] Leave this town now, or die in it.
+212 [P] The great train spirit sent those iron beasts to punish you. More are coming, Denter. This ground is cursed.
+7300 [P] How did you end up in the Legion?
+7302 [P] And now you give the orders.
+7502 [P] How many men do you have?
+29001 [D] You dealt with the Legion slavers at the Circle Junction turntable.
+29002 [D] You told Optio Denter the way out of The Trough.
+9899 [Pd] Me go now.

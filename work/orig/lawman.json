@@ -1,0 +1,102 @@
+{
+    "professionId": 5,
+    "field": {
+        "arrestBonusPct": 150,
+        "enrolAfter": 5,
+        "dailyMax": 40,
+        "partyPct": 50
+    },
+    "bounties": [
+        {
+            "pid": 16777941,
+            "name": "Raider",
+            "standing": 8
+        },
+        {
+            "pid": 16777816,
+            "name": "Slaver",
+            "standing": 9
+        },
+        {
+            "pid": 16777817,
+            "name": "Slaver",
+            "standing": 9
+        }
+    ],
+    "post": {
+        "standing": 25,
+        "standingPoor": 5,
+        "standingCrit": 8,
+        "critBonusPct": 150,
+        "feeBase": 40,
+        "feePerRank": 15,
+        "hours": 5,
+        "payPct": [
+            100,
+            60,
+            30
+        ]
+    },
+    "negotiation": {
+        "minRank": 1,
+        "maxPayBonusPct": 20
+    },
+    "office": {
+        "activeGvar": "GVAR_SHERIFF_OFFICE_OPEN",
+        "lastDayGvar": "GVAR_SHERIFF_OFFICE_DAY",
+        "staffedGvar": "GVAR_LAWMAN_STAFFED",
+        "incomePerDay": 70,
+        "standingPerDay": 0,
+        "intervalDays": 1,
+        "maxPerCollect": 1400,
+        "upgrades": [
+            {
+                "key": "cells",
+                "name": "Reinforced cells",
+                "cost": 900,
+                "rankMin": 1,
+                "incomeAdd": 20,
+                "standingAdd": 0,
+                "capAdd": 200
+            },
+            {
+                "key": "records",
+                "name": "Records office",
+                "cost": 1100,
+                "rankMin": 1,
+                "incomeAdd": 10,
+                "standingAdd": 0,
+                "capAdd": 400
+            },
+            {
+                "key": "armory",
+                "name": "Deputy armory",
+                "cost": 1500,
+                "rankMin": 2,
+                "incomeAdd": 30,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "gallows",
+                "name": "County gallows",
+                "cost": 1700,
+                "rankMin": 3,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 200
+            }
+        ]
+    },
+    "court": {
+        "stake": 400,
+        "winMult": 160,
+        "critWinMult": 260,
+        "loseMult": 40,
+        "standing": 20,
+        "critBonusPct": 150,
+        "standingCrit": 10,
+        "incomePerSkillPoint": 3,
+        "hours": 6
+    }
+}

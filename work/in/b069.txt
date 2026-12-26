@@ -1,0 +1,388 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Black=Чёрное; Boat=Лодка; Bones=Кости; Can=Банка; Canyon=Каньон; Captain Davidson=Капитан Дэвидсон; DEAD=МЁРТВ; Don't=Не пасс; Done=Готово; Draw=Замена; Friend=Друг; Gate=Ворота; Good=Хорош; Grand Canyon=Гранд-Каньон; Green=Зелёное; High=Высокий; Leave=Выйти; Major Briggs=Майор Бриггс; May=Май; People=Люди; Renner=Реннер; Rim=Колёсный диск; Santiago=Сантьяго; Stand=Стойка; The=Автомобиль; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### gcbmb2in |  =  | пол по прототипу: ?
+100 [D] Inside the wreck. The hull groans around you, and somewhere ahead a machine is still drawing power.
+### gcbmbcor |  =  | пол по прототипу: ?
+100 [D] You see a scorched computer core fused into the satellite. A service port glows amber.
+101 [D] This memory core might know where B.O.M.B.-001 is. Reading it means waking the wreck's reactor.
+110 [N] The core is dead cold. To read it you'll have to bring the wreck's reactor up. Feed power back into a fifty-year-old orbital weapon that fell out of the sky. The moment you do, everything sleeping in this wreck wakes up. Everything that's holding the Shine back, the mine's ceilings, the things in the deep... it all knows you're here. There is no quiet way back out after this. Pull the coordinates anyway?
+111 [P] Do it. Bring it up.
+112 [P] Hm. Not yet.
+113 [N] [You throw the reactor sequence. Deep in the wreck something enormous turns over and catches, and a shudder runs up through your boots and doesn't stop. The core floods with light. Orbital telemetry scrolls past... and there it is: B.O.M.B.-001, its position exact. You've got the coordinates. The rocket at Bloomfield finally has somewhere to aim.\nBut the same file dump spat up something else. A directive. Old. Sealed. And you can't look away from it.]
+114 [P] ...What is that other file?
+120 [N] [It's the B.O.M.B. program's original tasking order, and it isn't what anyone was told. The constellation was never a shield. Its targets were never foreign. Every warhead in orbit was aimed down, at America's own survivors, the vaults and the enclaves and whatever crawled out of them. A dead man's switch for the human race: if the species came back wrong, the platforms would finish the job and reset the board to zero. Presper is carrying out its original orders. The reset was always the plan. This is the kind of truth that decides what people do with the rest of their lives. And right now it lives in exactly one place: in front of you.]
+121 [P] Preserve it. People deserve to know what was done to them.
+122 [P] Wipe it. No one should ever be able to use this.
+123 [P] ...I need to think about this.
+124 [N] [You copy the directive out clean and lock it down. If you make it out of here, the world will have the truth.]
+125 [N] [You execute the purge command. The directive is gone, and the only copy of the B.O.M.B. program's real purpose dies here. No one, not Presper, not anyone, will ever have it.]
+130 [N] The core is spent: you've taken the coordinates and the truth both. There's nothing left in it now but the light and the shuddering, and the long fight back to the surface.
+140 [D] The star's keepers ring the core, and they won't let you lay a hand on their god's heart. You'll have to deal with them first. Win them over, or go through them.
+900 [N] [A screen on the core comes on when you get close: numbers, and a little map with a blinking mark on it.] [Somebody who could read it would be looking at where B.O.M.B.-001 is.]
+901 [Pd] [You leave the humming thing alone.]
+902 [Pd] [Pull the glowing box out of the wall.]
+903 [N] [You get your fingers behind the glowing box and pull. It tears loose in a spray of sparks, heavy and warm in your arms, and the core goes dark. Then every light in the wreck comes on at once. Something deep below starts to rumble, and it does not stop. Whatever was sleeping here is awake now.] [The box is still blinking. You keep it.]
+904 [N] [There is a ragged black hole where the glowing box used to be.]
+905 [Pd] [Leave with the box.]
+129 [P] [Take the copy and go.]
+### gcbrig |  =  | пол по прототипу: ?
+100 [D] You see a tired Battalion major in an engineer's rig.
+101 [D] You see Major Briggs, Presper's demolitions man. He's stooped over a cigarette with a wet cough.
+150 [N] You're the one Presper wants. *cough* I'm supposed to run you down. Instead I'm sitting on a rock with bad lungs, watching you walk right up to me. Say your piece. I'm in no hurry to end anyone today.
+151 [N] So it's here, then. Pierce wants you in the ground and that box in his hands. *cough* Me, I just want it over. Say what you came to say. Then we'll both do the thing we were sent to do.
+152 [N] You again. Nothing's changed on my end. The orders are the orders. Talk, or don't.
+110 [N] Go on.
+200 [P] Why is Presper hunting me?
+201 [P] You don't want to be here. I can see it all over you.
+202 [P] You've got the look of a man carrying a grave he dug himself.
+203 [P] This ends with us shooting at each other, doesn't it.
+204 [P] [Leave.]
+299 [P] [Never mind.]
+210 [N] Far as I know, there's something in that canyon he needs. Coordinates, the last piece of a machine older than the both of us. He can't reach it himself, so he sent men who can reach *you*. I stopped asking what it's for a long time ago. Asking is how you end up like me.
+220 [N] No. I don't. I'm an old man with a bad back and worse lungs, sent to kill a stranger who's done me no wrong. But wanting's got nothing to do with duty. A man taught me that, a long time ago, and I've never found a way to prove him wrong. So here I am.
+230 [N] ...Burham Springs. A powder gang ran into the mines under the town, and my orders were to end them. I could have dug them out for a week and bled my company white, or I could bring the hill down on their heads in an afternoon. So I brought the hill down. Sixty-two people were still in that town when I did. Gang, miners. A cook who used to wave at the patrols. I've made that call again most nights since. You wanted to know what I carry. Now you know. Don't do anything with it.
+231 [P] Is that what Presper sold you? A way to make it never have happened?
+232 [N] He did. That's the hook, isn't it? That's always the hook. They find the thing you'd unmake yourself to undo, and they sell it back to you. Go on. Get the hell out of here, before I remember what I'm for.
+240 [N] Probably. *cough* Nothing personal in it. There never is, and that's the worst part. If it comes to it, I'll do it clean and quick. Now go on, while one of us still can.
+900 [N] ...You don't even know what you've walked into, do you. *cough* Go on, then. Get out of here. I've killed enough simple things for one lifetime.
+7100 [P] Go cough on someone else, old man.
+7101 [P] Then shoot yourself and save us both the trouble.
+7102 [N] *cough* Tempting, some mornings. But I shoot a lot straighter than I complain, and you'd do well to remember it.
+7103 [P] Fine. Say what you have to.
+### gcbunkr |  =  | пол по прототипу: ?
+100 [D] You see a heavy freight lift.
+101 [D] A pre-War freight lift. Somebody has greased the rails lately, and its light is on.
+102 [D] You see a security console.
+103 [D] The console holds up the force fields in this bunker. It has a slot for a security card, and a service panel that a patient pair of hands could open.
+104 [D] The board is dark. Every force field in the bunker is down.
+110 [D] The screen asks for a security card.
+111 [D] The card slides in and the board goes green. Down the corridor, three force fields drop.
+112 [D] You talk the console round without a card. Down the corridor, three force fields drop.
+113 [D] The console locks you out and starts over.
+114 [D] The panel gives you a nasty shock.
+120 [D] The doors close, the cage shudders, and the lift takes you between floors.
+121 [D] Not with a fight going on.
+### gccart |  =  | пол по прототипу: ?
+100 [D] You see an iron ore-cart on its rails, with a winch and cable drive.
+101 [D] You see an ore cart. It won't move without mine power.
+102 [D] The cart's drive is on, ready to run the rails clear to the far end of the workings.
+110 [D] You haul on the release, but nothing moves. The mine's generator has to be running before this cart will carry anyone anywhere.
+111 [D] Not with a fight on your hands.
+112 [D] This cart's rails run nowhere. There's no matching cart at the far end to draw it down the line.
+120 [D] The drive bites, the cable snaps taut, and the cart lurches onto the rails and rattles off down the tunnel to the far workings.
+121 [D] The cart rattles off down the tunnel, far too loud. When you clatter to a stop at the far end, the racket has already brought something up from the tunnels to meet you.
+### gcchadtc |  =  | пол по прототипу: ?
+100 [D] You see a massive figure seamlessly blending into its surroundings.
+### gcchip |  =  | пол по прототипу: ?
+110 [D] You pry the cover off the excavator's controls and pull out a chip caked in dirt. It looks whole.
+111 [D] The cover gives after a few kicks. You pull a chip out of the tunneling machine's controls. It's caked in dust, but it looks whole.
+112 [D] There's an empty slot where you pulled out the chip. Nothing else in here is worth taking.
+113 [D] There's a chip in the controls, the same kind as the one you found. You don't need two.
+114 [D] The controls from the walking excavator. Somebody hauled them out of the cab, then left them here.
+115 [D] The controls for the tunneling machine. The dust on them is thick, and nobody has pulled them apart yet.
+### gcclimb |  =  | пол по прототипу: ?
+100 [D] You see a sheer stretch of canyon wall, and a ledge above it.
+101 [D] High on a crumbling face sits a ledge with a pack and a glint of metal. No path up.
+102 [D] The ledge you gained, and the way up you found to reach it.
+110 [D] You've already made it up. No sense doing it twice.
+120 [N] No trail, no rope left hanging. But the wall has holds if you've the hands for them, and the gap's narrow enough at the top that a thrown line could bridge it.
+121 [P] [Free-climb the wall.]
+122 [P] [Throw a grapple-line to the anchor above and cross.]
+129 [P] [Leave it.]
+126 [P] [Back off and try another way.]
+128 [P] [Take the stash and move on.]
+123 [N] You read the wall, then commit to it. Fingers to a seam, boot to a nub, weight over your feet. It's slow and ugly and your forearms are screaming by the top, but you haul yourself onto the ledge.
+124 [N] You get a body-length up and run out of wall. The next holds are too far and too shallow. You climb back down while climbing down is still your idea.
+125 [N] You're most of the way up when a fist-sized hold simply lets go under your hand, and then you're airborne, grabbing at nothing, and the canyon floor comes up to meet you hard.
+127 [N] You coil the line, sight the anchor, a jut of old rebar at the ledge's lip, and hook it on the second try. A hard pull says it'll hold your weight. You go up the line hand over hand and roll onto the shelf.
+130 [N] The hook arcs up, kisses the rebar, and slides right off to clatter back down the rock. Not quite. Reel it in and read the angle again.
+131 [N] Your throw sails wide of the anchor entirely and the hook cracks off bare stone, nearly braining you on the way down. Reset your feet and your aim both.
+140 [D] The ledge stash was worth the climb. Someone's old cache, still dry in a cleft out of the weather. You pocket what's useful.
+### gccorrupt |  =  | пол по прототипу: ?
+100 [F] The radiation is making them sick. They don't look good.
+101 [F] Their flesh is starting to change. The deep rads are rewriting them.
+102 [F] They're turning into something else. Much more of this deep and there'll be no coming back for them.
+111 [F] Your eyes take on the deep's glow, and the dark goes clear.
+112 [F] Your skin greys and hardens into a leathery hide.
+113 [F] Your frame grows heavier, wrong in the joints.
+114 [F] A cold numbness spreads through you, and your thoughts go dull.
+115 [F] Something new and alive swells beneath your ribs.
+116 [F] Your flesh sickens and starts to rot, and the deep gives nothing back.
+### gccrew |  =  | пол по прототипу: ?
+100 [D] You see one of Santiago's salvagers.
+101 [D] You see one of Santiago's old salvagers eyeing the Caravan men. His hand is near his gun.
+102 [F] Say the word, friend. We've had our fill of these Caravan dogs.
+103 [F] Tram's ours again! Santiago won't forget what you did here.
+110 [+/F] Give 'em hell!
+111 [?] For Santiago! Get off our tram!
+112 [?] You picked the wrong damn crossing, Caravan!
+104 [D] A leathery old salvager, one of Santiago's crew. Canyon dust in the creases of him.
+105 [+/F] Now, Santiago runs this station. We just keep it standing.
+106 [?] Salvage work. Ain't rich, but the canyon ain't picky about who it kills, so we take the safe money.
+107 [?] Careful out there. Folks go down into that canyon and don't come back the same.
+108 [F] You drilled us good. Next crew that tries the tram's gonna find out about it.
+### gccrfore |  =  | пол по прототипу: ?
+100 [D] You see a Caravan woman with a tally-book and a shotgun.
+101 [D] Foreman Deel, Crimson Caravan Company. She's cutting uranium out of this mountain by the cartload.
+200 [N] Company business, so make it quick. Crimson Caravan holds these upper drifts, and there's a fortune in raw uranium coming out of them, if I can keep it.
+210 [P] I'll back the Caravan. What's it worth to you?
+220 [P] I need to know about the black-armor men below you.
+230 [P] The deep-dwellers at the bottom, what are they?
+240 [P] I don't hire onto other people's claims. No.
+250 [P] I don't do business with people who strip a place for parts. Neither should you.
+211 [N] Smart hands. [She pays you and marks the tally-book.] There. Consider yourself on the Company's good side, and stay there. It's a short list and a shorter fall off it. Clear my problems out of this mine, one or both, and the Caravan owns these workings top to bottom, and you walk any part of them you please. Now go earn it.
+219 [P] Right.
+221 [N] Battalion. Presper's people. They came down here saying they only wanted through to some crash out past the poison sea, but men who only want *through* don't fortify a down-shaft and start counting your ore. They mean to take the mountain. If you've a mind to thin them for me, I won't ask questions and I won't be stingy.
+222 [P] And the rest?
+231 [N] The deep-things? Pale as grubs, big as bears, and they come up out of the dark when my men dig too far down and drag them back into it. They don't parley and they don't scare. Born to the rock, the old-timers say. Far as I'm concerned they're just another cost of doing business. One I'd love to be rid of.
+232 [P] And the black-armor men?
+241 [N] Suit yourself. But understand me. This mine is getting decided, with your help or without it. When the dust settles somebody owns these drifts, and it won't be the folk who stood in the middle wringing their hands. Mind how you walk down there.
+260 [N] Company's friend. Good. The Caravan looks after its own. Keep clearing the way and there'll be more where that came from.
+270 [N] You. You threw in with the deep-things. Turned your gun on Company men for a pack of cave-animals. We're done, you and I. Get the hell out of my drift, and pray the mountain gets you before I have to.
+900 [Pd] Okay. Bye.
+9860 [Pd] You strip place for parts. Me no like. Me fight you.
+7500 [Pd] Me help Caravan. Me fight for you.
+7501 [N] Good. Here's your pay up front. Now go clear my mine of the black-armor men, the pale deep-things, or both.
+7502 [Pd] Okay. Me go fight.
+7300 [P] Hm, if you can keep it?
+7301 [Pd] What stop you?
+7302 [N] I've got Presper's tin soldiers dug in below me eating my down-shafts, and a nest of pale deep-things at the bottom that won't be dug out nor bought off.
+7303 [P] Where do I come in?
+7304 [Pd] You need fighter?
+7305 [N] A free pair of hands who knows how to use a gun... now, *that* I can put a price on. Throw in with the Caravan, clear one of my problems, and I'll make it worth your trouble and see you get where you're going.
+7100 [P] Your men get dragged off by grubs? Hire better men.
+7101 [N] Better men cost better caps, and you're not offering any. I've got a ledger, and the deep-things are in it. Ask something useful or get out of my drift.
+7102 [P] Fine. I'm going.
+### gccross |  =  | пол по прототипу: ?
+100 [D] You see a grey-hided trog at the mine mouth.
+101 [D] You see a shore-walker, one of the kin who know the way under the burning rock.
+200 [N] Ya want the wreck? Then ya got two bad roads.
+210 [P] I'm kin here. Take me.
+211 [N] So ya are. Kin walks kin, an' kin don't pay. Say when, an' I'll take ya down the safe ways an' out to the boat.
+220 [P] Well, I can pay for that.
+221 [N] Up-there caps. Five hundred, an' I take ya round the rock an' pole ya to the wreck an' back, if ya live. Half that, an' ya can find the water your own self... through the dark.
+222 [P] Five hundred. Done.
+223 [P] Ouch. I don't have that kind of caps. I'll come back.
+224 [P] Nah, forget it.
+225 [N] Done, then. Say the word an' we go.
+230 [P] You'll take me. Or else.
+231 [N] Ya'd make me? Point a gun at what's keepin' ya out of the dark an' the goo both. Up-there folk. Always the same.
+232 [P] That's right. Now move.
+233 [P] ...No. Forget I said it.
+234 [N] [The guide turns to the safe ways. They'll take you round to the water and pole you over. And the Belly will know what you did to make them.]
+240 [N] Ready to head down to the water?
+250 [N] [You follow the guide's exact footfalls away from the shaft mouth, past the burning rock in the dark. Then there's light ahead: the Shine, and a dock with a boat waiting.]
+260 [N] Ya found the water already. Want me to take ya down again?
+900 [Pd] Okay. Bye.
+151 [P] Okay. Let's go.
+299 [P] Not yet.
+152 [P] Uh, not just now.
+9860 [Pd] You take me. Or me hurt you.
+9861 [Pd] Yes. Now go.
+7500 [Pd] Me kin. You take me.
+7501 [Pd] Me pay caps. You take me?
+7502 [Pd] Okay. Me pay five hundred.
+7503 [Pd] Me no have caps. Me come back.
+7300 [P] What roads?
+7301 [Pd] What bad roads?
+7302 [P] Is there a better way?
+7303 [Pd] You know good way?
+7304 [N] Down through the uranium dark, that'll cook ya slow, an' then the Shine past it, that green sea eats up-there flesh 'fore ya're halfway over. Us, neither one touches.
+7305 [N] So here's a kin's offer: I'll walk ya round the burnin' rock, the ways only we know, straight out to the water, an' pole ya over to the wreck myself. No shaft. No goo on your skin.
+7100 [P] Five hundred? You're robbing me blind.
+7101 [N] Robbin'? Walk it for free, then. The rock don't charge ya. It just cooks ya slow.
+7102 [P] Fine. Tell me the price again.
+### gccult |  =  | пол по прототипу: ?
+100 [D] You see a trog in flight-suit rags, hung with melted circuit boards like holy medals.
+101 [D] You see the star-priest, who would die on the fallen thing's hull before a stranger touched its heart.
+200 [N] Stop there, up-there folk! Ya stand in the star's shadow. It fell out of the High-Above all afire, an' the deep caught it, an' we been keepin' its faith ever since. Its heart ain't for outsiders. Turn back, 'fore it judges ya!
+210 [P] I am kin of the Belly. Your blood and mine ran from the same deep.
+220 [P] I know what the Shut Gate keeps. I am no grave-robber. I am an initiate of the same mystery you serve.
+230 [P] I don't want to defile it. I want to understand it. The star has knowledge in it that it *wants* read. Let me listen to its heart.
+240 [P] Uh, what is this place? What do you think the star really is?
+250 [P] Stand aside, or I'll put you aside.
+299 [P] Okay, okay. I'll go.
+211 [N] Kin. So ya are. We drifted far from the Belly, us keepers, but blood knows blood. Go on to the star's heart, kin, an' may it judge ya soft. It ain't judged me so.
+219 [P] Thank you.
+221 [N] Huh. Ya stood at the Shut Gate. Ya read what the deep keeps. Then ya ain't no grave-robber. Ya kin to us, medals or no. Go on. The heart's open to ya.
+231 [N] Mebbe. Mebbe it's been waitin' on somebody who'd listen. Go on, then. Listen good. An' mind close what it tells ya.
+232 [N] No. The star don't open its heart to the likes of ya. Ya see a prize, not a god. Get back from it!
+233 [P] Wait, let me put this another way.
+241 [N] A god. A god what fell out of the sky an' didn't die, only slept, down here in the deep where nothin' else can live. The old kin found it an' knowed it for what it was. It's kept us. Give us warm, give us a thing worth guardin' when the up-there give us nothin' but the runnin'. Whatever your book-words call it, to us it's the star, an' we're its keepers.
+242 [P] Huh. I see. Let me ask you something else.
+260 [N] Go on to the heart, kin. It's waitin' on ya. May it judge ya kinder'n it judged the rest of us.
+310 [N] [You reach for the words and the wrong ones come: salvage words. The Keeper hears them all.] Read it, ya said. Knowledge, ya said. Ya want it laid open an' wrote down, innards on a table like a beast at butcherin'. I know ya now! Get back from the star, an' don't ya ever say listenin' to me again.
+900 [Pd] Okay. Bye.
+9860 [Pd] Move. Or me move you.
+7500 [Pd] Me kin. Me from Belly too.
+### gcdatacan |  =  | пол по прототипу: ?
+100 [D] You see a black data canister in a shock-cradle. It looks worth dying over.
+101 [D] This is B.O.M.B.-002's flight recorder. Whether it's what you came for is another question.
+110 [D] You work the black box out of its cradle. It's dense and official-looking, the sort of prize a person could wave around. But the coordinates are in the core, not in this can. That makes it a very convincing thing to hand someone who doesn't know that.
+111 [?] You've already recovered the datacan.
+### gcdavid |  =  | пол по прототипу: ?
+100 [D] You see a man in Battalion armor with a lens eye and a steel jaw.
+101 [D] You see Captain Davidson, Presper's mute cyborg. He was sent ahead of you, and keeps finding you.
+110 [D] A figure steps out of the rock; it has been watching you for some time. Half his face is a dead man's, half a machine's, and he comes for you at an unhurried walk. Presper's hunter, Davidson, has found you.
+111 [D] Davidson is there again, with no fresh wound on him though you know you hurt him last time. He will keep finding you until one of you stops.
+120 [D] You put enough into him to drop any man twice over, and Davidson steps back behind the rock and is gone. He's not dead. He'll find you again.
+130 [D] This time you take him apart, and he goes down and stays down. Presper's hunter is dead. He won't be waiting at the end of the world.
+### gcdc1 |  =  | пол по прототипу: ?
+100 [D] The air turns rank here. Something large uses this place.
+### gcdc2 |  =  | пол по прототипу: ?
+100 [D] Deeper into the den. The walls are scored with gouges too high off the ground for comfort.
+### gcdc3 |  =  | пол по прототипу: ?
+100 [D] The nesting deep. Bones lie in drifts, and the smell is overpowering.
+### gcdcext |  =  | пол по прототипу: ?
+100 [D] The den mouth yawns in the canyon wall ahead, and the ground before it is beaten flat by traffic.
+### gcdock |  =  | пол по прототипу: ?
+100 [D] You see an old loading dock on the Shine, a rusty steam launch moored to it.
+101 [D] The launch rides low at her mooring, her boiler long cold. Finding a safe channel across the glaring Shine won't be easy.
+200 [N] The dock reaches out over the Shine. Somewhere across it, lost in glare and haze, is the wreck. The launch is your only way over. No one crosses the Shine on foot and comes back whole.
+210 [P] Cast off.
+211 [P] [Take the launch out and read the channel myself.]
+220 [N] No trog to walk you over, and no chart. The Shine shifts, bearing crust one hour, sucking goo the next, and you'll be steering by eye through radiation glare. Read it right and you'll raise the far shore. Read it wrong and you'll drift.
+221 [P] [Push off.]
+222 [P] ...Not like this. Not yet.
+240 [N] [You know the channel now. You pole the launch across true, and the far shore rises to meet you.]
+241 [N] [The kin poles the launch across the Shine, and you step off on the far shore dry and whole.]
+250 [N] [You read the current true and pole the launch for the far shore. You've made it across.]
+251 [N] [The channel you picked closes to sucking goo, the current takes the launch, and both shores fall away behind the haze. You are adrift on the Shine.]
+299 [P] [Leave the dock.]
+900 [Pd] Okay. Bye.
+920 [Pd] (Boat go on water. You have arms. You push boat, you go.) Me push boat across.
+### gcdockm |  =  | пол по прототипу: ?
+100 [D] The dock. Beyond it the Shine lies flat and luminous and wrong, and the far shore is a rumor.
+### gcelev |  =  | пол по прототипу: ?
+100 [D] You see the mine's cage elevator. It runs from rim to floor.
+101 [D] You see the mine elevator. It won't move until the mine's generator is running.
+102 [D] The elevator hangs on its cable, ready to carry you between the rim and the floor.
+103 [D] You see the mine lift. It runs between the yard and the workings below.
+104 [D] The lift hangs on its cable, ready to carry you between the yard and the workings.
+110 [D] You haul on the lever, but the cage doesn't so much as shudder. The generator that drives it is dead.
+120 [D] The winch takes up with a groan, the cage judders off its stops, and the mine elevator carries you along the canyon wall.
+111 [D] Not with a fight on your hands.
+121 [D] The winch takes up with a groan, and the lift carries you down to the workings.
+122 [D] The winch takes up with a groan, and the lift carries you up to the shed in the yard.
+105 [D] You see the office lift. It runs down to the staff shelter.
+106 [D] The lift is lit and waiting. It runs between the site office and the staff shelter.
+123 [D] The doors close, and the lift carries you down to the shelter.
+124 [D] The doors close, and the lift carries you up to the office.
+107 [D] The lift's panel is dark. Without the mine's generator running, it goes nowhere.
+112 [D] You press the button. Nothing lights up and the doors stay shut. The lift runs off the mine's generator, and that is dead.
+108 [D] You see the mine lift. It runs between the office and the mine below.
+109 [D] The lift hangs on its cable, ready to carry you between the office and the mine.
+125 [D] The winch takes up with a groan, and the lift carries you down into the mine.
+126 [D] The winch takes up with a groan, and the lift carries you up to the office.
+113 [D] Water has come up the shaft. This lift isn't going anywhere again.
+114 [D] You get the doors a hand's width apart. Black water stands in the shaft, a few feet below the floor. Something moves in it. You let the doors close.
+115 [D] You see the mine lift. It runs from the pump room down to the bottom of the mine.
+116 [D] There is power on the motor. The cable is tight as a bar: the brake has been set on the landing at the bottom.
+117 [D] The lift hangs on its cable, ready to carry you between the pump room and the river.
+118 [D] The lift stands on the bottom landing with its brake set. The brake lever is here, beside the cage.
+119 [D] You throw the lever. The winch strains, the cable hums and nothing moves. The brake is set on the bottom landing, and that is where you would have to let it off.
+127 [D] You lean on the brake lever until it gives.
+128 [D] The winch takes up with a groan, and the lift carries you down to the river.
+129 [D] The winch takes up with a groan, and the lift carries you up to the pump room.
+### gcghost |  =  | пол по прототипу: ?
+100 [D] You see a mine foreman's log terminal with a faintly lit screen.
+101 [D] The last log entries tell of a uranium crew that dug too deep.
+110 [D] The log runs for months and then stops cold.\n...vein's the richest any of us ever cut. Below the water table now. Generator's straining but she holds...\n...lost Okafor and two others in the flooded shaft. Something in the water. Big. We sealed it and kept digging. God help us, the ore was too good to walk away from...\n...the deep sickness is in half the crew. Hair, then teeth, then they stop being themselves. The old-timers down here, the ones born in the canyon, they don't take sick. They just watch us...\n...powered her down and ran. Whoever finds this: the mine is DEAD without the generator, and there's no getting deeper without it. And when you do get deeper... don't. Just don't. Nobody comes back whole.
+111 [D] The foreman's log, ending the same way it did before, with the generator off and a warning not to go any deeper.
+### gcglow |  =  | пол по прототипу: ?
+100 [D] You are in the Shine. The glow comes up through your boots, and your time here is being paid for.
+### gcgrave |  =  | пол по прототипу: ?
+100 [D] You see a grave marker, two boards lashed into a cross.
+101 [D] You see an open grave.
+102 [D] Words have been scratched into the crossbar, too worn to read.
+110 [?] The marker reads: NADIA. SHE READ IT.
+111 [?] The marker reads: ROLLINS. GOOD HANDS, BAD LUCK.
+112 [?] The marker reads: HAYES. THE DEEP TOOK HIS LEGS FIRST.
+113 [?] The marker reads: BRANDT. OWES ME 40 CAPS.
+114 [?] The marker reads: PIKE. YOUNGEST. SHOULD HAVE SENT HER HOME.
+120 [D] A grave, dug knee-deep and abandoned. The shovel is still stuck in the dirt.
+121 [D] There's nobody in it. Whoever dug it never came back to finish.
+### gcike |  =  | пол по прототипу: ?
+100 [D] You see a jittery ghoul standing very, very still.
+101 [?] You see Ike.
+102 [D] You see a wiry ghoul explorer frozen on the pressure plate of a landmine.
+110 [N] Oh, hey! Another living soul! I'm Ike. You gotta help me!
+111 [N] So are you going to help me out or what?
+112 [N] Landmine, remember? You said you were going to help me?
+113 [N] Thanks for the help! I thought I'd never get out of here. See you around!
+114 [N] Go away. You'll just get me killed.
+120 [N] Um, I've got a little problem with this landmine I'm standing on. If I move, boom! So, do you think you could help me out?
+121 [N] Well, it has at least one, and that's the only one that's important right now. So, can you help me out or what?
+122 [N] Oh, no. No, no, NO! The only other person in the Grand Canyon is a total goddamn moron! I'm doomed. Doomed! Get away from me!
+123 [N] About three weeks, I think.
+124 [N] Why you greedy bastard- oh, all right! Here, take my pack. I'm only being this generous because none of this stuff is good to me if I'm in a thousand little pieces.
+125 [N] Thanks! Uh, be really careful, okay?
+126 [N] Are you joking? I'm standing on a landmine! How can anyone forget something like that?
+130 [N] No... wait, *don't*-- *click*
+200 [P] What's wrong?
+201 [Pd] Uh... what wrong?
+202 [P] Goodbye.
+203 [P] Uh, what was the problem again?
+204 [P] The Grand Canyon has landmines?
+205 [P] All right, I'll try to help you.
+206 [P] I COULD help you, depending on how much you paid me.
+207 [P] How long have you been standing there?
+208 [P] No way. Goodbye.
+209 [P] Done. Now, let's have a look at that mine...
+210 [P] Forget it. Goodbye.
+212 [P] I'll try and disarm it.
+213 [P] I could disarm it, but first things first. What's your life worth to you?
+300 [P] Before you run off... you've explored the deep Canyon. Did you ever see anything... strange down there?
+301 [N] Strange? Hell, buddy, the deep Canyon's a bad dream, but *one* thing sticks with me. East of here, way down in the rock, there's a gate, an old blast-gate, barred up tight.
+302 [N] Wait... you've *been* down there? Past the gate, and you're still breathing? Then you *know*. I'm not crazy! All those named graves, and the pale folk squatting on the whole business. Something real bad happened at that gate a long time ago, buddy. ...I am going to go be somewhere with no gates in it. Anywhere. Bye!
+303 [P] Okay, where exactly is this gate?
+304 [N] East, and *down*, deep past the old workings, further than any salvager with sense will go. You'll know the pale folk when you meet 'em. Whatever you do, don't lie down and sleep down there! I heard the pale folk don't much like visitors who nod off. Draw your own conclusions.
+305 [P] Thanks, Ike. Watch your feet.
+310 [N] Oh, hey! Another gh... one of *us*! Oh, thank whatever's listening. I'm Ike. Look... look at my foot, friend. Landmine. Three weeks. You can't leave one of your own standing on a landmine, that's got to be a rule somewhere! You gotta help me!
+311 [N] Oh, hey! A living... *wow*, you're big. Big and, and probably real sturdy, right? Practically mine-proof, I'd wager! I'm Ike. Look, my foot, there's a landmine under it, been three weeks. Somebody built like you could fix this easy. You gotta help me!
+29001 [D] You disarmed the landmine trapping Ike.
+900 [N] Don't. Don't don't don't *don't*. Friend. *Friend*. Look at my face, not at my foot, at my *face*, that's it, good, good. Now. There is a bad thing under my boot. If you touch the bad thing, or you touch *me*, or you bump me, or you hug me, and I can see you thinking about hugging me, then Ike goes away forever and so do you. So here is what you are going to do, and it is the most helpful thing anybody has ever done for me. You are going to walk away, slowly, and you are going to find somebody clever, and you are going to bring them here. Can you do that? Please say you can do that.
+901 [Pd] [You are actually very good with small fiddly things. Your hands are steady and you do not get frightened.] Me good with fiddly things. Me try?
+902 [Pd] Okay. Me go get someone. Me be quick! [You walk away slowly, like he said.]
+903 [Pd] Okay. Bye.
+7500 [Pd] Ike, what you see down deep?
+7501 [Pd] Where gate?
+7502 [Pd] Okay. Bye, Ike.
+7503 [Pd] You give me stuff. Then me help.
+7504 [N] What? You want... fine! Fine! Take the pack, take all of it. Just don't touch me. And don't touch the foot.
+7505 [Pd] Boom thing gone. Bye, Ike.
+7506 [Pd] No! Me help!
+7300 [P] What's past the gate?
+7301 [Pd] What past gate?
+7302 [P] Was anyone else down there?
+7303 [Pd] Anybody down there?
+7304 [N] Past it, I only looked the once and then I *ran*, there's graves. Hundreds. Thousands! All marked with a name, and every name a topsider's name, not a one of 'em belonging to those, y'know, cave-people.
+7305 [N] The whole time I was down there, pale things watching me out of the dark. Green eyes! Whatever those pale folk are sitting on down there, it's got an awful lot of dead topsiders in it.
+### gcldgbot |  =  | пол по прототипу: ?
+100 [D] You see a service bot.
+101 [D] You see an old service bot. The badge on its chest says "Lodge Staff."
+110 [+/F] Welcome to the North Rim Lodge. Do you have a reservation?
+111 [?] The fires are laid. They will be lit when the guests arrive.
+112 [?] The next car from the South Rim is late.
+113 [?] The caretaker is in the cellar. Please wait.
+120 [F] That is the caretaker's log. Will the caretaker be up for dinner?
+### gcldglog |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### gclure |  =  | пол по прототипу: ?
+100 [D] You see a holodisk propped against the hull, much too clean to have lain here since the crash.
+101 [D] Someone who wasn't down here left this holodisk in your path. Who carried it across, and why?
+200 [N] [The message plays. A friendly, reasonable voice, unnamed, calling itself "a friend who came before":] "If you're hearing this, you made it further than most. Good. Then listen. The core is the whole game. Everything you came for is in it. The coordinates, the payoff. Bring the reactor up, jack in, pull the data, and get out of this canyon fast. Don't hang around, don't get sentimental about the place, don't trust the deep folk further than you have to. Get the data topside where it can do some good. Go get it. We're rooting for you."
+210 [P] ...No. Nobody "came before" and left a clean holodisk propped at eye height. This was planted. For me.
+220 [P] I know this hand. It's the same silk that caravan snake Renner used on me at the rim. This is Battalion.
+230 [P] Marsh's people found the deep folk "rooting for them," too, right up until they died in the canyon. This isn't advice. It's bait.
+240 [P] Sound enough. The data's the prize. Power the core, take the coords, get out. Let's go.
+299 [P] [Leave it.]
+250 [N] [You strip the friendly voice away and read what's underneath it, plain as a boot-print.] They can't cross the Shine. They've tried, and it's killed the men they sent. Oh, they found a deep-one who'd carry a holodisk across the water for the right price. But a trog can leave a note on a rock; it can't power up a dead reactor and pull the coordinates out of its rotten brain. That takes hands, and a head, and a whole lot of training. // Get me to do the one thing they can't buy a body to do, carry the prize up out of the one place they can't follow, and walk it right into their guns at the mouth. "Get out fast, don't hang around", because they'll be waiting, and they don't want me rested or ready when I get there. // Fine. I'll get the core. I need it more than they do. But I'll come up that mouth knowing exactly who's standing in it... and this time the surprise is mine.
+260 [N] [A friend who came before, you decide. You pocket the advice: power the core, take the coordinates, get topside fast. You press on toward the wreck's heart.]
+270 [N] The planted holodisk. You know its real message now. Do the Battalion's digging, then die carrying the prize back to them.
+271 [N] The holodisk's friendly, reasonable voice, telling you again to get the data and get out fast. It sounds like good advice. That's the point of it.
+900 [N] [There is a note, folded neat and left where you could not miss it, built to steer the reader somewhere they should not go.] [It is a very good forgery.] [It is also, from where you are standing, a piece of paper with marks on it.] [You put it in your pocket and carry on.]
+901 [Pd] [You put the paper away and wander off.]
+### gcmach | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] Someone just threw a bicycle down the canyon.
+110 [D] A sour reek hangs in the stale air of this hole, the musk of ghoul. Something has been denning down here.

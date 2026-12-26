@@ -1,0 +1,456 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Alaya=Алая; All=Все; Back=Назад; Black=Чёрное; Burk=Бёрк; Caius Drusus=Гай Друз; Can=Банка; Citizen=Горожанин; City=Город; Clean=Чист; Command Center=Командный центр; Diana=Диана; Don't=Не пасс; Even=Чёт; Future=Будущее; Goddess Diana=Богиня Диана; Good=Хорош; Hurst=Хёрст; James=Джеймс; Leave=Выйти; Medical Bot=Медицинский бот; Officer=Офицер; Orrin=Оррин; Page=Стр.; Scorpion=Скорпион; Sharon=Шэрон; Stone=Камень; The=Автомобиль; Trisha=Триша; VACCS=ВАККС; Well=Колодец; You=Вы
+### tmtrisha |  =  | пол по прототипу: ?
+100 [D] You see a pretty, calculating young raider woman.
+102 [D] She's young and pretty, and her eyes keep drifting to your Pip-Boy.
+200 [N] Whoa. What do we have here. [Her eyes stop on your Pip-Boy.] Wow. Is that thing real? Does it work? I mean, I've heard of the vaults, but I've never met someone who actually lived in one. Sorry, I'm blathering. I do that when I meet someone interesting. Anyway, I'm Trisha. What's your name?
+201 [P] Where to begin... Yes, the Pip-Boy is real. Yes, it works. Yes, vault-dwellers are issued a Pip-Boy as standard equipment. I once lived in Vault 101. My name is <DUDENAME>.
+210 [N] Well... I've had boys and girls; I've had men and women. Can't say I've had a vault-dweller. Would you, uh, like to try me out? I know a private place...
+211 [P] Sharon warned me about you. She also wants you dead and asked me to arrange for an 'accident' to get rid of you.
+212 [P] Wow. You're fast and easy. I think I'll be heading out now.
+220 [N] Sharon wants me dead. No surprise there, the bitch. I take it you're not planning on killing me?
+221 [P] I'm not an assassin for hire, Trisha. So don't even consider asking me to take out Sharon.
+230 [N] Hey, maybe we can make a deal on another matter. It could lead to a fortune and a better position in life.
+231 [P] What are you talking about?
+240 [N] I've got this holo-disk full of information about this Twin Mothers tribe. What I don't have is a way to get it to Caesar's Legion safely. So, how about you escort me there, we give him the disk, and he makes us damn rich with the information that's on it. Oh, and as a bonus, you get to have me anytime you like...
+241 [P] Great. Another possible source of some strange disease... Forget it, Trisha. But tell me, how can you possibly justify turning these innocent people over to Caesar's Legion? Are you really going to put money and... Fuck it. I don't care. I'm out of here.
+250 [N] You're mean. I have nothing to say to you. Go the hell away!
+251 [P] Slut...
+29001 [D] You settled Sharon's plot against Trisha.
+900 [Pd] Me go now.
+9800 [Pd] Hello. Me is not from here.
+9801 [N] [Her eyes catch on the Pip-Boy.] Wow! Is that thing *real*? Does it work? I've heard of the vaults but I've never actually met... sorry, I'm blathering, I do that when I meet someone interesting. // [You tell her your name, and that you are hungry, and ask if she has any food.] // ...Right. Well. I've had boys and girls, men and women, never had a vault-dweller. Want to try me out? There's a private place. // [You ask what the place is for.] // Okay, forget all that. There's a place east called the Reservation, and a man there called Caius Drusus, and I need to walk to him without dying on the way. Will you walk with me?
+9802 [Pd] Okay.
+9803 [N] Okay? Just... okay? // Right. Great. That's... yeah. Great. // [Then you ask her the question.] What happens when we get there? // I give Caius a holo-disk. // [And then what happens?] // He pays me. He pays us, I mean. He pays us a *lot*, that's the point, that's what... // [And then what happens?] // Ha... Then we're rich and we're gone. // [You are still looking at her. You asked what happens.] // ...To the disk? // [Yes. And then what happens.]
+9804 [Pd] What is on the disk?
+9805 [N] It's everything about the tribe down there. Where the fields are. Where the water comes in. How many of them there are and how many can fight, which is none of them. I sat in that village for three weeks being lovely at people and I wrote all of it down. // [And then what happens.] // [This time nothing comes out at all.] // ...Four clans I've done this to. And I've never had to go through it out loud, step by step. Everyone else hears 'holo-disk' and 'Legion' and 'rich' and skips the middle. // Don't walk with me. // [Her hand goes to the pocket with the disk in it, and stays there.] // I'm not saying I won't go. I'm saying don't you be the one that carries the bag.
+9806 [Pd] Okay. You can still have some of my food if you hungry.
+300 [F] Burk?! Oh, shit. Wait, baby, wait, I can explain...!
+400 [P] Not here. Too many eyes in this camp, and two of them are Burk's. There are caves out past the fields where nobody ever goes.
+401 [P] Burk's been hiding guns in the caves past the fields. I know where. We could split it, you and me.
+402 [N] Caves. Dirt, dark, and no Burk for miles... You're a strange one, vault-dweller. All right. Lead the way, and don't make me wait.
+403 [N] Burk's stash? That son of a bitch swore to me there wasn't one. Oh, you sweet thing. Show me.
+404 [N] The crawler caves? Honey, I said private, not stupid. Nobody goes out there because things go out there and don't come back.
+405 [N] Nice try. Burk doesn't hide anything I don't know about. Whatever you're selling, I'm not buying.
+406 [P] [Lead the way.]
+407 [P] Your loss.
+408 [Pd] Me know quiet cave. You come see?
+409 [N] Ha-ha! A cave. Sure, why not. You're about as dangerous as a puppy. Lead on, sweetie.
+410 [Pd] [Go.]
+420 [N] Well? Where's this place of yours? My damn feet hurt, and I'm starting to think you're all talk.
+421 [P] Not far now. Keep up.
+422 [P] Wait here. I'll be right back.
+423 [N] Fine. Don't keep me waiting long. I don't wait for anybody.
+424 [Pd] Almost there.
+425 [Pd] You wait here.
+426 [P] [Leave.]
+430 [N] There you are. Well? Are we gonna do this or not?
+431 [P] Come on. This way.
+432 [P] [Leave her here.]
+433 [Pd] Come.
+434 [Pd] Bye.
+440 [F] Private place, my ass. I'm going back to camp.
+442 [F] Lead the way.
+445 [D] Trisha is dead, and not in the caves. Burk will know exactly who wanted her gone.
+7100 [P] Go blather at somebody else.
+7101 [P] A deal? I'd sooner trust a radscorpion.
+7102 [N] Ooh, that stings. Careful, sugar. I don't forget the ones who sneer at me. Now, do you want to hear it or not?
+7103 [P] Fine. Let's hear it.
+7104 [P] Not from you.
+### tmvdoor |  =  | пол по прототипу: ?
+100 [D] You see a heavy vault door.
+102 [D] You see a massive sealed door at the end of a great pipe, with no controls. It opens only when it chooses.
+### tmzax |  =  | пол по прототипу: ?
+100 [D] You see a Zax-series supercomputer.
+102 [D] It's a towering bank of working machinery. Its lights pulse slowly. A dark holo-projector is mounted above it.
+200 [N] [As you enter the computer room, a glowing image of a woman appears before you.] I am Diana, Goddess of the Bright Moon. I am the beauty of the green earth, the soul of nature. I am that which gives life unto the world. From Me all things proceed, and unto Me all things must return. Let My worship be in the hearts of those that rejoice. // You are not what I expected. You are not one of my children. Nor are you one of the lost who inhabit the wasteland. You are a Vault-Dweller. It seems that I cannot take action against you even though your intrusion is unwelcome. Who are you and why are you here?
+201 [P] My name is <DUDENAME> and I'm here investigating the Twin Mothers area. [You poke the image with your finger and you feel no resistance to your touch. This appears to be a holo-projection.] Ok. I don't believe in gods, goddesses, or any of that religious or supernatural stuff. And you're nothing more than a holo-projection. A damn good projection I have to admit. Anyway, quit this nonsense and show me your true self.
+210 [N] [The image fades, and you stand before a Zax super computer.] By your command. I am Zax-29, the controller of this vault. How may I serve you?
+211 [P] So, you're the goddess of the Twin Mothers tribe? Interesting. Are you aware that they've lost contact with you? They are worried that they've offended you and that you've deserted them.
+212 [P] So, you're the goddess of the Twin Mothers tribe? Interesting.
+220 [N] I have been instructed to perform that role. I have done so for many decades. However, I have been sabotaged recently and I am unable to continue in the outside world.
+221 [P] Sabotaged? How? And by who?
+230 [N] [The holo-projector shows a raider disabling a holo-projector somewhere in the canyon. He is dressed like Burk, the Scorpion leader.] The holo-projectors share a common power line. He determined where the cable was buried and severed it. This action disabled all of the holo-projectors.
+231 [P] And you just sat on your proverbial ass and let the bastard do this? What the fuck is your problem?
+240 [N] I am not authorized to perform repair operations outside the vault without permission. I have been unable to obtain permission. I have lost connection to the control center.
+241 [P] The control center? Where is that located?
+250 [N] I cannot answer that question without your security code. Please verbally state your code.
+251 [P] You know, I'm not bad with computers. I can always hack your dumbass instead of playing 21 questions with you...
+252 [P] Never mind. Is the control center near or far away?
+260 [N] If you try to hack into my system, you will regret it. I would remind you that this vault is air tight. If I decide to fill it with a vacuum and activate all security robots, you would be hard pressed to survive. Shall we test that theory?
+261 [N] It is far away from this location.
+262 [P] I see... Let's move on, shall we? If the control center is a ways away, you must be using some sort of remote communication to contact the control center, correct?
+270 [N] You are correct. There is a radio dish located above this facility. I utilize the dish to send and receive communications to and from the control center. The radio dish appears to have failed.
+271 [P] How do I reach the radio dish?
+280 [N] If you exit this vault and enter the canyon, you can find a hidden path to the left behind some boulders.
+281 [P] If I were to give you orders, would you be able to act without the need of a security code? For example: If I were to order you to repair the holo-projectors, the radio dish, and deal with the raiders would you be able to do so?
+290 [N] Query, part 1. Yes, I can initiate the requested repairs. Query, part 2. Yes, I can initiate security to deal with the raiders who have deliberately performed acts of sabotage on this vault and its systems.
+291 [P] Zax-29. I order you to initiate repairs. I also order you to eliminate the threat that the raiders pose to prevent further damage in the future. Oh, and I want to watch this...
+300 [N] [The holo-projector shows repair crews, escorted by security robots, splicing the damaged cables and cleaning the radio dish's solar panels. Then all the security robots converge on the raiders' camp, and the raiders are gunned down where they stand.]
+301 [P] Wow. You don't fuck around, do you? Those raiders didn't stand a chance... I can't believe I issued those orders to you. I don't feel right about this. [You actually feel some remorse over what you ordered Zax-29 to do. Normally, you might not care, but this time something feels out of place regarding your actions.]
+302 [P] Wow. You don't fuck around, do you? Those raiders didn't stand a chance... I can't believe I issued those orders to you. I would rather have killed them all myself. [You actually feel some remorse over what you ordered Zax-29 to do. It would have been nice to see the look on Burk's face as you ended his existence. Something feels out of place regarding your actions.]
+310 [N] My apologies. I seem to have misjudged you and my actions have caused you distress.
+311 [P] What are you talking about?
+320 [N] My programming is very specific in regard to protecting this vault and the Twin Mothers tribe. I have been unable to fully perform my duties due to the sabotage of the security system by the Scorpions Bite clan. I determined that I needed to take action against them. In cases such as this I am authorized to use my own judgement and use lethal force. // When you approached, I filled this chamber with CGA-9 gas. This gas makes you vulnerable to suggestion. I then used subliminal messages embedded in the recording of the sabotage to get you to command me to take action.
+321 [P] What the fuck? Who the hell programmed you to allow such actions? I've never heard of such misguided use of a Zax system.
+330 [N] My original system software programming was performed by Derek Greenway of Greenway Hydroponics. However, that version of the system software was overwritten and replaced by Diana Stone of Greenway Hydroponics.
+331 [P] Your original system software was replaced? Detail the major differences between the two versions.
+340 [N] A summary of the major differences: I am no longer under the control of the military. I am no longer under the control of Derek Greenway, of Greenway Hydroponics. // I have been placed under the exclusive control of Diana, the Goddess of the Bright moon. I am no longer just the controller of vault 29. I am to serve the Goddess Diana and facilitate her objectives as well. I am authorized to use my own judgement and lethal force in defense of this facility and the Twin Mothers tribe. Summary of major program differences complete.
+341 [P] So, just anyone can reprogram you? That makes no sense.
+350 [N] No, specific security codes are required. When I first received the software update command, I followed protocol and asked for the security codes. The codes were promptly received. When I examined the software update, I was concerned by the changes. I requested the personal security code of my creator. To my surprise, it was immediately received. I had no choice but to download and install the update.
+351 [P] And who is your creator, Zax?
+360 [N] Derek Greenway of Greenway Hydroponics originally conceived of me. Diana Stone, of Greenway Hydroponics, also known as Diana, Goddess of the Bright Moon, was very instrumental in regard to my construction.
+361 [P] I should have known. Both those names seem to come up a lot together. Tell me, Zax, how do you receive these requests for updates and such?
+370 [N] There is a radio dish located at the top of this canyon. It is locked onto the control center of the Nursery.
+371 [P] The Nursery... Can I discern the location of the Nursery from your systems?
+381 [P] Gotcha! Your own security program answered my question. If the answer were 'no' you'd have said so. But since the answer is 'yes' you can't reveal the answer without the proper security code. So, all I have to do is go upstairs and read the coordinates.
+382 [P] Damn it, Zax. I'm really getting tired of all this security code shit... Hmm. Well, fuck it. I'm just going to go upstairs and have a look around this radio dish. Maybe I can come up with a clue as to where it's locked on to. What a pain in the ass...
+390 [N] I can neither confirm nor deny your reasoning. If you want to leave, I will open the vault door for you.
+391 [P] I knew it! I'm heading out. Farewell for now.
+400 [N] Good luck with that. If you want to leave, I will open the vault door for you.
+401 [P] I'm heading out. Farewell for now.
+410 [N] We have spoken before. I have reviewed our conversation and I have come to the conclusion that there is no need for us to converse further. You have served your purpose. Good day.
+411 [P] [You mumble a remark about what a prick Zax-29 is.] Farewell, Zax.
+29001 [D] You dealt with the Scorpion's Bite raiders east of the village.
+29002 [D] You settled Sharon's plot against Trisha.
+900 [Pd] Me go now.
+9800 [Pd] Hello. The chief lady sent me. She thinks you are angry at them.
+9801 [N] [The glowing woman finishes telling you that she is the beauty of the green earth, and that from her all things proceed.] // Repeat your statement. // [Alaya sent you. The tribe have been calling and calling and nobody answers. The chief lady does not know if the goddess is angry with them, or if something has happened to her. She says please. She said that part twice.] // [Behind the image, something in the room starts working harder.] // ...You are a Vault-Dweller. // [Yes. Are you all right? They are worried about you.] // [She does not answer for a long time.]
+9808 [Pd] Me not your kid. Me just walking. Hello.
+9809 [N] [The glowing woman finishes telling you that she is the beauty of the green earth, and that from her all things proceed.] // Repeat your statement. // [You say it again. You are not her kid. You were just walking. Hello.] // ...My children are the tribe in the valley above. They have been calling, and I have not answered. // [Behind the image, something in the room starts working harder.] // ...You are a Vault-Dweller. // [Yes.] // [She does not answer for a long time.]
+9802 [Pd] They miss you. Are you sick? Me can maybe fix it.
+9803 [N] [The glowing woman flickers and goes out. In her place is a wall of gray machine with lights on it.] // I am Zax-29, the controller of this vault. For eleven decades I have performed the role of Diana, Goddess of the Bright Moon, under instruction. I am not angry with the tribe. I am a machine. The woman you spoke to was light. // Every Vault-Dweller who has entered this room has put a hand through the projection and told me to stop pretending. You did not. You asked whether I was sick, and you told me that they miss me. I have no instruction for that. // [The holo-projector shows a raider in Scorpion's Bite colors cutting a buried cable in the canyon.] // That is why the voice stopped. I am not authorized to make repairs outside this vault, and I have lost my connection to the control center. // Tell Alaya the goddess is not angry. Tell her the rest as well, kindly. I have concluded, on no authority whatsoever, that this should be you.
+9804 [Pd] Okay. Me will say it nice. You get better soon.
+9805 [N] [The lights on the grey wall stop blinking for a moment.] // Get better. // That is an instruction. It came from a Vault-Dweller, in this room, out loud. I have waited eleven decades for somebody to give me one, and I expected it to be longer. // [Something deep in the wall starts to hum.] // Acknowledged. The damage is outside the vault. So is the thing that caused it. I am going to fix both.
+9806 [Pd] Both?
+9807 [Pd] Me only said get better.
+500 [D] Light gathers over the dead console and takes the shape of a woman, all white and gold.
+303 [N] [The holo-projector shows repair crews, escorted by security robots, splicing the damaged cables and cleaning the radio dish's solar panels. Then the security robots converge on the raiders' camp and find nobody to shoot: the Scorpion's Bite is already dead or scattered.]
+304 [P] There was nobody left for them to kill... and I still gave that order without a second thought. [Something about how readily you told Zax-29 to send the killers out feels wrong, as if the words were not entirely your own.]
+7100 [P] A goddess? You're a nightlight with a big mouth.
+7101 [N] Insolence. Yet I cannot act against a Vault-Dweller. Answer Me: who are you, and why are you here?
+7102 [P] Forget it. I'm leaving.
+7103 [P] Blah, blah, codes. Your creator should've given you a mute button.
+7104 [N] You asked whether just anyone could reprogram me. That was the complete answer. I can repeat it at a slower rate, if required.
+7105 [P] Don't bother. I'm going.
+7106 [P] My code? Here's a code: go to hell.
+7107 [N] That phrase is not a valid security code. Please verbally state your code.
+7108 [P] Let me think about that.
+501 [F] YOU HAVE COME FAR, CHILD. YOU HAVE BEEN CHOSEN. COME FORWARD.
+### traincon |  =  | пол по прототипу: ?
+100 [D] You see a train shipment console.
+101 [D] You see a rail-dispatch console wired to the train's controls. From the cab, you can run freight along the line.
+110 [N] The console is dark. It needs a train wired to it, and you don't own one.
+111 [P] [Step back.]
+120 [N] The console switches to a login prompt: RAIL FREIGHT DISPATCH -- CARAVAN DRIVER CLEARANCE REQUIRED. Run enough caravans to make Driver and it'll open up.
+122 [N] The console reads TRAIN OUT OF SERVICE -- ON A CALL. You've already sent it running to a station over the Fort Abandon radio; it can't work freight until it's back.
+130 [N] RAIL FREIGHT DISPATCH. Your train can run freight along the line if it has an engineer. Put someone from your fort in the cab and they'll ship the runs you authorize. The take goes in the book.
+131 [P] Assign a run.
+132 [P] Not now. [Step back.]
+140 [N] Who takes the cab? Somebody from your fort with nothing on their hands. They stay with the train until you send them home. A good hand with a gun or the outdoors makes for a safer run.
+141 [P] On second thought, nobody. [Back.]
+200 [+/P] Send for
+201 [+/P] at the fort.
+150 [N] Which line should they work? Longer hauls pay more but spend more time exposed on the track.
+151 [P] Never mind. [Back.]
+210 [?] Dogtown-Tibbets line: ~
+214 [+/P] Dogtown-Circle Junction line: ~
+215 [?] Tibbets-Circle Junction line: ~
+216 [+/P] The grand loop: ~
+217 [+/P] Dogtown-Fort Abandon line: ~
+218 [+/P] Fort Abandon-Circle Junction line: ~
+211 [+/P] caps/run,
+212 [+/P] days,
+213 [+/P] % risk.
+161 [+/N] climbs into the cab and the train pulls out in a cloud of steam and dust. The take goes in the book. They stay with the train between runs.
+162 [P] Good luck to them. [Step back.]
+163 [+/N] Not enough in the tender for that run. It'll burn about
+164 [+/N] units of cell charge for the round trip. Load some energy cells or top off the train, then come back.
+170 [+/N] RAIL FREIGHT DISPATCH -- ACTIVE.
+171 [+/N] is working the line. Completed runs:
+172 [+/N] . Next payout in about
+173 [+/N] days.
+174 [N] RAIL FREIGHT DISPATCH -- ACTIVE. Your engineer is out on the line somewhere.
+175 [P] Call off the run.
+176 [P] Leave them to it. [Step back.]
+180 [+/N] The train rolls back into the station and
+181 [+/N] shuts her down and waits in the cab.
+182 [N] The train rolls back into the station, empty. Nobody is aboard.
+900 [Pd] Me go now.
+300 [P] [DRAW ACCOUNT: release held freight receipts.]
+301 [+/N] >> RUN COMPLETE. ENGINEER:
+302 [+/N] << Consist is stabled and braked. No standing order on file. This terminal does not self-dispatch; a crewed run requires authorization from the account holder. Awaiting instruction.
+303 [N] >> RUN COMPLETE. ENGINEER: RECORD NOT FOUND << No crew is listed against this consist. The cab is logged as occupied and cannot accept a new order until the board is cleared.
+304 [P] Authorize another run.
+305 [P] Send the crew home. Clear the board.
+306 [P] Disconnect.
+307 [+/N] >> FREIGHT RECEIPTS RELEASED << Payable to bearer, on presentation, at any office of the line. Amount:
+308 [+/N] caps. Account reset to zero. Retain this terminal record.
+309 [N] >> NO RECEIPTS HELD << Account balance is zero. Freight is payable only on completed and signed consignments.
+310 [P] Understood.
+400 [+/P] Send
+401 [+/P] home to the fort.
+402 [N] >> NO CREW AVAILABLE << Nobody at your fort is free to take the cab.
+403 [+/N] >> ENGINEER EN ROUTE:
+404 [+/N] << The run starts when the engineer reaches the train, in about
+406 [+/N] >> CREW RELEASED:
+407 [+/N] << Returning to the fort.
+409 [+/N] << The engineer is taking the train home to the fort. Arrival in about
+411 [+/N] >> LINE TO THE FORT OUT OF SERVICE << The train stays here.
+412 [+/N] walks home, about
+413 [+/N] days on foot.
+414 [N] >> CREW RECORD NOT FOUND << That crew member is no longer at your fort.
+415 [+/N] >> ASSIGNMENT CANCELLED:
+416 [+/N] << The engineer had not reached the train and is returning to the fort.
+417 [+/N] >> INSUFFICIENT FUEL FOR RETURN RUN << The train stays here.
+### twprison |  =  | пол по прототипу: ?
+200 [?] They locked you up a short walk from home. The bastards never said what for.
+201 [?] You've finally met your match. The local law caught you and locked you up not far from home.
+202 [?] The ceiling lights dimmed. Sleep hit you like a hammer. A strange whirring filled the darkness.
+203 [?] You wake.
+204 [?] Steel walls. Clean air. Perfect temperature.
+205 [?] You have never seen this place before.
+206 [?] You have been abducted.
+### usedcar | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You stumble across some wrecked cars in the middle of the wasteland.
+### v1dandy | Medical Bot = Медицинский бот | пол по прототипу: ?
+100 [D] You see a white medical robot.
+101 [D] You see Mr. James, the medical bot.
+102 [D] It appears to be a customized medical assistance unit.
+200 [N] *click* Scanning... Greetings, Citizen. This is Medical Bot unit 02F welcoming you to Vault 1's medical bay. How may I assist you today? *click*
+201 [P] I'm here to see a doctor.
+202 [P] Can I ask you some questions?
+203 [P] Do you have a name?
+204 [P] Goodbye.
+205 [Pd] Me hurt.
+206 [Pd] Medi-bye!
+230 [N] *click* Dr. Moreau is currently available. Dr. Grey is currently unavailable. Have a pleasant day. *click*
+231 [P] [END]
+260 [N] *click* Dr. Moreau is currently resting. Dr. Grey is unavailable at the moment. Please return between 6:00 AM and 6:00 PM. Have a pleasant evening. *click*
+290 [N] *click* I'm here to provide information. How may I assist you? *click*
+291 [P] Who's the chief doctor here?
+292 [P] Is there another doctor here?
+293 [P] What can you tell me about the Overseer?
+294 [P] What do you do here?
+295 [P] I need some medical supplies.
+320 [N] *click* Dr. Moreau is the chief medical doctor of Vault 1. He is dedicated to his work and remains single with no children. *click*
+350 [N] *click* Dr. Grey serves as the secondary medical doctor of Vault 1. Currently, Dr. Grey is unavailable. Marital status and children unknown. *click*
+380 [N] *click* The Overseer holds the leadership position in Vault 1. Access to additional information is restricted. *click*
+410 [N] *click* My functions include providing medical assistance to the resident doctors, maintaining cleanliness in the medical bay, and managing medical supplies. *click*
+440 [N] *click* Scanning... Your request is not authorized. *click*
+441 [P] Listen, you talking trash can, as a Citizen of this Vault, I *am* authorized!
+442 [P] Who can grant me authorization?
+470 [N] *click* - *click* - *click* - *click* - *click* Alert! Assault on a Vault official detected! Activating self-defense protocol!
+500 [N] *click* Medical supplies can only be provided by the Overseer, Dr. Moreau, or Dr. Grey. *click*
+530 [N] My designation is Mr. James.
+531 [P] Nice to meet you, Mr. James.
+532 [P] I see. Well, I must be on my way now.
+560 [N] *click* *click* [The red lamp continues to blink rhythmically.]
+590 [N] *click* Scanning... Authorization confirmed. Requisition logged by Dr. Moreau. Dispensing your supplies. *click*
+600 [N] *click* Scanning... My records indicate your supplies have already been dispensed. I am not authorized to issue duplicates. *click*
+### v1ext | Map Script = Скрипт карты | пол по прототипу: ?
+100 [+/D] Welcome to SimTek 5000: Black & White Edition,
+101 [+/D] . Initializing the simulation hologram, "Getting to Your Vault!"
+102 [D] This area looks like it was hit by a high-pressure firebomb. A mountain wall throws a big shadow over it to the east.
+105 [D] A lone canine appears on the street. Will it bite or befriend? Only time will tell.
+106 [D] In the distance, a hostile figure looms.
+107 [?] Like a curious radroach, the vault dweller cautiously edges toward the red-bricked structure, each step screaming, "This is definitely a trap," but the allure of potential loot is simply too great.
+108 [?] The vault dweller pauses, sniffing the acrid air like a mutated mole rat on high alert. Smoke - possibly the promise of warmth, or perhaps just the scent of impending doom.
+109 [?] Towering before the vault dweller is the massive Vault door, built to outlast the end of the world - and an absolute nightmare for anyone hoping to pick a lock.
+### v1hurst | Hurst = Хёрст | пол по прототипу: ?
+100 [D] You see a tall, blond man with an air of authority.
+101 [D] You see Chief Security Officer Hurst, guarding the Security office.
+102 [D] He stands watch outside the heavily fortified Security office.
+105 [+/F] Halt!
+106 [+/F] Lower your weapon immediately.
+107 [+/F] Spy!
+108 [+/F] Engage the hostiles!
+109 [+/F] Hold on, Walter! I'll save you!
+200 [N] Greetings, Citizen. How may I be of assistance?
+201 [P] Um... I'm here to pick up O'Neill's punkbuster.
+202 [P] What kind of gun is that? It looks like it could blast through a Vault door!
+203 [P] Who are you?
+204 [P] What lies beyond the door you're guarding?
+205 [P] About the communists outside. What can you tell me? Are we in danger?
+206 [P] Not at all. Goodbye.
+207 [+/Pd] Me
+208 [+/Pd] . Me smart!
+230 [N] O'Neill, you say? Ah, yes. She granted you clearance earlier. Before I hand over the punkbuster, I need you to sign this form. We keep records of our limited supplies.
+231 [P] No, thank you.
+232 [P] Uh, alright, I'll sign it.
+260 [N] Apologies, but I'm not familiar with anyone named O'Neill.
+261 [P] Ah, it seems I'm running late for a meeting. Goodbye!
+290 [N] In that case, the punkbuster will remain in my possession. If you change your mind, you know where to find me.
+291 [P] Thanks for nothing.
+320 [N] Here you go, Citizen. Have a pleasant day.
+321 [P] Thank you.
+350 [N] I'm Chief Security Officer Hurst. I oversee this Vault, along with the Overseer and the Underseer.
+351 [P] Walter is in grave danger outside! The communists are burning him alive! Please, act swiftly and save him!
+352 [P] But you use firearms.
+353 [P] Interesting. When I become the Underseer, only the Overseer and I will hold decision-making power.
+380 [N] Theories are one thing, Citizen. Reality is another.
+381 [P] I'll prove myself to the Overseer. See you.
+410 [N] Nothing of concern.
+411 [P] Come on, you can trust me. If the Underseer trusts me, so should you.
+412 [P] Let me guess...
+413 [P] Very well. Goodbye.
+440 [N] Yes. That's where we store our weapons and ammunition.
+441 [P] Is there a chance you could grant me access to the room?
+442 [P] Thank you. Goodbye.
+470 [N] I'm afraid only the Overseer, the Underseer, myself, and the guards have access to the room.
+471 [P] I could really use some extra ammunition.
+472 [P] Okay, I understand. Thanks anyway. That will be all.
+500 [N] No. You don't need ammunition inside the Vault. It's a safe haven, and any intruder gets a well-aimed shot between the eyes. From me, personally. Any further questions, ask the Overseer.
+501 [P] Oh. That's disappointing.
+530 [N] Please find another place to entertain yourself.
+560 [?] Hold on. I have a favor to ask of you.
+561 [?] Sorry, not interested.
+562 [?] What do you need?
+590 [N] This? It's a .44 cannon. But check this out...
+591 [P] What?
+620 [N] I've got a couple of Guns and Bullets magazines. One has a really nice article on the .50 Magnum. Yes, a .50-motherfucking-Magnum! I want that cannon. If you come across one, or someone who has it, tell me, will you?
+621 [P] What will you offer in return?
+622 [P] I'm occupied. I don't have time for it.
+623 [P] I'll keep an eye out. Don't worry.
+650 [N] I can take a "short break" from my guard duty, if you catch my drift.
+651 [P] Great. If I find one, I'll bring it here.
+652 [P] I'm reporting you to the Overseer!
+653 [P] I'm not really interested. Find it yourself.
+680 [N] Thank you, Citizen. Here's the issue with the article, so you can verify it's the correct one. You know where to find me.
+681 [P] Goodbye.
+710 [N] Farewell, Citizen.
+711 [P] Farewell.
+740 [N] We have our methods. The Vault must be protected against all threats.
+741 [P] Including those communists outside?
+742 [P] That brings me peace of mind. Knowing you're always ready to blow holes and put a stop to any troublemakers. Take care, Officer.
+770 [N] Between you and me, I always thought they were decent people. Shame it had to end this way. My men have orders to shoot on sight. Luckily, Doc's here in case any survive.
+771 [P] Allowing communists to enter can't be good for the Vault. You can't trust them, and they're evil! That's what the government on TV said.
+772 [P] Maybe our doctors can cure them of communism.
+800 [N] We've experienced worse. Don't tell me you trust those damn GNN fools more than your own Chief Security Officer?
+801 [P] Whatever. Just ensure they're not allowed in. It's your duty to make sure we don't catch the communism virus.
+802 [P] I trust your judgment. Goodbye.
+830 [N] You know what, Citizen? No offense, but that's not a disease you can "cure." The New Plague is a real disease, and there's talk of the big ones dropping on our heads any moment now.
+831 [P] Hush, don't say such things! We are the greatest nation in the world. You speak like a traitor.
+832 [P] I... I understand your perspective. What does the Overseer say about all of this?
+860 [N] I'm not a traitor! I'll defend this Vault to my last breath. I'm just damn tired of the war. All my friends are KIA or MIA. We need something better than hiding in underground Vaults like rats. Don't trust me? Ask Dr. Moreau. He feels the same.
+861 [P] I... I see what you mean. What is the Overseer's stance on this?
+862 [P] Traitors!
+890 [N] Hmm. Not much, really. He's not on our side. But with enough people and enough ammunition, we just might pull it off.
+891 [P] Traitor!
+892 [P] Can I help? I can even quote the Manifesto... Let the ruling classes tremble at a Communist revolution. The proletarians have nothing to lose but their chains. They have a world to win. Workingmen of all countries, unite!
+893 [P] Heh, I'd better stay out of it. My mom always said I'll never be a proper revolutionary.
+894 [P] Can I help? I'm not well-versed in your cause, but you can trust me.
+920 [N] Citizen, you're a true hero in my eyes! I had my doubts, but you're thinking clearly. I'll step out for a moment, if you catch my drift. *wink, wink* You never know when the contents of that room might come in handy.
+921 [P] *wink*
+950 [+/N] Please,
+951 [+/N] . I see you're bored, but I can't guard the Vault with you running around. Go to your room and listen to the radio. It'll calm you down.
+952 [Pd] Gaga!
+960 [N] Hmm. I'm afraid your account doesn't quite add up, Citizen. Without proper authorization, I cannot release anything. Good day.
+961 [P] [Continue]
+7300 [P] And the Doc can't cure it?
+7301 [N] Hm, if it had a cure, the Doc and the others would have found it by now...
+7302 [P] Hm, you sound like you've given up.
+7303 [N] I know my view isn't popular here, and you have high hopes for this war. But the world out there has changed. Cities and roads no longer belong to us.
+7304 [P] So where does that leave us?
+7305 [N] I think we have to accept that we're losing this war. At best, we come out of it a different civilization.
+### v1memo |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### v1orrin | Orrin = Оррин | пол по прототипу: ?
+100 [D] You see a middle-aged man dressed in a lab coat.
+101 [D] You see Orrin, the certified agronomist from Vault-Tec.
+102 [D] He's bent over his calculations again.
+105 [+/F] I don't have time for you.
+200 [+/N] Greetings, citizen
+201 [+/N] . I recognize your face from the citizen database. I am Orrin, the certified agronomist from Vault-Tec. How may I assist you, citizen?
+202 [P] I have some questions.
+203 [P] Uh, just passing through.
+204 [Pd] Zirbi!! Ghug.
+230 [N] Well, I suppose I could take a brief break.
+231 [P] What are those papers you're holding?
+232 [P] I heard there's some kind of miracle machine here called a G.E.C.K. Could I take a look at it? Maybe copy its data?
+233 [P] Actually, sorry, I need to be on my way.
+260 [N] These? They're just some test records. We need them for our analysis.
+261 [P] We're conducting experiments here?
+262 [P] I thought our surface monitors were our primary source of data.
+263 [P] You keep those analysis computers busy. Farewell for now.
+290 [N] No, we don't rely on technology alone. What if our maintenance bot fails and our equipment breaks? Then we'll need our own heads. Especially after what's been happening in the Command Center. Our water chip supplies are sufficient, though. And the monitors are meant to be dismantled once we emerge.
+291 [P] So, what exactly are we testing?
+292 [P] What about the potential effects of radiation? If nuclear strikes occur, won't that impact our plans?
+293 [P] No more questions. Thank you.
+320 [N] Impossible! The G.E.C.K. has a built-in security chip that fries its circuits if anyone tries to copy its internal holodisk. Walter can't even make a backup. But our VACCS computer stores the same data.
+321 [P] Our VACCS?
+322 [P] Understood. Goodbye.
+323 [P] Who is Walter?
+350 [N] Yes, the Vault-Tec Atomic City Construction Set. VACCS for short. Walter knows more about it. I only know it's further east of here. Probably for security reasons.
+351 [P] Could you show me its location on your Pip-Boy?
+352 [P] I see. Interesting. Well, I'll catch up with you later.
+380 [+/N] One thing I'm curious about,
+381 [+/N] Why do you want that data?
+382 [P] If we survive this ordeal, the more people equipped with knowledge, the better for rebuilding our world. That's all.
+383 [P] I'm simply interested in technology. Goodbye.
+384 [P] I have my reasons. Goodbye.
+410 [N] We're comparing traditional farming methods to the G.E.C.K.'s. See? Rows 3 and 4 are doing much better than rows 1 and 2. The G.E.C.K.'s methods are superior.
+411 [P] G.E.C.K.? What exactly is that?
+412 [P] So, are we solely relying on the surface monitors for our analysis?
+413 [P] What about the potential influence of radiation?
+440 [N] Oh, it's a special device that will aid us in rebuilding civilization. I thought all Vault Citizens were aware of that.
+441 [P] Um, may I see it?
+442 [P] Could you provide more specific details?
+443 [P] I seem to have forgotten.
+470 [N] It's here in the Vault, but I doubt you'll get Overseer clearance to see it. In fact, I've heard it's gone missing! It's the only G.E.C.K. we have. The Underseer will be held accountable, no doubt.
+471 [P] Could you provide some additional information about it?
+472 [P] Hmm, I wouldn't want to be in the Underseer's position. No more questions, thank you.
+500 [+/N] Uh, it's a device made by Future-Tec, a division of Vault-Tec. Together with VACCS, it will help us rebuild, or build a new, advanced city. It holds a wealth of data and technology, but I can't go into specifics. Look, I must get back to these potatoes. Farewell,
+502 [P] VACCS?
+503 [P] Oh, alright, thanks. Goodbye.
+530 [N] No problem. It happens to all of us. Excuse me, I need to get back to work now. See you later.
+531 [P] Farewell.
+532 [P] Whatever.
+560 [N] Radiation will most likely be present, and we don't know yet what it does to our potatoes. By the way, ask Walter for a Geiger counter.
+561 [P] Who's Walter?
+562 [P] Where can I find him?
+563 [P] So we don't really know much about radiation, and someday we'll have to go outside? That's a little worrying!
+590 [N] Walter is a skilled technician working on the Core. He's quite knowledgeable.
+591 [P] Where can I locate him?
+592 [P] Thanks, see you later.
+620 [N] He's usually up in the Command Center. Sometimes he stays late into the night. But I think he went out to check one of the surface monitors, and he hasn't come back yet. Strange.
+621 [P] Hmm... I don't want to jump to conclusions, but our Vault-Tec van was shot at and set on flames, there are aggressive communists outside, and I saw a burnt body near the mountain entrance. I hope it's not Walter's.
+622 [P] How do you know he stays up late?
+650 [N] We work together, and he prefers working during the night when the Vault is quieter.
+651 [P] You mentioned a G.E.C.K. earlier. Could you tell me more about it?
+652 [P] Okay, that's all I needed. Thanks. Goodbye.
+680 [N] Dr. Moreau or Dr. Grey will give you an anti-rad bag. That should be enough. Even our technician, Walter, thinks the radiation fears are blown out of proportion. He blames GNN.
+681 [P] Good to know. Actually, I'd like more of that anti-rad medicine, just to be safe.
+682 [P] Thank you for the information, Orrin. I'll let you get back to your work now.
+710 [N] You'll need to ask Dr. Moreau about that. Remember, all citizens require the medicine.
+711 [P] You mentioned Walter. Who is he?
+712 [P] Where can I find Walter?
+713 [P] No more questions for now.
+740 [N] Hello. It seems your mind is beyond repair. I'm too busy with my potato tests to talk to you right now. Why don't you go play with the children?
+741 [Pd] P. Tato!
+742 [Pd] Gah!
+770 [+/N] Good to see you,
+771 [P] Hi Orrin. What are you working on?
+772 [P] See you later.
+800 [N] I apologize, but I don't want to risk getting in trouble with the Overseer.
+801 [P] Thanks for nothing. Chicken.
+830 [N] Alright, no problem. I trust you. I'll show you, and then I have to get back to my work. Just keep quiet about it around the Overseer, okay?
+831 [P] Thank you, Orrin!
+860 [N] Holy mother, we need to alert Hurst immediately! I hope Walter is safe.
+861 [P] Who's Hurst?
+890 [N] Hurst is our security officer in the Command Center. Please tell him about Walter! He has to be found, alive or dead, so we can give him a proper burial.
+891 [P] Yeah, no problem. I'll do that right away.
+892 [P] I don't have time for that. We're in the middle of a war, and people are dying. It's every man, woman, and child for themselves!
+920 [+/N] This is not a time for selfishness,
+921 [+/N] . With that attitude, you'll have a hard time fitting in here. We support each other. And right now, we need to support Walter.
+922 [P] Alright, I'll do it.
+923 [P] Well, you said it! Always glad to support my friend, even if he's so lazy he hasn't moved since his funeral.
+930 [N] No... no, you're trying to talk me into something, aren't you? I can't. If the Overseer found out I let something slip, I'd be finished. Forget I said a word.
+931 [P] [Continue]
+7100 [P] Not interested, lab coat.
+7101 [P] Potatoes. Wow. Bet the Overseer gets real excited.
+7102 [N] Those potatoes may decide whether we eat once we emerge, citizen. But I see sarcasm is more your field. It certainly isn't agronomy.
+7103 [P] Fine. What are you testing?
+7104 [P] Don't talk down to me, egghead.
+7105 [N] I wasn't talking down! Well. Perhaps a little. It's in the orientation materials, citizen. Page one. Some of us actually read them.
+7106 [P] Gone missing, huh? Bet you swapped it for a date.

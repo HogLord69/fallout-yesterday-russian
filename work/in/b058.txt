@@ -1,0 +1,317 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Battery=Аккумулятор; Bear=Медведь; Black Box=Чёрный ящик; Black=Чёрное; Box=Коробка; Brotherhood=Братство; Caesar=Цезарь; Chrissy=Крисси; Daniel=Дэниел; Dead=Мёртв; Devil Dog=Дьявольский пёс; Dog=Пёс; Dogs=Собаки; Don't=Не пасс; Done=Готово; Draw=Замена; Even=Чёт; Fire=Огонь; Good=Хорош; Hammer=Молоток; Hecate=Геката; Ivan=Иван; Jack Hammer=Джек Хаммер; Jillian=Джиллиан; Job=Джоб; Kurisu=Курису; Kyrna=Кирна; Leave=Выйти; Mark=Марк; Measles=Мизлс; None=Нет; Otto=Отто; People=Люди; Play=Играть; Repair=Ремонт; Still=Самогонный аппарат; The=Автомобиль; Warden=Начальник тюрьмы; Watch=Часы; Well=Колодец; You=Вы
+### facells | Cell Door = Дверь камеры | пол по прототипу: ?
+100 [D] You see a chain-link shipping cage that became a brig, then a slave pen.
+101 [D] You see a cage with a pre-War freight lock. The dead lie inside, among arrows and smashed footlockers.
+102 [D] The cell door hangs open on the dead inside.
+103 [D] You breathe out, turn sideways, and slip between the chain-link and the post. A small frame has its uses. Inside, among the dead, you lift the bar and swing the door wide.
+104 [D] A freight-grade lock holds it shut. You need picks, explosives, or a very small frame.
+105 [D] The charge chews through the lock in a single flat bang. The door sags open, and dust sifts down over the dead.
+106 [D] The lock is stubborn, but you beat it. The door swings open.
+107 [D] The lock spits your pick back out. Pre-War freight-grade doesn't forgive a clumsy touch.
+108 [D] There's a broken pick jammed deep in the lock. You'll need another way in.
+### fachild |  =  | пол по прототипу: ?
+100 [D] You see a child.
+101 [D] You see a wary homestead child, quick to bolt.
+102 [D] You see a big-eyed fort kid, sizing you up from a safe distance.
+110 [+/F] Leave me alone!
+111 [+/F] Ma! MA!
+112 [+/F] Don't hurt me, mister. I didn't do nothin'!
+130 [F] You got any candy? ...No? Figures.
+131 [F] I'm not s'posed to talk to strangers.
+132 [F] Are you a Ranger? You *look* like a Ranger.
+133 [F] Pa says the fort used to be full of soldiers. Now it's just us.
+134 [F] I found a bullet casing yesterday. It's mine now.
+135 [F] Wanna see how fast I can run? Watch!
+### facit |  =  | пол по прототипу: ?
+100 [D] You see a fort dweller.
+101 [D] You see a fort dweller, watching you warily.
+102 [D] You see a lean settler in no hurry to trust you.
+110 [+/F] Come to finish what you started?
+111 [+/F] Get away from me before I call the guns.
+112 [+/F] You've got a nerve showing that face here.
+113 [+/F] I've got nothing to say to your kind.
+114 [+/F] Keep your distance, killer.
+115 [+/F] We heard what you are. Move along.
+116 [+/F] God, it's true what they say about you...
+117 [+/F] Don't come near the little ones. Please.
+120 [F] You're not welcome here, and you know it.
+121 [F] People here remember what you did.
+122 [F] Best keep walking.
+123 [F] We've had enough trouble without you adding to it.
+130 [F] Walls held this long. Reckon they'll hold a while yet.
+131 [F] You looking for work or looking for trouble?
+132 [F] Quiet day, thank the stars. We've had few enough of those.
+133 [F] Watch yourself after dark. There's ghosts in the old fort.
+134 [F] Fixing this place up hex by hex.
+135 [F] Caravans still stop, some of them. That's how we eat.
+136 [F] You're not from around here. Doesn't mean much anymore. None of us are.
+137 [F] Mind the guards and we'll get along fine.
+### faclient |  =  | пол по прототипу: ?
+100 [D] You see a patron of the house.
+101 [D] You see one of tonight's visitors. The girl beside him looks like he's trouble.
+214 [P] [Leave it at that.]
+216 [N] [The matter seems to have settled itself.]
+200 [N] [A patron on the floor is turning *rough* with one of the women. She's no stranger to hard men... but some are worse than they look. How do you want it handled?]
+201 [N] [You know the type, and this one is past what one woman can hold alone. Leave her to him and she gets hurt. This one wants muscle.]
+202 [N] [You know the type: all bark. Send muscle and you'll only insult her; she has this one cold.]
+203 [N] [Word comes back up the stairs: she handled him herself, and he paid double and left meek. The house's name travels a little louder for it.]
+204 [N] [Word comes back up, and it's bad: he was more than she could hold, and no one came. She's hurt, nothing that won't mend. The house's name takes the bruise, and the women trust the owner a good deal less.]
+205 [N] [You send muscle down, and it's the right call: he WAS past her, and your people put him in the dirt outside. The staff learn their owner watches the floor, and the house's name grows for it.]
+206 [N] [You send muscle down, and it lands as an insult. She had him cold, and now she's been made to look like she needed rescuing in her own house. She won't forget it. The house's name slips a notch.]
+211 [P] I know his type. Let me judge it first.
+212 [P] Let her handle it. The women can hold their own floor.
+213 [P] Send muscle. Get her clear of him.
+207 [N] [Word comes back up easy: the moment he turned mean, your door-man had him out into the night. The house's name grows for it.]
+220 [N] [A caravan-master who tips in silver has taken a real shine to one of the women. Coin like his is worth cultivating... or worth keeping at arm's length before he turns to trouble. Your call.]
+221 [P] Cultivate him. Let her keep him warm, and spending.
+222 [P] Keep it strictly business. His hour, his coin, no more.
+223 [N] [You let it ride, and the caravan-master empties his purse happily. A rich regular... so long as he never turns possessive.]
+224 [N] [You keep it clean: his hour, his fee, and a closed door. He grumbles, but he pays, and he'll be back.]
+225 [N] [The senior girl flags a gentle one: an old wastelander, more lonesome than lustful, who mostly wants someone to sit with him. He hasn't much coin. Kindness, or the fee like anyone?]
+226 [P] Well, let it be kindness. Waive the fee. He just wants the company.
+227 [P] Charge him like anyone. A house that gives it away closes.
+228 [N] [You waive the fee, and the old man stays till closing. The women think a little more of a house that let them be *kind* for once. A softer name, worth having.]
+229 [N] [You charge him fair, and he pays without complaint. A few caps, no drama, and he'll be back next week.]
+230 [N] [A cold-eyed man buys the cheapest hour and spends it asking the girl questions about *you*. She played dumb and reported it straight up. Have her draw him out, or send him packing before he learns more?]
+231 [P] Have her draw HIM out. I want to know who's asking.
+232 [P] Send him off. I don't like eyes on me.
+233 [N] [She plays the empty-headed doxy and lets him talk. By dawn you've got more on *him* than he got on you: a name, a paymaster, a reason. You'll see it coming now.]
+234 [N] [He's shown the door and doesn't argue. You've lost the chance to learn who sent him, but the watchers know you're paying attention.]
+235 [N] [The senior girl won't touch this one: he's *sick* with something that spreads, and flashing double coin to be seen anyway. Take it, and the plague could run the house in a week. Turn him away, and you're out the coin, and he'll say so, loudly.]
+236 [P] Turn him away. No coin's worth the whole house sick.
+237 [P] Take his coin. Double is double. Risk it.
+238 [N] [You have him walked out. The women breathe easier, and a clean floor keeps the clean trade coming.]
+239 [N] [You take the double coin. Within the week the cough is everywhere and the clean trade stays away. That purse cost you a season of custom.]
+240 [N] [A lawman, or a zealot playing at one, has been in three nights running, preaching sin at the women. He's building a case to shut the place down. Throw him out (he'll return with a warrant and friends), buy his silence, or... let the house *compromise* him?]
+241 [P] Throw him out. I won't be shaken down in my own house.
+242 [P] Buy his silence. 500 caps to look the other way.
+243 [P] Compromise him. Let him partake, and keep a record of it.
+244 [N] [You have him thrown out on his ear. A humiliated zealot doesn't quit, he *escalates*. He'll be back, with paper and deputies and a crowd.]
+245 [N] [You slide him 500 caps, and he finds urgent business elsewhere. Bought, for now. But he knows your purse opens. This isn't over.]
+246 [N] [You let the house do what the house does: a discreet room, a willing girl, and a written record of exactly what the lawman got up to, with witnesses. By morning *he* has the secret to keep.]
+250 [N] [A regular with more chems than sense wants to bring the party UP the stairs: get high with the women, pay in jet and coin both. But a house full of stoned girls is a house that gets robbed, or worse. Keep it professional, refuse him, or let them all indulge?]
+251 [P] Take his coin, but the chems stay in his pocket.
+252 [P] Send him off. I run a house, not a chem den.
+253 [P] Let them indulge. One wild night won't hurt.
+254 [N] [You take the coin and keep the floor sober. He pays anyway, and the house runs clean.]
+255 [N] [You send him and his sack of jet back down the stairs. A few caps refused, but the women keep their wits and the house keeps its rep.]
+256 [N] [You let them have their night. By noon the next day half your floor is useless, one girl's rings are missing, and the regulars found the doors "closed." You made a little coin and lost a working day.]
+260 [N] [A boy, barely old enough, has been shoved through the door by laughing friends, coin gripped in a sweating fist. The women could tease him raw for the laughs. Or you could tell them to go gentle.]
+261 [P] Let them have their fun, and charge extra for it.
+262 [P] Tell them to be kind. Everyone's first time was awful enough.
+263 [N] [The women give him a merciless, affectionate roasting, and he pays double for the privilege and staggers out grinning. He'll be back with all his friends and all their coin.]
+264 [N] [Word goes round the floor: gentle. The boy comes back down the stairs calmer, and he'll remember this house as the place that was KIND to him.]
+265 [N] [A scavenger at the door with no caps, but a sack of salvage he swears is worth the night. Could be a real find. Could be junk. Gamble the hour on his sack, or hold out for hard coin?]
+266 [P] Take the sack. Let's see what he's dragged in.
+267 [P] Caps or nothing. The house doesn't run on maybes.
+268 [N] [You take the gamble, and it PAYS: in the sack, wrapped in rag, two clean stimpaks, worth more than a week of his hours.]
+269 [N] [You take the sack: mostly junk, a few bits worth a handful of caps. A wash, near enough.]
+270 [N] [You turn him and his sack away. He drifts off to try his luck elsewhere.]
+271 [N] [The senior girl points one out: a big, level-headed tough who last week put down a rowdy drunk before anyone asked. Offer him a job as house muscle, or just take his coin for the hour?]
+272 [P] Offer him the job. A house needs a good door-man.
+273 [P] Just the hour, just the coin. Let him move on.
+274 [N] [You put it to him and he takes it. From that night the door has *teeth*: he spots a bad one and puts him in the street before it starts.]
+275 [N] [You take his coin and let him drift on come morning. Next time a real brute gets past the women, you'll think of the door-man you didn't hire.]
+276 [N] [A loud one holding court in the parlor claims he's a caravan baron, a Ranger captain, the secret son of somebody important. He's none of it. But a man that desperate to be admired will *pay* to keep the fantasy going. Play along and milk him, or call his bluff?]
+277 [P] Play along. Let the "baron" buy the whole house a round... twice.
+278 [P] Call his bluff. Some sport's worth more than coin.
+279 [N] [The women lay it on thick, and he empties his purse standing the house round after round. He floats out ten feet tall and two hundred caps lighter.]
+280 [N] [One of the women asks the "Ranger captain" to name his commanding officer, and the whole story collapses in front of the room. No coin in it, but a house that can't be conned earns respect.]
+281 [N] [A drifter with a battered squeezebox wants to stay and *write* the house a song, carried saloon to saloon till drifters from here to the coast know the name. Fame like that fills beds. It also draws attention. Let him sing you famous, or send him on?]
+282 [P] Let him play. Make this house a legend.
+283 [P] Hmm. Send him on. I'd rather not be sung about.
+284 [N] [You let him stay, and within a season the tune is everywhere, and so is the name of your house. The beds are never empty now. But you've made this house impossible to ignore.]
+285 [N] [You send the bard on his way with a few caps. The house stays a secret, away from lawmen, rivals, and men who want to own what everyone's singing about.]
+300 [N] You're not the one who runs this place, are you? No. Run along, then, whatever you are. Shoo.
+301 [Pd] Ummm. Okay. Bye.
+### facookhs |  =  | пол по прототипу: ?
+100 [D] You see your cookhouse: a plank counter, a banked fire and stacked pots.
+101 [D] Your cookhouse feeds the fort and your purse, but only if you or a settled cook works it.
+200 [N] The kitchen is warm and running; your cook has the line in hand. The till has been filling.
+201 [N] Cold pots and an empty stool. Nobody is minding the line. If you want caps out of this place today, you will have to work it yourself.
+202 [N] Just a bare patch where a cookhouse ought to stand. You will have to build one first.
+203 [P] Work the line for a while.
+204 [P] [Take the day's caps from the till.]
+205 [P] Whew, that's enough.
+206 [P] Right.
+210 [N] You work the line hard, keeping the crowd fed and paying. Good coin, and your name travels a little further.
+211 [N] Slow trade. You keep a few bellies filled, but the line is thin and the till stays light. Still, hands learn the work by doing it.
+212 [N] The day's custom is served out and the last plate is gone. Come back tomorrow.
+213 [P] [Keep at the line.]
+220 [N] You count the caps out of the till, a fair few. Whoever has been cooking kept honest books.
+221 [N] The till is empty. Nothing has been earned here since you last cleared it, and an unminded kitchen earns nothing at all.
+214 [N] You hit a rhythm, keeping a long line moving and every plate paid for. A shift like this is the kind folk mention two towns over. The till is heavy and your name is heavier.
+215 [N] It goes wrong fast: a scorched pot, a customer holding their gut, a shove that nearly becomes a brawl. Little coin, and a dent in your name.
+216 [P] Lay on a feast for the whole crew.
+217 [N] You throw the doors wide and cook a spread worthy of the name. The crew eats till they can barely stand, wounds forgotten.
+218 [N] You've already put on a feast today. Even your larder has a bottom. Lay on another tomorrow.
+219 [N] A feast worth the name wants more caps than you've got on you right now.
+7500 [Pd] Me cook food! Get caps!
+7501 [Pd] Big food for everybody!
+### facorpse | Corpse = Труп | пол по прототипу: ?
+100 [D] You see one of the fort's dead. The scavengers got here first.
+101 [D] This one's a week dead and full of broken arrows. Nobody was left to bury anybody.
+102 [D] Rooting through the dead is a container's work. Burying them properly would take a shovel.
+103 [D] You tamp the earth down and stand a splintered board at the head. One more in the ground.
+104 [D] The last of the fort's dead is in the ground.
+105 [D] Arrow and spear work, but too even for a frenzy. The wounds were dealt in ranks, by men killing to a drill. And the fletching is dressed wrong. Seed-pods are knotted into the bindings, and no tribe ties them that way. Someone wanted this to look like savages. It wasn't savages.
+106 [D] Dead is dead. Past that, it keeps its own counsel.
+107 [D] Seeds are scattered over the body by the handful, the Twin Mothers' sign. But the Twin Mothers are pacifists; they don't gut slavers. This was strewn here on purpose, for someone to find and read the wrong name. And pressed in the mud beneath it is the print of a marching boot, with a dog's pad beside it.
+108 [D] You look closer at the wounds. These aren't a tribe's kills. The fletching is machined and the cuts are disciplined, close-order work. Someone trained did this and dressed it as a raid.
+109 [D] The tracks stop you cold. Under the moccasin prints are boot heels. Someone wore soft tribal shoes over hard soles to leave Twin Mothers sign where there was none. These were staged.
+110 [D] It falls into place. No tribe sacked this fort. Soldiers did. Then they salted the ruin with seeds, arrows, and a Twin Mothers flag to pin it on the peaceful ones.
+### facorral |  =  | пол по прототипу: ?
+100 [D] You see the fort's corral.
+101 [D] You see a brahmin corral with its fence pulled flat. Two-headed tracks lead out through the gap toward the hills.
+102 [D] The patched corral holds the recovered herd. They chew weeds with both heads.
+110 [D] Tracks lead out through the downed fence, but they're days old and the ground is hard. Whatever they'd tell a real tracker, they tell you nothing.
+111 [D] You read the tracks. The fort's brahmin scattered, but brahmin don't scatter far. Hours of walking and one undignified shoving match later, you herd three head back through the gap and stand the wire up behind them. The fort has livestock again.
+112 [D] You follow the tracks into the rocks and lose them where the ground goes hard. The brahmin are still out there, and you can try again later.
+103 [D] The corral is empty again, and the tracks lead west, driven this time. The Hangdogs took their due.
+115 [D] The brahmin are already home, and seem determined to stay wherever the weeds are.
+116 [D] The herd walked west with the Hangdogs. That was the price, and it's paid. The corral's empty.
+120 [D] You splice the fence into the fort's power and stand the downed sections up on dry posts. The fence is live now. The next war party to grab this fence will learn about the new century.
+121 [D] You know enough about current to know you'd cook yourself before you cooked anybody else. This wants a real repair hand.
+122 [D] The wire is willing, but nothing in this fort makes current yet. Fix the windmill or get the generator running, then come back.
+123 [D] The wire is already live.
+124 [D] That skill accomplishes nothing on a fence. Repair could make this wire dangerous.
+125 [D] You brush the wire and it bites you, exactly as designed. You feel briefly proud, then briefly stupid.
+126 [D] The chain-link buzzes with live current.
+127 [D] You find splices and dead shorts. The wire stays cold today, but the idea is sound.
+### facosref |  =  | пол по прототипу: ?
+100 [D] A handful of knights have taken shelter in the old fort. Their combat armor is scorched. Circle sigils are scratched off the pauldrons. The Warden's bolt-hole, it seems, was your fort.
+101 [N] The Warden said there'd be a wall out here with its door open for the faithful. He said you gave your word. The Circle's broken, keeper. The Elder's in chains. We've nowhere else to go.
+102 [P] The door's open, like I promised. Stay.
+103 [P] You're not welcome here. Get out of my fort.
+104 [P] Hm. I'll think about it.
+105 [P] Glad to have you.
+106 [P] [Draw.]
+110 [N] We'll keep to ourselves, keeper. And if the Battalion comes, you'll have three more guns on the wall. The Circle remembers who sheltered the faithful.
+111 [N] The Warden trusted you. So did we. Then we'll take what the Circle was promised.
+112 [N] Don't take too long. The Brotherhood's hunting us, and they're thorough.
+120 [F] We keep the watch, keeper.
+121 [F] Say nothing of us to the Brotherhood.
+122 [F] The Warden's word held. Yours too.
+7500 [Pd] Okay. You stay here.
+7501 [Pd] No! Go away!
+7502 [Pd] Me think. Later.
+### facutnos | Cut-Nose = Резаный Нос | пол по прототипу: ?
+100 [D] You see a long-haired tribal in a heavy leather jacket and a red headband.
+101 [D] He has beads and dog-teeth woven into his jacket. His nose is all scar tissue.
+104 [D] Cut-Nose's kin are many, and word of blood travels fast among the Hangdogs.
+200 [N] You. Fort-dweller. We walked nine days to trade for the slaves this fort promised, and I find ash and bones, and you standing in the middle of it. Speak fast. Did you burn it so you would not have to pay the Hangdogs?
+201 [P] Look closer before you loose an arrow. This was dressed to blame the Twin Mothers - but pacifists don't drive spears, and these dead fell in ranks, not a frenzy. This was disciplined work. Legion work. And they didn't march here alone - ask whose dogs walked beside them. I got here a week too late to be your killer.
+202 [P] If I'd burned a fort full of slavers, would I be standing in the ashes waiting for their customers? We found it like this. Fight us and you die for someone else's fire.
+203 [P] Look at me, Cut-Nose. Look carefully. Then decide if your posse walks home or gets buried here with the rest.
+204 [P] What do you want from me?
+205 [P] The man your people hanged is alive. I cut him down. Maybe we can trade.
+206 [P] I've got nothing to say to slavers.
+210 [N] You. Empty-head. Who burn fort? You burn fort?
+211 [Pd] Me no burn! Fire bad. Fire hot.
+212 [Pd] You mean! Me smash!
+230 [N] Seeds over Legion killing. A costume. The debt is not yours, fort-walker. Some debts a dog is made to carry and forbidden to name. Go. This fort is a grave, and not the one I came to dig.
+231 [P] Go settle it with them, then. The fort's got nothing left to take.
+260 [N] Pretty words. The ash still smells of fort-dweller lies to me.
+261 [P] Then let's talk about what would settle this.
+262 [P] Then smell blood instead.
+290 [N] Maybe. Maybe you were late to another tribe's fire. But the Hangdogs walked nine days, and lost a dog, and the Hangdogs do not walk home with nothing. Someone pays.
+291 [P] Well, all right. Let's hear the price.
+320 [N] No. Fort-dwellers lie like other men breathe. Dogs! Take this one's legs!
+321 [P] Come and try.
+322 [P] Wait - wait. We can settle this another way.
+350 [N] The Hangdogs did not walk nine days to feed you their bones. This place is cursed anyway. Keep it.
+351 [P] Wise call. Walk safe, Cut-Nose.
+380 [N] The matter is settled, fort-walker. The Hangdogs have a long walk and light packs - lighter than they should be.
+381 [P] Walk safe.
+382 [P] Those packs don't have to stay heavy. Will you trade before you go?
+410 [N] Then hear the price. The fort owed the Hangdogs slaves and tribute. The slaves are bones. Six hundred in metal coin, or goods worth the same. Or bodies that can carry and dig - your friends would do. Even the man the rope kept. Choose.
+411 [P] I'll pay the six hundred. [Pay 600 caps]
+412 [P] Your slaves died in someone else's war, not mine. You're charging me for a killing I never did. Three-fifty, and you walk home with something instead of nothing.
+413 [P] You're owed by whoever really burned this fort, not by me. Look at the evidence again - that's no pacifist's work, whatever flag flies over it.
+414 [P] Take the Hanged Man. The rope's owed him longer than you have.
+415 [P] You get nothing. Walk home hungry.
+440 [N] *The coin vanishes into a dog-hide bag, counted once.* The debt is ash. The Hangdogs remember who pays as long as they remember who owes.
+441 [P] Since we're square - will you trade?
+442 [P] Then we're done. Walk safe.
+470 [N] Three hundred fifty. You barter like a Hangdog grandmother. Done - and I will tell the tribes an honest thief walks the ruins of Fort Abandon.
+471 [P] While you're feeling generous - want to trade?
+472 [P] Done. Walk safe.
+500 [N] Six hundred. The number does not shrink because you talk at it.
+530 [N] The rope keeps what the rope takes. Give him to us and this fort's debts are ash - and what the Hangdogs owe *him* is between him and the rope.
+531 [P] He's yours. The debt's paid.
+532 [P] Forget it. He walks with me.
+560 [N] *Two braves take him by the arms. He doesn't struggle. Over his shoulder, to you:* "Anyone who kills me is forced to become me. Ask them - they believed it once." *Cut-Nose ties the first knot himself.*
+561 [P] [Walk away.]
+590 [N] You come with Cut-Nose. Strong back, empty head - best kind. You carry things, dig things. Maybe we teach you tricks, like the dogs.
+591 [Pd] Okay! Me carry good!
+592 [Pd] No! You mean!
+620 [N] Three days of chains and carrying everything the Hangdogs own. On the third night the knot on your wrists turns out to be tied for a man with thicker hands, and you walk back the way you came, lighter and sorer.
+621 [Pd] Ow.
+650 [N] Trade, then. The Hangdogs do not haggle twice.
+651 [P] That's all I need.
+652 [F] The debt first, fort-walker. Then we trade.
+660 [N] You. The one who put Bares-His-Teeth on his back. Packleader. We came for the slaves the fort promised. The fort is dead, and the debt with it - if the Packleader says so.
+661 [P] The debt died with the fort. Trade what your dogs carry, then take the posse home.
+662 [P] So I say. Go home, Cut-Nose. Tell Bares what you found here.
+700 [N] You talk the way the fort talked. They promised us slaves in words shaped just so, and their words were smoke, and their walls are ash. Dogs! This one's legs first. I want the mouth working while it happens.
+29001 [D] You settled things with Cut-Nose and his Hangdogs.
+29002 [D] You learned Fort Abandon was sacked to frame the Twin Mothers.
+710 [N] This one counts our dead and calls the sum a market. Six hundred. Say a smaller number again and I will begin adding to it.
+900 [Pd] Me go now, dog-man.
+901 [Pd] [You hold up your shinies and point hopefully at his packs.] Me want trade! Me got shinies!
+902 [Pd] [You upend your pouch into his hands. It is a lot of shinies. It is all of them.] Me give shinies. All shinies. You not mad now?
+562 [P] It wasn't the Twin Mothers, and it wasn't me. This was the Legion, Cut-Nose. Soldiers in tribal paint, staging a raid to set your people against theirs.
+563 [N] Legion. Wearing plant-tribe paint to send the dog-tribes chasing the wrong scent. That has the stink of Caesar's cleverness, and I have smelled it before. You could have let me ride off hating the Twin Mothers, easier for you, that. You didn't. *whistle* We've no quarrel with you, fort-walker. Our quarrel is with the Eagle now, and the Hangdogs do not forget who pointed them true.
+564 [P] Ride safe, Cut-Nose.
+720 [P] You said bodies that can carry. Look mine over, then - one of them can square it.
+730 [N] Caesar taught the Hangdogs one true thing. Everything that walks is worth something to somebody. Point.
+731 [P/Pd] [Point at Alexandra.]
+732 [P/Pd] [Point at Ashley.]
+733 [P/Pd] [Point at Jack Hammer.]
+734 [P/Pd] [Point at Jillian.]
+735 [P/Pd] [Point at Devil Dog.]
+736 [P/Pd] [Point at Kurisu.]
+737 [P/Pd] [Point at Ivan.]
+738 [P/Pd] [Point at Alkaya.]
+739 [P/Pd] [Point at Job.]
+740 [P/Pd] [Point at Battery.]
+741 [P/Pd] [Point at Kyrna.]
+742 [P/Pd] [Point at Otto.]
+743 [P/Pd] [Point at Chrissy.]
+744 [P/Pd] [Point at Mark.]
+745 [P/Pd] [Point at Daniel.]
+746 [P/Pd] [Point at Xian.]
+747 [P/Pd] [Point at Klik.]
+748 [P/Pd] [Point at Measles.]
+749 [P/Pd] [Point at Bear.]
+752 [P/Pd] [Point at Black Box.]
+753 [P/Pd] [Point at Bajar.]
+754 [P] Uh, none of them. Forget I said it.
+755 [P/Pd] [Point at another.]
+760 [P] The fort's brahmin walk again - three head, penned at the corral. Take the herd and call the debt square.
+761 [Pd] Me got moo-moos in fence! You take moo-moos, you not mad no more?
+765 [N] The Hangdogs came for wealth and leave with wealth. The debt is ash. My braves will drive them west. Do not follow the tracks.
+770 [N] No. That one is priced already, and you paid it. Point at another or pay another way.
+771 [N] The Hangdogs do not chain what is already buried. Dead-flesh works no field and breeds no price. Point at something living.
+772 [N] No. A rope that holds *that* holds nothing else, and I have seen what walks out of broken chains. The Hangdogs do not leash thunder. Point at something smaller.
+773 [N] Metal men do not tire - and do not eat, do not fear, do not learn the whip. No tribe trades for a slave it cannot starve. Point at meat.
+775 [N] *He nods once. Two braves peel your companion out of your line - weapons first, then the wrists. The one you pointed at looks back at you exactly once.* The debt is ash. The Hangdogs remember who pays as long as they remember who owes.
+777 [P] [Leave.]
+780 [P] [Lower your voice into the cadence the tribes teach their children to fear.] Look again at this ash, Cut-Nose. Look at what walked away from it. You know a Daughter when one stands in front of you. Hecate's hand is on this place - take your dogs and go before she notices them.
+781 [N] The Daughters bury their own debts. The Hangdogs were never here, witch.
+782 [N] The debt... the fort's debt is Hecate's, then. The Hangdogs do not collect from *her*.
+785 [N] I have *seen* the Daughters work, woman. You wear no serpent, and Hecate does not stand in ash counting caps. You lied in the witch's name. The price is eight hundred now - the liar's tax rides on top of the debt. Choose.
+786 [P] Eight hundred, then. [Pay the liar's tax.]
+787 [N] *He barks something at the braves and they laugh.* You argued in Hecate's name. You do not get to argue arithmetic now. Eight hundred, or bodies, or blood.
+789 [N] *The coin vanishes into the dog-hide bag. The extra two hundred goes into a pouch he wears against his skin.* The debt is ash. But the Hangdogs will remember what you called yourself, woman. Hecate hears her name spent cheap.
+790 [F] Burn your own fort, rope-man? Cheaper than paying the Hangdogs what it owed?
+791 [D] From cover you watch Cut-Nose look up at the fort and the man swinging inside it. The dogs sniff the wind and whine.
+792 [D] The answer comes back on the wind, a rasp you barely catch: "Told you... your slaves would own you... you all believed it." Cut-Nose spits and calls the hanging man something in Hangdog that needs no translating.
+793 [D] Whatever is between these two started before this fort burned. One thing is plain. Cut-Nose is asking the ruin questions, so the Hangdogs did not sack this place.
+7500 [Pd] Me big. You go home now, or me smash!
+7501 [Pd] You take rope-man. Debt go away?
+7502 [Pd] Yes. Take rope-man.
+7503 [Pd] No. Rope-man mine.
+7504 [Pd] What you want?
+7505 [Pd] You take friend. Debt go away?
+7506 [Pd] No. Me keep friends.

@@ -1,0 +1,374 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; August=Август; Back=Назад; Bad=Плох; Battery=Аккумулятор; Bear=Медведь; Beatrice=Беатрис; Black Box=Чёрный ящик; Black=Чёрное; Bloomfield Space Center=Космический центр Блумфилд; Box=Коробка; CONTROL=УПРАВЛЕНИЕ; Canyon=Каньон; Captain Davidson=Капитан Дэвидсон; Captain Pierce=Капитан Пирс; Chrissy=Крисси; Command Center=Командный центр; Crater=Кратер; Dead=Мёртв; Devil Dog=Дьявольский пёс; Doctor=Доктор; Dog=Пёс; Dome=Купол; Don't=Не пасс; Draw=Замена; Earth=Земля; Escort=Эскорт; General Coleridge=Генерал Колридж; General=Генерал; Grand Canyon=Гранд-Каньон; Guard=Охранник; Hammer=Молоток; Jack Hammer=Джек Хаммер; Job=Джоб; Kurisu=Курису; Kyrna=Кирна; Leave=Выйти; Living Quarters=Жилые помещения; Long=Долгое; Mark=Марк; Measles=Мизлс; Men=Мужчины; Otto=Отто; People=Люди; READY=ГОТОВ; Reactor=Реактор; Retinal Scanner=Сканер сетчатки; STATUS=СТАТУС; Sign=Указатель; Stand=Стойка; Still=Самогонный аппарат; The=Автомобиль; Victor=Виктор; Watch=Часы; Well=Колодец; You=Вы
+### b1brdisk |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk, a personal diary, to your Pip-Boy.
+### b1briggs |  =  | пол по прототипу: ?
+100 [D] You see a weary-looking soldier.
+101 [D] You see Major "Border" Briggs.
+102 [D] You see Major "Border" Briggs, stooped, in engineer's overalls under battered armor. He smokes, and his cough is wet.
+150 [?] *cough* So. You're the one. Coleridge said you'd make it this far. I don't want to do this. But I've come too far to turn back now. What is it?
+110 [N] Go on.
+201 [P] You don't want to be here. I can see it all over you.
+202 [P] Burham Springs. That was you, wasn't it?
+203 [P] Presper lied to you. There is no cure. Limit 115 is going to rot you from the inside like everyone else.
+204 [P] Where's Presper?
+205 [P] There's nothing left to say. Draw.
+206 [P] I'm not ready for this yet. [Leave]
+207 [P] Me not ready. Me go.
+250 [N] Then go. I'm not going anywhere. But when you come back, come back with something worth saying, or with your gun already out.
+251 [P] [Leave.]
+210 [N] No. I don't. I'm an old man with a bad back and worse lungs, standing on a damn tin can in the sky, waiting to help end the world. But wanting has nothing to do with duty. Coleridge taught me that. Tell me why you're here.
+211 [P] [Back]
+220 [N] How do you know that name. A powder gang butchered a column of NCR officials and ran into the Burham mines. My orders were to end them. I could dig them out for a week and bleed my company white, or bring the hill down on their heads in an afternoon. So I brought the hill down. // Sixty-two people were still in that town. Gang, miners, a cook. I didn't have time to get them out. I've made that call again most nights since.
+225 [N] You read it. My journal. Ha. Then you know. A powder gang ran into the Burham mines, and I brought the whole town down to bury them. Gang, miners, a cook who used to wave at the patrols. Sixty-two souls I couldn't clear out in time. // I told the review board it was the only way. I've told myself the same ever since. You know their names now. So do I.
+226 [N] You remember. I told you at the Canyon, and I hoped that would be the last time I said it. Sixty-two people. Gang, miners, a cook who used to wave at the patrols. I told you not to do anything with it, and here you are, doing something with it. Say it, then.
+221 [P] And Presper promised you a world where Burham Springs never happened.
+240 [N] Right here on this deck, with his eyes on that clock. He won't look up for the likes of us until it's finished. *cough* If you mean to reach him, you'll go through me and everything after me. I'd rather you didn't. But that's not up to me anymore, is it.
+230 [N] You've got proof of that, or you're just talking? [You show him what you have.] ...He looked me in the eye. He said he'd cure us. I believed him because I needed to.
+231 [P] He needed you to. That's not the same thing. He's used you the same way he used Burham Springs, as a tool that stops mattering the moment the job's done.
+300 [N] Say it, then. All of it. I've earned that much.
+301 [P] You think a new world lets you forget sixty-two people. It doesn't. It makes you the man who did Burham Springs to the whole earth. Billions, not sixty-two, and this time there's no gang in the tunnels to tell yourself you were aiming at. Same call you made at Burham, Briggs, just bigger. There's no clean slate at the bottom of that grave. Only a deeper one, with your name on the shovel.
+302 [P] Forget it. Draw.
+310 [N] ...I told myself it was different. That this was the hard call, like the mines. But I've known the whole time. You don't wash out one massacre with a bigger one. God help me. God help me, you're right.
+311 [P] Then help me stop it. You built these missiles. You can help me end this.
+320 [N] ...Maybe you're right. Maybe I've known all along. But take the cure away from me and I've got nothing left but sixty-two graves and a bad set of lungs. I can't. God, I'm sorry. [He raises his weapon.] Do it quick, if you can.
+321 [P] [Defend yourself]
+400 [N] Missile Room 1. My master codes. Take them, they'll open the launch controls without a fight. [He keys them into your Pip-Boy.] Two of the birds are hard-locked; nothing opens those, not even me. The rest you can reach. Choose where they fall like it matters, because it does.
+401 [P] What about you?
+410 [N] I'm going to sit right here and watch what I helped build come apart. If a missile takes this station, that's sixty-three accounts I'll have settled. If you get Presper first... *cough* ...tell him a dead man in a mineshaft says hello. Go on. Stop him. That's the only cure any of us were ever going to get.
+411 [P] Goodbye.
+412 [P] [Say nothing, and leave him to it.]
+430 [N] You don't even understand what's about to happen, do you. And I haven't got the words to make you. [He raises his weapon.] I'm sorry, friend. I truly am.
+440 [F] Go. I've got my own accounts to settle here.
+450 [F] God damn it. It didn't have to go this way.
+460 [F] Something clicks in Briggs's slack hand. A dead-man's switch. Under the deck, the first charge goes off.
+461 [D] Another charge cooks off. The floor plates jump and smoke sheets across the command center.
+462 [D] The magazine lets go at once, and B.O.M.B.-001 heaves in a white flash.
+464 [D] His left hand stays half-closed. Something small and black is taped in the palm, wired up his sleeve.
+7100 [P] Poor you. Want me to hold your hand?
+7101 [N] *cough* No. Keep your pity. You're right not to waste it on me. Men like me don't get any.
+208 [P] Presper told you it was the mild strain, didn't he? It isn't. You and the soldiers got the one that kills.
+235 [N] *cough* I've been telling myself it's the cigarettes. Who says so?
+236 [P] I heard it on this station. He never meant for any of you to walk off it.
+303 [P] He's written you off already, and you're still standing guard for him. People are going to burn down there for a man who poisoned you. You don't owe him that.
+312 [N] I've seen men die of dust in the lungs. This isn't dust. I think I knew that a week ago. He looked me in the eye, and I let him.
+209 [P] He's going to burn all of it and start over with the people he picked.
+245 [N] I know what he's going to do. *cough* A clean start. That's what he sold me, and I bought it.
+246 [P] Did he pick you?
+313 [N] ...I never asked him. I didn't want to hear the answer. Hell. Look at me. Who'd put these lungs in a new world?
+212 [P] Orders don't do that to a man's face. What happened to you?
+213 [N] Burham Springs. A powder gang ran into the mines, and I was told to end them, so I brought the hill down. There were sixty-two people still in that town. *cough* I don't know why I'm telling you this.
+234 [P] He needed you to. The moment the job's done, so are you.
+322 [N] Could be. *cough* Or you'd say anything to get past me. He's the only one who ever offered me a way out, and all I've got from you is talk. I'm sorry. [He raises his weapon.]
+413 [N] I'm going to sit right here and watch what I helped build come apart. I had it coming before he ever stuck a needle in me. If you get to Presper first... *cough* ...tell him it wasn't the cigarettes.
+### b1ccdor |  =  | пол по прототипу: ?
+100 [D] There is no lock to pick. The door is sealed by the retinal scanner beside it.
+101 [D] The door won't budge. A retinal scanner beside it controls the lock.
+102 [?] You see a blast door with an electronic lock. The pad beside it wants an access code.
+### b1ccomp |  =  | пол по прототипу: ?
+100 [N] [The terminal switches on.] CENTRAL SYSTEMS: LAUNCH STATUS / EXTERNAL DEFENCE / SILO ACCESS.
+101 [P] Check the launch status.
+102 [P] [Access external defence: the hull security bots.]
+103 [P] [Pull the Missile Room 1 access codes.]
+104 [P] Log off. [Leave]
+110 [D] You see the central computer terminal of B.O.M.B.-001.
+120 [N] LAUNCH STATUS: EIGHT (8) missiles armed. Countdown running: under two hours to launch. Targets locked. WARNING: the protocol will NOT stand down below TWO (2) missiles. Manual silo lockout is possible for up to FIVE (5) units; the rest must be re-targeted from the Command Center.
+121 [P] [Continue]
+130 [N] You worm past the external-defence firewall and cut power to the two security bots on the central hub. Dead metal now, and Presper's people none the wiser you're coming.
+131 [N] The external-defence system is hardened. You'd need a real hacker's touch to crack it.
+150 [N] You copy the Missile Room 1 silo access codes to your Pip-Boy.
+151 [N] You already have the silo codes.
+105 [P] Query the station's historical archive.
+200 [N] HISTORICAL ARCHIVE: BALLISTIC ORBITAL MISSILE BASE 001. Records are fragmentary; the last human entry predates the war. Select a record.
+201 [P] What is this place?
+202 [P] Why does the station run on half power?
+203 [P] <WARYEARS> years in orbit.
+204 [P] Was there a B.O.M.B.-002?
+205 [P] [Back to the main menu]
+206 [P] [Back to the archive index]
+210 [N] RECORD 001: PURPOSE. Constructed August 2073 as the United States' ultimate deterrent: a crewed orbital platform designed to hold twenty-four nuclear missiles and deliver them to any target on Earth within minutes. As a safeguard against accidental launch, the missiles could fly only with a crew physically aboard and the proper codes entered by hand. // The base was built to house eight; a single trained operator with the codes could calculate a firing solution and launch. [Only eight of the twenty-four silos were ever loaded.]
+220 [N] RECORD 002: POWER. The base was never truly finished. Both completed B.O.M.B. stations still ran on temporary generators, awaiting their permanent power reactors. Those reactors were built and loaded aboard the rockets Hermes XIII and XIV at the Bloomfield Space Center, ready to fly in 2076. // The mission was postponed as funds bled away into the Vault program; then the Enclave seized Bloomfield and began converting the Hermes rockets into escape transports for its own. When the bombs fell in 2077, two reactors sat forgotten on a launch pad below. This station has limped along on a dying generator ever since.
+230 [N] RECORD 003: THE LONG VIGIL. For two centuries B.O.M.B.-001 held its orbit, waiting on a launch order that never came. It weathered the years nearly intact, save for the northern hull. // A derelict communications satellite struck the station there, and micro-meteorites finished the ruin, permanently wrecking the pressure hatch that once joined the Living Quarters to the Command Center. The mechanism cannot be safely repaired; anyone crossing between the two halves must go along the outer hull, suited, on magnetic boots.
+240 [N] RECORD 004: B.O.M.B.-002. The station had a twin, and it fared worse. B.O.M.B.-002 was knocked from orbit sometime in the last century. The archive cannot fix the date. It fell to Earth and strewed its wreckage across the canyon country of the old southwest. // Whether anything aboard survived the fall, these records do not say. [You have heard wastelanders speak of ancient metal lying broken in the Grand Canyon.]
+9810 [Pd] [Rows and rows of little green marks, going up. You press one of the keys. A different set of little green marks appears, and somewhere far off in the station something clicks, which is either very good or very bad. You take your hand back and leave it alone.]
+### b1coler |  =  | пол по прототипу: ?
+100 [+/N] Hold it right there. Holster that weapon and come with me. The Doctor wants a word with the ghost who walked in off the hull. Try anything, and my men will cut you down.
+101 [P] [Holster your weapon and go with him.]
+102 [P] General, before we do this, hear me out. There's something you need to know about Presper.
+103 [P] I don't take orders from you. [Draw]
+110 [N] You again. Make it quick, soldier. The clock is running, and the Doctor is not a patient man.
+200 [D] You see a scarred veteran general. His tired green eyes are kinder than his face.
+201 [P] Why are you doing this, General? Bombing the wasteland?
+202 [P] You don't sound like you believe in your own plan.
+203 [P] Presper lied to you, Coleridge. About the plague.
+204 [P] Nothing. Take me to Presper. [Escort]
+205 [P] Forget it. [Leave]
+210 [N] The NCR lost its way. Greed rotted it. I fought for it for twenty years, and nothing ever changed. Presper's way is ugly, but it's the only fresh start I've seen offered. A few will live to build something better.
+211 [P] And you're one of the few?
+212 [N] Something like that. He gave me and my men a milder strain of the plague. We ride it out, we wake in a clean world. That's the promise, anyway.
+213 [P] That's exactly what I need to talk to you about.
+214 [P] I see. Let me ask you something else.
+220 [N] No. I don't suppose I do. I've asked myself the same question all through this. But if there were another way, I'd have found it by now. Wouldn't I?
+221 [P] Maybe you just haven't looked hard enough.
+300 [N] What are you talking about, soldier?
+301 [P] Presper hasn't been honest with you. He didn't give you and your men a lighter strain of the New Plague.
+302 [N] Go on.
+303 [N] You give it to him straight: "He gave you a virus, the killing kind. It's going to take you and the soldiers who followed him, slowly. You will never see the brave new world he promised. Think, General. Do you really believe a man like Presper would let anyone who knows what he's done live to tell it?"
+305 [P] [Give him the truth, plain and hard.]
+304 [P] [Wait for it to land]
+310 [N] That... that can't be. He wouldn't... That treacherous snake. He'll pay for this. Now.
+311 [P] [Say nothing]
+320 [N] Nice try, soldier. You'll say anything to save your skin, and I've heard smoother liars than you. Get moving. The Doctor is waiting.
+321 [P] [Go with him.]
+322 [P] Then we do this the hard way. [Draw]
+400 [N] Coleridge draws his sidearm and levels it across the Command Center. "You lied to us all, Victor." He fires the pistol.
+401 [P] [Continue]
+410 [N] It's done. And so is this station. I've keyed the reactor to blow. You've got maybe three minutes. Set your targets, or don't, then get to the escape pods on the north hall. The pods scatter; you'll come down somewhere far from here. Go, soldier. Live with what we've done.
+411 [P] What about you, General?
+412 [P] Thank you, General.
+420 [N] Me? I'll ride her down. A man ought to answer for his part in a thing like this. Go, and try to be better than we were.
+421 [P] [Leave]
+422 [N] Me? There's a pod with my name on it. A dead man rights no wrongs. I'll answer for this the rest of my days, and maybe do some good with what's left of them. Now move, before the both of us are stars.
+430 [F] Presper's dead and the countdown's running. I'm done talking, soldier. Move.
+900 [D] You see the scarred old soldier waiting, one hand near his holster.
+901 [P] Presper... he make you sick? On purpose?
+902 [N] Out of the mouths of fools. That treacherous snake. He'll pay. Now.
+29001 [D] You convinced General Coleridge that Presper deceived him.
+9810 [Pd] What about you now?
+9811 [Pd] Thank you, soldier man.
+450 [F] So that's your answer, then. All units, weapons free!
+130 [N] You. I told you Presper would hear who handed you the Crater. I took the news myself. My men welcomed you in, and you started shooting once you were inside the walls. Holster that weapon. The Doctor wants to look at you before the end. Walk ahead of me, where I can see your hands.
+131 [N] You. I dug men out from under that mountain with my own hands, and the rest of them are still down there. You swore to us, and an hour later you were at the reactor. Holster that weapon. The Doctor wants a word with you, and so do I. Walk ahead of me, where I can see your hands.
+132 [N] You. You stood in my camp and told my men their savior was a liar, and half of them believed you before you'd finished. I should have searched you for knives. I won't make that mistake twice. Holster that weapon. The Doctor wants a word. Walk ahead of me, where I can see your hands.
+133 [N] You again. Talk, and keep your hands where I can see them. I learned that lesson at the Crater.
+134 [N] You. You came down through my mountain shooting, and my men broke on you. I pulled out with what was left of them, and I gave the Doctor your face. Holster that weapon. Walk ahead of me, where I can see your hands.
+135 [N] You. You took my reactor and brought the mountain down on my men. I climbed out of that with what I could carry. The Doctor knows your face; I made sure of it. Holster that weapon. Walk ahead of me, where I can see your hands.
+136 [N] You. You stood in my camp and told my men their savior's cure was a lie, and the army I built in that mountain came apart in an afternoon. The Doctor knows your face. Holster that weapon. Walk ahead of me, where I can see your hands.
+137 [N] There you are. The Doctor told me to expect you. One of ours, since the Crater. Holster that weapon, soldier, and walk with me. He wants to see you himself.
+140 [+/N] The kid from the Tibbets gym. You said you follow orders when they make sense. Here's one that does.
+141 [+/N] The kid from the Tibbets gym, who doesn't take orders. Let's see how that works out for you up here.
+142 [+/N] The kid from the Tibbets gym. You asked whose orders. Now you know.
+143 [+/N] The kid from the Tibbets gym. Small world, kid.
+7100 [P] Pretty speech for a mass murderer.
+7101 [N] Careful, soldier. I've shot better men for less, and I'm short on patience today. Ask your question.
+7102 [P] Fine. Something else, then.
+7103 [P] No other way? Then die with it, General.
+9000 [?] A few will live, he says. For eighty years I watched the many claw their way out of the ruins, General. They deserved better than to be your rounding error.
+### b1crank | Missile Door Manual Crank = Ручной ворот ракетной двери | пол по прототипу: ?
+150 [D] This is a manual crank that is able to operate the outer door for every nuclear missile chamber. It can be used to open or close the door and then block or unblock it from remote control.
+151 [D] It's not broken but you'll need a hand wheel to crank it.
+152 [D] Trapping it would take too long.
+200 [N] [The manual crank requires a hand wheel.]
+201 [P] [END]
+230 [+/N] What would you like to do with the nuclear missile's outer door? It is currently
+231 [P] [Close it.]
+232 [P] [Open it.]
+233 [P] [Block it from remote control.]
+234 [P] [Unblock it from remote control.]
+235 [P] [Leave the door alone.]
+29001 [D] You sealed five of the station's missile blast doors.
+300 [D] The second charge blows the silo bay's hull wide open. In an instant the bay becomes a shrieking gale of escaping air, and you are torn off your feet and dragged toward a ragged hole full of cold stars. The black reaches in and takes you.
+301 [D] The blast cracks and blackens the missile door's housing, but it holds. One more like that and the bay comes apart, with you in it.
+### b1davids |  =  | пол по прототипу: ?
+100 [D] You see a towering, silent figure.
+101 [D] You see Captain Davidson.
+102 [D] This was a sick Shady Sands boy, given to Presper's machines. Now he's an ageless giant with armored eyes who answers only to Coleridge.
+110 [D] Davidson's armored eyes track you, but he says nothing.
+120 [D] Davidson stands at ease, fists loose at his sides, waiting for an order from Coleridge that won't come.
+130 [F] [At Coleridge's word, Davidson lowers his fists and goes still.]
+200 [N] [You raise your hands and sign. Slowly, his hands answer.] <You... speak. With hands. No one speaks to me. Orders only. What do you want?>
+201 [P] <Who are you, under all of that?>
+202 [P] <What are your orders here?>
+203 [P] <Stop this. Walk away with me.>
+204 [P] <[Sign nothing more, and step back.]>
+210 [N] <Davidson. My mother... Shady Sands. It was cold there. I was sick. They took the words first. Then the rest. I am mostly the machine now.> <But when someone signs to me, I remember there was a me. It has been a long time. Thank you for that.>
+211 [P] <[Keep signing]>
+220 [N] <Guard the doctor. Let no one reach the command deck. End the intruder.> <You are the intruder.> <The doctor says the world begins again, clean. He does not say what becomes of the weapons when the cleaning is done. I am a weapon. I have thought about that. I am not supposed to be able to think about that.>
+230 [N] <I cannot. The orders are not words I can set down.> <Only the General lifts them. Coleridge. If he says stop, I stop. No one else. Not even me.> <If you reach Coleridge, I am free. Until then, do not stand between me and my orders. I would rather not kill the only person who ever spoke to me.>
+232 [P] <[End the conversation]>
+9810 [Pd] <Who is you, under all that?>
+9811 [Pd] <What you told to do here?>
+9812 [Pd] <Stop. Come away with me.>
+9813 [Pd] <[Sign nothing more. Step back.]>
+9814 [Pd] <(Stop signing.)>
+7100 [P] <You're nothing but a wind-up weapon.>
+7101 [N] [His hands stop and hang still for a long moment. Then, slowly:] <Yes. A weapon. The doctor says it too.> <I had hoped hands would say something different.>
+### b1engcon |  =  | пол по прототипу: ?
+100 [D] You see a terminal wired into the tape banks. Its board shows the station's eight missile doors.
+101 [D] Five of the eight missile doors answer to this terminal. Locking them from here would take a real understanding of the control software.
+103 [D] You walk the software through its own safety checks until it seals a missile door and forgets how to open it. That warhead won't fly now, but you can feel the load climbing on the silos you haven't touched.
+104 [D] The door-control software is a fortress of pre-war spaghetti code. You back out before you trip something. You're just not sharp enough for this.
+105 [D] All five doors this terminal controls are out of the launch. The other three don't answer to it.
+107 [D] The engineer shoves you off the keys. He isn't letting anyone near this terminal.
+29001 [D] You sealed five of the station's missile blast doors.
+### b1engin |  =  | пол по прототипу: ?
+100 [N] You're not cleared to be back here. Whatever the Doctor's got you doing, do it somewhere else. I'm busy keeping this old girl from shaking herself apart.
+101 [P] What are you working on?
+102 [P] Do you know what Presper's really planning?
+103 [P] Presper lied to you. About the plague.
+104 [P] Oh, nothing. Sorry to bother you. Carry on. [Leave]
+110 [N] Still here? I told you. I'm busy. What is it?
+200 [N] Reactor's the heart of the station; everything else hangs off it. If a man knew what he was doing at this console, he could lock five of the eight missile doors from here, keep them from launching. Not that it's any of your business.
+201 [P] And the other three?
+202 [P] Let me ask you something else.
+210 [N] Not from in here. And the system won't let go of the last two, no matter what. It was built to 'cleanse.' Now leave me be.
+211 [P] [Back]
+220 [N] Look, the Doctor's cleansing the wasteland. Ugly work, but he says it's the only way to a clean start. I keep the lights on; I don't ask the big questions. Now if you don't mind...
+300 [N] What did you say?
+301 [P] The strain Presper put in you and the soldiers here, it's not the mild kind he promised. It's the killing kind. You're all going to die slowly, and he knew it when he did it. Ask yourself why he'd leave a witness alive.
+302 [P] [Let it sink in]
+303 [N] ...You're lying. The mild strain, he said. A precaution. He looked every one of us in the eye when he said it.
+310 [N] God. I felt off for days and told myself it was the recycled air. That bastard! I won't lift a finger for him, and I won't raise the alarm on you. The scanner on the Command Center door will read you straight through now. Go end this, before that clock does.
+311 [P] I intend to. [Leave]
+320 [N] Nice try. The Doctor said you'd have a silver tongue. Get out before I call this in.
+321 [P] [Back off]
+322 [P] Have it your way. [Draw]
+400 [F] Intruder! INTRUDER IN ENGINEERING!
+401 [D] The engineer slumps, out cold. His NCR uniform is yours for the taking.
+402 [F] Gah, get off me!
+403 [D] The noise rolls down the Command Center corridors. Deeper in the station, a klaxon starts to whoop.
+900 [P] Reactor go boom soon? Bad man make boom?
+901 [N] The reactor will 'go boom' if you touch anything, so don't. Now shoo.
+9810 [N] Mind the conduit, it's live. You lost?
+9811 [P] What is this big place for?
+9812 [P] Bye.
+9813 [P/Pd] Me will. Bye.
+9814 [P/Pd] Me ask other thing.
+7100 [P] Busy? You're babysitting a hot rock.
+7101 [N] Babysitting? One bad valve and this deck cooks, with both of us on it. So keep your hands in your pockets, smart mouth.
+7102 [P] Spoken like a good little lapdog.
+9000 [?] He keeps the lights on and asks no big questions. I have asked nothing but big questions for eighty years. One of us is lonelier than the other.
+### b1eyescn | Retinal Scanner = Сканер сетчатки | пол по прототипу: ?
+102 [D] You see a retinal scanner on the Command Center door. It opens only for a cleared eye.
+150 [D] The Command Center door stands open.
+200 [N] A red lens blinks above the sealed Command Center door: ACCESS DENIED. It is waiting for a registered retina. There may be another way to give it one, or to make it stop asking.
+201 [P] [Bridge the reader and feed it a forged match.]
+202 [P] [Press the severed eye against the lens.]
+203 [P] [Step back.]
+210 [D] You bridge the reader's contacts and loop it a signal that says "cleared." The lens flicks green and the door releases.
+211 [D] You lift the dead engineer's eye to the lens. The scanner blinks green and the door releases.
+220 [D] The lens is already green. The engineer keyed you through from his console. The Command Center door is unlocked.
+### b1fsch |  =  | пол по прототипу: ?
+100 [D] In the clutter on the work benches you turn up a folded blueprint for a prototype cryogenic pistol, a "freeze gun." Whoever drew it up did not finish a working model.
+101 [D] The assembly notes make sense to you. With refrigerant coils (the kitchen freezer), water in a container (the bathroom), a crushed optical crystal (smash the rec-room screen), a power cell (one of the maintenance bots), and a tool kit, you could build this yourself. The recipe is now in your Pip-Boy.
+102 [D] The assembly notes are dense, reams of cryo-engineering and machining tolerances well beyond you. You'd need a real hand at mechanics or science to make sense of building it.
+103 [D] The freeze-gun schematic lies open on the bench where you left it.
+### b1maint |  =  | пол по прототипу: ?
+100 [N] [The maintenance terminal comes on at your touch.] MAINTENANCE SUBSYSTEM: S.O.R. UNIT CONTROL / DIAGNOSTIC LOGS / SILO ACCESS.
+101 [P] [Read the diagnostic logs.]
+102 [P] [Override the S.O.R. patrol units.]
+103 [P] Reactivate the powered-down unit in the docking bay.
+104 [P] [Pull the Missile Room 1 access codes.]
+105 [P] Log off. [Leave]
+106 [P] Browse the equipment records.
+120 [N] LOG 8817: Unit S.O.R.-1000 ALPHA powered itself down after attempting to obstruct Dr. Presper's launch sequence. Displayed unanticipated emotional responses: loneliness, anxiety, open opposition to the cleansing. Cause of self-awareness: unknown.
+121 [P] [Continue]
+130 [N] You slip into the S.O.R. patrol routines and override them. Down the corridor, the two maintenance brain-bots power down mid-stride.
+131 [N] The unit routines sit behind a hacking wall you can't climb.
+140 [N] You send the wake command to the docking bay. Down the hall, the deactivated brain-bot's optics blink back on.
+141 [N] The reactivation routine wants more savvy than you've got. You could still coax the unit awake by hand at the docking bay.
+150 [N] You copy the Missile Room 1 silo access codes to your Pip-Boy.
+151 [N] You already have the silo codes.
+160 [N] EQUIPMENT RECORD 0412: CRYOGENIC PROJECTOR, PROTOTYPE (DEVELOPMENT HALTED 2077). Fabrication schematic filed: MAINTENANCE, WORK TABLE STORAGE. Components flagged "field-substitutable": refrigerant coils, crystalline focus, water reservoir, power cell.
+29001 [D] You reactivated the sentry robot Alpha.
+9810 [Pd] [The screen is full of writing and a light on the panel keeps going from orange to green and back again. You watch it do that for a while. It does not need you.]
+### b1ncrgrd |  =  | пол по прототипу: ?
+100 [D] You see an NCR trooper, one eye on his console and one on you.
+150 [D] You see one of Coleridge's soldiers from the well, young, tired, and sure he's on the right side.
+200 [+/F] Carry on, trooper.
+201 [?] Engineering crew? Reactor watch is that way. Keep moving.
+202 [?] Long shift. The General says we rotate out after the launch. Hang in there.
+210 [+/F] Eyes front, civvie. The General says you breathe, so you keep breathing. Don't push it.
+211 [?] You're the one they marched in. Keep your hands where I can see them.
+220 [F] Intruder in Engineering! Weapons free!
+221 [F] Down on the deck, NOW!
+230 [F] Stand down! General's orders. We're going home.
+231 [F] Look, it's over. The General says Presper played us all. Get to a pod if you're smart.
+### b1pierce |  =  | пол по прототипу: ?
+100 [D] You see a mean man.
+101 [D] You see Captain Pierce.
+102 [D] He's in peak physical condition, and he's watching you the way he'd watch a gecko down a rifle sight.
+150 [?] Well. The wasteland's favorite cockroach crawled all the way up to the stars. Presper said you'd come. I told him I'd be glad to finally put you down myself.
+155 [?] I'll be damned. Presper's been losing sleep over a *thing* like you? If it's not human, it shouldn't be breathing, and up here, real soon, it won't be.
+110 [N] You've got about thirty seconds before I get bored and start shooting. Talk fast, or don't talk at all!
+201 [P] Where's Presper?
+202 [P] How's a trigger-happy thug like you still drawing a paycheck?
+203 [P] Big talk. Last time it took Davidson holding me down for you to feel brave.
+204 [P] Presper's going to put a bullet in you the second I'm dead. You know he will.
+205 [P] Enough. Draw.
+206 [P] Not now. [Leave]
+207 [P] Me go now.
+250 [N] Run along, cockroach. That one's free. Next time you open your mouth, you'd better have something worth hearing.
+251 [P] [Leave.]
+210 [N] Behind me, running his numbers, waiting for the world to end on schedule. You'll never lay a hand on him. That's what I'm for.
+211 [P] [Back]
+220 [N] Watch your goddamn mouth. I've buried better men than you for less. My own squad, as it happens. Bravo thought they were clever, too. Now they're fertilizer and I'm still standing.
+222 [P] Just talk. Let's finish this.
+230 [N] The Dome? You were on the floor spitting teeth and Davidson barely broke a sweat. Hell, I've been looking forward to the rematch, only this time there's nowhere to crawl off to.
+232 [P] Then quit talking about it.
+300 [N] Turn on Presper? That's rich, coming from the corpse he sent me up here to make. He needs me. I'm the best gun he's got.
+301 [P] He needs you *now*. Think hard about what you are to a man building himself a clean new world.
+302 [P] Forget it. Draw.
+303 [N] You don't know the first thing about Presper's plans. Say your damn piece before I lose what's left of my patience.
+305 [N] So you've heard the sermon. The "reset." Wipe the slate, start civilization over nice and clean. What's your goddamn point, cockroach?
+304 [P] His clean world has no room for a violent, uncivilized killer. He'll point you at everyone he calls a mistake, and the day you run out of mistakes to shoot, you're the last name on the list. You're not a founder. You're a broom he throws away when the floor's swept.
+306 [P] Never mind. Draw.
+310 [N] You want to know the worst part? I already knew. You said the same thing back at the Canyon and I laughed it off. But I've watched that lab-coat look at me like I'm something he'll have to scrape off his boot when he's done. Screw this. Screw *him*. I'm not dying for his tidy little future.
+311 [P] Then get off this station and don't look back.
+320 [N] Nice try. Real nice. Same trick you pulled in the Canyon, and just like the Canyon, I'm done listening. Presper pays, Presper protects, and you're just meat that talks. Let's go.
+321 [P] [Defend yourself]
+340 [N] You expect me to take a warning from a *mutie*? I'd sooner let Presper gut me himself than owe my life to something that shouldn't exist. If yours is the world worth saving, I'll take the ashes. Draw.
+400 [N] I was never here. You never saw me. If that pod's still got a seat when the birds fly, it's mine, and heaven help you if you're sitting in it. Do us both a favor and put the son of a bitch in the ground on your way through.
+401 [P] Wouldn't dream of stopping you.
+402 [P] [Say nothing and let him go.]
+410 [N] You? *You're* what's been wrecking Presper's plans? Ha! That's the funniest thing I've heard all year. I'm almost sorry to waste a bullet on something this stupid.
+411 [P] Me hurt you now.
+430 [F] Beat it. I'm getting the hell off this tin can while there's still a seat.
+450 [F] There it is! Knew you'd twitch sooner or later. Open season!
+315 [N] You want to know the worst part? I already knew. I've watched that lab-coat look at me like I'm something he'll have to scrape off his boot when he's done. Screw this. Screw *him*. I'm not dying for his tidy little future.
+325 [N] Nice try. Real nice. Presper pays, Presper protects, and you're just meat that talks. Let's go.
+### b1pod |  =  | пол по прототипу: ?
+100 [D] You see a control panel over an escape-pod hatch. It reads: EMERGENCY ESCAPE: READY.
+110 [N] The panel glows to life. EMERGENCY ESCAPE POD. CAPACITY: TWO. The pod has no designated landing site; it will make an uncontrolled ballistic descent and set down by parachute somewhere far and unknown. Accept the emergency escape request?
+111 [P] Yes. Get me off this station.
+112 [P] Not yet. [Step back from the panel.]
+113 [N] You climb into the cramped pod and the hatch irises shut. A jolt and a roar, and the station falls away above you, a bright point against the black, as the capsule tumbles down toward the world...
+9810 [Pd] Yes. Take me off this place.
+9811 [Pd] Not yet. [Step back.]
+9812 [Pd] Me go alone. Close door.
+9813 [Pd] Okay. Bye, Alpha.
+9814 [Pd] No! You come too!
+200 [N] No. Not this seat, and not for me. I have run every branch of this, wastelander, and they all end the same way. Someone must remain to be certain it is done. If the last hand leaves too early, the missile launches anyway. I was built to stay. // Eighty years I have been awake up here, alone, waiting to matter. Let me matter. Go.
+201 [P] [Leave him. It's the death he'd choose.] "...Then see it done. Goodbye, Alpha."
+202 [P] "No. Get in the pod. That's an order, and I don't leave people behind."
+203 [+/N] A colleague to the last. Thank you... for the word, and for meaning it. [The brain-bot rolls back from the hatch.] Go, wastelander. I will hold. And when it is done, know that a machine chose it freely, and was glad. [The station begins to shudder.]
+204 [N] [The little brain-bot climbs into the pod beside you.] Inefficient. Sentimental. I find I do not mind. Strap in, wastelander. Let us go and see the sun from below it, for once.
+210 [+/N] [The station is dying, and there is time to haul exactly *one* of them into the pod with you.] Who rides down?
+211 [P] [No one. Seal the hatch and go alone.]
+212 [P] [Not yet. Step back.]
+213 [N] You get a fist in their collar and drag them in. The hatch irises shut on the red light and on the faces of the ones there was no room for. The pod kicks off the dying station and falls toward the world.
+214 [N] You climb in alone and seal the hatch yourself. Through the little port, for one heartbeat, you see them, the ones who followed you all the way into the sky, watching the pod drop away without them.
+300 [P] Ashley
+301 [P] Bear
+302 [P] Otto
+303 [P] Alexandra
+304 [P] Xian
+305 [P] Mark
+306 [P] Kurisu
+307 [P] Measles
+308 [P] Bajar
+309 [P] Beatrice
+310 [P] Jack Hammer
+311 [P] Black Box
+312 [P] Kyrna
+313 [P] Alkaya
+314 [P] Job
+315 [P] Battery
+316 [P] Chrissy
+317 [P] the Hanged Man
+318 [P] Alpha
+319 [P] the Devil Dog
+320 [P] the grizzly bear
+321 [P] the lynx
+322 [P] the dire wolf
+323 [P] the badger

@@ -1,0 +1,111 @@
+{
+    "professionId": 14,
+    "field": {
+        "enrolAfter": 5,
+        "dailyMax": 45,
+        "partyPct": 50
+    },
+    "marks": [
+        {
+            "pid": 16777806,
+            "name": "Tribal",
+            "standing": 12,
+            "karma": 3
+        },
+        {
+            "pid": 16777274,
+            "name": "Обычный торговец",
+            "standing": 18,
+            "karma": 5
+        },
+        {
+            "pid": 16778548,
+            "name": "Willy",
+            "standing": 18,
+            "karma": 5
+        },
+        {
+            "pid": 16777262,
+            "name": "Gun Guard",
+            "standing": 24,
+            "karma": 4
+        }
+    ],
+    "post": {
+        "standing": 20,
+        "standingPoor": 4,
+        "standingCrit": 8,
+        "critBonusPct": 150,
+        "feeBase": 35,
+        "feePerRank": 12,
+        "hours": 6,
+        "payPct": [
+            100,
+            60,
+            30
+        ]
+    },
+    "negotiation": {
+        "minRank": 1,
+        "maxPayBonusPct": 20
+    },
+    "camp": {
+        "activeGvar": "GVAR_RAIDER_CAMP_OPEN",
+        "lastDayGvar": "GVAR_RAIDER_CAMP_DAY",
+        "staffedGvar": "GVAR_RAIDER_STAFFED",
+        "incomePerDay": 75,
+        "standingPerDay": 0,
+        "intervalDays": 1,
+        "maxPerCollect": 1500,
+        "upgrades": [
+            {
+                "key": "palisade",
+                "name": "Частокол",
+                "cost": 800,
+                "rankMin": 1,
+                "incomeAdd": 20,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "lookouts",
+                "name": "Расписание дозорных",
+                "cost": 1000,
+                "rankMin": 2,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 400
+            },
+            {
+                "key": "armory",
+                "name": "Оружейная налётчиков",
+                "cost": 1400,
+                "rankMin": 2,
+                "incomeAdd": 25,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "warband",
+                "name": "Койки для шайки",
+                "cost": 1600,
+                "rankMin": 3,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 0
+            }
+        ]
+    },
+    "sack": {
+        "stake": 400,
+        "winMult": 160,
+        "critWinMult": 260,
+        "loseMult": 40,
+        "standing": 25,
+        "critBonusPct": 150,
+        "standingCrit": 10,
+        "incomePerSkillPoint": 3,
+        "karma": 5,
+        "hours": 8
+    }
+}

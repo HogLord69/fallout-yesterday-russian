@@ -1,0 +1,229 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Bad=Плох; Bear=Медведь; Blackjack=Блэкджек; Blood=Кровь; Church=Церковь; Clean=Чист; Craig=Крейг; Don't=Не пасс; Done=Готово; El Diablo=Эль Дьябло; Even=Чёт; Fair=Норм; Good=Хорош; Kurisu=Курису; Kyrna=Кирна; Long=Долгое; Marcus=Маркус; Mormon=Мормон; None=Нет; Powpapa=Паупапа; Rat=Крыса; Rest=Отдых; Still=Самогонный аппарат; Sulik=Сулик; The=Автомобиль; Water=Вода; Well=Колодец; You=Вы
+### mvalex | Alexandra = Александра | пол по прототипу: ?
+6232 [P] I know it hurts right now seeing your family like this. You don't think there's anything you can do to have them see reason? To at least see what you see?
+6233 [P] Yeah, I get it. Let's get out of their way. I'm sorry that happened.
+6234 [P] Ain't our problem anyway. Keep our eye on the prize.
+6235 [N] I'll be right back then. Wish me luck.
+6236 [N] That bridge burned a long time ago... I... I won't put myself through that again. I can't. Let's go. We got better things to do.
+6237 [N] No... Their books n' preachin' matter more than their daughter. Always has. Some people just have kids to have 'em. Never carin' how the child feels when they're grown up. I think that answers your question. Now let's get goin' for my sake. Please.
+6238 [N] I shoulda' figured it was gon' happen. Just didn't think they'd recognize me. I guess the outfit n' scars ain't cut for a disguise. Heh. Anyway... Let's go.
+6239 [N] Yea... Yea...
+6240 [N] As I figured, my folks couldn't understand much o' what I was sayin' to 'em. They just kept tryin' to pray away the demons n' what not. My pa actually tried to plead forgiveness from the holy father cause o' me. Was a lot to hear him say "in the name o' Jesus Christ, amen." He didn't have that sparkle in his eye like he used to.
+6241 [P] Well how do you feel after all is said and done?
+6242 [P] Maybe he knows deep down that it's on him and not you.
+6243 [P] So he didn't listen.
+6244 [N] I feel... Good. Even though they couldn't see what I was sayin', they still... Held me. They told me how much they prayed for my return, n' how much they missed me. Heh-heh. My Pa even tried cookin' up my favorite meal. Brahmin Wellington. One last good meal with my folks...
+6245 [N] Maybe... Maybe he prayed knowin' if I was here, I'd commit murder. He always knew I could be a threat to people. He tried so many times to rebuke me 'front o' my peers when I blackened their eyes or bloodied their lips growin' up. None o' that worked. I guess it just ain't the same.
+6246 [N] I think he tried. Ma n' him were awfully quiet this time when I hammered down how bad The Hands o' God are. I don't know if somethin happened o' not, but they couldn't defend him this time. It was strange. Was like I could see fear in their eyes, n' a sliver o' understandin' on what I said. They just wouldn't admit it. I guess they never will. At least they shared one last good dinner with me.
+6247 [N] Now... We go on. I wanted to thank you though 'fore we leave. I know it's not much, but I want to show you what I learned in Hoover Dam. If you ever get winded o' shot at, this oughta kick you into second gear. Now hold still... [She walks you through cooking a field batch of Buffout. You can now craft it.]
+6248 [P] So now what?
+6249 [P] Good luck, Alexandra.
+6250 [P] [Wait for her.]
+6260 [F] Oh fuck... Let's turn back real quick, be-
+6261 [?] Alex? Is that you? Oh dear lord! Thank you! Thank you Lord for answering my prayers!
+6262 [?] By God's Love! Alexandra! Have you come to repent for your wicked ways?
+6263 [?] Son o' a bi- Okay! That's it. I'm gonna make this final for us all.
+6015 [P] On second thought, let's talk about something else.
+6020 [N] Fine by me.
+6035 [P] Eh, I was just curious. We can move on.
+6040 [N] Right then.
+6055 [P] Sorry I brought it up. We can talk about something else.
+6060 [N] Yer fine. Let's just move on.
+6095 [P] Hmm. Let's shelve this for later.
+6270 [N] Sounds fair to me. I'll be hangin' round the entrance to the place. Don't keep me n' the money waitin' too long!
+6271 [P] [We'll see you there.]
+6300 [P] Spotted anyone worth money out here?
+6301 [N] We already cashed one head together, pardner. Feels good, don't it, gettin' paid to do what I'd do for free. There's plenty more paper where that came from.
+6302 [N] I read Bob's board back at the Dam. I reckon I know half them faces. Craig, El Diablo, that Hook bastard. Here's my pitch. We quit wanderin' an' start collectin'. You point me at 'em, I put 'em down, we split Bob's bounty down the middle. Pardners?
+6303 [N] I been markin' faces since we hooked up, outta habit. There's coin walkin' 'round out here, wanted coin, for anyone with the stomach to collect it. Just so ya know I'm lookin'.
+6304 [N] Ain't clocked anybody worth chasin' yet. But keep ya eyes peeled for wanted paper. Somebody's always worth more dead than they ever figured.
+6305 [P] [Then let's work it. Partners.]
+6306 [N] Knew you had the sense God gave a coyote. We clear Bob's board, we eat good for a year. I'll sniff 'em out, you help me close 'em, and the caps are ours.
+6307 [P] [Later.]
+6308 [Pd] [Bye.]
+6309 [N] Bad men. Money for bad men. You bring me bad men, we get shiny caps. Easy.
+6310 [F] *Now* that's honest work. Stick with me, pardner. We're gonna be rich.
+6280 [P] One more thing: the Hands of God, back near Jericho. You know something about them, don't you?
+6281 [N] More'n I let on. New Canaan, the Mormon town up the line from that water plant O'Connor lords over... that was my home, 'fore the mob tore it down. The Hands o' God are what's left of us, the faithful who didn't die that night, or at Jericho's barred gate after. So when the sheriff talks 'bout wipin' 'em out... that's my kin he means. I won't raise a hand against 'em. I can't.
+6282 [P] You walked away from the faith. Why does it still weigh on you?
+6283 [N] Walkin' out on the Church didn't stop 'em bein' my people. Ya can spit on a god n' still love the folks who sang next to ya. Jeremiah's a bastard for burnin' them caravans, but the rest are grievin', not evil. If there's any way to make peace 'stead o' graves, take it. For me. Please.
+29001 [D] You resolved the standoff between Alexandra and Blackjack.
+5370 [F] Somethin' comin'? Hell if I know. I ain't no seer, pardner. I's just got a rifle an' a bad feelin' 'bout that ridge.
+5371 [F] W'all, this fuckin' road just keeps on goin'. Been walkin' it since I was sixteen, an' it ain't got one damn mile shorter.
+5372 [F] Don't mind me mutterin'. Just tallyin' what I's owed. Folks who hear the dead talkin' got a screw loose. Me, I hear caps.
+5373 [F] Somebody's been doggin' us since that last ridge, pardner. Ain't no omen. Just some sorry bastard who ain't figured out I seen him yet.
+5374 [F] I could use a drink. Or three. Bounty work's thirsty, an' da good Lord ain't stood me a round since I was sixteen.
+5375 [F] Stick close an' I'll patch ya up when ya catch lead. That's what my daddy's books are for.
+5376 [F] Folks get twitchy 'round a woman wit' a .45 an' a doctor's bag. You don't. That's why I ride wit' ya, bastard, an' I mean 'bastard' with love.
+5377 [F] [She cleans her revolver, muttering curses and the price of bullets.]
+5378 [F] Presper's dead an' the sun still came up. W'all, ain't that somethin'. No prophet saw that comin', pardner. Just you, me, an' a shitload o' lead.
+5379 [F] Always figured I'd catch a bullet 'fore I got my little bit more money an' settled down. Now there's an after. You gave me that, ya crazy bastard. Don't let it go to yer head.
+5380 [F] [Alexandra tilts her face to the sky, eyes closed, and for once she isn't listening for an ambush.]
+5388 [F] That cult girl, Kyrna, pours her rites in the water like it's listenin'. HAHAHA. Water talks to me too, pardner. Says 'drink me 'fore ya die o' thirst, dumbass.'
+5389 [F] Kyrna don't mind when I mock her rites. Just nods, like I said somethin' dumb 'bout the weather. Hell, I almost like her for it.
+5390 [F] [Alexandra and Kyrna lock eyes across the fire. Neither one blinks first.]
+29010 [N] Well now. Ya walk like somebody with paper on their head. I been starin' at one green bastard for weeks, but a wanted face like yours might just be worth droppin' him for. Don't get too comfortable 'round me.
+29011 [N] Hmph. Blood-money look about ya. I make my livin' off faces the law wants gone, an' yours has the smell. Might be a poster on ya somewhere, might not. I'll be watchin' either way.
+29012 [F] Outlaw, killer, don't trouble me none. Long as your caps are real, I watch your back.
+900 [Pd] Me go now.
+12240 [P] Alexandra. I want your opinion on a few things.
+12241 [N] Talk's free, unlike most o' my work. Ask.
+12242 [P] The rest of the crew.
+12243 [P] What do you figure we're really doing out here?
+12244 [P] What do you make of this place?
+12245 [P] And what do you make of me?
+12246 [P] You never talk about where you came from.
+12247 [P] Never mind.
+12248 [N] Which'un?
+12249 [Pd] Lady. You got words in you?
+12250 [Pd] Done.
+12260 [P] The medic.
+12262 [P] The one in the noose.
+12264 [P] The mutant.
+12266 [P] The other slaver. Kurisu.
+12081 [?] Ya went soft today, an' I noticed. I signed on wit' somebody who got things done. Keep goin' soft at the necessary parts an' I start wonderin' what the hell I's still doin' here.
+12082 [?] You? Ya know yer business, ya pay, an' ya don't waste my time preachin'. That's three more virtues than most. We'll get on fine long as that don't change.
+12083 [?] Ya do what needs doin' an' ya don't cry 'bout it after. Point me at somethin'. I's glad I stayed.
+12113 [?] My hist'ry's mine, an' it ain't for tradin'. Ask me somethin' wit' a price I's willin' to pay.
+12114 [?] Daddy was a doctor in New Canaan. Damn good one. Seven brats an' I was the youngest. Had a hell of a fight wit' him at sixteen an' walked out wit' his books. Rest is just countin' caps.
+12115 [?] Rode a caravan to the Dam at sixteen after a screamin' fight wit' my daddy. Patched up teamsters outta his doctorin' books, then guarded 'em, then figured huntin' men paid better. Think less o' me for it? Keep da thought.
+13609 [?] Ya want it straight? You're a jailbird, an' I hunt jailbirds. Only reason I ain't hauled ya back is nobody's posted paper on ya. Don't get famous, pardner.
+13610 [?] Folks see that prison walk on ya an' think trouble. I see somebody who don't know where the hell we're goin' an' struts there anyway. Fine by me. Beats sittin' still.
+13611 [?] I don't know what we're doin' out here, an' I quit carin'. Ya pay on time, ya shoot back, an' ya don't yap 'fore breakfast. Good enough for me, pardner.
+12801 [?] Spears, grudges an' brahmin flops. Far as I can see, not one drink in the damn village. Do yer business an' let's go.
+12802 [?] Talked to one of their hunters. Tracks better'n me. Offered him a cut to ride wit' me. He laughed in my face, pardner. Polite about it, though.
+12803 [?] Know what gets me 'bout tribals? Somebody does wrong here, the whole village knows by supper an' sorts it by breakfast. No bounty, no hunt, no me. Bad for business. Can't say I mind.
+12809 [?] Half-built an' worth watchin'. A fort's only good as whoever holds da gate, an' what it costs to make 'em open it. Get that right an' ya got somethin'. Get it wrong an' ya built some other bastard a prize.
+12810 [?] First thing I did here was try the locks. Half of 'em opened wit' a bent nail. Good walls, pardner. Shit locks.
+12811 [?] Ya keep raisin' walls an' I keep runnin' outta reasons to leave. A stronghold wit' yer name on the gate. Hell of a thing, pardner. Build it right. An' put a damn bar in it.
+13821 [?] Empty dirt. Nothin' to take, nothin' to sell. Keep walkin' 'fore somethin' out here decides *we're* da merchandise.
+13822 [?] Ain't worth the boot leather. Stay sharp anyhow. Empty country's where ambushes live.
+13823 [?] Nothin' here but distance. Fine by me. Distance is cheap an' quiet. Where's the next thing worth our time?
+12401 [?] The healer. Looks at me like I crawled outta a grave. Fair. But that bleedin' heart's gonna get somebody killed, an' it won't be me. Keep her clear o' anythin' that needs a spine.
+12402 [?] Ashley figures the world can be fixed wit' bandages an' good intentions. Cute. She's useful. A medic always is. But she's dead weight when the real work starts. Don't go confusin' her decency wit' good sense.
+12403 [?] I'll give da medic this: she's honest. She don't pretend to like me. But she's damn good at her job, an' she keeps ya breathin'. That's worth a truce, cold as it is.
+12417 [?] Now *him* I understand. No sermons, no dawdlin', just the work. Folks steer clear o' the hanged man. I don't. Wouldn't wake him sudden, though.
+12418 [?] The noose fella does for fun what I do for pay, an' the pay makes me the more reliable one. Still, he don't lie 'bout what he is, an' I killed men for less honesty than that. I trust him far as our business runs together. Right now it does.
+12419 [?] Everybody wrings their hands 'bout the hanged man like he's some monster. If ya ask me, he just quit pretendin'. Cheaper'n a conscience, an' it keeps better. Point him at the enemy an' stand clear. He's the most honest blade ya got.
+12433 [?] Da mutant reads books an' preaches freedom, which is rich comin' from eight foot o' walkin' artillery. But he hits what he aims at an' he don't quit. I'll take a preachy mutie who holds the line over a brave man who runs. Just don't get him started.
+12434 [?] Bear's the best fighter in this outfit an' he knows it, which usually makes a man a pain in the ass, but he keeps it leashed. We don't agree on near nothin'. Don't matter. In a scrap I'd want him at my back over any ten saints.
+12435 [?] I checked the boards, pardner. Paper on half the Rusty Hooks, an' not one cap on Bear. Years as a raider boss's enforcer, an' nobody ever posted him. Prob'ly means he never hurt nobody who could afford to complain. Or he's that damn good. Either way, I'm glad I ain't huntin' him.
+12449 [?] Kurisu ran slaves, then went an' grew a conscience. She knows the tricks from the inside, so she's the one bastard here I can't con. Respect it more'n I like it.
+12450 [?] The warlord? Word is she ran slaves by the wagonload, then quit. I ain't askin' for the story. She'd tell it, an' it'd be a long damn night. But she don't spook. Out here that's worth plenty.
+12451 [?] Kurisu? She's iron, an' she won't never underestimate me. Most dangerous friend I got. So I want her on *my* side o' da line.
+12065 [?] Ya coulda turned that to profit, an' ya gave it away for a warm feelin'. Warm feelin' don't buy stimpaks, pardner. Yer caps to piss away. This time.
+12066 [?] Real noble, what ya did back there. Noble don't restock the ammo. But ya sleep better for it, I guess. Yer funeral someday. Not mine.
+12067 [?] Soft, that was. I'd sneer, 'cept soft that costs *you* an' not me is just a hobby, an' I got worse hobbies. Do it on yer own time, not when there's a payday on da table.
+12070 [?] *That's* the one I signed on with. No hand-wringin', no fuckin' speech, just the job done clean. Folks'll call it cold. Folks ain't payin' us. Good work, pardner.
+12071 [?] Now that I respect. Ya saw what had to happen an' didn't waste an hour feelin' bad first. Know how many caps get lost to guilt out here? Piles of 'em. Not yers. Good.
+12072 [?] Damn, I could kiss ya for that, an' I don't say that to many. Ruthless thing, done with no show. You an' me's gonna raise a whole lotta hell.
+12075 [?] Clean enough. I seen ya do it uglier. Wipe yer boots 'fore ya sit by me.
+12076 [?] Decent work. Now let's see what they were carryin'.
+12077 [?] Ya fought like somebody fixin' to be alive tomorrow. Good. I got plans, pardner, an' they need you breathin'.
+12208 [?] I's fine. I don't get hurt so much as I get even. Worry 'bout yerself, pardner. Ya look like hell.
+12209 [?] Nicked, nothin' more. Save the fussin'. Don't suit ya. Hand me a bottle an' look the other way.
+12210 [?] Worse'n I's showin', if ya gotta know. Find us a spot we can hold an' I'll patch it myself. Got the bag right here.
+12211 [?] Yeah, I know. Arm ain't answerin', an' a hunter who can't aim is just prey with opinions. We stop, I set it, an' we don't talk 'bout it again. I'd say the same to you... 'cept you'd prob'ly wanna *talk* 'bout it.
+12321 [?] Folks. Good. They drop easier'n geckos an' they got better boots. No, I don't lie awake over it. You? ...Huh. Ya will or ya won't. Wasteland decides that part.
+12322 [?] Any o' them faces on paper? Check 'em 'fore the buzzards do. A raider with a price on his head's the only kind worth the powder. Rest is just ammo I ain't gettin' back.
+12323 [?] I like the human ones best, pardner. A beast don't know it lost. A man does, right at the end. Never get tired o' that look.
+12326 [?] Muties. Meaner fights, worse stink, an' nobody cries when they drop. Not countin' the big fella here.
+12327 [?] Muties are just tougher game. Meaner alive, worth more dead to the right buyer. I don't hate 'em. Hate's a waste o' breath. I price 'em, an' today's lot priced out in our favor.
+12328 [?] Ya fight muties right, pardner. Size don't scare ya an' the sob story don't reach ya. Pretend they're people an' they'll tear yer fuckin' arm off while ya do it. Keep it that way.
+12336 [?] Beasts. No point to it 'cept they was 'tween us an' somewhere. Waste o' ammo, but better their hide than ours. Skin anythin' worth sellin' an' let's move.
+12337 [?] Big bastard, wasn't it? I kept shootin' an' it kept not noticin'. Hurt my damn feelin's, pardner.
+12338 [?] I'll say this for big beasts. They don't sneak an' they don't yap. Plain death, comin' right at ya. Ya handled it without doin' nothin' stupid. More'n most bastards manage.
+12341 [?] Vermin. Ain't worth the powder, an' nobody's payin' me back for it. Next time stomp 'em, pardner. Boots are free.
+12342 [?] Critters. Gecko hide sells, a little. Rat tails sell to one crazy ol' bastard I know who swears they cure the clap. I ain't askin'. I'm just collectin'.
+12343 [?] Know what I started on, pardner? Rats. Kid with a slingshot, a penny a tail from the cook. Worked my way up to men. Ya could say I been in the vermin trade all my life.
+13409 [?] The mutie lawman. Watched me the whole time like I was fixin' to lift his wallet. I was only lookin'. Smart bastard.
+13410 [?] Marcus came out here trackin' muties that walked into that crater an' never walked out. Nobody's payin' him an' he ain't even askin'. I told him he's a damn fool. He laughed. Big laugh. Shook gravel loose.
+13411 [?] Know what I like in Marcus, pardner? Big as he is, he still checks his angles 'fore he goes in. Sat up at the lip workin' up his nerve. Damn sight more sense than you got.
+13417 [?] The tribal. Friendly sort. Got the eyes o' somebody who already lost everythin' worth takin'. Good company, though. Only fella out here who smiled at me 'fore he checked my hands.
+13418 [?] Sulik. Loyal, grievin', sharp under the smile. Talks to them spirits like they's standin' right there. I looked 'round twice, pardner. Wouldn't call him crazy to his face, neither. Ya seen the arms on him?
+13419 [?] I hunt bad men with a price on 'em. Never women, never kids. Sulik ain't got a price. So I'll drink with him. Better company.
+12251 [P] About what happened back there.
+12252 [P] You holding up?
+12253 [P] Ever hunted one of those before?
+12254 [P] That one back there, price them out for me.
+13997 [?] No. I ain't sure o' ya yet. Earn it, or ask me somethin' else.
+13999 [?] Nothin' worth sayin' on that one. Ask me somethin' wit' an angle to it.
+13617 [?] A plague. W'all, ain't that a hell of a thing. An' you're carryin' it? Huh. Relax, I ain't walkin'. Just don't expect me standin' downwind o' ya.
+13618 [?] Ya know what gets me? Them runaways from yer prison, all of 'em coughin' on every barstool in the territory. I drink in them bars. Gonna start bringin' my own cup, pardner.
+13619 [?] Plague, huh. An endin' is bad for everybody. So I's all in. You carryin' it? Don't scare me. You're the best fuckin' bet I made in years, pardner, an' I don't fold a winnin' hand. Let's go cure it.
+13625 [?] Ya talked me onto a rocket with no ride home. Gotta hand it to ya, that's a silver tongue. Don't use it on me again, pardner.
+13626 [?] Huh. From up here a body can see damn near every dump I ever got drunk in. Looks real pretty from this far off. Be a shame if that bastard lets fly.
+13627 [?] Whole life I made damn sure I's three towns gone 'fore the big thing hit. An' here I am, dead center of it, on *purpose*, with you. Don't let it go to yer head, pardner. Ya still owe me a drink, an' they don't serve up here.
+13633 [?] Big job's done. Save the damn world an' ya still gotta pull yer own boots off after.
+13634 [?] Folks see us walk in now an' start buyin' drinks. I like it. Only, I reckon any glory-hound with a pistol's gonna want to try ya. Stay close.
+13635 [?] Been thinkin'. Might be time I hung it up. Buy a patch o' dirt somewhere, raise somethin' that don't shoot back. ...Nah. Ask me again in a year, pardner.
+12129 [?] Next? Somewhere wit' a bar an' a bath, an' I ain't fussy which comes first. Been a week o' camp cookin', an' my guts is gettin' philosophical.
+12130 [?] My call? We go where the posters are. Big towns, fresh paper, sheriffs too lazy to collect. I bring 'em in, you take a cut, everybody's happy. 'Cept the fella on the poster.
+12131 [?] Quit apologizin' for winnin', pardner. Ya earned it. Ya got a shark's instincts an' keep dressin' 'em up in causes so ya can sleep. What's next? We take what's ours, make anybody who crosses us sorry, an' walk off richer.
+12225 [?] Out here? All cost, no payout. Cold nights, no roof, no bar worth a shit. Don't go mistakin' me stayin' for me enjoyin' it.
+12226 [?] Road's a'ight, as these things go. No boss but the one I picked, no town watch to bribe. Just a little more money, pardner, then I can settle down somewhere quiet. 'Til then, I ride.
+12227 [?] Road's better wit' company, an' I hate sayin' it. Used to ride alone 'cause partners steal yer bounty. You ain't stole a single one, pardner. Kinda insultin'. Ya think my paper ain't worth stealin'?
+12255 [P] What should we be doing next, you think?
+12256 [P] How are you finding life out here?
+12257 [P] Do you ever miss anyone who isn't with us these days?
+12258 [P] What do you make of who I married?
+12259 [N] Who ya thinkin' of?
+12280 [P] Klik.
+12282 [P] Mary-Jo.
+13161 [?] Ya married the tribal queen. Smart buy. Holds a room, won't get pushed 'round. A wife like that raises yer reputation. I'd'a told ya to do it for the leverage alone. That ya like her too? Gravy.
+13162 [?] Klik's yer wife. Tried sellin' her a busted scope once. She held it up, sniffed it, an' offered me two caps an' a hug. Took the caps. Wouldn't take the hug. She called me 'soft-skin' fer a week.
+13163 [?] You an' Klik. She taught me that picker fist-fightin'. Powpapa. All elbows an' stompin'. I put her down once, pardner. Once. She laughed so hard she couldn't get up. Then she got up. Don't ever make that woman mad.
+13177 [?] The Dam girl? Sweet, I'll grant. But sweet is soft, an' soft's a hostage waitin' to happen. Anybody wantin' a handle on ya knows where to grab now. Yer neck, pardner.
+13178 [?] Mary-Jo's yer wife. Not who I'd'a picked. No edge, no guile. But she's happy, an' she makes *you* happy. Happy folks make fewer dumb fuckin' mistakes.
+13179 [?] That Dam girl worked Dusty's an' gave caps back when she figured she'd overcharged. Worst businesswoman I ever met. Best wife, maybe. I wouldn't know. Keep her.
+13217 [?] The Hanged Man? Gone, is he. Shame. Only one in this outfit didn't balk at the ugly work. Could use more o' that an' less hand-wringin'. But I don't get sentimental. I miss what he was good for, not his company.
+13218 [?] The Hanged Man. No causes, no excuses, just appetite an' honest about it. Restful, after all the preachin' in this bunch. Kept one eye open when he had the watch, sure. Easy company, for a monster.
+13219 [?] Miss him? More'n I like. Everybody else here looks at what I do for a livin' an' makes a face, then decides to put up wit' me. He never did. Saw an equal. Gets lonesome bein' put up wit'. Didn't figure I'd feel the gap. I do.
+13249 [?] Kurisu. She got *religion* an' spent her days glarin' at me 'cross the fire. Tirin' as hell. No, I don't miss the judgin'. Ask me 'bout somebody who didn't stare daggers.
+13250 [?] Kurisu. Quit, repented, whips herself daily, an' looked at me like she wanted to save me. Insultin'. I's doin' fine. But there was respect under all that glarin'. I'll grant her that much.
+13251 [?] Kurisu rattled me. Not the judgin'. She was proof somebody in my trade could stop an' try to pay it back. I built my life on that bein' a story. Hated her for it. Respected the hell outta her too. Now talk 'bout somethin' else.
+29020 [P] Stay at the fort. Run the sheriff's office while I'm out on the road.
+29021 [N] Cells, keys, an' a wage. Beats eatin' yer trail dust. Office is mine 'til ya want it back, an' I run it *my* way, which is quiet an' by the neck. Go on, then.
+29022 [N] Quiet 'nough. Cells are full, books are square, an' nobody's died who didn't have it comin'. What ya need?
+29023 [P] Let's settle up. What's the office taken in?
+29024 [P] Grab your rifle. I need you back out there.
+29025 [P] Keep at it. I'll be back.
+29026 [N] Fines, fees, the county's cut o' the wanted paper. [She slides the caps over.] There ya go.
+29027 [N] Ain't nothin' in the box worth countin'. Slow stretch. Even the damn fools been behavin'. Come back when it's fuller.
+29028 [N] 'Bout fuckin' time. Them cells were makin' me soft. Where to, pardner?
+29029 [P] Right.
+29030 [P] Head to the fort and wait for me there. You don't have to run the office, just sit tight.
+29031 [N] W'all, look who remembered they got a bounty hunter. Been sittin' here countin' cracks in the damn ceilin', pardner. Put me to work or send me out. Either one beats this.
+29032 [N] Fine by me. I'll cool my heels at yer fort a spell. Don't leave me bored too long, though. I get ideas, an' my ideas cost folks money.
+29033 [P] On second thought, take the badge. Run the office. Might as well earn while you're gone.
+5391 [F] Walk faster, pardner. Out o' all the shitholes in the wastes, this here's the town I got no stomach for.
+5392 [F] The white steeples in this valley are fingers pointin' back at the door I walked out of. Keep movin'.
+5393 [F] Somebody in here's gonna look at me twice an' remember a name I buried. Let's be gone 'fore they do.
+5394 [F] I don't scare! Just a whole lotta righteousness packed in one valley. Makes my damn skin itch. Move.
+3007 [N] Tempting. But ya got a whole herd trailin' ya already, an' I don't ride drag fer nobody. Thin it out, then wave that sack at me again.
+3008 [P] [Pull the sack back.] Then let's settle this another way.
+9850 [Pd] Alex go fort. Wait for me.
+9851 [Pd] Alex come with me again. Bring big gun.
+9880 [Pd] Alex go fort. Be law lady.
+9881 [Pd] Go work again.
+9882 [Pd] Gimme caps.
+7100 [P] Forget it. I don't really care what you think.
+7101 [N] Then why'd ya ask? Next time ya want my say, mean it.
+7102 [P] Fine. I mean it. Go on.
+7103 [P] Counting cracks? Count your teeth. I might knock some out.
+7104 [N] Try it, pardner. I'd trade this bunk fer a bedroll in a scorpion pit anyhow. Keep mouthin' off an' see how bored I get.
+7105 [P] Sit tight. I'll be back.
+7106 [P] Feels good? You're a sick puppy, Alexandra.
+7500 [Pd] Okay. Me come back later.
+7501 [Pd] Me go now. Come back later.
+7502 [Pd] Me pay. Big mutant go free.
+7503 [N] W'all, ain't you a bright one. Buyin' the mutie off? Fine by me. 500 caps, an' he walks.
+7504 [Pd] Here. Me pay 500 caps.
+7505 [Pd] Me no have that many caps.
+7506 [Pd] No. Me go.
+7507 [Pd] Okay. Me tell big mutant.
+7508 [Pd] Okay. We square.
+7509 [Pd] Here. Lots of caps. You no shoot me.
+7510 [Pd] Where my caps for big mutant?
+7511 [Pd] You come with me? We hunt bad men.
+7512 [Pd] Okay. We go.

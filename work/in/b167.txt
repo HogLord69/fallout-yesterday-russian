@@ -1,0 +1,335 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Asylum=Лечебница; Back=Назад; Bad=Плох; Can=Банка; Don't=Не пасс; Even=Чёт; Father Maurice=Отец Морис; Gate=Ворота; Good=Хорош; Leave=Выйти; Martin=Мартин; Maurice=Морис; May=Май; Mine=Шахта; Officer=Офицер; People=Люди; Red=Красное; Sol=Сол; Sonia Needles=Соня Ниддлс; Stand=Стойка; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### tbsmug | Smuggler = Контрабандист | пол по прототипу: ?
+100 [D] You see a disheveled man with grimy hands.
+101 [D] You spot a smuggler who operates in a factory.
+102 [D] His hands are coated in thick, black grease.
+103 [D] A powerful bomb went off somewhere down the corridor.
+105 [F] *wink*
+106 [+/F] Heh, she doesn't seem too worn out. Alright, it's a deal.
+107 [+/F] Oh, thanks, babe. I needed that.
+108 [+/F] A thief stealing from a thief? What's this world coming to?! When I find out who...
+109 [+/F] *hrrngh* I think something's broken... *hrnngghhh*
+110 [+/F] Phew! I'll never get rid of this stench.
+200 [N] Pssst! Champ, come here. I have something for you.
+201 [N] Pssst! Darling, come here. I have something for you.
+202 [P] Yes, what is it?
+203 [P] Stop wasting my time. And keep those filthy hands away from me.
+204 [Pd] Wut?
+205 [Pd] Me no want.
+206 [P] Do you have the solution for escaping this metallic tomb?
+230 [N] I work two levels below in the factory. Look what I found there - a *robotic self-destruct mechanism*. I'll gladly trade it with you.
+231 [P] What's the cost?
+232 [P] So, you *found* it there, huh? Is that a nice way of saying you stole it?
+233 [P] I'm genuinely not interested.
+234 [Pd] Caps?
+235 [Pd] Thief!
+236 [Pd] No!
+260 [N] 1,000 caps. Or you can find me a beautiful lady - hehe.
+261 [N] 1,000 caps. Or you can keep me company in a cell room - hehe.
+262 [P] Well, that doesn't sound too bad. However, you'll need to clean those hands first.
+263 [P] I have a better idea. How about this *almost unused*, *almost brand new* sex doll?
+264 [P] I'll figure something out.
+265 [Pd] Oki. Me go naked.
+266 [Pd] Sexy plastic woman!
+267 [P] Alright, here's your 1,000 caps.
+268 [Pd] Here one-zero-zero-zero caps.
+290 [N] Call it what you want. There are thousands of those down there; no one will notice one missing. I suppose.
+291 [P] Alright, how much?
+292 [P] I don't want to provoke the robots. Farewell, sucker.
+293 [Pd] Robo hurt. No-no. Byeeeeee.
+320 [N] You tell me! Probably in a coffin.
+321 [P] Hah! So, what do you have for me?
+322 [P] Hmmm... I just need to fake my own death. Farewell and thanks for the idea!
+330 [N] How old are you? The deal's off, kid. Keep your damn goods an' get gone.
+331 [P/Pd] Fine. Your loss.
+### tbsol | Sol = Сол | пол по прототипу: ?
+100 [D] You see a woman wearing a worn jumpsuit and a military hat.
+101 [D] You see Officer Sol.
+102 [D] She seems to be wearing the raggedy remains of a jumpsuit and a military hat whose emblem you are unfamiliar with. She has an unnatural twitch, and a consistent blank expression points to possible drug abuse. The emblem has "Sol" scratched into it.
+200 [F] Must be scorching outside, the walls are melting. Can't you feel it?
+201 [F] Wow, that pink jumpsuit is pretty eye-catching.
+202 [F] I think I had a little too much... Everything. Too much. Way too much!
+230 [F] Wow... Everything is so clear now.
+231 [F] The prophet has set me free!
+232 [F] Praise the Holy Word of Law!
+290 [N] You! Get the hell out! Wait... No. Nevermind. Thought you were in my astral space.
+291 [P] Uhh, what?
+292 [P] You have to leave, now.
+293 [P] Seems like you've been on quite a "space trip". Are you okay?
+294 [P] I'll leave you be then. Take care.
+320 [N] What the hell don't you understand? I thought I made myself clear. The astral space! The plane beyond the physical, the realm of gods and... [Her head tilts forward.]
+321 [P] Are you feeling alright? Is there something I can do to help?
+350 [N] *Snort* ...The answer to that question is three times fourteen, of course... *Mumble*
+351 [P] [Wait for it. She is obviously speaking aloud subconsciously.]
+352 [P] Alright then, carry on.
+373 [N] ...Incoherent jargon remains an expression, regardless of the medium, and is therefore coherent...
+374 [N] ...The object, although non-existent, retains its self-sustained integrity within the mind of the viewer...
+375 [N] ...A squid eating dough in a polyethylene bag is fast and bulbous...
+376 [N] ...Red tastes better than sharp...
+377 [N] ...Minds are not misplaced items, unlike treasures inside sacred cities...
+378 [N] ...No man is more deaf than he who will not hear...
+379 [N] ...Our privilege to fly has been taken away, along with our wings. We are no longer angels...
+380 [N] ...One's image should never exceed one's shadow...
+381 [P] [CONTINUE]
+382 [P] *Ahem* Are you alright? You seem to be in a trance.
+410 [N] Hah! You sound like one of those unworthy non-believers! Martin be damned! Don't waste my time.
+411 [P] My apologies if I offended you. I didn't mean any harm.
+412 [P] Oh, but excuse me your highness! I see you're not interested in conversation. I'll leave you alone then. Keep staring at rust eat away these walls.
+440 [N] Look, I don't damn well appreciate being toyed with, got it?
+441 [P] I apologize if I came across as disrespectful. Let's start over, shall we? Who's Martin?
+442 [P] I understand. I'll leave you be.
+470 [N] Oh! Where was I? That's right. Martin will always hold a special place in my heart... Wait, did I say that out loud?
+471 [P] After you snapped out of it, you said, "Oh!", followed by, "Where was I?", and afte-
+472 [P] Well. Might as well stick a fork in you and call you done.
+473 [P] You mentioned that Martin holds a special place in your heart. What does that mean?
+500 [N] Oh, that's right. Martin. That marvelous bastard! He was so strong. Bad. And I wasn't good enough.
+501 [P] Good enough for what, exactly?
+502 [P] Seems like there's some unresolved feelings there. Do you want to talk about it?
+530 [N] To be worthy of the Holy Word of Law's immaculate mercy! Are you daft? I thought I made myself clear about that, you fucking moron! I... Oh no. I am... Wait. Damn it, Martin!
+531 [P] Whoa, slow down. I'm sorry if I brought up painful memories. Would you like to share what happened? It seems like you have a lot of bottled up emotions.
+532 [P] Are you always like a bat out of hell? Bah! Whatever, go on.
+533 [P] I'm sorry, but I don't think I can help with that. Take care of yourself.
+560 [N] I'm so sorry! I have these problems that I thought I could control, but every time I try, it feels like they control me. *sob* Martin was the only one who ever tried to listen to me. He actually cared and paid attention to the things I said, no matter how crazy they sounded... Or I was. Sometimes, these thoughts come back, and they're really disturbing. They've frightened me since I was a child. The Holy Word of Law keeps those thoughts far from reach, and I don't have to worry about them. But...
+561 [P] But what? What kind of thoughts are you talking about?
+562 [P] I'm sorry, but I don't think I can offer the help you need. Take care of yourself.
+590 [N] When I stop attending the ceremonies, those thoughts come back, and they're worse than before. When Martin was around, those thoughts didn't exist. I was happy... WAS happy.
+591 [P] So, what happened?
+592 [P] It must be difficult to deal with those thoughts on your own. *yawn*
+620 [N] Martin was a womanizer. A hunter. He would venture into the prison for weeks at a time, looking for all kinds of girls. I was tired of being lonely, and he was the only one I had ever been so close to. When I asked him to settle down with me, he said he had to go out one more time before he could do such a thing. He hasn't come back since.
+621 [P] Perhaps it's time to move on from Martin. There might be someone else out there who can understand and care for you.
+622 [P] Alright, I've had enough. I'm sorry to burst your bubble but you have to leave.
+650 [N] It's not easy to lose something you never really had in the first place. What if I never find someone like him?
+651 [P] Life was never meant to be easy. Look at yourself right now. By staying here and doing absolutely nothing but progressively diluting your essence, what do you believe you're accomplishing? By remaining here, how can you be sure there's anyone else out there who truly understands you?
+652 [P] Arg, alright, I tried. Goodbye.
+680 [N] You're right... I shouldn't let this hold me back. Maybe it's time to leave this cell block and see what else the world has to offer.
+681 [P] I'm glad you're considering new possibilities. Sometimes, stepping out of our comfort zones can lead to unexpected opportunities.
+710 [N] Leave? I'm Officer Sol, a child of the universe, and this is my damn territory. I think I'll stick around.
+711 [P] This territory might be restricting your potential. There's a whole world out there waiting for you to explore.
+712 [P] You have the freedom to choose, but remember that staying within the boundaries of this cell block might limit your growth.
+713 [P] Alright, I'll leave you to it. Take care.
+740 [N] What the hell are you trying to imply?
+741 [P] If you truly contemplate it, this place, with its criminals and drugs, the entire scenario is nothing more than a sluggish mud puddle... And you're the stick stuck in the middle of it. Bigger and better things await you out there; don't cut yourself short of these opportunities.
+742 [P] Never mind. It's your choice to make.
+770 [N] You're right. I'm leaving this cell block. Maybe by stepping into the unknown, my aura will call out to Martin.
+771 [P] [END]
+800 [N] The universe and the Holy Word of Law collaborate in your favor when your will is strong.
+801 [P] The stern suggestion of receiving a smack upside the head might alter your perspective.
+802 [P] Alright, it's your decision.
+830 [N] Alright, I'll leave this damned cell block. It's time for me to embrace the unknown and discover new paths.
+860 [N] Whoa, your aura is quite unique! I haven't seen you around here before. What brings you to my cell block?
+861 [Pd] Robo sey you no listen. You lissan to robo, he good. Drugs bad.
+890 [N] Man, I can sense the energy radiating from you. You must be the new prophet! Praise the Holy Word of Law! Farewell to counterproductivity!
+891 [Pd] Uhh. Ya. Law gud. Bye.
+920 [N] Hey there! Feeling like time is passing at a snail's pace today? Let's make it faster, I say!
+921 [P] I thought you were planning to leave this cell block.
+922 [P] Aw hell, never mind. I'll leave you to your time-bending activities.
+950 [N] I... It's hard. I'm afraid.
+951 [P] Change is often scary. Embrace the fear and step into the unknown.
+952 [P] Yeah, and so is my fist, and you better be afraid of it more than staying... If you know what's best for you.
+980 [N] Yeah, you're right. Thank you for your guidance. I'll leave this cell block and see what lies ahead.
+1010 [N] I'm not here to be your damn crutch for empty threats and hollow souls!
+1011 [P] [You raise your hand.] If you insist on using empty words, prepare to face the consequences.
+1012 [P] Alright, fuck it. Had enough of this shit. Let's tango, bitch!
+1040 [N] Alright, I'll leave. I promise I won't show my face in this cell block again. Just leave me be.
+1070 [N] Why would you think any Officer wouldn't spill your guts after those words? My fellow Officers Danny, Lou Jr., and Maxine learned that lesson the hard way.
+1071 [P] Whoa! So *you* are the cop killer?!
+1072 [P] I apologize if I gave the wrong impression. I didn't mean any harm.
+1073 [P] Wait a minute! Are you the one responsible for the deaths of Officers Danny, Lou Jr., and Maxine?
+1074 [P] You're proud of taking the lives of fellow Officers? That's sickening.
+1075 [P] I should report you right now. You're a danger to everyone here.
+1076 [P] I'm staying away from you. You're clearly unhinged.
+1200 [P] I know what you've been doing. The dead cops. It's you.
+1210 [N] You see it too. The pattern. The tally. Danny. Lou Jr. Maxine. Each one a number, each number a door. Martin taught me numbers before he taught me how to leave. I'm almost through now. Almost free.
+1211 [P] It ends here. You're finished.
+1212 [P] This isn't you. Come with me. Let me get you help.
+1220 [N] Free! FREE! [Below, an alarm begins to howl, and the block answers it.]
+1221 [P] [She's gone.]
+1230 [N] The corridor is chaos. Cell doors grind open and cons spill out; down the hall a line of officers locks together and starts to advance. In a breath this whole block will be a killing floor. Whose side are you on?
+1231 [P] [Throw in with the cons. Help them break out.]
+1232 [P] [Stand with the officers. Put this down.]
+1233 [P] [Pick no side. Just get to the stairs.]
+1240 [N] [You throw in with the cons, and the officers' guns swing your way.]
+1250 [N] [You fall in beside the officers. The cons scream for your blood.]
+1260 [N] [You keep your head down and make for the stairs. In this chaos the officers will cut down anything that moves.]
+1245 [P] [Move.]
+1270 [D] Word of Officer Sol's death races through the asylum wing. Somewhere below, an alarm begins to howl, and the block answers it.
+1271 [D] Sol tears free and is gone. Somewhere below, an alarm begins to howl, and the block answers it.
+1272 [F] Not yet. Not before the tally's done. FREE!
+1300 [N] You came. I knew you would. You're part of the pattern now, another number, another door. I'm so close. One more and I step through, into the astral space, free at last. Have you come to open the last door with me?
+1301 [P] [Attack.]
+1302 [P] This can end without more blood, Sol. The doctors can make you quiet again. Let me take you back.
+1303 [P] Martin didn't leave you, Sol. He was sent. Pierce broke you on purpose: Presper's people needed a weapon, so they made one out of your heart. You were never a prophet. You were aimed.
+1304 [P] Maybe the doctors were right about you, and this is all you're for. Finish it, then.
+1305 [P] [Say nothing. Back away.]
+1310 [N] Quiet... You mean the cure. The nothing. I remember the nothing. The years I stood a post and felt clean and empty and dead. Is that mercy? To be scraped hollow again?
+1311 [P] It's the only mercy left, Sol. Let them take the pain away. All of it.
+1312 [P] [Say nothing.]
+1320 [N] All right. Make me quiet. Make me nobody. It's better than being their knife. [She offers her wrists and lets you lead her back to the tables to be erased.]
+1321 [P] [Take her back.]
+1330 [N] ...Sent. You're saying Martin... that he came for me on purpose. That the leaving, the breaking... They built me. What I thought was mine, my grief, my love... and it was a lever. I was a machine they wound up and pointed.
+1331 [P] Yes. And you can be more than what they aimed. Come back with me, and make them answer for it.
+1340 [N] Then I'm done being their knife. I'll come back. But not to a cell, and not to the tables. There's a man named Presper who owes me a debt no cure can settle. One day I'll collect it. Until then... take me home, partner.
+1341 [P] [Lead her home.]
+1350 [N] Yes. YES! You see it too. There's no going back, only through. [She turns to the last of her captives, blade rising.] Watch with me. Watch me step into the astral space.
+1351 [P] [Let her finish.]
+1352 [P] [No. Stop her.]
+1360 [N] [The blade falls. When Sol turns back to you her eyes are calm, clear, and empty. The madness is gone.] Thank you. [She walks past you into the dark.]
+1361 [P] [Let her go.]
+1390 [N] You reach for me with clumsy hands. I count the notes in a voice, and yours rings false. The pattern doesn't bend for liars.
+1391 [P] [Continue]
+900 [Pd] Okay. Bye.
+443 [P] Whatever you say. I'll leave you be.
+### tbsonia | Sonia Needles = Соня Иглы | пол по прототипу: ?
+100 [D] You see a woman stirring her water flask.
+101 [D] You see Undersheriff Sonia Needles.
+102 [D] You see a woman in the process of stirring a foul-smelling, viscous substance in her water flask.
+200 [+/F] ~Mmm hmmm mmm... arrested!~
+201 [+/F] ~Mhmmmm mmm hmmm...~
+202 [+/F] ~Hmmm mmmm hmmm hmm...~
+203 [+/F] ~Mmm mm... arrested! Hmm hmmmm mmm...~
+204 [+/F] ~Arrested!~
+260 [N] [The woman chants under her breath. Every so often she sings the word "arrested!"]
+261 [P] Excuse me.
+262 [P] Hey, I have some questions for you.
+263 [?] ARRESTED!
+264 [P] [Leave her alone]
+290 [N] [Sonia is still chanting the same prayer as last time.]
+1452 [N] People here say your name the way I say my prayers. The Dream shows me a soul walking in the light. Sit, child - ask what you will.
+1453 [N] The town has cast you out, and the Dream recoils from the sight of you. Keep your shadow off my threshold, heretic.
+291 [P] Sonia, I have more questions I want to ask.
+320 [N] Greetings to you, brother inmate. Have you come to observe the Holy Word of Law being born out of Heaven's womb?
+321 [N] Greetings to you, sister inmate. Have you come to observe the Holy Word of Law being weaved from heavenly heights?
+322 [P] No, but I'd like to ask you some questions.
+323 [P] May I have some of that "holy" water, Sonia?
+324 [P] May I have some "holy" water, Sonia?
+325 [P] Not right now. Goodbye.
+350 [N] [Sonia continues to chant. She seems not to notice you]
+351 [P] Hey, I want to talk to you.
+352 [P] Sonia, I'm sorry for what I said. I need to ask some questions.
+353 [P] [Wait]
+354 [P] [Shake her shoulder]
+381 [P] Hey, I'm talking to you.
+410 [N] An outcast. Returning to the source of lost enlightenment, hoping for forgiveness, finding none. What brings the heretic into my presence?
+411 [P] I want to ask you some questions, Sonia.
+412 [P] Outcast? Heretic? I'm glad to be out of your ridiculous cult. Shove your holier-than-thou sermon up your ass.
+413 [P] Nothing. Goodbye.
+440 [N] Questions must be asked of oneself constantly. Only through constant vigilance over our souls can we avoid committing sins against the Holy Law. You failed to question yourself before your desecration of our principles - thus, you have forfeited your right to ask questions of me.
+441 [P] Fine.
+442 [P] As if your babblings would make sense anyway.
+470 [N] A visitor. Greetings, and may the blessing of the Holy Law be upon you. I am Sonia Needles, the Undersheriff and the one in charge of cell block 29.
+471 [P] I wanted to ask you some questions.
+472 [P] Good to meet you, Sonia. See you around.
+500 [N] An interruption. I am Sonia Needles, the Undersheriff - what is your purpose here?
+501 [P] I said, I want to ask you some questions. Are you deaf?
+502 [P] I'm sorry for the interruption. Can I ask you some questions?
+503 [P] Forget it.
+530 [N] A deaf, blind, dumb woman. Enraged, lashing out at her fellows, spurning their offers of help. Her home is in ruins, her possessions sundered, her friends fled in terror from her anger. What has she left? Only regrets, for aid refused may never be offered again.
+531 [P] I see where you're going with this. I'm sorry - please can I ask some questions?
+532 [P] So you're deaf and mad. I haven't got time for riddles - goodbye.
+560 [N] Questions. Are the answers in my soul, or yours, or lost in "holy" water? We shall find out.
+561 [P] What do you do here?
+562 [P] Tell me about yourself, Sonia.
+563 [P] I want to talk about "holy" water.
+564 [P] Never mind for now. Goodbye.
+590 [N] "Holy" water... In this instance, it is I, not it, holding the answers you seek - for the Holy Law cannot define itself.
+591 [P] What does it do?
+592 [P] How is it made?
+593 [P] How is it distributed in the prison?
+594 [P] Can I have some?
+595 [P] Are you giving anyone here more "holy" water than supposed to? I see lots of junkies here.
+596 [P] I have other questions.
+620 [N] I create "holy" water, and Maurice makes sure all who need it, get it. I harvest, heat, mix, and brew from dawn until dusk. Heaven's Gate is found, and opened. Later, others shall open it too.
+621 [P] Tell me more about "holy" water.
+622 [P] Let's talk about something else.
+650 [N] Your demand betrays folly, for no woman truly knows herself. How, then, can she explain herself to another? I could tell you of my life's work, of my joys and my tragedies - but these tales would be mere reflections of my true self, ghostly and pale.
+651 [P] Let me be more specific. Tell me about the main events in your life.
+652 [P] I wasn't really all that interested, to be honest. Let's talk about something else.
+680 [N] I am thirty-one years old. I joined the Sheriff at the age of ten. Three years ago, my predecessor Mihita ascended into Heaven, entrusting me with the responsibility of being the Undersheriff and creating "holy" water. Do you see? This information yields nothing useful, and no insights have been gained. Truly, a waste of time.
+681 [P] I feel like I know you already. I have more questions.
+682 [P] You got that right. See you around.
+710 [N] It is just that - a bit of water mixed with lots of holiness. In our daily lives, we cannot hear the Holy Word of Law save for the words of others. "Holy" water lifts the veil between this wounded world and sacred realms. Heaven speaks to us through our laws, and in knowing and adhering to those, we know ourselves more deeply.
+711 [P] Interesting. Tell me more about "holy" water.
+740 [N] It is not made, but born, and it would take a lifetime to truly learn the art of birthing it. I can tell you that "holy" water is always composed of Psycho, harvested from the sacred grounds of our Asylum. The Psycho must then be bonded with other sacred ingredients, so the product of the two may become a suitable vessel for Heaven's Gate.
+741 [P] So the main ingredient is Psycho?
+742 [P] Sounds like a simple recipe to me. Why all the ceremony?
+743 [P] I want to ask you something else about "holy" water.
+744 [P] I've got a question about something different.
+770 [N] A man traveling on an unfamiliar road must be guided. Only those prepared for spiritual revelation may take "holy" water - I suggest that you consult Father Maurice if you wish to take the next step in your journey towards the truth.
+771 [N] A woman traveling on an unfamiliar road must be guided. Only those prepared for spiritual revelation may take the "holy" water - I suggest that you consult Father Maurice if you wish to take the next step in your journey towards the truth.
+772 [P] There's something else I want to know about "holy" water.
+773 [P] I want to ask about something else.
+800 [N] A group of newborn laws is bestowed upon each Sheriff. Each one dispenses their laws as they see fit to the inmates in their care. We must remember that Heavens do not speak frivolously - therefore, new converts must only drink it when they stand on the cusp of further spiritual progression. Our sacred laws guide our lives, and we should not take them lightly.
+801 [P] I want to know more about "holy" water.
+802 [P] I have some other questions for you.
+830 [N] All people are equal, and all people are connected. Why should one person receive more blessings than their brother or sister? I create the "holy" water, and I see to it that each priest receives an equal share - we are as equal in the spiritual world as we are in the flesh.
+831 [P] Well, what if someone's giving out more "holy" water than they should? There's a lot of junkies here.
+832 [P] There's something else about "holy" water I wanted to know.
+833 [P] I have more questions.
+860 [N] Nothing in this world is identical. Two grains of sand will vary by the tiniest amount. It is the same for laws - each is differentiated by the addition of these ingredients. I strive to make it more potent, and the voice of Heavens heard more clearly, by refining the recipe.
+861 [P] What ingredients do you use?
+862 [P] I want to know something else about "holy" water.
+890 [N] Our thoughts, our hopes, our fears, they are all expressed and made known to us when we follow the Holy Word of Law. We should treat each other with great respect - doubly so when Heavens speaks to us through each other.
+891 [P] Right. I want to know more about "holy" water.
+892 [P] Let's change the subject - I have some other questions.
+920 [N] It is a grave crime indeed to distribute it unequally. The heretic sees what is rightfully meant for another - a worshipper is deprived, the culprit is deceived. But the felon's transgression will be punished in its own time, without the interference of others. False believers will inevitably bring on their own tragedy.
+921 [P] Sonia, if you know who's responsible for these addicts, you owe it to the "deprived worshippers" to tell me.
+922 [P] Well, make sure you don't let any more disappear. Let me ask about something else.
+950 [N] You are right. Perhaps I must accept help in this matter. Father Maurice has an odd aura about him - as if he visited Heavens too much in recent months and now cannot come back. If a priest is the culprit, it is likely to be him.
+951 [P] Thanks, Sonia. If it is Maurice doing this, I'll put a stop to it.
+952 [P] Interesting. I have other questions for you.
+980 [N] No. What is a man if he does not carry out his duties himself? I shall redouble my vigilance over the supplies, but it would be best that you stay out of this matter. A well-meaning gesture can often have unfortunate consequences.
+981 [P] I think you're making a mistake. Don't expect me to help next time you're in trouble.
+982 [P] Fine. I have some other questions.
+1010 [N] A wandering missionary, seeking guidance on his sacred pilgrimage. Take this flask, brother inmate - may they aid you on your journey.
+1011 [N] A wandering missionary, seeking guidance on her sacred pilgrimage. Take this flask, sister inmate - may they aid you on your journey.
+1012 [P] Thank you, Sonia. Goodbye.
+1040 [N] As an Undersheriff, I will use any weapon and adhere to any law to build and defend our home. And as a priestess, I too will use anything from our surroundings to flavor "holy" water. Let me give you an example - in this batch alone, there is dust, radscorpion innards, salt water, grain, urine, and mechanical oil.
+1041 [P] Ugh, that sounds disgusting! It sounds more like "holy" shit!
+1042 [P] Sounds interesting! Tell me more about "holy" water.
+1070 [N] A vulgar, belittling name. All the secretions from children of the paradise are sacred. Who are we to judge, with our primitive and dull senses, what should be pleasing to smell and taste, hmm?
+1071 [P] Well, everyone has their own preferences. Let's move on to another topic.
+1072 [P] That's disgusting! But what else can you tell me about "holy" water?
+1073 [P] Let's change the subject. I have more questions.
+1100 [N] A simple, naive fool. Yet the feeble of mind may be among the most blessed by Heavens - their blasphemy unintentional, and their minds untainted by the twin poisons of science and logic.
+1101 [Pd] Talky girl! Sing arrest song!
+1102 [Pd] You make drink? Me want!
+1103 [Pd] Bor-ring! Bye bye.
+1130 [N] An honest desire to drink of and experience the visions of Heaven. But desire alone cannot grant a man his dearest wishes - he must be worthy to claim them. I cannot accede - these flasks are not for you.
+1131 [N] An honest desire to drink of and experience the visions of Heaven. But desire alone cannot grant a woman her dearest wishes - she must be worthy to claim them. I cannot accede - these flasks are not for you.
+1132 [Pd] You no get it. Me thirsty, not dead. Me no go Heavens.
+1133 [Pd] 'K. Sing arrested song.
+1134 [Pd] No fair. You sel-fish. Me go.
+1160 [N] 'Arrested' is a word so effortlessly spoken. It is merely an exhalation, a motion of the tongue and jaw. Nevertheless, it should not be used lightly or for trivial amusement.
+1161 [Pd] Sing!
+1162 [Pd] 'K, no sing. Me drink.
+1163 [Pd] Words too long. Bye, talky girl.
+1190 [N] Not a song but a hymn, not an act of pleasure but one of devotion. It seems you are incapable of heeding my words. I must return to my duties.
+1191 [Pd] ARRESTED! ARRESTED! AAaaaAAAaaaAReESTEEEeEEEEEEeeeeEEEEeeeEEEeD!!
+1192 [Pd] Bye bye, duty woman!
+1220 [N] A puzzling encounter indeed - how the faithful and the ignorant utter the same words, yet with such different intentions. Not an irritation, this simpleton's visit, but another of Heavens' riddles. I shall meditate on this further.
+1221 [Pd] You - so - boring! Me go.
+1222 [Pd] Arrested, bye bye, arrested bye!
+1250 [N] This liquid is peculiar. It satiates the unending thirst for knowledge but neglects the basic physical needs of humankind. It is water that you require, simple one – the visions of Heaven only bring sorrow to those incapable of reaching them.
+1251 [Pd] Okay. Bye bye.
+1252 [Pd] You no give. Talky nasty woman. Me go.
+1280 [N] A strange prophet indeed. The intelligent concern themselves with abstracts, and the wise ponder the impossible. Could it be that only the feeble have the directness of faith to commune with Heavens and hear the Holy Word of Law?
+1281 [Pd] Me talk to Heavens! You give drink.
+1282 [Pd] Me speak with Heavens. They no speak to you - you too stupid.
+1309 [N] I would be honored to bestow "holy" water upon you, but unfortunately, I don't have any with me right now.
+1310 [N] A man of faith and of destiny, seeking to commune with the Paradise. It is my honor to bestow this "holy" water to you - may it guide your path unerringly.
+1311 [N] A woman of faith and of destiny, seeking to commune with the Paradise. It is my honor to bestow this "holy" water to you - may it guide your path unerringly.
+1312 [Pd] Thanks, talky woman. Bye-bye.
+1340 [N] Each person has their own path. Yours has led directly to an audience with the Heavens. Mine winds and meanders, but our destinations are the same.
+1341 [Pd] Me speak to Heavens. Give drink.
+1342 [Pd] Bye, talky woman.
+1370 [N] This is a test of faith. Even a prophet among us succumbs to the evils and temptations of this world, forever exiled from the grace of Heaven. You have demonstrated that no one is immune to darkness. I express gratitude even as I harbor contempt for you.
+1371 [Pd] You no likey?
+1372 [Pd] Me no care, talky woman. Me go.
+1400 [N] Words such as 'like', 'dislike', 'love', and 'hate' are merely used to describe superficial social interactions. The only thing of true importance, fallen one, is whether the Holy Word of Law resides in a person's heart. Regrettably, it has fled from yours, never to return.
+1401 [Pd] Me no get drink?
+1402 [Pd] Me not want Heavens. Me want Hells. Bye bye.
+1430 [N] There is a time for that, forsaken prophet, and yours has long passed.
+1431 [Pd] Fine. Me go.
+1432 [Pd] You stupid. Me go.
+1450 [N] Your tongue is honeyed, but honey draws flies as surely as it draws the faithful. I hear the false note beneath your words. The truth is not yours to coax from me.
+1451 [P] [Continue]

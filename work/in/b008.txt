@@ -1,0 +1,316 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Agnes=Агнес; All=Все; Back=Назад; Banshee=Банши; Brotherhood=Братство; Can=Банка; Club=Дубинка; Crazy Bitch=Безумная стерва; Doctor=Доктор; Dome=Купол; Don't=Не пасс; Donald=Дональд; Eddie=Эдди; Goddard=Годдард; Good=Хорош; Healer=Целитель; Hecate=Геката; Jackal=Шакал; James=Джеймс; Joshua=Джошуа; Larsen=Ларсен; Leave=Выйти; Military=Военная база; Still=Самогонный аппарат; The=Автомобиль; Tyler=Тайлер; Watch=Часы; Well=Колодец; You=Вы
+### bdgrave |  =  | пол по прототипу: ?
+100 [F] The last of the glowbugs is down. Goddard will want to know.
+### bdhelen |  =  | пол по прототипу: ?
+100 [D] You see a handsome, road-worn woman with tired, watchful eyes.
+101 [D] You see Helen, the trucker's wife.
+102 [D] You see Helen, still beautiful under the dust and worry lines, sizing you up.
+200 [N] Well. A new face. Haven't seen one of those in a good while, and the last few weren't exactly welcome. Name's Helen. What can I do for you?
+201 [N] Back again? What is it you need?
+203 [N] Anything else you need?
+204 [N] Finish it. Then go.
+9806 [N] Oh, it's you. Folk here speak well of you, and that's not nothing to a mother trying to work out who's safe to have near her children. It's good to see you. What do you need?
+9807 [N] I've heard what people say about you, and a mother listens to that sort of thing. Whatever you want, spit it out and stay away from my kids.
+599 [P] Let me ask you something else.
+610 [P] I'll leave you be.
+601 [P] Who are you?
+602 [P] What's your story?
+603 [P] Tell me about Eddie.
+604 [P] Uh, your kids... are they all right?
+605 [P] Are you sick?
+606 [P] You know your way around out there?
+607 [P] Helen... about everything you've done for these people.
+608 [P] Is it just you out here, or have you got people?
+609 [Pd] You got people here?
+210 [N] Helen. I drive, always have. Born in a car, the way my folks told it, out in New Adytum. Put me behind a wheel and I'm more at home than I ever was under a roof. It's the damn sitting still in this dome that's killing me, if the plague doesn't beat it to the punch.
+220 [N] You want the whole ugly thing? Fine. New Adytum girl, raised up by the Followers of the Apocalypse, good people, better than I deserved. Then I grew up, got beautiful, got stupid.
+221 [N] Pierce. The man I told you about, from the bad years, the Jet and the hijackings. Hard as a coffin nail and twice as cold. I left that life behind me, or I thought I had. And I've a terrible feeling I've not seen the last of him.
+222 [N] So you've met him. Then you've seen what he is. God forgive me, Pierce is the father of two of my boys, Tyler and Tanner. He knows it, and he doesn't care. If he's thrown in with Presper's people now, whatever mercy's left in him is long spent. Watch yourself around him, and don't let him near my children!
+230 [N] My Eddie. Big, loud, gentle as a bear that's been fed. He can't read a word, but he'd walk into fire for me and mine. He's got dreams of a proper trade route, to Dogtown and beyond. If it's trading you're after, that's his department, not mine. He'll haggle you down to your socks and grin the whole time.
+231 [N] Keep your voice down. They've got Eddie. Presper's men, Pierce among them. They took him when they took the perimeter, and they'll cut his throat the moment I stop being useful to them. So I play the good little cooperative wife, and I wait. If you're half the somebody you look like, if there's any way under God to get my Eddie out of this, you find it. Please.
+233 [N] Eddie's gone. They killed him, or the wasteland did, and it comes to the same in the end. He was the best mistake I ever made, and my kids called him Dad. Don't... don't say anything kind. I'll come apart if you're kind to me right now.
+240 [N] Aye. Two strains in me, so the scientists say. The "road" one we all picked up out there, and another that matches whatever it is you're carrying. It's why they won't let me and mine near the sealed part of the dome without a damn fuss. Doesn't seem to be killing me quick, at least. It's my children I lose sleep over, not myself.
+250 [N] Out there? I've driven damn near all of it between here and the Colorado. Here, let me mark your map. Hoover Dam, down south, where, last I heard, the NCR and the Brotherhood are snarling at each other. Burham Springs, the poor burned-out place. And the Blackfoot lands. We had to swing wide around those, so I'll mark the edge of it and you can keep your scalp your own business.
+270 [N] You gave me my children back. I'll tell you plain. You're the kind I'd follow to the ends of the earth and count myself lucky. But I've six young ones and a man of my own, and I'll not drag them across the wastes to get them killed, nor leave them behind. So I'll stay. But you're family now, whether you like it or not. And if the day ever comes you need someone at your back, you call on Helen.
+280 [N] Three of them are bad off and I can't help them, and it's eating me alive. Ribera, my oldest, broke his arm a while back and it set all wrong, and there's an old bullet still in him. Joshua... his lungs were never right, a Jet-baby, struggling for breath. And Jack... Jack's got the cancer. I know there's likely nothing for Jack. But the other two... are you handy with a medkit?
+281 [N] Any luck for my boys? Ribera's arm and that bullet are past anything I can do. And Joshua... he needs those supplies before his breathing gets any worse. Tell me you've found something.
+282 [N] Bless you. Bless you. Ribera's arm will want re-setting and that bullet taken out, careful work, but you look like you've a good hand. For Joshua's lungs I'll need mutated fruit, some Buffout, some Jet, and bio-med gel; start him on those and Agnes can keep the treatment going after. And Jack... just do what you can for the other two. That's all I ask.
+283 [N] Ribera's swinging that arm like it never broke, and Joshua sleeps through the night now... actually sleeps. You did that. Jack's... Jack's the same. But he laughs more, knowing his brothers are mending. Small mercies. I hold onto the small mercies. Thank you, wanderer. A thousand times.
+284 [N] (You reset Ribera's arm, ease the old bullet free, and start Joshua on the course of fruit, Buffout, Jet, and gel that'll let him breathe.) Look at them. Just *look* at them! (Then you have to tell her about Jack.) I knew. I've known a long while. But you gave me the other two, and that's more than I dared pray for. Here, take these. It's all of my stash and I'll not hear a word against it.
+285 [N] (You start Joshua on the fruit, Buffout, Jet, and gel, and for the first time his chest rises easy.) Look at him breathe. I know you couldn't help Ribera. He was gone before you ever had the chance. But you gave me Joshua. Take these. Take all of it.
+286 [N] (You re-set Ribera's arm and work the old bullet free; he flexes the hand.) He'll swing that arm again. He'll *work* again! Joshua's past any medicine now. I know. I've known a long while. But you gave Ribera back to me, and I'll not stand here and call that nothing. Here, take these. It's everything I have, and it's not the half of what you're owed.
+287 [N] There's nothing to heal. Ribera and Joshua are... they're both gone. Don't. Don't say a word. Just leave a grieving mother be.
+288 [N] Joshua sleeps the night through now. Because of you. Ribera never got the chance, and I know that was never yours to give back. Jack's still Jack. But Joshua breathes, and I hold onto that. Thank you, wanderer.
+289 [N] Look at that arm. Never thought I'd see him use it again. That's your doing. Joshua I couldn't keep long enough for you, and that's no fault of yours. Jack's the same as ever. But Ribera's whole again. Small mercies. I hold onto the small mercies. Thank you.
+290 [N] (You start Joshua on the fruit, Buffout, Jet, and gel, and for the first time his chest rises easy.) Look at him breathe. And Ribera, showing everyone that arm... you did that too. (Then you have to tell her about Jack.) I knew. I've known a long while. But you gave me the other two, and that's more than I dared pray for. Here, take these. It's all of my stash and I'll not hear a word against it.
+291 [N] Ribera's been showing that arm to anyone who'll stand still. Thank you for that. Now Joshua... he needs those supplies before his breathing gets any worse. Tell me you've found something.
+292 [N] Ribera told me what you did for him. Joshua's past any medicine now, I know that. But you did right by my oldest, and I'll not let you walk off without my thanks.
+296 [N] Ribera came running to tell me what you did. Said you didn't treat him like a baby about it. Thank you for being gentle with my boy. Now, what can I do for you?
+297 [N] Ribera came to me white as a sheet. Says you hurt him, and kept at it when he begged you to stop. I don't give a damn what you meant by it. You go careful with my children. Now... what do you want?
+298 [N] That shoulder you dug the bullet out of went bad. Fever, pus, the lot. I had to burn through the dome's medicine to stop it spreading, medicine these people needed. Next time you put a knife in my son, you'd better know what the hell you're doing.
+299 [N] You did right by my family in the end. But I saw Ribera's face after you'd been at him. I'll be civil. Don't ask me for more than that.
+234 [N] You got him out. You got them *all* out, my Eddie, my babies, out of that room and breathin'. I don't... We're not clear yet. Those men are still crawlin' all over this dome, so we keep our heads down till they leave. But we're together, and I will remember what you did for this family until the day I die. Now go, go careful.
+620 [N] Well. A new face. A very... tall new face. Forgive me. Mothers get jumpy in a sealed can like this. Name's Helen. What can I do for you?
+621 [N] Well, a new face. Haven't seen one in a while. And... I'm sorry for staring. The children haven't met one of the glow-touched before; they'll have questions. Kind ones, I promise. Name's Helen. What can I do for you?
+29001 [D] You healed Helen's children.
+611 [P] Um, who's Pierce?
+612 [P] I'll help your children.
+613 [P] I've got what Joshua needs, and I can see to Ribera. Let me work.
+614 [Pd] Me help kids.
+615 [Pd] Me got stuff. Me fix kids.
+616 [P] I've got what Joshua needs. Let me work.
+617 [P] Ribera's arm is set and that bullet's seen to.
+900 [Pd] Me go now.
+9800 [Pd] Who you?
+9801 [Pd] Who the big man with the truck?
+9802 [Pd] Your kids sick. Me sorry.
+9803 [Pd] Me got nowhere to sleep.
+9804 [N] Oh, hell. (She pulls a crate out from the wall with her foot and drops a folded blanket on it.) There. That's yours. Nobody moves it. You eat when we eat. You wash your hands, I don't care what you've been doing. You do *not* go past the yellow line down the hall, the kids know why and now you do. And if the shouting starts you get behind me, not beside me, *behind* me, I'll not have that argument twice. // I've six of 'em. Three are sick, my man's a hostage, and the father of two of my boys is out there in a helmet with a rifle. I have got *nothing* left over. And I'm not going to stand here and watch you not have a place to put your head. Sit down. You're seven now.
+9805 [Pd] Okay.
+260 [P] You carry the road strain. Let me take a sample of it. It could help whoever's trying to build a cure.
+261 [N] You look like you know what you're about. All right. There's a sample port at the collar seal. You can draw through it without opening anything. Just be quick, and be sure. I've got two children in this dome who need their mother on her feet.
+262 [P] Hold still. I'll draw it clean through the port.
+263 [N] (You cap the vial.) That's the road strain, the one Eddie and I carried out of the dust with us, and passed to the little ones without ever knowing. If it helps someone put an end to this thing, then some good came of our bad luck. Now go on. I've mouths to see to.
+264 [N] No, no offense meant, but I've seen what a wrong stick does to someone already sick, and I can't afford to be laid up, not with the children depending on me. Bring me a surer hand and we'll talk.
+780 [N] Don't. Don't you tell me to move. I know what's out there. I can *hear* it. And I'm not taking one step from these babies. Not one. Not for you, not for anybody. // I ran once, from a whole lot of things. I was good at it. I'm done running. Get the children out, just the children, and I'll bless you till the day I die, which looks like today. Otherwise get behind something solid and pray it holds.
+781 [P] [There is no getting the kids out. Go.]
+950 [F] Oh, trading's Eddie's department, not mine.
+9808 [N] No. Whatever it is, no. I know what you have done. To children. To someone's babies, same as mine sleeping right there. You can talk from right where you stand, and then you walk away from my family and you keep walking. I have buried enough in this place. I will claw the eyes out of your head before I let you near one of mine.
+7300 [P] Stupid how?
+7301 [N] Fell in love with a man named Pierce and fell into a Jet habit right alongside him. When we ran short we took to hijacking caravans for the chems, and the NCR wanted me for it. Still do, I'd wager.
+7302 [P] And how'd you end up out here?
+7303 [N] Well, driving those grad students out to Boulder was my clean start. And Eddie... Eddie was the rest of it. He loves my kids like they're his own blood. That's more than their real fathers ever managed.
+7100 [P] Born in a car? That explains the smell.
+7101 [P] Got stupid? Looks like you stayed that way.
+7102 [N] Careful. I held up caravans over less than that mouth. I quit the Jet, not the temper. You want the rest, or not?
+7103 [P] Go on. Tell it.
+7104 [P] You sure know how to pick 'em.
+7105 [P] Your brats aren't my problem.
+7106 [N] No. They're mine. They always were. Now get out of my sight before one of them hears you say it!
+7107 [P] Fine. Suit yourself.
+9000 [?] Raised by the *Followers*? I'd have given anything for that when I was little. ...Sorry. I'll ask later.
+### bdhench |  =  | пол по прототипу: ?
+100 [D] You see one of the Jackals, yours, for now.
+102 [D] You see one of Crazy Bitch's filed-teeth cannibals, hired to your side.
+110 [N] Hnh?
+111 [N] Boss.
+112 [N] What?
+120 [P] Hold here.
+121 [P] With me.
+122 [P] Go on back to the pack. I'm done with you.
+123 [P] Never mind.
+124 [Pd] You go. Go back.
+130 [N] (It squats on its heels to wait, muttering to itself.)
+131 [N] (It falls in at your heel, blade loose in its hand.)
+140 [N] Back to the pits? The Bitch'll take me back. She always does. You sure?
+141 [P] I'm sure. Go.
+142 [P] Er, on second thought, stay.
+143 [Pd] Yes. Go.
+144 [Pd] No. Stay.
+145 [N] (It lopes off toward the camp without a backward glance.)
+146 [P] (It's gone.)
+1700 [N] (It squints at the mob at your heels and spits. No room in that crowd for a Jackal to work.)
+7100 [P] Go. You stink worse than the pits.
+7101 [N] Smells like dinner, boss. Out there you'll miss a nose like mine. Still want me gone?
+### bdhydro |  =  | пол по прототипу: ?
+100 [D] You see a long cement basin under dead growlights.
+101 [D] You see the hydroponics garden with green rows under buzzing growlights.
+102 [D] You see a dead hydroponics bay. Four different hands have logged its failures on the clipboard.
+103 [D] Vines climb the trellis under working growlights. In the failure logs, a fifth hand has written: "SEE? -- A."
+110 [D] The nutrient chemistry beats you. The pH buffers and trace minerals won't settle, and the dosing pump acts up. A chemist could balance this mix.
+111 [D] You can read the chemistry, but knowing the mix isn't knowing growing. When to thin, what the leaf-curl means, which seedlings are liars. Someone with a real feel for growing things could make this basin live.
+112 [D] Chemistry first. You rebalance the mix until the dosing pump stops arguing. Then seed depth, spacing, thinning. By the time you wash your hands, the basin has that smell dirt farmers trust and scientists can't measure. Boulder is growing something again.
+113 [D] You work down the rows and come up with an armload of heavy, ugly fruit. The dome's first crop since the bombs.
+114 [D] The vines are working on it. Give them the rest of the week.
+### bdjack |  =  | пол по прототипу: ?
+100 [D] You see a small, fierce kid swimming in a jacket three sizes too big.
+110 [D] This is Jack, small, hard and swimming in a huge jacket. Something's eating him from the inside.
+240 [N] Fixed 'em all up but me, huh? Yeah. I heard. Don't you look at me like that! I ain't cryin' about it. I made it outta Burham when the town cooked. I'm still here, ain't I? I'll go when I go, and I'll go *mean*. Now quit hoverin'.
+241 [N] What're you lookin' at? I'm fine. I'm the toughest one here, ask anybody! Came outta the Burham fire with nothin' but this coat. You got a problem, you go through me.
+610 [P] [Leave them to it.]
+### bdjaksen |  =  | пол по прототипу: ?
+100 [D] You see a filthy, sharp-toothed raider gnawing on something you'd rather not identify.
+102 [D] You see a scarred Jackal sentry with filed teeth, sizing you up like a cut of meat.
+200 [N] Something you want, short-hair? Great. Another one of Larsen's punks who won't shut up. Ask, then, before I get hungry.
+601 [P] What can you tell me about the Jackals?
+602 [P] Who's your leader?
+603 [P] Uh, why do you keep calling me short-hair?
+610 [P] Nothing. Goodbye.
+599 [P] Ask something else.
+210 [N] We're the strongest raiders in these parts. Others come to kill us. We kill them instead, and we take their strength for our own.
+604 [P] And how, exactly, do you take their strength?
+220 [N] By eating their flesh, short-hair. Eat the strong, get strong. Ha! Doesn't Larsen teach you dumbfucks anything?
+605 [P] Less stupid than a couple of raiders too dumb to gather their own food, so they start eating each other? Oh, but it's fine, you're "taking their strength."
+230 [N] Crazy Bitch. She leads. She's a crazy bitch, is what she is... our wise woman. Free advice. You go talk to her, you do *not* tell her Larsen sent you. She'll open you up and read your insides for an omen. Understand?
+240 [N] Because your hair is short like a child's. Easy to pull from the meat.
+606 [P] Easy to pull, huh? How about I try that out on you.
+250 [N] Holy shit. I knew Larsen worked with retards, but this is ridiculous. What... do... you... want?
+650 [P] Lar-sen?
+651 [P] Yes!
+652 [P] No!
+251 [N] Yes, your leader. Did he send you here to talk with Crazy Bitch? Look, I'm only telling you this because there's nothing worth eating on your bones. If you go talk to Crazy Bitch, she will *kill* you. You understand? ...Good. Now get going. And, fuck me, just don't tell her Larsen sent you, all right?
+660 [P] Your people ever run into a super mutant out west?
+661 [N] Healer's kind. Big medicine kind. You got the magic in your hands too, big one? The Healer had it. Pack doesn't eat the Healer's kind. Pack remembers.
+662 [P] Huh. Who's this Healer you take me for?
+663 [N] The Healer. Big green one, out west, before the trucks. Pack jumped him. He broke us like dry sticks. Ate our dead after, proper, like kin does. Then Ghevin tried to knife him and the big one put *hands* on him instead... and the fever went *out* of him. Magic in his hands. // After that the pack shared meat with him, and he walked with the pack's strength. Then the Hecate woman came talking her own medicine, talk talk talk, and the Healer got quiet and walked south. Truck people carried him. Pack still tells it at the fires.
+110 [F] Fresh meat! Fresh meat coming!
+7100 [P] I'm no healer. I'm the thing that eats you.
+7101 [N] (The spear point comes back up, slow.) Ha! Big talk, big meat. Pack doesn't eat the Healer's kind. Not yet. Walk soft, big one.
+7500 [Pd] Who Healer?
+7501 [Pd] You see big green man?
+### bdjames |  =  | пол по прототипу: ?
+100 [D] You see a well-groomed young man in clothes too fine for this place.
+101 [D] You see James, the one who thinks he ought to be in charge.
+102 [D] You see James, a soft-handed rich boy gone to seed. He'd sooner drop his pearl-handled revolver than fire it.
+200 [N] Ah, a new face in this dreary little tomb. James. Master programmer, and, it would appear, the only soul in this dome who grasps the first thing about resource management. And you are? No, let me guess. Someone come to make my life marginally more interesting. Do try.
+201 [N] Back for more of my time? It's the most valuable commodity in this dome, you know. Spend it wisely.
+203 [N] Another question? My time's still running, you know.
+599 [P] Let me ask something else.
+610 [P] I've heard enough, James.
+601 [P] Who are you, exactly?
+602 [P] What do you make of ZAX?
+603 [P] Is that a revolver on your hip?
+604 [P] What do you make of the others here?
+605 [P] Where do you go when you're not up here?
+606 [P] You and Donald seem thick.
+607 [P] What is ZAX working on, anyway?
+210 [N] Who am I? I am a man of means slumming it in a concrete hole, is who I am. Old money, real money, the kind that had people to do the tedious things so I could do the important ones.
+220 [N] That machine. ZAX. It eats irreplaceable pre-war holodisks like a glutton at a banquet, and for what? A calculation not one of us sanctioned or even understands. The disks it burns are pieces of the old world gone forever, and everyone here just... wrings their hands and lets it happen. If I had the authority I'd pull its plug tomorrow and salvage what's left. A machine that can't manage its own resources has no business managing ours.
+230 [N] This? A family piece. Beautiful, isn't it? I loathe the noise the wretched thing makes. Gunfire is so dreadfully vulgar. But one keeps it for... contingencies. The ghouls. The glowing ones, out past the walls. If even one of those things got *into* the compound, into my quarters while I slept... I don't... I don't sleep well as it is.
+240 [N] The others? Ha. A tribal diplomat playing mother hen. A bald tyrant who mistakes stubbornness for leadership. A chemist who'd rather crawl through tunnels than accept her betters. A drug-addled boy who talks to machines. And a family of illiterate truckers breeding sickly children in the corner like it's a charity ward. I am surrounded by the sentimental and the second-rate, and I am expected to pretend they're my equals. They are not.
+250 [N] Ah. So someone noticed. Yes, I go down to the cold levels, and I sit with them. The sleepers. Do you know who they are?
+260 [N] Donald? A useful instrument. Blunt, but he takes an edge if you work at him. Goddard thinks the boy's just an efficient little drone, and lets him wander, which suits me. I've been... refining his thinking.
+270 [N] Here's a puzzle for someone of your... talents. ZAX has been grinding away at some vast calculation for twenty years, and it won't tell a soul what it is. Now, information like that, pre-war, Presper-guarded, important enough to kill a machine over, is *leverage*. And leverage is the only currency that means anything anymore. Find out what ZAX is computing, and you'll have my gratitude, which is worth considerably more than it sounds.
+271 [N] Any progress on our little mystery? ZAX still won't give me the time of day. Security lockouts, the damned surly heap of scrap. See what you can pry loose.
+272 [N] You found it, didn't you. I can see it on your face. Out with it. What is that machine calculating?
+273 [N] A plague map and a fallen satellite. Yes. I've been turning it over ever since. There's an angle in it. There's always an angle, and I intend to find mine before anyone else does. You did well bringing it to me. Don't imagine I'll forget it.
+280 [N] Splendid. Discreetly, though. What I know, others needn't. Information shared is leverage squandered. Bring it to me, and me alone.
+281 [N] A plague-vector map... and the resting place of a satellite Presper himself covets. B.O.M.B.-002, you say, the one that came down. Oh, that is useful. That is useful to precisely the right sort of buyer. Thank you. You have no idea what you've just handed me.
+282 [P] That's not a scholar's face. You've already got a price in your head and a buyer in mind. No. What ZAX found stays with me until Goddard's heard it first.
+283 [N] As you wish, wanderer. A pity. I do so hate a loose end. But by all means, run to dear Goddard.
+620 [N] Ah, a new face in this dreary... place. And what a *lot* of face it is. James. Master programmer, and the only one here who grasps resource management. You, for instance. Properly managed, you're worth three of Goddard's precious technicians. Do come in.
+621 [N] Ah, a new face in this dreary place. Well, "new" in the broader sense. James. Master programmer, and the only one here who grasps resource management. No offense intended, of course. Some of history's finest minds were... weathered. What brings you?
+29001 [D] You found out what ZAX is calculating for James.
+671 [P] I'll find out what ZAX is calculating.
+672 [P] Plague vector, and the crash site of B.O.M.B.-002, which Presper wants.
+900 [Pd] Me go now.
+9800 [Pd] Who you?
+9801 [Pd] What them other people like?
+9802 [Pd] Me told the tall angry man what you said. About you running this place.
+9803 [N] You told Goddard. You told Goddard that I run this dome. And what did he say... No. No, don't tell me, I can hear it. Ha. Do you know what you are? You're the only person in this building who has ever taken me at my word. // Xian stopped inside a week. Agnes never started. Goddard lets me talk because it amuses him to watch me do it. I have been lying to people my whole life, and it was always a *skill*, do you understand. It took judgement, it took knowing your audience. // And you have just walked off with one of my lies and handed it to the one man I have never dared say it in front of, and you did it because you liked me. And he believed it. ...So I suppose now it's true. Go and be somewhere else.
+9804 [Pd] Okay. You still my friend?
+750 [N] The security daemon was bound to ZAX's core. He flatlined, the locks defaulted open, the whole scheme, I could show you the trace... (A crash somewhere below.) Doesn't matter. The doors are open, the things outside are inside, and my code can't close them, because there's nothing left running to close them *with*. I always assumed there'd be a procedure. There's no damned procedure for this.
+751 [P] [Leave him.]
+7300 [P] And what do you do here?
+7301 [Pd] What you do here?
+7302 [N] Oh, programming was a diversion for me. Here it's apparently a survival skill, and I'm better at it than anyone.
+7303 [P] Huh. You don't sound happy here.
+7304 [Pd] You like it here?
+7305 [N] By any reasonable accounting I ought to be running this compound. Instead I'm rationed holodisks and lectured by a woman who was born in a tent. Someone really ought to correct that.
+7306 [P] Who are they?
+7307 [N] Not the failures Presper froze out of spite. The *others*. The chosen. Selected minds, selected... stock. The seed of whatever comes next, kept safe against the day the world is worth waking for.
+7308 [P] Hm, why sit with them?
+7309 [N] Presper understood something the bleeding hearts up here never will. The future doesn't belong to everyone. It belongs to the deserving. That is my company, the ones who'll inherit it. Not up here, rationing holodisks with the help.
+7310 [P] Refining it how?
+7311 [N] Teaching him who in this dome is worth keeping, and who's simply ballast. He's a quick study, once you strip the sentiment out of him. When things change around here, and they will, it pays to know who's on the right side of it.
+7100 [P] Pretty gun. Shame about the man holding it.
+7101 [N] I told you that in confidence. A mistake I shan't repeat. Ask your question, and do keep your voice down.
+7102 [P] Funny. You're the second-rate one here.
+7103 [N] Envy rarely troubles itself to be original. I'm used to it. It is the only compliment this dome knows how to pay.
+7104 [P] Out with it? Pay me first, James.
+9000 [?] Second-rate, says the man who won't set foot in the tunnels. I've mapped the ones he's afraid of.
+9001 [?] He's not wrong about the disks, you know. I just can't stand agreeing with him. It's terrible for my blood pressure. I don't *have* blood pressure.
+### bdjoshua |  =  | пол по прототипу: ?
+100 [D] You see a thin boy with taped glasses and red-rimmed eyes.
+110 [D] Joshua has taped glasses and bad lungs, and the Followers raised him.
+250 [N] Doctor started me on something. For the lungs. I can walk to the far wall now without the gray coming in at the edges. Miss Agnes says keep at it and maybe someday I run with the others. Maybe.
+251 [N] I don't run. Can't. Lungs came out... wrong. Jet, Mama says, from before. *wheeze* The Followers taught me letters, so I read while they play. It's fine. You don't have to stay. Nobody stays long.
+610 [P] [Leave them to it.]
+9000 [?] I was the kid with the book, too. Somebody in this Dome has to have something for those lungs. I'm asking around.
+### bdjuke |  =  | пол по прототипу: ?
+100 [D] You see a jukebox.
+101 [D] A pre-war jukebox, all neon and chrome. A cable runs from the back of it to the loudspeakers in the wall.
+150 [N] The jukebox hums. Ten records are left in the rack, and whatever it plays goes out over the loudspeakers.
+151 [P] [Put on another record.]
+152 [P] [Switch the jukebox on.]
+153 [P] [Switch the jukebox off.]
+154 [P] [Step away.]
+162 [D] The needle lifts, and the record stops.
+170 [+/D] On the loudspeakers:
+171 [?] Club Dizzy
+172 [?] Dreamstate
+173 [?] Fruit Salad
+174 [?] In A Mood
+175 [?] Rainy Day
+176 [?] Stolen Heart
+177 [?] Strange Apple
+178 [?] The Heights
+179 [?] The Poolside
+180 [?] Thoughtful Sunday
+### bdkid |  =  | пол по прототипу: ?
+100 [?] You see a child.
+### bdlarsen |  =  | пол по прототипу: ?
+100 [D] You see a gaunt, twitching soldier in a filthy NCR uniform.
+101 [D] You see Sgt. Larsen, leader of the exiled Baggers.
+102 [D] You see Sergeant Larsen, gray with radiation sickness. He's nursing an almost empty box of RadAway.
+200 [N] Who the fuck are you? Name's Sgt. Larsen, NCR Security Team. At least we were, till those miserable fucks in the dome locked us out to rot. You got any RadAway on you? No? Then quit gawking and ask your damn questions.
+601 [P] The name's <DUDENAME>. I've got a few questions.
+602 [P] I'm your worst nightmare.
+210 [N] Yeah? What do you want now?
+700 [N] You... yeah, folk here say you're all right. That counts for somethin' these days. Most ain't. What do you want?
+701 [N] I've heard about you. Don't think I ain't. Nobody here trusts you, and I trust them more'n I trust you. Talk where I can see your hands.
+603 [P] Who are you people?
+604 [P] What can you tell me about the area?
+605 [P] You don't look too healthy, Sergeant. Why'd the dome lock you out?
+610 [P] Well, that's all, thanks. Later, Larsen.
+599 [P] Let me ask something else.
+220 [N] We're NCR soldiers. Were assigned to protect the Boulder Dome and everyone in it. We worked our asses off, kept the ghouls from slitting their throats in the night. Then one day we come back from patrol and the doors are sealed. Sealed! After everything we did for those ungrateful shits.
+230 [N] We're just outside the Boulder Dome, a marvel of the pre-war world, and we're locked out on the wrong side of it. Ain't that rich? South of here are the Jackals. We're... working together, for now. But I wouldn't stroll down there. They'd have you in the cookpot before you finished saying hello. Cannibals, the lot of 'em.
+240 [N] It... the patrols. Out in the hot zones, we needed RadAway. Then we needed it just to function. Then to sleep, to stop the shakes. One of the dome scientists tried to cut us off, said it was killing us, tried to stop the patrols. I couldn't let him. No matter what it did to us, keeping those people safe was my job. It was *always* my job.
+606 [P] You can't keep using RadAway, Larsen. It's going to kill you.
+607 [P] You had their best interests in mind? Bullshit. You were their protection and they threw you out like trash, because you'd become the liability.
+250 [N] No, if we don't use it, the radiation... look. Once we're back inside the dome, I'll wean the men off it, I swear I will. But until then... I need a favor. And there's money in it for you, real caps.
+608 [P] Yeah. Go on. I'm listening.
+609 [P] No way. Find someone else.
+251 [N] We teamed up with a raider pack to the south, the Jackals. They want into the dome same as us. Word is they lifted a shipment of RadAway not long ago. Go to their chief, Banshee, and get six... five units off him. Two hundred caps if you pull it off. (He shoves a bundle at you.) Military fatigues. Put 'em on. The Jackals'll cook any poor bastard who doesn't look like one of my men. Go on. Hurry.
+260 [N] Please... tell me you've got it. Tell me you've got the RadAway.
+261 [N] Got the RadAway? ...No? Then you'd better fucking get to it, kid. Look at my men. This isn't a joke. We don't have long.
+262 [N] You've got it. Thank god, thank god. Give it here...
+270 [N] (He shoots a dose then and there.) Ohhh... oh, that's the stuff. Holy fuck, you actually pulled through. (He hands you a pouch of caps.) Here, two hundred, like I promised. You ever need anything from ol' Larsen, you just holler. We look after our own. (He's already handing doses to his men. He has no idea what you've brought them.)
+271 [N] (You tell him the truth: the Jackals doctored it. Sedatives, enough to drop his camp where they stood, and then the cookpots.) Those animals. Those *fucking* animals. And I sent you right into it. (He gives you a pouch of caps.) Two hundred, like I said. I owe you more than caps, kid. I owe you my whole camp.
+272 [N] (He shoots a dose then and there.) Ohhh... oh, that's the stuff. Holy fuck, you actually pulled through. (He gives you a pouch of caps.) Here, two hundred, like I promised. You ever need anything from ol' Larsen, you holler. We look after our own. (He passes the clean doses to his men. He'll never know how close it was.)
+280 [N] Who the fuck let you into... never mind. You. Go. *South*. Get RadAway. *Five*. Talk to Banshee. Bring it back *here*. You understand any of that?
+660 [P] Okay!
+661 [Pd] Drugs are bad!
+281 [N] (He shoves a bundle of fatigues at you.) Here. Put this on. You can dress yourself, right? And if things go rough down there... if they start leading you toward a big fire... you just go limp and let it happen. Everything'll be okay. Now go. South. Five.
+282 [N] Holy fuck, you actually pulled it off! (He throws you a pouch of caps.) Here, two hundred shinies, you earned 'em, my friend! Good... good work.
+283 [N] I go south...? No, *you* go south. You haven't gone yet! You'd better do that pronto, understand? I insist. Pronto!
+29001 [D] You got RadAway from the Jackals for Sergeant Larsen.
+611 [P] Don't touch it. It's drugged. The Jackals set you up.
+612 [P] [Hand over the poisoned RadAway anyway.]
+613 [P] Here.
+699 [P] Pronto. Understood.
+615 [P] Can you get me inside the dome?
+616 [P] Let's go.
+617 [P] [Follow him to the gap.]
+290 [N] Maybe. There's a service gap, low on the west wall. My boys are too broad and too well-known to squeeze it without catching a bullet. But one quiet stranger... you might slip it. I'll walk you to it. What you do in there is your business.
+291 [N] I've got exactly one way back to my people, kid, and I ain't spending it on somebody I met five minutes ago. Earn it. Get my men through the withdrawal, maybe, or give me one hell of a reason. Till then, that door stays shut to you same as me.
+292 [N] Stay on my six, and keep low. (He leads you along the wall to a rusted grate half-buried in rubble, and works it loose.) There. I can't follow you through, they'd gun me on sight. And kid... if you find a way to open the front door for the rest of us, you do it. Now move!
+300 [N] It's gone. My counter. The *counter*. Seven days of rads out here and no way to *read* them! WHICH OF YOU... no. No. *You*. You're new. Turn out your pockets. NOW.
+301 [P] [Hold out a geiger counter.] Easy, Sergeant. Here. Look at the needle, not at me.
+302 [P] It was one of your men. I saw him palm it behind the ration crates.
+303 [P] You're coming apart. I'm leaving before the pieces land on me.
+304 [P] Pockets? Come and search them.
+305 [N] ...That's. That's a clean count. You didn't have to do that. Whatever you want in this camp, it's yours. Don't... don't tell the men about this.
+306 [N] (The shaking stops all at once. He thumbs the hammer back.) Behind the ration crates. Yeah. Yeah, that tracks. He's been jumpy since Tuesday. Appreciate the eyes, civilian. This is camp business now.
+307 [P] [Leave the camp to its arithmetic.]
+7100 [P] Boo hoo. Locked out of the clubhouse.
+7101 [N] Laugh it up. You weren't out there when the ghouls came for their throats in the night. We were. Ask your damn question.
+7102 [P] Sure you will. Junkies always quit tomorrow.
+7103 [N] (His hand finds his sidearm and shakes on the grip.) Seven days dry, kid, and you're standing awful close. You want the caps or not?
+7500 [Pd] Me bring five. Here!
+7501 [Pd] No drink! Jackals put sleepy stuff in!
+7502 [Pd] Here. You take.
+7503 [Pd] Okay. Me go.
+7504 [Pd] Here. Clicky box. You take.
+7505 [Pd] Me no take it! Me go.

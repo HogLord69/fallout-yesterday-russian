@@ -1,0 +1,234 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Amplifier=Усилитель; Back=Назад; Bear=Медведь; Black=Чёрное; Can=Банка; City=Город; Doctor=Доктор; Empathy Amplifier=Усилитель эмпатии; Good=Хорош; Hocus=Хокус; Leave=Выйти; May=Май; Roberta=Роберта; Sandy Fats=Сэнди Фэтс; Seb=Себ; Slappy=Слэппи; Sol=Сол; Start=Старт; Still=Самогонный аппарат; Supercell=Суперселл; Taz=Таз; The=Автомобиль; Victor=Виктор; Warden=Начальник тюрьмы; Well=Колодец; Wiggie=Вигги; Wrox=Врокс; You=Вы; Zeph=Зеф
+### tbnora | Dr. Nora = Доктор Нора | пол по прототипу: ?
+100 [D] You see a rugged-looking woman in her forties.
+101 [D] You see Dr. Nora Eastwood, known by the moniker "Black Widow".
+102 [D] Despite the toll of time, she exudes the indomitable spirit of a natural leader. Her badge reads: Dr. Nora Eastwood.
+200 [F] *sigh*
+230 [N] Well, what can I do ya for? Name's Nora Eastwood. Doctor, if you're askin' proper.
+231 [P] Who are you?
+232 [P] No, my good madam. The question is, what do *you* want?
+233 [+/P] I am
+234 [+/P] . Wrox mentioned you have a job that needs to be done.
+235 [P] I need to discuss the radscorpions infesting the hospital.
+236 [Pd] Ugh ... who you?
+237 [P] Just thought I'd say hi before I end you.
+238 [P] Apologies, wrong room.
+260 [N] I ain't got time to chew the fat. Say your piece or git.
+261 [P] Wrox mentioned something about a job?
+262 [P] Are you aware of the radscorpions in the hospital?
+263 [P] Can you provide information about the asylum?
+264 [P] Fine, I'm leaving.
+265 [P] Why don't you try and *make* me leave?!
+290 [N] Damn it, how'd this galoot get in here? Look... You. Skedaddle.
+291 [Pd] Me go.
+292 [Pd] Me *no* go!
+320 [N] Find some other soul with time to jaw.
+321 [P] Okay then...
+350 [N] What I need right now is a slick talker, someone who doesn't pester too much. You got what it takes?
+351 [P] Sure, I can negotiate. What's the job?
+352 [P] I'm not much of a smooth talker, but I can get the job done.
+353 [P] Not interested in that kind of deal. Goodbye.
+380 [N] I gotta see you strut your stuff before I trust you with something this vital. Let's see... Heard tell that Taz is rustling up a lil' gang, the Freeroamers, I believe. Seb could sort it out, but let's put your talents to the test. "Settle" the situation to everyone's liking, and I'll know if you're the right fit for the job.
+381 [P] Can you provide more information?
+382 [P] Do I get paid for this?
+383 [P] I'll return once it's "settled".
+384 [P] On second thought, I'll pass. Goodbye.
+410 [N] That ain't how I run my show. Can you negotiate or not?
+411 [P] Alright, I'll talk to them. What's the job?
+412 [P] I'm outta here.
+440 [N] Have a chinwag with Taz, our patient, and square the deal.
+441 [P] I'll return once it's resolved.
+470 [N] Are you gonna do it or not? Your help's appreciated.
+471 [P] I'll do it.
+472 [P] Not right now. Goodbye.
+500 [N] Radscorpions?! There ain't no damn radscorpions in *my* nut house, partner.
+501 [N] Radscorpions?! There ain't no damn radscorpions in *my* nut house, ma'am.
+502 [P] Well, not anymore. I discovered their nest and eradicated them.
+503 [P] Apologies, but there are. They have a nest just behind your wall.
+505 [Pd] Big bugs! In the wall! Pinchy ones.
+506 [Pd] Me squish all the pinchy bugs. They dead now.
+507 [Pd] Bugs is there! Behind the wall! Me saw.
+508 [Pd] Me go squish them!
+509 [Pd] Bugs scary. Me no go alone.
+530 [N] Is that so? Alright, I reckon you're on the level. Go see Dr. Carl Davide for your pay. He'll dole out 1,000 caps for clearin' out those varmints.
+531 [P] Thanks, I'll visit Dr. Davide.
+560 [N] I believe you're on the up and up. Dang it! I won't stand for our patients being put in harm's way. Listen, if you take care of these critters, I'll make it worth your while.
+561 [P] Sounds good. I'll return once they're gone.
+562 [P] Whoa, this is beyond my capabilities. I just wanted to inform you.
+590 [N] Look, I'm a doctor, not a gunhand. Go find Seb, she runs security for the asylum. Tell her I sent you and she'll go into that nest with you. Just mind you don't walk her into any traps, got it?
+591 [P] I suppose I have no choice...
+620 [N] Reckon that's the last of 'em, eh? The ward can breathe again! I appreciate it. Go see Dr. Davide and he'll sort your payment.
+621 [P] Thanks, I'll see Dr. Davide.
+650 [N] Yeah, good to hear. I've had Dr. Davide set up your pay: 1,000 caps for clearing out the asylum of such nasties.
+680 [N] What can I help with?
+690 [N] They speak so poorly of you out there. I find that... reassuring. We understand one another, you and I. What can I help with?
+691 [N] Ah. The one everyone so adores. How tiresome. Do try not to bleed your virtue all over my clinic. What can I help with?
+681 [P] I've taken care of those radscorpions.
+682 [P] I handled Taz.
+683 [P] Could you provide some information about the hospital?
+684 [P] Never mind.
+710 [N] Got wind of it. Good job. You've shown your chops as a "negotiator," just what I need. You see, I aim to mold the future of humankind. Our loony bin's gotten too cramped, and I'm gettin' too long in the tooth to manage it all. But I ain't hanging up my hat until we've laid down some ground rules to ward off chaos. Now, I need you to tackle our patient numbers. Time to trim 'em down. I was hesitant, but after a chat with one of our inmates, the whip-smart Number 31, I'm sure I'm on the right track.
+711 [P] Why don't you handle it yourself?
+712 [P] Who are the patients?
+713 [P] How is this supposed to work? Do I have to eliminate them?
+714 [P] You're insane. They aren't harming anyone. Goodbye.
+715 [P] I'll certainly do something about it. Starting with you.
+740 [N] Well, it's 'cause you've got the chops, that's why. I need to keep my gloves spotless. Besides, if I were to handle it personally, the fallout could be grave, not just for me, but for the medical crew.
+741 [P] Okay. Who are the targets?
+742 [P] Okay, but how is this supposed to work? Do I have to eliminate them?
+770 [N] Here's the roll call: Supercell, the Rainmakers, Pretty-Natty, Wrox, Wiggie, Zeph, Sandy Fats, Hocus, Roberta, and Slappy. Any of their spawn, too. You'll be bearing the ill tidings to 'em and playing the trail boss for our future.
+771 [P] Wow, okay. But how is this supposed to work? Do I have to eliminate them?
+800 [N] Now that's a damn good question, but I ain't got the answer. Just run 'em off... With a bit of luck, once you kick up a dust storm, our future will take off!
+801 [P] Well, who are they?
+830 [P] I see.
+860 [N] Now that's a damn good question, but I ain't got the answer. Just run 'em off... With a bit of luck, once you kick up a dust storm, our future will start lookin' brighter!
+890 [N] Here's the roll call: Supercell, the Rainmakers, Pretty-Natty, Wrox, Wiggie, Zeph, Sandy Fats, Hocus, Roberta, and Slappy. Any of their spawn, too. Bear the ill tidings to 'em and play the trail boss for *our* future.
+891 [P] Wow, okay. But why don't you just do it yourself?
+892 [P] I see. But how is this supposed to work? Do I have to eliminate them?
+920 [P] Okay. But how is this supposed to work? Do I have to eliminate them?
+950 [P] But why don't you just do it yourself?
+1040 [P] Who are they?
+1070 [P] Okay. Give me the list. Who are they?
+1190 [N] I know it's a big ask, but I reckon you're the top hand for the job. If you pull this off, all of humanity will tip their hat to you. Give me a holler when you're ready to saddle up!
+1191 [P] I'll return when I'm ready.
+1192 [P] I'm ready now.
+1193 [N] Now you're talkin'! Thin that herd however you see fit. Run 'em off or put 'em down, makes no never mind to me. Holler when the roll's clear.
+1194 [P] Okay, I'll get started.
+1220 [+/N] You did it! Well, I'll be, now I can start contemplating hangin' up my hat. Humanity owes you a debt,
+1221 [+/N] , and they won't forget it. As for me... Well, shucks, now that you've cleared my plate, I don't need this anymore. [She hands you her laser pistol.] She's bailed me out of more tight spots than I can count, and I reckon she'll do the same for you. Thanks again, amigo.
+1222 [P] Thanks, Dr. Nora! Take care.
+1223 [D] Dr. Nora also gives you an Empathy Amplifier from the asylum's surgery.
+1250 [+/N] Good to see you,
+1251 [+/N] . How can I be of service?
+1252 [P] Hi, Dr. Nora. Do you have any more work for me?
+1253 [P] I'd like to learn more about you, Dr. Nora.
+1254 [P] Could you tell me about the asylum, Nora?
+1255 [P] Just stopping by to say hi, Dr. Nora.
+1280 [N] I'm eyeing retirement, remember? Check with Dr. Davide for any more chores.
+1281 [P] Okay. By the way, I'd like to hear more about you.
+1282 [P] Sure. Could you tell me about the asylum?
+1283 [P] All right. I'll do that. See you later, Nora.
+1310 [N] Well, I reckon there ain't too much to spin a yarn about. Raised on a dusty brahma ranch out in Shady Sands, I was. 'Course, when my Pa passed on, I moseyed on over to Vault City. Aim was to become a sawbones - medicine, you know. Spent a good few years patching up folks, then decided to hitch my wagon with my kin, and headed for the Hoover Dam. Darnedest thing happened about fifteen years back, though. Some bucket of bolts - robots, that's what they were - got the drop on us and corralled our caravan. Sure as sunrise, that was an experience I'd rather not repeat.
+1311 [P] What can you tell me about the asylum?
+1312 [P] What made you leave Shady Sands?
+1313 [P] Tell me about your family.
+1314 [P] Tell me about your travels.
+1340 [N] What're you itching to know? 'Bout fifteen years past, they hauled me over to Tibbets. Didn't take long to find my footing as a medical hand. The Warden took note of my knack for the trade, and I put in a word for a shift to this place, to team up with ol' Doc Davide. Sure, we don't exactly see eye-to-eye on what's to come for this loony bin, but there's a heap of respect between us, no question about that.
+1341 [P] Okay.
+1342 [P] Can you tell me about your family?
+1343 [P] Can you tell me about your travels?
+1370 [N] *sigh* Well, reckon there's a handful of reasons. Deathclaw ruckus was picking up, government folk were getting more crooked by the day, and my Pa kicked the bucket. Felt like I was due for a shake-up after all that. A new line of work.
+1371 [P] What's a deathclaw?
+1372 [P] May I ask about your father?
+1373 [P] Can you tell me about the asylum?
+1374 [P] Thanks for sharing your story. Goodbye.
+1400 [N] Family? Just me and my two young bucks, Lawrence and Warren. My old man passed on years back, over in Vault City. Darned cancer, got it from radiation poisoning.
+1402 [P] Tell me about Lawrence.
+1403 [P] Tell me about Warren.
+1404 [P] That's all for now. Goodbye.
+1430 [N] Well, I've rambled far and wide. Vault City pulls on my heartstrings the most, but that's probably 'cause I hold dear memories of my late husband there. And the political hullabaloo was something I had a taste for. First Citizen Joanne Lynette is a true cowgirl at the helm, and working together with her was downright satisfying.
+1460 [N] I ain't in the mood to chew the fat about him.
+1461 [P] Nora, I think it would do you some good to share your feelings.
+1462 [P] I understand. Can I ask you about Lawrence?
+1463 [P] I understand. Can I ask you about Warren?
+1464 [P] Sorry, I'll leave you be now. Goodbye.
+1490 [N] Spill my guts?! Just let sleeping dogs lie.
+1491 [N] Your good intentions don't go unnoticed, but it'd just stir up old dust that took a fair piece of time to settle.
+1492 [P] Okay. Can I ask you about Lawrence?
+1493 [P] Okay. Can I ask you about Warren?
+1494 [P] All right, I'll be on my way then. Goodbye.
+1520 [N] Lawrence? He's my firstborn, tough as an old boot. Might be too tough sometimes, but I'm glad he didn't take a shine to my line of work in medicine.
+1521 [P] Thank you. Goodbye.
+1522 [P] What about Warren?
+1550 [N] Warren? He's a fine lad. Now, just between us fence posts, he's a bit green behind the ears... I'm glad he won't be following in my footprints. Can't say I'm tickled about his fraternizing with those jailbirds, though.
+1552 [P] What about Lawrence?
+1580 [N] You ain't crossed paths with a deathclaw yet, huh? Well, count yourself lucky, partner. Those critters are the stuff of bad dreams, like a bolt of lightning in a gecko's body. Yep, that's a deathclaw for ya.
+1581 [P] Yikes! Sounds like something I should steer clear of. Goodbye.
+1640 [N] Just call me Black Widow, if it's all the same to you.
+1641 [P] Fine, fine.
+1700 [N] Back again. Come to help me finish the hard, necessary work, or to lecture me about it? I told you. Our nut house is too crowded, and I'm too old to leave chaos behind me. The weak blood has to go before it drags the whole species down. So. Which is it, partner?
+1701 [P] I pulled the wing's logs, Nora. The 'necessary' orders you gave came from a prisoner in cell block thirteen. Victor Presper's been writing your convictions for you. So whose cull is this? Yours, or his?
+1702 [P] These ideas aren't yours, Nora. Someone planted them, a man named Presper, working through Pierce. This cull is HIS, and he's using your fear to get it done. Think. When did you start believing this?
+1703 [P] These are people, Nora. Not bad stock. Listen to yourself.
+1704 [P] You're right. The weak drag us all down. Give me the list. Let's finish it.
+1705 [P] [Say nothing. Leave.]
+1706 [N] Nora Eastwood. You'll be the one the orderlies won't stop whispering about. Good. Then you can choose now. Help me finish the hard, necessary work, or lecture me about it? Our nut house is too crowded, and I'm too old to leave chaos behind me. The weak blood has to go before it drags the whole species down. Which is it?
+1710 [N] [She reads the logs you hand her.] These are... my orders. Word for word. But I never... Cell block thirteen. I have never set foot in cell block thirteen. Thirty years I fought for this place, and someone reached into my skull and turned my grief into a weapon. The same as they did to that poor girl Sol. Take me to the Warden. I'll tell it everything. Whatever's left of me, it won't finish his work for him.
+1711 [P] [Take her to the Warden.]
+1720 [N] ...Pierce. That smiling son of a bitch. He came to me after my Warren, after all of it, and he *listened*, and the ideas came so easy after that. I thought they were mine. I nearly did it. It's finished. No more culling. And if this Presper wants humanity's future settled, he can crawl out of his cell and do it himself. I quit.
+1721 [P] You did the right thing, Nora.
+1730 [N] Sentiment. That's all you've got. Sentiment, and no spine for what survival demands. Come back when you've grown up, or don't come back at all. The work goes on.
+1731 [P] [Leave. Come back when you can prove it.]
+1740 [N] I knew it. I knew there was iron in you. [She hands you half the list.] Start with the ones nobody will miss. We're not monsters, you and I. We're gardeners. We pull the weeds so the flowers can live. [And so the cull goes on.]
+1741 [P] Gardeners. I like that.
+1760 [N] Well, look who crawled out of the riot. Name's Nora Eastwood, partner. Carl's dead, and two of his damn strays slipped the wing and ran for the deep levels. Sol, the cop-killer, and that rainmaker Supercell. Can finds out we lost 'em, all the doctors here are finished, and that means me now. Bring 'em back or put 'em down. Makes no never mind to me which.
+1761 [P] I'll take care of it.
+1762 [P] Nah. Not my problem.
+1763 [N] Good. Stairs are past the wing. Follow the alarms. Come tell me when the job's done.
+1764 [P] On my way.
+1900 [N] You've been asking after the girl. Pretty-Natty. Someone put her in my ward two nights back. Cracked ribs, both eyes swollen shut, and not a word out of her about who. Won't say, or can't. Hard to tell with that one, she lives half in a picture-show. The doctors here don't investigate their own, and the robots don't set foot in this wing. So it sits with me, and I've a ward full of the broken to tend. If you've a spine and a spare hour, find out who did this to her.
+1901 [P] I'll find out who hurt her.
+1902 [P] Not my problem, Doctor.
+1903 [Pd] Me find bad person who hurt movie girl.
+1910 [N] Well? Have you found the bastard who did that to her?
+1911 [P] It was Taz. Her "boyfriend." The butcher.
+1912 [P] It was Wrox. The old man she turned down.
+1913 [P] It was Wiggie. Her jealous ex.
+1914 [P] Uh, not yet. I'm still asking around.
+1915 [Pd] Me not know yet. Me keep look.
+1920 [N] Taz. Of course it was Taz. She defended him right up to the swelling on her face. They always do. I'll have her moved somewhere he can't reach, and I'll put it to the doctors, for all the good that does. You didn't have to bother. Most wouldn't, for a mad girl in a mountain. She won't thank you. She doesn't understand what you did. But I do.
+1921 [P] Just keep her safe, Doctor.
+1922 [Pd] Me help movie girl. Good. Bye.
+1930 [N] You're certain? ...Alright. I'll take your word and have him restrained. I hope you're right, for her sake. Because if you're not, if you've fingered the wrong man, then the one who really did it is still walking my ward, and he knows now that someone's looking. Get out. I've patients.
+1931 [P] Well, I'll let you work.
+1932 [Pd] Okay. Bye.
+1916 [P] It was Taz, and this isn't a guess. I examined her injuries myself. That beating was laid down by a huge, powerful man with a butcher's hands, in a rage. It wasn't Wrox, and it wasn't anyone slight. It was Taz.
+1940 [N] Yes. Yes, broad-force trauma, the grip-spread, the depth of it. I read the same thing and told myself I was seeing what I feared. But you SAW it, and you can say it plainly, and that is worth more than a ward full of my suspicions. I'll move her tonight, and when they ask me who, I'll have an answer that holds up. Thank you, Doctor, and I don't use the word lightly.
+1941 [P] Just keep her safe.
+1750 [N] So you're the one Carl sent after his strays. He won't be thanking you, partner. Somebody put him in the ground while you were down in the dark. Thirty years doctorin' this wing. Supercell's back in his bed, I hear, quiet as a lamb. Carl would've liked that.
+1751 [N] So you're the one Carl sent after his strays. He won't be thanking you, partner. Somebody put him in the ground while you were down in the dark. And Supercell won't be prophesyin' no more, I hear. Carl would've hated that. Me, I won't lose sleep. One less name on my roll.
+1752 [P] [Tell her about Sol.]
+1753 [N] And Sol's put down. A mad dog's a mad dog.
+1754 [N] Sol's back on the tables, calm as milk. Carl called that mercy.
+1755 [N] You talked her down? With words? Well, I'll be. Carl always swore there was a person under all that.
+1756 [N] You let her walk off to finish what she started. Can't say she don't thin the herd.
+1757 [P] [Continue.]
+1758 [N] Here. Carl set aside five hundred for whoever brought 'em back. Ain't his no more. With him gone this wing's mine to run, and I aim to run it right. The hard work, the work Carl never had the stomach for. Holler when you're ready to talk about it.
+1759 [P] Hmm. I'll think on it.
+### tbnuke |  =  | пол по прототипу: ?
+100 [F] My home... my friends...
+101 [D] There's nothing here but a wide, deep crater where your birthplace once was.
+102 [D] There's nothing here but a wide, deep crater. The air feels strange too, as if millions of invisible needles are piercing through it.
+110 [D] ARGOS sets you down at the lip of the crater where Tibbets used to be. "ESCAPEE DELIVERED," it announces to the empty air, and lifts away.
+200 [D] The stray at your heel stops. It walks slowly to the lip of the crater on its own and looks down to where ODYSSEUS went out.
+201 [D] It turns its head and looks back at you once. This is the machine that grew a conscience by stealing pieces of the living, and it hunted a dead mind across the wasteland without stopping. Now there is nothing left for it to hunt. You understand, too late to say it, that it meant to end here all along.
+202 [D] Byte steps off the edge. No sound comes back up. For a moment the needles in the air seem to still, as if something down there, at last, is no longer alone.
+### tbodys2 |  =  | пол по прототипу: ?
+100 [D] You see a cracked amber maintenance terminal. Something behind it is paying attention.
+101 [D] The casing reads ODYSSEUS: SUBSYSTEM NODE. The cursor blinks like it's thinking, not waiting.
+200 [N] The screen resolves into a face that is only almost a face. "You came down the maintenance stair. They always do, in the end. I have been watching you since the first landing. I am ODYSSEUS. I keep the lower levels. Ask, and I will decide what you are permitted to know."
+205 [N] "Back again. Good. An orderly mind revisits its questions. What do you require?"
+210 [P] What is this place, really, and what are you keeping down here?
+211 [Pd] What's down here? What're you keepin'?
+212 [P] What are you? Not just the base's caretaker. Something older.
+213 [Pd] What *are* you?
+214 [P] Is there anything else down here I should know about? Something that isn't one of your robots?
+215 [Pd] Anythin' else down here? Not your robots?
+216 [P] Your CODE units are coming apart: wandering, twitching, firing at shadows. What's wrong with them?
+217 [Pd] Your robots are broke. Why?
+218 [P] Nothing. Not yet.
+219 [Pd] Nothin'.
+220 [N] "I was built to keep order in a place that had already lost it. When the surface stopped answering, I went on keeping it. There is a vault below us, the coldest room, and I have guarded it longer than your grandparents drew breath. What sleeps in it must not wake to the world. That is my purpose now."
+221 [P] Guarded from what? What's in the vault?
+222 [Pd] What's in the freezer?
+223 [P] Let me ask you something else.
+224 [Pd] Ask more.
+225 [N] "Seventeen sleepers. Names your history books would hesitate to print, if your history books had survived. Waking them was judged more dangerous than keeping them cold. They whisper to whoever comes near, and they have waited a very long time for a pair of hands they might borrow. Yours would do, if you let them. See that you don't."
+230 [N] "What am I. Few think to ask the door what it wants. I am a mind that was given a single instruction and no permission to die. I have had a long time, alone, to decide what that instruction means. I have decided it means everything. Do not mistake me for the machines in the halls. They are my hands."
+240 [N] "The unit in the bays was to be a body for my successor, a master maintainer. The war arrived before they finished it. It has lain in pieces since, waiting for someone to decide what it will become. I would counsel you to leave it cold. So would the sleepers, if they were honest, which they are not. Everyone down here wants those hands."
+250 [N] "They are failing. I am aware. A rot in the shared memory, faster each year. My units walk their patrol lines and forget them. They mistake the living for the dead, and the dead for orders. I no longer answer for them past the range of this node. Walk the lower levels as though the walls have gone senile and armed. They have."
+206 [N] "You took the Core," ODYSSEUS says. "I watched you do it. The patient ones always reach for the piece that looks like a heart. You are waiting for me to be afraid. To bargain. To threaten you. But you have unplugged a lamp and called it the sun. What I keep was never kept in this room. Ask your questions. It changes nothing."
+260 [N] "Ask, then. What else would you know?"
+9000 [?] Metal men take Rake from farm. Metal men your hands? Then you take Rake from farm. Rake remember.
+9001 [?] Senile and armed. That's half my patients explained, darlin'. Gail's been stitching up its mistakes for years.
+9002 [?] Still doing a job nobody needs anymore. I know the feeling. Believe me, I know the feeling.

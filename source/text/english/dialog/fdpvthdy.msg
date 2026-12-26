@@ -1,0 +1,1 @@
+{100}{}{This is a specialized military version of the civilian model Mr. Handy. It generally comes equipped with a heavy weapon.}

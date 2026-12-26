@@ -1,0 +1,430 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Brotherhood=Братство; Bunker=Бункер; Can=Банка; Crater=Кратер; Davis=Дэвис; Don't=Не пасс; Draw=Замена; General=Генерал; Good=Хорош; Leave=Выйти; May=Май; More=Далее; Sarah=Сара; Still=Самогонный аппарат; The Crater=Кратер; The=Автомобиль; Traci Niels=Трейси Нильс; Water=Вода; Well=Колодец; You=Вы
+### mbdavis | Davis = Дэвис | пол по прототипу: ?
+100 [D] You see a gaunt figure in loose crimson scribe's robes.
+101 [D] You see Davis, the Head Scribe. He shuffles about at his world-weary pace.
+102 [D] Under the loose robes, he's stick-thin and far from healthy.
+105 [D] You have solved the mystery of Elder Brixley's illness.
+230 [N] Back again, Brother. Try to keep a civil tongue this time. I've little patience left, and less to spare on the rude.
+231 [N] Back again, Sister. Try to keep a civil tongue this time. I've little patience left, and less to spare on the rude.
+235 [P] You can stop calling me 'Brother' for a start.
+236 [P] You can stop calling me 'Sister' for a start.
+237 [P] Sorry, I need to be somewhere else. Goodbye.
+260 [N] Still that attitude, hmm? Come back when you've cooled off. I've filing to ignore.
+261 [P] No, I think I'll kill you instead, you smug pen-pusher. [Draw weapon.]
+262 [P/Pd] [Leave]
+290 [N] Good day, Brother. What the hell do you want? Try to make it something worth getting up for.
+291 [N] Good day, Sister. What the hell do you want? Try to make it something worth getting up for.
+292 [P] Hello, I'm trying to get to know the people around here. What can you tell me about yourself?
+293 [P] I'm not 'your Brother'.
+294 [P] I'm not 'your Sister'.
+295 [Pd] You look scary.
+296 [Pd] Poo, you smell funny!
+297 [Pd] Hello. Who you?
+298 [P] I need access codes for the Surveillance System.
+299 [P] I need help in determining what's wrong with General Brixley. Can you help?
+320 [N] Ah. Figure of speech. 'Brother' is just what we call each other in the Brotherhood. Nothing personal. What can I do for you?
+321 [P] I'm trying to get to know the people around here. What can you tell me about yourself?
+322 [P] You can stand there whilst I kill you.
+323 [P] Goodbye.
+350 [N] My name is Davis. Although I'm currently in a unenviable situation, I still consider myself true to the Brotherhood's dogma but not its current leadership. Would you like to know what I do here in the Brotherhood?
+351 [P] Yes, please.
+352 [P] Yes! Come on, don't keep me waiting.
+353 [P] Maybe another time. I have to be going.
+380 [N] Patience, Brother. I'm not going anywhere. Neither, it seems, am I.
+381 [N] Patience, Sister. I'm not going anywhere. Neither, it seems, am I.
+382 [P] I apologize, you're right. Please tell me a bit about what you do around here.
+383 [P] You may have time to be patient, but I am very busy.
+384 [P] Don't call me 'Brother'!
+385 [P] Don't call me 'Sister'!
+410 [N] More haste, less speed, Brother. Believe me, I've had a great deal of time to think on that.
+409 [N] More haste, less speed, Sister. Believe me, I've had a great deal of time to think on that.
+411 [P] Enough of the lecture, scribe. Tell me what you do around here.
+440 [N] So much anger. Why is that? I've enough enemies without making one of any stranger who wanders in.
+441 [P] I apologize. Please tell me a bit about what you do around here.
+442 [P] You can shove your Brotherhood. Goodbye.
+470 [N] Oh. Ha. I don't mean to be. I'm just tired, and the light down here does me no favors. Do you need something?
+471 [Pd] Who you?
+500 [N] Hmm. Is there something you need? I do have work I'm meant to be avoiding.
+530 [N] My name is Davis. The people in this bunker call me their Head Scribe.
+531 [Pd] What do Hed Scribi do?
+532 [Pd] What a Hed Scribi?
+560 [N] A Head Scribe keeps the knowledge and does the reading nobody else wants to. Do you need help with anything, Brother?
+561 [N] A Head Scribe keeps the knowledge and does the reading nobody else wants to. Do you need help with anything, Sister?
+562 [Pd] A got a hurt. [Point to injury]
+563 [Pd] I keep doing sick and not feeling good.
+564 [Pd] I not need help. Goodbye.
+590 [N] Hello again, Brother. What do you need?
+591 [N] Hello again, Sister. What do you need?
+9806 [N] Hello again, Brother. Your name counts for something in these halls now. What do you need?
+9807 [N] Hello again, Sister. Your name counts for something in these halls now. What do you need?
+9808 [N] You again. I'll be blunt. Your conduct has cost you our trust, and some in this bunker would rather you weren't in it at all. What did you want?
+9809 [N] Brother... no, more than that. The wasteland calls you a holy warrior, and the Brotherhood doesn't use that word lightly. What do you need?
+9810 [N] Sister... no, more than that. The wasteland calls you a holy warrior, and the Brotherhood doesn't use that word lightly. What do you need?
+9811 [N] Your deeds are known even down here, and the Brotherhood honors a defender of the innocent as one of its own. It's good to have you. What do you need?
+9812 [N] You. I know what you are. Yours is a name spoken with disgust in these halls. You stand in this bunker on sufferance alone, so don't test how far that sufferance runs.
+592 [P] I have General Brixley's medical record on my Pip-Boy. Here, take a look.
+650 [N] Oh. Force of habit; I mean nothing by it.
+651 [P] Anyway, I'd like to ask you a question.
+680 [N] The people of Maxson Bunker think of me as the one most responsible for keeping the knowledge of our ancestors safe for the generations to come. They call me their Head Scribe, and act as though that were a compliment. I record, I catalogue, I answer the questions no one else can be bothered to.
+681 [P] What duties are those?
+682 [P] Have you been with the Brotherhood all your life?
+683 [P] What can you tell me about Maxson Bunker?
+684 [P] Please let me ask you a question about something else.
+685 [P] I've got to go. Goodbye.
+710 [N] I keep the bunker's records and what's left of its learning. I give counsel to those with the sense to ask for it. I know enough field medicine to keep the rads off a body. And I see to it that the dead are remembered properly, since command rarely bothers.
+711 [P] I could use your advice.
+712 [P] I'm hurt. Can you help with these injuries?
+713 [P] I feel a little sick. I think I've been exposed to too many rads. Can you help?
+714 [P] Where do you bury the bunker's dead?
+715 [P] Huh. Interesting. Let me ask you about something else.
+740 [N] Gladly. Hardly anyone asks. What can I help you with?
+741 [P] Is there any pre-war tech around here worth hunting for?
+742 [P] I am fairly new to this area of the wastes. What can you tell me about them?
+743 [P] I *must* know where you got those robes. They're just fabulous, darling.
+744 [P] Actually, I shouldn't go on about my worries. No offense. What were your duties again?
+770 [N] Not that I'd send a stranger after blind. Ed might, though. He's always short of something.
+771 [P] Who is Ed?
+772 [P] I am fairly new to this area of the Wastes. What can you tell me about them?
+800 [N] The bunker's mechanic. He's spent years trying to bring a pre-war tank back to life, and he'd be grateful for any manual or schematic you found him. You'll find him with the tank, usually underneath it, swearing.
+801 [P] Thanks. Maybe you can help me with something else, too.
+802 [P] What were the things you did around here again?
+803 [P] I have a question about something else that I'd like to ask you.
+804 [P] Okay, I'd better go and speak to him. Goodbye for now.
+830 [N] The Wastes are a dangerous place, Brother, and I haven't travelled as much as some. There's the Hub, out west, where I was born. Dogtown, where I served before the expedition. And Maxson Bunker, where I've been stuck ever since.
+831 [N] The Wastes are a dangerous place, Sister, and I haven't travelled as much as some. There's the Hub, out west, where I was born. Dogtown, where I served before the expedition. And Maxson Bunker, where I've been stuck ever since.
+832 [P] Tell me about the Hub.
+833 [P] What can you tell me about Dogtown?
+834 [P] Tell me about Maxson Bunker.
+860 [N] I was born and raised in the Hub, way out in California. It's a decent enough town - built around an oasis of clean water, and it owes what little prosperity it has to the merchants who sell it.
+861 [P] What else can you tell me about the Hub?
+862 [P] Could you tell me how to get to the Hub?
+863 [P] Which parts of the wastes are you familiar with?
+864 [P] Let me ask you a completely different question.
+890 [N] It's been a long time since I saw the Hub. Anything I told you now would only mislead you. Ask someone who's been there more recently - or go and see it yourself.
+891 [P] Why haven't you gone back to the Hub in so long?
+920 [N] I'm not exactly free to travel, in case you hadn't noticed. Besides, I doubt I'd even want to go back.
+950 [N] I couldn't give you a road from here to the Hub. It's the other side of the continent, and I came east with the Brotherhood, not on foot. The only road I know well is the one between Dogtown and here.
+951 [P] Please tell me how to find Dogtown.
+980 [N] Certainly. It's been years since I was last in Dogtown... Anyway. Where was I? Dogtown. *He describes the way to the ruins, and how many days it takes on foot.*
+982 [P] Thanks. I need to be going. Goodbye.
+1010 [N] It was Denver once, a dead city full of live salvagers now. They've built a town in the ruins, and diggers and traders for a hundred miles come there to deal. In another life I was very much a part of its... loud and colorful community.
+1011 [P] 'In another life?' Do you believe in reincarnation or something?
+1012 [P] You mentioned you served there. What did you do?
+1013 [P] Could you tell me how to find Dogtown?
+1014 [P] Let me ask you a completely unrelated question.
+1040 [N] No... no. A figure of speech, Brother. I turned my back on that life over ten years ago. I was a different man then. Younger. Less careful about what mattered.
+1041 [N] No... no. A figure of speech, Sister. I turned my back on that life over ten years ago. I was a different man then. Younger. Less careful about what mattered.
+1042 [P] You mentioned you served in Dogtown. What did you do?
+1070 [N] Maxson Bunker? Ha. It's a dying institution playing at empire, Brother. We fight a war we can't win against the NCR, over ground not worth the damn bones we bury for it, because our leaders would rather die noble than live sensible. And I get to write it all down.
+1071 [N] Maxson Bunker? Ha. It's a dying institution playing at empire, Sister. We fight a war we can't win against the NCR, over ground not worth the damn bones we bury for it, because our leaders would rather die noble than live sensible. And I get to write it all down.
+1072 [P] If the war's so hopeless, why do people stay?
+1073 [P] If you think it's so hopeless, why are you still here?
+1074 [P] I have a question for you about something else.
+1100 [N] Where the hell would they go? For most of them the Brotherhood is all they've ever known. They were raised on the creed, taught that the Codex is worth more than their own skins. Most probably never even think to leave.
+1101 [P] Creed or no creed, why stay when it may well get them killed?
+1130 [N] Because they're afraid, I think, of what they'd be without it, Brother. Take away the rank and the ritual, and you're just another frightened soul in the wasteland. Better, they think, to die a Knight than live a nobody. I used to think that way myself.
+1131 [N] Because they're afraid, I think, of what they'd be without it, Sister. Take away the rank and the ritual, and you're just another frightened soul in the wasteland. Better, they think, to die a Knight than live a nobody. I used to think that way myself.
+1132 [P] So why are you still here, then?
+1160 [N] Because I'm not free to leave. I tried, once - and I was the only one slow enough to get caught. So here I stay, on a short leash, making myself useful enough that they don't decide I'm more trouble than I'm worth.
+1161 [P] You tried to desert? Why?
+1162 [P] I'd like to know what you do around the bunker.
+1190 [N] Let's just say I don't much fancy dying for other men's damn pride. And leave it at that. I've a debt to pay that has nothing to do with the NCR, in any case.
+1191 [P] "A debt?" What sort of debt?
+1220 [N] The kind you can't clear. Ten years ago I got good people killed through my own carelessness. This sickness I carry is a small down payment on it - poetic, don't you think? The scribe who mislaid the thing that would have saved them, dying slow from the same rads that took them.
+1221 [P] What could you have done that was worth a death by radiation?
+1250 [N] Think nothing of it. Perhaps you're wise not to trust strangers so easily. Few enough do you the courtesy. Still, you may speak to me about any matter you like, Brother.
+1251 [N] Think nothing of it. Perhaps you're wise not to trust strangers so easily. Few enough do you the courtesy. Still, you may speak to me about any matter you like, Sister.
+1252 [P] I'll bear that in mind. What else do you do around here?
+1280 [N] What... are you mocking me?
+1281 [P] Just my little joke. I didn't mean to needle the noble scribe.
+1282 [P] Yes. You take yourself so seriously. Don't you get tired of the world-weary scholar act?
+1310 [N] Very droll. If you must know, I stitched these robes myself. Idle hands, and all that - I've had rather a lot of idle time down here.
+1311 [P] Seriously, though, I could use your advice on something important.
+1312 [P] Tell me what you do around the bunker again.
+1313 [P] Let me ask you a question about something else.
+1314 [P] I have the feeling I should be somewhere else doing something important. Goodbye.
+1340 [N] No, I don't 'get tired' of what I am. It isn't an act, Brother - it's just what's left of me. And you won't last long in the wastes with a flippant tongue like yours.
+1341 [N] No, I don't 'get tired' of what I am. It isn't an act, Sister - it's just what's left of me. And you won't last long in the wastes with a flippant tongue like yours.
+1342 [P] You're right. I'd like your advice on something that actually matters.
+1343 [P] I take it back. Remind me what it is you do around here.
+1344 [P] Uh, sorry. I still have a question I need to ask you about something, if you don't mind.
+1345 [P] Fine. I'll be going, then.
+1370 [N] Hmm... these look nasty. This isn't my field, Brother - I patch rad-burns, not blade-work. You want Dr. Sarah. She's far better at this than I am.
+1371 [N] Hmm... these look nasty. This isn't my field, Sister - I patch rad-burns, not blade-work. You want Dr. Sarah. She's far better at this than I am.
+1372 [P] Some 'scribe' you turned out to be.
+1373 [P] Sure, I'll bear that in mind. I'd still like to hear your advice on something.
+1374 [P] I have a question I need to ask you about something.
+1375 [P] Right. I'd better go and find her now, then.
+1376 [Pd] I also do sick a lot and not feel good.
+1377 [Pd] I try to find her now.
+1400 [N] There was no need for that. Dr. Sarah is simply more qualified in these matters. I know my limits. You'd do well to learn yours.
+1401 [P] I'd better go and find Dr. Sarah now, then.
+1430 [N] Rads? Curing them is Dr. Sarah's work, not mine. She has the Rad-Away. But I've a few of these to spare. *He holds a packet of Rad-X out through the bars.* Take it before you go anywhere hot. It keeps the next dose from settling in.
+1431 [P] Oh, thanks. I'll take it.
+1432 [P] No. I don't trust that stuff. Tell me about your duties around here again.
+1433 [Pd] No. Take that stuff away.
+1460 [N] That was all I could spare, Brother. Rad-X is dear in here and I've little of it. For what's already in you, see Dr. Sarah.
+1461 [N] That was all I could spare, Sister. Rad-X is dear in here and I've little of it. For what's already in you, see Dr. Sarah.
+1462 [P] Nevermind. Can you tell me about your duties around here again?
+1465 [P] Appreciate it. I'll go and do that now.
+1640 [N] Good. Keep it close. And see Dr. Sarah about what's already in you. That much is beyond me.
+1641 [P] Err... thanks. So what were you saying about your duties around here?
+1642 [P] Thanks. Got time for another question?
+1643 [P] Thanks. I'd better be going. Goodbye.
+1644 [Pd] I still got these hurts. [Point to injuries.]
+1645 [Pd] I go now.
+1670 [N] Sorry. Could you just... give me a moment to compose myself?
+1671 [P] - WAIT -
+1672 [P] Um, are you alright? You look worse than I do, and I'm the one full of rads.
+1673 [P] Sure. Sorry, I'll come back later.
+1700 [N] Thank you.
+1701 [P] Oh, don't mention it.
+1702 [P] Are you all right? You look worse than I do, and I'm the one full of rads.
+1730 [N] Yes, it's just that... radiation sickness is a... particular concern of mine. An old one.
+1731 [P] Let's talk about the duties you perform around here again.
+1732 [P] Why radiation sickness in particular? Is that tied to something in your past?
+1760 [N] You're quite the psychologist, stranger. You're right.
+1761 [P] Tell me about it. You might find that it helps.
+1762 [P] I thought so. Let's talk about the duties you perform around here again.
+1790 [N] Don't be a fool! It's Rad-X, not poison. Take it before the rads do their work on you.
+1791 [P] I'm not kidding, Davis. Keep that stuff away from me or else.
+1792 [Pd] No! No! I not like that stuff!
+1820 [N] Stubborn boy! You've no idea of the danger you're in. Take the damned pills before it's too late.
+1821 [N] Stubborn girl! You've no idea of the danger you're in. Take the damned pills before it's too late.
+1822 [P] Back off, scribe. Last warning.
+1823 [Pd] I not want to hurt you, but you crazy!
+1850 [N] You could be dying and not know it, for pity's sake! I've watched the rads take people before, and I will *not* stand here and watch it again! Take them!
+1851 [P] Say your prayers, scribe. It's not like I didn't warn you.
+1852 [Pd] Mommy said I not hurt any more people, but you make me mad! [Draw weapon.]
+1880 [N] We have a small burial ground, not far outside the bunker. The Brotherhood keeps its own, in death as in life.
+1881 [P] Could you tell me how to find the graves?
+1882 [P] I'm looking for the bodies of a Brotherhood salvage crew that died at The Crater. Are any of them buried there?
+1883 [P] Describe the duties you have here again, please.
+1910 [N] Forgive me, but it's consecrated ground, not a place for casual sight-seeing. I don't give its location to outsiders.
+1940 [N] What... how could you know about them? Of course - Traci sent you, didn't she. She's the only one who'd still care where those bones lie.
+1941 [P] That's right. You knew the crew, then?
+1942 [P] Could you tell me how to find the bunker's graves?
+1970 [N] Know them? I was one of them, once. Until the day of the expedition to The Crater, at least - which I imagine Traci told you all about, in her fashion. So she's still up there playing the loyal Elder, is she?
+1971 [P] Yes. It's Traci who wants the fallen brought back - though she never said why.
+1972 [P] Let me ask you about something else.
+2000 [N] I used to be part of a Brotherhood salvage crew - scribes and knights sent out to recover what pre-war tech we could from the ruins. Valuable work, on paper. *sigh*
+2001 [P] That doesn't sound like such a bad thing. Why the sigh?
+2002 [P] Wait... are you talking about the crew that went east?
+2003 [P] Please remind me of the places you've been in the Wastes.
+2030 [N] We got greedy. Command wanted a prize find, and so did we. One day that greed drove us into a place we had no business entering, and we paid for it.
+2031 [P] What sort of place?
+2032 [P] Paid for it? How so?
+2060 [N] The Crater - the old workings out on its rim. Probably lethally radioactive even now. Not far from here, as it happens.
+2061 [P] What happened to your crew there?
+2062 [P] Could you tell me where this site is?
+2090 [N] The radiation there was strong enough to kill five of us. I barely survived it myself - and there are days I think I shouldn't have.
+2091 [P] Why do you say you shouldn't have survived?
+2092 [N] Because reading the danger was my job. A salvage crew has one man whose word decides when it's time to turn back, and on ours that was me. Five people trusted me to say it, and I never did. Then I walked out of that place and they didn't. That's as much as I'll tell a stranger. Ask me something else.
+2120 [N] No. It's far too dangerous to go near.
+2121 [P] I can handle high-radiation sites. I've got all the equipment I need.
+2122 [P] Please tell me. I might stray close to it by accident if I don't know it's there.
+2150 [N] Very well. You look like you could cope in conditions like that, and I used to be a fair judge of such things. But bear in mind, it's massively radioactive out there. It will test you to your very limits.
+2151 [P] Okay, where can I find it?
+2180 [N] I won't help you repeat our mistake, Brother. You overestimate yourself and underestimate the danger of the place I'm speaking of.
+2181 [N] I won't help you repeat our mistake, Sister. You overestimate yourself and underestimate the danger of the place I'm speaking of.
+2182 [P] Fine. Goodbye, then.
+2210 [N] I take your point. Very well, I'll tell you - but only if you promise to keep clear of the site.
+2211 [P] I promise.
+2212 [P] I can't promise that. Let me ask you about something completely different.
+2213 [P] I can't promise that. Tell me about the other places you've been in the Wastes.
+2240 [N] There's little chance of that, Brother. It's nowhere near the main routes between the local settlements. Stick to those and you'll avoid the site with ease.
+2241 [N] There's little chance of that, Sister. It's nowhere near the main routes between the local settlements. Stick to those and you'll avoid the site with ease.
+2270 [N] *Davis describes the way to The Crater, less than a day's travel from the bunker.*
+2271 [P] Thanks. What can you tell me about the other places in the Wastes you've been?
+2272 [P] Thank you. Do you have time for a question about something entirely different?
+2273 [P] Thanks for the help. Goodbye for now.
+2300 [N] No. I've only been posted here ten years or so. Perhaps a little longer; I've rather lost track of the time down here.
+2301 [P] What do you do around the bunker?
+2302 [P] Where were you before you came to Maxson Bunker?
+2303 [P] I see. Let me ask you another question, please.
+2330 [N] Before here, I was stationed in Dogtown with the salvage crew. I was born in the Hub, though, for what that's worth.
+2331 [P] What can you tell me about the Hub?
+2360 [N] The eastern crew, yes. If you're asking about them, I take it you've spoken with Traci?
+2361 [P] I have. What's your history with Traci?
+2363 [P] I have a question I need to ask you about something else.
+2364 [P] Sorry, I have to go.
+2390 [N] Ha. Traci. Oh, I know Traci. We served that expedition side by side - came up through the Brotherhood together, once. Now she's an Elder with the keys to my cage.
+2391 [P] She wants the remains of the crew recovered from the expedition site. She wouldn't say why.
+2392 [P] Hm. Interesting. I have a question I need to ask you about something else.
+2450 [N] Does she, now? So Traci wants the crew gathered up, now that they're bones. She never spared them a damn thought while they were dying. What's she really after?
+2451 [P] Do you know where the remains are?
+2452 [P] Maybe I'd better ask about something else.
+2453 [P] Uh... maybe I should leave.
+2480 [N] Yes, I know exactly where some of them are, and where to look for the rest. That doesn't mean I owe Traci the favor of handing it over - least of all through a go-between.
+2481 [P] Sorry, I'm not sure I follow you.
+2510 [N] The day our people died, when we finally understood how radioactive that site was, Traci cared more for hauling out the tech we'd found than for getting the dying clear of it. 'Orders,' she called it. She's the last one who should be gathering their bones now.
+2511 [P] Her coldness sickens me. I've decided I'm not going to do Traci's fetching after all.
+2512 [P] I'm just here to pick the remains up. I don't care about the reasons.
+2513 [P] Maybe she knew at the time they were already doomed. I think she did right - the mission had to come first.
+2540 [N] I see. No doubt Traci's promised you something for this. Well - perhaps I'll help you. But only if you can prove you're not just another of her hired hands, in it for the caps.
+2541 [P] What do you mean?
+2542 [P] Just tell me where the damned remains are so I won't have to hurt you.
+2543 [P] We should talk about this another time. Goodbye.
+2570 [N] Remember that these remains once belonged to people who were my friends. I'm not about to hand them over to someone who only wants them to earn a few caps.
+2572 [P] What do you want in return for telling me how to find the remains?
+2573 [P] Tell me where the remains are now, or I'll break some of yours.
+2574 [P] I think I should go before I hear any more of this.
+2600 [N] Perhaps you're right. Traci was always the Brotherhood's creature first - mission before mercy. Cold, yes, but not cruel for its own sake. The more years pass, the less certain I am that what she did out there was so different from what any good soldier would have done.
+2601 [P] Could you please tell me where to find the remains?
+2630 [N] Maybe... yes. You seem to understand what that disaster did to us. But your motive may be nothing grander than whatever Traci is paying you.
+2631 [P/Pd] - MORE -
+2632 [P] Is that such a bad thing?
+2660 [N] Ah. As I suspected. Very well, bounty hunter - you can earn your 'prize'. But first you'll have to earn the knowledge of where the remains lie.
+2661 [P] Earn it? How? Why?
+2662 [P] How about I punch you in the face repeatedly until you decide to tell me where they are?
+2690 [N] Hmm... maybe you're being too hasty. In its cold way it made sense that Traci took the find over the dying. She may even have known they were beyond saving.
+2691 [P] No. My mind is made up. I can't believe I let Traci's errand drag me into this at all.
+2692 [P] I think she knew that all along. Maybe she was right to make sure the find was worth the cost.
+2720 [N] As you wish. It's probably for the best that they're left in peace where they lie.
+2721 [P] May I ask you about something else?
+2722 [P] I think so, too. Goodbye, Davis.
+2750 [N] Three of the five lie where they fell, in the very high radiation area we were working. Simply going into that place is proof enough that you're serious about finding them.
+2751 [P] Where are the other two?
+2780 [N] The other two are somewhere safe. I'll tell you how to find them once you've shown me the three from the site. There's one more condition, though.
+2781 [P] Five? Is that everyone you lost out there?
+2782 [P] Okay. Let's hear it.
+2810 [N] Five bodies. *He looks away.* The roll of the lost has six names on it, in my own hand. Don't ask me about the sixth. Not yet. The five are what I'm asking you to bring home.
+2811 [P] Fine. Five sets of remains, then.
+2812 [P] Well. I think I should go.
+2840 [N] I also want you to find a Geiger counter I lost somewhere at the site. It won't be easy - I spent most of the little time we had there searching for it. It'll be in the same area where the remains lie, though.
+2841 [P] Fine. Anything else?
+2842 [P] I could just trade for a new one somewhere a lot less dangerous.
+2843 [P] Wait a minute. *You* lost the Geiger counter?
+2844 [P] Let me ask you about something else, to give me time to think about this.
+2870 [N] No, that's it. In case you haven't gathered, that area is extremely radioactive. If you're brave enough to go, take plenty of protection from the rads.
+2871 [P] You'll need to tell me where to find the site.
+2872 [P] Goodbye. I'll speak to you again soon.
+2900 [N] Here - let me show you. *Davis marks out the landmarks for you.* The Crater. The remains lie in the collapsed workings on its northeast rim, past the old archives.
+2901 [P] Let me ask you something else while I'm here.
+2902 [P] I'll be back when I've found what you want. Goodbye.
+2960 [N] I don't doubt it. But the Geiger counter at that site has a certain... significance for me. It would mean a great deal if you brought it back.
+2961 [P] Do you want anything else, besides the remains and the Geiger counter?
+2962 [P] What do you mean by 'significance'?
+2963 [P] What's to stop me from bringing back any old Geiger counter?
+2964 [P] Was the counter you lost the only one the crew had?
+2990 [N] The counter I lost was the only one the crew had. Without another, we had no way of telling how dangerous the site was. To hold it in my hands again might help me face my... failure. Put that day behind me at last.
+2991 [P] That means *you* are solely responsible for the deaths of your crew!
+3020 [N] I scratched my initials into the casing: D.H.
+3021 [P] What's the significance of this Geiger counter over any other?
+3022 [P] What does the 'H' stand for?
+3050 [N] Hewitt. It's my family name.
+3051 [P] Why does this Geiger counter have such 'significance'?
+3080 [N] Huh. Do your worst, if you think it'll help. I'll not betray my friends' resting place - least of all to a bastard like you.
+3081 [P] Okay, what do you want in return for telling me how to find the remains?
+3082 [P] - FIGHT -
+3110 [N] Forget it. You've shown me enough of yourself for me to know you'd never honor the memory of my friends.
+3111 [P] Tell me where the remains are or I'll kill you.
+3112 [P] Would you mind at least answering a question I have for you?
+3113 [P] Then we've nothing more to say to each other. Goodbye.
+3320 [N] Just water, I'm afraid. I don't keep anything stronger. A clear head is about all I have left to lose.
+3321 [P] Sure. Water sounds just fine.
+3322 [P] That sounds good. No offense, but with these rads about, I take it it's safe to drink?
+3350 [N] Of course. All our drinking water is hauled in clean and sealed. The Brotherhood is nothing if not careful about that much.
+3351 [P] In that case, water sounds just fine.
+3380 [N] Here, take this. *Davis hands you a mug of water. You drain it and hand it back.* What will you do now, Brother?
+3381 [N] Here, take this. *Davis hands you a mug of water. You drain it and hand it back.* What will you do now, Sister?
+3560 [N] This... really matters to me, you know. To lay the crew to rest properly, after all this time - to make my peace with them - would be... good. I'm sorry. It's just...
+3561 [P] Hey, don't worry, I think I understand.
+3740 [N] What do you wish to know?
+3743 [P] Actually, I think we covered everything I need to know. Goodbye.
+3770 [N] Huh. You've already tried that one. Either you mean to help find the Geiger counter, or we drop the subject altogether.
+3771 [P] If you just want a working Geiger counter, I could trade for one somewhere a lot less dangerous.
+3772 [P] Let's drop it. I'll ask you about something else.
+3800 [N] I can see where this is going. Yes - it was the only means of detecting radiation the crew had. Now you understand why I feel the way I do about that expedition.
+3801 [P] I should think so. You're solely responsible for the deaths of five people!
+3830 [N] Your words cut deep, stranger. Show a little mercy, please.
+3831 [P] How can you live with the knowledge of what you're responsible for?
+3832 [P] No wonder you hide down here scribbling. I would too, if I had the blood of five good people on my hands.
+3833 [P] It's not for me to judge you, or why you want the counter. Is there anything else you need found?
+3834 [P] We'd better change the subject. Let me ask you another question.
+3860 [N] What's done is done. Each new day is a chance to atone for my carelessness. I've helped a great many people since I came to this bunker.
+3861 [P] You think shuffling papers and dispensing dry advice is atonement?
+3890 [N] I do what I can to help! Ask anyone in this bunker. They'll tell you what I've done for them.
+3891 [P] Do they know about your five dead? Or just that you got yourself locked up?
+3892 [P] Have you ever tried to face Traci, or the memory of the crew, and own your failure?
+3920 [N] Must you?
+3921 [P] Does this bunker know about your five dead? Or only that you file its reports?
+3922 [P] Have you even tried to face Traci, or the memory of the crew, and own your failure?
+3923 [P] It can't be easy to live with. Is there anything else you need found?
+3950 [N] I've made no attempt to deceive anyone.
+3951 [P] No? Then you've told them everything? No little cowardice you've kept to yourself?
+3980 [N] And what would you have me do - wear a placard around my neck confessing my private cowardices?
+3981 [P] Better yet - how about I go through the bunker and tell all of them for you?
+4010 [N] You wouldn't dare. Please... don't. This posting is all I have left.
+4011 [P] Either you tell them, or I will.
+4040 [N] I can't! If they learn the truth, I'll have nothing left to live for. Don't take this from me!
+4041 [P] Then it looks like you've no choice. Your only way out is to take your own life, and your grubby little secret with you.
+4042 [P] I have to. The people of this bunker deserve to know what you're responsible for.
+4070 [N] Don't you understand? I'll have nowhere left to go. If even the Brotherhood casts me out, I'll... I'll kill myself!
+4071 [P] Do what you have to do. The truth will out.
+4100 [N] No, I haven't. Are you enjoying this?
+4101 [P] You preach courage and duty, and you can't even own your own failures. Pathetic.
+4130 [N] How... how dare you?
+4131 [P] If you can't even apologize for your crimes and your cowardice, then do the one honorable thing left and end your own life.
+4160 [N] How could you... Why would you suggest such a terrible thing?
+4161 [P] I'm only forcing you to see what you're too frightened to admit to yourself.
+4162 [P] I was just seeing how far I could push you. Goodbye.
+4190 [N] You're right. Damn you to hell for it, but you're right.
+4220 [N] I should have died at The Crater ten years ago - not lived this... farce. Now get out. I want to be alone before I do what has to be done.
+4221 [P] I don't think you have the courage to kill yourself, so I'll do it for you.
+4250 [N] Good God. Are you the devil himself, come for me?
+4251 [P] No, just a concerned citizen taking out the trash.
+4252 [P] Yes, scribe. A world of never-ending nightmares awaits, and I've come to take you to it.
+4280 [N] Nice try, stranger. But I'm stronger than you think, and not so easily broken as you'd like. Get out, and take your poison elsewhere.
+4281 [P] Let me ask you a question before I go.
+4282 [P] Then we'll do this the old-fashioned way. [Draw weapon.]
+4310 [N] No! Enough of your poison! Begone.
+4311 [P] Then die, scribe.
+4340 [N] There's only one code you'll need: FunkyDiscoManiac.
+4341 [P] Thank you. Goodbye, Davis.
+4370 [N] I'm not really familiar with the details. Been here for a while and they're not telling me anything. But if you bring me her medical record, I could help you.
+4371 [P] Alright, I'll see what I can do.
+4372 [P] I already have it on my Pip-Boy. Here, take a look.
+4400 [N] Alright, got it. Give me an hour or two.
+4401 [P] Alright, Davis.
+4430 [N] She was poisoned with a strong, refined venom! Are you recording this? I'll give you all the details.
+4431 [P] [Record his discovery on your Pip-Boy]
+4460 [N] [After half an hour, he finishes. He seems about to tell you something else, but no words come out.]
+5000 [P] Traci sent me. She wants the crew you lost recovered - and she says you're the only one who knows where they fell.
+5010 [P] I've been to The Crater. I recovered the crew's remains - and your geiger counter.
+5011 [P] About that site at The Crater...
+5020 [P] We still need to settle what happens to the crew's remains.
+5021 [P] Got any water? The Crater's a furnace.
+5001 [N] So she's finally sending someone to tidy it up. The crew fell at The Crater - not the archives, the outskirts. The old collapsed workings on the northeast rim. Three of them are still lying where the rads took them, and my geiger counter's out there too. Bring it all back to me - to me, not to her. Do that, and we'll see the last two laid to rest as well.
+5002 [P] The Crater. Understood. I'll go.
+5003 [P] Why bring them to you, and not Traci?
+5004 [N] Because Traci would log them, strip anything that names the Brotherhood, and burn the rest. Those were people - my people. They deserve better than being one of her tidy little problems. Bring them to me, and what she doesn't know won't trouble her.
+5005 [P] Makes sense. The Crater. I'll go.
+5006 [N] The Crater - the collapsed workings on the northeast rim, past the old archives. The remains are there, and my counter with them. Bring it all back here, to me.
+5007 [P] I'll head out.
+5008 [N] ...You found them. And the counter - I never thought I'd hold it again. There's a choice to make now, and it's yours alone. Hand them to Traci, as she ordered - she'll pay you, log them, and forget them. Or leave them with me, and I'll see the crew decently buried. She need never know they were found at all.
+5009 [P] Keep them. See the crew properly buried.
+5012 [P] They're going to Traci. Orders are orders.
+5013 [P] Hm. I haven't decided yet.
+5014 [N] *Davis gathers up the remains.* I'll see to them tonight, quietly - the two who rest here, and these three, together at last. You didn't have to do any of this. There's little enough left that I can give but what I know - and I know a great deal. Come to me if ever you need it. Now go, before someone wonders why the prisoner's so cheerful.
+5015 [P] Take care of yourself, Davis.
+5016 [N] Of course. Orders. Take them to her, then. I'd have expected nothing else of one of her errand-runners. ...Go on, get it over with.
+5017 [P] Sorry, Davis.
+6000 [P] The archives are about to remember the Crater expedition a little differently. When the new record surfaces, questions will come to the Head Scribe. You're going to authenticate it. Quietly.
+6010 [N] A forgery. In *my* archives. Something that blackens the Commander, at a guess, or Traci wouldn't need it blessed. And you want the one man who could unmask it to swear it true. Why in God's name would I ever...
+6011 [P] Because the same day your objection surfaces, so does the real story of your desertion. Not the noble disillusionment you sold them. The fear. All of it. Your choice which record the bunker reads first.
+6012 [P] Forget it. Forget I spoke.
+6013 [P] It passes either way, scribe. A prisoner crying forgery just looks like a man settling scores.
+6020 [N] You're her creature after all. I keep looking for the line she won't cross, and she keeps sending people to show me there isn't one. The record will pass. ...I hope whatever she's paying you is worth what you just spent.
+6021 [P] More than you'll ever know, scribe. Goodbye.
+6100 [P] Davis. An Elder is building a case against the woman who holds your cage keys - and it needs a scribe who can swear to a hand. Will you look at what we have?
+6110 [N] *For two hours the cell is silent but for his stylus scratching comparisons.* The cipher is hers. Traci Niels drafts her downstrokes like saber cuts and closes every loop against forgery. I filed twenty years of her field reports. I'd know this hand in my sleep. *He writes out a statement, signs it, and seals it.* One sworn statement, by the only scribe alive who can't be mistaken about it. Tell Deering... tell him the deserter finally deserted the right side.
+6111 [N] Ha! Oh, that's *perfect*. The forger flips on the forge-mistress. Yes. I'll swear to it. That the record in the archive is planted, whose technique planted it, and whose hand authored the original it was grown from. Hers. *He writes it out, signs and seals it, and holds it out.* Understand me. This doesn't make either of us clean. But it makes us *useful* to the truth for one day, and I've learned not to sneer at that. Go, before I remember to despise you.
+6112 [P] One day of use is all the truth needs, Davis. Goodbye.
+29001 [D] You recovered the salvage crew's remains from The Crater.
+5100 [P] The lost Midwest Brotherhood, the chapter that marched east and never reported back. What does the order actually *know* about them?
+5101 [N] More than any soul alive, I'd wager. It was my duty here, before Traci put me in this cage. The lost chapter... they were *us*, once.
+5102 [N] You carry the records I copied out for you, everything the order ever set down on the lost chapter. Use them well, and use them gently. Whatever they have become, they were my brothers once.
+5103 [P] Let me ask you something else.
+5110 [P] I found one of your expedition crew alive in the Crater. A Scribe. He called himself Corwin.
+5111 [N] ...Corwin. Scribe *Corwin*. He's alive. After all these years. Down in *that*. // I catalogued him among the dead. I wrote his name into the roll of the lost, in my own careful hand, because it was *easier* than writing the truth. We heard him calling up from below when Traci gave the order to withdraw, and we climbed out into the light anyway, and we left him down there. // I told myself he was already gone. I've told myself that for ten years. And he *stayed*. And he kept the record we were too cowardly to keep. Thank you for telling me. And damn you for it.

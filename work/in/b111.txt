@@ -1,0 +1,540 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Age=Возраст; Agility=Ловкость; All=Все; Brother Jerry=Брат Джерри; Brother Reggie=Брат Реджи; Brotherhood=Братство; Bunker=Бункер; Can=Банка; Davis=Дэвис; Doctor Sarah=Доктор Сара; Doctor=Доктор; Don't=Не пасс; Draw=Замена; Endurance=Выносливость; Exit=Выход; General=Генерал; Good=Хорош; Guard=Охранник; Iguana=Игуана; Intelligence=Интеллект; Leave=Выйти; Level=Уровень; Long=Долгое; More=Далее; Mutant=Мутант; Perception=Восприятие; Red=Красное; Reggie Billings=Реджи Биллингс; Rest=Отдых; Sarah=Сара; Science=Наука; Still=Самогонный аппарат; Strength=Сила; The=Автомобиль; Throwing=Метание; Traci Niels=Трейси Нильс; Unarmed=Без оружия; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### mbpalad |  =  | пол по прототипу: ?
+102 [D] You see a Brotherhood of Steel member.
+105 [+/F] A mutant!
+106 [+/F] It's a mutant!
+107 [+/F] Mutant contact!
+199 [+/F] Hail! I hope your patrols have fared well.
+200 [+/F] Good day.
+201 [+/F] Stay sharp!
+202 [+/F] Looking good. Keep up the good work.
+203 [+/F] Hello, everything is secure.
+204 [+/F] Sorry, I shouldn't be talking to anyone. You know how it is.
+205 [+/F] You should talk to Elder Glenn or General Brixley if you have any questions.
+206 [+/F] Now that Davis is in the brig I have no idea who could help me with tougher technical questions.
+207 [+/F] If you need anything, you should talk to the Elders.
+208 [+/F] Brother Glenn is there if you need to talk to someone.
+209 [+/F] You've got to keep your mind and body in top condition at all times.
+210 [+/F] Sorry, can't talk.
+212 [+/F] I wish I was training right now. Guard duty is a waste of time.
+213 [+/F] Brother Jerry is my idol.
+214 [+/F] Davis was my idol. Such a shame.
+215 [+/F] I've got to find time between patrols and training to keep up with my studies. I think I'm getting a little rusty.
+216 [+/F] Being a Paladin isn't just combat.
+217 [+/F] Did you know you could survive for weeks without water in a suit of powered armor?
+218 [+/F] Don't you just love a good fight?
+219 [+/F] I really like the new laser rifles, but the old laser pistols are my favorite.
+220 [+/F] The night perimeter patrols are very dangerous. I wouldn't wander too far at night if I were you.
+221 [+/F] Be careful, it's a deadly world out there.
+222 [+/F] I think my armor has a spot on it!
+223 [+/F] The Brotherhood is great. I haven't had any experience outside of it, but it couldn't possibly get better than this.
+### mbpwrtrm | Power Computer Console = Консоль компьютера энергосистемы | пол по прототипу: ?
+100 [D] You see the power computer console of Maxson Bunker.
+102 [D] The power computer console of Maxson Bunker. It appears to be unlocked.
+200 [N] [Maxson Bunker Network initialized. Power grid operating at 99.99% efficiency.]
+201 [P] [Reroute underground water network and increase pipe pressure]
+202 [P] [Exit]
+230 [N] [WARNING! Invalid configuration. Base commander clearance required.]
+231 [P] [Use Commander Brixley's clearance code]
+260 [N] [Clearance codes accepted. WARNING! Pressure at critical levels: 387.65%. Water chip failure detected. Compensating routine unavailable.]
+261 [P] [CONTINUE]
+290 [N] [WARNING! Power grid operating at dangerous levels: 2340.86%. Massive electrical discharge imminent. Personnel evacuation procedure initiated. Red alert initializing.]
+291 [P] [Disable red alert and secure console using Commander Brixley's clearance code]
+292 [P] [Secure the console]
+320 [N] [Clearance codes accepted. WARNING! Pressure at critical levels: 387.65%. Water chip compensating routine initialized. Pressure stabilized: 49.23%.]
+321 [P] Fuck!
+### mbreggie | Brother Reggie = Брат Реджи | пол по прототипу: ?
+100 [D] You see a Brotherhood troops trainer.
+101 [D] You see Brother Reggie, an Elder Paladin.
+102 [D] The friendly trainer wearing small spectacles.
+105 [F] Alright, recruits. Today we'll focus on martial arts techniques.
+106 [F] In close combat, the technique you employ depends on your opponent's size, reach, and quickness.
+107 [F] When given the opportunity, test your opponent's defenses.
+108 [F] Remember, don't rush your attacks.
+109 [F] Alright, my young ones, let's see if you can give poor old gramps a hard time.
+110 [F] Ah!
+111 [F] Uhh.
+112 [F] That's all for now. Let's review what we've learned.
+113 [F] Did you notice how he lost his balance?
+114 [F] Overextending yourself leaves you vulnerable to counterattacks.
+115 [F] Avoid overextending during your attacks.
+116 [F] Why is overextending a bad move?
+117 [F] Shouldn't you go for the kill when you have the opportunity?
+118 [F] It's not worth risking your life for.
+119 [F] Overextending leaves your vulnerable and off balance, leaving you open to counterattacks.
+120 [F] A simple shove can send you tumbling to the ground.
+121 [F] Alright, let's have another young punk take a shot at gramps.
+122 [F] Let's see if you've learned from the previous example.
+123 [F] Not bad, that last move damn near got me.
+124 [F] Are you sure you want to be a Scribe Initiate?
+125 [F] You've got some talent that shouldn't go to waste.
+126 [F] We'll keep you in reserve, just in case. Alright?
+127 [F] Just messing with you.
+128 [F] You might want to consider a career as a Knight.
+129 [F] Think about it.
+130 [F] I hope you all noticed how Brother Anthony didn't overextend himself.
+131 [F] He tried to use my weight and size against me.
+132 [F] Martial arts have their strengths and weaknesses.
+133 [F] We'll be exploring different styles to understand their pros and cons.
+134 [F] You can return to the line now.
+135 [F] I hope you all were able to grasp the techniques we covered.
+136 [F] He's a natural fighter.
+137 [F] Pay close attention...
+138 [F] And always aim to punch through your targets.
+139 [F] Imagine your target a few inches beyond where you're striking.
+140 [F] Yes, my little protege.
+141 [F] Shouldn't we apply that to kicking as well?
+142 [F] Of course, we should.
+143 [F] Very good. I think we'll let you live.
+144 [F] Just kidding. Try to smile once in a while.
+145 [F] This is a matter of life and death.
+146 [F] There'll be time for fun later on.
+147 [F] You're making progress.
+148 [F] Stay focused.
+149 [F] Avoid overextending.
+150 [F] Never take your eyes off your opponent.
+151 [F] Work on your blocking techniques.
+152 [F] Maintain a low center of gravity.
+200 [N] Ah, hello there. You must be the new Initiate Sarah mentioned. What can I do for you?
+201 [P] Who are you?
+202 [P] I need supplies.
+203 [P] I need training.
+204 [P] I require medical assistance.
+205 [P] Tell me about the Commander.
+206 [P] Nevermind, sorry to bother you.
+207 [Pd] Yuk Yuk?
+208 [Pd] Ruh.
+230 [+/N] , I'm a trainer, not a doctor. Sarah should know where to find medical aid.
+231 [P] Thank you, I appreciate it.
+260 [N] Devon should be at the armory now, unless Jerry assigned him to sentry duty. You can check there in the morning.
+261 [P] Alright, thank you for the information.
+290 [N] Well, the other Elders have limited new initiate training, but I'll make an exception for you. You seem like a promising young lad, and I wouldn't want anything to happen to you out there when I could have helped. So, what kind of training are you looking for?
+291 [N] Well, the other Elders have limited new initiate training, but I'll make an exception for you. You seem like a promising young lady, and I wouldn't want anything to happen to you out there when I could have helped. So, what kind of training are you looking for?
+292 [P] Small guns.
+293 [P] Big guns.
+294 [P] Energy weapons.
+295 [P] Unarmed combat.
+296 [P] Melee weapons.
+297 [P] Throwing.
+298 [P] Nothing, sorry.
+320 [N] You should speak to the Commander about that. I can't provide any information on the matter. Excuse me now, my troops are waiting for me.
+321 [P] I will speak to her then. Goodbye.
+350 [N] Sorry, I don't have time for this. How the hell did you even get in here?
+351 [Pd] Duh.
+380 [N] Hello again! More training? What do you want to work on today?
+9805 [N] Well, well, if it isn't the talk of the bunker! With what you've done for the Brotherhood, I ought to be taking lessons from *you*. Still, always glad to drill a warrior of your caliber. What'll it be?
+9806 [N] I train soldiers of the Brotherhood, and word is you've been a poor example of one lately. I'll do my job, but don't expect me to enjoy it. What do you want to work on?
+410 [N] After a day of intense training, you feel more skilled with small guns.
+411 [P] [END]
+440 [N] After two days of intense training, you feel more skilled with big guns.
+470 [N] After a few days of intense training, you feel more skilled with energy weapons.
+500 [N] After a day of intense training, you feel more skilled in unarmed combat.
+530 [N] After two days of intense training, you feel more skilled with melee weapons.
+560 [N] After a day of intense training, you feel more skilled in throwing objects.
+590 [N] Brother Reggie Billings, Elder Paladin. I train the troops. Been run ragged lately with the NCR trouble. What can I do for you?
+591 [P] How did you join the Brotherhood?
+592 [P] Can you provide me with training as well?
+593 [P] What kind of trouble are you facing with the NCR?
+594 [P] Thank you. I will leave you to your training then.
+620 [N] I started my career as a weight trainer and specialized in unarmed combat. Later on, I joined the Brotherhood of Steel in my late twenties and eventually became a trainer for our troops. When the opportunity to explore the east arose, I eagerly volunteered. I felt the need for a change of pace, and the eastern lands seemed like the perfect adventure.
+621 [P] And how do you feel about it now?
+650 [N] Well, I must admit that I'm no longer the man I used to be. Age catches up to everyone, and I'm no exception. While I still train the troops, I can no longer engage in physical combat with them. Instead, I pair them off during training and observe from the sidelines. It's a different role, but I find contentment in passing on my knowledge and watching them grow.
+651 [P] Do you think that's sufficient?
+680 [N] Exactly. Stay friendly, stay open. I try to keep on everyone's good side. Fewer enemies, fewer worries. The sooner this war ends, the better for all of us.
+681 [P] I disagree. Considering the Brotherhood is at war, such tactics may be more suitable for times of peace.
+682 [P] I understand your perspective. Best of luck, Brother.
+710 [N] Apart from the fact that she loves spicy iguanas more than anyone else, Andrea and I go way back. We're part of the same group, along with Sisters Traci and Brothers Glenn and Jerry. Andrea is a valiant leader, and we have a long history together.
+711 [P] I heard she's unwell.
+740 [N] Yes. Andrea's getting worse. Sarah's working with the scribes on it, but it's slow going, and we're short on everything. All we can do is hope.
+741 [P] Thank you for the information, Brother. Goodbye.
+770 [N] [He shrugs and sighs.]
+771 [P] [CONTINUE]
+9800 [Pd] [Turn to go.]
+9801 [N] [You turn to go, because he said he was busy, and being told a man is busy is a thing you understand perfectly well.] // [You get about four steps.] //... ah, hold on. Hold on now. // [Reggie comes after you.] // That come out wrong. I'm sorry, friend. Long morning, and I've got two lads on the mat waiting for me to tell 'em which of 'em won. That weren't aimed at you. // [He puts a hand on your shoulder, which is a thing he does to everyone within about ten seconds of meeting them.] // Reggie Billings. I do the training here. Listen, you come and find me any time, all right? Any time at all. Door's always open, we'll have a proper talk, you an' me are pals. // [He gives the shoulder a squeeze and turns back toward the mats. He has said that sentence, or one very like it, perhaps four thousand times in thirty years, and it has never cost him anything.]
+9802 [Pd] Okay! Me will come tomorrow. And the day after.
+9803 [N] [Reggie stops.] // Tomorrow. // [Yes. And the day after. He said any time. You have already seen that the mats are on the left, and there is a bench you could sit on.] // [He turns around and looks at you for a while.] // ...Right. Well. Said *any time* to half this bunker, y'know. Corsetti never came. Niels'd sooner die. // I'm on the sidelines these days. Can't go toe to toe with the young ones no more, so I pair 'em off an' watch. Lot of watching, in a day. It's a quiet job, watching. // [And then, gruffly:] // Bring your own cup. There's tea about four, and if you're going to be under my feet you may as well be under 'em at four. // [He goes back to the mats, smiling.]
+9804 [Pd] Me will bring a cup! Bye, Reggie!
+900 [P] Anything happening out on the Hoover corridor?
+901 [Pd] You know about the war? Me want to know.
+902 [N] Officially? Nothing. Unofficially, word is the Elders have sent an envoy to an old chapel out on the corridor, to sit down with the NCR under a flag of truce.
+903 [P] Thanks for the warning.
+7300 [P] Huh. Who's the envoy?
+7301 [Pd] Who they send? Me want to know.
+7302 [P] Oh. Good to know. Thanks.
+7303 [N] Knight-Envoy Riss. I trained her. Charming young woman. I wouldn't trust her with a spoon, and I wouldn't trust the NCR with the other one. If you go out there, don't stand between them.
+7100 [P] Gossiping like an old woman now?
+7101 [N] Watch your mouth. This old man still puts recruits half your age on the mat before breakfast. You want the name or not?
+7102 [P] Forget it.
+7500 [Pd] Okay. Thank you!
+7501 [Pd] Okay. Me not stand in middle.
+### mbsarah | Doctor Sarah = Доктор Сара | пол по прототипу: ?
+100 [D] You see the Brotherhood's Doctor.
+101 [D] You see Doctor Sarah, a trusted physician of the Brotherhood.
+102 [D] She appears to be engrossed in her work.
+150 [+/F] Guards!
+151 [D] You have joined the Brotherhood of Steel.
+190 [N] Hello! I'm Doctor Sarah Whatley. I'm the one who brought you here. Please, bear with me. First, let me check you for any sign of illness.
+191 [P] Of course, Doctor. I'll cooperate with your examination.
+192 [P] Stay away from me! Don't try anything!
+193 [P] Hold your horses, Doctor. What exactly is the Brotherhood of Steel? I want to know what I am getting myself into.
+200 [N] Hm. The Auto-Doc says you're healthy, though your white blood cell count's a little high. I'll run more tests to be sure. But first, I have an offer for you. We badly need capable people like you.
+201 [P] An offer? I'm all ears.
+202 [P] Not interested. I tricked my way in to steal your cool toys.
+203 [P] I'm sorry, but I don't have time for this.
+204 [P] The NCR is your enemy, and now it's payback time for me.
+205 [N] Oh my.... you're... you're a GHOUL?! Guards!
+206 [P] Yeah, I am. So?
+230 [N] I understand. In that case, the guards will escort you out. Farewell.
+231 [P] Goodbye.
+260 [N] Our base commander, General Andrea Brixley, is sick. Something even the Auto-Doc can't diagnose. If we don't find a cure, she'll die. Will you help us find the cause, and a remedy? You'd have to join us first, though. And we'll pay you well.
+261 [P] Why me?
+262 [P] Say no more! I won't disappoint the Brotherhood, Doctor! Any leads or suggestions on where to start?
+290 [N] Uh, nobody here has your street smarts. You could make all the difference. Please, help us.
+291 [P] Alright, I'll help. Do you have any leads?
+292 [P] I'm not in the mood for this right now.
+320 [N] I'm sorry, I don't really know where you should start. Initiates aren't allowed on the other levels, so it has to be here. But I've unlocked my console for you. Maybe that helps. And... [She shakes your hand.] Welcome to the Brotherhood of Steel, Initiate. A handshake feels more human than a salute. If you find anything, tell me?
+321 [P] Thank you! I'll inform you if I uncover any leads.
+350 [N] Hi! What can I do for you?
+351 [P] I'm injured and need medical attention.
+352 [P] I've been exposed to radiation and require treatment.
+353 [P] Do you perform surgeries?
+354 [P] Tell me more about yourself.
+355 [P] Never mind.
+356 [P] Did you find out why my white blood cell count is high?
+357 [P] Elder Brixley was poisoned by a military-grade nerve agent!
+358 [Pd] Brix poison!
+380 [N] Are you injured? Let me take a look.
+381 [P] Thank you, Doctor.
+410 [N] Radiation is damn dangerous. You should be more careful.
+440 [N] Performing surgeries is not my area of expertise. The senior medical staff either died or deserted, leaving me with limited resources. As you can see, I only have one very young assistant. He's still a teenager so I have been studying medicine on my own. I could try performing a surgery but it's a costly and time-consuming process.
+441 [P] Can you provide more details?
+442 [P] Okay, never mind.
+443 [P] What happened to the medical staff?
+470 [N] I can enhance various aspects of your physical abilities: strength, perception, endurance, intelligence, and agility. Each enhancement can only be performed once, and it comes at a cost. Which one are you interested in?
+471 [P] Strength.
+472 [P] Perception.
+473 [P] Endurance.
+474 [P] Intelligence.
+475 [P] Agility.
+476 [P] I'd rather not risk my health. Goodbye.
+500 [N] I joined the Brotherhood because of my younger brother, Edward. After our parents passed away, I promised to take care of him. When he joined the Brotherhood, I followed suit to fulfill my promise.
+501 [P] Tell me more.
+502 [P] That's great, but I have to go. Goodbye.
+530 [N] Oh, I never cared for the military. I was bad at all of it, and only got in because of Edward. As long as he was with me, they couldn't kick me out.
+531 [P] What happened then?
+532 [P] Look at the time fly. I really have to go now. Goodbye.
+560 [N] Eventually, I discovered my passion for the medical field. It surprised everyone, including myself. I showed potential and became a competent doctor. It was a revelation, finding my place in the world.
+561 [P] Good for you, Sarah.
+562 [P] That's fantastic. Now excuse me, I have to use the restroom. Goodbye.
+590 [N] Thank you! I'm still just an intern, really. The old medical staff deserted or died, so I'm on my own. I take it seriously, though. I read everything on medicine in the bunker's library.
+591 [P] Thank you for sharing your story. Goodbye.
+620 [N] Some of the medical staff died fighting the NCR, while others deserted. There were disagreements among the Elders' leadership in this war, prompting some to leave. I'm not sure what happened to them afterward.
+621 [P] Interesting. Thanks for sharing that information. Goodbye.
+650 [N] I can boost your strength, but it's six weeks of recovery and 4,000 caps.
+651 [P] I'll do it!
+652 [P] I'll pass.
+680 [N] Enhancing your perception is more challenging. The procedure takes two weeks to recover from and costs 8,000 caps.
+710 [N] Improving your endurance is a relatively simple operation. It takes about two weeks to recover, and the cost is 6,000 caps.
+740 [N] Intelligence is the hardest one, and the most dangerous. Six weeks of recovery, 12,000 caps.
+770 [N] Enhancing your agility isn't too difficult, but it is costly and time-consuming. The recovery time is six weeks, and it will cost you 10,000 caps.
+800 [N] Sorry, I can't do it without the caps.
+801 [P] Why do I have to pay for it?
+802 [P] I'll come back when I have the money.
+830 [N] Er, you're an outsider, and with the war on, we need the caps. The supplies cost. Be one of us for ten years or so and I'll do it for free.
+831 [P] I understand. Goodbye.
+860 [N] Okay, here goes nothing... Just kidding. We can start the procedure right away. [She administers anesthesia, and you drift away.]
+861 [P] [CONTINUE]
+890 [N] So, how do you feel now? [You notice a significant improvement.] You're quite a talkative sleeper, by the way. You're free to go! Good day.
+891 [P] [END]
+920 [N] Out with the old, in with the new... [You drop into the abyss.]
+950 [N] You look exactly the same, but how do you feel? [All your senses feel sharper.] Well, you're taking up valuable bed space. Get going!
+980 [N] I hope you have a heart... [You fall under the effects of anesthesia.]
+1010 [N] Well, you look a little bulkier. [You feel great!] Let me know if you experience any issues.
+1040 [N] Now, where's the brain again? What the hell does this thing do? [You struggle against the chemicals, but they overpower you.]
+1070 [N] Well, it appears that everything is in order. [Your thoughts flow effortlessly, and your memories are clearer.] Take it easy.
+1100 [N] All right, let's see how it goes. [The chemicals induce sleep quickly.]
+1130 [N] Okay, you're ready for duty. [You feel increased speed and control.] Please be careful not to damage my masterpiece.
+1160 [N] If anyone here needs an Intelligence Enhancement, it would be you. In fact, I can perform the operation for 6,000 caps instead of the usual 12,000. It will also take six weeks to recover. I can't guarantee its effectiveness, but it might be worth a try. You probably don't fully understand this, do you?
+1161 [P] Me want smart.
+1162 [P] No want.
+1190 [?] Are you hurt, or full of rads? I'll do my best.
+1191 [?] Me hurt.
+1192 [?] Hair fall out.
+1193 [?] No.
+1220 [N] Alright, you're awake. Can you sense any improvement in your cognitive abilities?
+1221 [Pd] Hunh?
+1222 [P] Yes!
+1250 [N] Damn! It was a failure. Well, I didn't have much to work with. I'm sorry to say, but you're still an idiot and are likely to remain that way. We can only perform the operation once.
+1251 [P] Oki.
+1280 [N] It was a success! I managed to increase your IQ to an acceptable level. How does it feel to have a higher intellect?
+1281 [P] Wow, it's like I've been seeing the world through a foggy window, and now it's clear. I can understand things I never even thought about before. It's... it's incredible. Thank you.
+1310 [?] There you go. You're all better now.
+1311 [?] [Shamble off.]
+1340 [N] Still no clue, sorry. But I study medicine every day. Someday I'll figure it out.
+1341 [P] I see. Thanks for your effort.
+1370 [N] That's fantastic news! Wait, that sounded wrong. Heh. Your discovery is fantastic, not Commander Brixley's poisoning. Quickly, show me your research. My assistant will inform the Senior Scribes and Knights immediately. We must start working on an antidote.
+1371 [P] [Present your discovery to the Doctor.]
+1400 [N] So, the assassin used military-grade tech to refine the toxin extracted from a nightcrawler's spitball... I can think of only two groups capable of producing such a sophisticated weapon - the NCR and the Brotherhood deserters. We must get to the bottom of this! I'm sure the Commander will want to speak with you once she recovers. Now, get some rest. You've worked hard, and don't refuse. This is an order. I've arranged for your private quarters on Level 2. Enjoy them, Initiate.
+1401 [P] Thank you, Doctor. I appreciate it.
+1402 [Pd] Thank, Doc! My room!
+1430 [N] Ah, we're more than just a formidable group. We're like a family bound by a sacred mission: to protect and preserve the remnants of pre-war technology. Our founders believed that knowledge must be guarded and kept out of the wrong hands. Non-human hands. Some may see us as rigid or aloof, but we're driven by a noble cause. We keep the old world's knowledge safe, because nobody else will. And mark my words, we'll do whatever it takes to fulfill our duty, even if it means making tough choices. Now, about that examination.
+29001 [D] You treated the Commander.
+3000 [P] A word about your wounded, Doctor.
+3001 [N] My wounded are no concern of yours unless you've come to help them. ...What is it?
+3002 [P] Your patients will fight again. When they mend, remind them the Brotherhood is the finest soldiers humanity ever forged. Send them back to the line with iron in their spines, not doubt in their hearts.
+3003 [P] Half this bunker has already deserted, Doctor. Your wounded lie there and do the sums. One quiet word from the woman who patches them, that command spent them for nothing, and more will walk. This war empties faster than it kills.
+3004 [P] Uh, sorry to bother you. On second thought, tend to them in peace.
+3005 [N] Yes. That much healing I believe in. A body I can mend. A broken spirit is harder, but I'll try. Thank you. I didn't expect that from an outsider.
+3006 [N] You'd stand in my ward and poison what's keeping these boys alive, their belief that it meant something? I can't watch every cot, and whispers travel. But I will remember your face doing it. Get out!
+3007 [P] Thank you. Good day, Doctor.
+900 [?] Me go now.
+9800 [Pd] Okay. Me will sit still.
+9801 [Pd] [Answer all her questions.]
+9802 [N] [She reads from a list she keeps in her sleeve, where the guards cannot see.] // Any pain? Anywhere. Be specific. // [Your left shoulder. It is worse when you lift a thing over your head but not when you carry it low, it started four days after the rockfall, and it is a hot pain, not a sharp one.] // [Sarah's pencil stops. Then it starts again, faster.] // ...When did you last eat? // [Yesterday morning: two strips of brahmin and some flat berries. One tasted wrong, so you spat it out.] // How much water? // [You tell her how many times you drank, and that one stream was the brown one.] // Have you had... // [You have, and you tell her all about it, because she is a doctor and she asked.] // [She has stopped writing again.]
+9803 [Pd] Do you want to know about the toilet part as well?
+9804 [N] [She says yes. She says it very quickly.] // [Twenty minutes later Sarah sits back on her stool with three pages of notes, and her hands are not quite still.] // Do you know what just happened? // [You had a check-up.] // Ha! [She claps a hand over her mouth. There are guards outside.] // No. No, what happened is that I asked twenty-two questions and I got twenty-two *answers*. // I'm an intern. The whole medical staff walked out of this bunker eleven months ago and left me a library and an autodoc. Since then, I've sat on this stool and got things wrong, and I've known exactly why. Because I'm not good enough yet. // Paladin Corsetti tells me he's fine. He's not fine, he has a tremor. Deering says 'a bit stiff' about a shoulder he can't lift above here. Traci Niels informs me it's nothing and that I'm wasting her time, and I write down *nothing*, because I'm twenty-four and she's Traci Niels. // I've been diagnosing off what soldiers tell me. Soldiers lie about their bodies, the way they'd lie to a sergeant. And I've spent eleven months believing the fault was in my reading. // [She goes to the window that looks down the corridor toward the Commander's quarters.] // ...The Commander tells me she's tired. // [She says nothing for a while.] // Right. You. Shoulder. That's a strain, not a tear, and I know that because you told me which way it hurts. Rest it. Come back in four days and tell me the truth again. // You're the best patient I've ever had.
+9805 [Pd] Okay. Can me ask you things now?
+9806 [Pd] Okay. Me will come back in four days.
+9807 [Pd] Me hurt. You fix me?
+9808 [Pd] Me feel bad inside. Me think me caught the sick.
+9809 [Pd] Okay. Thank you.
+9910 [N] [Dr. Whatley glances up, then looks at you *properly*: pupils blown too wide, the fine tremor in your hands.] // You. How did *you* get past the gate? // [She is already moving toward the wall panel.] // Those aren't your wits. You've dosed yourself clever to walk in here, and it will wear off, and then what? A child's mind, loose in the heart of the Brotherhood.
+9911 [P/Pd] Uh oh.
+7500 [Pd] Me want to help you. Me join?
+7501 [N] You would? Thank you. Our Commander, Elder Brixley, is very sick, and nobody knows why. To help, you must join us first. [She shakes your hand.] There. You are an Initiate of the Brotherhood of Steel now. Initiates stay on this level, so look around here. My console is open to you. If you find anything strange, come and tell me.
+7502 [Pd] Okay. Me look around good.
+9912 [P] Wait! Me want be smart. Real smart, not pill smart.
+9913 [P] Me no have that many caps.
+9914 [N] [Her palm slams the alarm.] // INTRUDER IN THE INNER RING! SOUND THE KLAXON!
+9915 [P] Me just look around.
+### mbscribe |  =  | пол по прототипу: ?
+102 [D] You see a Brotherhood of Steel member.
+150 [+/F] You shouldn't be here. Guards!
+200 [F] Research is one of my favorite things to do. I feel like I'm trying to solve a mystery.
+201 [F] Being a scribe is the best. You get to study all the old technologies and try to develop new ones.
+202 [F] These terminals could use an enhancement. Maybe we should put the display over here.
+203 [F] Meditation calms the spirit and clears the mind.
+204 [F] Jerry is the bee's knees.
+205 [F] Will the universe continue to expand, or will it eventually collapse back in on itself?
+206 [F] Us Scribes design all the equipment, weapons, and supplies. It's quite exciting.
+207 [F] Glenn sure is nice.
+208 [F] Davis is in the prison.
+209 [F] Technology must be preserved.
+210 [F] Science is so much fun.
+211 [F] I've seen an alien space ship before.
+212 [F] Did you know that the sun is actually a big nuclear reaction? Similar to what ended the old world, except it's fission, no fusion.
+213 [F] Did you know that a black hole is actually an opening to another universe? I have it all worked out on paper. Too bad there won't be any more space travel until long after I'm dead.
+214 [F] Did you know that the hydrogen atom is 99.9843425% empty space?
+215 [F] Time travel will one day be possible and we might be able to prevent the disaster that ruined our world in the past. But wouldn't that... stop us from going back if it was fixed... oh, my head hurts.
+216 [F] I love those old books and magazines, but they are so hard to come by.
+217 [F] Knowledge is power.
+218 [F] The pen is mightier than the sword.
+219 [F] Traci is so pretty.
+221 [F] Davis was my idol.
+222 [F] Sorry, I'm right in the middle of a possible breakthrough. I can't talk right now.
+223 [F] Sorry, we are meditating.
+224 [F] Hey there. You should train to be a Scribe, if you haven't decided yet.
+225 [F] Why don't you join us in meditation?
+226 [F] Please don't disturb me. I'm trying to finish my research.
+### mbtamara | Sister Tamara = Сестра Тамара | пол по прототипу: ?
+100 [D] You see a pretty young woman in her early twenties.
+101 [D] It's Tamara, working tirelessly as one of the dedicated Brotherhood of Steel cooks.
+102 [D] She appears exhausted as she struggles to keep up with the constant demands of the personnel.
+150 [+/F] Jon!
+151 [+/F] Guards! The thief is back!
+200 [F] I think you've had enough, buddy.
+201 [F] I'll need to get another crate soon.
+202 [F] Can't wait for closing time.
+203 [F] I wish the Scribes would invent an AutoCook.
+204 [F] No, you can't have a tab, not even this time.
+205 [F] You people could drink Hoover Dam dry.
+230 [F] I don't think the canteen will recover from this.
+231 [F] I should have told Jon about the robbery.
+232 [F] Fat lot you Paladins were when I was being robbed.
+233 [F] I won't even be able to afford the next consignment of water.
+234 [F] I can't handle this anymore!
+235 [F] If that asshole robber shows up again, I'll shoot to kill!
+260 [N] Hey there, Brother! Welcome to Youngs' Canteen, run by Jon and me. What can I get you?
+261 [N] Hey there, Sister! Welcome to Youngs' Canteen, run by Jon and me. What can I get you?
+262 [P] So you and Jon run this place?
+263 [P] What do you have available?
+264 [P] I'd like to buy a round for the canteen.
+265 [P] Just hand over your valuables, and nobody has to get hurt.
+266 [P] Nothing for now, thanks.
+267 [Pd] What do you have?
+268 [P/Pd] [Leave.]
+290 [N] That's right. What can I get you?
+320 [N] Well, what do you want? A drink? Something to eat?
+321 [Pd] Me thirsty.
+322 [Pd] Me want eat.
+323 [Pd] Me no want those. [Leave.]
+350 [N] Better skip the hard stuff, I think. Nuka-Cola, or water?
+351 [Pd] Nukie-Cool.
+352 [Pd] Walter.
+380 [N] Hello again. Are you thirsty?
+2002 [N] Hello again! Everyone's been talking about the things you've done for the Brotherhood. It's an honor to serve someone like you. Are you thirsty?
+2003 [N] I... I've heard the things people say about you. Please don't cause any trouble in here. Did you need something?
+381 [P] Could you remind me of what's on offer, please?
+382 [P] I'm looking for some food. Do you have anything available?
+383 [P] I'd like to buy everyone a drink. The tab's on me.
+384 [P] No, I was just saying hello. Maybe next time. Goodbye.
+385 [Pd] Me thirst?
+386 [+/Pd] No.
+387 [+/Pd] go.
+410 [N] [Tamara turns on the canteen intercom.] Drinks are on this generous gentleman here, Brothers and Sisters. Come and get 'em!
+411 [N] [Tamara turns on the canteen intercom.] Drinks are on this generous lady here, Brothers and Sisters. Come and get 'em!
+412 [P] [CONTINUE]
+440 [N] [The Brotherhood members swarm the bar, cheering.]
+470 [N] That'll be fifty caps, Brother. Can you handle it?
+471 [N] That'll be fifty caps, Sister. Can you handle it?
+472 [P] No problem. Here you go. [Hand her the money.]
+473 [P] Actually... I can't afford it.
+500 [N] Care to have a drink yourself, Brother?
+501 [N] Care to have a drink yourself, Sister?
+502 [P] No, thanks. Goodbye.
+530 [N] Ahh, for crying out loud. [She turns on the intercom again.] Sorry, folks, false alarm. The Beer Fairy here can't afford it.
+560 [N] [Groaning, the Brotherhood members disperse from the bar.]
+561 [P] I could still use a drink.
+562 [P] Do you have any food available?
+563 [P] Goodbye.
+590 [N] I have water, Nuka-Cola, beer, and liquor.
+591 [P] I'll have water.
+592 [P] I'll have a Nuka-Cola.
+593 [P] I'll have a beer.
+594 [P] Give me some liquor.
+595 [P] I'll get one another time. Goodbye.
+620 [N] Yup.
+621 [P] What's on the menu today?
+622 [P] I'll come back later. Goodbye.
+650 [N] Today we have jerky and Iguana Shish-Kebab.
+651 [P] How much is a portion of jerky?
+652 [P] How much is an Iguana Shish-Kebab?
+653 [P] I think I'll have a drink instead. What do you have?
+654 [Pd] Gimmie jerk.
+655 [Pd] Ig-wun Shish-bib!
+656 [Pd] Want drink, not eat, now.
+680 [N] A portion of jerky costs five caps.
+681 [P] Here are five caps.
+682 [P] I'm sorry, but I can't afford five caps.
+683 [Pd] [Pay.]
+684 [Pd] Me thirsty now. Not want eat.
+685 [Pd] Gah! [Leave.]
+710 [N] Alright. Here's your jerky. Enjoy!
+711 [P] By the way, what can you tell me about the Brotherhood of Steel?
+712 [P] Actually, I could use a drink now.
+713 [P] I might want to order more food. What else do you have?
+714 [P] I have to be going now.
+715 [Pd] Want drink, now.
+716 [Pd] More food.
+717 [Pd] Me go.
+740 [N] Then you probably can't afford the Iguana Shish-Kebab either. How about a drink instead?
+741 [P] Sure, what drinks do you have?
+770 [N] The Iguana Shish-Kebab is priced at eight caps.
+771 [P] Here are eight caps for one.
+772 [P] I'm sorry, but I can't afford eight caps.
+800 [N] Alright. Here's your Iguana Shish-Kebab. Enjoy!
+801 [Pd] Me want more food.
+802 [Pd] No food. Me want drink.
+830 [N] Hmm, in that case, you might want to try the jerky instead.
+831 [P] How much is that?
+832 [P] Actually, I think I'd prefer a drink.
+860 [N] Water's two caps a mug.
+861 [P] You want me to pay for water?
+862 [P] Here's the two caps.
+863 [P] Sorry, I can't even afford that.
+864 [P] Actually, hold the drink. I have to be going.
+890 [N] Of course. It used to be free, but then the business went downhill with the war, members deserting, and the water chip broke. You get the picture. Do you have two caps or not?
+891 [P] Where did the water chip break?
+920 [N] You don't know where our water recycling facility is? Go ask Ed. He'll tell you all about it.
+921 [P] Here's two caps for the water.
+922 [P] Sorry, I can't even afford two caps for the water.
+950 [N] Here you go. [She puts a mug of clean water in front of you. You drink it.]
+951 [P] I could use another drink.
+952 [P] What do you have in the way of food?
+953 [Pd] More drink.
+954 [Pd] Food, now.
+955 [Pd] *Burp* Hah! 'Bye.
+980 [N] Ah, hell. I can't have you dying of thirst. Come on, this one's on me.
+981 [P] Thanks!
+982 [P] No, if water costs two caps, I'll go and earn them. Goodbye.
+1010 [N] Nuka Cola's three caps a bottle.
+1011 [P] Here's the three caps.
+1012 [P] Sorry, I can't afford that.
+1040 [N] Here you go. [She gives you a bottle of the flavored soft drink.]
+1070 [N] Only thing we've got cheaper than Nuka is water.
+1072 [P] I might have something to eat instead.
+1100 [N] Forget it. You wouldn't be able to afford anything on the menu.
+1101 [P] What drinks do you have on offer, again?
+1102 [P] I'd better be going, then.
+1130 [N] Beer's five caps a bottle.
+1160 [N] Here you go. [She gives you a bottle of beer.]
+1190 [N] Well, the only drinks we've got cheaper than beer are Nuka Cola or water.
+1191 [P] How much is water?
+1192 [P] How much is a Nuka Cola?
+1220 [N] Sure. Having a bad day, or something?
+1221 [P] Not really, no. I just fancy something strong. How much is it?
+1222 [P] You could say that.
+1250 [N] The strong booze is ten caps a bottle.
+1251 [P] Here's ten caps. Let's have it.
+1252 [P] Sorry, I can't afford it.
+1280 [N] Here you go. [She gives you a bottle of strong liquor.] That'll do the job, if nothing else will.
+1310 [N] You still want more?
+1311 [P] Yes. Keep them coming.
+1312 [P] Actually, no, I'd better have something to eat. What do you have?
+1340 [N] How about a beer instead?
+1341 [P] How much is a beer?
+1342 [P] I might go for something to eat, actually. What's on the menu?
+1370 [N] You want to talk about it?
+1371 [P] I've got a lot of people depending on me. It's too much to bear at times.
+1372 [P] Not really. How much was that drink, again?
+1400 [N] Yeah, I know where you're coming from, buddy.
+1401 [N] Yeah, I know where you're coming from, sister.
+1402 [P] It's like everyone I know would die if I wasn't here.
+1403 [P] Anyway, how much was that drink, again?
+1430 [N] Amen to that!
+1431 [P] Sometimes I'd like to wander off and just leave them to fend for themselves, you know?
+1460 [N] Ha! You know, I wake up to that thought every morning.
+1490 [N] Forget about it, buddy. This one's on me. Here you go.
+1491 [N] Forget about it, sister. This one's on me. Here you go.
+1492 [P] So what can you tell me about Maxson Bunker?
+1493 [P] Thanks. I ought to be going, though.
+1520 [N] It sure is a hard life. You still want that drink?
+1521 [P] Yes, please. How much was it?
+1522 [P] Actually, no. I have to be going.
+1550 [N] The Bunker is a decent enough place to live. I grew up in a small wasteland town and, although not stupid, had no opportunity to improve my place in life. I feel safe here. And busy! There's plenty of hungry mouths around, so we're never short of business, although it had been better before the war. Bloody NCR. If you want the full low-down on the place, though, you should go and talk to the Elders. What they don't know about the Bunker ain't worth knowing.
+1551 [P] Where can I find the Elders?
+1552 [P] What are you serving in the way of food?
+1580 [N] I think you will find them on the first and second levels. Unless they're meeting the Commander on the third one, but I doubt it. Since she has been sick, she's not meeting anyone except Sarah. I've even started selling her craft beer to others.
+1581 [P] How come?
+1582 [P] Okay. I'd better be going, then.
+1610 [N] [She seems to be reaching behind her back for something.]
+1611 [P] Whatever it is, leave it, and put both your hands where I can see them.
+1612 [P] [Draw weapon.]
+1640 [N] Okay. You want the money, right?
+1641 [P] That's right. Where is it?
+1642 [P] Never mind. [Leave.]
+1670 [N] Uh, behind me, in the last fridge.
+1671 [P] Go and get it. And don't try anything smart.
+1700 [N] [Tamara unlocks the fridge with a small key. Its door squeaks as she opens it.]
+1730 [N] [She offers you a sack of bottle caps, tears running down her face.]
+1731 [P] [Take the caps.]
+1732 [P] [Leave without taking the caps.]
+1760 [N] [Tamara gives you the sack of caps and turns away.]
+1761 [P] This better be all of them, or I'm coming back.
+1790 [N] [The squeak catches Jon's attention. He looks up at you suspiciously.] Everything okay, Tam? Baby?
+1791 [P] [Fight.]
+1820 [N] [Tamara is still facing away.] Yeah, everything's fine, dear.
+1850 [N] [Jon looks away. Tamara offers you a sack of bottle caps, tears running down her face.]
+1851 [P] You just saved your life and his life. Now, hand the caps over.
+1880 [N] [Tamara looks around at Jon, her face tear-streaked. He sizes up the situation, picks up a knife from the table, and walks towards you.] What the hell is going on here?
+1881 [P] I was... that is to say... err...
+1910 [N] [She pulls a laser pistol on you.] Don't think I won't use this, mister. Get the hell out of my kitchen.
+1911 [N] [She pulls a laser pistol on you.] Don't think I won't use this, sister. Get the hell out of my kitchen.
+1912 [P] Put that pea-shooter away. You don't want to be making trouble with me.
+1940 [N] [Tamara pulls the laser pistol's trigger.]
+1970 [N] Her beer is usually stored in a container inside the storage room. Not sure if it was me or Jon, but the lid wasn't properly closed, so I had to get rid of it fast... before it became spoiled. I'm sure the Commander wouldn't mind.
+1971 [P] Oh, interesting. Thanks for the info.
+2000 [N] Save it. I've heard that exact sad song from a lot of thirsty soldiers trying to drink on my tab. Yeah, nice try. That'll be caps, same as everybody else.
+2001 [P] [Continue]
+7100 [P] Mind your own business and pour.
+7101 [N] I'm the one mopping you off the floor later, so it is my business. Next one's caps up front, smart mouth.

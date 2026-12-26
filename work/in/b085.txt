@@ -1,0 +1,465 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Ailis=Эйлис; All=Все; BACK=НАЗАД; Back=Назад; Brotherhood=Братство; Can=Банка; Canyon=Каньон; City=Город; Deal=Сдать; Don't=Не пасс; Done=Готово; Downtown=Центр города; Endless Walker=Вечный странник; Enzo=Энцо; Even=Чёт; Fast=Быстро; Fort Surrender=Форт Отречение; Gate=Ворота; Ginger Flowers=Джинджер Флауэрс; Ginger=Джинджер; Good=Хорош; Governor Joseph Dodge=Губернатор Джозеф Додж; Grand Canyon=Гранд-Каньон; Guard=Охранник; Guido=Гвидо; Gus Tanner=Гас Таннер; Klaus=Клаус; Leave=Выйти; Leo=Лео; Luck=Удача; Machine=Машина; Mallet=Киянка; May=Май; Mine=Шахта; Monster Ripper=Монстро-потрошитель; More=Далее; Otto=Отто; People=Люди; Rest=Отдых; Ripper=Потрошитель; Sign=Указатель; Stand=Стойка; Still=Самогонный аппарат; Stuff=Всячина; Sugar=Шугар; The Reservation=Резервация; The=Автомобиль; Vinnie=Винни; Well=Колодец; West=Запад; You=Вы
+### hdginger | Ginger = Джинджер | пол по прототипу: ?
+100 [D] You see an older redhead.
+101 [D] You see Ginger Flowers.
+102 [D] You see a haggard woman who looks like she was rode hard and put away wet.
+105 [+/F] Oh Mallet, I hate you! *SMOOCH*
+106 [+/F] ~~~/When I see you smile.../~~~
+107 [+/F] You are awful, wretched, selfish, egoistical, horrible, execrable, detestable, hopeless, and... and it's not at all bearable to live with you!
+108 [+/F] You're my angel.
+109 [+/F] YES! That's it, Mallet! I can't stand you, I HATE you! When I do not see you I do not sigh, I do not cry! You're cruel and...
+110 [+/F] Mhm...
+111 [+/F] I love summer rain...
+112 [+/F] It's a great day, isn't it?
+113 [+/F] Now that I'm a successful inhabitant of a sprawling town, I think I'm gonna get married.
+114 [+/F] Isn't it a wonderful day?
+115 [+/F] It sure looked pretty damn bad back in that robot prison.
+116 [+/F] I hope there are no robo-hunters to come after us.
+117 [+/F] Have you been to see the farm fields?
+118 [+/F] The NCR wants to expand east.
+119 [+/F] Wonder who'll Mallet fuck next?
+120 [+/F] I hope the Dam will avoid the advent of crime, intolerance and bureaucracy
+121 [+/F] I sometimes miss the sand dunes.
+122 [+/F] Wonder if I could buy a house here... You know, for my criminal retirement.
+123 [+/F] Now we can be safe from robots and the Brotherhood here!
+124 [+/F] There's no place like home, right?
+125 [+/F] We're safe now. And it's all thanks to Mallet.
+126 [+/F] Mallet, can I have your autograph?
+127 [+/F] I knew you'd succeed from the very beginning!
+128 [+/F] I'm in your debt, Mallet.
+129 [+/F] The gods truly favor you.
+130 [+/F] I'm so glad that the prison ordeal is over. Thank you, Mallet.
+200 [N] What? Can't you see ol' me just tryin' to have some damn fun with Mallet here?
+201 [P] I'd say he's having fun with everyone except you. Don't allow yourself to be treated as a joke.
+230 [N] I know I ain't no beauty queen, but Mallet is all I got. He protects me. That's more than anyone else ever did.
+231 [P] He may provide protection, but it shouldn't come at the cost of your self-worth.
+260 [N] Self-worth? What the hell do I care about that? I've had a hard life, and Mallet's the only one who's stuck around. I ain't never known nothin' but hard times. Mallet's the closest thing to happiness I got.
+261 [P] Yeah, I get that, but...
+290 [N] You don't get it. I'm used to this life. It's all I know. You think it's that easy? Mallet won't let me leave. He's my protector.
+291 [P] Look, there's a whole world out there beyond Mallet.
+320 [N] I... I don't know. It's scary to think about leaving Mallet. But maybe... maybe there's another way. Who knows?
+321 [P] Well, think about it. I'll see you later.
+322 [P] I could always kick Mallet's ass.
+350 [N] You could try. It will be fun to watch.
+351 [P] Alright, step aside. This is about to get ugly.
+352 [P] I'll think about it. Don't let Mallet go anywhere.
+380 [N] I've been thinkin' a lot about what you said. You're right. Mallet ain't good for me. I deserve better.
+381 [P] I'm glad you're starting to see that.
+410 [N] I won't forget. Thank you. I'm ready to start anew. Goodbye.
+411 [P] Good luck.
+412 [P] Before you leave, I just want to chat about a certain Pip-Boy you've kept since escaping Tibbets.
+440 [N] Who goes there?
+441 [P] I just want to chat about a certain Pip-Boy you've kept since escaping Tibbets.
+442 [P] Your executioner.
+443 [P] Nobody. So long.
+444 [Pd] Hrngh.
+470 [N] I ain't going back there. Why can't you all just leave me the hell alone?
+471 [P] I understand your fears. But I assure you, I'm not here to cause trouble. I just want that Pip-Boy.
+472 [P] So be it, I'll take it myself.
+500 [N] Will you go away then?
+501 [P] Hand it over, and you're free to go. No strings attached.
+502 [P] No.
+530 [N] [She throws her Pip-Boy your way.] Just take the damn thing.
+531 [P] Thank you, ma'am.
+560 [N] Hey, just so we're all clear. Mallet and I... we're gonna elope. Vegas, baby!
+561 [P] Oh. I see. Good luck with that, I guess.
+570 [N] What? Can't you see ol' me just tryin' to have some fun with... *whistle* My, my. They grow 'em *big* where you're from. Well, don't just loom there, sugar. Mallet don't bite the extra-large ones.
+571 [N] What? Can't you see ol' me just tryin' to have some fun with Mallet here? Ghoul, huh. Honey, at my age the mirror ain't much kinder to me. Sit a spell if you like.
+1000 [P] You two really are a pair, aren't you.
+1001 [N] Oh, sugar. Mallet's a mean drunk, a worse boxer, and he snores like a brahmin with the croup. But he's *mine*, crap and all. After what that robot prison put the both of us through... yeah. We're a pair, alright.
+1002 [P] So what's next for the two of you?
+1003 [P] Huh. Well... good luck with that.
+1004 [N] We're gonna *do* it, honey! Run off to Vegas, the both of us. There's a little chapel on the strip. Neon hearts, an Elvis, the whole shebang. I already got my dress picked out. First time ever somebody wants to marry *me*, and I ain't about to let it slip by.
+1005 [P] Wow. A Vegas wedding. That's wonderful.
+1006 [P] In Vegas. With Mallet. Sure.
+1007 [N] Look at me, blubberin' like a bride already! Soon as we scrape the caps together, you'll hear them wedding bells clear across the Dam. Now go on, sugar, and if you pass my Mallet, you tell that big ox his girl said she loves him.
+1008 [P] [Leave her to her dream.]
+580 [P] Something on your mind?
+581 [N] Sugar, I buried two husbands and outdrank a third. Life's short, and yours is standin' right in front of me lookin' healthy. My place is up the row. No strings, no fuss, and Mallet sleeps outside. Interested?
+582 [P] You know what? Lead the way.
+583 [P] Oh. I'm flattered, but I'll pass.
+584 [N] [Later, she pours two cups of coffee.] Well now. That was worth interruptin' my card game for. Off you go, sugar, and if anyone asks, you were helpin' me move furniture.
+585 [P] [Take your leave.]
+586 [N] Suit yourself, sugar. Offer's got no expiry date... unlike me. Now scoot, Mallet gets jealous of long conversations.
+600 [?] Bye, nice lady.
+7100 [P] Lady, you're old enough to be my granny.
+7101 [N] *Ginger gives a dry laugh.* Granny's still got her teeth, sugar, and a man who'd love to knock out yours. Scoot.
+### hdgovdor |  =  | пол по прототипу: ?
+100 [D] The door is barred from the inside. The Governor only takes visitors over the intercom.
+101 [D] There's no lock to pick. The door is barred from the inside.
+102 [D] There's no gap wide enough for the crowbar. The door stays shut.
+103 [D] The door to Governor Dodge's office. It's barred from the inside, and there's an intercom next to it.
+### hdgovr | Governor Dodge = Губернатор Додж | пол по прототипу: ?
+100 [D] You see a man in his early fifties.
+101 [D] You see Governor Joseph Dodge.
+102 [D] It looks like he doesn't want to leave City Hall.
+200 [+/F] War, no matter the longevity, can rattle the feathers of the easiest going souls.
+201 [+/F] Some days I'm ready to die, others I'm just hoping the Brotherhood will let us live in peace.
+202 [+/F] Started with a dam, now I'm just damn tired of this war. Can't catch a break, can we?
+203 [+/F] My mood swings faster than a brahmin's tail.
+204 [+/F] War, water, and wilting crops - leadership isn't what it used to be.
+205 [+/F] We have a dam, now we're drowning in problems.
+206 [+/F] Trying to lead a community while the war's at our doorstep and the water's slipping through our fingers.
+207 [+/F] The Brotherhood on one side, failing crops on the other.
+208 [+/F] Leadership is just a series of tough decisions.
+209 [+/F] My journey's a wild ride between hope and despair.
+210 [+/F] Welcome to Hoover Dam, where uncertainty is the only certainty.
+211 [+/F] They say leadership is a journey, but mine feels more like a stumbling dance.
+212 [+/F] Some days I want peace so bad, I can taste it. Other days, I just want a damn nuke.
+213 [+/F] I'm the reluctant general. Why couldn't I be more like that Napoleon guy?
+214 [+/F] My tenure as governor is like a tragic play where the only encore is uncertainty.
+215 [+/F] I'm just a leader on the brink, clinging to hope.
+216 [+/F] They say war ages a person. Well, it's doing a damn good job on me.
+217 [+/F] We wrestle with dwindling power, crop failures, and a general sense of impending doom.
+218 [+/F] One day I'm negotiating peace, and the next, I'm negotiating with the reality of a crumbling community.
+219 [+/F] If leadership came with a manual, mine would be titled "Broken Dreams: An NCR Tale."
+220 [+/F] I used to dream of a thriving community. Now, I'm just dreaming of a day without enemy attacks, failing crops, or power shortages.
+221 [+/F] They say war tests a leader's mettle. Well, mine's been well tested so far.
+222 [+/F] Caught in the crossfire of bullets and the slow decay of everything I once built. Retirement is looking tempting.
+223 [+/F] My legacy is a story of triumphs and tragedies.
+224 [+/F] Some days I wonder if we are cursed. Between the Brotherhood and our internal troubles, it's hard to see the light at the end of the tunnel.
+225 [+/F] I'm just trying to lead Hoover Dam without tripping over the cracks in our foundation.
+226 [+/F] Flip between diplomacy and desperation, hoping one day I'll catch a break for us all.
+227 [+/F] They say war leaves scars. Well, Hoover Dam is starting to resemble a battlefield, and I'm just trying to hold it together, one day at a time.
+228 [+/F] Hell, these decisions are coin tosses, and I'm betting the Dam on each one.
+229 [+/F] If I had a bottle cap for every problem, I'd be a wealthy man.
+230 [+/F] I'm the reluctant author, desperately trying to script a happy ending amidst chaos.
+231 [+/F] Hoover Dam was a dream once. Now, it's a battlefield.
+232 [+/F] Brotherhood at the gates, systems failing - we tread a thin line between order and chaos.
+233 [+/F] It's a struggle, not just against the enemy but against time itself.
+234 [+/F] I stand here, Governor Dodge, not by choice but by duty. City Hall is my post, and the fight for Hoover Dam is my burden.
+235 [+/F] Every day, I wrestle with choices. The weight is relentless.
+236 [+/F] I have to navigate through the debris of broken promises.
+237 [+/F] My duty binds me to these walls.
+238 [+/F] Governor Dodge, they call me. My words may falter, but my resolve does not.
+239 [+/F] Here I stand, aged and weary, a governor fighting not just for victory but for a glimpse of what was lost.
+240 [+/F] City Hall is half empty, and nobody here looks hopeful.
+241 [+/F] Drafting a new NCR Constitution is like trying to build a dam from scratch - a daunting task with unpredictable currents and potential floods.
+242 [+/F] They say the pen is mightier than the sword. Well, here I am, Governor Dodge, attempting to shape the future of the NCR with nothing but a pen and a vision for a better tomorrow.
+243 [+/F] In the shadow of wasteland, I find myself not just defending Hoover Dam but attempting to redefine the very essence of the NCR through a new constitution.
+244 [+/F] Creating a new NCR Constitution is like navigating a political minefield. One wrong move, and the whole thing could blow up in our faces.
+245 [+/F] From battling the Brotherhood to battling words on paper, I'm now in the trenches, rewriting the NCR's destiny one clause at a time.
+246 [+/F] In the chaos of wasteland, I've taken up a new battle - drafting a constitution that will shape the future of the NCR. No pressure, right?
+247 [+/F] They say revolutions start with ideas, and here I am, attempting to revolutionize the NCR by putting pen to parchment for a new constitution.
+248 [+/F] War forces change, and as Governor, I'm wielding my pen to shape that change - drafting a new NCR Constitution to guide us through uncertain times.
+249 [+/F] Drafting the NCR's future isn't just about crafting words; it's about building a foundation for a society that can withstand the storms of future wars and political turmoil.
+250 [+/F] As Governor, I find myself not just leading Hoover Dam but trying to lead the NCR towards a new era, defined by a constitution that reflects our resilience and ideals.
+### hdgraff |  =  | пол по прототипу: ?
+100 [D] Crude red letters smeared across the wall: "PALE FREAKS GO BACK UNDER".
+101 [D] Someone has painted "TROGS EAT CHILDREN" here in tall red letters, next to a trog's face with a cross through it.
+102 [D] A wall daub in rust-red paint: "HOOVER FOR HUMANS" and, below it, "DIG YOUR OWN GRAVE DIGGERS!"
+103 [D] [Whoever painted this took their time. The lines are clean, with no drips. This wasn't an angry drunk.]
+104 [D] [The paint smells fresh. This was done within the last day.]
+105 [D] Me can't read good, but the angry red words got a trog picture with a X on it. Somebody real mad at pale peoples.
+### hdguido | Guido = Гвидо | пол по прототипу: ?
+100 [D] You see an older man with greasy hair. He's covered in dust.
+101 [D] You see Guido, the eldest of the Giordano triplets.
+102 [D] A small pin featuring a monkey covering its mouth and the name "Iwazaru" below it catches your eye on his dusty attire.
+103 [+/F] If you come by here again, it's just possible that you'll have an accident.
+104 [+/F] You've been warned. Now get the hell out of here.
+105 [N] So you want to move some freight for the Three-Some. Which run are you after? The longer hauls pay better, but they keep you out on the road.
+106 [P] Hmm, none of those right now, thanks. [Back.]
+300 [+/P] Jericho: water run. ~
+301 [+/P] The Reservation: ~
+302 [+/P] New Canaan: ~
+303 [+/P] Blackfoot: ~
+304 [+/P] Fort Abandon: ~
+305 [+/P] Twin Mothers: ~
+306 [+/P] Mesa Verde: food run. ~
+307 [+/P] Fort Surrender: ~
+308 [+/P] Fort Desolation: ~
+309 [+/P] The Hangdogs: war hounds. ~
+310 [+/P] caps,
+311 [+/P] days,
+312 [+/P] % risk.
+107 [N] Hello. I'm Guido Giordano. I run the caravans between Hoover Dam and Jericho. We can use an extra caravanner, if you're willing to leave right now.
+108 [N] Hello. I'm Guido. I run the caravan between Hoover Dam and Jericho. Always looking for a reliable caravanner or two. We leave town on the 15th of every month. If you want to go with us, make sure you're here on the 15th.
+109 [N] What the hell d'ya want?
+110 [Pd] Moo-moos?
+111 [P] You need a caravanner, huh?
+112 [P] What do you trade?
+113 [P] Why are you waiting until the 15th?
+114 [P] I don't think that's for me. Goodbye.
+115 [?] They sure picked the wrong caravan to mess with.
+116 [?] Fuck with my caravan, will they?
+117 [?] Motherfuckers should know better than to try that with my caravan.
+118 [?] Well, they're sleeping with the fishes now. Let's move out.
+119 [?] More of those shit-heels all the time.
+120 [+/F] You abandon my caravan, and then come back to beg for work? Get out of here.
+121 [+/F] I said get out. Are you deaf as well as yellow?
+122 [N] I respect thieves... but only good ones. You're nothing but a punk. Get out of here before I have to hurt you.
+123 [P] A thief? I resemble that remark, you damn ingrate. I'm leaving. Goodbye.
+124 [P] You'll regret crossing me. Goodbye.
+125 [N] That was one of the worst damn caravans I've had in years. I'm not making money on it, so guess what? Neither are you. Get out of my sight!
+126 [P] Yeah? I'd like to see you try that, you cheap bastard. Goodbye.
+127 [P] Well, sometimes you just get luckier than others. This was one of the unlucky times. Goodbye.
+128 [N] Fuck. My ass is really in a sling here. We lost so much stuff this run. I knew I shoulda' hired pros. Here's 500 caps for your time, you worthless sack of shit.
+129 [P] Well, something is better than nothing, I guess. Goodbye.
+130 [P] You lousy bastard! Nobody could have done a better job. Goodbye.
+131 [N] That's the ticket. That run went smooth as shit through a goose. Here's your 1,500 caps, pal.
+132 [P] I don't think I ever want to spend so much time looking at the ass-end of a brahmin again. Goodbye.
+133 [P] Thanks. See you later. Goodbye.
+134 [N] That's the way a caravan run should go. Smooth as a baby's silky bottom. Here's your 1,500 caps, and I'll even throw in an extra 200 caps for the smooth service.
+135 [P] Nice to find someone who appreciates quality when he sees it. See you around, maybe. Goodbye.
+136 [P] Thanks for the extra change, Guido. Goodbye.
+137 [?] I'm not sure how long it's going to take these damn dirt-grubbers to get my gold shipment together. We'll be ready to go on the 15th, no matter what. Check back with me if you still want a job.
+138 [N] Hey, I'm putting together a shipment of some delicate stuff. Stuff that takes time. Can't rush quality, ya' know. Should be ready to go on the 15th. Come back then if you still want a job.
+139 [P] What do you usually transport?
+140 [P] Let me ask you something else.
+141 [P] Thanks, I'll do that. Goodbye.
+142 [N] We're usually looking for caravanners, but we ain't ready to go just yet. We'll be ready to head out on the 15th. Come back then if you want a job.
+143 [P] Why on the 15th?
+144 [P] What does this caravan transport?
+145 [P] OK, thanks. Goodbye.
+146 [N] Hey, pal, you've gotta know when to say no. And *I* do. So NO!
+147 [P] Oh, okay.
+148 [N] Well, we pick up mostly drinking water in Jericho, and trade it to Hoover Dam for custom-made NCR assault rifles, armor, sometimes brahmin.
+149 [P] That's interesting. You said you're looking for caravanners?
+151 [P] Oh, okay. Goodbye.
+153 [N] You came along at a good time. We're ready to go right now. The job pays 1,500 caps. You'll be assisting the caravan master directly. Use all your experience in wasteland survival to ensure timely arrival at the destination, defend the caravan and provide healing to any wounded caravanners. Ready to join us?
+152 [N] You came along at a good time. We're ready to go right now. The job pays 1,500 caps, but I'm only paying you for the job since I only need one more caravanner. You'll be assisting the caravan master directly. Use all your experience in wasteland survival to ensure timely arrival at the destination, defend the caravan and provide healing to any wounded caravanners. Ready to join us?
+154 [P] Sounds great. I'm ready. Let's go.
+155 [P] I don't think I want to be a caravanner. I'll see you around. Goodbye.
+156 [N] You were an entertaining little monkey, but now I'm tired of you. Get out of here, you dumb-ass.
+157 [Pd] Numb-ass? Bye bye.
+158 [Pd] Grrr! Me kill!
+159 [P] Can you shed some light on your history? I've caught wind of some intriguing tales about your group.
+160 [N] Ah, we're known in the "joint" as the Fearsome Threesome. Triplets who got their start in the business during a stint at NCR for petty thievery. Behind bars, we earned a reputation for being the go-to guys, the ones who could procure anything for fellow inmates.
+161 [P] Fascinating. Do continue.
+162 [N] Operating with a sense of fairness, we ran a tight ship - well, as tight as it gets in the slammer. Folks paid up promptly for our services, or they'd face the wrath of our alter egos, the Fearsome Threesome. Those who didn't heed the warning often found themselves nursing a few extra bruises, if you catch my drift.
+163 [P] Gulp!
+164 [N] Upon our release, we ventured into the caravan trade, forming 3-Some Caravan. Business was sluggish in NCR, understandably wary of former convicts, but we managed to scrape by and gain a modest reputation. Our big break came when the NCR government enlisted us to join Dodge and his motley crew at Hoover Dam. Seemed like a fresh start, so we eagerly packed our bags and set out.
+165 [P] Naturally.
+166 [N] At Hoover Dam, we quickly ingratiated ourselves with the less savory characters, and business thrived. Our only real competition was the Crimson Caravan, but they always trailed behind, preferring to deal with a supposedly "higher" clientele.
+167 [P] A missed opportunity for them.
+168 [N] When the Brotherhood conflict flared up, business took a hit, though strangely, Crimson Caravan flourished. This sparked a sort of "cold war" between us, and we pulled out all the stops short of resorting to murder and extortion to uncover their secrets - who their suppliers were, how they were raking in the caps.
+169 [P] Fascinating tale. Thank you for sharing your story with me.
+200 [+/F] Vinnie will be avenged!
+201 [F] I have no business with you. Talk to Enzo first.
+202 [+/F] ::Zzzzzz::
+203 [P] Bring it on!
+340 [P] (Before I take a route, I want to talk terms.)
+341 [P] (Let me outfit the caravan first.)
+342 [N] Terms, huh? You've put enough road behind you to ask. What's on your mind?
+343 [P] Push for a better cut.
+344 [P] Put it on a rush schedule. Faster pay, harder road.
+345 [P] Call off the rush. Run it normal.
+349 [P] Uh, never mind. Can I see the routes?
+350 [+/N] All right, road dog. I'll sweeten your end by
+351 [+/N] percent. Don't make me regret it.
+352 [N] Nope, nice try. You get the standard rate, same as everybody.
+353 [P] Right.
+354 [+/N] Rush it and there's an extra
+355 [+/N] percent in it, but the schedule's tight and the run's harder. Done.
+356 [P] Understood.
+357 [N] Fine. We'll run it the usual way.
+360 [N] Outfitting, then. You pay up front and it rides with the next run you take out of here. What'll it be?
+361 [+/P] Hire extra guards (
+362 [+/P] Guard dogs (
+363 [+/P] Armored hauler (
+364 [+/P] Combat robots (
+365 [N] Done. They'll be ready when you roll out.
+366 [N] You're short on caps for that.
+367 [P] Anything else?
+368 [P] That's all, thanks. Back to the routes.
+369 [+/P] caps)
+400 [Pd] [You nod at the serious man. You did not follow any of that.] Okay. Bye.
+401 [Pd] Okay. Me go.
+358 [N] Terms, is it. You've run more road than most of my drivers and there's nowhere left for me to promote you. Trail boss is the top of my ladder. To go higher than that, you stop working for somebody else's outfit and start your own, and that takes a place to run it out of. Now. What did you want?
+29090 [N] Fast, clean, nobody dead, and days early. That's a good run, pal. People are gonna talk. Here's your end, and a little extra on top.
+500 [P] I'm selling the fort. Does Three-Some want an eastern depot?
+501 [N] A fort? Out east? *He whistles.* Walls, water, a mast that talks to the Basin. My drivers would sleep behind a wall for once. Four thousand caps up front and a cut every month, long as we hold it. Your shops stay. Your wagons don't. Two outfits can't share one yard. What do you say?
+502 [P] Sign it over. It's Three-Some's.
+503 [P] Uh, let me think on it.
+504 [N] Shake on it. *He pays out of a strongbox.* We'll have a crew and our pennant out there before the month's out. Swing by for your cut whenever. I don't stiff partners.
+505 [P] I'm here for my cut of the depot.
+506 [N] Here's your end. *He drops a purse in your hand.* Water's moving, the yard's full, nobody's dead. Good month.
+507 [N] Month's not up since the last payout. Patience. Freight pays slow.
+508 [N] No depot, no cut. Presper's soldiers sit in that fort now, and my drivers won't go near it. Get it back and we'll talk.
+7100 [P] That's it? Your runs pay crap, Guido.
+7101 [N] Then go push wagons for Crimson and see what the hell Ailis pays. You want a run or not?
+7102 [P] Show me the runs again.
+7103 [P] Four thousand? I've found more caps up a dead brahmin's backside.
+7104 [N] Then go dig, road dog. Four thousand up front and a cut every month, long as we hold it.
+7530 [Pd] Me want fort caps.
+7531 [Pd] Okay. Bye.
+### hdgus | Gus Tanner = Гас Таннер | пол по прототипу: м
+100 [D] You see an old man with a tired face, keys jingling at his belt.
+101 [D] You see Gus Tanner, who is trying to sell his house.
+102 [D] You see a local with a ring of house keys, glancing at the dam like it might fall.
+150 [?] Ow! What're you doing?
+200 [N] Name's Gus. Gus Tanner. Listen, friend. I'm gettin' out of Hoover Dam before the NCR and them Brotherhood tin-cans turn this town to rubble. Got a house here in Downtown. Modest, but it's dry and it locks. I'll sell it cheap to the right person. You interested?
+201 [N] You again. Still chewin' on it? The house is still for sale... for now.
+202 [P] Could you tell me about the house?
+203 [P] Hm, how much do you want for it?
+204 [P] Nah, not interested, thanks.
+210 [N] Nothin' fancy. One room and a back room, a cookstove, a bed off the floor, and a door with a real lock. Kept me safe a lot of years. You could put people up in it, too. Family, friends, whoever.
+211 [P] How much?
+212 [P] I'll think about it.
+220 [N] Five thousand caps and the key's yours, free and clear. That's a steal and we both know it. I just want to be gone.
+221 [P] Deal. [Pay 5,000 caps.]
+222 [P] [Haggle him down.]
+223 [P] Whoa, that's too much for me.
+230 [N] Alright, alright. Three thousand five hundred, and only because I want to be on the road by sundown. Don't tell my late wife I let it go for that.
+231 [P] Done. [Pay 3,500 caps.]
+232 [P] Oh, sorry, even that's beyond me right now.
+233 [P] Sorry, still too rich for my blood.
+240 [N] *He hands you the ring of keys.* It's yours. Look after her, she's a good little house. Me, I'm headed somewhere the ground don't rumble. Luck to you!
+241 [P] Thank you. Safe travels, Gus.
+250 [N] Come back when your pockets are a mite heavier. I'll hold it as long as I dare.
+251 [P] Okay, sure. Will do.
+260 [N] The old place treatin' you right? Good. Glad she went to someone who'd use her. I'm just about packed. One last look and I'm gone.
+261 [P] Take care of yourself, Gus.
+300 [N] Ah, hell. You're not buyin' a house, are you? 'Course not, and I'll not take a cap off you for one. Listen to old Gus, though. When the soldiers start shootin' at each other, an' they will, you get somewhere with good thick walls, y'hear? Somewhere far from here. Now go on, get.
+301 [Pd] Okay. Bye, worry man.
+7100 [P] Running out on your town? Figures. You look like a quitter.
+7101 [N] Call it what you like, friend. I buried a wife in this dust. I ain't fixin' to lie down next to her. House or no house?
+7102 [P] Five thousand for a shack? I'll wait till you die and take it for free.
+### hdhand | Broker = Маклер | пол по прототипу: ?
+100 [D] You see a stranger watching the room.
+101 [D] You see the broker. Still watching. Still not working.
+102 [D] They stand very still with restless eyes, here on business that isn't yours.
+150 [N] I broker things. Freight, mostly. You're not freight, and you're not a buyer, so we don't have business. Enjoy the dam.
+151 [P/Pd] (Move on.)
+200 [N] You've got a look I don't like. The look of someone who's been counting things that don't add up and thinks the total is my problem. Make it quick or keep walking. I've a schedule.
+201 [P] I know what he is to you. The quiet one, the caravan hand. And I've got a fair idea what you are to him. His line to the people who sent him. Don't waste the breath denying it.
+202 [P] ...Nothing. Sorry, wrong person.
+203 [P] [Put a hand on them and make them talk.]
+210 [N] Huh. You did count them, then. Most people can't hold that many numbers and still walk into the room. All right. Ask it straight and I'll give it to you straight, once, because a problem that knows this much is cheaper answered than left to guess.
+211 [P] Say it plainly, then. He's yours, your asset, your soldier, wearing a caravan hand like a coat.
+300 [N] Mine to run, not mine to own. There's a difference, and he's learning it late. Yes. He came east on a leash he mostly can't feel, to find a thing and light it for people who'll use it. He's good. Best I've handled. You want the part that matters, though, don't you? Not what he is. What he's worth.
+301 [P] And when the job's done? When he's lit their lamp for them, what happens to him then?
+302 [P] That's all I needed.
+310 [N] The same thing that happens to any tool once the bolt's turned. He gets logged, and shelved, and if shelving's inconvenient, he gets left in the field. They don't retire assets; they spend them. He knows it, too. So if you were thinking of telling him his own people will bury him, you wouldn't be lying. Do with that what you like. It's the only free thing I've ever handed anyone.
+311 [P] [Say nothing. You have what you came for.]
+400 [N] We've done our business. You know what he is, I know that you know, and neither of those facts improves my afternoon. Whatever the hell you mean to do about him, do it somewhere I'm not standing.
+401 [P] [Leave them to their schedule.]
+402 [P] [You know too much to leave them breathing. Finish it.]
+500 [F] You cost me the best damn asset I ever ran. The ledger doesn't balance with you still in it.
+### hdirrtnk |  =  | пол по прототипу: ?
+100 [D] You see a tank of murky green field water. Good enough for corn, not for drinking.
+101 [D] The tank is nearly full of clear water from Otto's upgraded purifier.
+102 [D] The tank is all but empty. Sludge cracks on the floor. Nobody pumps water up here now.
+### hdklaus | Klaus = Клаус | пол по прототипу: ?
+100 [D] You see a lone figure in ruined armor, walking.
+101 [D] You see the Endless Walker.
+102 [D] You see an ancient ghoul in half-fused armor. Even standing still, his feet keep marching.
+200 [N] Sector clear. Move to the next. The objective stands. The soldier does not rest until the objective falls. You are not on the roster. Fall out, or fall in. It is all the same to the march.
+201 [P] What objective? What are you marching toward?
+202 [P] [Leave him to it.]
+203 [N] A factory. A machine that makes the machines. It does not stop making them. The soldier does not stop until it stops. West and south. The dead ground. The soldier has walked it ten thousand times. He will walk it once more. And once more. And...
+204 [P] [There is nothing more here. Leave.]
+210 [N] *Otto grabs your arm.* Otto knows that walk. Mein Gott! Twenty years in the same barracks yard, that same crooked left foot. Klaus! Klaus, it is Otto. Your bruder! *The Walker does not turn.*
+211 [P] [Stay with him. Try to reach the man inside.]
+212 [P] [Give Otto the moment. Step back.]
+213 [N] ...Otto? ...Otto laughed. When the soldier left for the war. Otto laughed and cried. The schematics. The soldier took them. Built the machine. It kills, and kills, and cannot be told to stop. The soldier made it. The soldier ends it. That is what he is now.
+214 [P] Klaus, where is this machine?
+215 [P] [Let it be.]
+216 [N] West and south. Pre-war ground. The line runs underground and never sleeps. The soldier cannot silence it. He has tried. Ten thousand times he has tried. It answers only to the hand that drew it, or the hand that drew it *first*. Otto. Only Otto can read what the soldier stole. Go. Before the soldier forgets your faces too.
+217 [P] [Go.]
+220 [N] Objective stands. The soldier moves. ...There was a face. A kind face, greasy, crying. The soldier cannot hold it. The machine first. Then, perhaps, the soldier may remember who cried. West and south. Go.
+221 [P] Tell me again where the factory is.
+225 [N] The objective. Here. The soldier reaches it, and reaches it, and still it does not fall to the soldier's hand. Only to Otto, who drew it. The console. The soldier will hold the line.
+230 [N] ...It stopped. The machine. It stopped. The soldier does not know what the soldier is for, now. The objective has fallen. There is no next sector.
+231 [P] Help him lay it down. The war's over, Klaus. You can rest.
+232 [P] Come home, Klaus. Come back with Otto.
+233 [P] [Say nothing. Leave him to the Walk.]
+240 [N] Otto. The soldier is tired. Tell them the soldier finished the mission. "Rest now, mein bruder," Otto whispers. "You built something terrible. And then you spent your whole life unbuilding it. That... that is the brother Otto remembers." *Klaus is gone.*
+241 [P] [Leave them their peace.]
+242 [N] Home. The soldier had a home. "There is not enough of him left to bring back," Otto says. "But Otto will take what walks. Otto will build the rest. A mechanic does not throw away a thing just because it is broken." *Klaus shuffles off toward Hoover Dam.*
+243 [P] [Let Otto follow his brother home.]
+244 [N] *You say nothing. After a moment his feet start marching again, then forward. He walks past you, past Otto, out of the dead factory and onto the road.* "The machine is silent," Otto says. "But the Walk is not the machine. Otto cannot fix the Walk. Otto is not sure anyone can."
+245 [P] [Let him walk on.]
+250 [N] *Where the Endless Walker stood, there is only the memory of a march that finally ended.*
+260 [D] [A century of the same march has worn a trail into the dead ground. It runs west and south.]
+300 [D] He keeps marching. There is nothing on him but the rifle he will not fire and the armor grown into his skin.
+29001 [D] Otto has found his brother Klaus, the Endless Walker.
+601 [Pd] [You don't understand most of the words. You understand the last two.] Okay. Me walk too.
+602 [Pd] (The walking man is scary. He doesn't blink enough.) Bye.
+603 [N] *You walk. He counts cadence under his breath and you match it, left, left, left-right-left. The road goes by. He does not explain and you do not ask.* *Somewhere past the second mile his count falters. Just once.*
+604 [Pd] [Your legs hurt and the sun is going down and you don't know where he's going. But you walked a long way with him, and that seemed like the right thing.] Me tired now. Bye, walking man.
+605 [Pd] [You don't know what an objective is. You know he's tired.] Machine stopped. You can sit down now.
+606 [Pd] Otto man is your brother. Come home with Otto man.
+7100 [P] Left, right, left, right, nutcase.
+7101 [P] He's a lost cause, Otto. Leave him.
+7102 [N] *Otto does not let go of your arm.* Otto has fixed a hundred lost causes, mann. Do not tell Otto which ones to give up.
+7103 [P] Yeah, yeah. West and south. I heard you.
+### hdleo | Leo = Лео | пол по прототипу: ?
+100 [D] You see a friendly man in desert combat armor.
+101 [D] You see Leo, the NCR gate guard.
+102 [D] You see a man wearing desert combat armor adorned with a double-headed bear insignia.
+150 [N] Can't talk, I'm on duty. Go on in.
+180 [+/F/N] Hey, traveler!
+181 [+/N] today?
+182 [+/N] tonight?
+183 [N] Curfew. No non-citizens after dark, no damn exceptions. Come back at sunup.
+184 [+/F/N] Hey there, citizen!
+185 [+/F] Put that gun away, huh?
+186 [+/F] Brotherhood armor! Eyes on the walker! Stand down and state your business, or the wall turrets will state it for you!
+188 [N] You've got a hell of a nerve, walking up to this gate wrapped in Brotherhood steel. The only reason you're still breathing is that the guns have gone quiet lately. State your business, slowly.
+200 [+/N] Welcome to Hoover Dam, jewel of the NCR! What brings you here
+201 [P] May I ask you a few questions?
+202 [P] I'd like to enter, please.
+203 [P] What is your role here?
+204 [P] No worries, thank you anyway.
+205 [P] Could you tell me about yourself?
+206 [N] Uh... I'm the gate guard. Yeah, I guard the gate.
+207 [P] I suppose some things just never change. Goodbye.
+208 [P] Now that I've been greeted, may I enter the town?
+209 [P] Sure. Could I ask you a few questions?
+210 [N] Sure! Friends of the NCR are always welcome. Go on in.
+211 [P] Thank you.
+212 [N] I'm Leo. Gate guard. What can I do for you?
+213 [P] It's a pleasure to meet you, Leo. Would it be alright if I entered now?
+214 [P] Out of my way, meathead. Step aside.
+215 [P] Nice to meet you. Could I ask you a few questions?
+216 [P/Pd] Goodbye.
+217 [N] Uh... sure, you're cleared. Enjoy your visit.
+218 [P] As if I needed your permission...
+219 [P] Right. Over your dead body!
+220 [N] Sure. Ask away.
+221 [P] What brings the NCR here?
+222 [P] Why aren't you equipped with better armor?
+223 [P] How did you end up becoming a gate guard?
+224 [P] Who is your commanding officer, soldier?
+225 [P] Do you happen to have any spare supplies or provisions?
+226 [P] Nothing at the moment. Goodbye.
+227 [N] We keep the Dam safe from raiders and creeps. Hell, most important thing in the wasteland. Plus, I guess the brass wants a say in what goes on out here. We're pushing east.
+228 [P] So the heavily fortified town is a result of that strategy?
+229 [P] Keep up the good work. Farewell.
+230 [N] Yep. We're at war with the Brotherhood. The plan's to push east, grow the Republic. This is probably the second biggest town after Shady Sands, you know. Be bigger if the Brotherhood would quit getting in the way.
+231 [P] I'll reserve my judgment until I witness it firsthand.
+232 [P] May I enter the town?
+233 [P] I have another question, if you don't mind.
+234 [N] Well, only Rangers get the good armor, and even they gotta earn it. Do something big. I haven't yet.
+235 [P] Well, if you had the resources or caps, I could craft or sell you one. Farewell for now.
+236 [P] I have faith that you'll prove yourself worthy in due time. In the meantime, may I enter?
+237 [P] I have some more questions for you, if you don't mind.
+238 [N] I got a "special" mission. If you know what I mean.
+239 [P] A "special" mission, you say?
+240 [P] Let me guess... They've sent you to some shithole to retrieve a stupid bauble?
+241 [N] Yep. Can't come back till I kill three Legion slavers. By myself.
+242 [P] Impressive. How did you manage to achieve that?
+243 [P] OK. Spare me your life story and let me in.
+244 [N] Hah! Nope. My mission was to kill three Legion slavers. By myself.
+245 [P] Lucky you. Getting away with a simple mission like that...
+246 [P] I see you've managed to do so?
+247 [N] Signed on as a caravan guard. Dozen runs or so, then bam! I jumped right into a band of slaver bastards, spun around and took their ugly heads off with a Monster Ripper!
+248 [P] Wow. If that didn't earn you a better armor, I don't know what will. Can you let me in now?
+249 [P] A Monster Ripper?
+250 [P] Let's drop the subject of your heroic past and focus on something else...
+251 [P] I don't see how a clown like you could ever have accomplished that. The only logical explanation is that you're an immoral liar. And I choose not to continue engaging such a liar and poison my mind with lies.
+252 [N] Yep. Took it off a dead Brotherhood Paladin. Pretty sure we sold it to some caravan outfit, though.
+253 [P] Sounds like a fine weapon, indeed. Can you let me in now?
+254 [P] Hokey politics and Rippers are no match for a good ray gun at your side, kid.
+255 [P] I see. Can I ask you some other questions?
+256 [N] Uh, Major Fleming. Try near City Hall.
+257 [P] I'd like to enter.
+258 [P] I was wondering about another thing...
+260 [N] Real funny. You going in, or you gonna waste my damn time?
+261 [P] I hear a big thunderstorm in the distance.
+262 [N] That's the storms over the Grand Canyon. They never stop. Folks say some big disaster hit out there, way back, and the weather's been crazy ever since. It's hell on earth, trust me. Stay away. And no, I won't show you where it is. That'd be like shooting you myself.
+300 [N] Well, I'll be damned, look who's back! You're Dam-born. I don't need to tell *you* where the water runs or which bar'll roll a stranger. Welcome home. Go on through. The old Dam's still standing, more or less.
+187 [+/F] Enclave plate at the gate! Hold your fire, but nobody takes their eyes off it!
+189 [N] Enclave armor. The Republic spent years digging those remnants out of the coast, and here you are, wearing it to my gate. State your business, and keep it short.
+9000 [?] Yeah, that's the recruiting poster version. Out here it's mostly holding up and waiting on supply.

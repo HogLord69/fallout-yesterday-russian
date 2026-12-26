@@ -1,0 +1,566 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Arroyo=Арройо; Back=Назад; Brotherhood=Братство; Can=Банка; Command Center=Командный центр; Davis=Дэвис; Den=Дыра; Don't=Не пасс; Earth=Земля; Fair=Норм; Gate=Ворота; Good=Хорош; Grady=Грэди; Gristle=Гристл; Guard=Охранник; Gustavo=Густаво; Highwayman=Разбойник; July=Июль; Leave=Выйти; Level=Уровень; More=Далее; Old Gate=Старые ворота; PIP=ПИП; Rest=Отдых; Rim=Колёсный диск; Small Energy Cell=Малая энергоячейка; Stand=Стойка; Straight=Число; Stuff=Всячина; The=Автомобиль; Velox=Велокс; Victor=Виктор; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### gctriage |  =  | пол по прототипу: ?
+100 [D] You reach the far shore. But when you count your own, one of them isn't there. The deep rads had already started changing them, and somewhere out on the goo they slid under the green and were gone. You should have left them with the kin. The canyon took its due.
+### gcuran1 |  =  | пол по прототипу: ?
+100 [D] The uranium workings. Your Geiger counter starts clicking and does not stop.
+### gcuran2 |  =  | пол по прототипу: ?
+100 [D] Deeper into the uranium. The counter is screaming now.
+### gcwana |  =  | пол по прототипу: ?
+100 [D] You see barrel-sized egg-sacs half sunk in a flooded shaft. The water's warm.
+101 [D] Dark shapes coil inside the nest's milky sacs. Leave it, and the wanamingos will keep breeding in the deep.
+102 [D] The nest is a scorched, burst-open ruin of ruptured sacs and cold slime. Nothing new will hatch here.
+110 [D] The nest is already destroyed.
+111 [D] You can't just shove it aside. To end the brood you'll have to destroy the mound itself. Burn it, blast it, or bring the shaft down on it.
+120 [D] The mound ruptures with a tearing sound and a gout of steam. The breeding stops, but the water erupts as the brood boils up to defend what's left of their nest.
+121 [D] The charge slips off the slick sacs and tumbles into the water. No good. You'll need another way.
+130 [N] The egg-mound sits on a spit of rock across the flooded shaft, too far to reach without wading into black water. Something moves in it. The roof above is rotten with damp, and a cracked keystone holds the sagging span up over the nest.
+131 [P] [Throw hard at the cracked keystone above the mound.]
+132 [N] Your throw takes the keystone dead in its weakest vein. A groan of wet stone, then the rotten span comes down on the mound in a roar of rock and filthy water. When the dust clears, the nest is a buried heap.
+133 [N] Your throw goes wide and clatters off bare rock, loud in the dark. The keystone doesn't shiver, but the black water below it heaves, and something long and pale unfolds out of it toward the sound.
+134 [P] [Leave it. It'll have to be burned, blasted, or brought down.]
+135 [P] [Move on, before the deep wakes up.]
+136 [N] The stone holds. You've found its cracks now, though. A truer throw, right on the vein, and it would come down.
+### gcwarden |  =  | пол по прототипу: ?
+100 [D] You see a big trog warden blocking the deepest drift with a drill-steel spear.
+101 [D] This deep-folk guard holds the mine's last turn before the Old Gate and the Belly.
+200 [N] Far enough, up-there folk. Below me's kin ground, the Old Gate an' the Belly past it. Ya can turn 'round, or ya can be some use. Two packs of your kind are gnawin' into our home from above.
+210 [P] I'll help you drive them out. Both of them.
+220 [P] I'm kin of the Belly. Your blood and mine ran from the same deep.
+230 [P] Why should I help you instead of them? What's in it for me?
+240 [P] Uh, sorry. This isn't my fight. I'm just passing through.
+250 [P] I go where I please, cave-thing. Move, or I move you.
+211 [N] Then it's a bargain, up-there. Push the diggers an' the metal-hearts back topside, an' I'll send word down the Gate that ya stood with us. When ya come to the green sea, an' ya will, if ya mean to reach that fallen star, a kin'll be waitin' to walk ya across the goo where no sun-smeller can. That's the deep's word.
+219 [P] Good.
+221 [N] Kin. So ya are, under the sun-smell. Then ya know already. Kin holds for kin, an' the deep pays what it owes. Stand with us against the up-there packs an' there's a place for ya at the far shore of the goo when ya need it.
+231 [N] 'Cause the diggers'll strip this mountain to the bone, an' the metal-hearts serve the man who wants the whole world burned clean. Neither one's got a use for ya past the killin'. But the deep folk... we pay.
+241 [N] Then keep to yourself, up-there, an' keep movin'. The deep don't beg twice, an' it don't forget the ones who stood in the middle while its home got gutted. Mind your step past here.
+260 [N] Ya stood with us, up-there. Near enough kin now, ya are, an' the far shore of the goo'll be open to ya when ya come to it. Go on down, if ya've a mind. The Gate'll know ya.
+270 [N] Ya took the diggers' caps an' turned your gun on the deep folk. Don't ya dare stand there an' ask me for passage now. Get back up into your sun, betrayer, 'fore I open ya up an' leave ya for the wanamingos!
+900 [Pd] Okay. Bye.
+280 [P] Ike told me about this gate. The ghoul stuck on that landmine up top, I cut him loose.
+281 [N] The mine-man. Aye. Nights on end we watched him, out on the metal-hearts' killin' ground, an' there weren't a thing the deep could do for him but watch. Go up there an' we'd have been meat. An' you cut him loose. Up-there folk, doin' what kin couldn't. That's a debt, an' the deep pays what it owes. I'll send word down the Gate. Go on down, an' when ya come to the green sea, the far shore'll know your name. Stand with us against the packs too, if ya've a mind. This ya've earned already.
+282 [P] Much obliged. That's enough for me. I'll go on down.
+9860 [Pd] Me go where me want, cave-thing. Move. Or me move you.
+7500 [Pd] Me help. Me push bad up-there folk out.
+7501 [Pd] Ike tell me about gate. Me save Ike.
+7502 [Pd] Me help push bad men out too.
+7503 [Pd] Okay. Me go down now.
+7300 [P] Huh. Two packs? Who are they?
+7301 [Pd] What packs?
+7302 [P] What would you have me do?
+7303 [Pd] What me do?
+7304 [N] The diggers with their caravan, an' the metal-hearts in the black shells. They foul our water an' drag off any kin that strays too high.
+7305 [N] Help us put 'em *both* back up top, an' the deep'll owe ya a debt it pays in full. Cross us, an' ya join the bones down there.
+7306 [P] Pay how?
+7307 [N] Ya want that fallen star out past the green sea? Nothin' human crosses that goo an' lives. *We* cross it. Stand with us here, an' a kin walks ya over when the time comes.
+7100 [P] I don't take pay from cave-grubs.
+7101 [N] Grubs, is it? Grubs held this rock 'fore your kind dug the first hole in it. Say somethin' worth hearin', up-there, or get gone.
+7102 [P] I'm done here.
+7103 [P] Don't forget? Good. Remember my face when your mountain falls.
+### gendesc |  =  | пол по прототипу: ?
+100 [?] Faint noises echo from below, on and off. Something is moving down there.
+101 [?] The temple stretches vast and silent, its shadows twisting and shifting as if alive, testing your perception.
+102 [?] Beyond the flickering torchlight down below, a dark pool gleams ominously.
+103 [?] The overwhelming stench of blood and rotting flesh churns your stomach, assaulting your senses with every breath.
+104 [?] A compartment in the eastern wall holds a few flares.
+105 [?] Shouts and laughter from the patients fill the air around the hospital.
+106 [?] You step into a secluded clearing, encircled by sheer mountain cliffs. A timeworn road stretches toward steel buildings in the distance.
+107 [?] The thick steel door doesn't seem to have any discernible mechanism to open it.
+108 [?] The cave twists southward, leading to an imposing, sealed bunker door.
+109 [?] These crates likely store the Commander's provisions. A surveillance camera mounted nearby scans the area.
+110 [?] At the end of the hallway, a flickering monitor lists Davis Hewitt as the sole prisoner in the brig.
+111 [?] A large truck obstructs the side tunnel. With the right tools - or allies - you might clear the path.
+112 [?] The tunnel ahead is a chaotic mess of wrecked vehicles, completely blocking the way forward. You'll need to find another route.
+113 [?] Someone tortured and murdered this tribal using a knife.
+114 [?] Someone died here recently, and badly.
+115 [?] Desecrated graves mar the ground, their disturbances too recent to be accidents.
+116 [?] The brahma pen emits a stench so potent it's unlike anything you've ever experienced in your Vault.
+117 [?] The decommissioned walls and stripped floors of this Vault-like facility speak of abandonment, yet faint sounds whisper from below.
+118 [?] A long, curved hallway of missile silos ends abruptly at a broken access door. Another route must exist to traverse the space station.
+119 [?] Your attempt to board the train is thwarted by an advanced biometric system. Only "Dr. Victor Presper" and his associates have clearance.
+120 [?] Heavy construction debris blocks further Rim access, the area scarred by structural damage from failed repair efforts.
+121 [?] You've entered the Operations and Communications building. The building's low power supply appears to be sustained by backup generators located outside.
+122 [?] The backup generators hum faintly. Someone managed to kickstart them, restoring power to the Operations and Communications building.
+123 [?] Water trickles steadily through a breached wall, slowly flooding the surrounding area in a persistent flow.
+124 [?] Mutated leeches and fish teem in the water pooling here, thriving through the breach and feeding the ecosystem of this corrupted habitat.
+125 [?] A quaint memorial garden graces this spot.
+126 [?] The ground near this hole is heavily worn, the tracks of mole rats and humans mingling in a chaotic trail.
+127 [?] The nearby cliff face appears dangerously unstable, its loose rocks a silent warning.
+128 [?] Supplies of food and water sit organized in these carts, their contents vital for the camp's survival.
+129 [?] You descend into a 20-foot-deep pit, its walls covered in paintings and carvings of mathematical formulas and schematics. Time has taken its toll, leaving many of the designs faded and worn with age.
+130 [D] As you step into the Command Center, your mind races. "This is it. The final showdown." Just you and Presper, 460 kilometers above Earth.
+### generic | Generic = Общее | пол по прототипу: ?
+100 [+/D] You gain
+101 [+/D] experience points.
+102 [D] You successfully disarm the trap.
+103 [D] You fail to disarm the trap.
+104 [D] You accidentally set off the trap.
+105 [+/D] successfully disarms the trap.
+106 [+/D] fail to disarm the trap.
+107 [+/D] accidentally sets off the trap.
+200 [N] Thank you.
+201 [?] Good Day.
+202 [?] Thanks.
+203 [?] Thanks!
+204 [?] No thank you.
+205 [?] No thanks.
+206 [?] Sure.
+207 [?] Yes.
+208 [?] No.
+209 [P] OK.
+300 [Pd] Ug.
+301 [Pd] Og.
+302 [Pd] Ooga.
+303 [Pd] Urg.
+350 [P/Pd] [END]
+351 [?] [BYE]
+352 [P] [MORE]
+353 [?] [CONTINUE]
+354 [?] [COMBAT]
+355 [?] [GIVE MONEY]
+375 [?] Bye.
+376 [?] Goodbye.
+400 [?] You die due to the lethal injection from Dr. Troy.
+450 [F] The coast is clear. Let's move out!
+608 [D] Wake up.
+609 [?] PIP! Beastlords don't want to wear this armor.
+610 [?] PIP! To possess an animal, reach into its mind using Examine.
+611 [?] PIP! Select one new optional Trait at Level 1.
+612 [?] PIP! Select two new optional Traits at Level 1.
+613 [?] PIP! Applying super mutant racial modifiers.
+614 [?] PIP! Applying ghoul racial modifiers.
+900 [?] The old, worn door looks like it could be destroyed with a well-placed explosive.
+901 [?] You see the slave cart to take the slaves back to the Den.
+905 [?] Woof! Woof!
+910 [?] You are shocked by the electrified floor.
+911 [?] is shocked by the electrified floor.
+912 [?] The power level drops to zero and then goes back to 50% as the backup generators kick in.
+913 [?] A slight humming is heard as the power once more flows through the base.
+920 [D] You feel the ground shake beneath your feet and hear a loud explosion coming from the east.
+921 [F] OooOof... an earthquake?!
+922 [F] OooOof... floor shake?!
+923 [F] SimTek 5000 Hologram Now Running
+930 [?] Hoooooowl!
+950 [?] You take some time out to practice some moves. Your unarmed combat skills increase by 5%.
+951 [?] The fighting molerat goes in for the death blow.
+952 [?] The match is over.
+1000 [D] You helped end the NCR-Brotherhood war.
+1001 [D] You secured a meeting with Governor Dodge.
+1002 [?] You freed up trade with Redding.
+1003 [?] You disable the forcefields.
+1004 [?] You hack into the computer.
+1005 [?] You repair the well.
+1006 [?] You bring Hakeswill to justice.
+1007 [?] You deliver the excavator chip.
+1008 [+/D] You have discovered the location of
+1009 [?] You passed the trials of Arroyo.
+1010 [?] You have given Dr. Troy the formula for the antidote.
+1011 [?] You have destroyed the reactor.
+1012 [?] WARNING! Complete Reactor MELTDOWN!
+1013 [D] WARNING! Complete Core MELTDOWN!
+1014 [?] WARNING! Orbital Bombardment IN PROGRESS!
+1015 [?] WARNING! Structural Integrity Failure IMMINENT!
+1016 [?] WARNING! Complete Reactor OVERLOAD!
+1017 [?] The door blasts open from your GECK code.
+1018 [?] You wiped out Frog Morton's Gang.
+1050 [?] You grind the scorpion toxin into antidote.
+1051 [?] You mix the xander root and broc flower into healing powder.
+1100 [D] You successfully remove your shackles.
+1101 [D] You fail to remove your shackles.
+1102 [?] This ramshackle welded steel frame holds a 133hp Small Energy Cell engine. Its makeshift seats and "holding bars" allow it to carry a total of six passengers. It has no room for baggage.
+1103 [?] A Detroit Motor Cars Ibex Police Interceptor. It's got a cop motor, a 440 cubic inch plant, it's got cop tires, cop suspension, cop shocks. It's a model made after the Anchorage Reclamation so it'll run good on Small Energy Cells.
+1104 [?] The Boudicca-78/S was a reliable modern motorcycle used by the British Royal Armored Corps, Arabia Division. The U.S. National Guard used several such motorcycles during the time of quarantine right before the war. The bike's 78hp engine runs off of Small Energy Cells and has a small amount of storage space on the back of the optional sidecar.
+1105 [?] A semi-truck with a mounted snowplow. This road tractor is a high-powered vehicle designed to pull trailers attached to it.
+1106 [?] A Chryslus Motors Highwayman. They used to say "Nothing can stop a Highwayman." Built tough, its powerplant was downsized in order to meet with People's State of California emissions standards back in the pre-war days.
+1107 [?] Despite much of the paint having peeled off, the Nuka-Cola logo is still discernible. No motor, no cells: it goes as far as your legs will take it.
+1108 [?] This is Aldo's "Lucky 17," an old pre-War rail grinder. You're pretty sure he named her while drunk.
+1109 [?] You are not smart enough to drive this vehicle.
+1110 [?] You didn't learn anything new about this
+1111 [+/D] The
+1112 [+/D] is running at
+1113 [+/D] power.
+1114 [D] The %s is out of fuel. Refuel the %s to get it started again.
+1115 [D] There is not enough room for everybody.
+1116 [+/D] You recover fuel from the abandoned
+2000 [?] zero
+2001 [?] one
+2002 [?] two
+2003 [?] three
+2004 [?] four
+2005 [?] five
+2006 [?] six
+2007 [?] seven
+2008 [?] eight
+2009 [?] nine
+2010 [?] ten
+2011 [?] eleven
+2012 [?] twelve
+2013 [?] thirteen
+2014 [?] fourteen
+2015 [?] fifteen
+2016 [?] sixteen
+2017 [?] seventeen
+2018 [?] eighteen
+2019 [?] nineteen
+2020 [?] twenty
+2021 [?] twenty-one
+2022 [?] twenty-two
+2023 [?] twenty-three
+2024 [?] twenty-four
+2025 [?] twenty-five
+2026 [?] twenty-six
+2027 [?] twenty-seven
+2028 [?] twenty-eight
+2029 [?] twenty-nine
+2030 [?] thirty
+2031 [?] thirty-one
+2032 [?] thirty-two
+2033 [?] thirty-three
+2034 [?] thirty-four
+2035 [?] thirty-five
+2036 [?] thirty-six
+2037 [?] thirty-seven
+2038 [?] thirty-eight
+2039 [?] thirty-nine
+2040 [?] forty
+2041 [?] forty-one
+2042 [?] forty-two
+2043 [?] forty-three
+2044 [?] forty-four
+2045 [?] forty-five
+2046 [?] forty-six
+2047 [?] forty-seven
+2048 [?] forty-eight
+2049 [?] forty-nine
+2050 [?] fifty
+2051 [?] fifty-one
+2052 [?] fifty-two
+2053 [?] fifty-three
+2054 [?] fifty-four
+2055 [?] fifty-five
+2056 [?] fifty-six
+2057 [?] fifty-seven
+2058 [?] fifty-eight
+2059 [?] fifty-nine
+2060 [?] sixty
+2061 [?] sixty-one
+2062 [?] sixty-two
+2063 [?] sixty-three
+2064 [?] sixty-four
+2065 [?] sixty-five
+2066 [?] sixty-six
+2067 [?] sixty-seven
+2068 [?] sixty-eight
+2069 [?] sixty-nine
+2070 [?] seventy
+2071 [?] seventy-one
+2072 [?] seventy-two
+2073 [?] seventy-three
+2074 [?] seventy-four
+2075 [?] seventy-five
+2076 [?] seventy-six
+2077 [?] seventy-seven
+2078 [?] seventy-eight
+2079 [?] seventy-nine
+2080 [?] eighty
+2081 [?] eighty-one
+2082 [?] eighty-two
+2083 [?] eighty-three
+2084 [?] eighty-four
+2085 [?] eighty-five
+2086 [?] eighty-six
+2087 [?] eighty-seven
+2088 [?] eighty-eight
+2089 [?] eighty-nine
+2090 [?] ninety
+2091 [?] ninety-one
+2092 [?] ninety-two
+2093 [?] ninety-three
+2094 [?] ninety-four
+2095 [?] ninety-five
+2096 [?] ninety-six
+2097 [?] ninety-seven
+2098 [?] ninety-eight
+2099 [?] ninety-nine
+2100 [?] one-hundred
+2101 [?] a hundred and one
+2102 [?] a hundred and two
+2103 [?] a hundred and three
+2104 [?] a hundred and four
+2105 [?] a hundred and five
+2106 [?] a hundred and six
+2107 [?] a hundred and seven
+2108 [?] a hundred and eight
+2109 [?] a hundred and nine
+2110 [?] a hundred and ten
+2111 [?] a hundred and eleven
+2112 [?] a hundred and twelve
+2113 [?] a hundred and thirteen
+2114 [?] a hundred and fourteen
+2115 [?] a hundred and fifteen
+2116 [?] a hundred and sixteen
+2117 [?] a hundred and seventeen
+2118 [?] a hundred and eighteen
+2119 [?] a hundred and nineteen
+2120 [?] a hundred and twenty
+2121 [?] a hundred and twenty-one
+2122 [?] a hundred and twenty-two
+2123 [?] a hundred and twenty-three
+2124 [?] a hundred and twenty-four
+2125 [?] a hundred and twenty-five
+2126 [?] a hundred and twenty-six
+2127 [?] a hundred and twenty-seven
+2128 [?] a hundred and twenty-eight
+2129 [?] a hundred and twenty-nine
+2130 [?] a hundred and thirty
+2131 [?] a hundred and thirty-one
+2132 [?] a hundred and thirty-two
+2133 [?] a hundred and thirty-three
+2134 [?] a hundred and thirty-four
+2135 [?] a hundred and thirty-five
+2136 [?] a hundred and thirty-six
+2137 [?] a hundred and thirty-seven
+2138 [?] a hundred and thirty-eight
+2139 [?] a hundred and thirty-nine
+2140 [?] a hundred and forty
+2141 [?] a hundred and forty-one
+2142 [?] a hundred and forty-two
+2143 [?] a hundred and forty-three
+2144 [?] a hundred and forty-four
+2145 [?] a hundred and forty-five
+2146 [?] a hundred and forty-six
+2147 [?] a hundred and forty-seven
+2148 [?] a hundred and forty-eight
+2149 [?] a hundred and forty-nine
+2150 [?] a hundred and fifty
+2151 [?] a hundred and fifty-one
+2152 [?] a hundred and fifty-two
+2153 [?] a hundred and fifty-three
+2154 [?] a hundred and fifty-four
+2155 [?] a hundred and fifty-five
+2156 [?] a hundred and fifty-six
+2157 [?] a hundred and fifty-seven
+2158 [?] a hundred and fifty-eight
+2159 [?] a hundred and fifty-nine
+2160 [?] a hundred and sixty
+2161 [?] a hundred and sixty-one
+2162 [?] a hundred and sixty-two
+2163 [?] a hundred and sixty-three
+2164 [?] a hundred and sixty-four
+2165 [?] a hundred and sixty-five
+2166 [?] a hundred and sixty-six
+2167 [?] a hundred and sixty-seven
+2168 [?] a hundred and sixty-eight
+2169 [?] a hundred and sixty-nine
+2170 [?] a hundred and seventy
+2171 [?] a hundred and seventy-one
+2172 [?] a hundred and seventy-two
+2173 [?] a hundred and seventy-three
+2174 [?] a hundred and seventy-four
+2175 [?] a hundred and seventy-five
+2176 [?] a hundred and seventy-six
+2177 [?] a hundred and seventy-seven
+2178 [?] a hundred and seventy-eight
+2179 [?] a hundred and seventy-nine
+2180 [?] a hundred and eighty
+2181 [?] a hundred and eighty-one
+2182 [?] a hundred and eighty-two
+2183 [?] a hundred and eighty-three
+2184 [?] a hundred and eighty-four
+2185 [?] a hundred and eighty-five
+2186 [?] a hundred and eighty-six
+2187 [?] a hundred and eighty-seven
+2188 [?] a hundred and eighty-eight
+2189 [?] a hundred and eighty-nine
+2190 [?] a hundred and ninety
+2191 [?] a hundred and ninety-one
+2192 [?] a hundred and ninety-two
+2193 [?] a hundred and ninety-three
+2194 [?] a hundred and ninety-four
+2195 [?] a hundred and ninety-five
+2196 [?] a hundred and ninety-six
+2197 [?] a hundred and ninety-seven
+2198 [?] a hundred and ninety-eight
+2199 [?] a hundred and ninety-nine
+3050 [F] If you try that again, I'll have to kill you.
+3051 [F] I don't have anything to steal, you idiot.
+3052 [F] I don't think we know each other *that* well.
+3053 [F] Touch that again and you'll have to pay for it.
+3054 [F] Get your hands off of me.
+3055 [F] Do that again and I'll rip you head off.
+3056 [F] Hands off!
+3057 [F] You looking for trouble?
+3058 [F] Touch me again and die.
+3059 [F] Only trouble is for free.
+3060 [F] Hey! Back off.
+3061 [F] Watch it!
+3062 [F] You look'n ta die?
+3063 [F] You try that again, and I'll bust your head.
+3064 [F] That's mine; hands off!
+3325 [F] Why don't you put everything right back where you found it?
+3326 [F] You know, it ain't nice to take what's not yours.
+3327 [F] Get away from there, punk!
+3328 [F] Now don't go telling me you're "just looking for your keys." Get outta here!
+3329 [F] Whatever you're looking for, it ain't there. Understand?
+3625 [F] Hey, you! What're you poking around that for?
+3626 [F] If you ain't got a key in you hand, you'd better be stepping away.
+3627 [F] It's locked for a reason, punk.
+3628 [F] Knock it off before there's trouble!
+3925 [F] Hey you! What're you doing there?
+3926 [?] You're not supposed to be here!
+3927 [?] If you think you're just walking by me, you can forget that!
+3928 [?] You better not be planning what I think you're planning, stranger.
+3929 [?] What? Like you think I don't notice you? Get outta here!
+5400 [F] Stay away from there.
+9000 [?] Repairs Complete.
+9001 [?] Rearming Complete.
+9002 [?] Repairing Structural Damage.
+10000 [?] Tell me something.
+10001 [P] You should heal yourself now.
+10002 [P] I need you to wait here until I come back.
+10003 [P] Put your weapon away.
+10004 [P] Stay close to me.
+10005 [P] Don't get too far away.
+10006 [P] We should spread out a bit.
+10007 [P] That's it for now.
+10008 [P] We need to change our distance from one another.
+10009 [P] I need to talk to you about your gear.
+10010 [P] On second thought, I think this distance is OK for now.
+10011 [P] Actually, I guess there's nothing I need to really know right about your gear.
+10012 [P] I need you to remove the armor that you're wearing.
+10013 [P] I need to know what kind of weapons you can use.
+10100 [P] Let's go.
+30000 [?] The Reaper's scythe smacked %s around!
+30100 [D] You kneel at the cave mouth and read the ground. A few sets of tracks, not fresh-made in a hurry -- whatever dens here, there isn't much of it.
+30101 [D] You read the ground at the cave mouth. The trails cross and re-cross themselves: a working nest in there, and enough of them to be careful about it.
+30102 [D] The dirt at the cave mouth is churned to ruin -- trails on trails, old kills dragged in, droppings gone to crust. Whatever lives in this cave, there's a lot of it. Going in quiet would be wise.
+30103 [+/D] You count the beds and come up with about
+1117 [?] The sidecar won't fit anything but a motorcycle.
+1118 [?] The bike already has a sidecar.
+1119 [?] You bolt the sidecar to the frame and tighten the last clamp. The bike can carry one more rider now.
+1120 [?] You can't work out how the sidecar's struts and clamps go on the frame.
+1121 [D] There's gear stowed in the sidecar. Empty it to make room for a rider.
+1122 [D] There's gear stowed in the back. Empty the trunk to make room for riders.
+10200 [Pd] You hurt. Fix you up.
+10201 [Pd] You walk different.
+10202 [Pd] We talk about your stuff.
+10203 [Pd] You stay here. Me come back.
+10204 [Pd] You come. We go.
+10205 [Pd] You stay close to me.
+10206 [Pd] Not too close. Not too far.
+10207 [Pd] You go far. Give room.
+10208 [Pd] Nuh-uh. Walk same.
+10209 [Pd] What bang-stick you use?
+10210 [Pd] Put weapon away.
+10211 [Pd] Take off armor.
+10212 [Pd] Nuh-uh. Stuff okay.
+1123 [D] There's gear in the cargo box. Empty it to make room for a rider.
+1140 [D] Your legs have %d percent left in them.
+1141 [D] Your legs are spent. Rest before you ride far.
+1142 [?] The bicycle runs on your legs. There's nowhere to put an energy cell.
+1143 [D] A sail cart built for speed, not comfort. A welded steel frame on three fat tyres, a bucket seat, a steering bar and a tall mast. The Legion painted its eagle on the sail. There's no engine. It goes where the wind lets it.
+1144 [D] The sail hangs slack. There's hardly a breath of wind.
+1145 [D] A fair wind is blowing. The Velox will make good time.
+1146 [D] The wind is up and the sail strains at its lines. The Velox will fly.
+1147 [?] The Velox runs on the wind. There's nowhere to put an energy cell.
+### goo | Goo = Слизь | пол по прототипу: ?
+100 [?] You see Toxic Goo.
+110 [D] Ouch - that goo burns.
+120 [?] These old rubber boots sure keep that nasty looking slime out.
+130 [D] Your boots just melted.
+140 [D] Your feet start to burn and itch.
+150 [D] Your feet burn and itch for a little while, but then they feel better.
+200 [?] You're not sure if this water is drinkable. It looks like goo.
+201 [?] You make a wish as you hear the bottle cap splash into the water.
+202 [?] You have no reason to climb down this well.
+### grady |  =  | пол по прототипу: м
+100 [D] You see a ghoul in a threadbare but neatly-kept coat.
+102 [D] You see an ancient ghoul in neat rags, smiling like you're the best thing he's seen in a century.
+110 [N] Well, hello! Hello, hello. Don't mind them, friend, they've forgotten their manners. Two hundred years in a hole will do that. I'm Grady. And you came all the way down here and haven't tried to shoot me yet. That makes you my favorite person this side of the War.
+111 [P] Uh, why aren't you feral like the others?
+112 [P] Everyone else down here tried to kill me. Why not you?
+113 [P] [Keep your weapon up. Say nothing.]
+114 [N] The others kept their fear and lost everything else. Me, I decided long ago I'd rather go soft than go feral. So I say please. I say thank you. I brush my coat. Little things, but they remind me I was a person once. The others think it's a trick. "Nobody's that kind, Grady. What's he really after?" They can't trust *me*. So they pushed me out to the edge and left me be. Suits me. More room to be polite.
+115 [P] That's a good way to stay sane. Thank you. Take care, Grady.
+116 [P] Grady, I hold a fort. Fort Abandon. It could use a shopkeep who remembers his manners. Come with me.
+117 [N] A shop. Up top. Where there's light, and people who might one day say good morning back. Do you know how long since anyone offered me a door instead of a grave? I'll come. I'll come, and I'll be the politest merchant the wasteland ever saw. Bless you. *Bless* you!
+118 [P] Hmm, maybe later. Thanks, Grady.
+120 [N] Of course. Of course you don't trust it. Nobody does. That's the trouble, isn't it? Go careful.
+121 [N] Back again! I knew I liked you. What can old Grady do for you?
+130 [N] There you are, my favorite customer, the soul who gave old Grady a roof. Come in, come in; I won't bite. Well, couldn't if I tried, these teeth. What can I do for you?
+131 [P] Can I see your wares? [Trade]
+132 [P] Oh, just checking in, Grady.
+133 [P] Nothing today, thanks. [Leave.]
+134 [N] It isn't much yet. But it's clean, it's honest, and everybody that walks in gets a "welcome" whether they buy or not. Make 'em feel like a person, and the caps follow.
+136 [N] Have a look. No pressure, never any pressure. Anything you fancy?
+138 [P] Oh. Sorry, Grady.
+139 [P] Welcome aboard, Grady.
+140 [F/N] Oh. It's you. I'm not angry, friend. I'll be gone by morning. Keep saying please, won't you?
+150 [N] (There's nobody in the little store, and nothing on its shelves. Its keeper was driven out into the wastes by the shouting man and his frightened crowd. You stand in the doorway and call out for your ghoul friend anyway.)
+151 [Pd] Where nice ghoul man go? ...Bye.
+152 [N] Why, hello. Hello. You are a rare and wonderful thing, do you know that? You look at old Grady and you just see... a fellow. A person. Bless you for it. Now, can old Grady get you something?
+153 [Pd] Me trade, ghoul friend?
+154 [Pd] Bye, ghoul friend!
+155 [N] You are not afraid of me. Not even a little. Do you know how long it has been since anyone was not afraid of me? ...Thank you.
+156 [N] A pleasure, my friend. An honest pleasure! You come back and see old Grady any time at all.
+157 [F] A shop? Down here? Oh, there's nothing to sell in the dark but rats.
+7100 [P] Cut the cheer, Grady. It's creepy.
+7101 [N] Creepy. I've been called worse, by worse. The manners stay, boss. They're all I kept. Shall I fetch your wares?
+7500 [Pd] Me got fort. You come make shop?
+7501 [N] A shop? Up top, in the light? Oh, friend. Nobody has offered old Grady a door instead of a grave in a very long time. I will come. Bless you. *Bless* you!
+### gristle |  =  | пол по прототипу: м
+100 [D] You see a wiry man hung all over with drying... things.
+102 [D] You see a twitchy man draped in drying glands and claw necklaces. His counter smells like a battlefield in July.
+110 [N] Ohhh, a *customer*, a real live customer with all his fingers still on! Gristle's the name, parts is the game! Claws, glands, chitin, spinal jelly, you name the beast I'll name the price. Don't wrinkle your nose, that *smell* is money. What've you got for me, hey? What've you *got*?
+111 [P] I'd like to see what you'll buy. [Trade]
+112 [P] What exactly do you deal in?
+113 [P] Thanks, but nothing today. [Leave.]
+114 [N] What *don't* I deal in! The crawling, biting, glowing horrors out there are walking reagents, and everybody's too damn squeamish to harvest 'em, so I do.
+115 [P] [Back]
+130 [N] Feast your eyes! Every piece cleaned and honestly weighed. Gristle cheats nobody, it's bad for repeat business. What're we trading?
+150 [N] Ohhh, a new one, a *fresh* one, a nice *simple* one. Don't matter one *bit*, everybody's caps spend just the same, hee! Look-look-*look* what old Gristle's got for you... claws! glands! a whole greasy *bag* of teeth! Shiny bits, gooey bits, *crunchy* bits. Ha-ha! You wanna *trade* for 'em? Course you do, course you do!
+151 [Pd] Ooh! Gross shiny! Me trade!
+152 [Pd] Ugh. Yucky. Bye.
+153 [N] Heh-heh-heh, a *pleasure*, simple friend! You come back now, you hear? Always more bits, always *more*! Bye-bye!
+7300 [P] Huh. What's it good for?
+7301 [N] Radscorpion venom for your doc, gecko hide for your tanner, brain fluid for... well, for folk who ask no questions.
+7302 [P] What's in it for the fort?
+7303 [N] You bring me the messy bits nobody else'll touch, I turn 'em into caps and craft-stock for your fort. Beautiful arrangement. *Beautiful!*
+7100 [P] Squeamish? No. You just stink, Gristle.
+7101 [N] Stink! Ha! That's the smell of *reagents*! Eau de gland! You'll be back. Everybody comes back when the doc runs out of venom!
+### gustavo |  =  | пол по прототипу: ?
+100 [D] You see a broad, scarred salvager with hard eyes.
+102 [D] You see a heavyset salvager with scarred forearms and a flat face. He watches your hands more than your face.
+110 [N] You want something. Everybody who crosses my line wants something. I'm Gustavo. I dig the good stuff out of the dead cities and I sell it at a fair price, *my* fair price, which I don't argue. Plain words. What?
+111 [P] Just looking. You run a straight trade?
+112 [P] Heard the other camps don't much like you.
+113 [P] Nothing, thanks. [Leave.]
+114 [N] Straight as a rail. One price, honest weight, no thumb on the scale. That's exactly why the other camps can't stand me. Makes 'em look like the thieving bastards they are.
+115 [P] Well, I might know a place like that. Later, Gustavo.
+116 [P] I've got a fort with walls and no proper trader. Fort Abandon. Bring your operation.
+117 [N] A fort. Solid walls, regular traffic, and a boss who came and asked me straight instead of trying to squeeze me. Aye. I'll bring the lot. You'll get honest goods and honest weight, and I'll get neighbors who leave me be. Expect me.
+118 [P] Later, Gustavo.
+121 [N] You. What's the business?
+130 [N] Boss. Goods are good, weights are honest, prices are firm. What do you need?
+131 [P] Let me see your stock. [Trade]
+132 [P] Just checking the trade's still good.
+133 [P] Nothing today. [Leave.]
+134 [N] Good enough. Caravans know the fort's got an honest scale now. They route through here they didn't used to. Keep the walls up, I'll keep the trade coming.
+136 [N] Look all you want. Price is the price, and the price is fair.
+138 [P] Thanks, Gustavo.
+139 [P] Good doing business, Gustavo. Much obliged.
+140 [P] The fort's share of the yard's take, please. [Collect.]
+141 [Pd] Give caps now?
+142 [N] (He hauls up a heavy pouch from under the counter.) The fort's share. Weighed it myself. Honest scale, one cut, no argument. The boys pull good scrap out of the dead cities, and the caravans pay for it regular. Your end's in there.
+150 [N] One price. Same price I'd give anybody. I don't haggle and I don't cheat, not the sharp ones, not the slow ones, nobody. That's why the other camps can't stand me. You want to trade, we trade. Fair.
+151 [Pd] Me trade shiny?
+152 [Pd] Bye.
+153 [F/N] Nothing here for you just yet. Come find me when I've set up proper. Go on.
+154 [N] (He counts it out plain and pushes your share back across.) Fair price. One price. That's how Gustavo deals.
+7300 [P] Ever think of setting up somewhere else?
+7301 [N] Some days I think I'd pack the operation onto a brahmin and set up somewhere the digging's good and the neighbors mind their own business. Somewhere with a wall.
+7100 [P] Plain words? Not interested, scrap-picker.
+7101 [P] Honest weights? Then why's your thumb always on the scale?
+7102 [N] My thumb's on my hip, boss, where you can see it. You want goods, or you come to grumble at the help?
+7500 [Pd] Me got fort with walls. You come sell there?
+7501 [N] A fort with walls, and you asked me straight. Aye. I will bring the lot. Honest goods, honest weight. Expect me.

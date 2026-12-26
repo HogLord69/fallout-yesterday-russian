@@ -1,0 +1,1 @@
+{100}{}{You could descent with the help of a rope.}

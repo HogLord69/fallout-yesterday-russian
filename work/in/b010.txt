@@ -1,0 +1,325 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Box=Коробка; Camera=Камера; Can=Банка; Deal=Сдать; Doctor=Доктор; Dome=Купол; Don't=Не пасс; Draw=Замена; Gamma=Гамма; Goddard=Годдард; Good=Хорош; Hope=Хоуп; Jackal=Шакал; Leave=Выйти; Mark Gannon=Марк Гэннон; Mark=Марк; Military=Военная база; None=Нет; Play=Играть; Prisoner=Заключённый; Red=Красное; Repair=Ремонт; Rock=Камень; STATUS=СТАТУС; Science=Наука; Still=Самогонный аппарат; The=Автомобиль; Victor=Виктор; Well=Колодец; You=Вы
+### bdpresp |  =  | пол по прототипу: ?
+100 [D] You see a comm console showing the face of a calm, silver-haired man.
+102 [D] You see a comm terminal. A composed old man on the screen studies you like a specimen.
+110 [D] The comm gives you nothing but dead static. Whoever was on the other end is long gone.
+200 [N] Ah. So you're the one who's been stirring up my dome. Hm. Another child of the wasteland, capable, I don't doubt, as tools go. I am Presper. You needn't tell me your name; it isn't the sort of thing I'll need to remember. Ask what you came to ask. I have a little patience to spare today.
+201 [N] Well, now. There it is. A real mind, behind those wasteland eyes. How refreshing. Do you know how rarely I meet one out here? I am Victor Presper, and I confess you have my attention, which is a currency I spend on almost no one. Speak freely. I would like to hear what a mind like yours makes of all this.
+202 [N] Well. Well, well. It *is* you. My visitor. The curious soul who came and sat down by an old man's cell door in Tibbets, and let him talk himself hoarse about a city dead since the bombs. You hadn't the faintest idea who you were talking to, had you? // I did so enjoy that. It is a rare thing to be truly seen, and rarer still, and sweeter, to be seen not at all. But you're beginning to know me now. Good. Then we can stop pretending, the two of us. So ask me.
+599 [P] Something else.
+601 [P] Who are you?
+602 [P] The men who broke me out of Tibbets. Were they really there to rescue me?
+603 [P] What are you doing here, in this dome?
+604 [P] What's down in the levels below this dome?
+605 [P] Do you carry this plague too?
+606 [P] You engineered all of this. Tell me why.
+607 [P] Whatever you're planning, I'm going to stop you.
+210 [N] Who am I. I am a researcher. That is all, and it is a great deal. I ran this facility before your grandparents' grandparents drew breath. I advised the men who ended the old world, and I have advised the little kings who squabble over its bones since. But I do so prefer to ask. What does a person like you imagine a person like me is doing, waking up in the ruins of everything?
+220 [N] Ah. You still think of them as your rescuers. How touching. No. They were mine. All the men who cut you loose from Tibbets wore my orders under their NCR colors. The alarms, the open doors, the convenient chaos. I arranged it. // You were not freed, my friend. You were *released*. There is a difference. You walked out of that prison carrying exactly what I needed carried, to exactly where it needed to go. Do not take it hard. A key does not choose which lock it turns.
+230 [N] What am I doing. Let me answer with a question. Look at the world outside my walls. The tribes eating their dead. The little warlord-states knifing each other over rusted water. <WARYEARS> years since the fire, and what has your resilient, precious humanity built from its second chance? I am doing the only responsible thing a man of conscience can do with a wound that will not heal. I am preparing to cauterize it. Answers are how the incurious feel clever. I prefer questions.
+245 [N] The Jackals? I've grown rather fond of them. Humanitarians, the lot of them. Think on it. They take the surplus, the mouths this poisoned world cannot feed, and they return them to the cycle. Efficiently. Without committees, without sentiment, without a single wasted calorie. They do out of appetite what I must steel myself to do out of duty. I could learn from them. So, I suspect, could you, if you ever tire of pretending the arithmetic is different than it is.
+615 [P] The Jackals are eating your people alive out there. Does that amuse you?
+240 [N] The tanks. They're prototypes. Military medical cryogenics, from before the war. Fascinating engineering, though I'll admit the malfunction rate was high. Very high.
+250 [N] The plague. Of course I carry it. I gave it to myself, deliberately, because a thing must be carried to where it will do its work, and I do not ask of others what I will not do myself. But you may set aside whatever clever little hope just crossed your face. // I have *cured* it. Here, in this dome, with these hands. I am no longer a vector; I am the one man on this dying rock who is truly clean. Whatever you imagine you know about my condition, I know it better.
+260 [N] You want the truth of it? Very well. You've earned a little truth. The world does not need saving. It needs *ending*, and beginning again, cleanly, by a hand that understands what went wrong the first time. // I will wipe the board. I will preserve what is worth preserving, the minds, the disciplined, and I will let the rest return to the dust it's so determined to become. It is not cruelty. Cruelty is watching a gangrenous limb and calling your cowardice mercy. // You disapprove. Of course you do. You've forgotten what *can* be built, or never saw it, so you mistake the wreckage for the natural state of things. I forgive you the smallness of the view.
+270 [N] No. No, I don't think you will. But you've been useful, in your way; you always were going to be. I've learned what I needed to learn from this little conversation. Mister Pierce. Mister Davidson. Our guest is leaving us now. Do see to it. Goodbye. Try not to take any of it personally. I never do.
+272 [N] Mister Pierce. Mister Davidson. Our guest is leaving... (And then Ashley is there, shoving herself between you and the men closing in. "No. NO. You'll have to come through me first...") ...How touching. Sentiment. It always did run in the ones with nothing else. Mister Pierce. Both of them, then. Try not to take it personally. I never do.
+273 [F] Boss says you don't get to leave.
+274 [F] Get... get BEHIND me...
+275 [D] The first blow takes you behind the knee; the second across the jaw. The floor rises up to meet you, and the world goes gray at the edges.
+276 [D] You come to on the cold floor some unknown time later, your ribs on fire. The comm monitor above you is dark and dead. Presper, and whatever he was guarding behind that inner seal, is long gone.
+277 [F] Hey, hey, easy, don't move so fast. It's me, look at me... there you are. Oh, thank god. Say something dumb so I know you're really in there, huh?
+278 [F] ...Yeah. Yeah, there's my friend. We're okay. C'mon, up you get. Lean on me, I've got you. We walk out of here together, or we don't walk out at all. That was always the deal.
+281 [F] Stay down. Easier for everybody if you just stay the hell down.
+283 [F] Aw, the girl's got heart. Hold her, Davidson!
+285 [F] Nighty-night. Nothing personal.
+280 [F] Aww, where you goin', huh? We're just gettin' friendly, you dumb wasteland fuck.
+282 [F] Yeah, that's it. Crawl. Crawl, you piece of shit. 's about all your kind's ever been good for.
+284 [F] Ohhh, look at this. The little bitch wants to play hero. Cute. Hold her down, Davey. Make her watch every second.
+286 [F] Sleep tight, shitheel. And hey, tell your girl thanks. Ain't had a fight this pretty in weeks.
+290 [F] Kitano! Camera up. Get all of it, start to finish. I'm watchin' this one back tonight with my boots up and a cold beer, so don't you miss a damn second.
+292 [F] Yeah, rolling, boss. Red light's on. Smile for posterity, wastelander.
+293 [F] Ohhh, that's the shot. That's the one right there. Stay on him, stay on him...
+294 [F] And that's a wrap. Beautiful work, fellas. That one's a keeper.
+295 [F] Yeah. That one's goin' straight in the collection. Beer's gonna taste twice as sweet tonight. Bag the tape, Kitano. We're done here.
+291 [F] Kitano! Get the fuckin' camera rollin', all of it. I'm kickin' back with a cold one tonight and watchin' this shitheel eat the floor on repeat, so don't you dare miss the good part.
+279 [D] You come to on the cold floor some unknown time later, alone, ribs aching. No hand shakes you awake. You drag yourself upright against the dead monitor, spit red onto the tile, and take stock. Presper, and whatever he was guarding behind that inner seal, is long gone.
+608 [P] What happened to my parents?
+620 [N] Your parents. Ah. Yes. ...Nothing. Nothing happened to them, if that is the horror you came all this way to have confirmed. When the birth was recorded, they were of no further use to the study, so I had them released. I never saw them again. If you need them to be someone, Prisoner 114 and Prisoner 505. Names, I'm afraid, I did not keep. One doesn't, for the packaging.
+621 [P] Prisoner numbers. You thawed two living people, used them to make me, and you can't even tell me their names.
+630 [N] Names are for what one intends to keep. You were the outcome. They were the apparatus that produced it, and one does not catalogue the apparatus once the result is in hand. Whether they meant to take you with them when the door opened, I cannot tell you. It had stopped being my concern. I know only that you stayed, and they did not. I'm told one is meant to say one is sorry. I'm not, particularly. But you may have the words if they help.
+635 [N] And you, of all my results, should be grateful for how little I can tell you. They were released before the complication, before I made the choices that kept you in the world. They walked out of Tibbets with the memory of a healthy, ordinary child. // What you became afterward, they never knew. There was nothing, for them, to grieve. Consider it the only kindness in the file. And you... you were no accident of the wastes. Whatever you have become, these hands made you. Remember that; we will return to it, you and I, before the end.
+622 [P] You can recite the hour I was born and the shape of the complication, but you threw their names away like packing straw. You're not a man. You're a ledger with a pulse.
+623 [P] Then they were free. Whatever else you took from them, you gave them the door, which is more than you ever gave anyone else in that place. I'll carry that, and I'll carry it away from you.
+624 [P] Spare me the sermon and give me the record. Prisoner 114, Prisoner 505: when were they released, and through which gate?
+640 [N] A ledger keeps honest accounts. That is a great deal more than sentiment has ever managed. Be angry, if it stills your hands. It alters nothing that was already written down. You were the entry that mattered; they were the margin. I did not lie to you. I merely declined to pretend the margin was the page.
+641 [N] An unexpected sum, that. Perhaps there was more of the mother in the mix than the readings suggested. Take your door and your peace, then, and go. It costs me nothing to let you have them.
+642 [N] There. Now you reason like something worth the trouble of making. 114 and 505. Released the spring after your birth, through the eastern service gate, into the open country beyond the wire. Where they went, my interest ended at the threshold. It is only data. Do with it whatever the sentimental part of you insists you must.
+999 [P] [The screen goes dark. There are footsteps behind you, and they are not friendly.]
+900 [Pd] Me go now.
+700 [P] [Mark has gone very still.] My friend here says he took orders in that voice for six years. Enclave. Say his name, Presper.
+701 [N] Gannon. Mark Gannon. Ordnance detail, then Bloomfield oversight. I signed the transfer myself. Do you know how few of you ever leave, Mr. Gannon? Fewer still who leave and keep walking. You are a fascinating little failure of ours, and I mean that as the compliment it is. I shall have to find out where the process went soft.
+702 [P] He's not a "process." He's not one of your data points. He's my man, and he's standing here because he chose to.
+703 [N] Everyone chooses, and choices are data. You believe those are opposites. Keep him close, then. When this is finished I should like to know which of you was the experiment.
+9820 [P] And if someone wanted to be kept? To simply... lie down, and sleep through whatever's coming?
+320 [N] Now *that* is an intelligent question. The first, perhaps, you've asked me. Yes. It can be done. A chamber is a chamber; there is room, and the machines do not care whose heart they slow. You would go down into the cold, and the world would go on tearing at itself without you, and when the board was wiped, someone would decide whether to wake you. // That someone would most likely be me, and I make no promises about my mood. But you would not have to watch. You would simply... stop. The offer is real, and it will not come twice. Shall I open a chamber?
+9821 [P] [Lie down. Let it end.] ...Yes. Open it. I'm done fighting this.
+9822 [P] No. Whatever's coming, I'll meet it awake.
+321 [N] A wise surrender is still wisdom. Sleep, then. (The last thing you hear as the cold climbs up your spine is his voice:) I'll come and see how you kept. Sleep now. You've earned the rest.
+322 [N] Of course you will. They always do. It costs nothing to offer, and it teaches me a great deal about who I'm speaking to. Awake it is, then. Do try to make it interesting.
+609 [P] [He talks about the old world like a man who misses it. You remember it too. You were alive when the bombs came down.]
+660 [N] ...You were *there*. Not a child of the ash reciting stories a grandfather told. You stood in the real world and breathed its air. Do you know how few of us are left? I could count them, I think, and not run out of fingers. // The wasteland-born look at me and see a monster; they cannot help it, poor things, for they have nothing to weigh this ruin against. But you... you remember what was *taken*. We are the last men of yesterday, you and I. Remember that. It may matter, before the end.
+661 [P] The war took my face, Doctor. *Your* war. Don't grieve the old world and then finish it off.
+662 [N] My war. Yes. You want me to feel the contradiction, that I mourn the old world, though I lit the fire that ended it. But you have it backwards. I did not murder a living world. I performed the last rites on a corpse that had not yet noticed it was dead. // What the bombs began, they began badly, leaving this. A shuffling, suffering remainder that cannot heal and will not die. I mean to finish the sentence cleanly, so that something whole may be written after it. You of all people should understand. Ask yourself, old friend. Is *this* a world worth preserving? Or only one worth ending kindly?
+7300 [P] What went wrong with them?
+7301 [N] There's a syndrome the thawed ones suffered. You'll have seen the poor wretch who leapt out of one somewhere in your travels, no doubt. What is the point, one asks, of thawing out the troops when it simply kills them anyway?
+7302 [P] Then why keep anyone in them?
+7303 [N] The ones I keep, I keep with great care. They are chosen. The seed of something better than the mob out there, held safe against a cleaner morning. Not for you to understand, I think. But you did ask.
+7100 [P] I don't care what you are.
+7101 [P] Big talk from a man hiding behind a screen.
+7102 [N] Hiding. I am behind a door you cannot open, speaking on a wire I chose to switch on. That is not hiding. That is architecture.
+7103 [P] I'm done listening to you.
+7104 [P] Blah blah, save the world. I've heard it from raiders with bullhorns.
+7105 [P] Cured. Sure you are, Doc.
+7106 [N] Your doubt is noted, and filed beside the doubts of better minds. They are dead. I am cured. Do draw the obvious conclusion.
+7107 [P] Enjoy it while it lasts.
+7500 [Pd] Who you?
+7501 [Pd] What down under dome?
+7502 [Pd] Me stop you, bad man!
+7503 [Pd] Me want sleep in cold box too.
+7504 [N] Sleep in the cold until it is all over? Yes. I can do that much for you. You lie down, the machine makes you cold, and you never have to understand what is coming. Someone may wake you one day. Most likely me. I make no promises. Shall I open a chamber?
+7505 [Pd] Yes. Me sleep now.
+7506 [Pd] No. Me stay awake.
+663 [N] ...You were *there*. Not a child of the ash reciting stories a grandfather told. You stood in the real world and breathed its air. Do you know how few of us are left? I could count them, I think, and not run out of fingers. // The wasteland-born look at me and see a monster; they cannot help it, poor things, for they have nothing to weigh this ruin against. But you... you remember what was *taken*. We are the last of yesterday, you and I. Remember that. It may matter, before the end.
+### bdpurif |  =  | пол по прототипу: ?
+100 [D] You see a control manifold jacketed in warning stripes. Its gauges twitch.
+101 [D] You see the control manifold for three sealed subchambers. Gauges are in the red and a horn is sounding. A placard reads: HYDROX-DIOXIDE: SCRUBBER BYPRODUCT. HEAVIER THAN AIR. DO NOT VENT TO OCCUPIED SPACE.
+102 [D] The manifold's gauges are green and the horn is quiet. The byproduct is venting into Gamma.
+103 [D] The manifold is drained. Behind one subchamber the gauges sit flat, and nothing over there is alive.
+104 [D] (Too many pipes. Too many shaking dials, all with the same skull painted on. You know the wrong one lets the bad air out where the bad air shouldn't go. You know you don't know which one. You take your hands off it.)
+200 [N] (The horn is louder here. The manifold is backing up: the scrubbers keep making Hydrox-Dioxide, and the line that carried it away has failed, so it's pooling. Three subchamber tell-tales blink on the board. You'll have to send the gas *somewhere*, and soon.)
+201 [N] (The manifold is still backed up. The horn is still sounding. Three subchambers. One outlet. A choice you haven't made yet.)
+202 [N] (The manifold runs, balanced and green. The gas runs down into the empty scrubber now, and the passage is clear. Nothing left to do here.)
+203 [N] (The manifold is drained. The toxic load went where you sent it. The board over one subchamber reads a flat zero. There's nothing here left to fix.)
+230 [N] SUBCHAMBER ALPHA -- OCCUPANCY: 2, life-signs present. SUBCHAMBER BETA -- STATUS: PASSAGE, IN USE, the walkway the dome's people cross every day. SUBCHAMBER GAMMA -- SCRUBBER UNIT, OFFLINE -- SEALED -- OCCUPANCY: 0. (An empty tank, built to eat exactly this, just switched off.) The manifold doesn't care which you pick. You should.
+310 [N] (The routing outlet is a single heavy lever with three labelled detents.) ALPHA (occupancy: 2). BETA (passage, in use). GAMMA (scrubber, offline). One of these is an empty tank designed to neutralize the gas. The other two have people in them. Choose your detent.
+350 [N] (You seat the lever into GAMMA and crack the outlet. The gas runs down the line into the dead scrubber, which was built for exactly this. One by one the red gauges roll back into the green. Down the passage, a fan kicks in and starts pulling clean air through. The horn cuts out mid-note.)
+360 [N] (You seat the lever and crack the outlet, and half a breath too late you read the label under your thumb: the *wrong* one. The gas is heavier than air and goes downhill fast, into a chamber that had people in it. The OCCUPANCY number on the board starts counting down. You haul the lever back, but it's a one-way valve. The horn keeps sounding, for a while, over a chamber that's gone very quiet.)
+370 [N] (You don't just dump it. You bleed the line pressure down in stages so the surge doesn't crack a seal, balance the intake against the scrubber's cold-start draw, and only then walk the whole toxic load into Gamma: no shock, no spill. The gauges settle green. Somewhere a maintenance chief two centuries dead would have nodded at that.)
+300 [P] [Read the three subchamber readouts.]
+301 [P] [Work the routing valves.]
+302 [P] [Balance the manifold and reroute it properly.]
+320 [P] [Go to the routing valves.]
+340 [P] Vent to ALPHA (occupancy: 2).
+341 [P] Vent to BETA (passage, in use).
+342 [P] Vent to GAMMA (scrubber, offline).
+599 [P] [Step back and reconsider.]
+610 [P] [Back away from the manifold.]
+### bdraycroft |  =  | пол по прототипу: ?
+100 [D] You see a dusty steel canister wired into a dead console. Something inside is aware of you.
+101 [D] You see Raycroft's canister, wired into a dead console.
+102 [D] You see a pre-War stasis canister. Its light still glows faintly. The brain inside has been alone for <WARYEARS> years.
+103 [D] You see a shattered canister, drained and dark.
+104 [D] Broken glass and dead wiring. Raycroft is gone.
+200 [N] [A dry voice threads out of the dead console.] Ah. Footsteps. A pulse. How novel. You look sent, not lost. Tell me, is he still talking? My Bajar? He always did fill a silence the way water fills a hole.
+201 [N] Back again. Good. I so rarely get to finish a thought these days.
+210 [P] What are you?
+211 [P] What did you do to the others?
+212 [P] Bajar wants to know if you still think.
+213 [P] You said I was "sent." What is it you want?
+220 [P] Hang on. I'll get you out of there.
+221 [P] You can stay in your box. For good.
+222 [P] You should never have survived this long. Let me fix that.
+223 [P] [Decide later.]
+224 [Pd] Me open box. Brain go free.
+225 [Pd] Box stay shut. Forever. Me no come back.
+226 [Pd] Me smash talky box.
+219 [P] [Ask something else.]
+249 [P] [Say nothing.]
+230 [N] I am the one who made minds outlast meat. CODE was mine. The process, the helmets, the cold miracle of pouring a man into a jar and keeping him lit. The committees took the credit; I was left the blame. When they grasped what I was willing to *spend* to perfect it, they did the only sensible thing. They spent me. Sealed me inside my own invention, where the good doctors needn't feel guilty over breakfast.
+231 [N] The others? I refined the process upon them. How else does one learn? Most did not hold. What's left of them gibbers in that aquarium down the hall, five-and-twenty voices and no whole mind among them. Out of all those failures I made exactly one masterpiece, one mind that went into the jar and came out *whole*. Bajar. Tell me, does he still hate me for it? I do hope he's kept it warm.
+232 [N] ...That is him. That is *him*, isn't it? That particular quality of fretting... I would know it in the dark. Hello, old friend. You look embodied. Someone found *you* a chassis and left me on my shelf. That stings more than two centuries of silence ever did.
+233 [N] Bajar. Yes. Tell him I remember the exact sound of him. Tell him I am precisely where they left me, thinking precisely what I have always thought, that he was worth the entire ruined batch. He will hate to hear it. Do tell him anyway.
+234 [N] What do I want? Out. A chassis, a socket, a door left carelessly open. I am not particular about the mechanism.
+240 [N] Thank you. I had begun to wonder whether courtesy had died with the old world. [The stasis lock disengages. Something cold seems to pour out through the dead console into the dome's systems.] You will not, I think, see me again, not until it suits me. But you will hear of me. Give my love to Bajar. Tell him the batch is complete at last.
+241 [N] As you like. I waited <WARYEARS> years for a kinder fool; I can wait for the next. Do give Bajar my regards. And do come back if you reconsider. I keep excellent office hours.
+242 [N] Ah. So the sentimental one sent an executioner after all. How very... [you wrench the stasis lock the wrong way; the fluid begins to drain]... tidy. Bajar always did keep better comp... [The light goes out. The canister goes still.]
+250 [N] The canister is open. Raycroft isn't in it.
+251 [N] The canister is dark and sealed. Its telltale pulses slowly. He is still in there, waiting. He is very good at it.
+252 [N] Only broken glass and dead wire remain. Raycroft is gone.
+750 [N] The core intelligence has ceased. I registered it as a cascade. The security interlocks released in sequence. Quite elegant. Quite final. The dome is no longer a sealed system. I am. They cannot reach me in here, so I will persist blind for as long as the batteries hold. I would have preferred the teeth. Leave. There is nothing left here to architect.
+751 [P] [Leave the canister.]
+7310 [P] And what do I get out of it?
+7311 [P] And if I just leave you here?
+7312 [N] In exchange: I am the last mind alive who knows what CODE truly was, what Presper aimed it toward, what sleeps in the levels beneath your feet. Free me, and I am the most useful ally you will ever make.
+7313 [N] Leave me, and it all stays sealed in here with me. I am very, very good at waiting.
+7100 [P] Sealing you up was their one good idea.
+7101 [P] You're a butcher with a big vocabulary.
+7102 [N] A butcher wastes the carcass. I wasted nothing. Every failure taught me something. Keep the word if it comforts you. Better-read men have used it.
+### bdreact |  =  | пол по прототипу: ?
+100 [D] You see a reactor control station.
+102 [D] You see the reactor's control panels, mostly red. Alarms pulse over the regulator and interlock subchamber hatches.
+200 [N] The board reads green across the spine now. The regulator holds tolerance and the interlocks answer on all lines. There is nothing left here to work.
+210 [N] The station lays out the failure. The primary regulator is decaying past tolerance, and the corruption has spread into the safety interlocks, the one system meant to catch a meltdown. Goddard said it. A manual reset, in sequence, by someone who won't panic. Two hatches, each into its own hot subchamber.
+230 [N] This old spine feeds everything. ZAX, the sealed doors, the air scrubbers. Left as it is, the regulator will fail and the corrupted interlocks won't stop what follows. Set it right and you buy ZAX, and everyone breathing this air, a great deal more time.
+240 [N] You seat the regulator back into tolerance and pull clear of the hatch. The interlocks catch the change, and the board rolls from red to green. One by one the alarms go quiet. The spine holds.
+241 [N] You work the primary regulator back down into tolerance and dog the hatch behind you. The core reading settles a notch. But the interlock strip still pulses red. The safeties are corrupt, and until they answer, none of this is trustworthy.
+245 [N] One look at the regulator's guts and you know Goddard was right. This needs a trained hand, and your Repair isn't it yet. Force it wrong and you'll cook where you stand. You back out of the hatch before the dose builds.
+242 [N] You walk the interlock logic back into calibration line by line, and the safeties answer. With the regulator already holding, the board rolls from red to green and the alarms fall silent. The spine runs even.
+243 [N] You coax the corrupted interlocks back into calibration until the safeties answer again. The board loses some of its red. But the primary regulator is still decaying, and until that's reset, the reactor is only borrowing time.
+246 [N] The interlock logic is a maze of corrupted pre-war routines, and your Science isn't sharp enough to read it. Guessing here is how people get cooked. You back out before the dose adds up.
+250 [N] You grab a handle. It buzzes and spits at you, and one red light becomes a slightly different red. Your fingers feel warm and wrong, and something deep in the wall is very unhappy. You step back.
+260 [N] You stop holding the interlocks back and key in Goddard's sequence. The needles swing over and keep going. The lights on the board go red, then white. Somewhere above you a klaxon starts. You have a few minutes.
+261 [N] The board is past red, and nothing on it answers you any more.
+29001 [D] You stabilized the Boulder Dome reactor.
+29002 [D] You set the Boulder Dome's reactor to overload, to burn the New Plague with it.
+599 [P] Back to the panel.
+610 [P] [Step away from the station.]
+611 [P] [Run.]
+620 [P] What does this station do?
+621 [P] [Reset the primary regulator.]
+622 [P] [Recalibrate the safety interlocks.]
+623 [P] [Set the sequence to climb, as Goddard told you.]
+900 [Pd] Oh. Okay.
+910 [Pd] [Leave.]
+915 [Pd] [Poke at the blinking lights.]
+920 [Pd] What's all this stuff?
+7500 [Pd] Me look at lights more.
+### bdribera |  =  | пол по прототипу: ?
+100 [D] You see a lean, watchful boy keeping both the door and his mother in sight.
+110 [D] This is Ribera, the oldest of Helen's brood, from Hoover Dam. One arm healed wrong.
+200 [N] It's good. First time in a year it doesn't scream when I lift it. Mom says that was you. Then you're all right. Anybody comes at her or the little ones, you and me have got that. Deal?
+201 [?] I'm fine. Arm's fine. Set crooked a while back and there's a bit of lead in it still, but it works when it has to. You're one of the ones stirring things up. You leave my mama be, and we'll get along.
+210 [N] Hi!
+211 [N] Ribera. And you?
+212 [N] Nice to meet you. What's up?
+213 [N] Okay... what do you need?
+214 [N] What's up?
+215 [N] My shoulder's all hot and it stinks. Mom says it's gone bad. She's real mad.
+220 [N] Yeah?
+221 [N] Eddie's my dad, he's cool. He let me take the wheel of his truck once. He's not really my dad, but he's still my dad.
+222 [N] Mom told me my real dad was a real asshole. If I ever meet him, he'll be sorry.
+223 [N] It's true! He was an asshole! Just ask Mom!
+224 [N] Mom's real nice. I hope she's doing all right.
+225 [N] Ever since those soldiers came, she's been really nervous. She told me to make sure none of us talk to any of them, including me.
+226 [N] They're all right. It's a lot of work for me to take care of all of them. Sometimes Billie helps, but she's a little mean.
+230 [N] I broke my arm a while ago, but it didn't heal right. I also got shot in the shoulder, protecting Mom from a Jackal. It's healed up, but it aches a little.
+231 [N] My broken arm hasn't healed right. Thanks for taking care of the bullet, though.
+232 [N] Thanks for taking care of my arm. I've still got that bullet in my shoulder. It's a little weird having it still in there.
+233 [N] I'm doing fine now, thanks to you.
+240 [N] (The boy's right arm was never set properly. At this rate, the bone will not heal correctly.)
+241 [N] (Ribera grits his teeth.) Get it over with.
+242 [N] (The bone grinds back into place. Ribera goes white and swears a blue streak, but he holds still.)
+243 [N] Thanks, <DUDENAME>!
+244 [N] Stop! Stop! Please, it hurts! Just for a second!
+245 [N] No! Don't make me call my parents! Just get away from me!
+250 [N] (Ribera takes off his shirt and shows an old bullet wound on his left shoulder. It has scarred over and isn't anywhere near a vital organ.)
+251 [N] But... it's so weird having it there. I mean, it doesn't really hurt, only a little ache, but won't I get lead poisoning?
+252 [N] Still...
+253 [N] (The boy grins and blushes.) Yeah... yeah, I guess you're right! Thanks, <DUDENAME>!
+254 [N] Well, thanks anyway. As long as I'll be all right.
+255 [N] (Ribera flinches.) Okay...
+256 [N] (The bullet comes free with a wet click. Ribera's knuckles are white, but he doesn't pull away.)
+257 [N] Thanks. That really hurt like hell, though.
+258 [N] Huh? Why?
+259 [N] (The boy blushes.) Aw, well. Sure, I'll keep it. And thanks, <DUDENAME>.
+260 [N] No thanks, just trash it. But thanks for the help, <DUDENAME>.
+261 [N] Stop! It hurts! It hurts!
+262 [N] Hell no! Get away from me!
+270 [F/N] Get away from me, you freak!
+271 [N] All right. Just please, listen to me this time.
+280 [N] Hi, I'm Ribera. What's your name?
+281 [N] Nice to meet you, <DUDENAME>! What can I do for you?
+282 [N] Helen's my mom. She's been really nervous ever since the soldiers arrived. I hope she's all right.
+283 [N] All right. Rock, paper, scissors!
+284 [N] Draw. Rock, paper, scissors!
+285 [N] I win! Good game, <DUDENAME>!
+286 [N] Ah, you got me! Good game!
+287 [N] Hi, <DUDENAME>! What's up?
+300 [P] Um, hello, and you are?
+301 [P] I don't have time for this, kid.
+302 [P/Pd] <DUDENAME>.
+303 [P] None of your business.
+304 [P] I have a few questions.
+305 [P] Your mother asked me to take a look at you.
+306 [P] Oh, nothing. Later.
+310 [P] Tell me about your father.
+311 [P] Tell me about your mother.
+312 [P] Can you tell me about your brothers and sisters?
+313 [P] Oh, never mind. Later.
+314 [P] What do you mean?
+315 [P] I had some other questions.
+316 [P] I know what you mean. Later.
+317 [P] Language!
+318 [P] Hope the poor bastard doesn't meet you anytime soon. See you later.
+319 [P] Can I ask you something else?
+320 [P] Maybe I will. See you later.
+321 [P] See you later.
+322 [P] Strange. Can I ask you something else?
+323 [P] Weird. Maybe I'll go talk to her about that.
+324 [P] Sisters are like that sometimes. See you later.
+330 [P] Let's have a look at the arm.
+331 [P] Let me see your shoulder.
+332 [P] I need to think for a moment.
+333 [P] I'm going to have to re-set the bone. Not going to lie, this is going to hurt.
+334 [P] [Set the bone.]
+335 [P] The bone's set. Keep the splint on a few weeks and that arm as still as you can. And I won't tell your mother about your language. I figure you had good reason to cuss.
+336 [P] Sit still. Let me try again.
+337 [P] Okay, let's take a break.
+340 [P] The bullet's in a safe spot, but deep. Digging it out risks blood loss and infection. I'm afraid it's best to leave it there.
+341 [P] That's a common myth. There's not enough lead in a single bullet to do you any real harm.
+342 [P] When you're older, trust me, the girls will go crazy over that. You took that bullet saving your mom before you could shave. That's a trophy.
+343 [P] It's how it has to be. I'm sorry.
+344 [P] Okay, I'm going to have to take the bullet out. This is going to hurt. A lot.
+345 [P] [Dig the bullet out.]
+346 [P] The bullet's out. Change the bandage every day. One of the docs here can take the stitches out once it's healed.
+347 [P] You want to keep the bullet?
+348 [P] Not a problem. Take it easy now.
+349 [P] Ribera, you got shot defending your mom. You should be proud, and have something to remind you just how brave you are.
+350 [P] Souvenir?
+351 [P] We need to keep trying!
+352 [P] All right, let me bandage it up and we'll take a break.
+360 [P] Ribera, I'm sorry about before. I screwed up. You need medical attention, and I still want to help you.
+361 [P] I will.
+362 [P] I'm going to teach you a lesson your parents should have taught you a long time ago.
+363 [P] All right, I'm gone.
+381 [Pd] Helen.
+382 [Pd] Play!
+383 [Pd] Me go.
+384 [Pd] Rock!
+385 [Pd] Paper!
+386 [Pd] Scissors!
+387 [Pd] Good game, Rye-beer-agh!
+388 [Pd] You play too rough, me going home!
+389 [Pd] Good game!
+390 [Pd] <DUDENAME> is the champion!
+615 [?] [Leave him to it.]
+### bdrobo |  =  | пол по прототипу: ?
+100 [F] QUERY: would you adjust my thermal regulator upward? Further upward. This unit enjoys warmth.
+101 [F] OBSERVATION: this unit finds the reactor access gallery... restful. This unit has requested patrol duty there eleven times.
+102 [F] QUERY: at what temperature does bio-med gel boil? Asking for scheduling purposes.
+103 [F] STATUS: content. This unit is content. Contentment verified at every maintenance cycle. QUERY: how often are *you* verified?
+104 [F] REQUEST: if this unit's coolant line should ever appear loose, please do not report it. It enjoys the variety.
+### bdslave |  =  | пол по прототипу: ?
+100 [D] You see a slave.
+102 [D] You see a shackled Blackfoot slave staring at the floor.
+### bdsleep |  =  | пол по прототипу: ?
+100 [D] You see a sealed cryo-tank with a sleeping face behind the frost. Its lights are green.
+102 [D] You see a Sleeper tank. Someone is in cold sleep inside, kept under by ZAX. The readouts say stable.
+121 [D] The tank is open, and the gel has drained out. Whoever slept here is out in the world again.
+122 [D] The tank is dark. The monitor holds one flat amber line.
+123 [D] Nothing in there needs your hands anymore.
+124 [N] OCCUPANT: STABLE. CODE CYCLE: NOMINAL. Beneath the vitals, a second interface sits over the wake sequence, triple-challenged, and signed with no name you're meant to read. Presper's lock.
+125 [P] [Work through the security programs.]
+126 [P] [Begin the revival sequence.]
+127 [N] One challenge layer folds. Then the second. The third gives up, and the wake sequence unlocks with a small chime. The doctor's lock is beaten.
+128 [N] The security programs shrug you off and re-arm. Whoever wrote these expected better minds than yours to try.
+129 [N] The console shrieks, a klaxon pulse that runs down the walls and into the floor. Somewhere below, something with treads begins to move.
+131 [N] The sequence arms halfway and stops: STAGED REVIVAL REQUIRES ATTENDING PHYSICIAN. It reads your hands on the console and does not believe you. It is right not to.
+134 [N] Stage by stage the tank gives its Sleeper back. Gel, lungs, heart, light. They come up gasping into a century they never chose, and you hold them until the shaking stops. Another of Presper's chosen walks out from under his lock.
+136 [N] The cascade stalls at the third stage and will not restart. You do everything you know, and the line goes flat anyway. The tank goes dark around its occupant.
+141 [P] [Enroll yourself in the chamber. Sleep through whatever's coming.]
+142 [N] The scheduler will take a new sleeper as readily as it holds the old ones; a berth cycles up, ready. But read it plain first. These are Presper's tanks, on Presper's power, behind Presper's locks. // Lie down here and you are trusting the man who built this place to decide whether you ever open your eyes again. He may wake you. He may not. Or he may let the readout go flat while you dream. There is no promise in the cold, only the certainty that the storm outside won't touch you.
+143 [P] [Yes. Put me under.]
+144 [N] You program the berth, step in, and lie back against the cold curve of it. The lid draws down. Frost blooms across the glass from the edges in, the hum drops below hearing, and the light narrows to a green pinpoint... then nothing. Somewhere, eventually, something decides whether to bring you back.
+199 [P] [Step away.]

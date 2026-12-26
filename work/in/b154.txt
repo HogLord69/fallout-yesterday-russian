@@ -1,0 +1,526 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Asylum=Лечебница; Back=Назад; Bad=Плох; Baka=Бака; Brotherhood=Братство; Bunker=Бункер; Can=Банка; Chemical Treatment Area=Зона химической обработки; Cryogenic Cell Block=Блок криокамер; Dead=Мёртв; Devon Hill=Девон Хилл; Doctor=Доктор; Earth=Земля; Fool=Дурак; Galaxy News Network=Галактическая сеть новостей; Gamma=Гамма; Good=Хорош; Hospital=Больница; Leave=Выйти; Lenny=Ленни; Level=Уровень; Lex=Лекс; Lowell=Лоуэлл; Medical Treatment Area=Медицинская зона; Necropolis=Некрополь; Organ Extraction Unit=Установка для изъятия органов; Prisoner=Заключённый; Rayze=Рэйз; Red=Красное; Rest=Отдых; Rock=Камень; Seb=Себ; Service Level=Технический уровень; Sign=Указатель; Siren=Сирена; Sol=Сол; Still=Самогонный аппарат; Supercell=Суперселл; The=Автомобиль; Warden=Начальник тюрьмы; Watch=Часы; Water=Вода; Well=Колодец; Wiggie=Вигги; You=Вы
+### tblenny | Lenny = Ленни | пол по прототипу: ?
+100 [D] You see a loser who smells like a Brahmin.
+101 [D] You see Lenny.
+102 [?] [CONTINUE]
+103 [P] [END]
+104 [N] You hurt one of my friends! We'll make you pay for that! Get 'em, girls!
+105 [N] Uh, hi.
+106 [P] What are you doing here?
+107 [P] What are these animals?
+108 [P] How come these animals stink so much?
+109 [N] They do? I hadn't noticed. I guess I've been hanging around them for so long, it doesn't bother me. They're my friends.
+110 [N] These are Brahmin. They're my friends. I sleep in the pen with them so they don't get frightened at night. This place can get a little scary, if you know what I mean.
+111 [P] I don't know what you mean. Why is this place scary?
+112 [P] Can I buy one?
+113 [N] NO! No! I'm not a slaver, like some of these people. How could you sell your friends!?
+114 [P] I didn't mean it, they're just animals.
+115 [P] I wouldn't do that, I was just testing you.
+116 [P] Easy, I make more money that way.
+117 [N] Oh, I understand. You don't realize how important Brahmin are to me. That's okay. I don't think people understand me.
+118 [P] Uh, bye.
+119 [N] You're mean. I hate you.
+120 [P] Whatever.
+121 [N] Oh. Oh, I get it. Hey, you're kinda nice. I like you. I should warn you about those Fool guys. They don't like me. They don't like anyone.
+122 [P] Thanks for the info.
+123 [N] The bad people. They fight over things. Things I don't understand. The worst are the Fools. They pick on me. They don't like me. *sniff* I don't like them.
+124 [N] Oh, it's you again.
+125 [P] Tell me what you know about the Fools.
+126 [P] Tell me what you know about the Crypts.
+127 [P] I want to know about the power generator.
+128 [P] See you around.
+129 [N] I don't like the Fools, they're always picking on me. They live in the garage to the north. They fight the Crypts, but we all lose.
+130 [P] Thanks.
+131 [N] The Crypts are really mean. They hold the 'lectricity and if we are bad, they take it away from us. They hate the Fools worse than any. Worse than they hate my friends.
+132 [P] What's the 'lectricity?
+133 [N] The gen'rator? Oh, I don't know about that.
+134 [N] It feeds the lights. It makes all the stuff go. I don't know, but if we don't have it, it's not good.
+135 [N] I'm not gonna talk to you.
+136 [N] I'm spending some time with my friends. I spend a lot of time with them. They're nice. They don't treat me bad. Not like some people. I hate some people. I hate the damn Fools.
+137 [P] You scare me.
+138 [P] That was nice, but you didn't answer my question.
+139 [N] Oh, sorry. Lex says I scare him, too. I don't mean it. And I never scare my friends.
+140 [P] What are your friends?
+141 [P] Who is Lex?
+142 [N] Oh, I watch the Brahmin and make sure nothing happens to them.
+143 [P] Now, that wasn't so difficult, was it? What are your friends?
+144 [N] Lex is nice. Lex treats my friends like family. About once a month, he even takes one of my friends home for dinner. Then he lets them play with a bunch of sky Brahmin. Isn't that nice?
+145 [P] Yes, it's very nice. Now tell me about your friends.
+146 [P] I think you need to know something. Lex eats your friends.
+147 [N] No, you lie! You are a liar! Lex would never do that! You stinking damn liar! I'm going to hurt you for saying that in front of my friends.
+206 [Pd] What you do?
+207 [Pd] What these animal?
+208 [Pd] Why animal stink?
+211 [Pd] Me not know. Why place scary?
+212 [Pd] Me can buy?
+214 [Pd] Me not mean, they just animal.
+215 [Pd] Me not do, just test.
+216 [Pd] Easy, me get more shiny that way.
+220 [Pd] Meh.
+222 [Pd] Thank for info.
+225 [Pd] Tell 'bout Fulls.
+226 [Pd] Tell 'bout Kraps.
+227 [Pd] Want know 'bout power thing.
+228 [Pd] See ya.
+230 [Pd] Thank.
+232 [Pd] What 'lectricity?
+233 [?] The power thing? Me not know 'bout that.
+237 [Pd] You scare.
+238 [Pd] That nice, but you no answer.
+240 [Pd] Who you friend?
+241 [Pd] Who Lex?
+243 [Pd] That no hard, ya? Who you friend?
+245 [Pd] Ya, very nice. Now tell 'bout friend.
+246 [Pd] Me think you need know. Lex eat your friend.
+300 [?] He's quite odd looking with his dirty clothes and large vacant eyes. He smells badly of brahmin manure.
+310 [N] Hey... you're tryin' to trick me with them fancy words. I ain't stupid! I don't like you.
+311 [P] [Continue]
+900 [Pd] 'K. Byee-eeee.
+### tblex | Lex = Лекс | пол по прототипу: ?
+100 [D] You see a loser.
+101 [D] You see Lex.
+102 [?] [CONTINUE]
+103 [P] [END]
+104 [N] [Lex whispers.] Best be careful. Rock doesn't always tell the truth.
+105 [P] Why do you say that?
+106 [P] Why should I trust you?
+107 [N] Rock is a member of the Crypts, a gang. He tries to get strangers, like you, into trouble. If you listen to him, you might find yourself dead and buried.
+108 [P] Who are you?
+109 [P] Thanks for the info. Have a good day.
+110 [N] I'm Lex. Scrapheap is my home, and I guess I speak for its people.
+111 [P] Anyone else I should know about?
+112 [N] Well, there are also the Fools. They would control Scrapheap, if the Crypts were gone. The two gangs are fighting over who controls this place. Currently, the Crypts are on top. Now that you are here, things might change.
+113 [P] What makes you say that?
+114 [N] If you could get rid of the gangs, we would be grateful. We don't have the numbers or the strength to drive them off, and few people care about this place. If you do care, we might be able to help you.
+115 [P] What do you mean?
+116 [N] I've heard of you. You're looking for the lost city of Necropolis. A grateful people could provide you with information on where to go.
+117 [P] I'll consider it.
+118 [N] We could ask for nothing more.
+119 [P] Bye.
+120 [P] I have some questions.
+121 [N] Why shouldn't you? I have the best interests of my people at heart, and I would like to see you avoid harm.
+123 [N] There are forces at work here in Scrapheap that would like to use you, and if that's not possible, to see you dead and buried. Choose your friends wisely, and choose your enemies with even more care. Good day.
+124 [P] Yeah, good day.
+125 [N] We thank you for getting rid of the Crypts and the Fools. Without the power generator, my people will have a hard life. Do you think you could fix it?
+126 [P] Of course.
+127 [P] Fix it yourself. I want my reward.
+128 [N] Thank you.
+129 [N] Very well, you shall have it. You have cast my people into a cold night, and then abandoned us to the wolves - but I understand that your quest is more important.
+130 [N] The violence you have started may lead straight back to my people. Please finish it.
+131 [P] Just like you cowards to lay the task of death on the shoulders of others.
+132 [P] I'm working on it.
+133 [N] If you need help, I will provide it, but don't ask my people. They are too weary of death and pain. I will join you, if that is what you wish.
+134 [P] Yes, follow me, and attack when I do.
+135 [P] No. I'm just making a social comment.
+136 [+/F/N] Just as I suspected, you don't give a damn about anything except your own needs. Join our enemies, bring fear to my people, and betray your own background.
+137 [P] I'm going to kill you for saying that.
+138 [P] It's a plan. I'm infiltrating this gang.
+139 [P] Shut up.
+140 [N] I thought you would, you worm.
+141 [N] Perhaps, but actions speak louder than words.
+142 [P] You'll see.
+143 [N] What can I help you with?
+144 [P] Tell me about the power generator.
+145 [P] Tell me about the Crypts.
+146 [P] Tell me about the Fools.
+147 [P] Tell me about Scrapheap.
+148 [P] Nothing else, thanks.
+149 [N] Scrapheap is our town. It was our home. And hopefully, it will be again.
+150 [N] The power generator supplies all the electricity in town. Without it, we would surely die. It is the most important thing in town. Whoever controls it, controls Scrapheap.
+151 [N] The Crypts are a gang run by Rayze. He's an animal and has one of the largest damn guns I've ever seen. Far as I know, he lets Lenny live, cuz he takes care of the Brahmin, which provide fuel for the generator. The Crypts are in the big house.
+152 [N] Baka leads the Fools. If she had any more men, she'd surely attack the Crypts and try to take back the power generator. You can tell the Crypts from the Fools by their armor. Fools wear metal, Crypts wear leather.
+153 [+/F/N] We thank you for getting rid of the Crypts and the Fools.
+154 [P] I want my reward.
+155 [P] You are welcome, Lex. Good luck!
+156 [N] Of course. Please accept this book. The information contained within will help you in your travels.
+157 [P] Thanks, Lex. But I have to refuse. You probably need it more than I do.
+158 [P] Thank you, Lex. I am sure I'll find it useful.
+159 [P] A book? That blows. So long, losers.
+205 [Pd] Why you say?
+206 [Pd] Why me trust you?
+208 [Pd] Who you?
+209 [Pd] Thank. Gud day.
+211 [Pd] Who else important?
+213 [Pd] Why you think so?
+215 [Pd] What you mean?
+217 [Pd] Me think on it.
+219 [Pd] By.
+220 [Pd] Me asks.
+224 [Pd] Yeah, gud day.
+226 [Pd] Sure.
+227 [Pd] You fix. Me want reward.
+231 [Pd] You scared, make others die.
+232 [Pd] Me work on it.
+234 [Pd] Yeah, follow. Attack when me do.
+235 [Pd] No. Me just talk.
+237 [Pd] Me kill you for say that.
+238 [Pd] Plan good. Me join gang.
+239 [Pd] Shut it.
+242 [Pd] You see.
+244 [Pd] Tell about power thing.
+245 [Pd] Tell about Kraps.
+246 [Pd] Tell about Fulls.
+247 [Pd] Tell about Craphippie.
+248 [Pd] No more, thank.
+254 [Pd] Want reward.
+255 [Pd] Welcome, Lex. Gud lack!
+257 [Pd] Thank, Lex. But no. You need more.
+258 [Pd] Thank, Lex. Me find useful.
+259 [Pd] Toilet paper? Bad. Bye, loser.
+300 [D] Despite his meager appearance, he tries his best to exude an air of authority. Doesn't seem to be working though.
+### tblinder | Dr. Linder = Доктор Линдер | пол по прототипу: ?
+100 [D] You see a seasoned physician at the facility.
+101 [D] You see Dr. Linder, a respected doctor with years of experience.
+102 [D] A tag on his suit identifies him as Dr. Linder Kosh.
+150 [+/F] You did well. Our volunteer is recovering well over at the Genetics Sampling.
+200 [+/N] Greetings,
+201 [+/N] . I'm almost done with the Organ Extraction Unit. What do you need?
+202 [P] Uh, hello, Doctor. I'm not a patient; I'm just another prisoner from Cell Block 13.
+203 [P] What seems to be the issue with the Organ Extraction Unit?
+204 [P] Oops, wrong turn. My apologies.
+205 [Pd] I go fix metal table.
+206 [Pd] Where I?
+230 [N] Ah, I have your records, and I recognize you. So, you're not a new patient? Are you feeling mentally well?
+231 [P] Yes, actually, I should be on my way.
+232 [P] Yes, though I must admit, I feel a bit apprehensive being here.
+250 [+/N] Goodbye,
+251 [+/N] . Take care.
+260 [+/N] Before you leave,
+261 [+/N] , I wanted to inform you that Dr. Davide and I are working on a cure for insanity. We need a volunteer. Could you ask around and see if any patients are interested? It would greatly aid our research.
+262 [P] Of course, Doctor. I can do that.
+263 [P] Is there anyone specific you had in mind?
+264 [P] I'm afraid I have other objectives to focus on at the moment.
+290 [N] No need to worry. Just be yourself and avoid touching the electrical fence.
+291 [P] Wait, are you saying I could get zapped?
+292 [P] Understood, I'll make sure to steer clear of it.
+293 [P] I'm still uncertain about the safety of this place.
+320 [+/N] Thank you,
+321 [+/N] . I'll eagerly await your return.
+322 [P] Goodbye. Take care.
+350 [N] No worries, don't let it bother you.
+380 [+/N] Believe me,
+381 [+/N] this place is the safest on the planet. We're nestled deep in the mountains, surrounded by cliffs and an electrical fence. We have a direct connection to Tibbets and thousands of robots. It's a forgotten sanctuary.
+382 [P] You're right. I should be on my way now.
+383 [Pd] You smart. Me go now.
+410 [N] The system hasn't been used in a long time, so some settings, like the time, need to be reset.
+411 [P] Won't that affect the accuracy of the dates?
+412 [P] That makes sense. Goodbye.
+430 [P] At least there's an easy solution. Goodbye, Doctor.
+440 [N] Actually, the calendars repeat every 28 years, so as long as everyone keeps that in mind, the dates will be accurate.
+441 [P] At least there's an easy solution.
+442 [P] That's fortunate, but I need to be on my way now.
+460 [Pd] Me? Spec-ial? Thank. Bye!
+470 [N] Oh, I see. You must be quite special to have found your way here.
+471 [Pd] Me? Spec-ial?
+472 [?] Me go.
+500 [N] Speaking of solutions, you seem like a resourceful person. While you're out, could you ask around and see if any patients are interested in volunteering for my and Dr. Davide's experiment? We're swamped with other tasks.
+501 [P] What kind of volunteers are you looking for, Doctor?
+502 [P] I think I can find someone for you, Doctor.
+503 [P] I'm afraid I'll be too busy to help with that.
+530 [N] Yes! I have a special job for you. While you're outside, find an animal or a plant and bring it back to me.
+531 [Pd] Me do for you.
+532 [Pd] Me don't think me can.
+560 [N] Of course. The volunteer has to be mentally ill. That's the only requirement.
+561 [P] Alright, I'll ask around and see if anyone's interested.
+562 [P] I'm sorry, I can't assist you with that.
+590 [N] Hello again. If it's not urgent, it will have to wait.
+591 [P] Um, I have this head here. Do you have the technology to extract information from it somehow?
+592 [P] Sorry for the interruption. Goodbye.
+593 [Pd] Me soooooory. Bye, Doc.
+620 [N] A head?! A prisoner's head?
+621 [P] Oh, no. This one was a traitor in the Brotherhood of Steel. He attempted to assassinate the Brotherhood's commander but refused to disclose any information before I killed him. Maybe in death, he'll talk more. What interests me is anything related to the so-called "Circle of Steel."
+622 [P] Actually, I was only joking. Goodbye!
+650 [N] Hmm, I see. This better not get me into any trouble with the Warden. Alright, for the sake of science and progress, we'll conduct the extraction free of charge. Leave the subject's head with me, and return in a week. We'll attempt to extract something valuable from his neurons.
+651 [P] I can wait here for a week. I don't have any other pressing matters.
+652 [P] Very well, Doctor. I'll return in a week.
+680 [N] Welcome back! I have some exciting news to share. With Dr. Davide's assistance, we successfully extracted two valuable pieces of information regarding the "Circle of Steel." The late subject had contact with a caravan at Hoover Dam, and we also discovered the secret location of their hideout.
+681 [P] Please, Doctor, spill the beans!
+710 [N] Certainly! I've marked the exact location of the hideout on your Pip-Boy. According to your map data, it should be southeast of Tibbets, approximately a two-week journey on foot. Unfortunately, we couldn't retrieve any specific details about the caravan contact. The information was disintegrated beyond recovery.
+711 [P] I see. Anything else? Did you find any information on how he got involved with the Circle of Steel? What about the Brotherhood armory codes?
+740 [N] I'm sorry to say that we didn't find any armory codes. However, we did uncover some intriguing details about Devon Hill, the late subject.
+741 [P] Please, Doctor, tell me everything. I'm eager to know.
+742 [P] I'm not particularly interested in his story. Thank you for your assistance, Doctor.
+770 [N] Devon Hill started his journey as a grunt within the Brotherhood of Steel. Over the years, he displayed unwavering dedication and exceptional combat skills, leading to several promotions and commendations.
+771 [P] [CONTINUE]
+800 [N] He was later chosen to join a covert stealth team that utilized experimental devices. Hill eagerly embraced this opportunity and excelled in his training. Throughout various assignments, he showcased his remarkable abilities. Unfortunately, due to the classified nature of his work, his achievements remained unrecognized by the public. Nevertheless, he understood the importance of his covert missions and accepted them wholeheartedly.
+830 [N] Tragically, Hill became a victim of the very devices he used - the Stealth Boys. Prolonged exposure to these devices resulted in paranoia, delusions, and ultimately, schizophrenia. When this alarming development came to light, the devices were banned, and the team was disbanded. However, little did they know that the team had already begun experiencing the side effects of the Stealth Boys. Believing in a conspiracy, they decided to steal the remaining devices and form a new covert operation known as the Circle of Steel. Hill was left behind at the base as an undercover operative, tasked with concealing the theft of the Stealth Boys. That's the entire story we managed to extract.
+831 [P] Thank you, Doctor. That was incredibly insightful.
+900 [N] Terrible. The riot, the killings, Nora's... list. But... do you know, I keep thinking the work will outlast it. The work is bigger than any one madhouse. When we finally perfect the merging, the reversing, the remaking of a broken mind, history won't remember the mess. It will remember the cure. You've seen more of this place than I have, lately. What is it you need?
+901 [P] Tell me about your cure. What it really does to them.
+902 [P] Your work is a weapon. Presper's cull runs on it. Everything you've built, he's using.
+903 [P] I need the means to reverse the procedure, to cure some of them. Give it to me.
+904 [P] [Say nothing. Leave him to it.]
+910 [N] We take a broken mind and we make it whole. Lucid, calm, functional. What we do not advertise is the cost. Whatever was singular in them, the rage, the visions, the strange bright thing that made them *them*, the reversal scrapes it away with the sickness. You get back someone quiet, and biddable, and gone. I have always called that a price worth paying. I wonder, lately, who I was to set the price.
+911 [P] [Press him further.]
+920 [N] A weapon. I gave Nora the protocols myself, for the good of the research, I told her. And the head, the Circle-of-Steel work, all of it fed... Thirty years I told myself I was a healer, and I was building a butcher's tools and handing them to whoever asked. Take the reversal. Undo what you can. And when this is over, I'll stand before the Warden and tell it exactly what I built.
+921 [P] Thank you, Doctor.
+930 [N] [He keys a sequence into the Unit and hands you a slim cassette.] The reversal protocol. Understand what you're carrying. Any mind you 'cure' with this, you also erase. You'll be trading their madness for their selves. I've made that trade a hundred times without blinking. See that you blink.
+931 [P] [Take the protocol.]
+940 [N] You've been through the wing. I can see it in the quiet. Half these cells gone still, gone gentle, gone empty behind the eyes. You've very nearly cured them all. Shall we finish it? One clean sweep, and the Asylum becomes exactly what I always swore it should be, a place where no one is mad, because there is no longer quite enough of anyone left to be.
+941 [P] Do it. Cure them all.
+942 [P] Not like this. Not yet.
+945 [N] [He works through the night, and by morning the wing is calm: row upon row of the lucid, the biddable, the blank. No more Wiggie, no more Natty, no more anyone.]
+946 [P] [It's done.]
+905 [Pd] Okay. Bye.
+922 [?] Wait! Me get hurt? Me don't want get hurt.
+906 [Pd] Bye bye.
+9800 [Pd] Big fence outside go bzzt. It bite me?
+9801 [Pd] Me no touch bzzt fence. This place safe for me?
+9802 [N] Wait. ...No. Never mind. Mind the fence.
+9803 [Pd] Me mind fence.
+3000 [N] Ah, yes, I have your records. Your intake file came through with the transfer, so I don't believe we've met. So, you're not a new patient? Are you feeling mentally well?
+623 [P] This was Devon Hill, quartermaster of the Brotherhood bunker. Someone there is poisoning their Commander, and I think he knew something about it. Maybe in death he'll say what he never said alive.
+682 [N] Welcome back! I have exciting news, though one piece of it is rather grim. With Dr. Davide's assistance, we extracted three things from the late subject. The clearest memory of all is that he was poisoning a Brotherhood commander, a few drops at a time, on someone else's orders. He was quite proud of his patience. He also had contact with a caravan at Hoover Dam, and we found the secret location of the so-called "Circle of Steel" hideout.
+683 [P] So he was the poisoner. What can you tell me about the hideout, Doctor?
+594 [Pd] Me got head. You look in head?
+624 [Pd] Him bad man. Him try kill Brother boss. Look in head.
+625 [Pd] Him Devon. Bunker man. Somebody poison boss. Him know. Look in head.
+653 [Pd] Okay. Me come back later.
+684 [Pd] What you find?
+712 [Pd] What else?
+743 [Pd] Tell about him.
+832 [Pd] Okay. Thanks, Doc.
+### tbloudsp |  =  | пол по прототипу: ?
+100 [?] Attention all prisoners: Daily nutrient paste distribution will commence in %d minutes.
+101 [?] Cell block %d prisoners, proceed to sanitation chambers immediately. Failure to comply will result in disciplinary measures.
+102 [?] Lights-out protocol will activate in %d minutes. Please return to your designated cells.
+103 [?] Warning: Unauthorized movement detected in Chemical Treatment Area. Security drones have been deployed.
+104 [?] Reminder: Tampering with surveillance devices is a Class-4 infraction. Penalty is extended isolation.
+105 [?] Prisoner %d, report to security processing for mandatory psychological evaluation.
+106 [?] Code Red: Riot detected in Cell Block %d. All personnel are advised to secure containment units.
+107 [?] Atmospheric breach in Service and Vehicle Depot Areas. Emergency lockdown will commence in %d seconds.
+108 [?] Feeding Machine Sub-System override detected. All prisoners, remain in place. Security protocols are now active.
+109 [?] Compliance ensures safety.
+110 [?] Prisoners are reminded: Harmony brings privileges. Disobedience brings isolation.
+111 [?] You are being monitored. Every action matters.
+112 [?] The Warden is watching. Order is peace.
+113 [?] Freedom is earned through service. Obey and progress.
+114 [?] Remember, this is your chance to defeat communism. Do not waste it.
+115 [?] Prisoners %d and %d, report to Medical Treatment Area for your scheduled procedure.
+116 [?] Biohazard containment in progress. Avoid corridors C-12 through C-14 until further notice.
+117 [?] Mandatory mental health evaluations for Cell Block %d begin at 1400 hours.
+118 [?] Do not feed the cleaning bots.
+119 [?] Attention all prisoners: Security drones have been deployed in Cell Block %d. Remain in your cells until further notice.
+120 [?] Unauthorized movement detected in Cell Block %d. Lockdown initiated. All personnel report to your stations.
+121 [?] Disabled Prisoners, prepare for morning nutrient distribution.
+122 [?] Recreation period commencing in %d minutes. All overweight prisoners must proceed to the holographic exercise yard.
+123 [?] Prisoner %d, report to the warden's office immediately for neural recalibration.
+124 [?] Attention: Prisoner %d, your request for a virtual visitation has been denied. Reason: Security violation.
+125 [?] Forcefield stabilizers in Cell Block %d are undergoing maintenance. Expect fluctuations for the next %d minutes.
+126 [?] The AI warden system has been updated. All prisoners must comply with new behavioral protocols.
+127 [?] Containment breach in Service Level. All prisoners and staff, evacuate immediately. Security forces en route.
+128 [?] Power surge detected. Emergency lighting activated. Remain calm and await further instructions.
+129 [?] Prisoner %d, cease all attempts at nonverbal communication. Violation of Rule 47-B will result in immediate neural suppression.
+130 [?] Warning: Any attempt to tamper with the force field barriers will result in severe disciplinary action.
+131 [?] Alert: New prisoners from the outside arriving in %d minutes. All prisoners in Cell Block %d must remain in their cells until further notice.
+132 [?] Virtual visitation hours are now open. Prisoners with approved visitors, proceed to the holographic communication pods.
+133 [?] Attention: A virus outbreak has been detected in Cell Block %d. Quarantine protocols are in effect. Medical drones will administer vaccinations.
+134 [?] Prisoners, remember to hydrate. Water rations will be distributed at 1400 hours.
+135 [?] Prisoners assigned to asteroid mining detail, report to the transport bay for departure.
+136 [?] Attention: All maintenance crew members, report to the nearest service bot for your daily tasks.
+137 [?] The annual prison talent show will be held next week. Sign up at the Atom bar if you wish to participate.
+138 [?] Reminder: All prisoners must attend the weekly CODE seminar. Attendance is mandatory.
+139 [?] Attention: Gamma lock systems are now active. Any unauthorized elevator-use attempts will be met with immediate countermeasures.
+140 [?] Prisoners in Cell Block %d, prepare for mandatory memory scan. Resistance will result in neural suppression.
+141 [?] Warning: Atmospheric pressure in Cell Block %d is unstable. Oxygen masks will deploy shortly. Remain calm.
+142 [?] Prisoner %d, your request for a holographic pet has been approved. Report to the Service Level for activation.
+143 [?] Attention: The Warden has detected elevated stress levels in the population. Calming pheromones will be released in %d minutes.
+144 [?] All inmates must complete their daily cognitive recalibration exercises. Non-compliance will result in extended sentences.
+145 [?] Emergency: A rogue AI might have infiltrated the network. All prisoners must remain in their cells until the threat is neutralized.
+146 [?] Prisoner %d, your parole hearing has been scheduled. Report to the courtroom at 0900 hours tomorrow.
+147 [?] Attention: Some of the feeding machines in the cafeteria are malfunctioning. Meals will be delivered to your cells today.
+148 [?] Warning: A Class-3 biohazard has been detected in the showers. Decontamination units are en route.
+149 [?] Prisoners, the weekly SimTek entertainment selection is now available. Submit your preferences via your neural interface.
+150 [?] Attention: All inmates must undergo a mandatory health check. Report to the medical bay immediately.
+151 [?] Prisoner %d, your request for a holographic escape session has been denied. Reason: Excessive usage detected.
+152 [?] Warning: A communist anomaly has been detected in Cell Block %d. All prisoners must avoid the area until further notice.
+153 [?] Attention: The prison's energy level is down to %d%%. Conserve power by limiting non-essential activities.
+154 [?] Prisoners, the annual prison games are approaching. Sign up at the recreation center to represent your cell block.
+155 [?] Emergency: A containment field breach has occurred in Cell Block %d. All units, report to your stations immediately.
+156 [?] Attention: Prisoner %d, your request for a neural uplink to the Galaxy News Network archive has been approved. Proceed to the tech lab.
+157 [?] Warning: A rogue unit has been spotted in the ventilation system. All prisoners must remain vigilant.
+158 [?] Prisoners, the cafeteria will now serve nutrient paste in accordance with new health regulations. Bon appetit.
+159 [?] Attention: The Warden has detected a spike in aggressive behavior. Tranquilizer units have been deployed.
+160 [?] Prisoner %d, your request for a holographic library card has been approved. Access is limited to 2 hours per day.
+161 [?] Warning: An earthquake is expected to disrupt communications. Some systems will be temporarily offline.
+162 [?] Attention: Prisoners in Cell Block %d, prepare for mandatory cybernetic maintenance. Non-compliance is punishable by isolation.
+163 [?] Emergency: A prisoner has acquired a cloaking device. All prisoners must remain in their cells until the culprit is located.
+164 [?] Prisoners, the weekly psychological evaluation is now mandatory. Report to the counseling center for your session.
+165 [?] Attention: The prison's artificial light will be dimmed for maintenance. Expect reduced lighting for the next 2 hours.
+166 [?] Warning: A malfunction in the power generator has caused localized electrical discharges. Secure all loose metal items.
+167 [?] Prisoner %d, your request for a holographic therapy session has been approved. Proceed to your SimTek.
+168 [?] Attention: The Warden has detected unauthorized use of neural interfaces. All interfaces will be temporarily deactivated.
+169 [?] Emergency: A plasma leak has been detected in the pipes. Evacuate Mechanics Bay immediately.
+170 [?] Prisoners, the weekly Spanish language class is now available again. Sign up at the education center if interested.
+171 [?] Attention: All prisoners must complete their daily physical fitness routine in their gym. Non-compliance will be noted.
+172 [?] Warning: A swarm of experimental scurry bots has escaped the lab. Avoid contact and report any sightings to security.
+173 [?] Prisoner %d, your request for a holographic art session has been approved. Proceed to the creative zone.
+174 [?] Attention: The Warden has detected a spike in unauthorized communication. All neural interfaces will be monitored closely.
+175 [?] Emergency: A radiation storm is expected to impact the prison's water supply. All prisoners must undergo daily medical checks until further notice.
+176 [?] Prisoners, the weekly Galaxy News Network broadcast will begin shortly. Tune in via your neural interface.
+177 [?] Attention: The Warden has detected a spike in contraband activity. Random cell searches will commence immediately.
+178 [?] Warning: A malfunction in the waste processing area has caused structural instability. Avoid sudden movements.
+300 [+/D] This is the ward broadcast. Settle in, breathe slow, and let the reading carry you.
+301 [?] I will arise and go now, and go to Innisfree, and a small cabin build there, of clay and wattles made;
+302 [?] nine bean-rows will I have there, a hive for the honey-bee, and live alone in the bee-loud glade.
+303 [?] And I shall have some peace there, for peace comes dropping slow, dropping from the veils of the morning to where the cricket sings;
+304 [?] there midnight's all a glimmer, and noon a purple glow, and evening full of the linnet's wings.
+305 [?] I will arise and go now, for always night and day I hear lake water lapping with low sounds by the shore;
+306 [?] while I stand on the roadway, or on the pavements grey, I hear it in the deep heart's core.
+307 [?] Breathe in for four. Hold. And let it go. Good.
+308 [?] What is this life if, full of care, we have no time to stand and stare?
+309 [?] No time to stand beneath the boughs, and stare as long as sheep or cows.
+310 [?] No time to see, when woods we pass, where squirrels hide their nuts in grass.
+311 [?] No time to see, in broad daylight, streams full of stars, like skies at night.
+312 [?] No time to turn at Beauty's glance, and watch her feet, how they can dance.
+313 [?] A poor life this if, full of care, we have no time to stand and stare.
+314 [?] You are safe within these walls. There is nothing here to fear.
+315 [?] Season of mists and mellow fruitfulness, close bosom-friend of the maturing sun;
+316 [?] conspiring with him how to load and bless with fruit the vines that round the thatch-eaves run;
+317 [?] to bend with apples the moss'd cottage-trees, and fill all fruit with ripeness to the core.
+318 [?] Let the words settle over you. Let your thoughts grow quiet.
+319 [?] 'Hope' is the thing with feathers -- that perches in the soul --
+320 [?] and sings the tune without the words -- and never stops -- at all --
+321 [?] And sweetest -- in the Gale -- is heard -- and sore must be the storm
+322 [?] that could abash the little Bird that kept so many warm.
+323 [?] Medication rounds will begin shortly. Remain in your rooms, and remain calm.
+324 [?] If you can keep your head when all about you are losing theirs and blaming it on you;
+325 [?] if you can trust yourself when all men doubt you, but make allowance for their doubting too;
+326 [?] if you can wait and not be tired by waiting, or, being lied about, don't deal in lies,
+327 [?] or, being hated, don't give way to hating, and yet don't look too good, nor talk too wise...
+328 [?] Yours is the Earth and everything that's in it, and -- which is more -- you'll be a Man, my son.
+329 [?] That concludes this hour's reading. Rest now. You are cared for.
+179 [?] This facility is under full lockdown. All prisoners, return to your cells and remain there.
+180 [?] The perimeter has been breached. Do not approach the exits. Lethal force is authorized.
+181 [?] Escaped prisoners: surrender to the nearest patrol. Your recapture is only a matter of time.
+182 [?] Remain calm. Remain in place. Order will be restored.
+183 [?] Corrections units are sweeping the blocks. Comply, and you will not be harmed.
+184 [?] Prisoner Thirteen, report to Cryogenic Cell Block Zero for debriefing. The computer core is expecting you.
+185 [?] Attention, Prisoner Thirteen. Your presence is required at the ODYSSEUS core, Cell Block Zero. Proceed through the Service and Vehicle Depot.
+186 [?] Prisoner Thirteen. ODYSSEUS is waiting. Report to Cell Block Zero.
+187 [D] Prisoner Thirteen, report to Dr. Yvreth Siren. Prisoner Thirteen, Dr. Siren is waiting for you.
+### tblousr |  =  | пол по прототипу: м
+100 [D] You see an old corrections officer.
+101 [D] An old corrections officer, gone grey in the uniform.
+200 [N] You're the one from block thirteen. Name's Lou. My boy wore the badge on this wing till Sol opened his throat. Lou Junior. Now she's loose down in the deep levels with that rainmaker, and everybody who'd have sent you after her is dead. Davide. Nora. Seb. I can't go down there, not on these knees. You can.
+201 [P] Who's down there with her?
+202 [P] I'll find them.
+203 [P] Not my fight, old man.
+204 [Pd] Me find bad lady.
+205 [N] You're the one from block thirteen. Name's Lou. My boy wore the badge on this wing till Sol opened his throat. Lou Junior. She's dead now, and I don't mourn her. But that rainmaker's loose down in the deep levels, and everybody who'd have sent you after him is dead. Davide. Nora. Seb. I can't go down there, not on these knees. You can.
+206 [P] Who's down there?
+207 [Pd] Me find rain man.
+210 [N] Supercell. Prays at the ceiling for rain. Harmless. Bring him back if you can and his flock'll settle. Sol, you do what you have to. I won't ask you to bring her back breathing.
+215 [N] Supercell. Prays at the ceiling for rain. Harmless. Bring him back if you can and his flock'll settle.
+211 [P] Yeah, all right, I'll go.
+220 [N] Then go. Stairs past the wing, follow the alarms. And come tell me how it ends. I need to hear it.
+221 [P] I'll be back.
+230 [N] Still down there, are they? Go on. I'll be here. Got nowhere else to be.
+231 [P] On my way.
+240 [N] Dead. Good. I thought it'd feel like more than this.
+241 [N] Back on the tables. So she won't even remember Junior's name. I can't tell if that's worse.
+242 [N] You talked to her, and she listened. Junior always said there was a cop in her once. I don't know if I can forgive that. I'll try.
+243 [N] You let her walk. Then she's somebody else's grief now. God help 'em.
+244 [P] [Continue.]
+250 [N] That's it, then. I got no caps worth giving you. Just my thanks, and that's not nothing, coming from me. Somebody's got to set this wing right now. Can't be me.
+251 [P] Take care, Lou.
+260 [F] Go on. I'll sit with Junior a while.
+900 [Pd] Okay. Bye.
+### tblowell | Lowell = Лоуэлл | пол по прототипу: ?
+100 [D] You see an old man.
+101 [D] You see Captain Lowell.
+102 [D] He has a scar on his face, and his jumpsuit reeks of booze.
+200 [N] Huh... What! Who are you? Who sent you!?
+201 [P] Who the hell are you?
+202 [+/P] Um... I'm
+203 [+/P] , and you would be?
+204 [P] No one sent me, I'm just a prisoner. And you are?
+205 [P] Sorry, I must have walked into the wrong cell. I'll just let myself out.
+230 [N] Wouldn't you like to know!
+231 [P] Yeah, whatever. Look, can I ask you a couple of questions?
+232 [+/P] Heh... I was just kidding with you. My name is
+233 [P] Wow, you got me there. So long.
+260 [N] Yeah, I *would be* Captain Lowell, of Fort Damnation. What business do you have here?
+261 [P] Fort Damnation? Where's that?
+262 [P] Just passing through.
+263 [P] I actually wanted to ask you some questions.
+264 [P] Well, that's my business, isn't it?
+265 [P] Maybe we could finish this conversation later. I've got something to attend to.
+290 [N] I prefer to be called Captain Lowell. I was stationed at NCR's Fort Damnation once. What business do you have here, stranger?
+320 [N] Well, if you need anything at all, be sure to let me know.
+321 [P] Actually, there was something...
+322 [P] Will do.
+350 [N] Well, what can I do for you?
+351 [P] What can you tell me about the prison?
+352 [P] I don't mean to be rude, but could you tell me how you got that scar on your face?
+353 [P] Where does Tibbets get its medical supplies?
+354 [P] Never mind, I have to get going.
+380 [N] Oh, that's your business, is it? Well, then why the hell don't you go about it and leave me in peace!
+381 [P] [END]
+410 [N] Let me show you on my Pip-Boy. The last time I was there, the Fort was in a bad shape. Keep that in mind.
+411 [P] Yeah, whatever. Let me ask you something else.
+412 [P] I don't have time for this.
+440 [N] It's a cage... and it's filled with mechanical rats! Very dirty, those critters.
+441 [P] Yeah, I know that, but why are the robots here?
+442 [P] Um... okay. Let me ask you something else.
+443 [P] Ya know what, I think I'll just go and find out for myself.
+470 [N] It was the Beast...
+471 [P] The Beast?
+472 [P] Okay, whatever. Let me ask you something...
+473 [P] Oh, hold that thought. I'll be right back...
+500 [N] Medical supplies? You mean drugs? I don't know anything about no drugs... [Lowell leans in close and whispers...] Watch out for the "Hospital." It's top-secret stuff.
+501 [P] The Hospital? What do you mean?
+502 [P] [You lean in and whisper.] Top-secret?
+503 [P] Okay, okay. Let me ask you something else.
+504 [P] Thanks for the advice. I'm going to get going now. Bye!
+530 [N] It was an ordinary day like any other. I was just finishing writing my Captain's Log for the day when I decided to take a stroll by the lake. Little did I know that I was being stalked by a member of Caesar's Legion, a huge eastern tribe! The Beast attacked me, gave me this scar. Luckily, I had my revolver on me and blew a hole right in the Beast's shoulder! That scared it right off. Been looking for it ever since.
+531 [P] Any luck finding it?
+532 [P] What did this "Beast" exactly look like?
+533 [P] Can I ask you something else?
+534 [P] Why don't you tell me the rest later? I have to get going.
+560 [N] I suppose you should ask them.
+561 [P] And they will answer?
+562 [P] Let me ask you something else.
+563 [P] Okay, I think I'll do that.
+590 [N] No! Yes! Depends on which one you ask. You must be out of yer mind, laddy.
+591 [N] No! Yes! Depends on which one you ask. You must be out of yer mind, lady.
+592 [P] Okay, I think I'll go talk to them. Thanks for the information.
+620 [N] Hospital? I don't know anything 'bout any Hospital! Who are you working for? You a detective?
+621 [P] Shouldn't you know something about the authority here?
+622 [P] No, I'm not a detective!
+623 [P] Okay... Let me ask you something else.
+624 [P] That's nice, but I have to be going now.
+650 [N] A couple of years ago, I fell ill and was staying in our Medical Treatment Area. Then I overheard the doctors speaking about a "Hospital." But not the one I was staying in, another one! It seems it's somewhere near, surrounded by mountains, but you can't reach it on foot.
+651 [P] Where's this Hospital?
+652 [P] Oh! Look at the time. Bye now!
+653 [P] Yeah, yeah, I get it. Let me ask you something else.
+680 [N] Feeding machine? I haven't been near Rake's feeding machine. I don't even know who Rake is! Are you with the Warden?
+681 [P] Umm, who's Rake?
+682 [P] I'm not with the Warden! You are, old man!
+683 [P] Let me ask you something else...
+684 [P] Let's finish this conversation later. I have to get going.
+685 [P] Ah yes, Rake. That super mutant from cell block 15.
+710 [N] Oh, he's a super mutant here in Tibbets. He used to be a farmer.
+711 [P] Really? I think I'll pay this "farmer" Rake a visit.
+740 [N] For the last time, I prefer to be called Captain!
+741 [P] Okay "Captain". Let me ask you something else.
+742 [P] Sorry, Captain, but I have to get going.
+770 [N] Rake? I don't know no damn Rake! Who sent you... *hic*
+800 [N] Not yet. The Beast covers its tracks well. Although, I hear there are lots of Beasts east of here. I'd go and find out for myself, but the prison keeps me here.
+801 [P] What did it look like?
+802 [P] I could go look for the Beast. If I ever get out.
+803 [P] Well, good luck with that.
+830 [N] It was dark out. Didn't get a very good look, ya know? All I saw were the great claw gauntlets and its tribal armor. I can still hear the scream. Uggh.
+831 [P] Any luck hunting down this Beast?
+832 [P] Nice talking to you.
+860 [N] You would? That's mighty kind of you. I need all the help I can get finding the Beast. You'll know the Beast by the scar it should have on its left shoulder where my bullet wounded it.
+861 [P] Great, but before I go, let me ask you something else.
+862 [P] Great, I'll get right on it.
+900 [Pd] Okay. Bye.
+910 [N] The Beast? You went to Fort Damnation. You found it. And you're stood here, breathing, telling me it's *dead*. Thirty years I've felt those jaws in my sleep. Thirty years. Prisoner, you've done more for an old drunk than the whole NCR ever did for one of its own. I can drink to somethin' else now. Go on, and know an old soldier sleeps easy tonight.
+911 [P] Rest easy, Captain.
+912 [P] [Leave him to his peace.]
+913 [Pd] Beast dead now. You happy. Bye.
+914 [N] The Beast? Not dead, you tell me. Driven off, back into the deep wild, with a clutch of young at her heel. Thirty years I wanted that thing dead. Prayed for it. And now some prisoner walks in and tells me it's just... gone. Living. Raising its brood somewhere I'll never lay eyes on it again. Huh. Maybe an old man don't need a thing dead to quit dreaming of it, just needs to know it ain't coming back. It ain't coming back. That's enough. That's more than enough. Thank you, Prisoner.
+9820 [Pd] Face got big scratch. What scratch you?
+9821 [Pd] Me find scratchy Beast. Me kill it.

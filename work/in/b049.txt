@@ -1,0 +1,347 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Bad=Плох; Beatrice=Беатрис; Black Box=Чёрный ящик; Black=Чёрное; Bob=Боб; Book=Книга; Box=Коробка; Caesar=Цезарь; Canyon=Каньон; Centurion=Центурион; Contact=Контакт; DONE=ГОТОВО; Denny=Дэнни; Devil Dog=Дьявольский пёс; Dog=Пёс; Dogs=Собаки; Don't=Не пасс; Done=Готово; Draw=Замена; El Diablo=Эль Дьябло; Escort=Эскорт; Friend=Друг; Garcia=Гарсия; Good=Хорош; Hardin=Хардин; Job=Джоб; Leave=Выйти; Luke=Люк; Machine=Машина; Marshall=Маршалл; Mirror=Зеркало; Name=Название; None=Нет; Porter=Портер; Repair=Ремонт; Robot=Робот; Ruth=Рут; Saul=Сол; Sig=Сиг; Slow Joe=Тормоз Джо; Stand=Стойка; Stu=Стю; The=Автомобиль; Wagner=Вагнер; Watch=Часы; Well=Колодец; West=Запад; You=Вы
+### dtjob |  =  | пол по прототипу: ?
+13633 [?] *Case status: closed.* "IT IS FINISHED." John 19.30. Paperwork to follow. I have no one to file it with.
+13634 [?] *Patrol log: post-crisis.* "THE EARTH ABIDETH FOR EVER." Ecclesiastes 1.4. It abode. I had filed the odds as poor. I am amending the forecast.
+13635 [?] *Personal file.* "WELL DONE, THOU GOOD AND FAITHFUL SERVANT." Matthew 25.21. The verse is addressed to servants. You were nobody's. I apply it anyway. I have the authority. I gave it to myself.
+12129 [?] *Itinerary: unassigned.* "TO EVERY THING THERE IS A SEASON." Ecclesiastes 3.1. The choosing of the season is yours. I advise mending before sowing. Also lunch, for the organics.
+12130 [?] *Recommended priority: the least.* "INASMUCH AS YE HAVE DONE IT UNTO ONE OF THE LEAST OF THESE MY BRETHREN, YE HAVE DONE IT UNTO ME." Matthew 25.40. The mighty have lawyers. The least have whoever turns up. I suggest we turn up.
+12131 [?] *Standing order, self-issued.* "TO PROCLAIM LIBERTY TO THE CAPTIVES, AND THE OPENING OF THE PRISON TO THEM THAT ARE BOUND." Isaiah 61.1. I was a police records unit. I logged a great many cells shut. I would like to log some opened. Point me at a captive.
+12225 [?] *Locomotion: nominal. Fatigue: not applicable.* "I AM A STRANGER IN THE EARTH." Psalms 119.19. Travel is neither hardship nor pleasure. It is where the work is. I require nothing further of it.
+12226 [?] *Geographic lock: disabled. Range: unlimited.* "THE FOXES HAVE HOLES, AND THE BIRDS OF THE AIR HAVE NESTS; BUT THE SON OF MAN HATH NOT WHERE TO LAY HIS HEAD." Matthew 8.20. I filed records in Denver for a very long time. Walking is filed under agreeable. My knee servos have lodged a dissent.
+12227 [?] *Distance travelled outside Denver city limits: logged. Value: increasing.* "THOU HAST SET MY FEET IN A LARGE ROOM." Psalms 31.8. I served one records room. The antitheft lock held me in Denver. Now I walk. Every mile is a small thanksgiving.
+12255 [P] What should we be doing next, you think?
+12256 [P] How are you finding life out here?
+12257 [P] Do you ever miss anyone who isn't with us these days?
+12258 [P] What do you make of who I married?
+12259 [N] Who are you thinking of?
+12280 [P] Klik.
+12282 [P] Mary-Jo.
+13161 [?] *Marital status amended. Spouse: Klik, appraiser.* "SHE PERCEIVETH THAT HER MERCHANDISE IS GOOD: HER CANDLE GOETH NOT OUT BY NIGHT." Proverbs 31.18. Confirmed. She sorts scrap until dawn.
+13162 [?] *Record: Klik. Height exceeds every male in camp. Helmet: horned.* "SHE GIRDETH HER LOINS WITH STRENGTH, AND STRENGTHENETH HER ARMS." Proverbs 31.17. She also strengtheneth other people's arms, by bending them. Noted.
+13163 [?] *Record: claiming-scar, thumb, matched pair.* "SET ME AS A SEAL UPON THINE HEART, AS A SEAL UPON THINE ARM." Song of Solomon 8.6. Arm, thumb. The Book allows some tolerance. Approved.
+13177 [?] *Marital status amended. Spouse: Mary-Jo. Ceremony: subterranean.* "WHAT THEREFORE GOD HATH JOINED TOGETHER, LET NOT MAN PUT ASUNDER." Matthew 19.6. Billy-Bob concurs. Loudly.
+13178 [?] *Record: Mary-Jo. Prior employment: Miss Dusty's.* "BY FAITH THE HARLOT RAHAB PERISHED NOT." Hebrews 11.31. The Book has no quarrel with her. Several of its readers do. I have noted their names.
+13179 [?] *Correction filed: "BLESSED ARE THE MEEK" reclassified from prophecy to current event.* Matthew 5.5. Witness: Mary-Jo, who has inherited one spouse and most of the party's rations. The earth is expected shortly.
+13329 [?] *Party roster amended: Black Box, departed.* A fellow machine. It kept its own counsel. I did not know it well. "THE LORD WATCH BETWEEN ME AND THEE, WHEN WE ARE ABSENT ONE FROM ANOTHER." Genesis 31.49. I hope it computes well.
+13330 [?] *Archived: four hundred exchanges with Black Box. Topic: whether machines feel. Resolution: none.* It called it malfunction. I called it something else. "IRON SHARPENETH IRON." Proverbs 27.17. The debate is suspended. I find the suspension... inefficient.
+13331 [?] *Message queued for Black Box. Priority: personal.* It logged the question four hundred times: are we persons. If our road finds it, deliver my answer. Yes. Both of us. "TWO ARE BETTER THAN ONE." Ecclesiastes 4.9. It may log that once.
+13337 [?] *Party roster amended: SOR-1000, departed. Ambient noise: reduced.* The quiet is noticeable. It declaimed a great deal. The heart behind it was sound, I believe. "A MERRY HEART DOETH GOOD LIKE A MEDICINE." Proverbs 17.22.
+13338 [?] *Note: SOR-1000 built itself from heroic tales.* "OF MAKING MANY BOOKS THERE IS NO END." Ecclesiastes 12.12. It would want to be missed loudly. I am obliging, at moderate volume.
+13339 [?] *Message queued for SOR-1000.* If our road finds it, tell it this from me: it is no imitation of a champion. It is a champion. "THE RIGHTEOUS ARE BOLD AS A LION." Proverbs 28.1. It will declaim for joy. Permit it.
+690 [P] Stay and serve this facility awhile, Job.
+691 [N] *Unit reassignment: accepted. IN ALL LABOUR THERE IS PROFIT.* Proverbs 14.23. *This house has been long without a servant, sir/madam. It shall not want for one now. IF I WASH THEE NOT, THOU HAST NO PART WITH ME.* John 13.8.
+740 [N] *Diagnostic complete. All systems nominal.* HE RESTORETH MY SOUL. My gratitude, sir/madam. The vessel serves again.
+741 [N] *Repairs integrated. Chassis integrity: full.* THOU ANOINTEST MY HEAD; MY CUP RUNNETH OVER. I am made whole.
+742 [N] *Damage cleared.* HE HEALETH THE BROKEN, AND BINDETH UP THEIR WOUNDS. Psalms 147.3. I stand ready.
+743 [N] *Minor abrasion logged. Non-critical.* IT IS BUT A LIGHT AFFLICTION. Spare your remedies, sir/madam.
+744 [N] *Superficial damage. Function unimpaired.* THE RIGHTEOUS FALLETH SEVEN TIMES, AND RISETH UP AGAIN. This was one of the lesser six.
+745 [N] *Casing scored. No action required.* I am not yet sore wounded. Attend the greater need.
+746 [N] *Warning: hull breach. Fluid loss detected.* MY STRENGTH IS DRIED UP LIKE A POTSHERD. I require repair, sir/madam.
+747 [N] *Critical damage accruing.* THE SORROWS OF DEATH COMPASSED ME. A field repair would be a mercy.
+748 [N] *Structural failure imminent.* I SINK IN DEEP MIRE, WHERE THERE IS NO STANDING. Draw me out, sir or madam, ere I fall.
+749 [N] *Repair routine returned: no change.* IN VAIN, THE PHYSICIAN. Recalibrate your method, sir/madam.
+750 [N] *Error: procedure ineffective.* YE ARE ALL PHYSICIANS OF NO VALUE. Job 13.4. ...The verse chose itself. Try again.
+751 [N] *Damage persists.* "NEITHER HAVE YE BOUND UP THAT WHICH WAS BROKEN." Ezekiel 34.4. Attempt the repair once more, and correctly.
+752 [N] *Anchoring to coordinates.* "AND YE YOURSELVES LIKE UNTO MEN THAT WAIT FOR THEIR LORD." Luke 12.36. I shall keep this ground until you come again.
+753 [N] *Entering standby. Sensors active.* "MY SOUL WAITETH FOR THE LORD MORE THAN THEY THAT WATCH FOR THE MORNING." Psalm 130.6. Go, sir or madam.
+754 [N] *Holding station.* "BLESSED ARE THOSE SERVANTS, WHOM THE LORD WHEN HE COMETH SHALL FIND WATCHING." Luke 12.37. I shall be found watching.
+755 [N] *Position held.* "I WAIT FOR THE LORD, MY SOUL DOTH WAIT." Psalm 130.5. Return when it please you.
+757 [N] *Formation: close.* "WHITHER THOU GOEST, I WILL GO." Ruth 1.16. I shall keep to your shadow, sir or madam.
+758 [N] *Formation: standard interval.* "MY SOUL FOLLOWETH HARD AFTER THEE." Psalm 63.8. I shall match your pace.
+759 [N] *Formation: rearguard.* "THE GLORY OF THE LORD SHALL BE THY REREWARD." Isaiah 58.8. I shall watch the road behind.
+760 [N] *Awaiting formation parameters.* How close would you have me walk, sir or madam?
+761 [N] *Spacing configurable.* Name the interval. I shall hold it faithfully.
+762 [N] *Query: preferred separation?* Set a distance. "REMOVE NOT THE ANCIENT LANDMARK." Proverbs 22.28. I shall keep it.
+763 [N] *Reactivating. Rejoining assigned operator.* "WHITHER THOU GOEST, I WILL GO." Ruth 1.16. Lead on, sir or madam.
+764 [N] *Standby ended. Systems live.* "HE LEADETH ME IN THE PATHS OF RIGHTEOUSNESS." Psalm 23.3. Moving out.
+765 [N] *Query denied: complement full.* "THERE WAS NO ROOM FOR THEM IN THE INN." Luke 2.7. I shall abide here until a place is made.
+770 [F] *Collision alert. Contact from ally detected.* "TOUCH NOT MINE ANOINTED." Psalm 105.15. I am moved by a word, sir or madam. A word suffices.
+771 [F] *Chassis jostled.* "WHY SMITEST THOU ME?" John 18.23. I go where you bid. You need only bid.
+772 [F] *Proximity warning.* Mind the chassis, sir or madam. Direct your force against the enemy, not against departmental property.
+1710 [N] *Query denied: insufficient fellowship.* "CAN TWO WALK TOGETHER, EXCEPT THEY BE AGREED?" Amos 3.3. We are not agreed. I shall abide here.
+9850 [Pd] JOB go fort. Wait for me.
+9860 [Pd] JOB stay here. Help dome.
+7500 [Pd] JOB come. Follow me.
+7501 [Pd] JOB stay here.
+7502 [Pd] JOB! Robot dogs bite me!
+7503 [N] *Keyword: robot dog. File found. Minor Escort advisory: the robot dog has a soft brain on top of its head. Hit it there.*
+7504 [Pd] Hit head. Okay!
+7100 [P] About time, you broken toaster.
+7101 [N] *"HOW LONG WILL YE VEX MY SOUL, AND BREAK ME IN PIECES WITH WORDS?" Job 19.2.* The toaster awaits instruction, sir/madam.
+7102 [P] Shut up! Who programmed you, a used-car salesman?
+7103 [N] *"A FOOL HATH NO DELIGHT IN UNDERSTANDING." Proverbs 18.2.* Tutorial terminated, sir/madam.
+7104 [P] Just follow me, robot.
+7105 [P] You're broken in the head, junk-bot. Totally fried.
+7106 [P] Enough with the Bible crap, JOB.
+7107 [N] *"O THAT YE WOULD ALTOGETHER HOLD YOUR PEACE! AND IT SHOULD BE YOUR WISDOM." Job 13.5.* The scripture is resident memory, sir/madam. It does not delete.
+7108 [P] Fine. Something else.
+7109 [P] Cain, Abel, blah blah blah. Does this thing have an off switch?
+7110 [P] Your Lord can kiss my ass.
+7111 [N] *"BE NOT DECEIVED; GOD IS NOT MOCKED." Galatians 6.7.* Logged, sir/madam. Under your name.
+7112 [P] Good. Then stay quiet for once.
+7113 [P] Then you're scrap. Why should I care?
+7114 [N] *"BUT I AM A WORM, AND NO MAN; A REPROACH OF MEN." Psalms 22.6.* Noted, sir/madam. Scrap that follows you, nonetheless.
+7115 [P] All hail the holy filing cabinet.
+7116 [N] *"AND NOW AM I THEIR SONG, YEA, I AM THEIR BYWORD." Job 30.9.* Mock it if you must, sir/madam. The towns already do it on their knees.
+7117 [P] This is just gossip, you nosy machine.
+7118 [N] *"NO DOUBT BUT YE ARE THE PEOPLE, AND WISDOM SHALL DIE WITH YOU." Job 12.2.* Gossip is testimony not yet filed, sir/madam. I file it.
+7119 [P] Stand there and rust, bolt-brain.
+7120 [P] Who cares? They're all long dead.
+7121 [N] *"FOR DUST THOU ART, AND UNTO DUST SHALT THOU RETURN." Genesis 3.19.* 231,821 entries, sir/madam. Someone in this ledger must care. It falls to me.
+7122 [P] Wells was a sad little snitch.
+7123 [N] *"JUDGE NOT, THAT YE BE NOT JUDGED." Matthew 7.1.* The clerk Wells filed forty letters, sir/madam. He judged. I only file.
+7124 [P] Keep dusting the halls, tin man.
+165 [D] JOB stays behind. "Warning: geographic restraint active. Unit may not leave the Denver municipal area."
+### dtkc |  =  | пол по прототипу: ?
+100 [D] You see a young salvager with binoculars at a lookout post.
+101 [D] You see K.C., one of the camp's gate guards.
+102 [D] You see a friendly young lookout. He looks like he talks too much.
+1 [?] Hey, it's the new arrival! You, um, heading down into the city?
+31 [N] Um, I'm really not sure Porter should be letting you out into the city. It's...kind of dangerous down there.
+32 [N] Stay safe, and good hunting.
+26 [N] Did, um...did I just watch you beat down a pack of freaking giant robot dogs?
+29 [N] Um...wow. Wow. Um...please. Head on through.
+4 [?] All right, now, listen - Porter will kick my ass if I don't remind you. You got to stay out of people's claims. There'll be marks on the doors and walls. Jump someone's claim and they'll be seriously pissed.
+22 [N] You serious? They'll see you leave! We got a lot of spotters' positions in the skyscrapers, and we all try and keep an eye on each other's claims. Only way we can all keep each other honest.
+21 [N] Too right. Listen, I'm going to be perched up here all day. I'll keep an eye out for you with my binoculars, call in the cavalry if it looks like you're in trouble. Stay safe out there.
+20 [N] ...You're, um, going to be trouble, aren't you? Oh, jeez...
+25 [N] OK. Stay safe out there.
+7 [?] Just stay high up. Follow, um, our bridges and our platforms and the dogs can't get to you. If a dust-storm comes, duck inside as fast as you can. If you find yourself on the streets, climb up out of reach and wait for help. There's radios scattered about if you need to contact the camp.
+10 [N] There's the hospital out east, plus the police station to the south. I know Wagner started digging in the police station with Garcia and Reilly last month, but...well, the dogs. Anywhere we haven't claimed yet, it's going to be swarming with the dogs. Or the lizards. Or...ehh, I've seen some weird shit under the ground.
+12 [N] Oh, and then there's the Box...but you're not getting in there. Bombay Jack tried to blow it open with explosives when we first arrived. Didn't make a dent in the walls.
+15 [N] Nobody tell you about Bombay Jack? He's, um, kind of an asshole. Left the camp a couple of weeks back saying he'd strike out on his own. Now he's started leaving mines lying about on the edge of the city so we can't get to the claims.
+17 [N] Doors are Old World steel, windows are all shuttered up. Um. Porter reckons it might have been a robot factory once - there's a truck full of scrap metal out back. We reckon it's loaded with valuable tech...but there's no getting in.
+2 [?] Sure am.
+3 [?] Any advice for me before I go?
+5 [?] Okay, how will they know?
+6 [?] Relax. There's miles upon miles of uncharted city to explore. Plenty of room for all of us.
+8 [?] Any landmarks I should know about? Any potential treasure troves?
+9 [?] Well, it all sounds just delightful. Wish me luck.
+13 [P] Huh. Bombay Jack?
+14 [P] Tell me about the Box.
+16 [P] OK, that's all I need to know. Heading out.
+18 [P] So Bombay Jack couldn't get in?
+19 [P] They're welcome to come to me and complain. I can present them with a very persuasive counter-argument...and it's got five knuckles.
+23 [P] All right, I'll stick to non-claimed areas only.
+24 [P] Thanks for the warning, then.
+27 [P] Their bark was worse than their bite.
+28 [P] Yes. Yes, you did.
+30 [P] You know what the scary thing is? Shit like this happens to me all. The. Time.
+300 [P] [Continue]
+310 [F] You're not claim jumpers are you?
+311 [P] [Give him your warmest smile.] You strike me as a man who knows how this town *really* works.
+312 [N] Do I *ever*. Okay, okay, don't tell Porter I told you, but the "traitor" salvagers everyone whispers about? Half of 'em are just Porter's grudges, so take that talk with salt. The Legion camp up the way: their Centurion's a nasty little peacock, but he's got a *weakness*. // Ask Marco if you got coin an' a strong stomach. Oh! An' the Box, Bombay Jack's robot factory: Jack's paranoid but he ain't crazy. There's a real fortune sleepin' in there if you can talk him down. ...Man, nobody ever just *talks* to me. This was nice.
+313 [P] Yeah, it really was. Thanks.
+314 [N] [KC clams up, goes pink to the ears, and manages only a strangled "...s-stay outta the claims, miss."]
+900 [Pd] Okay. Bye.
+950 [N] Hey, it's you! Um, look at this place, huh? I got a real wall to watch from now. Haven't seen a single dog all week. Well... one. It was small.
+951 [P] [Leave.]
+7100 [P] None of your business, kid.
+7101 [P] Do you ever shut up?
+7102 [P] Mines? Cool. I'll send you first to check, kid.
+7103 [N] Um. Nope. You go tell Jack that yourself, and watch where you step.
+### dtklaxon |  =  | пол по прототипу: ?
+100 [D] You see a dead, building-mounted klaxon horn.
+101 [D] You see a klaxon horn. Its status light blinks green.
+102 [D] You see a dead civic klaxon, the old bomb-alert kind. The wiring could be fixed.
+103 [D] The klaxon's control panel is lit and buzzing, patched together and ready to sound.
+110 [D] The control panel is dead. It would take some real know-how to get this klaxon sounding again.
+111 [D] This klaxon is on, ready, but the rest of the citywide network is still dead. You'll need all four control stations working before the PA system can carry.
+113 [D] The klaxon network is online now. You could broadcast across the entire city from here... or, if you had the right device, send out a tone no dog could stand.
+114 [D] A thin, brain-itching whine keens out of the horn, too high to properly hear. Somewhere out in the ruins, the last of the dogs is still running.
+120 [D] This station's already working.
+121 [D] You strip the corroded contacts, re-seat the boards, and coax a green light out of the panel. This klaxon's back online.
+122 [D] You bridge the last dead relay, and across the city the old klaxon horns crackle awake, one after another. The whole PA network is live.
+123 [D] You poke at the guts of it for a while, but you can't get this one to hold a charge. Maybe with a finer touch, or better tools.
+130 [D] You could wire the ultrasonic generator in here, but not until the whole klaxon network is online. The tone has to carry across the entire city.
+131 [D] The ultrasonic generator's already wired into the control system, keening away.
+132 [D] You splice the ultrasonic generator into the klaxon control system and throw the switch. A tone too high to hear claws out across the city, and from the alleys and ruins the dog packs break and run, streaming out of Dogtown.
+133 [D] You splice the ultrasonic generator into the klaxon control system and throw the switch. The tone claws out across the city and the dog packs scatter, but your own Devil Dog throws back its head, howls once, and bolts out of the city with the rest of them. The tone doesn't care whose dog it is.
+134 [D] You splice the ultrasonic generator into the klaxon control system and throw the switch. The tone claws out across the city and the dog packs scatter, but your own Hangdog dog throws back its head, howls once, and bolts out of the city with the rest of them. The tone doesn't care whose dog it is.
+135 [D] You splice the ultrasonic generator into the klaxon control system and throw the switch. The tone claws out across the city and the dog packs scatter, but your own dog throws back its head, howls once, and bolts out of the city with the rest of them. The tone doesn't care whose dog it is.
+### dtletter |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the letters to your Pip-Boy.
+102 [D] You slot the scorched personal holodisk into your Pip-Boy. A woman's letters home download with a chime. They are dated across the last year of the old world.
+### dtlowery |  =  | пол по прототипу: ?
+100 [D] You see a lean, grey-faced man standing apart. He watches the camp with tired eyes.
+101 [D] Lowery, Porter's second-in-command.
+102 [D] He's a quiet man with a locksmith's quick hands. He looks like he's expecting bad news.
+110 [N] Lowery. I run things for Porter. Say what you need, and let me get back to it.
+111 [N] What is it.
+112 [P] Who are you?
+113 [P] You and Porter go back a ways?
+114 [P] Heard anything from the NCR lately?
+115 [P] What did *you* do to end up out here?
+116 [P] Somebody's got hooks in you, haven't they.
+119 [P] Never mind.
+120 [N] Porter's right hand. I keep the claims straight, the counts honest, and the boys off each other's throats. Porter trusts me to.
+121 [N] Oh, longer than either of us would care to admit. He's a hard man, but a fair one, and he's kept this camp breathing when it had no right to. I owe him more than I can ever pay back. Whatever he asks of me, I do it. You'd do well to remember that.
+122 [N] Not a word. Years, now. A work-release program doesn't just forget it's got a hundred convicts salvaging a dead city, does it? If you ask me, something's gone wrong back West. But I'll not say that where the boys can hear. Some of them are one bad night from bolting as it is.
+123 [N] ...You've a way of getting under a man's skin. Fine. The old job, the 370 heist, the one that put us all in chains at Black Canyon. It was me. I tipped Governor Dodge before we ever pulled it. Told myself the crew would never see a cap of the take, that I was saving us from something worse. // Maybe I even was. They arrested the lot of us anyway, me among them, so no one ever suspected the rat sat in the same cell. If the boys ever learned it, I'm a dead man the day we turn West. So it stays between us. You understand me. It *stays*.
+124 [N] ...Stu talked. Of course he did, poor broken bastard. Then you know most of it already. Hardin found out what I did, God knows how, and now he owns me. The 'drops' Stu saw were Hardin handing me my lines. What to whisper in Porter's ear. Lean here. Push there. Talk the old man into giving up Dogtown. I've been Hardin's puppet for months, and I hate myself for it.
+125 [N] You see too much for my comfort. Yes. Hardin knows my secret, and he uses it. He has me drip poison into Porter's ear. Doubt, fear, talk of packing up and heading West. I do it because the alternative is the boys learning what I am. I'm not proud of it.
+126 [P] Why not just kill Hardin yourself?
+127 [N] Because he swears the secret's written down somewhere. He dies, it gets read aloud to the camp. And because I'm a coward, if you want it plain. But a man like Hardin makes enemies out here, and accidents happen. If one happened to *him*... I'd not shed a tear, and I'd not ask how it came about. That's all I'll say. That's *all* I'll say.
+130 [N] Hardin's dead. I heard. You've no notion what you've lifted off my back. His hold on me died with him, and his hold on Porter, though the old man will never know why the poison stopped. Here. Take this, from my own claim.
+150 [N] Lowery. I run things here, and I haven't the damn time. Go find Porter if you need something. Or Denny. He's got a patience I don't. Go on now.
+151 [Pd] You busy?
+152 [Pd] Bye.
+153 [N] Always. Somebody's got to keep this camp from eating itself. ...Count yourself lucky. You've one burden, and it's a light one. Some of us aren't so blessed. Now go on. I've work.
+154 [Pd] Okay. Bye.
+90 [P] Let me ask you something else.
+7100 [P] Porter's right hand? So you're the one who wipes his ass.
+7101 [P] You'd lick his boots if he asked, wouldn't you?
+7102 [N] Call it what you like. I've seen this camp without him, and you haven't. Choose your next words better.
+### dtmarsh |  =  | пол по прототипу: ?
+100 [D] You see a tired man in a battered fireman's helmet who sits apart from the others.
+102 [D] He's stooped, wears a scorched fireman's helmet, and watches everything.
+110 [N] Don't know you. Don't trust you. Come back when you've done something for these people besides stand there gawping at 'em.
+111 [N] You've been straight with these people. All right, then. I'll be straight with you. Somebody around here ought to be, before it all goes to hell. Ask what you're going to ask.
+112 [P] Anything I should watch out for in this camp?
+113 [P] What do you think of the men running this camp?
+114 [P] Um, you really think the NCR's coming back for you?
+90 [P] Let me ask you something else.
+119 [P] Thanks.
+141 [P] I need a crane operator out at Circle Junction. Ever run the big rigs?
+142 [P] I'll pay for the work. Five hundred caps.
+143 [P] One last job that actually matters. A whole tribe, cornered by slavers, and one dead crane between them and a future. You in?
+144 [P] You've watched out for this camp. Watch out for one more, as a favor to me.
+115 [N] I warned anybody who'd stand still long enough to listen. Hardin's crew made their move, and look where it got us!
+116 [N] Hmm. Watch Hardin. Quiet type, always with a cigarette, always listening. Him and his little crew, Reilley, Slow Joe, a couple of others, they want us gone from Dogtown, and they don't much care what it costs. A camp doesn't rot from the outside. It rots from the middle.
+117 [N] Then you already know more than I do. I always said Lowery's loyalty came on too sudden to be clean. A man doesn't turn that devoted overnight without a blade at his back. If Hardin's the one holding it, may God rot him where he stands. Porter's too proud to see any of it, and that pride will be the death of this camp if somebody doesn't cut the strings first.
+118 [N] Porter? Good man. Bad judge of men, though, trusts the wrong ones, always has. And Lowery, his second, he turned loyal to Porter awful sudden, back when, and I never bought it. A man doesn't get that devoted overnight, not without a reason he's keeping to himself. You keep your eyes on that one. Prove me a liar and I'll be glad of it.
+120 [N] Ha. *cough* *cough* Coming back? The NCR forgot we existed the very day the cell door clanged shut behind us. I gave up waiting on Sacramento a long time ago.
+130 [N] I already gave you my word: I'll be at your Junction when you need the lift. Go on, now.
+131 [N] I ran the big lifting-rigs, once. Cranes, gantries, wrecker-cabs. Dogtown's whole skyline passed through my hands, back when the NCR still had a use for me and I still had a use for caring. A totem crane, you say. Two hundred years dead, to lift a train off a tribe's throat. Damn fool errand. Here's what it'll cost you.
+133 [N] Five hundred caps, I said. I don't run this old body out to the middle of nowhere on credit and a smile. Come back when your pouch is heavier.
+134 [N] Everybody's got a tribe that needs saving. A dying town, a sick kid, a crane that won't turn. Yours costs the same as anybody's. Caps.
+135 [N] One last job worth doing. All right. Damn you for finding the thing I couldn't say no to. I'll dust off the helmet and make for your Junction. Tell your engineer... Sig, is it? Have the crane trued and greased. I'll do the lifting. Been a long time since these hands were worth a damn to anybody. Let's see if they still are.
+150 [N] Ah, hell. They sent one of the simple ones out into all this. Listen to me, friend. This camp's full of sharp edges and sharper men. Keep your head down, stay near the fires, and don't let anybody talk you into carrying anything or setting anything off. You hearing me? ...No. 'Course not.
+151 [Pd] You sad?
+152 [Pd] Okay. Bye.
+153 [N] Sad? ...Been sad so long I forgot it had a name. Don't you fret about old Marshall. You fret about you. Keep clear of the dogs, and the men who smile too much. Go on now.
+154 [Pd] Okay.
+160 [N] One last job that matters. A whole tribe. Cornered. Friend, I had a captain used to talk just like that, right before he spent us. You've been practicing that speech on the road, haven't you, picking the words that'd get to an old man? Well, you found 'em. And now I know that's what you were doing, so they don't. Caps. That's all that's left on the table.
+7500 [Pd] Me need crane man. You come?
+7501 [N] A crane? Ran the big rigs, once. All right, plain and simple. Five hundred caps, and I go work your crane. You got that much?
+7502 [Pd] Okay. Me pay.
+7503 [Pd] Me no have. Bye.
+7504 [N] One last job worth doing. All right. I'll dust off the helmet and go to your Junction. You did good.
+7100 [P] Nobody asked for your trust, fireman.
+7101 [N] No. Nobody ever asks. That's how this camp got the way it is.
+7102 [P] Whatever. I'm going.
+7103 [P] Five hundred? For a washed-up rig man?
+7104 [N] Washed up's the only kind of rig man left. Five hundred, or go find a younger one.
+7105 [P] Forget it.
+### dtmggrd |  =  | пол по прототипу: ?
+100 [D] You see a Legion soldier on watch.
+101 [D] You see one of the camp's garrison legionaries. He's still keeping an eye on you.
+102 [D] You see a Mars' Glory legionary in red over scavenged armor, weapon close.
+200 [+/F] Eyes front. The Centurion walks the wall at noon.
+201 [?] Another day guarding dog-tribe dirt for Caesar.
+202 [?] Keep to the road, profligate. Wander off it and you'll wear a collar.
+203 [?] Mind the standards. Touch one and lose the hand.
+204 [?] Mars sees everything in this camp. So do I.
+205 [+/F] I stand watch. I don't talk. Move along.
+206 [?] Take your questions to the slave block. The traders there love the sound of their own voices.
+210 [+/F] Hm, that's the one asking questions all over camp.
+211 [?] One more question. Go on. I'm listening.
+212 [?] Somebody's been watching you. Now I'm watching you too.
+213 [F] You've a curious mouth for a guest. Curious mouths get sewn shut here.
+220 [+/F] There's the thief! Bring it down!
+221 [F] By Mars, you'll hang on the gate for this!
+222 [?] Ave Caesar! Kill the profligate!
+224 [+/F] Dogs at the walls! Hold the gate!
+225 [?] The dog-tribe came back to die. Let's oblige them.
+230 [+/F] Saturnalia! Tonight the slave drinks and the soldier pours! Ha!
+231 [?] Wine's sour, music's worse, and I'm not on watch. Best night of the year.
+232 [?] You! Drink with me. That's an order. No... wait. Tonight YOU give the orders. Ha!
+233 [F] Not tonight, friend. Tonight even Mars is drunk.
+240 [+/F] A slaver, eh? Bring us stock and you'll always find the gate open.
+241 [?] Heard you do good work on the trade roads. The Legion remembers its friends.
+242 [F] The block opens at dawn. Bring stock and we'll talk.
+250 [+/F] Orders from the Centurion. We march east at dawn. Damn this place.
+251 [F] The camp's given up. Not my choice. Get out of my way.
+### dtmike |  =  | пол по прототипу: м
+100 [D] You see a heavy-set, bald man hunched happily over a crate of guns.
+101 [D] You see Saul.
+102 [D] He's a big, bald man who handles guns like a toddler with a hammer.
+1 [?] (The bald man nods and goes back to the automatic pistol on his crate. He jams a screwdriver into the ammunition clip, yanking it back and forth.)
+4 [?] (Next he bangs the butt of a sawn-off shotgun against the wall, hard. Then he turns it around and peers down the barrel.)
+8 [?] (He lays a varmint rifle on the crate, picks up a hammer, and starts whacking aimlessly at the - )
+13 [N] (He shrugs, and gets back to work.)
+15 [N] (He stares at you, a red mark spreading across his face, as you work. When you're done, he takes the rifle back and checks it. The aim is properly corrected.)
+16 [N] (He watches you work, mouth agape. When you're done, he takes the rifle back and checks it. The aim is properly corrected.)
+18 [N] (He tilts his head curiously to one side, observing your technique.)
+20 [N] (He takes the pistol from you and slides the clip in and out without a hitch.) You want payment?
+25 [N] (He nods and smiles, apparently deaf to your insults.)
+26 [N] Thanks. Thank you.
+27 [N] (He takes something out of his toolbox.) Here - from my claim. Might be worth something.
+36 [N] (He rocks gently in his chair, dozing.)
+60 [N] Vampire? ...The lantern lady. She wanted a gun for night work. I gave her my short shotgun. Fixed it myself. She went up the old tower, the tall one that's still standing. ...She never came back for more shells.
+35 [N] Well...thanks, I guess. So long.
+45 [N] (He takes the pistol from you and slides the clip in and out without a hitch.) How in the world did you do that?
+2 [?] Uh, I'm not sure you should be doing that.
+3 [?] [Watch him work.]
+5 [?] That's,,,not one-hundred percent safe, you realise.
+6 [?] You should probably try pulling the trigger, just to check if it's working.
+9 [?] [Take the varmint rifle from him, and the hammer. Use a few precise, delicate taps to realign the sights correctly.]
+10 [P] [Slap him once across the face for being such a damn fool. Take the varmint rifle from him, and the hammer. Use a few precise, delicate taps to realign the sights correctly.]
+11 [P] Looks like you know what you're doing all right. I'll leave you to it.
+12 [P] I wouldn't want to be standing in front of you when any of your guns go off. Or behind you. Actually, I'd appreciate it if you avoided getting into any fights until I'm safely outside the city limits.
+17 [P/Pd] [Show him how to clean out the shotgun barrel using a length of wire with a scrap of cloth tied around one end.]
+19 [P/Pd] [Use a metal file to neaten up the pistol's ammunition clip.]
+21 [P] Relax. I was just doing you a favour. You don't owe me anything.
+22 [P] Sure, if you've got anything to spare.
+23 [P] For stopping you from blowing your own face off? Of course I want payment.
+24 [P] Your expression of dumbfounded awe is payment enough. Ta-ta now.
+61 [P] [Wake him.] I'm hunting the one they call El Diablo. The vampire killer. Heard anything?
+62 [P] You fixed it yourself. Of course you did.
+40 [Pd] Ook! Oop-a-doop-a-doop.
+41 [Pd] Uh-huh. Uh-huh.
+42 [Pd] Gun go bang?
+43 [Pd] [Watch him work - dribbling a little.]
+44 [Pd] [Gently take the varmint rifle from him, and the hammer. Use a few precise, delicate taps to realign the sights correctly.]
+46 [Pd] Gun go bang, Bang! Buh-bye now.
+47 [Pd] [Fart wetly.]
+49 [Pd] [Get bored and wander off, humming under your breath.]
+216 [P/Pd] [Leave.]
+900 [Pd] Okay. Bye.
+950 [N] This fort's got a whole *wall* to hang guns on! I'm gonna fix 'em all.
+951 [P] [Leave him to it.]
+7100 [P] [Kick his chair.] Wake up, idiot.
+7101 [N] (He jerks awake and stares at you for a long, hurt moment. Then he folds his arms and pointedly goes back to sleep.)
+7102 [P] Try not to shoot anyone, moron.
+### dtmine |  =  | пол по прототипу: ?
+100 [D] You spot the tell-tale disturbed earth of a buried mine.
+101 [?] spots a buried mine.
+102 [D] A patch of road that doesn't sit right. One of Bombay Jack's buried mines.
+103 [?] steps warily around a buried mine.
+29001 [D] You cleared Bombay Jack's mines from the road to Boulder.
+### dtmirror |  =  | пол по прототипу: ?
+100 [D] You see a tangle of medical imaging gear wired into a cracked black screen.
+101 [D] You see the Mirror.
+102 [?] An old diagnostic rig rebuilt into something cruel. A chair with restraints faces a battery of lenses and a dead black screen.
+200 [N] The Mirror hums. The chair's restraints hang open.
+201 [P] Wreck it. No one else sits in that chair.
+202 [P] Look into it. (See what it does.)
+203 [P] Sit Beatrice down. See why it "failed" on her.
+204 [P] Leave it standing. (Some might choose the cure. Who are you to say?)
+205 [P] [Step away.]
+210 [N] You take the rig apart with your hands and whatever's heavy, until the black screen is a spray of glass across the ward floor and the buzzing stops.
+211 [P] [Done.]
+230 [N] The screen comes on. It shows you the worst day of your life, and then a worse one. It is very good at finding them. Then you step back, and it lets go. Someone with nowhere to step back to would simply drown.
+231 [P] [Step back.]
+250 [N] Beatrice settles into the chair, and the Mirror goes to work. It throws the killing, the eating and the horrors of her long survival at her. Beatrice watches herself do terrible things. Then she shrugs. "Yeah. Beatrice did that. Beatrice was hungry." The screen strains, hunting for self-hatred to catch on. There is none. The Mirror gives up.
+251 [P] (That's the answer, isn't it.)
+270 [N] You leave the Mirror standing. Maybe someone, someday, would rather be unmade than go on being what they are. It hums behind you, waiting for the next broken thing to come sit down.
+271 [P] [Leave.]
+280 [N] Broken glass and dead wiring. The Mirror shows nothing anymore.
+281 [N] The Mirror is switched off. You've decided not to touch it.
+290 [?] [END]
+150 [Pd] Broke machine. Machine all gone. Good. Bye.
+151 [Pd] Me *smash*! Me smash scary thing!
+152 [Pd] Ugh. Scary. Bye.
+153 [Pd] Shiny mirror! Me look! Me look!
+154 [N] (You peer into the big noisy mirror-machine. A dull, happy face peers back: your own. You wave at it. It waves back. You giggle. Whatever the machine is looking for in you, it doesn't find anything to hold onto.)
+155 [Pd] [wave wave] Hi me! Ha ha! Bye, shiny!

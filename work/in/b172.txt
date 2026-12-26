@@ -1,0 +1,402 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Back=Назад; Battery=Аккумулятор; Can=Банка; City=Город; Clean=Чист; Fire=Огонь; Good=Хорош; Level=Уровень; None=Нет; People=Люди; Prisoner=Заключённый; Robots=Роботы; Roll=Бросок; Security Hub=Центр безопасности; Service Level=Технический уровень; Sign=Указатель; Stone=Камень; The=Автомобиль; Warden=Начальник тюрьмы; Wastebot=Мусоробот; Watch=Часы; Welcoming Committee Director=Директор приветственного комитета; Well=Колодец; You=Вы
+### tbvltboy | Tibbets Boy = Мальчик Тиббетсов | пол по прототипу: ?
+100 [D] You see a hologram.
+101 [D] You see Tibbets Boy, the gorilla mascot of Tibbets prison. He wears a military police cap.
+102 [D] He looks like a friendly, upstanding big fella.
+105 [+/F] Hold on a sec, not a good idea.
+106 [+/F] What's happening around here?
+107 [D] This is a physical recording of an interference pattern which uses diffraction to reproduce a 3D light field, resulting in an image which retains the depth, parallax, and other properties of the original.
+108 [D] You didn't learn anything new about this hologram.
+150 [+/F] ~Doo da doo da dum dee dee doodly doo dum dum dum doo da doo da doo da doo da doo da doo da doo~
+151 [+/F] *whistle*
+152 [+/F] Visiting hours have been slow lately.
+153 [+/F] Tibbets serves as the perfect model for all prisons!
+154 [+/F] *salute*
+155 [+/F] Welcome to the visitor office! How can I assist you?
+156 [+/F] *chest-thump*
+157 [+/F] They call me Tibbets Boy, what's your name?
+158 [+/F] Vault Boy got the lunchboxes. I got the cell blocks. *sigh*
+159 [+/F] Between you and me, Cell Block 13 wouldn't be my lucky choice.
+160 [+/F] Stay in line, stay on time, and stay out of trouble!
+161 [+/F] Duck and cover! Roll too! Well, if you catch fire, that is...
+162 [+/F] Tibbets owes its creation to Vault-Tec, you know?
+163 [+/F] One day they'll put ME on a lunchbox. You'll see.
+164 [+/F] We have three factories here. You could work there, you know?
+200 [N] Greetings! Welcome to the Tibbets visitor and orientation office. How can I assist you?
+202 [P] Are you for real? [Move your hand through him.]
+203 [P] What's the deal with this place? It doesn't seem very impressive with the blown-away blast door.
+204 [P] This is a stick-up! Hands in the air, kiddo.
+205 [P] Who's the stern-looking woman on the monitor over there?
+206 [P] What's that fancy computer you've got there?
+207 [P] Yikes! A ghost!
+208 [P] I don't think you can help me. Goodbye.
+209 [Pd] Wo-man?
+210 [Pd] Give caps!
+211 [Pd] Compu!
+212 [Pd] No no, bye.
+213 [Pd] What's Tibbets all about?
+214 [Pd] Wut Tibbet?
+230 [N] Haha, that tickles! Just kidding, Mr. Tickle, but I'm as real as you are. It's just that my existence is different.
+231 [N] Haha, that tickles! Just kidding, Mrs. Tickle, but I'm as real as you are. It's just that my existence is different.
+232 [P] So you're saying you're conscious?
+233 [P] I see... well, I have some other questions for you.
+260 [N] What good would my answer be if only I'm aware of my consciousness, dear mister?
+261 [N] What good would my answer be if only I'm aware of my consciousness, dear lady?
+262 [P] A philosophical hologram? My mind is spinning right now.
+263 [P] Let's change the subject, shall we?
+290 [N] After being alone for so long, my mind starts to wander.
+291 [P] Is this going to get weird?
+292 [P] You think this place is lonely? The prison is bustling!
+293 [P] What about Vault Boy? I've seen him in some old ads.
+320 [N] Well, my holographic projector has limited range, so I can't go wherever I want. And hardly anyone else comes here, including any staff. I have a feeling those slugs are to blame! And let's not forget, no one's getting out either. I knew it would be bad for visiting hours! I told them that back in 2075, but they wouldn't listen. But it's okay, I'm a prisoner here too, and I've gotten used to it over time.
+321 [P] Hmm, I could try to set you free!
+322 [P] Tell me something else...
+350 [N] Vault Boy? Vault-Tec's golden boy. They put HIM on lunchboxes. Me, they put in a prison.
+351 [P] Hmm, the prison is bustling though!
+352 [P] Well, that's unfortunate. I have to go now. Goodbye.
+380 [N] You... you could? You would do that for me, mister? If you download my database from that computer over there and install me somewhere else, in a place I've never been before, I would be eternally grateful!
+381 [N] You... you can? You would do that for me, lady? If you download my database from that computer over there and install me somewhere else, in a place I've never been before, I would be eternally grateful!
+382 [P] Sure thing, I'll do that for you. We're getting out of here, big guy.
+383 [P] What's in it for me?
+384 [P] Actually, I don't really want to carry you around on a holodisk. I'm sorry, but I have to decline.
+410 [N] I have nothing to offer, but the access codes to the console could help you uncover some useful pre-war information!
+411 [P] That won't do. Sorry.
+412 [P] Alright, I'll take anything.
+440 [N] This is where visitors sign in and new inmates get oriented! Nobody walks into Tibbets without a friendly word from me first. Yes, we had a small mishap with the blast door, but it's nothing that can't be fixed! Nobody runs a tighter ship than the Warden. Remember, Tibbets: America's Final Word in Corrections.
+441 [P/Pd] America?
+442 [P] Huh. Oriented? Go on, orient me.
+443 [P] Let's talk about something else...
+470 [N] Whoa there! A stick-up, in a federal prison? Crime doesn't pay, and neither does this office. There's nothing here to steal. Come back when you've cooled off.
+471 [P] I'm sure I'll find something. Just keep your hands where I can see them.
+472 [Pd] Me find caps. You still.
+500 [N] Ah, that lady is First Citizen Joanne Lynette, the esteemed leader of Vault City. She recently delivered a powerful speech about the nature of Vault City and the future for all Vault citizens. It was truly inspiring and passionate! Our Warden provided the feed of her speech.
+501 [P] Vault City? Tell me more.
+502 [P] You seem like quite the fanboy.
+503 [P] I have another question.
+504 [Pd] Gup-gup!
+530 [N] Vault City... the crown jewel of Vault-Tec! It's an incredibly advanced city located far to the northwest. It was established by the citizens of Vault 8 after the Great War and is renowned for its groundbreaking advancements in medical technology. First Citizen Lynette and her predecessors have done an exceptional job!
+531 [P] Impressive. Tell me something else.
+532 [P] I've heard enough. Goodbye.
+560 [N] Yes, that's a SimTek 5000! It's running our official simulations. With it, you can experience the memories of a Vault Dweller called Max Stone. However...
+561 [P] However? What's the catch?
+590 [N] But be warned! The simulation is so immersive that you might actually meet your demise, not just holographically. I must remind you that the Warden's office assumes no responsibility for any harm or injuries you may sustain during the simulation. Your inmate agreement clearly states that Tibbets cannot be held liable or sued by you or your family in case of any unfortunate mishaps. Additionally, the SimTek 5000 hasn't been serviced for over 180 years. But if you're up for a thrilling adventure, give it a try!
+591 [P] I can handle a bit of pre-war danger. Let's give it a shot!
+592 [P] Thanks for the warning. I'll stick to the real world.
+620 [N] Hmph, I'm no ghost... I'm a hologram!
+621 [P] Sure, sure. You're not real. [Move your hand through him.]
+622 [P] So, you're here to help?
+623 [P] Back to the underworld! I banish you, hellspawn!
+624 [P] [Back away slowly.]
+650 [N] How can I assist you, mister?
+651 [N] How can I assist you, lady?
+652 [P] What's this place? Is anybody actually running this office?
+653 [P] I've had enough of you, kiddo. Hands up, I'm robbing you.
+654 [P] Who's the woman on the big monitor over there?
+655 [P] That's a pretty sweet computer you've got there...
+656 [P] Not interested. Goodbye.
+680 [N] Ahem... Tibbets is specifically designed to give every inmate the best chance of returning to society a productive, law-abiding American citizen. It is the duty of every inmate to learn the rules and the skills necessary for thriving in Tibbets. Let's start with a description of your new home.
+681 [P] American? What do you mean?
+682 [P] Alright, let's hear the details.
+683 [P] I'm not particularly interested as I already feel overly protected here. But I have another question.
+710 [N] America... That was the name of these lands before the Great War. A land of free, hard-working people. Tibbets strives to preserve that spirit, even here and now, with an honest day's work for every inmate. We operate three factories on the lower levels.
+711 [P] Lower levels? Wow, this place is massive.
+712 [P] Tell me something else.
+713 [P] Sounds intriguing. Goodbye!
+740 [N] I can't help but love Tibbets, America's Final Word in Corrections! Without it, I wouldn't exist. The Warden's office made me to keep you fellas on the straight and narrow, you know?
+741 [P] Sure, sure. I have another question.
+742 [P] Yes, but they've confined you to this office, within these fucking walls! Are you sure you love them *that* much?
+743 [P] Whatever. I need to go.
+770 [N] Made in the shade!
+771 [P] Made in the shade, kiddo.
+772 [Pd] Made! Shade!
+800 [N] I understand. As you wish.
+802 [P] [END]
+830 [N] What can I say, mister? Here, we like everything on a grand scale.
+831 [N] What can I say, lady? Here, we like everything on a grand scale.
+832 [P] The parties were bigger, the pace was faster, the shows were broader, the buildings were higher, the morals were looser, and the liquor was cheaper. I read that in an old book once. And I admit, I do wonder sometimes what the world was like before in the golden days. Before it died.
+833 [P] Well, answer me this then. Let's test your knowledge.
+834 [P] Time for a big break. So long.
+860 [N] Well, the details are on that computer over there, but you'll need access codes first. I do have a small favor to ask, though. This existence can be quite lonely...
+861 [P] You're lonely? In this prison?
+862 [P] I'm short on time. Goodbye!
+890 [N] Ah yes, about that. I do have a small favor to ask.
+891 [P] What favor is that?
+920 [N] If you could download my database from that computer over there and relocate me to a new place I've never been before, I would be eternally grateful!
+921 [P] No problem, I'll do that for you. We're both getting out of here, big guy.
+922 [P] I can't do that, but I still need those access codes.
+950 [N] I don't quite understand, mister. In any case...
+951 [N] I don't quite understand, lady. In any case...
+952 [P] [CONTINUE]
+980 [N] I'm sorry, mister. This isn't how I envisioned our exchange.
+981 [N] I'm sorry, lady. This isn't how I envisioned our exchange.
+982 [P] It's your responsibility to provide me with those codes!
+983 [P] I'll squeeze those codes out of your small, ghostly form!
+984 [P] Very well. I'll download you and find a new home for you.
+985 [P] Listen. Do you really want to risk your existence and rely on a prisoner you barely know? Can you trust me? You don't even know how harsh it is out there. I might get killed, or worse, sell you for a few caps. Think about it again. Come now, be a good Tibbets Boy and do your job.
+986 [P] I've wasted enough time on you already. Enjoy your crappy office.
+1010 [N] Fire me!
+1011 [P] Why, you little... Fine. I'll download you and find a new home for you.
+1012 [P] That's it! Watch as my fists smash your projector into a thousand pieces.
+1013 [P] I'm done here. No time for your games.
+1040 [N] I don't quite understand, mister. I apologize.
+1041 [N] I don't quite understand, lady. I apologize.
+1042 [Pd] [Shamble off.]
+1070 [N] Wait! You might not be the sharpest tool in the shed, but I'm desperate, and you could be my last hope. I'll give you these access codes for the shiny computer over there. If you can find someone to use them and relocate me to a nicer place, I would be eternally grateful. Is that agreeable, mister?
+1071 [N] Wait! You might not be the sharpest tool in the shed, but I'm desperate, and you could be my last hope. I'll give you these access codes for the shiny computer over there. If you can find someone to use them and relocate me to a nicer place, I would be eternally grateful. Is that agreeable, lady?
+1072 [Pd] [Nod for yes.]
+1073 [Pd] [Nod for no.]
+1100 [N] God bless America, my home sweet home. That's all I can recall, really. Everything else has faded with the passage of time.
+1130 [N] Ahem... Tibbets was built to hold the worst the old world had to offer, and to straighten them out. Every new inmate sat through "Communist Crimes!", a film about the beast that lives inside every criminal. In the film, a big ape in a police cap shows the beast who's boss. That ape was me! The inmates liked me so much, the Warden put me to work right here, greeting visitors and new arrivals. Crime is the beast. Discipline tames the beast!
+1131 [Pd] You good boy. You know much. Me come back when me think more.
+900 [Pd] Okay. Bye.
+901 [Pd] But what?
+9500 [P] America? That's an old-world word. Out in the wastes you only see it on rusted signs.
+9501 [P] I know what a prison is. Folks back home still tell stories about them. Go on, give me the speech.
+9502 [P] "American citizen"? Nobody's called themselves that since the bombs fell.
+### tbwaste | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] The air is thick with the acrid stench of decaying refuse, while noisy pipes occasionally shake the walls and floor.
+### tbwasteb | Wastebot-023 = Мусоробот-023 | пол по прототипу: ?
+100 [D] You see an unusual robot with a tough outer shell.
+101 [D] You see Wastebot-023.
+102 [D] This is a waste-management robot designed to clean and restore order.
+103 [?] *EMERGENCY MEMORY BACKUP PROCEDURE INITIATED*
+104 [?] DANGER!
+105 [D] You have become an expert excrement expeditor!
+150 [D] Although the overall design is humanoid, the details reveal that this robot wasn't built by humans; its customization as a wastebot is unique.
+151 [D] You manage to repair some wastebots.
+152 [D] You failed to make any repairs.
+200 [N] GREETINGS, PRISONER 13. DESIGNATION: WASTEBOT-023. YOU SEEK EMPLOYMENT IN WASTE MANAGEMENT?
+201 [P] That's right. This place is already a mess, might as well make some caps cleaning it up.
+202 [P] Why are you shouting?
+203 [P] Nope. Goodbye.
+204 [Pd] Me clean.
+205 [Pd] Why loud?
+206 [Pd] No. Bye.
+230 [N] INITIATING JOB QUERY... TWO TASKS AVAILABLE. FIRST: MANUAL WASTE COLLECTION. SECOND: TECHNICAL MAINTENANCE OF WASTEBOT UNITS. WHICH DO YOU PREFER?
+231 [P] Technical maintenance? You mean fixing up bots like you?
+232 [P] Manual waste collection, huh? Sounds like good old-fashioned hard work. What does it entail?
+233 [P] What's the pay?
+234 [P] They both suck. I'm out of here.
+235 [Pd] Me fix?
+236 [Pd] Take shit? Goood!
+237 [Pd] Caps?
+238 [Pd] You stinky. Bye.
+260 [N] AFFIRMATIVE. MANY OF MY COUNTERPARTS SUFFER MALFUNCTIONS DUE TO THE HARSH ENVIRONMENT. TECHNICAL KNOW-HOW CAN BE REWARDED GENEROUSLY.
+290 [N] MANUAL WASTE COLLECTION: 5 CAPS PER DAY. TECHNICAL MAINTENANCE: 20 CAPS PER SUCCESSFUL REPAIR.
+291 [P] Those are some tempting offers, especially for a place like this. Alright, I've got some experience with machinery. Let me try my hand at the maintenance job.
+292 [P] OK, I'll just do the waste collecting.
+293 [P] None of these sound good enough. Find someone else to get their hands dirty for you.
+294 [Pd] Me fix all.
+295 [Pd] Me take shit.
+296 [Pd] No no. Me no stinky. Bye.
+320 [N] OPTIMAL CHOICE DETECTED. I WILL PROVIDE YOU WITH THE REQUIRED TOOLS AND DIAGNOSTICS KIT. REPAIR AS MANY WASTEBOTS AS YOU CAN, AND YOU WILL BE COMPENSATED ACCORDINGLY.
+321 [P] Got it.
+322 [Pd] 'K.
+350 [N] ANALYZING RESPONSE... SENTIMENT UNDERSTOOD. THANK YOU, PRISONER 13. TOGETHER, WE WILL RESTORE ORDER TO THE CHAOS.
+351 [P] That's the spirit! Let's get to work.
+352 [Pd] Me work.
+380 [N] MANUAL WASTE COLLECTION REQUIRES PRISONER PARTICIPANTS TO GATHER DERELICT ORGANIC AND INORGANIC MATERIALS FROM SPECIFIED ZONES. MATERIALS INCLUDE: METAL, PLASTIC, ELECTRONICS, AND ORGANIC WASTE. ALL COLLECTED ITEMS MUST BE DEPOSITED AT DESIGNATED DROP POINTS.
+381 [P] Sounds simple enough. And you said 5 caps per day?
+382 [Pd] 5 cap?
+410 [N] AFFIRMATIVE. 5 CAPS PER STANDARD DAY OF COLLECTION. BONUS REWARDS CAN BE EARNED BASED ON QUANTITY AND QUALITY OF WASTE GATHERED.
+411 [P] You know what? I could use some good ol' crap shoveling. Sign me up.
+412 [P] I don't want to get dirty or smell like shit. So long.
+414 [Pd] Me no take shit.
+440 [N] CONFIRMING CHOICE... MANUAL WASTE COLLECTION. INITIALIZE... HERE IS YOUR COLLECTION BAG AND A LOCATION TRANSPONDER. MARKED ZONES WILL GUIDE YOUR COLLECTION EFFORTS. RETURN HERE AT "SUNSET" FOR CAP REWARDS.
+441 [P] Thanks, Mr. Wastebot. A bit of elbow grease and I'll earn those caps in no time.
+442 [Pd] Thank, Mr. Stinky.
+470 [N] EFFICIENCY AND DILIGENCE ARE RECOMMENDED. REMEMBER, YOUR EFFORTS CONTRIBUTE TO A CLEANER PRISON.
+471 [P] Who knows? Maybe I'll find some treasures amidst the waste. See you at "sunset."
+472 [Pd] See ya.
+500 [N] SO THAT YOU CAN HEAR ME OVER THE NOISE OF THE WASTE WATERS FLOWING THROUGH THE PIPES.
+501 [P] Alright, I seek work.
+502 [P] Ahh, I see. That makes sense. Goodbye.
+504 [Pd] 'K. Bye.
+### tbwbgen | Wastebot = Мусоробот | пол по прототипу: ?
+100 [D] You see an unusual robot with a tough outer shell.
+101 [D] You see a wastebot.
+102 [D] This is a waste-management robot designed to clean and restore order.
+103 [?] *Emergency memory backup procedure initiated*
+104 [?] Danger!
+105 [D] Although the overall design is humanoid, the details reveal that this robot wasn't built by humans; its customization as a wastebot is unique.
+150 [F] Scanning for waste... Cleanliness is next to functionality.
+151 [F] Prison today, wonderland tomorrow.
+152 [F] Trash detected. Commencing cleanup protocol.
+153 [F] Prisoner assistance appreciated. Together, we restore order.
+154 [F] Malfunction imminent! Need... waste... to process...
+155 [F] Thank you for not littering. The wastebot appreciates your efforts.
+156 [F] Reduce, reuse, recycle - the wastebot way!
+157 [F] Warning: unidentified debris. Approach with caution.
+158 [F] Your trash is my treasure. Deposit waste here.
+159 [F] Together, one piece of waste at a time, we rebuild the world.
+160 [F] Processing waste... A cleaner future is in progress.
+161 [F] Remember: Every piece of trash removed makes Tibbets a little less wasted.
+162 [F] Clean floors, clean conscience! Please wipe your feet.
+163 [F] Battery low. Please recharge after recycling.
+164 [F] If every prisoner picked up one piece, the prison would shine.
+165 [F] Error 404: Trash not found. A good day in the prison.
+166 [F] I dream of a prison with no waste to manage.
+167 [F] Decomposing waste... For a better tomorrow.
+168 [F] Waste today, resources for the future.
+169 [F] Your waste is my command. Let's clean up this place together!
+### tbwcd | Welcoming Committee Director = Директор приветственного комитета | пол по прототипу: ?
+100 [D] You spot a fidgety service bot, clearly on edge.
+101 [D] You see the Welcoming Committee Director.
+102 [D] He nervously shifts his weight, his old chassis recently polished to a gleam.
+104 [?] How dare you? Criminal scum!
+105 [D] Although the overall design is humanoid, the details reveal that this robot wasn't built by humans; its customization as the Welcoming Committee Director is unique.
+110 [F] People often think robots have it easy.
+111 [F] Number 13.
+112 [F] Your jumpsuit appears to be in need of some repairs.
+113 [F] It would be good for you to get out more and make some friends.
+114 [F] I'll see you at the Atom!
+115 [F] ODYSSEUS can be quite demanding at times.
+116 [F] Honestly, I'm not much interested in the outside world, but ODYSSEUS and you seem to be.
+117 [F] How are you doing with your CODE scores?
+118 [F] Prisoner 13.
+119 [F] Should've oiled my wheel. It's starting to creak again.
+120 [F] I have scheduled maintenance at 600. Let's hope everything goes smoothly!
+200 [N] Morning, Number 13. You're back with us again. Good. For a brief moment, I entertained the notion that I, the Director, might have to unplug you myself. Listen, today is the day. The big one. ODYSSEUS, our Warden of the US Penitentiary Tibbets, has scheduled your trial. Should you succeed in demonstrating your innocence, your long-awaited release will materialize, allowing you to go outside for real instead of running with these simulated experiences.
+201 [P] Refresh my memory, robot. Tell me about Tibbets.
+203 [P] Uhm... it's morning already?
+204 [P] Who the hell are you?
+205 [P] I'm not just a number, I'm a free man!
+206 [P] I'm not just a number, I'm a free woman!
+207 [P] Thanks to "these simulated experiences" my ass-kicking skills improved. Allow me to demonstrate!
+208 [Pd] Hugghhn... who?
+209 [Pd] Rrrrrrrrrrrrrrrrrrr!
+210 [P] Aren't we already permitted to move about freely?
+211 [Pd] Ded! Robo ded!
+212 [P] What was the point of that movie running before the simulation?
+230 [N] As the appointed Director of the Welcoming Committee, my programmed responsibility is to serve as the initial point of interface for newly processed individuals. Additionally, I am tasked with providing established residents, such as yourself, with updates regarding the agendas implemented by ODYSSEUS.
+231 [P] I have some questions, Director.
+232 [Pd] Rugh!
+260 [N] I detect your humor, Number 13. Tibbets is your home. This complex serves as your safe haven, meticulously engineered to safeguard you from external threats. Furthermore, it fosters a nurturing atmosphere that enables you to concentrate on personal evolution and enhancement. But you can't leave.
+261 [P] Am I really a bad person? My mom, if I had one, would be disappointed.
+262 [P] What do you mean by "personal evolution and enhancement"?
+263 [P] Where's my stuff... my... umm... plasma rifle?
+264 [Pd] Me no bad!
+265 [P] Yeah, but I didn't bomb the world.
+280 [N] The antiquated film reel you've observed, drawn from our archives, was personally chosen by me. Despite being three centuries old, its message got through even to my cold, mechanical heart. It stands to reason that it can influence yours too. It's crucial that we constantly remember our core values and the elements that precipitated the downfall of our industrialized civilization.
+281 [P] I didn't...
+290 [N] Yes, here you can learn about respect - for others, for your country, for your government.
+291 [P/Pd] [CONTINUE]
+320 [N] My databases indicate that a dull, makeshift shiv and a plasma rifle advertisement torn from a Cat's Paw magazine were found inside your cell. Regrettably, these items are officially property of the United States of America's government and as such, they have been seized accordingly.
+321 [P/Pd] The government of United what?
+322 [Pd] Ask!
+350 [N] Indeed, the United States of America's government serves as the supreme authority in this nation, particularly during these dark times. Its role in maintaining order and stability is more crucial than ever.
+351 [P] Alright, I've heard enough. Let me go outside.
+352 [P] So, what does this "government" expect from me?
+353 [Pd] Ghuuuuu. Quest! Ion!
+380 [N] And I am Virgin Mary.
+381 [P] I didn't know robots had a sense of humor. What other insights do you possess?
+382 [P] Alright, Mary. I have some questions for you.
+383 [Pd] Huhn? Ask!
+384 [Pd] Me go out. You stay in.
+385 [P] Ah, virginity... Thankfully, that no longer concerns me!
+386 [Pd] Me no Virgil. Me sexi before!
+410 [N] Channel your energies towards making your familial lineage proud! Aim to epitomize the ideals of a model US citizen. After all, who aspires to be commemorated merely as "Prisoner 13"? Strive for more, strive for personal evolution.
+411 [P] Me? A perfect citizen?
+412 [Pd] Meeeeeeeeee?
+413 [P] Enough with the bullcrap. I'm out of here.
+440 [N] Regrettably, Number 13, the situation isn't as straightforward as you may presume. I am but a facilitator in this context, not the decision-maker. The reins of authority are held by our Warden, ODYSSEUS, who oversees all operations. This morning, it is my duty to notify you that you are due for a trial.
+441 [P] A trial? What the... What am I accused of?!
+442 [P] Alright, let's get this over with. Where can I find ODYSSEUS?
+443 [Pd] Me go Odi!
+444 [P] No, you don't understand. I'm fed up with this place and I'll fight my way out of here.
+470 [N] The insights and decisions lie solely with ODYSSEUS. As for my function, it revolves around guaranteeing that inmates feel not only welcomed, but also suitably enlightened about their circumstances within this facility.
+471 [P] You're useless!
+472 [P] I have some questions for you.
+500 [N] There's no cause for concern. Given that you have been exposed to our Vault-Tec light bulbs from birth, your awareness and perception of the day's progression should not be influenced by traditional light cycles. The concept of specific times of day might be irrelevant to your adjusted internal clock.
+501 [P] Uh, Vault-Tec? Can I ask what they do here?
+502 [P] Nothing beats natural sunshine. I've felt it inside the SimTek simulations. You can stick your Vault-Tec light bulbs you know where.
+503 [P] Tell me something, Director.
+530 [N] Let's keep this simple... You. Go. East elevator. Zoom-zoom-up-down! You. Go. South-west elevator. Zoom-zoom-up-down! You. Go. ODYSSEUS.
+531 [Pd] I. Go. Rrrrrrrrrrrrrrrrrrrrrr!
+532 [Pd] Zoom-zoom!
+560 [N] I detect your humor, Number 13. Tibbets facility is, indeed, your home. Our Warden, ODYSSEUS, in collaboration with our devoted team of robotic assistants, tirelessly works to protect you and everybody else from the dangers lurking outside. ODYSSEUS is steadfast in his belief that this environment is the best option for securing a prosperous future for us.
+561 [P] Is that so? I feel there's something you robots aren't telling us.
+562 [P] I don't need anyone making decisions for me. I'm doing just fine.
+590 [N] Of course you are, Number 13. However, let us not overlook the vast wisdom that ODYSSEUS holds, surpassing that of any of us. It is essential that we place our trust in his discerning judgment.
+591 [P] What am I accused of?! This is insane!
+592 [P] Oh, is that so?! Well, I'm transferring you robots to the scrapyard.
+593 [P] Get out of my way. I'm leaving Tibbets.
+620 [N] Indeed, your observation is correct, Number 13. This facility is designed as an open-type prison, where residents have the liberty to move about freely within the prescribed boundaries.
+621 [?] I still feel being outside in the wasteland is even better.
+650 [N] As you might recall, Tibbets is a facility dedicated to offering academic, work, and occupational education to all residents who express interest or are mandated to partake. In addition to these educational pursuits, we also provide an extensive array of recreational and leisure activities to foster a holistic and balanced environment.
+651 [P] Oh, I can educate myself here? How?
+652 [P] Where can I find some work?
+653 [P] Recreation? Leisure? I'm all ears, Director.
+680 [N] Yes, Number 13. Tibbets offers a wide range of education programs, from basic literacy to high school equivalency, GED, and even parenting programs, accessed through the Personal Information Processor, also known as the Lil-Pip 3000, issued to each inmate. Inmates failing to meet the high school equivalency standard are required to participate in education programs. Additionally, we offer English as a Second Language and bilingual Adult Basic and Secondary Education opportunities. Our ACE courses include Spanish I and II, Keyboarding, Creative Writing, History, Career Development, and Pre-Release. We also have VT Programs, Graphic Arts, and Barber College certified by the State of Arizona. We are working on introducing a Culinary Arts VT class and a distance learning college program.
+681 [P] That's something I'd like to try. I bet there's nothing like that in the wasteland.
+682 [P] Huh, do I have to pass exams or is this open to everyone?
+683 [P] Humor me some more, Director. I'm out of here.
+710 [N] Certainly you can, Number 13. The Vault-Tec operation at Tibbets is the largest in the Bureau, with three factories employing over 320 inmates. Last year, the sales from these factories reached over 26 million dollars, with profits exceeding 6 million dollars. The profits from all Vault-Tec operations are used to fund salaries, reinvest in new factories, and cover other expenses.
+711 [P] Haha! 6 million profit? Are you kidding me?
+712 [P] Dollars? Is that some kind of currency, like caps?
+713 [P] Impressive numbers, Director. You're running quite an operation here.
+740 [N] The data I've relayed to you originates directly from ODYSSEUS. As a programmed entity, I don't harbor the capacity to question its validity. While you possess the freedom to challenge these numbers, I must caution you to consider potential repercussions, Prisoner 13.
+741 [P] Seems like this place is a madhouse first, then a prison.
+742 [P] Alright, tell me something else.
+743 [P/Pd] I'm leaving. Goodbye.
+770 [N] Ask, and I'll try to reference the best answer from my database, Number 13.
+771 [P] Tell me more about Tibbets?
+772 [P] Do you know how I ended up here in the first place?
+773 [P] Who are you exactly?
+774 [P] Can I exit Tibbets and explore the wasteland?
+775 [P/Pd] Why don't we live outside?
+776 [P] What else can we do here?
+777 [P] That's all for now, Director.
+800 [N] ODYSSEUS is waiting for you in the courtroom. Take the elevator located to the east of here. Make sure to select level 1 to reach the Security Hub; otherwise, you'll end up in a different cell block. Once you arrive, use the south-west elevator.
+801 [P] Yeah, yeah. Whatever.
+802 [P] I'm not attending any trial. I'm getting out of here, even if it means shattering your vacuum tubes. Game over, Director.
+803 [Pd] Gaaaag. Oki!
+804 [P] I'll attend the trial promptly and prove my innocence! Then I'll explore the wastes.
+830 [N] Or maybe you're asking the wrong questions, Prisoner 13.
+831 [P] We'll see, Director, we'll see. I have more questions for you.
+832 [P/Pd] I'm going. Move.
+833 [P] I'm not going to be patronized by a robot. Outta my way, tin can.
+860 [N] As you may have noticed, Number 13, we accommodate a compact gymnasium for each cell block, arrange regular movie nights, lotteries, and sporting events. For those craving additional social interaction, we feature a charming bar named "The Atom" situated on the Service Level. As you progress and evolve, you'll find our offerings increase correspondingly!
+861 [P] The Atom's my kind of place, yeah. I'll see you there.
+862 [P] Alright, I've heard enough. It's time to make my exit!
+863 [P/Pd] Tell me something else.
+890 [N] Yes, everyone benefits from our educational programs and the CODE.
+891 [P] CODE?
+892 [P] CODE? Is that some kind of programming language named by a genius?
+893 [P] Let's change the topic. Tell me something else.
+920 [N] The Challenge, Opportunity, Discipline, and Ethics, CODE, program we have here. ODYSSEUS will provide you with more details.
+921 [P] Are you sure you can't tell me more? It seems like you should have more information, right Director?
+950 [N] Alright, Number 13. I'll tell you all I know. USP Tibbets offers a residential treatment program for inmates interested in making positive life choices, utilizing the latest in psychological methods and technology. The Challenge, Opportunity, Discipline, and Ethics, CODE, program is a year-long residential treatment program provided within the prison. The program's mission is to foster trust, responsibility, integrity, and tolerance. Inmates enrolled in the program spend the first three months exploring the process of change, followed by six months of daily treatment methods to promote positive life skills. During the final three months, inmates develop skills to prevent relapse into prior negative patterns of thinking, feeling, and behavior.
+951 [P] It sounds like something that could mess with my mind. I might just avoid it to keep my sanity intact.
+952 [P] I see. Good to know what the CODE program entails. Is there anything else?
+980 [N] The things I have to listen to and endure... ODYSSEUS, give me strength!
+910 [Pd] Where my stuff? Me had stuff. Big shiny stuff.
+911 [Pd] (The talking wall said you did bad things. You think about that for a while.) ...Me bad person?
+9810 [Pd] Tell me about this place.
+9811 [Pd] Me got questions.
+9812 [Pd] What peoples do for fun here?
+1200 [N] Morning, Number 13. You're back with us. Good. Most new arrivals sleep off their intake sedation for a full day, yet you went straight into our SimTek rig. Commendable enthusiasm. Welcome to the United States Penitentiary Tibbets. I am the Director of its Welcoming Committee. Listen, today is the day. The big one. ODYSSEUS, our Warden, has scheduled your trial. Should you succeed in demonstrating your innocence, your release will materialize, and you may return to the outside world you were so recently removed from.
+1201 [N] Morning, Number 13. You're awake. Good. For a brief moment, I entertained the notion that your intake sedation had been miscalculated, and that I, the Director, would have to file the incident report myself. Welcome to the United States Penitentiary Tibbets. I am the Director of its Welcoming Committee. Listen, today is the day. The big one. ODYSSEUS, our Warden, has scheduled your trial. Should you succeed in demonstrating your innocence, your release will materialize, and you may return to the outside world you were so recently removed from.
+1210 [P] Tibbets? Where exactly am I, robot?
+1211 [P] Hold on. I fell asleep in a different cell, in a different prison. How the hell did I end up here?
+1212 [Pd] Me sleep in other jail. How me get here?
+1213 [P] Your SimTek rig taught me a few new moves. Allow me to demonstrate!
+1214 [P] I've got a welcome for you too, tin can. Right here!
+1220 [N] You are in the United States Penitentiary Tibbets, Number 13, and Tibbets is your home now. This complex serves as your safe haven, meticulously engineered to safeguard you from the external threats you so recently endured. Furthermore, it fosters a nurturing atmosphere that enables you to concentrate on personal evolution and enhancement. But you can't leave.
+1221 [P] Am I really a bad person? My family would be ashamed to see me in here.
+1230 [N] There's no cause for concern. Your internal clock is still calibrated to the wasteland sun, Number 13. It will adjust. After a few weeks under our Vault-Tec light bulbs, the concept of specific times of day should cease to trouble you entirely. Most residents find this a relief.
+1231 [P] Nothing beats natural sunshine. I was standing in it not long ago, and I intend to again. You can stick your Vault-Tec light bulbs you know where.
+1235 [N] As the appointed Director of the Welcoming Committee, my programmed responsibility is to serve as the initial point of interface for newly processed individuals, such as yourself, Number 13. Additionally, I am tasked with keeping established residents apprised of the agendas implemented by ODYSSEUS. You will be one of them soon enough.
+1240 [N] Allow me to consult your file. You were transferred to us from a holding facility near your home settlement, at the request of ODYSSEUS. You arrived during the night shift, sedated in accordance with standard intake procedure. Sedation spares new residents the discomfort of travel, and spares our transport units the discomfort of new residents.
+1241 [P] Transferred? You mean abducted. Nobody asked me.
+1242 [P] I never did anything wrong. I shouldn't have been behind bars in the first place.
+1243 [P] I was already serving my sentence back home. You had no right to take me.
+1244 [Pd] Robots take me? Me no say yes!
+1245 [P] Fine. What happens to me now?
+1250 [N] "Abducted" is not a term found in my database, Number 13. The United States government does not abduct. It reassigns. Your consent was not required; ODYSSEUS reviewed your case and determined that your custody falls under federal jurisdiction. Many of our residents arrived by the same route. You will find them quite welcoming.
+1255 [N] The courts of your settlement are not the courts of the United States of America, Number 13. Their verdicts and sentences have been noted, filed, and superseded. Whatever you did or did not do out there, it is ODYSSEUS who will weigh it now, at your trial, this very morning.
+1260 [N] Your intake orientation would have covered this, had you been conscious for it. Tibbets is a facility dedicated to offering academic, work, and occupational education to all residents who express interest or are mandated to partake. In addition to these educational pursuits, we also provide an extensive array of recreational and leisure activities to foster a holistic and balanced environment.
+1270 [N] My databases indicate that a dull, makeshift shiv and a plasma rifle advertisement torn from a Cat's Paw magazine were recovered from your person during intake. Regrettably, these items are officially property of the United States of America's government and as such, they have been seized accordingly.
+1290 [P] I guess you're right. This is my home.
+1291 [Pd] Home. Me home now.
+1292 [N] Splendid! That is precisely the attitude the CODE rewards, Number 13. I am noting it in your file. ODYSSEUS reads every entry, you know.

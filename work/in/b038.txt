@@ -1,0 +1,554 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Big Circle=Большой Круг; Can=Банка; Children=Дети; Dead=Мёртв; Deal=Сдать; Don't=Не пасс; Done=Готово; Earth=Земля; Even=Чёт; Fire=Огонь; Good=Хорош; Kelvo=Кельво; King Scorpion=Царь скорпионов; Leave=Выйти; Little Circle=Малый Круг; Long=Долгое; Men=Мужчины; More=Далее; Name=Название; None=Нет; People=Люди; Rest=Отдых; Scorpion=Скорпион; Still=Самогонный аппарат; Stimp=Стимп; Stranger=Незнакомец; The Trough=Корыто; The=Автомобиль; Turnkey=Ключник; Twin Gor=Твин Гор; Two Heads Fighting=Две Головы Ссорятся; Watch=Часы; You=Вы
+### cjturntbl |  =  | пол по прототипу: ?
+100 [D] You see the wrecked turntable, El Loco's derailed bulk twisted across it.
+101 [D] You see the turntable, cleared of the worst wreckage but still far from working.
+102 [D] You see the repaired turntable, its great iron ring turning smooth and true once more.
+103 [D] This is the wrecked turntable, the heart of Circle Junction. Fixing it means cutting, forging, hauling and luck.
+200 [D] The turntable turns freely beneath your hand. All the rails out of Circle Junction are open again.
+201 [D] El Loco's wreck still lies twisted across the ring. Nothing can be done here until the crane lifts it clear.
+202 [D] The turntable is a chaos of twisted, fused metal. It will all need cutting up and hauling off before any repair can begin. That means an industrial grinder, and strong backs.
+203 [D] The wreckage is cut away and hauled off, but the turntable's own shattered parts must be re-forged from the ground up. You'll need the blueprints, that rail-driver's manual, and a forge equal to the work. The Blackfoots have one.
+204 [D] The replacement parts are forged and waiting, but they're a world away, and heavy. Someone with real vehicles will have to haul them here. It'll be the Reavers, or the NCR, or the Legion. That choice will shape this town's future.
+210 [D] The last fabricated section drops into place. Someone throws the lever, and the great ring begins to turn. Circle Junction lives again.
+### cjtwingor |  =  | пол по прототипу: м
+100 [D] You see a mean-looking tribal with a shaved head.
+101 [D] You see Twin Gor, an Iron Rivers warrior.
+102 [D] An Iron Rivers warrior, his shaved scalp and bare arms covered in war tattoos.
+10 [N] I swear to the gods, you better not have anything to do with those slaver scum!
+11 [N] Good. What tribe are you from? What brings you here?
+12 [N] Don't play smart! Answer me!
+13 [N] Prisoners? Sounds like slaver talk to me!
+14 [N] Nothing would be sweeter.
+15 [N] Criminals? In our tribe, we either kill or exile them.
+16 [N] Not unless you mean those damn slavers. Only criminals in our midst.
+17 [N] Never heard of him.
+18 [N] I've never heard of the Tibbets tribe. Are you lying to me, stranger?
+19 [N] Your tribe respects the ways of the ancients before the Great Scorching. That I can respect.
+20 [N] Hmm. Maybe it was Stimp or Long Walk, but come to think of it, one of my people mentioned a tribe with a name like that. That could be it.
+21 [N] Very well, I can see you're not with the slavers. What do you want with us, outsider?
+22 [N] How well do you take to my foot on your throat, dog?
+23 [N] I cannot tell if you speak with a forked tongue. Begone, outsider. This is no time for my people to be taking chances letting outsiders into their midst.
+24 [N] Then I should gut you where you stand.
+25 [N] I've been itching for a fight since you slavers turned up.
+26 [N] Welcome, stranger!
+27 [N] The slavers are driven off, and the Iron Spirit has sent His avenging angels in our hour of need. Truly, it is a good time to be a member of my tribe!
+28 [N] Are you stupid? I said 'slaver scum'!
+29 [N] Oh, I see. I meant no offen... I mean... I didn't mean to call you bad names, understand?
+30 [N] By the great wheels of the Iron Spirit, how did you get past the slavers?
+31 [N] See-The-Sky speaks of simple minds touched by the gods, who walk unharmed in the wasteland. Here is proof!
+32 [N] Slaver dog! I'll run no more from the likes of you!
+33 [N] You again. What do you want?
+34 [N] The Iron Spirit continues to keep you alive, Simple One. You truly follow a path of destiny.
+35 [N] Good to see you, <DUDENAME>. We Iron Rivers need more like you in our midst.
+9901 [N] All of Circle Junction spits your name, outsider. You've made an enemy of my people. Ask your questions quick. Part of me is praying you give me a reason not to answer.
+36 [N] So, do you have any guns for me?
+37 [N] Yes, that's the exact type! My tribe thanks you.
+38 [N] It pains me to ask, but my people still need more guns if they are to defend themselves.
+39 [N] That's enough guns that I can arm our bravest warriors and take the fight to the next group of slavers that let its shield drop.
+40 [N] That's enough guns now, Simple One. You did well. Your name will go down in my tribe's history as a great prophet.
+41 [N] As you wish, Simple One.
+42 [N] Then why waste my time? Get out there and find them!
+43 [N] The old world called them "Ten Millimeter Pistols".
+44 [N] It hasn't changed, Simple One. The one like I showed you. [He draws a 10mm pistol.] Like this, you see?
+45 [N] So much for the spirit of generosity! What changed?
+46 [+/N] We still need
+47 [N] My favorite gun trader. What brings you back to Twin Gor?
+48 [N] Slow, but they've managed to not shoot each other so far.
+49 [N] It's too early to say. Hopefully I can have them ready for war by the next moon.
+50 [N] Scum of the wasteland. Can you imagine anything more vile than surviving off the enslavement of others? Their cruelty knows no limits.
+51 [N] They call themselves The Legion or some such prattle. Dressing themselves up as characters from before the world's Great Scorching. Children with the morals of monsters.
+52 [N] There are some stories about those craven curs even I would shudder to tell.
+53 [N] That may be, but the worst of the Iron Rivers' sins pales in comparison.
+54 [N] Dare you compare my people to those persecutors?!
+55 [N] Don't you think we've tried? They're always too strong. They have vehicle gods of their own who grant them evil machines.
+56 [N] We worship the iron spirits which once travelled the rivers of iron from which my tribe takes its name.
+57 [N] The slavers must have similar gods who provide them with chariots which are not bound to the roads of iron made by the ancients.
+58 [N] They ride around on these metal beasts, terrorizing the wasteland. Without them, they could not reach us.
+59 [N] No! A true Iron Rivers brave never shies from a fight. However, we lack for weapons with which we can hit the slavers from afar.
+60 [N] Fine words, stranger. If you would fight the slavers, then I should gladly join you.
+61 [N] As I say: fine words. If you do as you say, consider taking me with you.
+62 [N] Spoken like a true warrior. If only I had ten such as you!
+63 [N] As much as fleeing runs against every fiber of my soul, many in the tribe would prefer we do that.
+64 [N] My tribe's chief, Big Circle, teaches that this is a place where the Iron Spirit runs strong and free. He says that from here we will one day unite with brother tribes scattered across the wasteland.
+65 [N] I was *born* ready.
+66 [N] Make it quick. Those scum could be up to anything.
+67 [N] I tell you, my dreams are filled with dead slavers, slain by the guns you will yet bring me. How goes your hunt for the weapons?
+68 [N] Dead is what the slavers are. Dead, once they face my warriors and the new guns you delivered to us.
+69 [N] I'm one of the tribe's warriors. I would say I'm one of the best, but until I can fight the slavers with my own hands, I can't prove it.
+70 [N] Big Circle made the decision to retreat. It hurts me to say it, but that was probably the best move.
+71 [N] Our tribal chief. A great man, but...
+72 [N] He is reaching an age where a man thinks of settling and peace. A younger man would have risen to the challenge of fighting the slavers.
+73 [N] It does not concern you, outsider. We revere and respect Big Circle. That is all you need to know.
+74 [N] The Legion slavers are too strong for us. The Great Iron Spirit sent two of His avenging angels to protect us, but divided we can't repel even the reduced number of slavers outside.
+75 [N] The holy machines that travel the iron lines. For them to smash the slavers so justly is a sign from our Great Father!
+76 [N] On those rare occasions when we are forced to retreat, we use The Trough under this building. It leads far away, to a place of safety.
+77 [N] The Trough is home to beasts and vermin, however. The beasts became more bold than usual as our exodus made its way via The Trough.
+78 [N] We lost yet more of our number, my cousin amongst them. Those of our tribe who didn't make it past the vermin returned to the hotel, led by Big Circle.
+79 [N] Agreed. We were all supposed to retreat much further, but half of our tribe was cut off from the other.
+80 [N] What did you just say?!
+81 [N] I... thought you said something else.
+82 [N] Yes, maybe I should ask Le Cheete or See-The-Sky. A warrior's hearing must be sharp as a blade at all times!
+84 [N] At the moment, my role is waiting for you to bring me guns, so I can train my warriors. How goes your search, wanderer?
+85 [N] My role is training my warriors to use the guns you brought, so we can crush the slavers with the Iron Spirit's might.
+86 [N] Guns, yes. If I could arm our warriors with such weapons, we could bloody the slavers and give them second thoughts about attacking.
+87 [N] A merchant first and a warrior second, I see.
+88 [N] We need to start with simple weapons whilst our warriors learn to use them. Ten millimeter pistols.
+89 [N] I can offer $50 per gun, although it pains me that you would attempt to profit in my tribe's hour of need.
+90 [N] We have an agreement. [He spits on his hand and holds it out to you.]
+91 [N] Fine. I'll agree to $75 per gun, but not a cap more.
+92 [N] No. You have my final offer.
+93 [N] We're desperate, not foolish. $50 or nothing.
+94 [N] We need those guns as soon as you can get them. More poison-souled slavers could arrive here at any time.
+95 [N] Your tribe does not honor agreements in this way? Offer your hand as I do, or we have no deal!
+96 [N] I had hoped that you might. If you are able to provide guns in the future, I would gladly have them.
+97 [N] You wouldn't be able to help us yourself?
+98 [N] Shit on it! If you ever change your mind, let me know.
+99 [N] The Iron Spirit has cleared your mind of selfish thoughts. I thank both Him and you.
+103 [N] The Iron Spirit guide your step, stranger. You are an avenging angel come in our hour of need.
+104 [N] You mean the boom-shells for the guns? Worry not about that. The gods blessed us with a supply during our travels.
+105 [N] No, we will need them if you bring us the guns.
+106 [N] That, stranger, does not concern you. Besides, my people have harvested everything there is of that holy bounty.
+107 [N] Listen, Simple One - and believe me, I say that as no insult - I would like to use your blessing to help our tribe. Could you do that?
+108 [N] We need guns to fight the slavers. You know guns? [He makes a pistol with two fingers.] Bang! Bang! Like that.
+109 [N] It was a sky-dream to think you might, but I have no regrets that I asked.
+110 [+/N] Good! I need you to bring me
+111 [N] What? No! You need to bring *me* more guns *like* this. This one is *mine*. Gods clear your mind - do you understand?
+112 [N] Simple but not foolish, I see. I can offer you $10 per gun.
+113 [N] Very well, little trader. $20 per gun.
+114 [N] Did your mother not teach you the danger of greed, Simple One? $20 or nothing.
+115 [N] Have care that greed not cloud your simple mind. $10, and not a cap more.
+116 [N] I must tell See-The-Sky about this: the simple soul who walked in from the wasteland to save our tribe in its darkest hour of need. The Iron Spirit has sent all His messengers to smite the slavers!
+117 [N] And done. Godspeed, simple soul. Be back with the weapons soon.
+118 [N] Make it quick. My tribe and I have more important things to worry about.
+119 [N] You can ask me as many questions as you like, worthy child of the desert!
+120 [N] Enough talk. Iron and blood!
+123 [N] You have the heart of a warrior as well as the mind.
+124 [N] "Ten millimeter pistol" was the name given to them by the ancients. They are simple to use. My people prefer traditional weapons and it will take time for them to adapt to guns.
+125 [+/N] Let me see... there's Crossing Teeth, Steel Echo, Signal Fire, to name some of our finest warriors. In total, I would need
+126 [+/N] guns.
+127 [+/N] more like this! Can you do that?
+130 [+/F] Begone, before I gut you like a gecko!
+131 [?] I wouldn't dull my blade on your worthless hide.
+132 [?] Crawl back under a rock, worm.
+133 [?] Run home to your own tribe.
+134 [?] We're stronger than you think.
+135 [?] You're all talk and no fight.
+136 [?] You're not welcome here.
+137 [?] Even the slavers wouldn't take you.
+300 [P] I promise they're nothing to do with me.
+301 [P] What if I am?
+302 [Pd] Scay-ver slum?
+303 [P] I'm looking for a group of escaped prisoners.
+304 [P] I'm looking for a man named Presper. Do you know him?
+305 [P] My tribe, if you can call it that, is from a place called Tibbets.
+306 [P] One question at a time. Which one first?
+307 [P] I don't have to answer to you.
+308 [P] Fine, fine, I'll answer your questions.
+309 [P] I've got your "answer" right here.
+310 [P] Not slaves. Prisoners. Convicts. People who have done bad things.
+311 [P] You just aren't going to be happy until we fight, are you?
+312 [P] Not today. Let's calm down and see if we can answer each other's questions.
+313 [P] Happy to oblige.
+314 [P] Not in mine. You haven't seen them?
+315 [P] What can you tell me about the slavers?
+316 [P] Every word I say is the truth.
+317 [P] Look at this. [Show him your Lil-Pip.] Only our greatest warriors are allowed to wear this.
+318 [P] Watch your mouth. I don't take well to being called a liar.
+319 [P] What is your role in the tribe?
+320 [P] [More]
+321 [P] Let me show you how much worse my bite is than my bark.
+322 [P] Sorry, that came out wrong. I'm not a slaver, and I really do come from the Tibbets tribe. Trust me.
+323 [P] Just as well I'm nothing to do with the slavers.
+324 [P] Please, you couldn't gut a skinned brahmin.
+325 [P] Sounds like fighting talk, tribal. Show me what you've got.
+326 [P] Let's dance, tribal.
+327 [P] It's a pleasant change to talk to someone in a good mood.
+328 [P] Do you have time for a question?
+329 [Pd] Me not stoopid!
+330 [Pd] Me un'stan'. Me smart!
+331 [Pd] No you lissen? Me *smart*!
+332 [Pd] *Proof!* Jus' like mah-jick!
+333 [P] Wait, there's been a misunderstanding!
+334 [P] Another day, another tribal to butcher.
+335 [P] Can I ask you about something else?
+336 [Pd] Scary man still need my help?
+337 [?] Here, take these 10mm pistols.
+338 [P] None that I'm prepared to part with.
+339 [P] Remind me the type of weapon in which you're interested.
+340 [P] I want to negotiate price.
+341 [P] I want to renegotiate price.
+342 [P] How many more guns do you need?
+344 [P] I can get you more guns, but now I want paying.
+345 [P] I can get you more guns, but I want more money.
+346 [P] I've had enough of this. Find your own guns.
+347 [Pd] Yah, but <DUDENAME>. Not Sim-pill Wan.
+348 [Pd] Wot bang-gun?
+349 [P] On reflection, I'll still give them to you freely.
+350 [P] How goes the training of your warriors?
+351 [P] They sound dreadful.
+352 [P] That's pretty much how I've found them to be.
+353 [P] No-one is innocent in this world.
+354 [P] Why don't you try to stop them?
+355 [P] Why not emigrate to another place far away?
+356 [P] No, of course you're right. The Legion is way worse.
+357 [P] Legion, tribals, you're all the same to me, and just as bad as one another.
+358 [P] Vehicle gods?
+359 [P] Evil machines?
+360 [P] Better to stand and fight than die on your knees.
+361 [P] Tell me more about these chariots.
+362 [P] You mean guns?
+363 [P] No time like the present. Let's go smash some Legion skulls. [Leave with Twin Gor]
+364 [P] I can take care of that myself.
+365 [P] Does your tribe lack for fighters?
+366 [P] Fear not. I shall dispose of the slavers for you.
+367 [P] And yet you don't.
+368 [P] You need to deal with the slavers first.
+369 [P] I still need time to prepare.
+370 [P] Then let's do this. [Leave with Twin Gor]
+371 [P] Remind me which weapons you need.
+372 [P] Why can't you fight the slavers?
+373 [P] You're a coward?
+374 [P] Tell me more about Big Circle.
+375 [P] Why was retreating the best move?
+376 [P] It was a pretty short retreat, to only come as far as this building.
+377 [P] Why the hesitation?
+378 [P] What avenging angels?
+379 [P] How did your tribe get divided?
+380 [P] Cut off by what?
+381 [P] I said 'you're not a cow-herd', because that's not something a warrior would do.
+382 [P] I called you a coward. Because that's what you are: a coward.
+383 [P] Maybe there's a problem with your ears. Could your tribe's healers help you?
+384 [P] I can sell you some guns.
+385 [P] I can give you some guns.
+386 [P] I can't provide you with weapons just now.
+387 [P] Good luck finding the weapons you need.
+388 [P] I have to make my way in the world, too. What guns are you looking for?
+389 [P] How much are you willing to offer per gun?
+390 [P] Done. $50 per gun it is.
+391 [P] You can do better than that. Who else do you have to turn to?
+392 [P] No deal.
+393 [P] [Spit on your palm and shake Twin Gor's hand.]
+394 [P] Gross. No thanks.
+395 [P] You can go higher than that.
+396 [P] You have a deal.
+397 [P] Fine, $75 per gun it is.
+398 [?] You can't blame me for trying. Deal.
+399 [P] Let's say I was: what type of gun are you interested in?
+400 [P] How many do you need?
+401 [P] Not a problem, friend. I will find that many 10mm pistols and give them to you.
+402 [P] What about ammunition?
+403 [P] Can I buy some from you?
+404 [P] Where did you find the bullets?
+405 [Pd] Do wot?
+406 [Pd] Nuh-uh.
+407 [Pd] Bang! Me know! Me do many bang-bang kill!
+408 [Pd] Me not like guns, but me un'stan'.
+409 [Pd] Yah, me bring guns! Give you guns!
+410 [Pd] You give me gun?
+411 [Pd] Me do, but me want munny.
+412 [Pd] Moar.
+413 [Pd] Dun.
+416 [Pd] 'Kay.
+417 [P] I've changed my mind. I can help you get guns, if you still need them.
+418 [P] Are you ready to attack the slavers with me?
+499 [P/Pd] [Leave]
+500 [N] You take me for a fool, to be led by the nose with pretty words? I smell the trick on your breath, outsider. Twin Gor is no man's puppet.
+501 [P] [Continue]
+510 [N] Enough. You come to a people counting their dead and you squeeze us like a wineskin. That price was my last word before you opened your mouth, and it is my last word now.
+29001 [D] You brought Twin Gor 10mm pistols to arm the Iron Rivers.
+9800 [?] Me got no bang-guns.
+900 [Pd] Me go now.
+9500 [P] The last tribe I ran with, if you can call it that, was from a place called Tibbets.
+9501 [P] Sorry, that came out wrong. I'm not a slaver, and I really did come out of the Tibbets tribe. Trust me.
+600 [N] Good. Today you see how the Iron Rivers fight. My warriors will follow where you lead.
+601 [P] [Go to the turntable]
+602 [N] Stranger! You fought beside us like one of the tribe. I wished for ten such as you. One was enough.
+9810 [Pd] Me go smash slaver men! You come?
+9811 [Pd] Go now! Smash!
+9812 [Pd] Me go first. You wait.
+9813 [Pd] Me ready now! We go smash!
+128 [+/N] ten millim... oh gods, how to explain this... [He takes out a 10mm pistol and shows it to you.]
+129 [N] *Lies*! You called me a coward! I'll show you a coward, outsider!
+140 [+/F] We should take the fight to the slavers!
+141 [?] Those damn slavers should taste our iron!
+142 [?] The iron gods have sent their messengers to smite the wrongdoers!
+143 [?] We should strike now, whilst we still have the chance!
+144 [?] Give me a handful of warriors and I will finish what was started!
+145 [?] We are divided, but so are the slavers!
+146 [?] If we don't fight the slavers, we will be running forever!
+147 [?] This is no existence for a true warrior!
+150 [+/F] Finally! The slavers have tasted their own poisoned medicine!
+151 [?] The slavers will think twice before raiding my people again.
+152 [?] A pity we took no slaver prisoners, so we could teach them a real lesson.
+153 [?] Piss on those slavers and good riddance.
+154 [?] Now my people can reunite, stronger together.
+155 [?] I almost wish for more slavers, so I could feed them my blade.
+156 [?] Those slavers may return, but they will find me waiting for them.
+157 [?] We must prepare for future battles.
+420 [P] Tell me more about the slavers.
+421 [P] Tell me more about your slaver problem.
+423 [P] Maybe one of your other kinsman has. [Leave]
+424 [P] It was good to meet you. [Leave]
+425 [P] I just wanted to introduce myself. [Leave]
+426 [P] Great, do you have time for a question?
+427 [P] It's good to see you smiling. See you around. [Leave]
+428 [P] I have some questions.
+429 [P] Never mind. [Leave]
+430 [Pd] Me keep follow. [Leave]
+431 [P] See you around, Twin Gor.
+432 [P] Yes, take this one.
+433 [P] Yes, take these.
+434 [Pd] Yuh. Dis one.
+435 [Pd] Yuh. Deese.
+436 [P] Never mind that, I have a question about something else.
+437 [P] Not a problem. I'll go back to searching. [Leave]
+438 [Pd] Aww. [Leave]
+439 [P] Remind me of the type of gun you want me to find.
+440 [Pd] Uh-huh.
+441 [P] Take this one.
+442 [P] Take these.
+443 [Pd] Me got dis one.
+444 [Pd] Me got deese.
+445 [P] I have nothing I'm prepared to part with.
+446 [Pd] Wot gun you want?
+447 [P] I'll be back with them soon. [Leave]
+448 [Pd] Me get dat gun. [Leave]
+449 [P] Can I ask you a question?
+450 [P] Maybe later. [Leave]
+451 [P] Can I ask you a question about something else?
+452 [P] Good to hear. [Leave]
+453 [P] Best of luck. [Leave]
+454 [P] I'd be surprised if they could hit the side of a building. [Leave]
+455 [P] Why don't you flee from them?
+456 [P] Maybe later. Can I ask you about something else?
+457 [P] Maybe. Let me ask you about something else in the meantime.
+458 [P] I think I'll pick a fight with those slavers right now. Don't go anywhere. [Leave]
+459 [P] I have one pistol for you.
+460 [P] I have some pistols for you.
+461 [P] I'm still looking. [Leave]
+462 [P] Big Circle?
+463 [P] Why was it the best move?
+464 [P] This building isn't far from the slavers. It's a pretty short retreat.
+465 [P] Let me ask you about something else.
+466 [P] I need to ask you about something else.
+467 [P] That doesn't even make sense.
+468 [P] [Combat]
+469 [P] Anyway, you were telling me about your role in the tribe.
+470 [P] Nope! I have another question, though.
+471 [P] I have a question about something else.
+472 [P] If that's the best you can do - no deal.
+473 [P] Then the deal's off.
+474 [P] You can't blame a guy for trying. Deal.
+475 [P] You can't blame a gal for trying. Deal.
+476 [P] Before I go I need to ask you about something else.
+477 [P] A whole load of guns coming up. [Leave]
+478 [P] The deal's off. You people need to learn about hygiene. [Leave]
+479 [P] What type of gun are you interested in?
+480 [P] Nope. [Leave]
+481 [P] We'll see. [Leave]
+482 [P] Tell me what you need.
+483 [P] If it helps your tribe, then it is the least I can do. What do you need?
+484 [P] How much are you prepared to pay me for them?
+485 [P] I need to ask you about something else before I go.
+486 [P] Wish me luck. [Leave]
+487 [P] I better get searching for something that can shoot your mystery ammo stockpile. [Leave]
+488 [Pd] Wugh. [Leave]
+489 [Pd] Yah but me want munny.
+490 [Pd] No!
+491 [Pd] Me go. Find bang-bang guns.
+492 [Pd] Me got gun now.
+493 [Pd] Me got guns now.
+494 [Pd] Me back soon.
+495 [P] Are these pistols what you're looking for?
+496 [P] It can wait. [Leave]
+497 [P] Is this the type of pistol you're looking for?
+7100 [P] Vehicle gods? They're trucks, you superstitious fool.
+7101 [N] Trucks, gods, call them what you like, outsider. They still run down my people. Laugh when you have fled from one.
+7102 [P] Fine. Why not just leave this place?
+7103 [P] Your chief ran, and you ran after him.
+7104 [N] Careful, outsider. Big Circle has led us through more winters than you have lived. He said go, and I went. My spear arm still argues.
+7105 [P] All right. Why was it the best move?
+7106 [P] If vermin killed him, he wasn't much of a warrior.
+7107 [N] My cousin died so others could get through The Trough. That is a warrior's death. Speak of him like that again and you will bleed.
+7108 [P] Forget it. I have other questions.
+7109 [P] Guns? Your people would shoot their own feet.
+7110 [N] Ha! Some will, at first. Then they will learn. My warriors learned the spear the same way, outsider. A foot heals.
+7111 [P] Fine. Let's talk about these guns.
+7112 [P] And you're a beggar with a spear.
+7113 [N] A beggar offers nothing. I offer caps. Do not mistake need for weakness, merchant.
+7114 [P] Noted. What guns do you need?
+7115 [P] Don't bark orders at me, tribal.
+7116 [N] Then do not make me bark. You gave your word, stranger. My warriors wait on it with empty hands.
+7117 [P] Fine. What gun was it again?
+7118 [P] Your angels were trains. Grow up.
+7119 [N] Ha! Today even your sour face cannot spoil my mood. The angels came. The slavers ran. Sneer all you want.
+7120 [P] All right. I have a question.
+7121 [P] Nothing from you. Go polish your spear.
+7122 [P] Help you? For free? Ha! Good one.
+7123 [Pd] Me not Sim-pill Wan! *You* sim-pill!
+7124 [N] Ha! Perhaps you are right. Only a simple man hides from slavers in a hotel. Peace, friend. I meant no insult.
+7125 [Pd] 'Kay. Me fren now.
+### cjtwoheads |  =  | пол по прототипу: м
+100 [D] You see a broad, grinning tribal watching the tunnel-mouth.
+101 [D] You see Two Heads Fighting, an Iron Rivers greeter.
+102 [D] A broad-shouldered tribal with a ready grin, posted where the dark tunnel meets the basement.
+9 [?] Then you meet the fighting side of me!
+10 [N] Legion colors, down here? I'm Two Heads Fighting, and this door is mine. Turn around slow, slaver, and keep those hands where the Trough-guard can see them.
+11 [N] Ha! It's the one who opened the Trough! I'm Two Heads Fighting, and I've a hundred cousins who'd thank you, and I'll start for all of them! Both halves of us, breathing the same air again.
+12 [N] Hold. You're no Iron River, but you don't smell of the Legion either. I'm Two Heads Fighting. I watch this door for our people coming home. What brings you down into the dark?
+13 [N] Back in the gloom with me, eh? What'll it be?
+20 [N] Ha! Everyone asks. My mother swears I'm named for the two spirits, good and evil, that war in every soul. Deep, no?
+21 [N] My father swears different. The very hour I was born, he watched a brahmin outside butting its own two heads together, trying to win a fight with itself. So, Two Heads Fighting. I've never asked which of them is lying. I like not knowing.
+22 [N] Kelvo! You pulled him out of the deep dark? The spirits smile on you. Le Cheete's been lost without her trader.
+23 [N] Kelvo? No, and I've watched this door like a hawk. If he's anywhere, he's back in the black of that basement, spirits shield him. Le Cheete asks after him daily.
+24 [N] Nothing, now, and thank the spirits for it! For weeks I watched for cousins crawling up out of that hole, half-eaten by the shining evils. Now the tunnel's clean, and the only thing coming through it is family. I could weep, I tell you.
+25 [N] The Trough's the tunnel out to the west of town. Half our people made it through before the shining evils sealed it with their own bodies.
+400 [+/F] Come home, cousins. Come home.
+401 [?] Anyone there? Anyone in the dark?
+402 [?] Two spirits in every soul. Even yours.
+403 [?] Stay back, shining things. This door is mine.
+404 [?] Le Cheete, I've no word of Kelvo yet. I'm sorry.
+405 [?] When a face comes up alive, I thank the spirits.
+410 [+/F] Family! All of us, family again!
+411 [?] Best day this old greeter's had in years.
+412 [?] They came back. They all came back.
+413 [?] Big Circle wept. I saw it. So did I.
+414 [?] Whole again. Whole at last.
+420 [+/F] Suit yourself.
+421 [?] Off you go, then.
+422 [?] I'll watch my door in peace.
+423 [?] Away with you.
+424 [?] No matter.
+200 [Pd] Why you got funny name?
+203 [P] Huh. That's an unusual name.
+204 [P] Have you seen a trader named Kelvo?
+205 [P] What are you watching for down here?
+206 [P] And your father? What does he say?
+399 [P] I'll leave you to it. [Leave]
+9899 [Pd] Me go now.
+14 [N] Hold now. I know that gait. You're an Iron River, blood of the Junction. I'm Two Heads Fighting. I watch this door for our own coming home, and here you stand. Welcome back, cousin.
+7100 [P] Go back to staring at your tunnel.
+7101 [P] Deep as a puddle.
+7102 [N] Ha! A puddle. My mother would box your ears for that. I'll not tell her. This time.
+7300 [P] And the other half?
+7301 [P] Oh? You're holding this door alone?
+7302 [N] I watch for any who still might crawl back... and, spirits forgive me, I watch to put down any of the shining ones that try to follow them. Clear that tunnel, and you'll make an old greeter the happiest man alive.
+7303 [N] Er, Little Circle left me a sharpened spear and a clutch of the old fire-eggs to hold this mouth. Grenades, the ancients called them. Better a nervous man on the door than no man, eh?
+### cjvent |  =  | пол по прототипу: ?
+100 [D] You see a wall air grate, cold air sighing out of it.
+101 [D] It's the fallout shelter's air intake. Jam it, and the failsafe will blow the shelter's door bolts.
+102 [D] You wad your pack against the grate. Somewhere below, a klaxon coughs, bolts fire like gunshots, and heavy doors grind open in the basement.
+103 [D] The grate is already jammed tight. The shelter doors below stand open.
+### cjwalker |  =  | пол по прототипу: м
+100 [D] You see an ancient ghoul, hunched under rusted chain.
+101 [D] You see Twenty-Six, once Elias. He is a prisoner <WARYEARS> years past his sentence.
+102 [D] A ghoul so old the manacles have half grown into his wrists. His eyes are terribly clear.
+200 [N] Living feet that don't run? It's been a long age. And river-folk, too. Your kind fought the *chains* once, up the north line. Not us.
+201 [N] Living feet that don't run? Most see the chains, hear my brothers moaning, and run from whatever story they make of us. What story did they tell *you*?
+210 [P] Who are you?
+211 [P] What happened to you?
+212 [P] Um, they say you're a curse.
+213 [P] What was your name, before Twenty-Six?
+220 [P] The people fear you as a curse. Let me tell them the truth, that you were only men.
+221 [P] Some stories are better left as stories. Rest easy, old man.
+222 [P] No one's struck your chains since the war. Let me.
+223 [P] ...I can't.
+219 [P] [Ask something else.]
+249 [P] [Say nothing.]
+230 [N] Who am I? I was Twenty-Six. That was struck into the iron, and the iron is the only thing that stayed.
+231 [N] The fire came and the guards ran. Left us standing in our irons. Some died. Some didn't die right. Wrist to wrist, where one walks, all walk. The dead ones lead now. I follow.
+232 [N] A curse? Is that the tale now? Some man's using us to frighten his people, then. We're no curse. Not even ghosts. Just what the ancients did, and never came back to undo.
+233 [N] ...Elias. It was Elias. Nobody's *asked* in longer than I can count. Whatever else you do, wanderer, thank you for that.
+240 [N] Then tell them what we are. It won't free us. But it takes the whip out of that man's hand. Maybe the next child who sees us will pity us.
+241 [N] Aye. Maybe that's wiser. A monster in the dark keeps children by the fire and fools off the north line. Let them have their ghost-story. We're good at being walked through.
+242 [N] You'd strike the iron? Nobody's offered since the river-man. Strike my brothers loose. They've no mind left to thank you. Then me. Turn me toward the sunrise, and let Elias walk one road of his own. Please.
+250 [N] You told them. Fewer torches on the ridge now, fewer spears at our backs. They pity us instead of hunting us. Elias thanks you.
+251 [N] Still here. Still walking. You let the story stand, and the story lets us be.
+252 [N] You again? I'm going. East, on foot. The others are at rest now. That's your doing.
+7100 [P] Keep your chains away from me.
+7101 [P] Convict, huh? What'd you do, eat the warden?
+7102 [N] Ate nobody. Maybe I earned the cell. Name me the crime that earns forever in the irons.
+7300 [P] Oh. The chains, not the men?
+7301 [N] Your Long-Walker was kinder than most. He struck two of us free before his people dragged him off. Two. I still remember their names.
+7302 [Pd] Fight chains? How?
+7303 [P] Whose iron?
+7304 [N] Prisoners, all of us. Men the ancients locked up and forgot to unlock. They were marching us somewhere the morning the sky lit up. The guards ran. They didn't leave the keys.
+214 [Pd] Who you?
+224 [Pd] Me tell peoples. You just sad old men.
+225 [Pd] Me not tell. You keep walk.
+226 [Pd] Me break chains. You go.
+### cjwarhead |  =  | пол по прототипу: ?
+100 [D] You see a cracked bomb casing half-buried in the crater. It seeps green light.
+101 [D] You see a mound of fresh earth where the crash site used to glow.
+102 [D] You see the Athena Dawn's cracked warhead, seeping green light and breeding glowscorpions. It needs burying.
+10 [N] [The wound is buried under a mountain of earth. The poison light is gone.]
+11 [N] [Poison light pours from the crack. King Scorpion still lairs here. No-one could work this ground until the beast is dead.]
+12 [N] [The king is dead, but the wound still bleeds green light. The only way to end it is to smother the crack under earth, working in the teeth of the radiation.]
+13 [N] [You read the dose off the counter, work out safe shifts, and set Big Circle's warriors digging, and none of them is poisoned. The light goes out beneath the growing mound.]
+14 [N] [The numbers won't come clean. You can't promise the warriors a safe rotation.]
+15 [N] [You dig alone, hour after hour, shovelling earth over the wound. It's buried at last, but you'll be tasting metal for a long while yet.]
+16 [N] [You'd need a shovel for this, and a strong back.]
+200 [P] [Read the counter, work out a safe rotation, and organise the burial with the tribe.]
+201 [P] [Bury it yourself, and damn the rads.]
+202 [P] [Back]
+399 [P] Not yet. [Leave]
+9899 [Pd] Me not touch it.
+29001 [D] You buried the cracked warhead that bred the glowing evils.
+203 [Pd] Me dig. Me bury glowy rock.
+398 [P] It's done. [Leave]
+9898 [Pd] Me done. Me go.
+300 [?] Twenty breaths, then out. Like the stranger said.
+301 [?] Out! Your count's done. Next one in!
+302 [?] Earth on the evil light. More earth!
+303 [?] Don't look at it. Just dig.
+304 [+/F] It's going dark. The light's going under!
+17 [N] [The tribe has sworn this ground holy. No Iron River will dig here now. If the wound is to be buried, you bury it alone.]
+18 [N] [You glance at the counter and tell the warriors what they want to hear: the light is weak, and they can dig as long as they like. They cheer and take up their shovels.]
+19 [N] [The wound is buried and the poison light is gone. Two of the diggers still lie where they fell.]
+204 [P] [Lie about the counter. Tell the warriors the light is weak and they can dig all day.]
+310 [?] The stranger says the light's weak! Dig all day!
+311 [?] No need to swap. Keep going!
+312 [?] My skin's burning... just the sun, aye?
+313 [?] Can't stop now. Nearly there.
+314 [?] I can't feel my hands...
+315 [F] Uh... something's wrong. Something's wrong with me.
+### cmbark |  =  | пол по прототипу: м
+100 [D] You see a barker in a moth-eaten motley coat. He grins far too wide.
+101 [D] He's a Turnkey done up as an usher: greasepaint, a straw boater and a fixed grin.
+110 [N] He circles Alpha. "*There* it is! The one that says it *chooses*! Oh, the Reductor will be pleased, he *will*. He's been waiting on you special, tin man."
+111 [P] [Continue]
+112 [N] "The Carnival of Machines, friends, where the Reductor proves what everybody is. Clockwork, all of us. He collects thinking things, and your thinking thing is the prize of the season. Come and be predicted. It's this way." He points down the road. "You'll come. You always do."
+113 [P] Not today.
+120 [N] "Bring the tin man. The Reductor has no use for meat that only *thinks* it thinks. Come back when you've got the one that argues."
+121 [P] Hmm. Maybe I will.
+130 [N] "Still this way. It hasn't moved. Nothing ever really moves. It just does what it was always going to." He points.
+131 [P] Sure it doesn't.
+140 [N] "Ha! Predictable!" A blade slides out of the patchwork coat.
+141 [P] [Attack.]
+7100 [P] Hands off the robot, clown.
+7101 [N] "Clown! Oh, that's good, put it on the posters!" The grin never moves. "You're already in the act, friend. You just haven't seen your billing."
+7102 [P] I'm done with you.
+7103 [P] Then quit wasting my time, greasepaint.
+### cmbooth |  =  | пол по прототипу: ?
+100 [D] You see the park's master control console.
+101 [D] You see the Reductor's patched switchgear: rides, loudspeakers, holding-cell locks, and reels of behavioral data.
+110 [N] The console is a thicket of blinking lights and a dead man's shorthand. You can't make sense of any of it.
+111 [N] The master console lights up under your hands, the park laid out in switches and dials.
+112 [P] > Behavioural models
+113 [P] > The collection files
+114 [P] > Ride systems -- EMERGENCY STOP
+115 [P] > Public address -- MUTE
+116 [P] > Holding cells -- RELEASE
+129 [P] [Step away.]
+120 [N] You read how the Reductor models minds, their tells, their fuses. And, buried in the margins, how he models his *own*. Now you could predict the predictor.
+121 [N] The behavioural models are here, page on page of them, but the mathematics runs on past you.
+122 [P] [Back]
+130 [N] You throw the ride interlock. Across the park, the crash-course ride grinds to a dead stop.
+140 [N] You cut the public-address feed. The speakers die, and the park goes blessedly quiet.
+150 [N] You throw the holding-cell bolts. Behind you, the cage doors bang open one after another.
+160 [N] The "collection" is a file on everyone the Reductor lured, each one caught by their own nature. Near the top, flagged in red, is a dossier on Alpha. SPECIMEN OF INTEREST. CLAIMS FREE WILL. ACQUIRE.
+9800 [N] You do not read the little labels. You have never got on with the little labels. // But you have had your hands inside enough dead machines to know a panel when you see one. // There is a big lever on the left with a picture of the ride stamped into it. // There is a knob under a grille, and the grille is where the shouting man comes out of.
+9801 [Pd] [Pull the big lever with the ride on it.]
+9802 [Pd] [Turn the knob until the shouting man stops.]
+9803 [Pd] [Pull the lever with the little cages on it.]
+7100 [P] [Kick the console.]

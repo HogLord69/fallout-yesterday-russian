@@ -1,0 +1,1 @@
+{100}{}{You reach the far shore. But when you count your own, one of them isn't there. The deep rads had already started changing them, and somewhere out on the goo they slid under the green and were gone. You should have left them with the kin. The canyon took its due.}

@@ -1,0 +1,328 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Ansel=Энсел; Back=Назад; Bear=Медведь; Broken Hills=Брокен-Хиллз; Chip=Чип; Dead=Мёртв; Docking Clamp Chip=Чип стыковочного зажима; Dog=Пёс; Don't=Не пасс; Done=Готово; Earth=Земля; Even=Чёт; Exit=Выход; Fair=Норм; Good=Хорош; Hecate=Геката; Hope=Хоуп; Jillian McKinley=Джиллиан Маккинли; Jillian=Джиллиан; Kyrna=Кирна; Leave=Выйти; Luck=Удача; Marcus=Маркус; Men=Мужчины; Mine=Шахта; More=Далее; None=Нет; People=Люди; READY=ГОТОВ; Rest=Отдых; Rim=Колёсный диск; Sid=Сид; Stand=Стойка; Straight=Число; Sulik=Сулик; The=Автомобиль; Town=Город; Well=Колодец; You=Вы
+### scbear | Bear = Медведь | пол по прототипу: ?
+12419 [?] He looks over the crowds we pass and puts a price on each head. He has priced you too. I watched him do it. Send him away while it's still your choice, and not a grave's.
+12425 [?] The bounty hunter trades in caged people. She and I won't ever be easy. I'll fight at her side, but I won't forget what she is.
+12426 [?] Alexandra is skilled, and she spends that skill putting chains on the living. That she does it for coin and not cruelty is no comfort to the one wearing it. Don't expect me to warm to her.
+12427 [?] You keep a slaver in our company, and I haven't left. At camp, I sit across the fire from the same trade that put a leash on me, and I hold my peace because you asked me to. But the day she reaches for a collar in front of me, that peace ends. I'm telling you now so it doesn't surprise you then.
+12065 [?] 'How far that little candle throws his beams! So shines a good deed in a naughty world.' Shakespeare. The world looks a shade less naughty today.
+12066 [?] That was kindly done. I looked for a quotation to suit it and came up empty, which tells you how seldom the poets saw it happen.
+12067 [?] Most people with a gun and the upper hand don't do what you did back there. I'll remember it the next time I start to doubt you.
+12070 [?] That was foul work. I followed you into it, and that's on me now. Don't add to it.
+12071 [?] That was cruelty, and cruelty dressed up as necessity is still cruelty. The costume fools no one, and it doesn't suit you. I'd hoped for better. From you, at least.
+12072 [?] Look at me when I say this. I've spent years unlearning what you just did without a flicker. If that's what you mean to do, tell me now, and I'll decide whether I can stay beside you. I'm not sure I can. I'm not sure I should.
+12075 [?] Done. I'll walk point for a while. If anything else wants a fight today, it can start with me.
+12076 [?] A hard fight, but a fair one. They didn't leave us a better road. Rest a moment. The dead aren't going anywhere.
+12077 [?] Well done. You kept an eye on the rest of us the whole fight. Most people only watch the gun pointed at them. I'd fight your way any day.
+12208 [?] I'm fine. My kind mends quickly and complains slowly.
+12209 [?] A few marks, nothing that slows the arm. Don't trouble yourself over me. Trouble yourself over the ones who hide their hurts. I don't.
+12210 [?] This is worse than it looks, and it doesn't look good. I can go on. But if you can find us a wall and a quiet hour, I'd be the better for it.
+12211 [?] The limb's failing. We need to stop long enough for me to set the bone.
+12212 [?] Am I well? Mostly, yes. There's a thing I asked of you. I won't press it. It waits in me like a seed in dry ground... patient, but not forever. Ask me something else.
+12213 [?] I'm well enough. But I'm still waiting on the thing I asked you for. I don't ask for much. So when it goes unanswered, I feel it. Please.
+12214 [?] I'm fine. The thing I asked for... I've set it down. It doesn't matter. The seed will keep, or it won't. What did you need from me?
+12321 [?] Men. They shot first, and they shot badly. That's all I care to say on it tonight.
+12322 [?] 'Any man's death diminishes me,' Donne wrote. Donne never had a pipe rifle pointed at his chest. I'm diminished all the same. Let's go.
+12323 [?] In the Master's army we were taught that humans were raw stock, waiting to be improved. I believed it for years. Now, after a fight with men, I make myself look at their faces. You needn't wait for me.
+12326 [?] Those were my kind, or near enough. Don't look away on my account. Some of us went wrong past saving, and putting them down is a mercy. But don't ask me to be glad of it. I'm burying cousins out here.
+12327 [?] Some of my kind remember being men. Most don't, I think, and the ones who do wish they didn't. I'd rather we'd reasoned with that one. Reason rarely survives the vats. Mine barely did.
+12328 [?] It's hard to shoot at a face so much like mine. I aimed all the same. Talk to me about a book tonight, would you? Any book. A bad one, even.
+12336 [?] 'Tyger, tyger, burning bright.' Blake never met one of those up close, or he'd have written shorter. No malice in it, only hunger. I don't hold that against anything.
+12337 [?] Hm. Few things make me feel small. I didn't care for it. I begin to see why people look at me the way they do.
+12338 [?] Beasts like that are why I walk at the front. It takes longer to chew through me than through you, and that buys you time to shoot. Don't thank me. Just shoot faster.
+12341 [?] Vermin. I won't dignify it with a quotation.
+12342 [?] Rats were my first enemies when I first came up. I fought them with my bare hands, and I lost twice.
+12343 [?] Rats and their cousins. Hardly worth the ammunition, but I'd rather cull vermin than men. On days like this I can almost pretend the road is pest control.
+13409 [?] Marcus. Unity, by the look of him, and older than I am. He nodded. I nodded. That was the entire regimental reunion.
+13410 [?] In the old army there were stories of mutants who walked away when the Master fell and simply vanished into the hills. I assumed they died in the hills. It seems one of them built a town instead. The rumours undersold us.
+13411 [?] Marcus and I marched under the same Master once, and left by different doors. He went looking for a town to keep. I went looking for a ghoul who would teach me to read. 'I am a part of all that I have met.' Tennyson. He has met a great deal more than I have.
+13417 [?] The tribal, Sulik. He looked at me and saw a big fellow, nothing more. There's iron in that man, and no rust on it.
+13418 [?] Sulik's good metal. Loyal past reason, and he laughs easily. I've known warriors twice his size with a tenth of his spine.
+13419 [?] Sulik talks to his grandfather's spirit and doesn't care who hears. I listened in, I confess. From what I could tell, the grandfather was winning.
+12251 [P] About what happened back there.
+12252 [P] Are you well?
+12253 [P] Have you faced one of those before?
+12254 [P] That one back there. I'd like your opinion of them.
+13997 [?] No. Ask me again when I'm sure of you. I'd rather not open my heart to the wrong person.
+13999 [?] Uh... I haven't really thought about that. Ask me something I've had time to consider.
+13617 [?] A virus bred in a laboratory and loosed on people who never consented. I can hardly hold it against you. Give me a little time with it, nonetheless.
+13618 [?] As I recall, Defoe kept a journal of the plague year in London. Bells, carts, red crosses on the doors. I read it once in a caravan wagon and thought it a quaint horror. I would rather not see the sequel written out here.
+13619 [?] I was dipped in a vat to wash the old world away, and here you are, made into a weapon you never agreed to carry. We are a matched pair, friend. I would very much like us both to disappoint our makers.
+13625 [?] I have read the accounts of men who went up and did not come down. None were written by the men. I will do my part, and you will forgive me if I do it quietly.
+13626 [?] 'Earth has not anything to show more fair.' Wordsworth wrote that, I believe, on a bridge in London. He never saw it from here. Blue, a little bruised. I would like it to stay that way.
+13627 [?] Down the corridor is a man who would like to end the world, and I have a great deal of it left to read. I mean to stop him. Walk behind me. I make an excellent door.
+13633 [?] It is finished. Whether well, I leave to the historians. I am content to have stood where I stood.
+13634 [?] 'Our revels now are ended.' Shakespeare. The revels were mostly shooting, but the line holds. I would like to read something with no war in it for a month.
+13635 [?] Ansel would have wanted to hear all of it. I have been writing it down for him, in case there is somewhere such letters go. Then I will need a new book. I hope you will be in that one too.
+12129 [?] Next, I would suggest a doorway tall enough for me. Failing that, whatever you decide. I will duck.
+12130 [?] If it were up to me? Somewhere with a library. The last book I read was a cookbook with half its pages burned. I know eleven ways to start a soup and none to finish one.
+12131 [?] Next, we finish what we started, and then we rest. 'Sleep after toil, port after stormy seas.' Spenser. I have done a great deal of toil, my friend. I would like to try the other half before I die.
+12225 [?] Traveling's hard on someone my size. Doorways, the stares. I'll just say I didn't expect to still be doing this at my age, next to someone who trusts me so little.
+12226 [?] Traveling suits me better than I'd have guessed. Out here there's just the next horizon and whatever help it asks of us, and no low ceilings. You can breathe out here. Even someone like me.
+12227 [?] How do I find it? Well read, at last. Most ruins still have a shelf with a book on it that made it through. I have finished Moby-Dick out here, one ruined library at a time. I am now insufferable about whales.
+12255 [P] What should we be doing next, you think?
+12256 [P] How are you finding life out here?
+12257 [P] Do you ever miss anyone who isn't with us these days?
+12258 [P] What do you make of who I married?
+12259 [N] Who are you thinking of?
+12265 [P] Xian.
+12282 [P] Mary-Jo.
+13041 [?] You've married Xian. She asked to measure my skull. I declined. She asked again a week later with a better reason. I declined again, but I respected the revision.
+13042 [?] Xian's your wife. I lent her my Frost. It came back with all the margins annotated, chiefly corrections to his botany. Frost deserved most of them. I want my next book back in the same condition.
+13043 [?] You and Xian. She asked me once whether I resent the vat that made me. I asked whether she resented the suit. We sat a long time. Then she said, 'Neither of us is in it now.' I return to that often.
+13177 [?] You've married the girl Mary-Jo. She trusts everyone. I hope you're not someone who'd take advantage of that. If you are, I'd think even less of you than I already do.
+13178 [?] Mary-Jo asked if she could ride on my shoulders. I said no. She asked again the next day, as if I might have grown more agreeable overnight. Tomorrow I may.
+13179 [?] You and Mary-Jo. People look at her and decide what she is before she opens her mouth. So when I see you treat her right, it does me some good. Keep it up.
+13201 [?] Ashley? She talked a great deal, and I am a slow listener. I believe she found me a poor audience. I hope she has found a quicker one.
+13202 [?] I think of Ashley, yes. She practiced her stitches on my arm, the nights nobody else was hurt. Said my hide was the nearest thing to old boot leather she'd find. I have eleven neat little scars from her. I'm rather proud of them.
+13203 [?] Do I miss Ashley? I do. She sat with me once and asked, without any fear at all, what it was like to be remade. Nobody had ever just asked. We talked for hours. If your road ever crosses hers again, tell her Bear remembers, and he's grateful. Tell her I finally finished the book she lent me.
+13217 [?] The Hanged Man. I don't miss him, if that's what you're asking. He kills for the pleasure of it. That we ever shared a fire is something I'd sooner forget.
+13218 [?] The Hanged Man? No, I'm not grieving. We couldn't share a road for long. I don't wish him dead. I'm glad he's gone.
+13219 [?] Do I miss the Hanged Man? No. He frightened me. Not his blade... his joy. He could have been anything, and he chose cruelty because he liked it. I sleep better with him gone. I suspect we all do.
+29020 [?] The land only answers people who know its habits. When it wants water, when it wants to be left alone. You don't have that in your hands yet. Work at it a while longer.
+29021 [?] Bear looks at the ground a while. "You don't know dirt. But dirt doesn't care who *owns* it, only who works it, and I can work it. You put up the seed and the fence money, and I'll put up the rest."
+29022 [?] [Buy the land outright. Bear works it.]
+29023 [?] He takes the caps without counting them and puts them somewhere safe. "Bought, not earned. The land knows the difference, even if people don't. Come put your hands in it some season, and it'll stop being able to tell."
+29024 [N] Bear looks at you for a while. "You can't farm a conversation. Ground needs a fence, a shed and somebody standing on it. Get them to put the building up at the fort, and then we'll talk about seed."
+29025 [N] "Nothing's come in," Bear says. "The corn needs hands, and mine are out here with you. Put me back on that land if you want it earning."
+29030 [D] You thumb the jammer to life, and its thin electric whine follows the two of you across the yard. Bear plants himself in front of Kyle and issues the challenge in a voice that rattles windows. Kyle barks one ugly laugh, and his good hand dives for the gaudy watch. Click. Click-click-click. Nothing but dead plastic. The pack forms the ring. It lasts eleven seconds, and Bear is not gentle about it. When Kyle spits dirt and stays down, the Rusty Hooks have a new leader.
+29031 [N] Years, that button sat against my heart. Tonight it clicked, and clicked, and meant *nothing*, because you were standing beside me. The Hooks are mine, <DUDENAME>. I won't forget whose hand jammed the leash.
+29033 [D] Bear marches across the yard, trusting your "jammer" story, and issues the challenge. Kyle's good hand dives for the gaudy watch. Bear, certain he is safe, only smiles. The heart-bomb speaks. The blast folds the giant to the ground and takes Kyle with him at arm's length; neither of them gets up. Somewhere in the pack, somebody mutters that the stranger was standing awfully far away for somebody carrying a jammer.
+29034 [D] Bear crosses the yard, slow. Kyle sees what is coming, claws for the gaudy watch and mashes it, once, twice. Dead clicks. What follows is short and very loud. Bear leaves him folded in the dirt, breathing, so the watching Hooks understand the mutant chose to leave him breathing, and walks back rubbing one knuckle.
+29035 [N] <DUDENAME>. It's strange how loud the world gets when your heartbeat is your own again. Did you come to talk, or have you reconsidered my company?
+29036 [P] I've reconsidered. Walk with me, Bear.
+3814 [D] [Bear looks down at the man screaming in the dirt.] I had rules, Kyle. A short list. No tricks. No striking a man already down. No letting some other hand do my killing for me. You made me break the rules I had left, to be free of you. I will live with that. You may keep the rest.
+5394 [F] Jillian McKinley. That one can coax a dead engine back to breathing with a look and a hard word. In all my years with the Hooks, she's the only one I knew who only ever *mended* things. I find her company... calming.
+5395 [F] I won't embarrass her by saying it where she can hear, so I'll say it to you. The world is better made for having Jillian McKinley's hands in it. I'm glad she walks with us. Gladder, maybe, than is sensible for someone built like me.
+5396 [F] [Bear lifts a heavy crate Jillian was wrestling with, sets it down within her reach, and walks on as if only passing by.]
+5397 [F] Dog Town. A city falls apart slowly, and then all at once. I've read that people once filled these towers by the tens of thousands, all of them sure the walls would outlast them. The walls did. The certainty didn't.
+5398 [F] [Bear runs one huge hand along a scorched wall.]
+5399 [F] You mean to make this place *live* again? I've breached a hundred walls. Let's raise one.
+5400 [F] That. *That* is what it's all for. Keep cutting them loose.
+5401 [?] You brought it *down*. A place where people slept and ate, safe a while. ...This is the work I was made for, and I've spent years unlearning it. I'm telling you because you're my friend. Don't make me watch you become what made me.
+5402 [?] A whole people. Gone. My kind was unmade in places like this, once. I swore I'd sooner die than watch it happen again. And here I stand, having watched. ...Choose better than this. I'm asking you.
+5403 [?] The ghoul-folk of the Reservation are ash now. They only wanted a place the world couldn't reach them. So did I, once. I'm trying hard to still believe you're more than what you did there. Don't take that from me as well.
+5404 [?] They built something meant to outlast them all. You unbuilt it in an afternoon. I've unmade enough for ten lifetimes; I didn't think I'd have to watch a friend do it beside me. Please. No more. I'm nearly out of the will to look away.
+5405 [F] I choose not to unmake the world. You choose to. Go well.
+5406 [F] The Daughter of Hecate walks soft, and things *grow* where she's passed. We're opposites, she and I. I was shaped to end, she to tend. But we understand each other well. Maybe that's exactly why.
+5407 [F] Kyrna asked me once whether a thing made for killing could ever learn to garden. I told her I was trying. She said trying is all any of us ever do. I've turned that over for a hundred miles since.
+5408 [F] [Bear inclines his head to Kyrna as she passes.]
+6830 [P] [Point Bear at tonight's ugly work. No witnesses.]
+6831 [N] Bear looks at you for a long, still moment. Then he says, very quietly: "No." [He takes one step closer.] "Allow me." Before you can move, the great arms come around you, and you feel his ruined hand close over the watch's twin, the one they set against his own heart...
+6832 [P] [Let him.]
+6833 [P] [Twist free. Not like this.]
+6834 [D] The heart-bomb speaks. Bear's arms are around you, so the greater part of the blast pours into him and only its edges find you. When the ringing fades he is gone, his own at the very last, and you are on your knees in the smoke, alive. He did not have to allow you that. He did it anyway.
+6835 [P] You're a good judge of people, Bear. What do you make of the powers loose out here?
+6840 [D] The electric arc finds the old surgical scar over Bear's heart, and the charge nestled against it answers the current.
+6841 [P] You watch Jillian like she hung the moon, Bear. You know that, don't you?
+6842 [N] Is it that plain? I had believed myself... discreet. She rebuilt the water pump her first month here, swearing at it the whole while in language that would peel paint, and I thought, she fights the world instead of the people in it. I have thought of little else since.
+6843 [P] Then tell her. Life out here is too short to leave the good things unsaid.
+6844 [P] Your business, Bear. Consider it forgotten.
+6845 [N] Look at what would be doing the telling. I am seven and a half feet of the Master's old arithmetic. She is... herself. She deserves a porch, and someone who will grow old at the same speed she does. What can I offer her? A family of raiders and a body that outlives everything it loves.
+6846 [P] She came *back* to Bloomfield, Bear. Out of the whole wasteland. Think hard about what she came back to.
+6847 [N] You fight unfairly. Very well. I will speak with her. If she laughs at me, I will be telling her whose idea this was.
+6848 [P] So. You and Jillian. How goes it, big man?
+6850 [P] Jillian's back in Bloomfield. What do you make of her?
+6851 [N] [His voice drops to something careful.] Jillian McKinley. She can coax a dead engine back to breathing with a look and a hard word. In all my years with the Hooks, she's the only one I knew who only ever *mended* things. I find her company... [He looks away.] ...calming.
+6852 [P] Good to hear.
+6849 [N] She did not laugh. I have led raids, and stood in front of gunfire meant for other people, and none of it took the courage that knocking on that workshop door took. Thank you. I am in your debt again, and I do not mind at all.
+6836 [N] The powers out here tell the same story, only in a different accent. We were afraid, so we built a wall, and then we mistook the wall for a virtue. // The ones in the old world's steel worship order because chaos unmade them. The slaver was in chains once, or lies awake fearing it. // I don't pardon a one of them. I only find it easier to fight a man I understand. ...That came out less like Melville than I hoped.
+6837 [P] [Nod slowly. Back.]
+9850 [N] Broken Hills? You're from Broken Hills. I'm Bear, second in command of the Rusty Hooks, and one of the last of the Master's army. In my day, your kind and mine only met over gunsights. But you were raised in the one place where we didn't. // You drank from the same wells as my brothers. You're not afraid of me; I can see it. Someone who grew up beside mutants is someone I don't need to watch so closely. Ask what you like.
+29200 [N] A *banner* day. Straight rows, clean water, and the hands worked like they were born to it. People will see what comes off this ground and know a real farmer stands on it.
+29201 [N] A damn bad day. The work turned on you. A spooked brahmin, a cut bank that gave way under your weight. You got hurt *and* set the field back. You'll mend, and the land will forgive us by planting time.
+29202 [N] Peace. The paying work's done for today. The fields have had all the hands they can use. Come back tomorrow and there'll be a day's honest labor waiting.
+29203 [P] Talk the day's rate up before you work.
+29204 [N] You don't have the name for it yet. A green hand takes the day's wage and is glad of it. Only a farmer people *know* gets to haggle the rate. Put in your seasons first. Earn the name, and then we'll talk numbers.
+29205 [+/N] Fair is fair. A good hand knows their worth, and I won't cheat one. The day's rate rises
+29206 [+/N] in the hundred. Now let's go make it worth the coin.
+29207 [P] Load the harvest and run it to market.
+29208 [N] Ha! A *banner* day at market! The buyers bid each other up over our grain, and I just stood there and let them. The cart's coming home empty and the purse is coming home full. Your tongue's as good as my back.
+29209 [N] *He hands over a good, honest purse.* A fair market. We moved the full load at a decent price. No fortune, but no rot on the cart either.
+29210 [N] A cold day at market. Too many carts, not enough buyers. We took what they offered rather than haul it back to spoil. *He hands you the thin take.* You don't win every season. We'll find a better day for the next load.
+29211 [N] The market glutted. Half the farms for a hundred miles came in with the same crop the same week. The price fell through the damn floor, and by the time we gave up trying to sell, the load had turned in the heat. We lost the stake and hauled home a wagon of rot. Next time we watch the roads before we load.
+29212 [N] Nothing to take. A market run needs a real load to stake. Grain, roots, hides, and coin enough to make the trip worth the axle grease. Let the fields fill first.
+29213 [N] The market's done for today. We already ran our load, and a cart can't be in two places at once. Come back tomorrow and we'll load again.
+780 [P] Live at the fort, but just rest. Don't work the land.
+781 [?] Then I'll keep to the fort a while, and rest, not breaking the earth this time. When you would have me grow things again, you have only to say so. I can wait; I'm good at waiting.
+782 [P] Take up the farm, Bear.
+783 [N] Then I'll work the land again. Good. The dirt wants hands, and these hands want the dirt. I'll make it give. Come and see, when the green comes up.
+784 [P] Stand down from the land, Bear. Just rest here.
+785 [N] As you wish. I'll rest the land, and rest myself. The soil will keep until you want it worked again. I'll still be here.
+786 [F] Gently, friend. I'm not easily moved, and I wouldn't wish to move upon you by mistake.
+787 [F] Mind yourself. A creature my size doesn't always feel a friend against him in time to be kind.
+788 [F] Peace. If you must push something, push the enemy, and I'll do the rest.
+789 [?] *He unbuckles the bear-claw, shrugs out of his armor, and gives you everything he carries.* Keep these for me. Where I'm going, I won't need claws.
+790 [N] You've drawn your share for today. Come back tomorrow and there'll be more. Leave a little for the hands who work it.
+9860 [Pd] Bear, you want house? Me got house.
+9861 [Pd] Fort. Work dirt.
+9862 [Pd] Fort. Just rest.
+9863 [Pd] Hoover house.
+9864 [Pd] Rim house.
+791 [P] [Rest well, Bear.]
+792 [P] [Let's go, Bear.]
+793 [N] Ah! There you are. The fort is quiet, and so am I. The refugee children have learned to climb me like a tree, which I permit. It's a good rest, the one you gave me. What do you need?
+794 [N] Ah! There you are. The house is warm, and I've broken nothing yet. Well. Almost nothing. It's a good life, the one you gave me. What do you need?
+795 [N] Of course. I've rested long enough, and these arms still remember how. If you need the old strength again, you have it.
+796 [P] Come back on the road with me, Bear.
+9880 [Pd] Talk farm.
+9881 [Pd] Stop work. Just rest.
+9882 [Pd] Work dirt again, Bear.
+9883 [Pd] Make it better. Here caps.
+9884 [Pd] What wrong at farm?
+9885 [Pd] Buy medicine. Save food.
+9886 [Pd] Let sick plants go.
+9887 [Pd] Sell extra food.
+9888 [Pd] Give extra food to hungry people.
+9889 [Pd] Let them stay. They dig.
+9890 [Pd] No room. Go away.
+7300 [P] How would you know all that?
+7301 [N] You spend enough years sleeping in Mission Control's shadow, you read everything with words on it twice.
+7302 [P] What's the Reservation like?
+7303 [N] Ghoul country, east of here. Glowing ground, Gatling guns, and I'm told they don't much care for our kind.
+7304 [P] Is this Clark still alive?
+7305 [N] If those codes still exist, they're in that dead scientist's files... or in whatever is still walking around wearing him.
+7510 [Pd] Big rocket need codes. Where codes?
+7511 [Pd] Me go find codes. Bye, Bear.
+7100 [P] Next time I let the robots have you.
+7101 [P] Neither. Just seeing if the pet's still housebroken.
+7102 [N] The pet goes where he pleases now. That is the whole point of free. Come back when you have a better joke, <DUDENAME>.
+7103 [P] Fine. Let's talk.
+7104 [P] Kyle's attack dog? I've put down bigger.
+7105 [N] Bigger than me? Then you have been lucky, little one. Luck tends to leave the ring early. The dog will still be standing.
+7106 [P] Pray all you like, old monster. I'm putting you on the floor.
+7107 [P] Steer them? Steer 'em off a cliff for all I care.
+7108 [P] Same raiders. Just a politer boss.
+7109 [N] Perhaps. You helped put this raider in the chair, wastelander. If the result offends you, you know where to find it.
+7110 [P] Forget it. Something else.
+7111 [P] What would I want with a mutant's counsel?
+7112 [N] Most ask that. They see the claws and stop listening. The offer is still open all the same. I pay my debts, even to the ungracious.
+7113 [P] Forget I said that.
+7114 [P] Good. That's all I needed from you.
+### scccnrth | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You discover an old space center. It seems someone lives here.
+### scclamp | Docking Clamp Console = Консоль стыковочных захватов | пол по прототипу: ?
+102 [D] The faded label next to the monitors appears to read, "Docking Clamp Control."
+103 [D] You have successfully installed the Docking Clamp Chip.
+200 [N] **WARNING** Docking clamp chip not detected. Would you like more information? Y/N
+201 [P] [Yes]
+202 [P] [No]
+203 [P] [Insert the docking clamp chip into the computer]
+230 [N] The docking clamp control latches the rocket onto its target station and opens the airlock. Without the chip, the Hermes-13 can reach orbit but cannot dock.
+231 [P] [Back]
+232 [P] [Exit]
+260 [N] [The computer clicks, then whirs] Docking clamp control is fully operational! Station docking sequence: READY.
+### scencl | Enclave Remnant = Уцелевший из Анклава | пол по прототипу: ?
+100 [D] You come across a soldier clad in unfamiliar advanced armor.
+101 [D] You spot a soldier in an enigmatic suit of advanced armor, adorned with an unfamiliar insignia on the breastplate.
+102 [D] The combat armor being worn boasts impressive features like gas and radiation filtration, along with enhanced night vision goggles.
+200 [F] Talk to the Sarge.
+700 [F] That armor. That's the armor that walked our block.
+### sckyle | Kyle the Hook = Кайл Крюк | пол по прототипу: ?
+100 [D] You see a grungy raider with a meat hook for a hand.
+101 [D] You see Kyle the Hook.
+102 [D] You see a smug, greasy-haired man in his late thirties with a rusted hook on his left wrist.
+103 [D] You see Kyle the Hook. His good arm ends in bloody rags.
+104 [D] He has a hook on the left and a bloody stump on the right. He flinches whenever a Hook comes near.
+130 [P] Goodbye.
+200 [N] Holy shit, what brahmin pinched you out its ass? Why you botherin' Kyle the Hook, anyways? Go talk to Sid over there if you wanna trade - I ain't got time to dick around.
+201 [N] Who the fuck are ya and why ya talkin' to Kyle the Hook?
+9820 [N] Heard your name, and heard this shithole town don't much care for ya. Maybe you an' Kyle talk the same language. Whaddya want?
+9821 [N] Oh, I know you. Bloomfield's little hero, struttin' into *my* house. That makes you a problem, an' Kyle hooks his problems. Talk fast.
+202 [N] Holy shit, what brahmin pinched you out its ass? Why you botherin' Kyle the Hook, anyways? I ain't got time to dick around.
+210 [P] Uh, yeah... So, Sid told me you're the leader of the Rusty Hooks. I've some questions about you and your gang.
+211 [P] Me never be in Brahmin butt. Sid said you leader, you know stuff.
+212 [P] Me <DUDENAME>. Me ask questions.
+213 [P] I'm <DUDENAME>. I'd like to ask you some questions.
+214 [P] Kyle the Hook? I've a bounty on your head I intend to collect.
+215 [P] You Kyle the Hook? You me bounty, make <DUDENAME> money with Kyle's head.
+216 [P] Me no brahmin poo. Me pull your lungs through nose. Me think more fun.
+217 [P] Callin' me Brahmin shit? How about I just punch your nose into the back of your skull, instead?
+300 [N] Sid said that, did he? I'll have to have a talk with that slop talkin' hag shit. Look, I ain't got time for you. Go bother Bear or big-mouth Sid with shit like that.
+301 [N] Sid said that, did he? Figures. Dead men got the loosest lips. Look, I ain't got time for you. Go bother Bear with shit like that.
+302 [N] Sid said that, did he? I'll have to have a talk with that slop talkin' hag shit. Look, I ain't got time for you. Go bother big-mouth Sid with shit like that.
+303 [N] Sid said that, did he? Huh. Look, I ain't got time for you, an' I'm fresh out of people to sic ya on. Git.
+310 [P] I think you might want to answer my questions - I know about Bear's heart bomb.
+311 [P] You know what? I don't like your attitude. I think you require a permanent adjustment.
+400 [N] Sid said that, did he? Yeah, I know stuff, but I sure as shit ain't tellin' you. Now get the hell away from me before I up your intelligence with a bullet in your brain.
+410 [P] You got nasty poo-poo mouth. Me clean your poo-poo mouth!
+500 [N] WHAT?! Did Sid tell you? I'll kill that old waste-billy! Now, I suggest ya leave this place faster than ya got here before me and the Hooks use ya for target practice!
+511 [P] Kinda tough to hit a target that hits back. Time to die!
+600 [N] <DUDENAME>, is it? Dumb name for a dumb fuck. Look, Kyle the Hook ain't got time to answer questions from a shit brain like you. Now git before I get nasty.
+700 [N] And I'd like to bash you in the skull with a bag of brahmin nuts. Look, Kyle the Hook's too busy to answer dipshit questions from a wanderin' waste-billy. Go waste Bear or Sid's time. Now git!
+701 [N] And I'd like to bash you in the skull with a bag of brahmin nuts. Look, Kyle the Hook's too busy to answer dipshit questions from a wanderin' waste-billy. Go waste Bear's time. Now git!
+702 [N] And I'd like to bash you in the skull with a bag of brahmin nuts. Look, Kyle the Hook's too busy to answer dipshit questions from a wanderin' waste-billy. Go waste Sid's time. Now git!
+703 [N] And I'd like to bash you in the skull with a bag of brahmin nuts. Look, Kyle the Hook's too busy to answer dipshit questions from a wanderin' waste-billy. Go pester somebody else. Now git!
+710 [P] I think you might want to answer my questions - I know about Bear's heart bomb, Kyle.
+800 [N] You again? What part of "fuck off" don't ya get? I got an itchy trigger finger and your head looks like a prime target. Now get the fuck away from me before I lose it! This is your last warnin'.
+801 [N] Not you again. What is it, you not understandin' the phrase, "fuck off"? I'm through bein' nice, ya slow sack of slug shit. Now git before me and the gang start shootin'! And I ain't telling ya again.
+810 [P] But wait, I...
+811 [P] Me want...
+813 [P] That's it, you're dead.
+900 [N] SHUT IT! I warned you about talkin' to Kyle the Hook, now you're gonna pay for your idiocy. Hooks, kill this piece of shit!
+910 [P] Uh-oh...
+1000 [N] Hey Hooks, we got another bounty hunter gunnin' for yours truly. How about we welcome him with a burst or two of bullets?
+110 [D] His gaudy watch has no hands, and an antenna stub sits where the crown should be. It's a radio transmitter.
+1100 [P] You look like a man who could use a drink, Kyle. I've got rotgut to spare, good stuff, or at least strong stuff.
+1101 [P] Whoa, easy. I didn't come to talk. I come bearing rotgut. Plenty of it.
+1110 [N] Rotgut, eh? *Now* yer talkin' my language, waste-billy! Gimme them bottles 'fore I change my mind about ya. [He snatches the bottles and starts drinking.]
+1111 [P] That watch of yours, fancy piece of hardware. Does it even work?
+1112 [P] Another round, Kyle?
+1113 [P] Enjoy. I'll leave you to it.
+1120 [N] Hah! This ol' thing? Don' tell time worth a damn. Don' need to, neither. One li'l button, an' BOOM, no more big ugly mutant problem, get me? My li'l... in-shoor-ance pol-i-cee. Smartest thing ol' Kyle ever built.
+1121 [P] Fascinating. Sleep well, Kyle.
+1130 [N] Don' mind if I... do... [Kyle the Hook slides off his seat, snoring before he hits the ground.]
+1131 [P] [Let him drop.]
+1150 [F] Zzzzz... snrk... mine's th' biggest gun...
+1200 [P] I challenge you, Kyle the Hook. In the ring, for leadership of the Rusty Hooks.
+1201 [P/Pd] Me challenge you! Fist fight! Winner be boss!
+1210 [N] Well, well. The waste-billy knows our ways. Awright then, chal-lenger. But rules is rules. The sittin' leader picks his champion, an' I pick mine. BEAR! Get over 'ere! Someone's feelin' froggy! [The ground shakes as something very large begins to move.]
+1211 [P] [Step into the ring.]
+1212 [P] Er, on second thought... maybe another day.
+1220 [D] The pack forms a ring, howling. Bear comes at you like a rockslide, and you fight for your life, the blows just close enough to sting. It's a dance, and only the two of you know the steps. When your fist finally cracks against his jaw, Bear staggers, sways theatrically... and goes down like a felled tree. The Hooks roar. Not one of them doubts what they saw.
+1221 [D] The pack forms a ring, howling. You and Bear make your show of it, but your punches are weak and your footwork stinks. Across the ring, Kyle's eyes narrow at each blow. When Bear finally crashes down, the pack roars. Kyle doesn't. He knows. But the pack saw what it saw, and rules is rules.
+1222 [D] The pack forms a ring, howling. Bear comes at you like a rockslide, and there is nothing staged about it. He is the best hand-to-hand fighter you have faced, and he beats you nearly senseless before your training finds the gaps. You slip inside the huge arms and work the ribs and the jaw, until at last he sinks down and taps the dirt with one huge palm.
+1223 [D] The pack forms a ring, howling. Bear comes at you like a rockslide... and folds you up like laundry. You remember the first three blows. You wake outside the ring, bruised everywhere it's possible to be bruised, to the sound of the Rusty Hooks drinking to your health... or at least to the entertainment.
+1230 [D] Kyle stands over his beaten champion, face purple. "LOSE? Fer THIS?" His good hand dives for the gaudy watch. Bear's eyes find yours across the ring, and then the flat CRUMP of the heart bomb drops him, dead before he lands. Something hot and sharp kicks past your ribs. The pack stops howling.
+1231 [D] Kyle stands over his beaten champion, face purple. "LOSE? Fer THIS?" His good hand dives for the gaudy watch and mashes the button, and the watch answers with a flat CRACK. Kyle the Hook drops to his knees, howling, staring at the smoking ruin of his good hand. The pack looks from him to you, their new leader, and wisely says nothing.
+1232 [D] Kyle stands over his beaten champion, face purple. "LOSE? Fer THIS?" His good hand dives for the gaudy watch and mashes the button. Nothing happens. He mashes it again and again, going redder at each dead click. Somewhere in the pack, somebody starts to laugh.
+1240 [N] Rules is rules. Hooks... meet yer new leader. Hope y'all's happy. I'll be... around.
+1241 [P] [Take your place at the head of the Rusty Hooks.]
+1245 [N] Haw! That's what ya get, waste-billy! Nobody, an' I mean *nobody*, outfights my Bear. Now crawl off an' lick yer bruises. Come back when ya wanna 'nother beatin'!
+1246 [P] [Crawl off.]
+1250 [N] What d'ya want... *boss*. Come ta gloat? Fine. Gloat. This don' change nothin'. Ol' Kyle's still got his health.
+1251 [P] Just checking in on my favorite ex-leader. Carry on, Kyle.
+1252 [N] Don' say it. Don' you *dare* say it. Years I fed that overgrown wall o' muscle, kept him in line, an' the second his heart's his own, BAM, ol' Kyle's yesterday's brahmin dung. An' I know ya had yer fingers innit, waste-billy. I ain't as dumb as e'erbody keeps sayin'.
+1160 [D] With Kyle snoring, you ease the watch's back plate open, find the transmitter coil, and pinch it dead. The watch looks untouched, but it won't send a signal again.
+1161 [D] The back plate is fiddlier than it looks, and Kyle stirs whenever you press too hard. You back off with nothing to show for it, but no harm done.
+1162 [D] Your tool slips and jabs Kyle's wrist. His eyes snap open and his good hand is already going for the .44.
+1163 [D] Kyle keeps the watch on his wrist and his eyes on you. You'd need him dead drunk, or just dead, to get at it.
+1164 [D] The watch has already been seen to. There's nothing more worth doing to it.
+1165 [D] You study the sleeping man's watch. You could kill the transmitter, or do something far nastier to it. Best settle on a plan before you start pulling wires.
+1170 [D] With Kyle snoring, you open the watch's back plate and fold the transmitter's charge back on itself. When Kyle presses that button, all of it will discharge into his hand. You close the plate and wipe it clean.
+1171 [D] The wiring fights you. You ease the plate shut before your fumbling wakes him. Nothing gained, nothing lost.
+1260 [N] Holy shit. They didn't tell me they grew 'em *that* big out past the fence. A'ight, a'ight. You want trade, Sid's over there. You want somethin' else, you talk slow an' Kyle listens fast. What is it?
+1261 [N] What the... huh. A ghoul, talkin' to Kyle the Hook. Seen worse faces on livin' men, no lie. You want trade, that's Sid's racket. You want somethin' else outta the Hooks, make it quick.
+1270 [N] [Kyle is bruised all over, one eye swollen to a slit.] Come ta admire the paint job, waste-billy? My own... my own pet mutant. After e'erything ol' Kyle done fer him. An' don' think I can't smell yer fingers all over it. Git, 'fore I remember I still got one good hand.
+1271 [P] Wouldn't know anything about it, Kyle. Get well soon.
+1272 [P] You had it coming, and the yard knows it.
+1273 [Pd] You look ouchy. Hee hee.
+1280 [N] [Kyle's good arm ends in a fat wad of bloody rags.] Look at it. *Look* at it! Two hands ol' Kyle had, one iron an' one flesh, an' now he's got a hook an' a stump. Can' hold a gun. Can' hold a bottle. An' you wired it. Don' tell me ya didn't. Get outta my sight, waste-billy.
+1281 [P] You pressed the button, Kyle. Nobody made you.
+1282 [P] [Leave him to it.]
+1283 [Pd] Hand go boom. Ha.
+29001 [D] You seized control of the radio trigger for Bear's heart bomb.
+29002 [D] You won the pack fight for leadership of the Rusty Hooks.
+9810 [Pd] Me fight you. Me fight you for the hat.
+9811 [Pd] Me got drink. You want drink?
+9812 [P] That shiny on your arm. It pretty. What it do?
+9813 [P] More drink?
+9814 [P] You drink it. Me go.
+9815 [P] Boom. Ha. You sleep now.
+9816 [Pd] Um. Maybe not today.
+9817 [Pd] You not boss no more. Ha.
+9818 [Pd] Me done talking. Me smash you.
+9819 [P] No fight! Look, me bring you drink.
+1274 [Pd] You deserve beat-up! Everybody say so!
+7100 [P] Hiding behind your pet mutant again, Kyle?
+7101 [N] Hidin'? Haw! Kyle's savin' ya, waste-billy. Ya ain't worth bruisin' these knuckles on. Bear'll fold ya up, an' I'll drink to it.
+9000 [?] Charming as ever. I kept his rides running for years, and that's still the warmest thing he's said to me.

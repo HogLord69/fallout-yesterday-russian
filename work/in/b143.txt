@@ -1,0 +1,575 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Age=Возраст; All=Все; Back=Назад; Blood=Кровь; Brotherhood=Братство; Caesar=Цезарь; Deal=Сдать; Doctor Linstron=Доктор Линстрон; Doctor=Доктор; Don't=Не пасс; Done=Готово; Earth=Земля; Even=Чёт; Fair=Норм; February=Февраль; Fire=Огонь; Fool=Дурак; Frank=Фрэнк; Good=Хорош; Insanire Moth=Мотылёк безумия; Jim=Джим; Leader=Лидер; Leave=Выйти; Lenny=Ленни; Lex=Лекс; Little Dragon=Маленький Дракон; Manlow=Мэнлоу; Mercenary=Наёмник; More=Далее; Navarro=Наварро; Page=Стр.; Pale Head=Бледная Голова; People=Люди; Raiders=Рейдеры; Rayze=Рэйз; Red=Красное; Rest=Отдых; Rim=Колёсный диск; Ripper=Потрошитель; Rock=Камень; San Francisco=Сан-Франциско; Skizzer=Скиззер; Stan Stanley=Стэн Стэнли; Stand=Стойка; Star=Звезда; Still=Самогонный аппарат; Straight=Число; Stranger=Незнакомец; The=Автомобиль; United States=США; Water=Вода; Well=Колодец; Yossarian=Йоссариан; You=Вы
+### selamp | Lamp Map Script = Скрипт карты лампы | пол по прототипу: ?
+100 [D] You find a lonely street lamp in the middle of nowhere. There's a loud drunk and a crate of beer nearby.
+### selee | Little Dragon = Маленький Дракон | пол по прототипу: ?
+150 [+/F] I am following you like a shadow, my friend.
+151 [+/F] Safe travels, my friend.
+200 [N] Greetings, my friend. I am Little Dragon, son of the Dragon.
+201 [P] Great, another tribal.
+202 [Pd] Tri-baaaal?
+230 [N] I am not a tribal. San Francisco used to be my home until the Enclave sank it to the ocean floor.
+231 [P] The Enclave, huh? How did you survive?
+232 [Pd] How Lil Drag live?
+260 [N] While visiting my aunt in New Reno, the Enclave unleashed nuclear spears upon my hometown.
+261 [P] Ah, I see. I thought you stepped out of that personal fallout shelter over there.
+262 [Pd] Pulo!
+290 [N] Survive in there for centuries? Seriously? I was just looting it. Anyway, with my hometown reduced to nothing, I need to find my place under the sun. Just a drifter now, searching for purpose.
+291 [P] You could always travel with me.
+292 [P] Tough luck, man. You'll manage on your own. So long.
+293 [Pd] Lil Drag travel me.
+294 [Pd] Me go. Bye.
+320 [N] Funny you should mention that. I've grown tired of the constant meditation and practicing under the father's watchful eye. But now that he's gone, I am free to do as I like. The wasteland lacks the discipline of a dojo, but perhaps joining you is what I need.
+321 [P] So, you in?
+322 [Pd] Lil Drag walk?
+350 [N] I'll join you, but know that I don't take orders easily. One has to improvise in battle. Be formless, shapeless. Be water.
+351 [P] It's simple, really. Just stick close, attack anyone I fight and we should be OK.
+352 [+/Pd] Okay! Lil Drag hit bad people
+353 [+/Pd] hit and we be okay!
+1700 [N] Your company is already many. Too many fists in one fight, and nobody finds the opening. When your road is less crowded, ask me again.
+1701 [P] Okay. Thanks anyway. Another time.
+1702 [Pd] Okay. Bye.
+9000 [?] She says the name out loud. Nobody out here does. I knew it was them. Knowing never made it lighter.
+### selibry | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] Hidden within a secluded grove, the twisted metal of a ruined structure juts from the earth, its skeletal frame intertwined with the roots of ancient, dead trees.
+### selosten |  =  | пол по прототипу: ?
+100 [D] You see a confused man in a black combat armor.
+101 [D] You see the leader of the lost Enclave patrol.
+102 [D] He's wearing a suit of Enclave Combat Armor.
+200 [F] This map is probably older than my grandfather.
+201 [F] Still no word from Navarro.
+202 [F] Somebody moved the damn mountains.
+203 [F] Six Enclave soldiers and not one working compass.
+204 [F] Eyes open. Raiders love a lost patrol.
+205 [F] Utah. I'm telling you, it's Utah.
+206 [F] Four days of rations. Walk faster.
+207 [F] We're lost. Just say it. We're lost.
+208 [F] Not funny anymore, guys.
+209 [F] We passed that rock yesterday.
+210 [F] No orders, no radio, no road. Keep walking.
+211 [?] Another week of this and they'll find our armor with nobody in it.
+212 [?] MacArthur's out here somewhere. It has to be.
+230 [N] Excuse me, stranger. We seem to have lost our way. Do you know how to get to the MacArthur Army Base? We've been wandering around and getting more confused by the minute.
+231 [P] MacArthur Army Base? I can lend a helping hand.
+232 [P] Sorry, never heard of that place. Goodbye.
+233 [Pd] Gugi!
+260 [N] Yeah, well... we seem to have taken a wrong turn somewhere. We have this old pre-war map and we've been arguing about whether we're in Utah, Colorado, or Kansas. It's become a bit of a mess.
+261 [P] Don't worry, I'll give you some directions to get you back on track. But first, I have to ask, who are you and why are you all the way out here?
+290 [N] It's a long story. Let's just say that after the Oil Rig and Navarro were destroyed, we had some miscommunication and ended up on this wild goose chase. But hey, we're not ones to back down from a mission, even if it means wandering aimlessly through the wasteland.
+291 [P] Enclave, huh? I have some unfinished business with you scum.
+292 [P] Here, take a look at my Pip-Boy map. It'll guide you back to the right path.
+320 [N] Thanks, stranger. We appreciate the help. As a token of our gratitude, here's some "stuff" we've gathered on our journey. Maybe you'll find some use for it.
+321 [P] Ah, more junk. Just what I've always wanted. Thanks anyway, I'll put them to good use.
+350 [N] Yeah? I don't know what the President was trying to do. Kind of insane, really.
+351 [P] You lying sonuvabitch. Time to die.
+352 [P] Oh, sorry about that. On your way then. Have a safe trip, sir!
+353 [P] Just shut up, don't move, and I'll have easier time shooting you.
+9000 [?] Soldiers with full rifles and nobody to answer to. Caravans gave that kind a wide berth.
+9001 [?] Navarro boys with no line to anybody. Nobody's coming for them. Upstream wrote them off years ago.
+### selostep |  =  | пол по прототипу: ?
+100 [D] You see a confused soldier.
+101 [D] You see a lost Enclaver.
+102 [D] A member of the lost Enclave patrol.
+200 [F] Are we there yet?
+201 [F] We're like a bunch of drunk radtoads!
+202 [F] Nobody ever taught us to read these old maps.
+203 [F] Is this even Colorado?
+204 [F] I never thought I'd miss the Enclave radio signal until we got lost.
+205 [F] Are we really in Utah? I thought we were in Kansas.
+206 [F] No, no. This is definitely Colorado. Can't you see the beautiful mountain ranges?
+207 [F] I thought the Enclave was all about order and precision.
+208 [F] This would never happen to Frank Horrigan.
+209 [F] Sergeant says we're close.
+210 [F] If only we could trade our combat armor for a good old-fashioned compass.
+211 [F] I bet the raiders are getting a good laugh watching us stumble around like idiots.
+212 [F] They'll write us up as deserters.
+213 [F] Another dead end.
+214 [F] You know, I've heard radiation messes with your sense of direction. Maybe that's our problem.
+215 [F] Trust your gut, they say. Yeah, our internal compass must be as fried as a mutant's brain!
+216 [F] I think we're trapped in some kind of loop.
+217 [F] Is this another one of those Vault-Tec social experiments?
+218 [F] Water's low. Pick a direction.
+219 [F] I never thought I'd envy those endless walkers for their ability to navigate the wasteland with ease.
+### semarchd |  =  | пол по прототипу: ?
+100 [D] The holodisk whirs, skips, and finally plays. It is a journal of five entries, twenty years old. It ends on the second of February. The journal has been saved to your Pip-Boy archives.
+101 [D] You've already read Jacob's journal. It's safe in your Pip-Boy archives.
+102 [D] You see an old military holodisk pitted by twenty winters of cave damp. The label just reads: JOURNAL.
+### semarcus |  =  | пол по прототипу: ?
+100 [D] You see a human skeleton in ancient power armor.
+102 [D] You see a skeleton fused into rusted Brotherhood armor. A laser rifle is still in its gauntlets.
+103 [D] You work the laser rifle loose from the dead man's grip. The gauntlets release it slowly, joint by joint.
+104 [D] You have already taken everything the dead man had to give. The armor is corroded through. Not even the Brotherhood could salvage it now.
+105 [D] The skeleton's empty gauntlets still curl around the shape of the rifle you took.
+### semoth | Insanire Moth = Мотылёк Insanire | пол по прототипу: ?
+100 [D] You see a seasoned traveler. He nods as you approach.
+101 [D] You see Insanire Moth.
+102 [D] He's wearing battered leather armor.
+150 [F] Why does your kind suffer from such a bad rep?
+151 [F] If it weren't for past misunderstandings...
+152 [F] My closest friend, Larry, was once a ghoul like you.
+153 [F] Where is your Master now?
+154 [F] Die, mutie!
+198 [+/N] Ave! I hope you're not aligned with the Legion, or our interaction may be short.
+199 [+/N] Though you strike me as kind and intelligent.
+200 [+/N] Perhaps it's best anyways we keep our conversation brief.
+201 [+/P] Ave to you as well! I'm not affiliated with any Legion. I'm
+202 [+/P] . So, what brings you here?
+203 [P] Actually, I *am* with the Legion. What's your problem?
+204 [P] Farewell then.
+205 [Pd] Rim-Tim-Tagi-Dim!
+230 [N] Ah, good to hear. I'm Insanire Moth. Used to be with the Legion until the slavery business didn't sit right with me anymore. Now I'm just trying to make my way through the wasteland.
+231 [P] Tough break. Glad you saw the light. And you've got a dog too.
+260 [N] This here's Blood. Don't let his appearance fool you; he's got quite the mind. Ain't that right, Blood?
+261 [P] [CONTINUE]
+290 [N] [A calm male voice echoes in your mind, affirming Moth's statement about Blood's unique mind.]
+291 [P] Impressive! The wasteland never ceases to amaze.
+320 [N] No kidding! We're headin' west, aiming to lay low and find purpose far from that bastard Caesar. Taking along what I "salvaged" from the Van Graffs caravan.
+321 [P] Interested in trading before we part ways?
+350 [N] Common sense says we should, but Blood insists we aid good folk. Take this. [He hands over a laser gun.] It's treacherous out here, and you seem in need.
+351 [P] Thanks, Moth. Much appreciated.
+379 [N] And just in case you need entertainment, here's a little something... Hey, where are my cards?!
+380 [N] And here's something else for passing the time. [He hands over a Tragic the Garnering set.]
+381 [P] Thank you for your generosity. It's been a pleasure meeting you both.
+382 [P] Oops!
+410 [N] [The dog's voice sounds in your head again.] "Say what you will about this guy, but he's better than my last master... Never follow a teenage boy around."
+411 [P] [END]
+440 [F/N] It was nice meeting you!
+### semulder | X-Agent Fox = Агент Икс Фокс | пол по прототипу: ?
+100 [D] You see a young man, watching you closely.
+101 [D] You see X-Agent Fox.
+102 [D] His trench coat is billowing in the breeze.
+150 [F] Hm. Somebody's been watching this road. Not raiders.
+151 [F] The Enclave built things it couldn't control.
+152 [F] Lights over the mesa again last night. Three of them.
+153 [F] I've seen things out here nobody would believe.
+154 [F] My superiors never believed a word of my reports.
+155 [F] Keep your eyes open out here.
+156 [F] Too many coincidences on this road.
+157 [F] The reports I filed came back stamped 'psychological.'
+158 [F] Dana's waiting for me. I'm already late.
+159 [F] The kid they took from that vault couldn't do long division. National security, they said.
+160 [F] I can't believe we put so much faith in machines.
+161 [F] That's one of the luxuries of hunting down aliens and genetic mutants. You rarely get to press charges.
+162 [F] I know what I saw.
+163 [F] Have you seen my little sister? No?
+164 [F] Always aim at the back of the neck.
+200 [N] Another lost soul in the wasteland, seeking answers?
+201 [P] Something like that.
+202 [Pd] Hughn.
+230 [N] I'm Fox, an ex-government agent. I was part of a special unit investigating the paranormal and unexplained. Since the Enclave fell, I've been operating independently. I'm an X-Agent now.
+231 [P] Enclave?
+232 [Pd] Enki?
+260 [N] Yeah, they were the real power behind the curtain, pulling the strings and concealing the truth, all while masquerading as defenders of it in the eyes of the public. But they've finally met their end, thanks to a very angry tribal. I was at Navarro when the ol' Oil Rig lit up the night sky.
+261 [P] So, what brings you out here?
+262 [Pd] Why fox here?
+290 [N] I'm headed to rendezvous with X-Agent Dana. She's stationed at Area 51, working on... well, let's just say it's a highly classified matter.
+291 [P] Area 51? That sounds like quite the adventure.
+292 [Pd] Fun!
+320 [N] You have no idea. But first, I need to get my damn heap of junk back on the road, just a mile from here. Unfortunately, I'm fresh out of fuel.
+321 [P] I might be able to help with that. I've got some supplies you might find useful.
+322 [Pd] Me got stuff.
+350 [N] You do? Small Energy Cells? Micro Fusion Cells? Well, I've got something that might interest you in return. How about a genuine blaster of extraterrestrial origin?
+351 [P] An actual alien blaster?
+352 [Pd] Star gun?
+380 [N] Straight from the wreckage of a crashed UFO. It packs quite the punch, let me tell you. Although I could use its ammo to refuel my car, I'd be leaving myself defenseless against the hungry mutants out here.
+381 [P] Deal. I'll grab the fuel from my pack.
+382 [P] What's stopping me from taking it by force?
+383 [P] Sorry, it looks like I don't have exactly what you need. Good luck, Fox.
+384 [P] Actually, I don't want to trade with you. Bye.
+385 [Pd] Me give fuel.
+386 [Pd] Me take gun. Me hurt fox.
+387 [Pd] Me no have fuel. Bye.
+388 [Pd] No trade. Me go.
+410 [N] Thanks, partner. Maybe our paths will cross again someday. And keep watching the sky.
+411 [P] [END]
+440 [N] You could try, but I'm the one holding the blaster. And you wouldn't want to make my partner angry. You really don't want to see her angry.
+441 [P] Fair point. I've got some spare fuel cells here.
+442 [Pd] 'K. Me give fuel.
+443 [Pd] Bye, fox.
+444 [P] [Attack him.]
+9000 [?] Funny how every drifter out here was at Navarro the night it blew. Must've been a crowded rig, partner.
+9001 [?] Met their end, he says. Partner, I was still taking orders from that end two years ago.
+### sepalehd |  =  | пол по прототипу: м
+100 [D] You see Pale Head.
+102 [D] You see a massive, athletic beast of a man. His head is painted white with ash. His Ripper whines.
+150 [F] RRRAAAAAGH!
+151 [F] Pale Head takes your bones!
+152 [F] [He drags the Ripper across his chest scars and grins.]
+### seperkel | Drunk = Пьяница | пол по прототипу: ?
+100 [D] You see a mad, raving drunk.
+101 [D] You see a drunk shouting the same word over and over.
+102 [D] He shouts in an unusual accent.
+200 [+/F] PERKELE!
+### sepetcem | Pet Cemetery Map Script = Скрипт карты кладбища домашних животных | пол по прототипу: ?
+100 [D] You come upon a cemetery of small graves. A sense of peace washes over you.
+### sesafe |  =  | пол по прототипу: ?
+100 [D] You see a heavy floor safe.
+101 [D] A pre-war floor safe with its door hanging open. Whatever it guarded has been claimed.
+102 [D] It's a pre-war safe with a masterwork lock. Without the key, only a gifted hand could open it.
+103 [D] The brass key turns twice, and the safe's door swings open with a satisfied clunk.
+104 [D] The safe is already open.
+105 [D] Tumbler by tumbler, the masterwork lock gives way. The door swings open.
+106 [D] The lock defeats you. It practically purrs about it.
+107 [D] There's a broken pick jammed deep in the lock. You'll need another way in.
+### sescully | X-Agent Dana = Агент Икс Дана | пол по прототипу: ?
+100 [D] You see a beautiful, redheaded woman.
+150 [+/F] You murdered Fox!
+151 [+/F] SURE! FINE! WHATEVER!
+152 [+/F] You murdered the love of my life!
+153 [+/F] You'll pay for what you did to Fox.
+154 [+/F] You monster!
+155 [+/F] You took Fox from me!
+156 [+/F] You criminal scum!
+157 [+/F] You murdering scum!
+158 [+/F] Death is a just punishment for you!
+159 [+/F] You killed him! He never hurt anybody!
+160 [+/F] He was a good man, you bastard!
+161 [+/F] Stand still, damn you!
+162 [+/F] Don't come any closer!
+200 [+/F] I'll remember him the way he was.
+201 [+/F] Fox, I will avenge your death!
+202 [+/F] He was so close. So close to proving it.
+203 [+/F] Don't move! I said don't move!
+204 [+/F] I don't have time for your excuses!
+### seslayer |  =  | пол по прототипу: м
+100 [D] You see a broad figure in rust-colored power armor standing among the dead.
+102 [D] You see hundreds of tally marks scored into his armor. Whatever he was, the canyon took it.
+150 [F] [He looks at you. He looks through you. He goes back to watching the canyon.]
+151 [F] [He says nothing. The tally marks on his armor say everything.]
+152 [F] [He scores a fresh mark into his pauldron with the tip of a claw and says nothing at all.]
+153 [F] Rip and tear.
+154 [F] You're huge. That means you have huge guts.
+155 [F] [He turns toward you. Very slowly.]
+### sethief |  =  | пол по прототипу: м
+100 [D] You see a thief, caught red-handed.
+102 [D] A wiry figure in soot-blackened rags, all soft soles and quick fingers.
+150 [F] You should've kept sleeping!
+151 [F] Nothing personal. Everybody's gotta eat!
+152 [F] Wrong camp. Wrong night. For one of us.
+### sethundr | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] To the east you spot a grisly scene. Suddenly, a humongous shadow sweeps across the sky, eclipsing the sun and sending shivers down your spine.
+### seuafag |  =  | пол по прототипу: м
+100 [D] You see a ghoul in a trench coat and trilby.
+101 [D] You see a UAF agent.
+102 [D] You see a ghoul in a trench coat and trilby with a briefcase chained to his wrist.
+149 [F] Federal agents! Nobody move!
+150 [F] Keep your hands where we can see them, citizen.
+151 [F] Bureau business. Stay right there.
+200 [N] Bureau of Unamerican Activities. We have reason to believe Communist agents are operating in this sector. You'll answer a few questions, citizen. Loyal Americans have nothing to hide.
+201 [P] Huh. Communists? The war's been over for almost two hundred years.
+202 [P] Uh... of course. Ask your questions.
+203 [P] I'm a Communist. Come and get me.
+204 [Pd] Me not commie. Me like America.
+210 [N] Over? That is exactly what a Red would say. Infiltrators always talk like the fight's already won. You're coming in for questioning, one way or the other.
+211 [P] Fine. Ask your questions here.
+212 [P] Look at your hands. Look at each other. The bombs fell in 2077. How long do you think you've been out here?
+213 [P] I'm not going anywhere with you.
+220 [N] Are you now, or have you ever been, a member of the Communist Party?
+221 [P] Uh, no, sir. Never.
+222 [P] What's a Communist?
+223 [P] That's none of your business.
+230 [N] No foreign power on Earth would recruit this one. Move along, citizen. And God bless.
+231 [Pd] Okay! God bless!
+240 [N] One more question. Who is the President of the United States?
+241 [P] There isn't one. There hasn't been a country since the bombs fell in 2077.
+242 [P] The President is a great man, and the Reds will never touch him.
+243 [P] Uh... the same one as always?
+250 [N] [He scribbles in a waterlogged notebook.] Doesn't know what a Communist is. Either a very sheltered citizen... or a very well trained one.
+251 [P] Um, sheltered. Very sheltered. Next question?
+252 [P] I'm done answering questions.
+260 [N] [He looks down at his hands.] 2077. That would explain why the field office stopped answering. And why nobody ever came to relieve us. Agents... I believe we are overdue for new orders. We'll find them ourselves.
+261 [P] Well... good luck out there.
+270 [N] No country? That's Red propaganda, word for word. Agents! We have one!
+271 [P] Wait...
+280 [N] Correct answer, citizen. The Bureau could use more like you. [He unlocks the briefcase.] Standard field issue. Wear it under a coat and nobody will know you're with us. Keep your eyes open. They're everywhere.
+281 [P] I'll keep an eye out for Reds.
+290 [N] Deputy. Any Red activity to report? No? Stay vigilant.
+291 [N] We're... reviewing our orders, citizen. Move along.
+292 [P] Nope. I'll be going.
+293 [Pd] Bye.
+### seyossar |  =  | пол по прототипу: м
+100 [D] You see a weathered traveler leaning on a walking stick.
+101 [D] You see Yossarian.
+102 [D] He's a weathered wanderer with kind, tired eyes and a patched pack. He seems oddly familiar.
+149 [F] Fine evening for walking. Or morning. I lose track.
+200 [N] Well met. Yossarian's the name. Don't get much company out here that isn't trying to eat me or sell me something, so forgive me if I talk your ear off.
+201 [N] Well now. Yossarian's the name, but then, maybe you knew that. Faces come around again more often than folk think, even out here.
+202 [P] Have we met before? You sound... familiar.
+203 [P] What are you doing all the way out here?
+204 [P] Just passing through. Take care, old timer.
+205 [Pd] Funny man look like somebody. Me know you?
+230 [N] Might be we have. I've been roaming these wastes a long, long time, friend. It's hard to remember names and faces after all this while, and truth be told, it wouldn't matter if I did. No man ever steps in the same river twice, for it's not the same river, and he's not the same man.
+231 [P] That's... surprisingly deep for a man standing in a desert.
+232 [P] I should get moving. Goodbye, Yossarian.
+233 [Pd] Water? Where water?!
+260 [N] Walking, mostly. Watching. The waste's got more stories in it than any book that burned, and somebody ought to collect them. Looks like you're writing a fair-sized story yourself.
+261 [N] Walking, mostly. Watching. You know, the waste talks about people like you. Says you can't pass a stray without feeding it. Keep that habit.
+262 [N] Walking, mostly. Watching. The waste talks, and what it says about you makes the nights colder. A river can change its course any day it chooses.
+263 [P] You seem familiar to me somehow. Have we met?
+264 [P] Well, I'd best be going.
+290 [N] Then I'll leave you with the only thing I own worth giving: treat people kindly. Time can erode details, but people will never forget how you made them feel. Good luck, wanderer. It was good to see you again.
+291 [P] ...Again? Hm. Thank you. Goodbye, Yossarian.
+292 [Pd] Bye bye, river man.
+### sidbar
+100 [?] You see a bar.
+101 [?] This is a slab of wood intended to hold things. You notice it is very clean.
+### skizzer | Skizzer = Скиззер | пол по прототипу: ?
+100 [D] You see a man.
+101 [D] You see Skizzer.
+102 [+/F] Fellow Crypter, you doing fine.
+103 [+/F] You some dumb Fool.
+104 [F] Welcome to Scrapheap. Keep your hands to yourself.
+105 [?] Ok.
+106 [F] You be good, and Rock won't have to come down on you.
+108 [?] [END]
+109 [D] He refuses to talk to you.
+110 [?] You going to get buried, Fool!
+111 [?] I am going to kick some serious ass! I am ready to ruuummmblllle!
+112 [?] Crypts rule! And Fools drool!
+113 [?] We are the bringers of death!
+200 [+/F] Run, Fools, while you still have a chance to live.
+201 [+/F] Hey, Rayze, hunting season just opened, and Fools are on the list of dumb animals.
+202 [+/F] Hey guys, leave a Fool for me to kill.
+203 [+/F] The Crypts will bury you!
+204 [+/F] Fools got no reason to live.
+205 [+/F] The Foolish shall perish.
+206 [+/F] Look who got hit with the ugly stick.
+211 [+/F] Don't worry, it'll be quick and painful!
+212 [+/F] PURPLE BABOONS!
+213 [+/F] The Brahmin have more sense than a Fool.
+214 [+/F] The Fools are so weak, even Lex could beat them all up.
+215 [+/F] Haha! More fools to kill!!
+216 [+/F] The only thing you Fools will rule is a tombstone.
+217 [+/F] It's about time.  I've been waiting for this.
+218 [+/F] Even Lenny has better aim than you.
+219 [+/F] Eat lead, fools.
+220 [+/F] I'll mount your head on a spike.
+### slaveown |  =  | пол по прототипу: ?
+100 [D] You see a slave.
+102 [D] You see one of the slaves you bought. The slave watches your hands more than your face.
+110 [N] Yes?
+111 [N] The slave lowers its eyes and waits.
+112 [N] What do you want?
+120 [P] Wait here.
+121 [P] Come with me.
+122 [P] You're free to go.
+123 [P] Never mind.
+130 [N] The slave stops and stands still, eyes down.
+131 [N] The slave falls in behind you.
+140 [N] Free? ...You mean it?
+141 [P] I mean it. Go.
+142 [P] No. Get back in line.
+145 [N] The slave stares a moment. Then it turns and walks away into the wastes.
+146 [P] [Done]
+1700 [N] The slave looks at the line already trailing behind you and stays where it is. There's no room in it.
+7500 [Pd] You come with me.
+7501 [Pd] You go. You free now.
+7502 [Pd] Yes. Go. You free.
+7503 [Pd] No. You stay.
+### sprtrp0 | Floor Plate = Напольная плита | пол по прототипу: ?
+100 [D] You see a raised plate. It looks to be part of a trap.
+101 [+/D] sees a raised plate. It looks to be part of a trap.
+102 [D] You see a raised plate.
+103 [+/D] sees a raised plate.
+104 [D] You trigger the trap and narrowly avoid the projectile shot from the wall.
+105 [+/D] triggers the trap and narrowly avoids the projectile shot from the wall.
+106 [D] You see a raised plate that looks harmless.
+### ssolburn |  =  | пол по прототипу: м
+100 [D] You see a badly burnt man.
+102 [D] His clothes are torn and burnt, his face red and black, clearly affected by a chemical burn. He will not last long.
+149 [F] Please... Help...
+150 [F] *A last, rattling breath.*
+151 [F] The man closes his eyes.
+201 [P] [Ignore him.]
+202 [P] What happened?
+203 [P/Pd] [Treat his wounds with a Stimpak.]
+230 [N] Ambush... North... Settlement.
+231 [P] [Say nothing and let him rest.]
+260 [N] Thank you... Our Settlement, north of here... ambushed... trip mine at the entrance... revenge!
+261 [P] Rest now. I'll see to it.
+900 [Pd] [Leave him.]
+901 [Pd] Man hurt. What happen?
+931 [Pd] Ummm... okay.
+961 [Pd] You rest now.
+### ssoldoc |  =  | пол по прототипу: м
+100 [D] You see Doctor Linstron.
+102 [D] You see a wiry man tending a scrap cylinder whose tubes snake out the windows.
+160 [F] The machine starts up. The room fills with fire!
+200 [N] Well here you are, the one who wants to jeopardize everything.
+201 [P] Who are you?
+202 [P] [Show the journal.] Is this what happened in your Vault?
+203 [P/Pd] [Say nothing.]
+204 [P] This ends here!
+205 [Pd] You bad man. Me stop you.
+210 [N] My name is Doctor Linstron. I am the creator of this revolutionary device.
+211 [P] Your machine killed people, how does that make you different from a common raider?
+220 [N] Here you are mistaken. This machine will end the Age of Raiders! This machine will be the New Renaissance.
+221 [P] There were bodies, murdered families, ruined houses...
+230 [N] The cleansing fire! I will burn every sick place in this world. Only a handful of people will be left. They will have no other choice but to unite or kill the entire human race with them.
+231 [P] You are killing innocent people. There are other ways to unite people. Alliances between cities and people. You are a smart man, use your mind to make a set of rules, not an infernal machine!
+240 [N] My Vault? Lock a bunch of scared people in a place and that will be the result. However with my plan, only the strong will survive! They will unite, no more raiders, no more bandits, no more thieves. From that point on we will rebuild, make a better world. The fire will wash away the sins and the ash will be our reward.
+250 [N] Sacrifices have to be made. It is the way life works. Natural Evo- Selection.
+251 [P] I saw a mother over her two children, all dead. I saw a soldier, gun melted to his skeleton, dead. I saw a strong man, fall down and slowly die. Who are you to define who is strong and weak? Who are you to make a choice based only on guesses?
+260 [N] But, my plan. It is perfect, just listen to it, I can make the world better. I can heal it.
+261 [P] Maybe, but this is not the right way, and if you can't see it then you too are weak.
+270 [N] I- No- Can't be. I am a scientist! I was reborn after they threw me out of the Vault!
+271 [P] Threw you out?
+280 [N] They thought I was too dangerous, that it won't work. But it does! It will! It must!
+281 [P] Tell that to those who lost their lives! Both the people and your soldiers.
+290 [N] You- I- will tell them. When I meet them. I have failed them. I... am... s-
+299 [F] Linstron pulls out a small gun and shoots himself.
+400 [N] I will destroy all the settlements and cities throughout the wasteland. Once only a few are left they won't fight anymore, they won't kill the human race. They will unite, no more raiders, no more bandits, no more thieves. From that point on we will rebuild, make a better world. Where we are all united! Where we live under the same rules and flag. People like me and you will die of course, but think about the future generations, they will live in a world we can't even dream of happening. Now, what do you say, should my dream just die here or live on?
+401 [P] No. This is too much. It ends here.
+402 [P] Then I will join you Doctor. We can fix this world together.
+403 [Pd] No. No burn people.
+404 [Pd] Me help you, Doctor. Fix world.
+500 [N] The Doctor shakes your hand and thanks you for the choice. Then the door bangs open on three men in suits, weapons ready. Linstron pulls a gun and ducks behind his machine. "Go for cover!"
+501 [P/Pd] [Take cover.]
+600 [D] A flame rises from the machine and hits the three men, setting them on fire instantly. Two of them drop dead. Another crawls toward the Doctor. Linstron walks over him.
+510 [N] Ah! My favorite meal, Baked Stan Stanley!
+511 [P/Pd] [Help him move the machine.]
+512 [N] Screw you!
+513 [D] Linstron shoots him.
+514 [N] Alright, let's move this machine. We've got work to do.
+515 [P] [continue]
+601 [D] You and the Doctor haul the machine out of Manlow to a shack somewhere in the wasteland.
+### ssoldoc2 |  =  | пол по прототипу: ?
+100 [D] You see Doctor Linstron.
+102 [D] Linstron fusses over the machine and wipes dust off its pipes.
+103 [D] Linstron lies against the wall in his own blood. Somebody worked him over and left him to die.
+150 [F] [He is bleeding badly.]
+200 [N] Here it can rest, for now. But the sun alone is not enough for where we are going next. It needs fuel, a heavy fuel, sealed in canisters. There is a trader in Circle Junction who sells it and asks no questions. Find him. Bring me what he sells.
+201 [P] I'll find him.
+202 [P] Why don't you go yourself?
+210 [N] Because Stan's people know my face. They do not know yours. Go. The machine isn't going anywhere. I am less patient.
+211 [P/Pd] All right.
+220 [N] The fuel. Circle Junction. A trader who asks no questions. Go.
+221 [P/Pd] I'm going.
+222 [N] You have it already? Good. Keep it on you; the chamber isn't ready, and I will not have it sitting open in this room overnight. Come back tomorrow.
+520 [N] Stan... the real one... he came back.
+521 [P] Where is the machine?
+530 [N] Gone... in my bag... thank you.
+531 [P/Pd] [Stay with him.]
+602 [D] Linstron closes his eyes and quietly dies.
+7500 [Pd] Okay. Me find fuel man.
+7501 [Pd] Where machine go?
+### ssolgard |  =  | пол по прототипу: м
+100 [D] You see a gas-masked mercenary planted in front of the door.
+102 [D] You see a merc standing square in the doorway, rifle across his chest, not moving.
+200 [N] Hold it. This building's off limits. Who the hell are you?
+201 [P] [Loom over him.] New muscle. The boss hired me on. Move.
+202 [P] The password's Ignus. Now let me through.
+203 [P] (Attack.)
+204 [P/Pd] (Back off.)
+205 [Pd] [Loom over him.] Me new muscle. Boss hire me. Move.
+210 [N] Right. Should've said so. Go on in, then.
+211 [P/Pd] (Head inside.)
+### ssoljim |  =  | пол по прототипу: м
+100 [D] You see a mercenary sprawled in the debris, groping blindly at the air.
+102 [D] Debris cut through his gas mask and eyes. He's bleeding and blind.
+150 [F] Jim's face crumples in terror. His heart simply... stops.
+151 [F] You whisper, "Goddamn it, Jim."
+152 [F] Hey! Who's that? Get off my stuff!
+153 [F] His face crumples in terror. His heart simply... stops.
+200 [N] Hello? Anyone there?
+201 [P] Goddamn it, Jim.
+202 [P] Easy. Who are you?
+203 [P/Pd] [Treat him with a Stimpak.]
+204 [P/Pd] [Press a gun to his head.]
+210 [N] Guys, please help me.
+211 [P] Easy. I need to know what you were all doing here.
+212 [P/Pd] [Leave him.]
+220 [N] Thank you... I still can't see, but... you didn't have to do that. I'll tell you whatever you want to know.
+221 [P/Pd] So talk.
+230 [N] Uh, that building ain't a bunker. Just an old concrete place that lived through the bombs. The man who sent us... he's some kind of scientist. He tested a new weapon here, on the town. Our job was to look over the bodies... and bring a few back for him to study.
+240 [N] That you again? I still can't see nothing. I told you all I know.
+7500 [Pd] Aw, no. Poor Jim.
+7501 [Pd] What you guys do here?
+7502 [Pd] You hurt?
+### ssoljrnl |  =  | пол по прототипу: ?
+100 [D] A journal. Its pages are crammed with tiny, hurried writing.
+101 [D] Page after page of the Doctor's writings. Some are notes; most read like a confession.
+200 [N] ...I was a Vault Dweller once. Then, one day, a civil war started in the vault. My whole family was killed, along with most of my friends. In the end I managed to escape, and I sealed the vault door from the outside, and left the rest of them to fight each other inside...
+201 [P] [Read on.]
+210 [N] ...I have spent my life since on a single weapon, a machine that can send massive amounts of heat to any location near it. This settlement was my first target. My first time testing it on human beings...
+220 [N] ...To gain entrance to the village, I told them my machine was a water synthesizer. They emptied the barracks and let me do my work inside. The result is clear. The cleansing fire will wash away the sins, and the ash will be our reward...
+298 [Pd] (Stop reading.)
+299 [P] [Close the journal.]
+### ssolmerc |  =  | пол по прототипу: м
+100 [D] You see a mercenary in a gas mask, clearly the one in charge.
+102 [D] You see four gas-masked mercs by a house at the crossroads. This one does the talking.
+150 [?] Leader: Alright, you all have the masks prepared? Let's check what the Doc wanted us to see and get our pay.
+151 [?] Angry Mercenary: Where's Jim?
+152 [?] Leader: Ran off when we came through the gate. Didn't even have a filter in his mask.
+153 [?] Angry Mercenary: Goddamn it Jim! What did he think the filter was for?
+154 [?] Leader: Goddamn it Jim. We will have to run tests on him at the bunker, if he turns up.
+155 [?] Angry Mercenary: Or just shoot him, who knows what bacteria he is carrying now.
+156 [?] Leader: This morning he asked me if our guns were loaded.
+157 [?] Angry Mercenary: Goddamn it Jim!
+158 [?] Leader: Thought we carried them for decoration. "Everyone is dead anyway," he says.
+159 [?] Angry Mercenary: Let's find him and shoot him, boss, he can infect us all!
+160 [?] Leader: Everyone stop! Let me think!
+200 [N] Well, well, a survivor. Boys, attack!
+201 [P] Woah, easy, Doc sent me too.
+202 [P/Pd] [Ready your weapon.]
+210 [N] How come I didn't see you at the bunker?
+211 [P/Pd] I was supposed to meet him here, ensure that there aren't any survivors outside.
+220 [N] Angry Mercenary: Well that Doc is smart. Maybe he should tell us what to do with Jimmy boy, when we find him.\nLeader: If you are heading for the bunker then make sure you tell them the password. It is Ignus.\nAngry Mercenary: Jim kept saying it was Flame. Goddamn it! Flame is what Ignus means!\nLeader: It actually means Fire. Now calm down boys. Wait, why don't you have a gas mask?
+221 [P] Doc is running another test, I guess. Just think about it, he wants to compare two different exposed subjects.
+222 [P/Pd] [You have no good answer.]
+230 [N] Leader: Smart fella that Doc.\nAngry Mercenary: Jim would've asked to see some credentials.\nLeader: Jim isn't here, thank God. Shut up!
+231 [P/Pd] [Nod, and wander the settlement.]
+### ssolmook |  =  | пол по прототипу: м
+100 [D] You see a mercenary in a gas mask.
+102 [D] The mask's eyepieces are fogged and scratched. He keeps his weapon pointed at the ground, for now.
+150 [F] Talk to the boss.
+151 [F] Keep moving.
+152 [F] Don't touch anything. Doc's orders.
+153 [F] *the filter rasps*
+### ssolstan |  =  | пол по прототипу: м
+100 [D] You see a man in a sharp suit and hat with two armed men.
+102 [D] He steps over the Doctor's corpse without a glance and straightens his cuffs.
+200 [N] Well, well, the doc found his end. Good job kid, you killed a mad man.
+201 [P] Who are you?
+210 [N] My name is Stan Stanley. I am the one who financed the poor professor to finish his invention. However he turned on me once the machine was completed, he used the money to buy an army of mercenaries. The bastard.
+211 [P/Pd] What now?
+220 [N] Now? You seem alright kid, stay out of settlements for a while. Some serious explosions will happen. A new empire is coming. My Empire. In order to announce my glorious reign I will first have to make the people afraid.
+221 [P/Pd] What?
+230 [N] Change is coming kid, prepare yourself.
+231 [P] You're mad. I should kill you right now.
+240 [N] Heh. Do it kid, but how do you know I am the real Stan? Maybe I am another mercenary, just a lot more handsome.
+241 [P] I guess I have no choice then. But tell Stan that I will stop him.
+242 [P] [Attack anyway.]
+250 [N] Noted! For now, just leave the room and pray that we won't meet again. Also kid, get out of here as fast as possible. My men are coming and... well it will get ugly.
+251 [P/Pd] [Leave the room.]
+255 [D] Stan Stanley and his men walk out without a backward glance.
+256 [F] Go on, kid. Before my men get here.
+7500 [Pd] Who you?
+7501 [Pd] You crazy. Me should kill you.
+7502 [Pd] Okay. You tell Stan me stop him.
+### ssolstrn |  =  | пол по прототипу: м
+100 [D] You see a man with a sniper rifle and a fur hat, half-lost in the shadows.
+102 [D] He leans by a window with his rifle held easy. He watches you with a hunter's patience.
+150 [F] The Stranger vanishes.
+200 [N] Congrats on what you did out there. We could use people like you.
+201 [P] What do you mean?
+202 [P] Thanks. It's all part of the job.
+210 [N] The way you tricked those mercs. Nice style. We might use you later.
+211 [P/Pd] Who might?
+212 [N] Stan Stanley. Remember that name.
+230 [N] Nah, you got skill with that sharp tongue. Your skill will help us a lot.
+231 [P/Pd] Us?
+232 [N] Don't worry, you'll meet us when you are prepared.
+250 [N] What did he tell you?
+251 [P] War. War is coming.
+252 [N] That's certain. Well, until the dark age comes, here is something to make you happy a few days. Good luck kid.
+254 [F] Go on, kid.
+260 [N] That wasn't Stan, kid. Stan doesn't go into rooms he can't get out of. But he was one of ours, and you put him down. Don't expect gifts. Expect to be remembered.
+500 [D] The Stranger hands you a sniper rifle and a heavy sack of caps.
+7500 [Pd] What you mean?
+7501 [Pd] He say war. War come.
+### ssolthug |  =  | пол по прототипу: м
+100 [D] You see a man in a good suit with a gun in his hand.
+102 [D] He holds the gun level on you without any fuss, the way other men hold a cigarette.
+150 [F] Mr. Stanley's talking. Not me.
+151 [F] Easy, kid.
+152 [F] *he doesn't blink*

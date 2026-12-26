@@ -1,0 +1,3 @@
+{100}{}{Millions of tons of water and concrete went through here. The Rim, the town and the lake behind them are gone, scoured down to mud and rebar. One intake tower still leans out of the silt.}
+{101}{}{The missiles of the Great War never touched Hoover Dam. B.O.M.B.-001's did. There's nothing here but a wide, deep crater of irradiated sludge, and one intake tower leaning out of it. The air feels as if millions of invisible needles are piercing through it.}
+{102}{}{Nuclear Nellie's shell did this. A wide, deep crater sits where Hoover Dam held back the Colorado, and one intake tower leans out of the wreck. The air feels as if millions of invisible needles are piercing through it.}

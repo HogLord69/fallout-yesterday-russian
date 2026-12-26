@@ -1,0 +1,538 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Ailis McLafferty=Айлис Маклафферти; Ailis=Эйлис; All=Все; Back=Назад; Bad=Плох; Black=Чёрное; Blood=Кровь; Brotherhood=Братство; Can=Банка; Canyon=Каньон; Dave=Дэйв; Don't=Не пасс; Done=Готово; Dorris=Доррис; Downtown=Центр города; Dusty=Дасти; Enzo=Энцо; Excellent=Отл; Farmer Dave=Фермер Дэйв; Good=Хорош; Guard=Охранник; Leave=Выйти; MediMatrix Particle Composer=Композитор частиц MediMatrix; Mine=Шахта; More=Далее; NCR HQ=Штаб НКР; None=Нет; People=Люди; San Francisco=Сан-Франциско; Scum Pits=Ямы отбросов; Sign=Указатель; Sugar=Шугар; The Reservation=Резервация; The=Автомобиль; Thousand Greens=Тысяча Зелёных; Well=Колодец; You=Вы
+### hd3ssafe | Safe = Сейф | пол по прототипу: ?
+100 [+/D] You see a huge black iron safe.
+101 [?] You see a black square thing with a big nose.
+200 [N] [You see a huge black metal square thing with a nose on the front.]
+201 [?] [You see a huge black iron safe that appears too heavy to move. There's a combination dial on the front.]
+202 [+/Pd] Ullo box me
+203 [+/Pd] Hoo you?
+204 [Pd] [Twist its nose.]
+205 [Pd] [Wander off.]
+206 [P] Hmmmm. Maybe the numbers I got off the computer can open the safe...
+207 [P] [Spin the dial, listening for clicking noises.]
+208 [?] [Spin the dial randomly.]
+209 [P] [Examine the safe for traps.]
+210 [P] [Leave the safe alone.]
+220 [N] [There is a KER-KLANK. The safe is now unlocked.]
+221 [?] [The safe is unlocked.]
+222 [N] [The nose turns in your hand! It looks like you could pull open the face if you wanted to.]
+223 [?] [The big metal square thing looks like it can be opened.]
+224 [?] [Open the face.]
+226 [?] [Loot the safe.]
+235 [N] [Close inspection reveals a black wire running from beneath the safe, under the carpet, to a stick of dynamite with a timer on it.]
+237 [P] [Try to disarm the trap.]
+250 [N] [You turn the dial slowly for several minutes, but you can't make out anything.]
+275 [N] [You don't find any traps on the safe.]
+279 [P] [Examine the safe for traps again.]
+290 [N] [You are turning the knob... when suddenly there is a KER-KLANK. The safe is now unlocked!]
+291 [?] [You are spinning the dial randomly, when suddenly the dial catches on a number... there is a KER-KLANK. The safe is now unlocked!]
+292 [Pd] Hullo? Hulllooo? Anbody hoome?
+293 [P] Stop your grinnin' and drop your linen...
+294 [?] Yeah, I have the touch...
+305 [N] [You turn the knob, but the tiny door won't open!]
+306 [?] [You spin the dial for several minutes, and nothing happens.]
+307 [Pd] Hulllooo? Hulllo box...
+308 [Pd] [Keep twisting its nose.]
+312 [?] [Keep spinning the dial randomly.]
+320 [N] [The thing doesn't answer.]
+321 [N] [The black square cube thing doesn't seem to notice you.]
+322 [N] [The metal box ignores you.]
+323 [+/Pd] Helloooooo? Me
+324 [+/Pd] Hoo yoo?
+340 [N] [You disarm the fuse and pull the dynamite from beneath the carpet. The trap is now disarmed.]
+341 [P] Now to crack this safe...
+343 [D] You don't have time to try the safe during combat.
+344 [D] You have cracked the 3-Some Caravan Company's safe.
+### hdaddict | Addict = Зависимый | пол по прототипу: ?
+100 [D] You see an addict.
+101 [D] This person is heavily drugged.
+102 [+/D] He looks like he's high on drugs.
+103 [?] She looks like she's high on drugs.
+104 [+/D] He's looking pretty bad. You suspect it's withdrawal from some kind of drug.
+105 [?] She's seen better days. She looks like she's going through withdrawal.
+106 [D] This addict looks like the living dead.
+107 [D] You think this addict just threw up.
+150 [F] The lights are hurting me!
+151 [F] Monsters everywhere!
+152 [F] That felt weird.
+153 [F] Am I bleeding?
+154 [F] It doesn't normally seem this real.
+155 [?] Stop it, man!
+156 [?] Will no one help me?
+157 [?] Help!
+158 [?] Get away!
+159 [?] My head hurts enough as it is!
+160 [?] Leave me alone.
+200 [?] Wow, you've got a weird dark glow.
+201 [?] My, you're a big pup.
+202 [?] Don't tell them what we know is not there.
+203 [?] Ahhh...
+204 [?] Can you see me?
+205 [?] Be very, very quiet. I'm hunting thunderbirds.
+206 [?] How did you get way up here?
+207 [?] Shhh, I'm hiding.
+208 [?] I'm running faster than a wolf!
+209 [?] I feel so alive!
+210 [?] It's coursing through my veins...
+211 [?] Right there, baby.
+212 [?] Oooohhh, can you feel the power?
+213 [?] Wow, you're glowing...
+214 [?] I love you, man!
+215 [?] Life's been so good to me. Has it been good to you?
+216 [?] The little ones fly at night.
+217 [?] Say hello to my invisible friend.
+218 [?] Boy, I'm sleepy...
+219 [?] Have you seen my dog?
+220 [?] Shhh, they're right behind you...
+221 [?] Mine!
+222 [F] Oooh, my head.
+223 [F] I ache all over.
+224 [F] I'm starting to get the shakes.
+225 [F] Oh, I need some more.
+226 [F] I need a fix.
+227 [F] I can't wait, I need it now.
+228 [F] You take my shit?
+229 [F] Ah, leave me alone.
+230 [?] I got the shakes bad, man.
+231 [?] I hate this part.
+232 [?] I just want to die.
+233 [?] I need some more bad.
+234 [?] I can't take this much longer.
+235 [?] I think I have a fever.
+236 [?] I think I'm going to puke.
+237 [?] Maybe if I just sleep...
+238 [?] I got the shakes bad, lady.
+300 [F] Is that blood?
+301 [F] Whoa! Am I bleeding? I can't feel a thing!
+302 [F] It tingles.
+303 [F] Who did that?
+304 [F] What's going on?
+305 [F] I'm bleeding... I think.
+306 [F] Oh, the pain.
+307 [F] Now I really need a fix.
+308 [F] Just let me die.
+350 [F] Ahhhh...
+351 [F] I'm floating...
+352 [F] I've recharged!
+353 [F] Hello, Mr. Dharma.
+354 [F] All the colors...
+355 [F] More longer friend see that sky?
+356 [F] They aren't listening...
+357 [F] Where am I?
+358 [F] There it is!
+359 [F] Whoa, no! Stop! Wait! Okay, go ahead.
+360 [F] There, there... ahh...
+361 [F] Yea, baby!
+362 [F] What was that?
+363 [F] Darlin'? Where are you, darlin'?
+364 [F] The colors are fading!
+365 [F] Mom?
+366 [F] Hey! Get away from me! Oh...
+367 [F] Don't you do that!
+368 [F] I can't see... again.
+369 [F] Need...
+370 [F] Get more...
+371 [F] There? No.
+372 [F] No. Can't find it.
+373 [F] Make it stop!
+374 [F] Ug.
+376 [F] *cough* *cough* *cough*
+377 [F] Ooh, my head!
+378 [F] Where'd I put my stash?
+400 [F] A demon!
+401 [F] The enemy is upon us!
+402 [F] You murderer! You killed my son!
+403 [F] A monster! Kill it!
+404 [F] Ah! Pargasraka!
+405 [F] Feet fom chin rat going! Ahhh!
+406 [F] You won't take it from me!
+407 [F] Give it back!
+408 [F] No!!!
+409 [F] My family!
+### hdadoc |  =  | пол по прототипу: ?
+100 [D] The Auto-Doc doesn't start. A fault light blinks on its panel.
+101 [D] The Auto-Doc stays dark. Until its MediMatrix Particle Composer is replaced, it's no use to anyone.
+102 [D] An Auto-Doc with a fault light blinking on its panel.
+### hdailis | Ailis = Эйлис | пол по прототипу: ?
+100 [D] You see a woman whose stern demeanor and commanding presence make it clear that she is in charge.
+101 [D] You see Ailis, the owner and operator of the renowned Crimson Caravan Company. Known for her no-nonsense attitude and efficient leadership, she runs her caravans with almost military precision.
+102 [D] She's rifling frantically through some papers and ledgers.
+103 [+/F] You're pathetic. Get the hell out before I forget I'm a civilized woman.
+104 [N] You made a big mistake by stealing from the Crimson Caravan Company. You'll pay for that - with interest. For now, just get out of my sight.
+105 [P] A thief? I resent that remark, you damn ingrate. I'm leaving. Goodbye.
+121 [P] Why don't we settle up right now? Prepare to die, you bitch.
+106 [P] Someday soon, you'll regret crossing me. Goodbye.
+107 [N] That caravan was a disgrace. I'm not glad to see you survived. I can't believe you think you'd get paid for that failure. Get the hell out of here!
+108 [P] You cheap bitch! You'll pay for stiffing me. Goodbye.
+109 [P] Well, sometimes you just get luckier than others. This was one of the unlucky times. Goodbye.
+110 [N] I'll pay you for the half-assed job you did. Here are 50 caps. Now get out of here.
+111 [P] Well, something is better than nothing, I guess. Goodbye.
+112 [P] You lousy bitch! Nobody could have done a better job. You'll regret stiffing me. Goodbye.
+113 [N] Well, most of the caravan made it, and even you did. Here are your 100 caps.
+114 [P] I don't think I ever want to spend so much time looking at the ass-end of a brahmin again. Goodbye.
+115 [P] Well, that wasn't too bad at all. Thanks. See you later.
+116 [N] Good run. Here are 150 caps for you. I don't know when we'll get someone else to run this damn caravan, but if we do, you'll have a job if you want it.
+117 [P] Nice to find someone who appreciates quality when they see it. See you around, maybe.
+118 [P] Always glad to make some extra money. Thanks, and goodbye.
+119 [+/F/N] I must have really been losing it. I don't know why I'd let a throwback like you tag along otherwise. Get out of here.
+120 [Pd] Ook?
+122 [D] She's not happy to see you again. She doesn't want to talk to you.
+123 [D] You have discovered and confirmed that Ailis was Devon's Hoover Dam contact.
+200 [N] I supervise the caravan trade here. The business is booming, and it's an opportunity I won't let slip away. Are you with us or not?
+201 [P] So, there are many traders visiting Hoover Dam?
+202 [P] What does this caravan transport?
+203 [P] Who are you?
+204 [P] Sorry for bothering you. This isn't the place I was looking for.
+205 [P] Yeah, I'm looking for work.
+206 [P] I've found something interesting that I believe belongs to you.
+207 [P] I've planted the bombs and the fake letter as you instructed. What now?
+208 [P] Let's negotiate to have food regularly shipped to the village of Mesa Verde.
+230 [N] You bet! We've got merchants from all around the wasteland coming here to exchange goods.
+231 [P] Big plans, then?
+260 [N] Big plans? You bet, rookie. We'll talk about it when you earn my trust.
+261 [P] How do I do that?
+290 [N] I ask for only one thing. Income. Squeeze hard, rookie.
+291 [P] Yes, ma'am.
+320 [N] Big plans? I want to see Governor Dodge fall flat on his face. When that happens, I'll seize the opportunity to take over Hoover Dam and shape it into a town that will be the envy of the wasteland. But first, I want to weaken Dodge and force him to step down.
+321 [P] That's quite an ambitious plan. Do you *really* think you can pull it off?
+350 [N] I have full confidence in myself. I've built a reputation for being efficient and ruthless. When the time comes, I'll make my move and come back to Hoover Dam as the hero who ended the war.
+351 [P] I see. Well, I won't stand in your way, Ailis.
+352 [P] Let's see what the authorities have to say about your plans.
+380 [N] Of course you won't stand in my way, because you're going to help me. And I'm going to help you in return.
+381 [P] Help me? How exactly?
+382 [P] Sorry, I'm not really interested. I was never into politics.
+410 [N] We haul chemicals for gunpowder. The Blackfoot tribe sells us arms and ammo. They've got coal, but they're always short on the other ingredients. Now and then we trade them wood and brahmin, too.
+411 [P] I have more questions.
+440 [N] You've been a valuable asset to the Crimson Caravan Company. And valuable assets... deserve opportunities.
+441 [P] What kind of opportunities?
+470 [N] The kind that comes with a healthy boost in your paycheck. It's a bit of an irregular assignment, but given your resourcefulness, I trust you can handle it. There's a bit of a problem that needs to be addressed - a problem by the name of the 3-Some Caravan Company.
+471 [P] What's the issue with the 3-Some Caravan?
+500 [N] They've been a thorn in our side for too long, bad for business. If they were to suddenly fall out of favor with the NCR, we'd all be better off. Except for their owners and Dodge's public image. This is where you come in.
+501 [P] So what's the plan?
+530 [N] We need to stage a... tragic accident. [She presents two small plastic explosive devices.] This bomb will do the trick. It's designed to kill Dorris and a few unfortunate souls, but leave Dodge unscathed. We want to make it clear that this is a direct threat to the NCR's leadership. Your job is to sneak it into the NCR HQ and plant it by Dodge's door.
+531 [P] That sounds like something I can do. Then what?
+560 [N] The second part of the plan is a little trickier. We need to plant the same kind of bomb materials in Enzo Giordano's desk, along with a note that makes it look like he and the Brotherhood were behind the bombing. I've already forged a letter from a Brotherhood commander.
+561 [P] Anything else?
+590 [N] Once the bombs are planted, return to me. I'll trigger the explosion remotely. Expect chaos in the aftermath. Major Fleming will start a search. We'll point him to Enzo.
+591 [P] I understand. I'll get it done.
+592 [P] Sorry, but I'm out. You're crazy.
+620 [N] Good. This is a delicate operation that will mark the beginning of the end for Dodge. Discretion and stealth are key. If it goes as planned, Crimson Caravan will be the only name people trust in the wasteland. Thank you for understanding, and... make sure to keep our little secret. Come back here after you've planted the bomb and the false evidence.
+650 [N] I am Ailis McLafferty, owner and operator of the Crimson Caravan Company. Who the hell are you?
+651 [+/P] I'm
+652 [+/P] . I have some questions.
+653 [+/P] . I'm looking for work.
+654 [P] So long, lady. I'm not really interested in chatting right now.
+680 [N] Good timing. We're ready to roll right now. The job pays 1,500 caps. You'll work right under the caravan master. Get the wagons there on time, keep them in one piece, and patch up anybody who catches a bullet. In?
+681 [N] Good timing. We're ready to roll right now. The job pays 1,500 caps, and that's just you; I only need one more hand. You'll work right under the caravan master. Get the wagons there on time, keep them in one piece, and patch up anybody who catches a bullet. In?
+682 [P] Sounds great. I'm ready. Let's go.
+683 [P] I don't think I want to be a caravanner. I'll see you around. Goodbye.
+710 [N] Excellent! The Crimson Caravan has freight moving all over the map. Which run suits you? Longer hauls pay better... and bleed harder.
+711 [P] None of those right now. [Back.]
+720 [+/P] Blackfoot: chem run. ~
+721 [+/P] The Reservation: arms run. ~
+722 [+/P] Dogtown: salvage run. ~
+723 [+/P] Jericho: ~
+724 [+/P] Fort Abandon: ~
+725 [+/P] Fort Damnation: ~
+726 [+/P] Brotherhood of Steel: arms run, only once the Blood War is settled. ~
+727 [+/P] Ouroboros: ~
+728 [+/P] Motherlode: ore run. ~
+729 [+/P] Black Canyon: ~
+730 [+/P] caps,
+731 [+/P] days,
+732 [+/P] % risk.
+740 [N] We leave town on the 21st of every month. If you want to go with us, make sure you're here on the 21st.
+741 [P] Alright, thanks. See you on the 21st, then.
+770 [N] How can I help?
+771 [P] I'm interested in meeting with Governor Dodge. Could you put in a good word for me? I believe I've demonstrated my trustworthiness by now.
+772 [N] You. What the hell do you want?
+773 [N] Now here's a face the Dam's little saints can't stand. Good. I've no use for do-gooders, but someone with your kind of reputation? We might just do business. What do you want?
+774 [N] Ugh. The Dam's golden child, come to grace my office. Spare me the damn wholesome act. Say what you want, and make it worth my time.
+800 [N] What are you talking about?
+801 [P] This ledger I found. It's filled with... interesting details about Crimson Caravan's operations. Looks like someone might have been cooking the books. Playing both sides in the NCR-Brotherhood war.
+830 [N] How did you...? Never mind. What do you want?
+831 [P] I think 10,000 caps sounds like a fair price to forget I ever saw this.
+860 [N] You're one ruthless son of a bitch, aren't you? Fine, here's your blood money. Now hand over the ledger and never mention it again.
+861 [P] Funny thing, I found another ledger.
+862 [P] Thank you for your business.
+863 [D] You have effectively coerced Ailis into paying up using compelling evidence.
+890 [N] You're overestimating your hand. I'll give you 5,000 caps, and you'd better leave town while you still can. If I see you around after 24 hours, you won't like the consequences.
+891 [P] Alright, I can do that for you.
+892 [P] Forget it, you cheap has-been.
+893 [N] You're quite a disappointment. You'd better leave town while you still can. If I see you around after 24 hours, you won't like the consequences.
+920 [N] What the...? You double-crossing bastard...
+950 [N] I know you're working for our competitor, 3-Some Caravan Company. We're not interested in dealing with you.
+951 [N] Ah, you're that ex-3-Some caravanner. I see you recovered from Vinnie's beating. That animal. Anyways, you are welcome to join us. That will surely strike a nerve with them.
+952 [N] You used to work for our competitor, 3-Some Caravan Company. But now your loyalty lies with us, your new crimson family.
+953 [P] Happy to be of service.
+954 [D] You have successfully infiltrated the Crimson Caravan as a spy for the 3-Some Caravan.
+980 [+/F] I told you never to return here again.
+1010 [N] Hold up there. What's all this about?
+1011 [P] The ledger I found. It has details about some dirty dealings between the Brotherhood and the Crimson Caravan.
+1012 [Pd] Me found secret diary. You write love to trash cans in diary.
+1040 [N] Let me see that... Well, well. I recognize it. This is serious. I guess we'll have to do this the hard way.
+1041 [P] [Defend yourself.]
+1042 [P] Wait! Do you *really* think you can take down the Major backed up by the NCR Army? Think again.
+1043 [Pd] Ailis dumb. Ailis think NCR weak.
+1070 [N] Actually, yes, I do think so. Hoover Dam is mine.
+1100 [N] *sigh* I guess you're right. Damn you all, I just wanted what was best for us. Dodge will ruin Hoover Dam! [She keeps screaming as she's escorted to the jailhouse.]
+1130 [N] Hrm... Why would anyone want to meet with that ass? Very well, I'll speak with Major Fleming about it. Just be prepared for disappointment when dealing with our "Governor."
+1131 [P] Thank you, ma'am.
+1160 [N] Excellent work! Here is your money, well earned I must admit. Now we do what must be done. [She presses the detonator's button, and moments later you hear an explosion from the NCR HQ.] Come now, let's go to the authorities and tattle on 3-Some Caravan. The Giordano triplets are done for!
+1161 [P] Let's go, ma'am.
+1190 [N] Ah, here comes our partner in crime. Together, we're about to turn this town on its head, and they won't even see it coming. Celebrate your success! Those three little pigs are no more!
+1191 [P] I'm pleased to have been able to assist. Goodbye.
+1220 [N] Mesa Verde, huh? The remote tribe that no one can understand? 10,000 caps. That's our only and final offer.
+1221 [P] That's too much.
+1222 [P] Alright, but make sure you get there faster than a Jet addict. The Ciphers are starving.
+1250 [N] [Ailis produces a draft.] Sign here and here.
+1251 [P] [Sign the contract.]
+1280 [N] Dogtown salvage, hm? Rebar, steel beams, hardwood. Plenty of people would pay through the nose for that, and the good governor wants it for a farm. How wholesome. Very well. The Crimson Caravan will run it regular. We take our standard cut from the town's end, of course. Dave needn't trouble himself with the details.
+1281 [P] Farmer Dave needs building materials for a hydroponics farm in the Scum Pits. Dogtown's ruins are full of salvage. Can Crimson run regular shipments?
+1282 [P] Fine by me. When can the first shipment roll?
+1283 [P] On second thought, let me look into other options.
+1310 [N] The first wagons leave within the week. My escorts know the Dogtown road better than anyone still breathing. Tell the farmer his precious materials are as good as delivered. And do remember who made it happen, won't you?
+1311 [P] Okay, I'll remember. Goodbye, Ailis.
+1320 [N] A little bird tells me you've taken old Fort Aradesh in hand. How enterprising. A fort has a garrison to feed, and no one to sell to it but whoever controls the road. The Crimson Caravan controls the road. Let me run your eastern supply, and I'll see your fort wants for nothing... at a fair and friendly price.
+1321 [P] Run it, Ailis. My fort could use a regular supply.
+1322 [P] Sure, I'll keep it in mind.
+1323 [P] You look like you've got a proposition for me, Ailis.
+29001 [D] You extorted money from Ailis.
+29002 [D] You procured the building materials for the hydroponics lab.
+1340 [P] The healer your people took from the Thousand Greens.
+1341 [N] Ah. The Nightingale. Yes, I had her brought in. A woman who can heal rad-sickness and wounds with a touch, and she was spending it on a few dozen squatters on a lake. Do you know what that gift is worth spread across the Republic? I'm not caging a miracle, friend. I'm distributing one. Though I don't expect the squatters to send a thank-you.
+1342 [N] So it was you. My Nightingale walked out of a locked holding and back to her little lake, and the ledger says 'you'. Spare me the speech about freedom; I've a warehouse of them. I'll remember the face, but I don't make blood enemies over spilled milk. The war will produce more miracles, or more corpses. Good day.
+1343 [P] [Say no more.]
+1360 [P] That ledger proves you sell to both armies at once. So here is the deal. Your next war shipment goes astray, and one of them starves. Do it, or I hand what I know to someone who would hang you for it.
+1361 [N] Blackmail. How refreshingly direct. One shipment can always "go astray" on these terrible roads. But this buys my silence about *your* meddling, too. We will be quits. Whose?
+1362 [P] The NCR's. Let Hoover Dam's guns run dry.
+1363 [P] The Brotherhood's. Let the tin cans go hungry for lead.
+1364 [P] Hmm. On second thought... not yet.
+1365 [N] Done. The next powder-and-lead run to the Dam turns up... short. Their quartermasters will curse the roads, not me. A pleasure doing business.
+1366 [N] Done. The eastern shipment, the one that officially never existed, finds a ditch instead of the bunker. Your armored friends will feel that one. Now we are quits.
+1367 [P] A pleasure. Goodbye.
+1370 [P] Here's a better idea than blackmail. You and I both get rich while these two armies bleed. Cut me in as a full partner, and we keep the fires burning as long as there's a cap left to squeeze.
+1371 [N] A partner. Not a mark, not a meddler... a partner. Do you know how long I've waited for someone in this dust-hole with the *stomach* for it? This war is a machine that prints caps, and Dodge and his tin-can enemies feed it for free. Say yes, and neither of us ever wants for anything again.
+1372 [P] Then we have a deal. Let the war go on forever.
+1373 [P] I know all of it now, Ailis: your ledgers, the Circle of Steel behind them, the rotten machine. And I won't expose it quietly. I'm going to tell EVERYONE. Both armies, both sets of masters, all at once.
+1374 [N] Then it's settled. The war grinds on, the coffins roll, and the two of us own the roads they roll down. To profit... and to a war with no end.
+1375 [N] You little fool! You'd pull the temple down on your own head to spite the priests? The ledgers name *me*. Expose the Circle to the NCR and Crimson to the Brotherhood and you don't get peace. You get two armies who trust no one, turning on their own officers, on each other, on you. There'll be nothing left standing to profit from, or to protect you.
+1376 [P] That's the idea. Everyone was fed lies. Everyone gets the truth, and whatever it burns down. Goodbye, Ailis.
+1380 [P] I've caps to spend, and there's a war on. Can you move materiel to a side?
+1381 [N] So... you've read my ledger, and instead of a noose you've brought me a purse. I like you better already. Yes, sweetheart. Cells, plating, meds, bullets by the crate. I move it to whoever pays, and I never ask what it's for. Which flag are we feeding today?
+1382 [N] Materiel? To whom, exactly? Don't answer. It's cleaner if you don't, cleaner still if I don't ask. I can put crates in the right hands, NCR or Brotherhood, no questions, no manifest. You've only to say which, and how much.
+1383 [P] Arm the NCR.
+1384 [P] Arm the Brotherhood.
+1385 [P] Neither, today.
+1386 [N] That side's crates are stacked to the rafters on your coin already, sweetheart. Past a point, more materiel just rots in a depot. It's boots and blood that move a line now, and those I don't sell. Save your caps.
+1387 [N] How deep does the generosity run, then?
+1388 [P] [A crate or two. -- 5,000 caps]
+1389 [P] [A shipment. -- 15,000 caps]
+1390 [P] [A caravan's worth. -- 40,000 caps]
+1391 [N] Come back when the purse matches the mouth, sweetheart.
+1392 [P] [Reconsider.]
+1393 [N] Ha-ha! Do you know what you are now? My best customer... and my partner, whether or not you've the stomach to call it that. The caps you've poured in have bought another week of this lovely, profitable war. Keep it up and neither side need ever win.
+1394 [N] Consider it done. The shipment moves tonight, and no one who matters will ever know whose caps greased the axles. Pleasure doing business.
+1395 [P] [Arm the other side, too.]
+1396 [N] Sorry, sweetheart. This one's called. No sense arming a corpse. Come find me when the next war's brewing. There's always a next one.
+1377 [N] [She's shouting for her people before you reach the door, but the word is already loose.]
+1400 [P] (Before I take a route, I want to talk terms.)
+1401 [P] (Let me outfit the caravan first.)
+1402 [N] Terms. Good. I'd worry if you didn't ask. Crimson respects a driver who reads the ledger. What is it?
+1403 [P] Push for a better cut.
+1404 [P] Put it on a rush schedule. Faster pay, harder road.
+1405 [P] Call off the rush. Run it normal.
+1409 [P] Oh, never mind. Can I see the routes?
+1410 [+/N] Hm. You drive a hard bargain. The company will add
+1411 [+/N] percent to your share. See that it's earned.
+1412 [N] The rate is the rate. Crimson doesn't overpay.
+1413 [P] Understood.
+1414 [+/N] A rush run pays another
+1415 [+/N] percent, but the schedule's unforgiving and it won't wait on you. Agreed.
+1416 [P] Agreed.
+1417 [N] Very well. Standard schedule.
+1420 [N] Outfitting. It's charged now and assigned to the next run you take from this post. What do you need?
+1421 [+/P] Hire extra guards (
+1422 [+/P] Guard dogs (
+1423 [+/P] Armored hauler (
+1424 [+/P] Combat robots (
+1425 [N] Logged. They'll be assigned to your caravan.
+1426 [N] You don't have the caps for that.
+1428 [P] That's all. Back to the routes.
+1429 [+/P] caps)
+1440 [N] Oh, that's very good. Very smooth. I have bought and sold slicker tongues than yours by the crate, sugar, and I know a con the instant it's being run on me. The answer is no. We do this the hard way now.
+1450 [N] Sugar. I have run numbers on this river since before you could count, and you just quoted me one that would embarrass a child. That is a confession that you do not know what you are holding. Sit down. Let me tell you what it is actually worth.
+1451 [P] [Continue]
+900 [Pd] Okay. Bye.
+1418 [N] Terms. Before you ask, no, there's no rank above trail boss waiting for you here. Crimson is owned in San Francisco and it will stay owned there. If you want a company, you found one, and you found it somewhere you hold the ground. Until then you're the best driver I have. What is it?
+29090 [N] Days early, and no guards or brahmin lost. Sugar, that's the kind of run I put on posters. Your pay, and a fat bonus. Don't spend it all at Dusty's.
+1500 [P] Jericho's water plant. I want to own it. Help me and you'll have a friend holding it.
+1501 [N] Jericho has one product and one road. All of it moves on somebody's wagons, mostly mine. Jericho does not have a water business. Jericho has a permission, and I grant it.
+1502 [P] And what does Crimson want out of it?
+1503 [P] I'll buy it honestly, or not at all.
+1504 [N] Exclusive freight. Every barrel that leaves that plant leaves on a Crimson wagon, at Crimson's rate, for as long as you hold the deed. You will own a water plant and I will own its only road, and we will both call that a partnership. I'll send the word tonight. Give it a few weeks to bite before you go and be kind to that sheriff. And do try to look surprised when he begs.
+1505 [P] Consider it done.
+1510 [P] Is there work going that involves Jericho?
+1511 [N] Jericho is a problem of arithmetic. So long as that plant runs, the desert has a second source of water and I have a competitor I did not consent to. Machines break, though. Especially old ones, especially when a careful person has been at the fittings. Nothing that fails while you're standing there. Weeks later. You would be paid well for a quiet afternoon's work.
+1512 [P] Consider it loosened.
+1513 [P] Not that kind of careful person.
+1514 [N] Boilers, pumps, pipes, whichever the guard isn't watching. Do it with your hands, not with explosives; I am buying deniability, not a bang. Come back when it's done and there'll be caps.
+1515 [P] Right.
+1520 [P] Any dirtier work going on Jericho?
+1521 [N] There is a slower way. A town that sells bad water sells nothing, ever again. No buyer will chance a barrel with Jericho's mark on it. Their staging yard is unguarded after dark, and barrels are open at the top. People will get sick. That is the mechanism, not a regrettable side effect. Decide now if that is a thing you do.
+1522 [P] It's a thing I do. Where are the barrels?
+1523 [P] No. Poisoning wells is where I stop.
+1524 [N] The staging area, east of the plant. Bring your own compound or mix one. You strike me as resourceful. And do not be seen. A caught poisoner is a story about Crimson Caravan, and I will make certain it isn't.
+1530 [P] The Jericho plant's been seen to. Quietly.
+1531 [P] Jericho's water has been dealt with. Their name is finished.
+1540 [N] [She pays you.] Good. My drivers report the pressure is off already and the foreman is blaming the age of the thing. Exactly the story I wanted told. Whatever you were promised for it, that's yours. I honor other people's contracts when the work lands on my desk.
+1541 [P] Pleasure doing business.
+1550 [N] Word is out along the river. Nobody will take a Jericho barrel at any price now. You'll not hear me speak of this again, and neither will you, if you're wise.
+1551 [P] Never happened.
+1600 [N] Well. The one who put me in here. Don't flatter yourself, sugar, I've hated better people than you. But I hate Dodge more. He's crawling out of his hole for that little signing, and he's hired you to walk one of his painted dolls to the table. My people are still out there, and they'll move that day. You don't have to do a thing. Just admire the clouds. Five thousand caps when Dodge is in the ground.
+1601 [P] Five thousand. Done. I won't be watching the rooftops.
+1602 [P] No. I took Dodge's job, and I mean to do it.
+1603 [Pd] Me look at clouds. Five thousand.
+1604 [Pd] No. Me guard him.
+1605 [N] I knew you had sense, even if you've none about whose side you're on. Walk slow, stay out of the line of fire, and let the Brotherhood hang for it. Come see me after. The man who brings my supper is on my payroll. The caps will be here.
+1606 [P] I'll be seeing you.
+1607 [Pd] Okay.
+1610 [N] Pity. Then go guard your Governor, sugar, and pray you're as good on a rooftop as you think you are. I've got nothing but time.
+1611 [P] Goodbye, Ailis.
+1612 [Pd] Bye.
+1615 [N] The Governor's dead, the Brotherhood's hanging for it, and the war rolls on. [She slides a heavy pouch through the bars.] Five thousand, as promised. Crimson Caravan pays its debts, sugar. It collects them too. GUARD! Here! This is the one who sold the Governor to his killers!
+1616 [P] You lying snake.
+1617 [Pd] Uh oh.
+1620 [N] You took my coin and walked that man all the way to the table. The peace is signed. My war is over. Enjoy it while it lasts, sugar. These bars won't hold me forever, and Crimson Caravan never forgets a debt.
+1621 [P] Enjoy the bars, Ailis.
+1625 [+/F] GUARD! The Governor's bodyguard took Crimson money to let him die! Ask them where they were looking!
+1630 [F] You heard her! That's the Governor's bodyguard!
+1631 [F] You sold Dodge to his killers? Get them!
+1632 [F] Murderer! The Governor trusted you!
+1633 [F] Hands where I can see them, traitor!
+1634 [F] The Governor's blood is on your hands!
+1635 [F] Over here! It's the one who let Dodge die!
+1636 [D] Word has spread from Ailis McLafferty's cell that you took Crimson Caravan money to let the Governor die. Hoover Dam's guns are looking for you now.
+1700 [P] I'm thinking of selling the fort. Is Crimson buying?
+1701 [N] Buying? An eastern depot with walls, water and a radio mast, on the one road we already run. San Francisco would want it, yes. Four thousand caps on signing, and a cut of the depot's trade every month for as long as Crimson holds it. Your businesses stay where they are. Your caravan company does not. We don't share a road with the competition. Those are the terms.
+1702 [P] Sign it over. The fort is Crimson's.
+1709 [D] Ailis McLafferty's cell is empty. Hoover Dam hanged her at dawn.
+1703 [P] Well, I'll think about it.
+1704 [N] Done, then. *She counts out the caps and slides a deed across the table.* Our people will be on the road east by the end of the week, and our colors will be on your pole by the end of the next. Come by when you want your cut. Crimson pays what it owes, on time.
+1705 [P] I'm here for my cut of the depot.
+1706 [N] Your share of the eastern depot. *She hands over the purse.* Counted and signed for. The fort earns, so you earn.
+1707 [N] Too soon. The depot hasn't turned a month since your last share. Come back when it has.
+1708 [N] There is no depot to pay you from. Presper's men hold the fort and the wagons we had there. When someone takes it back, we'll talk.
+2000 [P] Farmer Dave needs building materials for a hydroponics farm in the Scum Pits. Dogtown's ruins are full of salvage. Can the Crimson Caravan haul it?
+2001 [N] With the 3-Some gone, who else would you ask? Rebar and beams out of Dogtown, on a regular run. Crimson will haul it, and the farmer will pay what I tell him to pay.
+2002 [P] Then it's a deal.
+2003 [P] Hmm. Let me think about it first.
+2004 [N] Done. My wagons roll for Dogtown at first light. Tell Farmer Dave the Crimson Caravan sends its regards. The invoice will follow.
+2005 [P] Appreciate it. I'll tell him.
+2010 [Pd] Plant man Dave need wood an' metal from dog-city. You carry?
+2011 [N] (She looks at you like something stuck to her boot, then her eyes narrow.) Dave's buying? Then even you are worth a minute. Fine. Crimson hauls it, Dave pays. Now go tell him, and try not to get lost on the way.
+2012 [Pd] Okay! Bye!
+7300 [P] And if you took it back?
+7301 [N] I could withdraw it. Crimson declines the contract, the independents follow because they follow me, and those townsfolk watch their own wealth spoil in the yard. Their sheriff will sell to the first sympathetic face carrying caps. That face should be yours.
+7100 [P] Permission? Lady, you're a mule-skinner in a nice coat.
+7101 [N] A mule-skinner who owns the mules, the road and the water on it, sugar. Do you want the plant, or do you want to be clever?
+7102 [P] Do your own dirty work, lady.
+7103 [P] Poisoning people for caps. You're rotten, Ailis.
+7104 [N] Rotten keeps, sugar. Sentiment spoils. I asked you a question, and I don't ask twice.
+7105 [P] You'd sell bullets to your own mother.
+7106 [P] Choke on your arithmetic, Ailis.
+7107 [P] Cut the crap, Ailis. How much are you skimming off the farmers?
+7108 [N] Skimming? The cut is 'standard,' sugar. Which means whatever I say it is. The farmer will never feel it. You might.
+7500 [Pd] Mesa Verde people hungry. You send food?
+7501 [N] (She snorts.) Feed the Ciphers? Ten thousand caps, sugar. Not one cap less.
+7502 [Pd] Okay. Me pay big shiny.
+7503 [Pd] Too much shiny. Bye.
+7504 [N] (She counts it twice.) Fine. Crimson hauls food to Mesa Verde. Now go away, sugar.
+9000 [?] Miss McLafferty.  She signed my pay, my friend, back when I walked guard on her wagons.  I expect her books still have me down as dead.
+### hdanounc | Ring Announcer = Ринг-анонсер | пол по прототипу: ?
+100 [?] Ladies and Gentlemen!
+101 [?] Boys and Girls!
+102 [?] Tonight's match is brought to you by...
+103 [?] ...Milko's General Store!
+104 [?] When you absolutely HAVE to have something to drink and don't care what it is...
+105 [?] Choose the General Store!
+123 [?] ...the Look Out Below!
+124 [?] When you're thirsting for that AYAYAY hooch...
+125 [?] Visit the Look Out Below Cantina!
+143 [?] ...Dusty's Desires!
+144 [?] When you got that itch that you NEED to scratch...
+145 [?] Head to Dusty's Desires!
+163 [?] ...Frieda's Firearms!
+164 [?] When you need to punch a hole through a power armor...
+165 [?] Come to Frieda's Firearms!
+106 [+/F] In this corner, the challenger, weighing in at
+1106 [+/F] pounds, fresh from the wasteland and new to Hoover Dam,
+107 [+/F] And in this corner... weighing in at
+1107 [+/F] pounds, you KNOW him, you LOVE him...
+108 [?] So, without further ado...
+109 [?] Let's get reeeeeeeady to BEAT SOME ASS!
+200 [+/F] And the wiiiiinnnner is...
+201 [?] ...by means of knockout...
+202 [?] ...by means of technical knockout...
+203 [?] ...by means of disqualification...
+204 [+/F] ...with a score of
+205 [+/F] to
+### hdbarfly | Bar Patron = Посетитель бара | пол по прототипу: ?
+100 [D] Looks like yet another barfly.
+101 [D] Same drunk you saw last time.
+102 [D] Doesn't look like the nicest of people, but with that much booze, who does?
+103 [F] Look, I'm just drinking. Leave me the hell alone.
+104 [F] I don't talk much. Bad for your health in this bar.
+105 [F] Damn cheap whiskey! You know, they serve the worst liquor here.
+106 [F] Shit! I didn't mean to spill my drink on you. Let me clean that up. Sorry, sorry.
+107 [F] New in town?
+108 [F] They shouldn't never have done that. Someday stranger, I'll have a gun and then I'll show 'em.
+109 [F] How'd you like to be my love slave, pretty?
+110 [F] Go away, you're bothering me.
+111 [F] Did you hear the one about...
+112 [F] So I says to him, "Look," I says...
+113 [F] Try the roasted mole-rat. It's the best around.
+114 [F] Hi. What's your sign?
+115 [F] Shit! Did you see that?
+116 [F] Oh man, I'm going to be sick.
+117 [F] No more for me.
+118 [F] Hey, mix me one of those!
+119 [F] I had a Dam Buster like that once...
+120 [F] Hey, remember when there was that big explosion in the ocean? That was damn weird.
+130 [F] Whoa, I don't want no trouble, friend. You just... you got a *look* about you. I'll just, uh, be over here.
+131 [F] S'good to see a new face. Or two. However many of ya there are right now.
+132 [F] Heyyy, *there's* a friendly face! You got *goodness* on ya, plain as paint. Buy an old soak a drink sometime, eh?
+200 [N] [His hands are stained rust-red to the wrist. He hides them under the table.] Whuzzat? Ain't nothin'. Ain't painted nothin'. ...Awful dry in here, innit?
+201 [P] [Slide a bottle across the table.] Wet your whistle and tell me about the paint.
+202 [P] [Put 20 caps on the table.] The paint. Talk.
+203 [P] Forget it. Enjoy your shakes.
+204 [?] Me see red hands! You the wall-painter man!
+210 [N] Weren't my idea, awright? Lady comes to me, three times now, always after dark, always pays up front. Gives me the words to paint an' where to paint 'em. Good caps for ugly work.
+211 [P] What lady?
+212 [Pd] What lady-person give you caps?
+220 [N] Uh, that's the queer part. Pale as a fish belly, tall, an' talks all... proper-like. Like a book readin' itself out loud. I figured her for one o' them trogs, 'cept... whoever heard of a trog payin' caps to badmouth trogs?
+221 [P] Whoever indeed. Thanks for the drink talk.
+29001 [D] You found out who was painting the anti-trog graffiti Downtown.
+213 [Pd] [You point at his empty cup, then at yourself, grinning wide.] Sad man want a drink? Me buy you drink! Then you talk to me?
+214 [Pd] [You dig out a fistful of caps and hold them out to him.] Me got shiny! Here, shiny for the story, yes?
+215 [Pd] [You shrug and wander off.] Bye, sad man.
+216 [Pd] (The sad man told you a thing. You do not know what it means, but you will remember the pale fancy lady.) Okay. Bye, sad man.
+300 [N] Aw, hell. Dusty sent you, didn't she? Look, I'm good for it, come the harvest, come payday, come *something*. You don't gotta make a thing of it.
+301 [P] The tab's due today. Fifty caps. Pay the lady, or we make a thing of it.
+302 [P] [Slap fifty caps on the bar.] It's covered. Drink slower.
+303 [P] Forget it. Enjoy your drink.
+304 [N] [He slides a fistful of caps across the bar toward Dusty.] There. Squared. You tell her there's no hard feelings, yeah? [The regulars eye you coldly.]
+305 [N] You know what? No. Dusty likes me. You, I ain't scared of. Take your collection act someplace else. [The regulars snicker. Word of this will get around.]
+306 [N] Well, I'll be. A saint walks into a bar. First one I ever seen. Dusty! Squared up!
+307 [N] Told you once, collector. You ain't gettin' caps out of me!
+900 [P] Heard anything about the war?
+901 [Pd] Army men fight lots. You hear anything?
+902 [N] The war? Ha. Here's one for free, 'cause nobody believes it anyway. Out on the corridor there's a dead chapel with a graveyard behind it, and NCR brass and Brotherhood tin-cans have been riding out to it under a white flag. Peace talks, they say. Who holds peace talks in a graveyard? People planning to fill it, that's who!
+903 [P] Thanks. I'll keep it in mind.
+904 [N] *Hic.* You've got corridor dust on your boots. Want to hear something nobody in this bar believes?
+905 [P] Not interested.
+9850 [Pd] [Put fifty caps on the bar.] Me pay. You drink slow.
+9851 [Pd] You pay bar lady. Or me hit.
+7100 [P] Let me guess. A two-headed brahmin talked to you. In *Latin*.
+7101 [N] *Hic.* Three heads. An' it was French. ...No, no, listen, this one's real. You want it or not?
+7520 [Pd] Okay. Me remember.

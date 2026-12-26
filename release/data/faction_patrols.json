@@ -1,0 +1,29 @@
+{
+    "repGvar": "GVAR_TOWN_REP_BROTHERHOOD",
+    "repMin": -100,
+    "repMax": 100,
+    "exceptScripts": [
+        "fagarsn",
+        "fagarscr"
+    ],
+    "factions": [
+        {
+            "name": "Brotherhood",
+            "teams": [
+                49
+            ],
+            "repDelta": -5,
+            "message": "Word spreads among the Brotherhood about who has been hunting their patrols.",
+            "messageMsg": 1302
+        },
+        {
+            "name": "Circle of Steel",
+            "teams": [
+                50
+            ],
+            "repDelta": 5,
+            "message": "Бункер молча берёт на заметку ваши удары по Кругу Стали.",
+            "messageMsg": 1303
+        }
+    ]
+}

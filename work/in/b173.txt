@@ -1,0 +1,526 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Asylum=Лечебница; Back=Назад; Black=Чёрное; Can=Банка; Dharell=Дхарелл; Don't=Не пасс; Dru=Дру; Glowing One=Светящийся; Good=Хорош; Hope=Хоуп; Leave=Выйти; Long=Долгое; Lucius=Луций; Manti=Манты; Mantis=Богомол; May=Май; Mechanic=Механик; People=Люди; Post=Столбик; Rest=Отдых; Scout Handbook=Справочник скаута; Scout=Разведчик; Supercell=Суперселл; Tank=Бак; Taz=Таз; The=Автомобиль; Thousand Greens=Тысяча Зелёных; Watch=Часы; Welcoming Committee Director=Директор приветственного комитета; Well=Колодец; Wiggie=Вигги; Wrox=Врокс; You=Вы; Zeph=Зеф
+### tbwcdd | Welcoming Committee Director = Директор приветственного комитета | пол по прототипу: ?
+100 [D] You see a familiar robot, visibly in a dire state.
+101 [D] You see the severely damaged Welcoming Committee Director.
+102 [D] Its once pristine vacuum tubes are shattered, the chassis bears deep scorch marks, and vital chips lie scattered about.
+200 [N] Number 13... is that you?
+201 [P] Farewell, Director.
+202 [P] I regret to inform you that I am unable to assist you.
+203 [Pd] Buh-byeeeee, Boss-Robo-Man.
+204 [Pd] Me no help. Me sorry.
+205 [P] [Leave without saying anything]
+### tbwiggie | Wiggie = Вигги | пол по прототипу: ?
+100 [D] You see a cautious-looking figure.
+101 [D] You see Wiggie.
+102 [D] He's got a well-groomed mustache and slicked-back hair.
+230 [N] Hey, what's up?
+231 [P] Mind your own business!
+232 [P] Are you Wiggie?
+233 [P] Nevermind. Goodbye.
+260 [N] Okay, sorry.
+261 [P] [END]
+290 [N] Yes, I am. Why?
+291 [P] I have come to kill you, Wiggie.
+292 [P] I have come to warn you, Wiggie. Your life is in danger!
+293 [P] I bring you good news, Wiggie. The Mechanic has decided to free you from your debts.
+294 [P] Oh, just curious. Goodbye.
+320 [N] I beg your pardon?
+321 [P] Do you know the Holy Word of Law, Wiggie? I have this passage memorized by heart...
+322 [P] You heard me. And once I've killed you, I'll toss you in the radscorpion nest.
+323 [P] The Mechanic sent me. Now it's time for you to die.
+350 [N] Uhh... No! I'm, uh... Clark. Yeah, Clark, that's me.
+351 [P] You're lying!
+352 [P] Hmm, you haven't seen Wiggie, then?
+380 [N] No, it's true! Wiggie is my, uh... brother! Tell me what you want with him, and I'll let him know.
+381 [P] I *said* you're lying! Die, Wiggie!
+382 [P] I'm here to inform Wiggie that he is freed from his debts. All he needs to do is sign a paper.
+383 [P] I'm here to warn him. The Mechanic has sent someone to make an example out of him.
+384 [P] I have come to kill him. Tell me where he is!
+410 [N] Uh... I think he went that way. [He points to the tram station] He said he was in a hurry.
+411 [P] Right, thank you.
+440 [N] The Holy Word of Law? What are you talking about? Why did you say you were going to kill me?
+441 [P] [Begin reciting]
+470 [N] W-what? You're crazy!
+471 [P] Spare the pleasantries and prepare to die.
+472 [P] Hardly. I'm a homicidal maniac, but I'm not crazy in the traditional sense of the word. Now it's time for you to die.
+500 [N] What is this? Who are you?
+501 [P] The Mechanic has sent someone to kill you. He wants to make an example out of you.
+502 [P] I'm your executioner.
+530 [N] What the hell do you think I look like, a moron? The Mechanic would never do such a thing!
+531 [P] It's true! He's in a good mood for the first time in forever. He already dismissed three other debtors today.
+532 [P] You're right. I'm here to kill you.
+560 [N] Wait! I can pay!
+561 [P] Too late for that. Die!
+562 [P] Then pay up!
+590 [N] Here! Here's a thousand. I'll, uh... I'll give you the rest tomorrow, okay?
+591 [P] Now I suggest you leave the hospital and never come back.
+592 [P] Pay me in full, or you die!
+620 [N] Okay, okay! Here's another 1,000. That's all I've got. Please don't kill me!
+621 [P] Thanks. Now prepare to die!
+650 [?] That's all I've got, I swear!
+651 [?] Then I suggest you leave the hospital and never return.
+652 [?] Then you shall die!
+680 [N] Thank you, thank you!
+710 [N] How do you know this?
+711 [P] Do you really want to know?
+740 [N] Wh-... Bu-... Why are you telling me this?
+741 [P] I have my reasons. If you want to live, I suggest you run. Now.
+742 [P] I thought it would be fun to scare you a little before I killed you.
+770 [N] Really? So what are you suggesting?
+771 [P] Come with me to his office and sign the papers. You'd better hurry before he changes his mind.
+800 [N] I don't like this one bit...
+801 [P] Like it or not, you're coming with me!
+830 [N] What? No, you've got to be kidding - the Mechanic would never do such a thing.
+831 [P] Well, he just did.
+832 [P] Yeah, I'm just kidding. I'm actually here to kill him.
+860 [N] Is that so? Well, I'll go find Wiggie and tell him the news... Thank you, stranger.
+861 [P] Not so fast, Clark. Or should I call you Wiggie?
+862 [P] You go ahead and do that.
+890 [N] I... I guess not.
+891 [P] If you want to live, I suggest you run. Now.
+892 [P] I changed my mind. It's time for you to die, Wiggie.
+920 [N] Shit... [He runs away]
+921 [P] Wait!
+950 [N] Over my dead body!
+951 [P] That can be arranged.
+952 [P] I'll be back.
+980 [N] I smell rats...
+981 [P] [You sniff the air] Nope, no rats here. Tell your brother that he's wanted.
+1010 [N] I told you, Wiggie is my brother!
+1011 [P] His brother is good enough for me. Time to die!
+1012 [P] Oh yes, sorry. Well, you go ahead and tell your brother then.
+1040 [?] What? I need to sign papers to get rid of the debt? I smell rats...
+1041 [?] You're coming with me, whether you like it or not.
+1042 [?] Then I'm afraid I'll have to kill you.
+1070 [N] It's certainly not like him, but who am I to argue with the Mechanic? You lead the way.
+1071 [P] All right, follow me.
+1100 [N] Hrrm... Actually, I *am* Wiggie. You can never be too careful these days. So, will you take me to the Mechanic?
+1101 [P] Sure. Just follow me.
+1130 [N] Well, umm... He's not here. Actually, I don't know where he is.
+1131 [P] Oh, but I think you do, Clark. Or should I call you Wiggie?
+1132 [P] Don't worry about it, I'll find him.
+1160 [N] Wait, I'm not Clark! I mean Wiggie! I just... I'm his brother, okay? Please don't kill me!
+1161 [P] Just shut up and face the consequences!
+1162 [P] Whatever. I'll be back.
+1190 [N] Okay, I'll do that.
+1220 [N] Hey, this isn't the Mechanic's office! Where the hell are you taking me?
+1221 [P] Closer to your grave, so I don't have to drag your fat body so far.
+1222 [P] We're almost there, trust me.
+1250 [N] Where are you taking me?
+1251 [P] Oh, just someplace where nobody will hear you scream.
+1280 [N] No, I haven't seen Wiggie since we last spoke. What do you want?
+1281 [P] Well, go find him then!
+1282 [P] Tell me where Wiggie is, or I'll kill you instead!
+1283 [P] Nothing. Goodbye.
+1310 [N] What do you want now?
+1311 [P] I want your scalp.
+1400 [N] They're coming, they're coming! The metal ones, the Mechanic sent them, I knew it would. You're not one of them, are you? Say you're not. I'm safe here. This is the Asylum. I'm free in the Asylum. If I just stay very still and very quiet, they can't, they can't...
+1401 [P] I can make the fear stop. For good. Hold still.
+1402 [P] [Leave him alone.]
+1410 [N] Oh. Hello. Is it... is it time for supper? [Whatever was hunting Wiggie will never frighten him again. There is no longer enough of Wiggie left to be afraid.]
+1411 [P] [Lead him to the tables.]
+1500 [N] You're leaning on me awful hard. Too hard. I got nothing else to say to you... nothing.
+1501 [P] [Continue]
+900 [Pd] Okay. Bye.
+2000 [P] Listen - the doctors are looking for a volunteer. A treatment that stops the fear. For good.
+2010 [N] Stop it? The fear - stop it? For... for good? No. No, that's how they get you. Somewhere quiet, somewhere nobody can hear - that's what the metal ones want. Is it a trick? Tell me it's not a trick. Please.
+2011 [P] No trick. You walk into the doctors' wing, and you walk out and never feel the fear again. I promise.
+2012 [P] It's nothing. A few questions, a little nap. You'll wake up feeling wonderful.
+2013 [P] ...You know what? Forget it. Stay scared.
+2020 [N] Never again. Okay. Okay, I'll go. Right now, before I think about it too hard. You're the only one who ever tried to help me. Thank you, stranger. Thank you.
+2021 [P] [Watch him go.]
+2100 [P] Pretty-Natty was beaten half to death. Where were you that night?
+2110 [N] Me?! You think I... no, no, no, I LOVED her! When she left me for that... that BUTCHER, I cried for a week, ask anyone! I was in the Rainmaker circle all that night, we chant till the sun comes up. They'll all tell you. It's Taz you want. I've SEEN how he grabs her, how he squeezes till she stops smiling. I told her he'd hurt her one day. I told her. Nobody ever listens to Wiggie.
+2111 [P] Hm, alright. Thanks, Wiggie.
+2112 [Pd] Ok. Me go.
+### tbwrox | Wrox = Врокс | пол по прототипу: ?
+100 [D] You see a disheveled bum.
+101 [D] You see Wrox, a scruffy prisoner.
+102 [D] You see a ragged bum in patched jumpsuit.
+200 [F] What's that smell...? Oh, crap, it's me.
+201 [F] Pretty-Natty, Pretty-Natty, give me your answer, doooo...
+202 [F] Can't wait to hit on her again later.
+230 [+/F] Poor Natty.
+231 [+/F] I would treat her right.
+232 [+/F] She's so beautiful, even with two black eyes.
+320 [N] Hello there, stranger. What brings you here?
+321 [P] Who are you?
+322 [P] I'm just exploring. What can you tell me about this place?
+323 [P] I need to be somewhere else.
+324 [Pd] Me bring me. Me walk.
+325 [Pd] Who's you?
+326 [Pd] Me confused. Me go chase radscorpions.
+350 [?] OK. What is it?
+351 [P] What can you tell me about the hospital?
+352 [?] I'll be leaving now. Goodbye.
+380 [N] But it seems she broke up with Wiggie and is now dating Taz. Maybe she'll give me a chance too?
+381 [P] Maybe she isn't sure what she wants at all. She's unpredictable.
+382 [P] Maybe she's just being indecisive. You know how young girls can be, right?
+383 [P] Uhh... I've got to go.
+410 [N] I guess... Hell, maybe she's not mature enough for me anyway.
+411 [P] Now that's some wise talk. Bye.
+412 [P] Well, that and the fact that she's in a relationship with Taz.
+440 [N] Hell, I know I'm a little older, but not that much. It's not like we'd make the oddest couple, right?
+441 [P] You're just not her type.
+442 [P] Let's see. How much older are you, exactly?
+443 [P] It's a little more complicated than that. She's in a relationship and she has some issues.
+444 [P] Believe what you want. I don't have time for this.
+470 [N] I'm 55 and she's 22, so... 33 years.
+471 [P] That could be a problem. I mean, would YOU go out with someone 33 years older than you?
+472 [P] Actually, that really doesn't matter. You don't have a chance with Pretty-Natty - she's in a relationship.
+500 [N] I suspected that! I've always thought she was more than just playing hard to get.
+501 [P] What can you do, right?
+502 [P] Well, now you know. Bye.
+530 [N] Uhh, I see your point and I guess you're right. Maybe I am too old for her. *Sigh*
+531 [P] I knew you'd understand. See you around.
+560 [N] Hope, of course. What do you think of me?
+561 [P] Nothing, really. I've got to go now.
+562 [P] That you couldn't stay away from her if your life depended on it. I'm out of here.
+590 [N] Wait! You're hiding something. I mean, she's never shown any interest at all in me, there must be something odd going on there. She - she's crazy, isn't she?
+591 [P] Okay, okay, she is! People are locked up here for a reason, you know, they do have mental issues. Now leave me alone.
+592 [P] Make of it what you want, it is what it is. I'm out of here.
+620 [N] Hah! I meant, what are you doing here?
+621 [Pd] Ooo, I get! I talking to you?
+622 [Pd] Me walk someplace else now.
+650 [N] Ahh... look. What. Is. Your. Business. Here?
+651 [Pd] Uhh...
+652 [Pd] Me... confused. Me go. Okie?
+680 [N] I'm pretty busy. Why don't you go ask for an ass-wiping job at the doctor's office or something?
+681 [Pd] You mean. You no nice. Me go.
+710 [N] Oh, hey. It's you again.
+711 [Pd] Is you too! Bye.
+740 [N] I'm Wrox. Mostly just keep an eye on the radscorpions around here, like everyone else.
+741 [Pd] You no look like radscorpi.
+742 [Pd] It nice to meet you. Bye bye.
+770 [N] Ha! No kidding. So, what brings you here?
+771 [Pd] Uhh... Me talk you?
+772 [Pd] Me not do much. Me go.
+800 [N] I'm Wrox. Just another patient here, same as the rest.
+801 [P] That's interesting. I've got to head off now.
+830 [N] Well, there isn't a whole lot. We're smack-dab in the middle of this massive mountain, connected to Tibbets with a tram. We've got doctors looking after us patients; they reckon we're a bit more special than the ones in the prison. At least there aren't any robots here. We recently had the Rainmakers show up, they're some kind of cult. And if you're looking for work - ask around, reckon there are folks who could use a hand.
+831 [P] Tell me more about these doctors.
+832 [P] What's the deal with the Rainmakers?
+833 [P] Who can I speak to about finding work?
+860 [N] Dr. Carl's the main guy. He's been here longer than anyone else. Maybe he's got a few screws loose too, eh? Then there's Dr. Nora, but we call her the *Black Widow*. Then there's Dr. Yvreth, he's good with a scalpel and has a prosthetic leg to boot. Dr. Linder's your guy for anything machine-related, and Dr. Bree is a cutie, but not like Pretty-Natty. Hehehe.
+861 [P] Pretty-Natty?
+862 [P] Let me ask you another question.
+863 [P] Think I'll head down there now. See you around.
+890 [N] I don't really know what's happening in there, and I don't think I want to. The doctors seem decent, but they're a bit wacky from what I can tell.
+891 [P] Alright. Can I ask you another question?
+892 [P] Thanks for the info. Catch you later.
+920 [N] Not sure, ask around. Hell, maybe the doctors know. I don't have to work, so I don't bother with all that crap. Hehehe.
+921 [P] Okay. Can I ask you another question?
+922 [P] Guess I'll do that. Later.
+950 [N] What are you curious about? Most prisoners want to know about the hospital, since most never even heard of it. And there's the Rainmakers cult if you're in the market for a new family. Heard the doctors might be hiring, too.
+980 [N] Really? That would be amazing!
+981 [P] I'll let you know how it pans out. Bye for now.
+982 [P] On second thoughts, maybe not. Can I ask you something else?
+1010 [N] Have you spoken to Pretty-Natty yet?
+1011 [P] Yes, I have.
+1012 [P] No, not yet.
+1013 [P] I'll get around to it. Later.
+1040 [N] Well, go on then. Please.
+1041 [P] Okay. Catch you later.
+1042 [P] I'll do it when I'm ready.
+1071 [P] Can you tell me more about this place?
+1072 [P] Remind me who you are?
+1073 [P] I've got to head off. Bye.
+1100 [N] She's attractive and unpredictable, a deadly combination! Most of the guys around here would kill to have a date with her, and yeah, that includes me. Not that I believe I have any chance with her, though. *Sigh*
+1101 [P] I doubt it too. She's in a relationship... with everyone, it seems.
+1102 [P] I could help you out with that, if you want.
+1130 [N] And what did she say? Come on, don't leave me hanging.
+1131 [P] No dice. She thinks you're a nice guy, but you're a little old for her.
+1132 [P] She won't go out with you - but then again, she wouldn't date anyone else. She's in a relationship with Taz.
+1133 [P] You're just not her type. Drop it, huh?
+1160 [N] Oh, hello. I guess you've heard by now - Pretty-Natty was recently beaten.
+1161 [P] As a matter of fact, I'm investigating the case. Where were you the night Pretty-Natty was attacked?
+1162 [P] Oh. That's terrible. I'll see you around.
+1163 [Pd] Me hear that. You tell - what you do on night she fell on someone's fists?
+1164 [Pd] That sad. Me like Natty. Bye-bye...
+1190 [N] What? You can't seriously be suggesting that I had something to do with it?! Listen - I was asleep all night in my room. Others can vouch for me on that. What evidence do you have that points to me?
+1191 [P] Relax. Just being thorough.
+1192 [P] Uh, none. Sorry - see you around.
+1220 [N] Well, maybe you shouldn't go around accusing innocent people. I like Pretty-Natty - so what if she wouldn't go out with me? There are plenty of women who wouldn't, and none of them were attacked!
+1221 [P] You seem a little jumpy there. Why's that?
+1222 [P] Yeah - sorry. See you around.
+1223 [P] I hope you're telling me the truth. Goodbye.
+1250 [N] Jumpy? Well, maybe I'm just not used to being accused of assaulting women by random prisoners! I've had it with this damn conversation - go and bother someone else.
+1251 [P] If you're hiding something, I will find out sooner or later. Goodbye.
+1252 [P] Sorry. Maybe I'll see you later.
+1280 [N] What? I know you're kind of dumb, but do I look like a damn woman beater to you? I was asleep in my room all night when Pretty-Natty was attacked, and others can vouch for me on that. You're likely to get hurt if you run around accusing innocent people.
+1281 [Pd] Okay. Me sorry - you nice man. Me go.
+1282 [Pd] Well, we see. Me not so sure you tell truth. Bye.
+1300 [N] Oh, it's you. Listen, while you're here, you couldn't get the nurse to pose for a FEW pictures, could you? Tasteful. Artistic. A man's got to have his hobbies, riot or no riot.
+1301 [P] You know what? Let's clean you up. Hold still.
+1302 [P] [Some things aren't worth curing. Leave him to his magazine.]
+1310 [N] ...Was I reading something?
+1311 [P] [Lead him out.]
+900 [Pd] Okay. Bye.
+### tbzeph | Zeph = Зеф | пол по прототипу: ?
+100 [D] You see a young girl.
+101 [D] You see Zeph.
+102 [D] Her pale skin catches your attention.
+230 [N] Dude, I so need to spill this - the Rainmakers are like, the absolute coolest group in the wasteland.
+231 [P] What makes them so great?
+232 [P] Sure, kid. Whatever you say. Goodbye.
+233 [Pd] Bah ba.
+234 [Pd] You do drugs. You bad.
+260 [N] Please, don't make me go. I legit have nowhere else.
+261 [P] You have ten seconds to leave before I do something I might regret.
+262 [P] Your presence is disturbing other patients. Why should I let you stay?
+290 [N] Fine, I'm out!
+291 [P] Good.
+320 [N] I can totally change. I swear I won't chat up other patients about the rain anymore. I honestly thought it was no biggie. Sometimes I'd play in the rain, and I kinda love the spiritual stuff too. The others were a bit out there, but they accepted me, you know? Is it so wrong to want to feel loved?
+321 [P] If you want to feel loved, find healthier ways. Now leave!
+322 [P] I don't trust your words. I won't fall for it. Leave!
+323 [P] I'll think about it. In the meantime, remember, the Dune Police never sleeps.
+350 [N] Eek! So, like, are you letting me stay? I haven't been annoying any other patients, promise.
+351 [P] I haven't received any more complaints about you, so I guess I'll let you stay. Keep up the good behavior.
+352 [P] If you haven't done anything wrong, why are you stuttering so much?
+353 [P] Let's make a deal: You tell me everything about this group of yours, and I'll consider letting you stay.
+354 [P] I'm still undecided. You'll hear from me again soon.
+380 [N] Dude, thank you!
+381 [P] Um... well... see you around.
+382 [P] Thanks for the hug.
+383 [P] Don't do that again.
+410 [N] I'm just freaking out about getting kicked out, that's all. I'm totally not hiding anything, pinky swear!
+411 [P] Right, I'm tired of your lies. Get out of here!
+412 [P] If you say so.
+440 [N] Supercell, he's like, the founder and stuff, and only members know that secret. The robots found us when we were having our Troposphere party in the desert. We got separated after coming here, and I haven't seen them since. Can I stay now, pretty please?
+441 [P] I guess. As long as you behave, you can stay.
+442 [P] No, I wouldn't let a dirty little snake like you, who just sold out her only friends in the world, stay here.
+470 [N] Thank you, thank you, thank you! Praise Troposphere! I promise I'll be good to the patients and won't be a nuisance anymore.
+471 [P] [END]
+500 [N] But you said that...
+501 [P] You're right. As long as you behave, you may stay.
+502 [P] I lied. If you're still here after I blink three more times, you'll regret it.
+530 [N] You... you... bastard! [She bursts into tears and runs away.]
+531 [N] You... you... bitch! [She bursts into tears and runs away.]
+560 [N] No way, I can't do that. These people are my squad, they mean the world to me. I can't just betray them.
+561 [P] Well, good luck out there in the dark hallways, filled with crazy criminals around every corner. You better start running.
+562 [P] I should teach you a lesson, but I'll give you time to think it over.
+590 [N] Uh, it just is, you know? All you gotta do is chill out and worship Troposphere. Everything else just works out and peeps will be friends with you, even if you landed here with nada like me. And have you ever felt raindrops on your skin? It's epic.
+591 [P] No, I haven't.
+592 [P] Sometimes, yeah.
+593 [P] Huh. Landed here with nothing? How did that happen?
+594 [P] Guess what? I'm a member of the... umm... Dune Police! And that's just the information I needed. You're busted!
+620 [N] That's the spirit, kid.
+650 [N] W-What? How'd you know that?
+651 [P/Pd] Me special.
+680 [N] Well, whatever. You should totally try it if you ever get the chance. It's unforgettable. I mean, uh, never mind. Forget I said anything.
+710 [N] Cool beans. Now you can join the Rainmakers. All you gotta do is hang out in the desert with us.
+711 [P] I'm not sure if I want to do that. Goodbye.
+740 [N] You're special? Like, you can see into my soul or something? Yes! YES! I'll follow the way of the rain! Praise Troposphere!
+741 [Pd] Tropo!
+770 [N] Long story short, my parents ditched me. But, like, I'm totally over it now. The Rainmakers are my new fam. I have loads of friends and a seriously bright future ahead. That's the tea.
+771 [P] Uh, if you say so. Goodbye.
+780 [N] Ugh, I can, like, TOTALLY feel you workin' me. The Troposphere sees through fakers, y'know? Nope. Not happenin'.
+781 [P] [Continue]
+900 [Pd] Okay. Bye.
+### tccolet |  =  | пол по прототипу: ?
+101 [D] You've already downloaded these letters to your Pip-Boy.
+102 [D] You download a cache of letter-drafts to your Pip-Boy, all to a Mrs. Davidson of Shady Sands.
+103 [D] You see a stack of holodisk letter drafts, revised many times.
+104 [D] Each is addressed to the same woman and signed as her son. A soldier's hand keeps correcting them.
+### tcdescend |  =  | пол по прототипу: ?
+100 [D] You see a ragged shaft breathing heat and a sick glow. This is the way down.
+### tcstalker |  =  | пол по прототипу: ?
+100 [+/F] Evenin', mate.
+101 [?] Tag. You're it.
+102 [?] (It is out of the dark and on you before you can react.)
+103 [?] Should've stayed up top, cobber.
+120 [F] [Two steps back, and the black closes over it. It is gone.]
+130 [D] The thing folds and does not get up. You have done what a hundred and fifty years of ferals and Battalion patrols could not. You have killed one of them. Somewhere below, the count changes.
+### tcwander |  =  | пол по прототипу: м
+100 [+/F] The crater... the crater...
+101 [?] It burns. God, it burns like the sun...
+102 [?] So many of them down there... the shining ones...
+103 [?] Don't. Don't go down there. Please...
+110 [F] ...cold. It's finally... cold...
+120 [?] (The dead man's body arches, convulses, and with a wet, tearing sound something *climbs* out of it, aglow and screaming.)
+200 [D] You see a ragged man shaking on the ground.
+201 [D] You see the corpse of a ragged scavenger.
+210 [D] He's barely conscious, his skin blistered and weeping. He doesn't have long.
+211 [D] You see a scavenger's corpse, the flesh cracked and burned by radiation.
+212 [D] It's final-stage radiation sickness. He'll die within the hour or rise a Glowing One. Rad-Away can't help.
+300 [N] Who...? No. No, you're not real. Nothing down there is real... only the light...
+301 [P] What happened to you?
+302 [P] Easy. Hold still. Let me help you.
+303 [P] [End his suffering.]
+304 [P] [Leave him.]
+305 [P] [Say nothing.]
+310 [N] Uh... the crater. Went down for salvage. Everyone said easy caps. But the deeper you go... the sun's down *there*. In the ground. It got into me. It's still in me, chewing...
+311 [N] You do what you can, but there is nothing to be done. The radiation has already unmade him.
+312 [N] ...Yes. Yes. Make it... make it stop. Thank... you...
+313 [P] [Grant him peace.]
+9810 [N] (He is past questions. The raving is not words any more, just a sound, rising and falling. You sit down on the stones next to him. After a while his hand finds your sleeve and holds on to it.)
+9811 [P] Me help. Me hold still with you.
+9812 [P] You hurt too much. Me can stop it.
+9813 [P] Bye.
+7100 [P] Easy caps. Guess you got what you paid for.
+### ted |  =  | пол по прототипу: м
+100 [D] You see a hunched, sallow-faced man with quick eyes.
+102 [D] You see a stooped, yellow-skinned man who keeps to the walls. He smells of wet stone and something musky.
+110 [N] Ah, the owner. Good, good. Ted's the name, ratcatcher by trade, and you've a fine crop of vermin in that flooded cellar of yours. Not to worry. That's my work. I keep the deep places clear so the good folk up here never have to think about what's under their feet.
+111 [P] Uh, what exactly is down there?
+112 [P] Your 'infestation' grows every time the fort does, and never shrinks. Why is that?
+113 [P] Carry on, then. [Leave.]
+114 [P] I know what you're really tending down there, Ted.
+115 [N] Vermin. Always vermin: rats, and worse than rats, the things that breed in wet dark. Nothing to trouble a busy owner with. I catch 'em, I clear 'em, and the fewer questions the better we both sleep. Leave the dark to Ted.
+116 [N] You're a careful one. Careful ones dig. Careful ones go down where they damn well oughtn't and don't come up the same, if they come up at all. I'd take it very kindly, owner, if you'd leave the cellar to the man you hired for it.
+117 [N] You wanted the truth. Here it is. I do not catch what lives below. I *feed* it. It came up through the flooded cellar when this fort was a corpse, and it has grown fat on your growth ever since. The new mouths you bring in, it counts. It thinks now. It remembers. And it sent me up wearing a friendly face to keep the exterminators away from the nest. So. What does a clever owner do about a thing that is already part of the walls?
+118 [P] [Back away slowly.] We're not finished, Ted.
+120 [N] The owner. Come to finish it, or come to bargain? The nest is patient either way. It has all the time the fort has. And then some.
+150 [N] Oh. One of the simple ones. Ohh, don't you worry your poor head about a thing, friend. Old Ted here, I'm just the ratcatcher, see? I catch the nasty biting things down below and I keep everybody safe and snug. Nothing to fret about. You just run along now.
+151 [Pd] Me see rats?
+152 [Pd] Okay. Bye.
+153 [N] No! No-no-no, you stay *out* of that cellar, you hear me, simpleton? It's dark down there. Nasty, nasty things, not for the likes of you. You leave the cellar to old Ted. Understand me? Out!
+154 [Pd] Okay. No cellar. Bye.
+7100 [P] A ratcatcher who smells worse than the rats.
+7101 [N] Comes with the work, owner. The deep places leave their mark on a man. You'd smell the same, if you went down. Best you don't.
+7102 [P] Then crawl back in your hole, Ted.
+### tgfiadh |  =  | пол по прототипу: ж
+100 [D] You see a woman with bright, clear eyes.
+102 [D] You see the healer the People call Nightingale. She looks thirty, but her eyes are very old.
+200 [N] You've come a long way to find the Thousand Greens. Look up here. But speak quietly. Don't startle the fireflies.
+201 [P] Who said that? I am...
+202 [N] You're not well. I can feel it from here. A rattling in your lungs. A poison in your blood from the world outside.
+203 [P] The kids... they said you could help. They call you Nightingale.
+204 [N] They call me many things. But they rarely call me what I am.
+205 [P] And what's that?
+206 [N] A girl who went to summer camp. A very, very long time ago. Now, let me see.
+207 [P] Oh. Your hands... they're warm.
+208 [N] It's not the heat you're feeling. It's life. Your body remembers what it's like to be whole. I'm just... reminding it. Now, be still. The pain is a knot. I have to untie it, not cut it.
+209 [P] How... how is this possible?
+210 [N] That's the secret of the Thousand Greens. There.
+211 [P] [Continue.]
+212 [N] The sickness is gone. The radiation... purged. You'll be weak for a few hours. Your body needs to remember how to be well on its own.
+213 [P] I... I can breathe normally again. Thank you. How can I repay you?
+214 [N] I don't want your caps or your trinkets. If you wish to pay me... tell me what will you do with your life once you leave us.
+215 [P] My life?
+216 [N] Yes. It's a simple question but complicated to answer.
+217 [P] Alright. I want to live my life so that I can...
+218 [N] Yes. That sounds right. You should go now. The reeds will guide you out. Follow them.
+219 [P] Wait. I have so many questions.
+220 [N] Go. Enjoy the water, the green shallows, and everything else we have to offer. And be careful who you tell about us. Not all who seek the Thousand Greens come for healing. Some come to cage the miracle. And miracle... belongs to everybody.
+221 [P] [Leave.]
+300 [N] Rest easy here. The water is clear, and the reeds hang heavy with green.
+302 [?] The last of the weakness fades. Your strength is your own again.
+310 [P] Ask about the Followers.
+311 [N] They are searching for a meaning, and they think they have found it in us: the People of the Thousand Greens. This is not the path I would take us down.
+312 [P] He believes you're the key to that future.
+313 [N] He saw a glint of hope in us and built an entire faith upon it. And that is the danger. He does not see *me*. He sees a character in a story he has been writing his whole life. He wants to build a religion around us, but we only want to live our lives as normally as we can. What happens when we fail to live up to the scripture he writes for us?
+314 [P] Dharell, one of his own, seems more cautious about everything.
+315 [N] I appreciate Dharell's caution, and wish the Followers would leave us be. It is a kindness, in its own way.
+316 [P] Maybe I can persuade Lucius somehow.
+317 [N] He wants so badly for the universe to have a plan. After all this time... I am not sure that it does. And I fear his beautiful, fragile faith will shatter on that truth.
+318 [P] I'll see what I can do.
+320 [P] Ask about the Crimson Caravan.
+330 [N] You sent the Caravan's man away. The People can breathe again... and so can I. Whatever you need of this place, you have only to ask.
+331 [N] We trade with them now, and I lend my hands to their sick when the bargain calls for it. It is not what I wanted. But the People still dive their own water, and no one has caged the miracle. Thank you for keeping it from being worse.
+332 [N] The man from the Crimson Caravan: Frezzato. He smiles like he is counting coins. He does not want to heal the wasteland; he wants to own the healing, to ration it out for jink. I will not leave the People, and I will not be bottled. If you can make him go... please. The miracle belongs to everybody, or it belongs to no one.
+333 [P] I'll deal with him.
+334 [N] The Caravan man? Gone, and his cage with him. I do not hate him. He did what his ledger told him to. You sold me to him, and then you came and opened the door. I have decided to remember the second part.
+340 [N] [Her wrists are bound with caravan rope.] I asked you to keep them free. I asked you. Go on, then. Take your pay. The Thousand Greens is already gone.
+350 [P] The people I sent from Presper's lab: the Lesser Ones. Did they reach you?
+351 [N] They came to us, the ones you sent: Presper's children, they call themselves, though I have never heard a father spoken of with such love and such terror in the same breath. I cannot undo what was done to them; it is written too deep, past anything my hands can reach. // But I can ease them. I can see that they are warm, and fed, and that when they go, and most of them will go soon, they go held, and not alone in a locked room. Thank you for bringing them to me.
+352 [P] Well, it's more than they had.
+360 [N] I was somewhere very quiet, and then I was here again, and the water was so warm. Poor Dru. Poor all of them, thinking me gone. The cruel part of what I am is not the dying, you know. It is the grief I hand the people who love me before the Greens hands me back. // Thank you for tending to it while I could not. Come. There is always someone who needs healing.
+361 [P] [Walk with her.]
+362 [N] Someone decided I was arithmetic. It isn't the cage I mind, you know. It's that they were not wrong about the good it could do, only about how to do it. A gift taken by force stops being a gift. You understood that, or you would not have come for me. Thank you. Home. Now... who's hurt?
+370 [P] The Followers' leader is dead.
+371 [N] I know. I felt it go out of the water. He wanted so badly for the world to mean something. I hope, wherever he is now, it does. He never saw me. But I saw him, and he was not a bad man. Only a hungry one.
+372 [P] The cautious one among them is dead.
+373 [N] He was the kind one. He saw what Lucius was building and tried to stop it gently, without breaking the man. Now he is gone, and there is no one left among them to say "wait."
+374 [N] He came down to the shallows this morning and sat with me a while, and said nothing about omens at all. Then he asked how the nets are mended, so I showed him. It is the first time he has looked at me and seen a woman with wet hands. Thank you for that.
+375 [N] They sing to me in the mornings now, on the water, before the divers go down. They mean it kindly. But every song is another page of the scripture I am supposed to live up to. You helped him write it. I hope you know what you have asked of me.
+900 [Pd] Me go now.
+7500 [Pd] Who talk? Me feel bad.
+7501 [N] You do, don't you, love? A rattle in your chest and the poison of the world in your blood. Come here, now. Be still.
+7502 [Pd] Hands warm!
+7503 [N] There. The sickness is gone, and the radiation with it. You'll be weak for a few hours. And don't tell strangers about us, will you? Not all of them come for healing.
+7504 [Pd] Me feel good! Me not tell.
+7505 [Pd] Caravan man. He bad?
+7506 [Pd] Me make him go.
+7507 [Pd] That good.
+7508 [Pd] Lab people. They come here?
+7509 [Pd] Follower boss dead.
+7100 [P] Fairy-lake, swamp witch, whatever. Got anything to drink?
+7101 [N] Fairy-lake. I've been called worse, love, and by people I'd healed that same morning. Sit a while, or go. The water won't sulk either way.
+7102 [P] Fine. Something else.
+7103 [P] Your fan club's getting creepy, lady.
+7104 [P] Then let it shatter. Not my problem.
+7105 [P] Don't thank me. I just wanted the brats off my hands.
+7106 [N] Then your hands did a kinder thing than your mouth, love. I'll thank the hands, and leave the mouth to its own company.
+7107 [P] Whatever. Something else.
+### tgward |  =  | пол по прототипу: м
+100 [D] You see a Caravan factor with a ledger and keys by a covered cage. The air smells green.
+101 [D] He's the warden keeping the Caravan's prize, the healer Nightingale, alive, quiet, and productive.
+110 [N] I know how it looks. But hear it as Ms. McLafferty puts it. A gift that can heal the wasteland, and it was sitting on a lake, spent on a few dozen web-toed squatters and whatever cripples wandered in. Is that right? Is that *fair*? The Republic's dying by the hundred out there. She belongs to everyone now. Ms. McLafferty calls it arithmetic.
+111 [N] I didn't sign on to be a jailer. Take her. Take her home, and tell them a Caravan man had one decent morning. [He unlocks the cage and turns his back.]
+112 [N] Orders are orders, and the pay's damn good, and you're one person. Come back with a better argument, or a bigger stick, or don't come back.
+113 [N] Huh. When you put it on the books like that, she's a losing line. [He unlocks the cage.] Ms. McLafferty will call it a strategic divestment. Take her.
+114 [N] She's not worth dying over. Nothing on this ledger is. [He unlocks the cage and steps well back.] I never saw you.
+115 [N] Ha! Big words for one gun. I've got walls and friends and a payroll. Try again when you can back it up.
+120 [N] The cage is empty. You already saw to that. Go on, before I have to explain it to Ms. McLafferty.
+150 [N] [He drops the ledger and reaches for the alarm.]
+200 [P] It's wrong, and you know it. She belongs to her People.
+201 [P] [Negotiate her release.]
+202 [P] [Threaten him.]
+203 [P] [Take her by force.]
+209 [P] [Leave.]
+9800 [Pd] Please can you let her out.
+9801 [N] [The warden waits for the rest.] // "...That's it? That's your play?" // [Yes. You have said please.] // "Nine days I've waited for one of you to out-talk me, out-bid me, or pull a gun," he says. "Not one of you said *please*. God help me, I didn't sign on to be a jailer." // [The key turns.] // "Take her home. Tell them Cottrell did it, and tell them nobody made him."
+9802 [Pd] Thank you. You is a good man.
+7100 [P] Tell McLafferty she can bill me.
+7101 [N] She won't bill you. She'll bill me, and dock it from pay I've already spent. Go gloat somewhere else.
+### tksmanti | Mantis = Богомол | пол по прототипу: м
+100 [D] You see a long-haired man in a leather jacket.
+101 [D] You see Mantis.
+102 [D] The letters "TKs" are carved into the back of his jacket.
+200 [+/F] "The secrets of the ancients lie buried beneath layers of dust and decay!"
+201 [+/F] "Beware the government's sinister machinations! Their evil knows no bounds!"
+202 [+/F] "Are they guardians of technology or tyrants in the making? The truth awaits those brave enough to seek it!"
+203 [+/F] "The mutants roam the wasteland, a grim reminder of humanity's folly! The truth cuts like a ripper!"
+204 [+/F] "A great civilization rises from the ashes, but is their vision of democracy a facade for darker ambitions?"
+205 [+/F] "War... War never changes! But knowledge, ah, knowledge is the key to unlocking the mysteries of the universe!"
+206 [+/F] "The craters hold secrets that would make even a deathclaw shiver!"
+207 [+/F] "Who needs green skin and tentacles anyway?"
+208 [+/F] "Remember, in the land of brahmin, the one-eyed brahmin is king!"
+209 [+/F] "Always settle down near a fossil so you have someone to talk to!"
+210 [+/F] "Just watch out for those radscorpions, they've got a sting worse than a bad joke!"
+211 [+/F] "Seriously, guys, who needs power armor when you're charismatic?"
+212 [+/F] "A mutant army makes the emperor's tribe look like a bunch of boy scouts!"
+213 [+/F] "Saviors of the world or just a bunch of idealistic do-gooders?"
+214 [+/F] "Sometimes knowledge is the greatest weapon of all! The sharpest of swords!"
+215 [+/F] Ghoul Grooming
+216 [+/F] The Art of Survival
+217 [+/F] A Wasteland Cookbook
+218 [+/F] A Guide to Creative Recycling
+219 [+/F] The Art of Bartering
+220 [+/F] Post-Nuclear Dating 101
+221 [+/F] Radiation for Dummies
+222 [+/F] The Joy of Lockpicking
+223 [+/F] Deathclaw Diplomacy
+224 [+/F] Bathroom Etiquette
+225 [+/F] Radroach Racing
+226 [+/F] The Post-Apocalyptic Fashion
+227 [+/F] , page
+228 [+/F] , reads:
+230 [N] You! Yes, you! Welcome to Mantis' humble library "Anno Domini 2077." Do you seek knowledge, wisdom, or perhaps just a momentary distraction from the hard life we all must endure?
+231 [P] Uh, maybe a bit of all three. What do you have for me?
+232 [Pd] Me seek all.
+233 [P] I don't want anything from you. So long.
+234 [Pd] Mama said not to talk to strangers.
+260 [N] Ah, wise choice, my friend! Behold, the Scout Handbook, a relic of times long past. It whispers secrets of the wasteland, practical advice on how to not get killed.
+261 [P] Uh, thanks... I'm sure it will be useful.
+262 [Pd] Tank!
+290 [N] And if you prove yourself worthy, I may gift you even greater treasures!
+291 [P] Like what?
+292 [Pd] Shiny?
+320 [N] Ah, that is for destiny to reveal. But for now, take this tome. Its contents may surprise you. And remember, should you ever fulfill your destiny, return to me, and I shall bestow upon you the rarest of books, the greatest of written wisdoms.
+321 [P] Alright, I'll keep that in mind. Thanks, Mantis.
+322 [Pd] 'K, Manti!
+350 [N] Safe travels, friend. May the knowledge within guide you on your journey.
+351 [P] [END]
+370 [+/F] Within these pages lies the key to unlocking hidden truths, secrets lost to the ravages of time. Enjoy reading the rarest of tomes, my friend.

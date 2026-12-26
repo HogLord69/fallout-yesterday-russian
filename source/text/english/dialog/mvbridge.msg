@@ -1,0 +1,1 @@
+{100}{}{The village is divided by a deep chasm, creating three distinct sections connected by rope suspension bridges that sway gently in the wind.}

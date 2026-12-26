@@ -1,4 +1,13 @@
-source/
-work/
+# rebuilt by tools/build.py
 build/
 __pycache__/
+# local caches, game scripts and settings backups; not needed to build
+work/*
+!work/in/
+!work/out/
+!work/orig/
+!work/batches.json
+!work/result.json
+!work/terms.json
+!work/terms.txt
+!work/chk.txt

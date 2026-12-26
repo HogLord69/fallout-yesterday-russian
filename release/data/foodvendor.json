@@ -1,0 +1,80 @@
+{
+    "professionId": 3,
+    "post": {
+        "standing": 20,
+        "standingPoor": 4,
+        "standingCrit": 8,
+        "critBonusPct": 150,
+        "feeBase": 30,
+        "feePerRank": 12,
+        "hours": 5,
+        "payPct": [
+            100,
+            60,
+            30
+        ]
+    },
+    "negotiation": {
+        "minRank": 1,
+        "maxPayBonusPct": 20
+    },
+    "stall": {
+        "activeGvar": "GVAR_FOODVENDOR_STALL_OPEN",
+        "lastDayGvar": "GVAR_FOODVENDOR_STALL_DAY",
+        "staffedGvar": "GVAR_FOODVENDOR_STAFFED",
+        "incomePerDay": 70,
+        "standingPerDay": 0,
+        "intervalDays": 1,
+        "maxPerCollect": 800,
+        "upgrades": [
+            {
+                "key": "range",
+                "name": "Чугунная плита",
+                "cost": 800,
+                "rankMin": 1,
+                "incomeAdd": 20,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "larder",
+                "name": "Холодная кладовая",
+                "cost": 1000,
+                "rankMin": 2,
+                "incomeAdd": 10,
+                "standingAdd": 0,
+                "capAdd": 500
+            },
+            {
+                "key": "prep",
+                "name": "Помощник повара",
+                "cost": 1400,
+                "rankMin": 2,
+                "incomeAdd": 30,
+                "standingAdd": 0,
+                "capAdd": 300
+            },
+            {
+                "key": "sign",
+                "name": "Вывеска и молва",
+                "cost": 1600,
+                "rankMin": 3,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 0
+            }
+        ]
+    },
+    "field": {
+        "standingPerUnit": 6,
+        "maxPerCraft": 30,
+        "enrolAfter": 3
+    },
+    "feast": {
+        "capsCost": 300,
+        "healAmount": 40,
+        "feastFoodPid": 284,
+        "standing": 30,
+        "hours": 3
+    }
+}

@@ -1,0 +1,404 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Ash=Зола; Back=Назад; Bad=Плох; Bear=Медведь; Bob=Боб; Can=Банка; Champion=Чемпион; Clean=Чист; Daughter of Hecate=Дочь Гекаты; Don't=Не пасс; Done=Готово; Draw=Замена; Endurance=Выносливость; Even=Чёт; Fire=Огонь; Good=Хорош; Hecate=Геката; Klaus=Клаус; Kyrna=Кирна; Leave=Выйти; Mark=Марк; Naia=Найя; Name=Название; Nether Realm=Преисподняя; Odessa=Одесса; Otto=Отто; Rest=Отдых; Still=Самогонный аппарат; Stranger=Незнакомец; The=Автомобиль; Well=Колодец; You=Вы
+### nurkyrna |  =  | пол по прототипу: ?
+12256 [P] How are you finding all this traveling?
+12257 [P] Do you ever miss anyone who isn't with us these days?
+12258 [P] What do you make of who I married?
+12259 [N] Who are you thinking of?
+12280 [P] Klik.
+12282 [P] Mary-Jo.
+13161 [?] You have married Klik, the queen of the Reservation. A strong woman. She has buried more of her people than she will say. Do not give her another one to bury.
+13162 [?] Klik is your wife. She is hard on the surface, and she has had reason to be. She is careful with her kindness.
+13163 [?] You and Klik. She asked me how many children I have borne. I said none. She looked at me with real pity and gave me a bead from her hoard, for luck in breeding. I have kept it. Please do not tell her it is a fuse.
+13177 [?] You have married Mary-Jo. She is happy. Truly happy.
+13178 [?] Mary-Jo is your wife. She asked whether the Nursery had dances. I said no. She looked so sorry for us that I nearly apologized on behalf of the Daughters.
+13179 [?] Mary-Jo hears the sneers, laughs, and goes back to whatever made her happy a moment before. She forgets who said it. I do not. You may wish to warn people.
+13201 [?] Ashley. She trusted her books and her instruments, and not my methods. We argued about leeches for an hour. I was right about the leeches. I hope she is well.
+13202 [?] I think of Ashley often. We were the party's two healers. Her science, my Daughter's training. We recognized each other at once. There is a particular loneliness in that work. Everyone brings you their injuries. No one asks after yours. Ashley and I could ask after each other. I miss it. For a while, she was mine, and I was hers.
+13203 [?] Do I miss Ashley? Yes. She healed one person at a time, and she did not lose heart. She could sit up all night with a stranger and still be polite at breakfast. I am not polite at breakfast. I would like her back.
+13233 [?] Bear. He carried the wounded without being asked, two at a time, and set them down gently enough that my stitches held. That is most of what I know of him. It is more than I know of most.
+13234 [?] I think of Bear, yes. He was the only one in this company who sparred with me at full strength. Everyone else holds back, or pretends to. He put me in the dirt eleven times and helped me up eleven times, and he did not tell me to be careful. I would like that back.
+13235 [?] Do I miss Bear? Yes. He asked once for the name of every Daughter I had lost. I told him. He wrote them inside the cover of his book, under the poem he likes best. I did not ask him to. I would like to see that book again.
+6200 [P] There are healing grounds at the fort. Would you keep them for me, Kyrna, while I walk the wastes?
+6201 [N] You would set me to tend a place of healing. Me. I swapped children in their cradles once. I killed a woman to wear her face. ...Yes. Go. The grounds will be kept, and kept gently. It is more than I dared ask of any road.
+6202 [N] The grounds keep well. The sick come, and the frightened, and some who only need a place to sit that no one owns. I turn none away. What do you need?
+6203 [P] Let's see what the grounds have gathered.
+6204 [P] Take up your knife again, Kyrna. Walk with me.
+6205 [P] Keep the vigil. I'll return.
+6206 [N] Little has come since you last sat with the books. The country has been quiet, and quiet does not need healing. Give it time.
+6207 [N] *She sets out a cloth of caps and small trade-goods, what the healed left in thanks.* The offerings, gathered. They give what they can, and some who cannot give come anyway.
+6208 [P] Anything else?
+6211 [N] There is one more thing. A matter I would not decide alone. A woman came at dusk, carrying a child burning with fever, and not a cap on her. The paying sick are waiting their turn. What would you have me do?
+6212 [P] Heal the child. No charge.
+6213 [P] The ones who can pay came first. She waits.
+6214 [N] I broke the fever before the boy could tip past. The mother had nothing to give but her thanks, and gave it a hundred times over. Word of it will travel the tribe that these grounds turn no dying child away.
+6215 [N] Then she waited, and paid what the others paid when her turn came. The child held on. These are your grounds. I only tend them. But she will remember whether she was a patient to us, or a purse.
+6216 [N] There is one more thing. A matter I would not decide alone. One of the wounded... I know the brand under his rags. He is a Legion outrider, one of the Eagle's men. Slavers. He is bleeding out on our ground all the same. Do I treat him, or turn him out?
+6217 [P] A healer heals all. Mend him.
+6218 [P] Our medicine is for our own. Turn him out.
+6219 [N] He will live. He rode off without a word. They do not have the words. But the sick who watched saw a healer who would not let even an Eagle's man die at her door.
+6220 [N] Then he died in the scrub past the wire, slowly, through the night. The medicine is saved, and it will mend three of ours instead of one of theirs. It does not sit easy. But it is done.
+6221 [N] There is one more thing. A matter I would not decide alone. A caravan lord has come through. Fat, healthy, a scratch he wants seen to. He has put a heavy purse on the table to be treated ahead of the line. A dozen poor souls have been waiting since dawn. Your call.
+6222 [P] Take his purse. He goes first.
+6223 [P] He waits his turn like any other.
+6224 [N] Done. He is seen to, and gone, and the caps are real. The dozen who waited watched a rich man buy their place in line. They said nothing.
+6225 [N] I told him gold buys many things but not a shorter wait for a healer, and sat him at the back with the rest. He grumbled and stayed. Where else would he go? The poor who watched will not forget it. A name like that is worth more than his purse.
+6209 [N] Someone else will keep the vigil. Or no one will, and it will go quiet. Either way, I am with you. Where do we walk?
+6210 [P] Let's go.
+6230 [?] Wait for me here.
+6231 [?] I will hold this ground until you return. The wounded will be tended and the dead counted. Go. Waiting does not trouble me.
+6232 [P] Go to the fort and rest. Leave the grounds be.
+6233 [?] You came back. I kept watch while you were gone. Old training. Shall we move?
+6234 [?] Walk with me again, Kyrna.
+6235 [?] Good. My kit is already packed. Lead on.
+6236 [N] I will stay at the fort, then, but I will not open the grounds or take in pilgrims. A clinic without a healer at work is only a building. I will rest and wait for your word. If it does not come, I will manage.
+6237 [N] I am here, keeper. Present, but the grounds are closed. I tend no one but myself. Give the word and I will open them to the pilgrims again.
+6238 [P] Keep the sacred grounds after all.
+6239 [P] Set down the vigil. Just hold at the fort.
+6240 [N] Whole again. Thank you. Clean work.
+6241 [N] The wound is closing. Your hands are surer than I expected.
+6242 [N] That is better. You have a healer's instinct.
+6243 [N] A small hurt. Save your supplies for a greater need.
+6244 [N] Only a scratch. It will close on its own.
+6245 [N] I am well enough. Do not waste medicine on so little.
+6246 [N] This one is deep. I am bleeding, and it will not stop on its own.
+6247 [N] I am hurt, <DUDENAME>. I would not refuse treatment now.
+6248 [N] The wound is real. Tend it, if you would. I would rather not bleed out today.
+6249 [N] It is no better. Clean it again and redo the dressing.
+6250 [N] The hurt remains. Your hands are willing, but the work is not finished.
+6251 [N] Still it bleeds. Slow down. Pressure first, then the dressing.
+6252 [N] I will hold this position until you return. Waiting suits me.
+6253 [N] Go. I will wait, and keep my blaster close.
+6254 [N] I will hold here and keep watch. Come back when you are able.
+6255 [N] Understood. I will stay put and watch the approaches.
+6256 [N] I will put it away. I am not unarmed without it. My nails see to that.
+6257 [N] Holstered. It will be back in my hand faster than you would think.
+6258 [N] As you wish. I can draw it again in a heartbeat.
+6260 [N] Close, then. I will stay at your shoulder.
+6261 [N] A little apart. I will keep your pace.
+6262 [N] I will follow at a distance, and watch the road behind us.
+6263 [N] How near would you have me walk?
+6264 [N] Set the distance as you like. I will keep it.
+6265 [N] Place me where you need me. I will hold that position.
+6266 [N] Something of what I carry?
+6267 [N] Look, if you wish. I carry little, and all of it is useful.
+6268 [N] Go on. There is nothing here I would hide.
+6269 [N] Off it comes. I move faster without it, at least.
+6270 [N] As you say. I will rely on speed instead.
+6271 [N] The armor, then. I will walk lighter, and more carefully.
+6272 [N] Give me what you want me to carry. I was trained on most of it.
+6273 [N] A blade, a rifle, my blaster. I will use whatever keeps us alive.
+6274 [N] Point me where I am needed. I will do what the moment asks.
+6275 [N] I will walk with you again. Lead, and I will follow.
+6276 [N] Back to the road, then. I am glad of the company.
+6277 [N] You have enough people with you already, <DUDENAME>. There is no place for me just now. I will wait here.
+6280 [F] Easy, <DUDENAME>. There is no need to push where a word would do.
+6281 [F] Peace. I will move. You need only ask.
+6282 [F] Mind your hands. We walk together. There is no call to shove.
+1710 [N] Forgive me, <DUDENAME>. I have learned to listen when something in me draws back from a person, and it draws back from you. I cannot follow where I do not trust. Perhaps that will change.
+1600 [F] He kills and does not note it. Hecate taught me that is how a monster begins. He began a long time ago.
+1601 [F] I closed the eyes of a man he shot today. He watched me do it and laughed. I will remember the laugh.
+1602 [F] You ask if I fear him. No. I was raised by something worse. That is less comfort than it sounds.
+9870 [Pd] Kyrna go fort. Rest.
+9880 [Pd] Kyrna go fort. Heal people.
+9881 [Pd] Gimme caps.
+9882 [Pd] Stop work. Just rest.
+9883 [Pd] Go work again.
+9884 [Pd] What else happen?
+9885 [Pd] Fix sick baby. Free.
+9886 [Pd] Caps people first. She wait.
+9887 [Pd] Fix him. Everybody get fixed.
+9888 [Pd] Bad man. Throw him out.
+9889 [Pd] Take fat man caps. He go first.
+9890 [Pd] Fat man wait. Like everybody.
+7500 [Pd] Okay. Me come back.
+7501 [Pd] Me want ask you things.
+7502 [Pd] Okay. What else?
+7300 [P] Oh? A sleeper?
+7301 [N] Swapped into the cradle before she could crawl, raised as one of them. Now she is grown, and it is harvest. She means to open the gate and let a Hecate cell take the tribe before the Legion can. Better the Mother than the master, she will tell herself. // Naia, they call her, the name of the child she replaced. She is me. Not so long ago I held a gate for the Mother and called it mercy. I will not walk on and let it take her the way it took me. Come with me. I do not yet know what I will do when we get there.
+7100 [P] Not from you. Go back to staring at the water.
+7101 [P] Savage? Says the woman dressed like a raider.
+7102 [N] Dressed like one, yes. I do not think like one. You have not answered my question.
+7103 [P] I don't answer to you.
+7104 [P] Enough riddles. I'll find your saboteur myself.
+7105 [P] Honor? From Hecate's saboteur?
+7106 [N] Yes. That is why I need it more than you do.
+7107 [P] Fine. I have questions.
+7108 [P] We're done for now.
+7109 [P] Sorry. Later. I've had enough confessions for one day.
+7110 [P] Your last plan blew up a power plant.
+7111 [N] That plan was Hecate's, and it worked. You should hope mine works as well.
+7112 [P] Save it for later.
+7113 [P] Dangers? Lady, *you're* the danger. Bye.
+7114 [P] Yes, yes. I heard you the first time.
+7115 [N] Then you will have no trouble remembering them later, when there is no one to repeat them.
+7116 [P] Fine. What else?
+7117 [P] Fine. I'll manage. Goodbye.
+7118 [P] Nothing. Go back to brooding.
+7119 [P] I'm not drinking your swamp water.
+### nurnaia |  =  | пол по прототипу: ж
+100 [D] You see a young tribal woman, watchful behind an easy smile.
+101 [D] Naia, a Daughter of Hecate, though the tribe that raised her didn't know.
+102 [D] You see a quick-eyed tribal girl who seems to hear things others don't.
+110 [N] Stranger. You're a long way from anywhere. We don't get many. Was there something you needed?
+200 [N] [She goes still, eyes on Kyrna.] ...I know you. Not your face. Your *shape*. You walk like one of us who stopped. [another voice seems to move beneath hers] You're the one who ran. The Mother felt you go. She feels everything that leaves her.
+201 [N] You ask a great many questions for a stranger passing through. Careful, out here. The wrong questions get a woman... noticed.
+210 [P] Who are you, really?
+211 [P] The Legion is coming, isn't it?
+212 [P] You'd open your own people's gates?
+220 [P] Open the gates. Let Hecate have this place.
+221 [P] You don't have to be her key, Naia. Kyrna forsook her. So can you.
+222 [P] This isn't our war. We're leaving.
+223 [P] No. Sorry to bother you.
+219 [P] [Ask something else.]
+249 [P] [Say nothing.]
+230 [N] Who am I? Ha. I'm the daughter of a woman I never met, raised by a woman who thought I was hers. They took her true child from the cradle and left me in its place, and no one ever knew. Not even me, for the longest time. I am a seed the Mother planted here before I could crawl. And now I've grown. And now it's harvest.
+231 [N] The Legion. Yes. Their scouts have been in the hills three days. You know what they do to a tribe like this one? The men they kill or collar. The women they... the women become brood-stock. Property with a womb. I was raised to stop that. I was raised to open the gate before the Legion can, and let the Mother's people in first.
+232 [N] Better the Mother than the master. That's what I was taught before I could talk. Hecate doesn't chain women. She *gathers* them. When I open the gate, the cell comes through, and the Legion breaks on us, and the women here are taken *up* into the Daughters instead of *down* into the yokes. That's salvation. That's what I'm for. ...It's what I'm for.
+240 [N] Then stand aside, and watch the Mother work. [She blows a bone whistle, and out in the hills, something answers.] The gate is open. The Daughters are coming, and the Legion will break on the door I held for them. The women of this place will wake tomorrow as slaves to no man. They'll belong to the Mother instead. That's better. It has to be better.
+241 [N] [Kyrna steps close.] "Look at me, little seed. I held a gate for her once too. I told myself the very word you are telling yourself. Better the Mother than the master. But the Legion would make you a slave, and Hecate would make you a *key*, and no day of your life would ever be *yours*. She did not save me from the men. She just owned me first. You do not have to open the gate. Say the words with me. I forsook her. So can you." // [The two voices in Naia fight, and then one of them goes silent.] "...I forsake you." [She lowers the whistle without blowing it.] Oh. Oh, it's *quiet*. I've never... it's so quiet in here. // Then get these people out, now, while there's dark. Not to the Mother, not to the master. *Out*. I'll show you the road I was going to bring the cell down. We'll just be running it the other way.
+242 [N] Then you're only another stranger passing through, and this was never your war. Go. The gate opens tonight either way. I only thought... I thought someone else helping me decide might make it easier. It doesn't. Go on, before you have to watch which way it breaks.
+250 [N] The Daughters hold this place now, and no woman here will ever wear a Legion collar. They wear the Mother's mark instead. I tell myself there's a difference. Most days I even believe it.
+251 [N] The people are scattered to a dozen places now, belonging to no one but themselves. The Legion found an empty camp. The Daughters found an open gate with no one left behind it. It's the first thing I ever did that the Mother didn't plant in me. It won't be the last.
+252 [N] The gate opened. The cell came. The Legion broke on it, and the women of this place woke to a new Mother whether they wished one or not. You were right that it wasn't your war.
+9800 [Pd] Who are you?
+9801 [Pd] What do you want?
+9802 [N] [She gives you a measuring look.] What do I want. // [You wait. That was the whole question.] // For the Mother? For this place? For... // [No. You.] // I don't... // [She stops, and tries to think of an answer.] // I was put here. I was a seed before I could crawl, and my whole life since has been what somebody was going to do with me. The Mother wants the gate. The Legion wants the valley. Kyrna wants me saved, and even that's a want with my name on somebody else's mouth. // Nobody asks me that. Not once. They asked me whose I was. Everyone always asks whose. // And I don't *know*. I've got no answer. There's no one in here to have one.
+9803 [Pd] Then don't open the gate. Do something you want instead. Anything. You pick.
+9804 [Pd] Okay. Sorry. Bye.
+9805 [N] [The whistle is in her hand. It has been in her hand this whole time.] // You pick. // I have been given orders my entire life and none of them was ever a choice, and you have just handed me the smallest one there is and it is the heaviest thing anybody ever put in my hands. // [She looks at the whistle. Then at the camp: the children asleep by the hides, the old woman who sang to her as a baby, mending a net.] // Anything. // [She lowers the whistle.] Then I want them gone before either one comes. Tonight. Somewhere nobody owns them. That's all I want. It isn't much of one. // It's mine, though. // [She puts the whistle in her pocket. The gate will not open tonight.] Go on. I have never had a thing of my own before and I would like to stand here a while and have it.
+9806 [Pd] Okay. Me happy for you.
+9807 [Pd] Legion is bad men. You open gate.
+9808 [Pd] Not my fight. Me go.
+7100 [P] One of *us*? Lady, you talk like a broken radio.
+7101 [P] Swapped at birth? Ha! Bet your mom wanted a refund.
+7102 [N] A refund. Ha. She got one, in the end. At least I know what I am. [Something lower moves under her voice.] Do you?
+7103 [P] Better the Mother? Lady, you joined a snake cult.
+7104 [N] Call it a cult. The masters all do. Every man with a brand. You think I don't know that? Knowing doesn't stop the Legion. The gate does.
+### ny |  =  | пол по прототипу: ?
+100 [D] You approach a dark and broken city, perhaps once one of the greatest in the world. A stench of death surrounds the area, and little life can be seen, offering only a glimmer of hope that things might get better.
+101 [D] The dead city thins to pale light, and the SimTek buzz falls away. The simulation ends.
+### obj_dude |  =  | пол по прототипу: ?
+110 [D] Your feet really itch.
+120 [D] You're developing a nasty bunion on each foot.
+130 [D] Your shoes feel really tight; those bunions are really getting inflamed.
+140 [D] That nasty bunion on each foot seems to have turned into an extra toe. But at least that\npersistent, burning itch has gone away.
+150 [?] You gain
+151 [?] experience points for getting the GECK.
+200 [?] Never before in your life have you seen a natural darkness like this one. It almost looks unnatural to you.
+201 [?] You barely manage to keep your fears in check, but you are able to move into the darkness.
+202 [+/D] You think you have seen something move to the west.
+203 [?] You think you have seen something move to the east.
+204 [?] You think you have seen something move to the north.
+205 [?] You think you have seen something move to the south.
+206 [?] Fear overwhelms you all of a sudden. Something's not right.
+207 [?] You feel anxious. Something's not right.
+208 [?] You feel like you're being watched.
+209 [?] You hear something move nearby.
+210 [?] You feel like someone has set up an ambush for you.
+211 [?] You feel like something is stalking you.
+212 [?] Something is moving in the shadows.
+213 [?] Something doesn't feel right here.
+300 [+/D/F] Bounty hunters out of Hoover Dam block your path. Their leader unfolds a sketch, looks at you, and grins.
+301 [D] Trogs burst from the scrub, rebar in hand. Billy-Bob's kin have found you, and they aren't here to talk.
+302 [D] Trogs rise from behind the rocks. Billy-Bob strides out front in his Sunday best, scattergun in the crook of his arm. Somewhere, a banjo plays.
+303 [D] A figure stands at the edge of things, waiting to be noticed. Burned, wrapped, impossibly upright. The Hanged Man. You watched him die. He does not appear to hold it against the reaper.
+400 [?] You can't understand a thing from the text, but the illustrations are quite informative.
+500 [?] You have become addicted to alcohol. The thirst for alcohol will soon consume you.
+600 [?] Something doesn't feel quite right in your stomach.
+601 [?] You feel an intense pressure in your stomach.
+700 [?] You attach the torn pieces of paper together to yield a list of three passwords.
+800 [?] The cravings are getting worse.
+801 [?] You've got the shakes. You have this intense urge to drink something with alcohol in it.
+802 [?] You feel as if a great burden has been lifted from your mind. No longer do you crave the need to drink alcohol.
+1000 [?] You cannot think straight. You feel a burning desire to open another box of Tragic cards.
+1001 [?] You feel as if a great burden has been lifted from your mind. No longer is Tragic a constant part of your thoughts.
+1100 [?] You manage to remove the shackles.
+1101 [?] You fail to remove the shackles.
+1102 [?] Your tree bore a piece of fruit.
+1110 [F] For a moment, the wasteland is full of people who aren't there.
+1111 [F] Your muscles seize. You ride it out on your knees, tasting copper.
+1112 [F] Something you knew has a hole in it now.
+1113 [F] Your Pip-Boy chimes and the fog lifts. Presper's little tutor has burned itself out.
+1120 [+/D] Your train shipment run arrived safely. (
+1121 [+/D] caps waiting at the line)
+1122 [D] Your train shipment was raided on the line. The load was lost.
+1123 [D] The train pulls into the station.
+1124 [D] Something moves inside you. You feel a slow, wet uncoiling below the ribs. The hag snake egg has hatched. (Endurance -3.) Get it out soon. A doctor's bag and careful hands, or a grave.
+1125 [D] A tearing cramp doubles you over. The thing inside you is feeding.
+1126 [D] The pain stops all at once, which is worse. The young hag snake has eaten its fill. Your legs fold, and the wasteland tilts away.
+1127 [D] You can feel roughly where it sits, but digging it out bare-handed would kill you faster than the snake. You need a doctor's bag.
+1128 [D] Teeth gritted, you cut down, clamp, and pull the writhing thing out of yourself. It dies snapping at the air. You'll have a scar... but only the scar. (Endurance restored.)
+1129 [D] You probe and cut where the movement is, but the thing shifts away from the blade. You can't reach it, not with hands this unsteady. Steadier, better-trained hands might manage it... or a real doctor's.
+1130 [F] You feel cold threads pulling at your mind. You should not stay here long.
+1131 [F] The shadows deepen, and you lose a memory for good.
+1132 [F] For a moment you can't tell which of the dim shapes around you is you.
+1133 [F] The pull of the cold threads fades. You are yourself again.
+1140 [D] The air in here is barely air. Woodsmoke and slag fumes coat the back of your throat. The smelter crews work in it all day with rags over their faces, and nothing in this cave moves the air. No wonder they sicken.
+1141 [D] Word reaches you out of the hills. Caesar's men went to the Blackfoot village for what they were promised, and did not get it. They killed every dog in that town. They say the old dog-master stood in front of them with nothing in his hands, and they killed him too.
+1151 [+/D] brings the train into the station.
+1153 [+/D] brings the train home to the fort and heads back to the barracks.
+1155 [+/D] has reached the train and taken the cab.
+1157 [+/D] is back at the fort, footsore from the long walk home.
+1159 [+/D] is back with your vehicle and heads for the barracks.
+1161 [+/D] reached the platform, but the train had gone. They're following it down the line.
+214 [?] A shape at the edge of your sight. When you turn, there's nothing there.
+215 [?] Your footsteps sound wrong. Like someone is matching them, one step behind.
+216 [?] Something breathes close by. You hold your breath, and it stops too.
+217 [?] The back of your neck prickles. You don't look. You don't want to know.
+218 [?] You could swear someone just whispered "Thirteen."
+219 [?] The dark presses in like a cell with the lights cut.
+220 [?] You count the shadows. There's one more than there should be.
+221 [?] A twig snaps somewhere behind you. Then nothing. Nothing at all.
+222 [?] You catch yourself listening for the warden's footsteps.
+223 [?] Any shadow could be a guard.
+224 [?] Something out there knows exactly where you are.
+225 [?] Your hand finds your weapon before you know why.
+### odessa |  =  | пол по прототипу: ж
+100 [D] You see a still, watchful woman in fine, faded clothes.
+102 [D] You see a straight-backed woman in once-expensive clothes, her back to the wall and her exits in view.
+110 [N] You are the one they are all whispering about. The one taking territory. Sit, if you like. No, there, where I can see the door. I am called Odessa. I was, once, a person of considerable means. I still am, in the ways that matter. What I no longer have is a single safe place to stand. Can you guess why that might interest a woman like me in a person like you?
+111 [P] What happened to you?
+112 [P] Well, what are you offering?
+113 [P] I've no time for riddles. [Leave.]
+114 [N] I made a great deal of money, and then I made an enemy who cannot be paid off, the kind who owns judges. I will not tell you his name. Names travel.
+115 [P] Well, I'll think on it. Thank you. Take care, Odessa.
+116 [P] Then come to Fort Abandon. My walls, your money, and your enemy is a long way from my gate.
+117 [N] A fortress held by its owner, far from the roads he watches. Yes. Yes, I believe that will do. Understand me. I do not take charity and I do not give it. I invest. Give me a place at your table and I will make your little fort richer than it has any right to be, and myself harder to kill.
+118 [P] Later, Odessa.
+121 [N] My partner in safety. What is it?
+130 [N] Ah. The landlord. Sit. I have been putting your fort's accounts in order. Someone had to. You have been leaving money on the tables in this place. Shall we discuss it?
+131 [P] Bankroll the fort's growth. What does it cost me?
+132 [P] Just checking in. [Leave.]
+133 [N] It costs you a share, and the plain truth that I would own a piece of what you've built. In return, new wells, new walls, wages that keep good people from drifting off, and a war-chest for the lean months.
+134 [P] Ah. I see. Let's talk about something else.
+135 [P] Done. You have my word.
+136 [P] Hm. Not at that price.
+137 [N] As you like. Think it over. Capital is patient, landlord. It is only people who are not.
+153 [N] Good. I have already made the arrangements; I needed only your word.
+138 [P] ...We'll see.
+139 [P] Welcome to Fort Abandon, Odessa.
+140 [P] Odessa. My husband has been keeping company at your side of late.
+141 [N] Mr. Gannon. Yes. I do have a weakness, a collector's weakness, for a dangerous man who has chosen to be disciplined instead. So few of them make that choice. Your husband has the bearing of something the Enclave built and then failed to keep, and I find that... history... fascinating. I make no secret of it. Secrets are inefficient. I simply enjoy his company, and I pay well for what I enjoy.
+142 [P] Odessa. Stay away from Mark.
+143 [N] How direct. I appreciate direct. It saves us both an evening. I have no need of your husband. I have a need of very little, which is rather the point of having enough. It is a question of terms. State yours.
+144 [P] Name a figure to lose interest. Even you have a price.
+145 [P] You've sunk real capital into this fort. Cross me and watch that investment burn.
+146 [P] We're past terms. Draw.
+147 [N] [She accepts the caps.] Charming. I don't need it, of course, but declining would be sentimental, and I am never that. Consider Mr. Gannon returned to inventory. Mind him better. Rare things wander when they're left on the shelf.
+148 [N] Oh, my dear. You've offered me a figure I keep in the *fountain* for luck. If you mean to buy me off, you'll want to come back having understood the scale of the person you're negotiating with.
+149 [N] Ah. Now you're speaking a language I actually value. You lead with leverage rather than tears. I withdraw my interest in your husband entirely. My capital and I would prefer to remain welcome here. It was only ever a diversion. The fort is an *investment*.
+150 [N] [Two immaculately dressed men detach from the periphery.] How wasteful. I did offer you terms. This was never personal. Gentlemen.
+151 [P] About you and Mark. Now that it's settled...
+152 [N] Mr. Gannon? Divested, as agreed. Do keep him occupied, won't you? Idle assets have a way of drifting back toward whoever last found them interesting, and I would so dislike to be interesting to you twice.
+300 [N] You're a harmless one. Good. Go on, then. Keep yourself safe, and keep your purse inside your shirt.
+301 [Pd] Okay, quiet lady. Bye.
+7300 [P] Is he still after you?
+7301 [N] He has found all the holes I've crawled into. Sooner or later he finds this one too.
+7302 [P] So what do you want from me?
+7303 [N] So I have stopped running and started looking for a wall I can help build, held by someone with reason to keep me behind it. That is where you come in, if you are clever enough to see it.
+7100 [P] Rich and hunted. Can't say I'm sorry.
+7101 [N] No one ever is. I stopped accepting sympathy as currency years ago. Your contempt is free, and worth exactly that. Shall we go on?
+7102 [P] No. We're done here.
+7103 [P] Nobody asked you to count my money.
+7104 [N] No one ever does, landlord. They simply end up richer and resentful. I can live with the second.
+7105 [P] Fine. Go on.
+7500 [Pd] Me got fort. Big walls. You come live?
+7501 [N] Walls, far from the roads he watches, held by someone who wants nothing from me. Yes. I believe that will do. I will come, and I will make your fort richer for it.
+### odycore |  =  | пол по прототипу: ?
+112 [+/D] minutes and
+113 [+/D] seconds until core meltdown.
+114 [+/D] minute and
+115 [+/D] second until core meltdown.
+### oldworm |  =  | пол по прототипу: ?
+100 [D] The raiders found him wandering the wastes. He was a clever man, and a wily one, and he bought his life by making himself useful.
+101 [D] So he became their doctor. He tended their sick, brewed their Jet and their Psycho, and pulled their children into the world. They called him "Old Worm," a favored pet.
+102 [D] He hunted for some last scrap of decency in them. When they dragged in a captured band of Followers, he begged for their lives.
+103 [D] One of the leader's slave-girls came to term. The child came out wrong. It was a twisted, shrieking thing whose great swollen head tore the life out of her in the birthing.
+104 [D] The leader only shrugged. He had more slaves, and there would be more children. He left the little body where it lay, unburied.
+105 [D] So Old Worm smiled, and promised him a new Psycho, a purer, dizzier high than any they had known. Drunk on the thought of it, the leader sent his scouts out for the makings.
+106 [D] They came back from the next raid heavy with slaves and loot. The leader roared for his gift, and the good doctor moved among them with his needle, and dosed them all.
+107 [D] They danced. They raved. They fired their guns up at the stars. And then it began to go wrong.
+108 [D] Hallucinations. Screaming. Warriors on their backs in the dirt, kicking, choking, coughing up their own blood, too far gone to lift a hand.
+110 [D] He raised one withered arm, and fired.
+111 [D] He walked to the slave pen and swung the gate wide. Go, he told them. They only shrank back, and stared at him with dull, cow eyes.
+112 [D] He gathered his few belongings, some precious books of the Old World he had begged them to let him keep, and strode away.
+113 [D] From the ridge he watched the freed slaves cross the plain below. Some were sick; all had been tortured. One fell, and did not get up.
+114 [D] They would not live long, he thought. Or if they did, they would wish they hadn't.
+115 [D] He turned, and kept walking, a frail, stooped figure, on into the hot and fiery waste.
+116 [D] They only laughed. A gun fired twice, and the Followers crumpled into the dirt.
+117 [D] His face racked with torment, he gave the little thing a stimpak overdose, and told them it had been stillborn.
+200 [F] Don't... don't...
+201 [F] Look at you. Just look at you. A parody of a man.
+202 [F] There's nothing left in you worth remembering. Too low to even see how far you've fallen, how much you've lost.
+203 [F] They're healers. They've done you no harm. Let them go. I'm begging you.
+### otfactry |  =  | пол по прототипу: ?
+100 [D] The line is running. Presses fall, belts turn, and something is being made, as it has been without pause for a hundred years.
+101 [D] The line is silent. The harvesters stand where they stopped, mid-motion.
+102 [D] Nothing of the design remains. On the floor stand one machine that will not finish and a hundred that won't start again.
+103 [D] Nothing of the design remains. There are a hundred machines on the floor, and they're all broken.
+### otharvst |  =  | пол по прототипу: ?
+100 [F] ::QUOTA. QUOTA. QUOTA.::
+101 [F] ::FOREIGN OBJECT ON THE LINE. CLEARING.::
+200 [D] You see a harvester robot feeding the line. Its arms are worn to bare steel.
+201 [D] You see a harvester, stopped mid-motion. It is not going to move again.
+210 [D] You see a line robot feeding the belt. It'll clear anything that gets in its way.
+211 [D] You see a dead line robot. Its arm is still raised toward the belt.
+### otlog |  =  | пол по прототипу: ?
+100 [D] You see a logbook, and beside it a soldier's kit gone to rust.
+101 [D] You see a logbook ending in a shaking hand, beside an old German military kit.
+110 [D] The last human entries record the crews dying at their posts shift by shift while the line kept running. The final page is a list of names. After it, the machine's own tallies go on without a break. The kit beside the book is stenciled K. STEED.
+111 [D] Names. Lots of names. Then numbers. The bag says STEED.
+112 [F] K. Steed. That is Klaus's kit. Ach, bruder... you were here, and you saw all of this.
+### otschem |  =  | пол по прототипу: ?
+100 [D] You see a dusty drafting table and a records cabinet.
+101 [D] You see weapons-line drawings in an engineer's hand, and a century of the machine's own revisions.
+102 [D] You see a scorched drafting table. Nothing on it survived.
+103 [D] Ash and warped metal. Whatever was designed here is gone.
+120 [D] The title block reads O. STEED. The line, the presses, the feed, drawn by Otto, years before any of this. Klaus did not invent the machine. He only built his brother's.
+121 [D] Lots of lines. A name in the corner. Otto's name.
+130 [D] That will not destroy anything. Fire or a charge would.
+131 [D] The line is still running, and the design is in the walls now, in the harvesters on the floor. Burn the drawings and the machine would not even notice.
+140 [D] The drawings go up in seconds, the cabinet after them. All trace of the design, gone. Nothing will be built from Otto Steed's hand again.
+150 [F] O. Steed. Ja, that is Otto's own hand. Otto was so proud of these drawings, once.
+160 [D] The drafting table is bare. Otto took the drawings with him.
+### ouend |  =  | пол по прототипу: ?
+100 [D] You see your second-in-command.
+102 [D] Your second stands ready amid the ruin of Hecate's inner sanctum.
+200 [N] We have a serious problem on our hands. She is too powerful. She regenerates both her health and her power reserves while we use up our resources to fight her. And now she has fled to the source of her power, the anchor in the Nether Realm where she can restore herself fully.
+201 [P] Hmm... So, what if we take out this anchor?
+210 [N] Yes, that would work. Give me a moment to think...
+211 [P] Make it quick, we don't have all day.
+220 [N] I am well aware of our time constraints... Alright, here is what we do. I know where the armory is here in the city. I need to go there and collect a... bomb. I believe a mini-nuke would be more than adequate, but the one stored there is non-functional. So, I will have to build a bomb myself. Once I have the bomb, I will open a dark passage to the Nether Realm as I did before. You will have to run the maze again, but this time it should be easier. Once we reach the anchor room, I will keep Hecate busy while you place the bomb behind the anchor, set the timer with an appropriate delay, and arm the bomb. We let her think she is winning by backing out of the room, finding a place to stand our ground, and concentrate our fire on her at the doorway. The bomb takes out the anchor, she loses her power, and we are done for the day. What do you think?
+225 [N] I am well aware of our time constraints... Alright, here is what we do. I know where the armory is here in the city. I need to go there and collect a... bomb. I believe a mini-nuke would be more than adequate, but the one stored there is non-functional. So, I will have to build a bomb myself. Once I have the bomb, I will open a dark passage to the Nether Realm. Hecate taught her Champion that much. You will have to run the maze again, but this time it should be easier. Once we reach the anchor room, I will keep Hecate busy while you place the bomb behind the anchor, set the timer with an appropriate delay, and arm the bomb. We let her think she is winning by backing out of the room, finding a place to stand our ground, and concentrate our fire on her at the doorway. The bomb takes out the anchor, she loses her power, and we are done for the day. What do you think?
+221 [P] A mini-nuke... There's a mini-nuke in the armory... Thank God it's not working. And Hecate has this thing? Obviously, the bitch means business when she says she wants to rule the wasteland. What if she finds a nuclear engineer! We need to take it away from her.
+230 [N] ... Okay. Then I guess I will make a bomb myself, as I said. While you are looking into gathering resources, you can grab the nuke and we will... hide it? Anyway, I will need the following ingredients: A small sized oxygen cylinder, empty. Try looking in the medical area. Enough plastic explosives to fill said cylinder. For this one I would try the armory. A remote detonator trigger and the remote itself. I have seen these in electronic vendors. Duct tape. If it is not put together with duct tape, it will not work. You can find this in a maintenance area.
+231 [P] Sounds simple enough. In the meantime, what are you going to be doing?
+240 [N] I am going to recharge my batteries so to say. I will need my strength to open the dark passage and run the maze with you.
+241 [P] Alright, I'm off. I'll be back with a small oxygen cylinder, some plastic explosives, a remote detonator with remote, and duct tape.
+250 [N] You have returned and I see that you carry the parts I require with you. Well done.
+251 [N] You do not have the parts with you. If you want to win this war, go find them.
+252 [P] Yes, I found the parts. Let's get that bomb built and kick Hecate's ass.
+253 [P] I'm still gathering the parts. I'll be back.
+254 [P] Some of the junk parts are gone: the tape, the detonator. Is there more around?
+255 [N] Tape and a trigger are the easy part. This city was built from junk. Wait here. Give me an hour.
+256 [P] [Wait.]
+257 [N] There. Tape, and a trigger that still clicks. The cylinder and the explosives you must find yourself.
+258 [N] There. Tape, and a trigger that still clicks. With the rest you carry, that is everything. Shall I build it?
+260 [N] Alright... We remove the valve assembly... carefully put in explosives... seal with duct tape... carefully insert the detonator... attach remote receiver... check battery health... check the battery in the trigger... and we are done. In case anything happens to me, listen up. Here is what you need to do. Tape the bomb to the anchor with duct tape. Flip the switch on the remote receiver to the 'on' position. We all retreat and find a place to make our stand while keeping her in the room. Flip the switch on the remote trigger to the 'on' position and press the big red button.
+261 [P] We're all ready? Then let's go. Open the dark passage!
+270 [N] The passage is open. Step through when you are ready. The anchor, and Hecate, are waiting.
+271 [P] Let's finish this.
+500 [N] Listen to me. Hecate ran to her dark rock in the Nether. While the rock stands, she keeps getting strong again. So we break the rock with a bomb. I can make one, but I need four things: an empty oxygen tank, plastic explosives, a detonator, and duct tape. Bring me all four.
+501 [Pd] Me find four things. Then boom.
+502 [N] Not yet. I need all four: an oxygen tank, plastic explosives, a detonator, and duct tape.
+503 [Pd] Me keep looking.
+504 [N] You brought all four. Good. Hold still... there. This is the bomb. In the Nether, stick it on the dark rock, run back, then use it again to make it go off.
+505 [Pd] Stick, run, boom. Go!
+506 [N] The dark passage is still open. Are you ready to go?
+507 [Pd] Go now.
+508 [Pd] Not yet.
+509 [Pd] [Show empty hands. Mime tearing tape. Mime pushing a button.]
+510 [N] Tape and a button-trigger. Wait... Here. Now bring me the tank and the boom-paste.
+511 [Pd] Make boom now.
+512 [N] Tape and a button-trigger. Wait... Here. Now you have all four.
+900 [Pd] Me go now.

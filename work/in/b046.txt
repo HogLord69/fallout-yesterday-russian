@@ -1,0 +1,432 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Beatrice=Беатрис; Broken Hills=Брокен-Хиллз; Can=Банка; Cook=Повар; Counter=Прилавок; Cruz=Круз; Daniel=Дэниел; Dog=Пёс; Dogs=Собаки; Don't=Не пасс; Done=Готово; Eddie Galenski=Эдди Галенски; Eddie=Эдди; Fair=Норм; Garcia=Гарсия; Geiger Counter=Счётчик Гейгера; Good=Хорош; Hardin=Хардин; Healer=Целитель; Ivory=Айвори; Jackal=Шакал; Jeb=Джеб; Jim=Джим; Leave=Выйти; More=Далее; Mutant=Мутант; People=Люди; Phil=Фил; Porter=Портер; Quartermaster=Квартирмейстер; Red=Красное; Roll=Бросок; Spineless Stu=Бесхребетный Стю; Stu=Стю; Terrence=Терренс; The=Автомобиль; Uncle Jim=Дядя Джим; Water=Вода; Well=Колодец; You=Вы
+### dtivory |  =  | пол по прототипу: ?
+100 [+/D] You see a young conscript in tire armor two sizes too big.
+101 [?] You see a young recruit in the Legion's tire armor.
+102 [D] You see Ivory. The one who could kill himself with a fork.
+103 [+/F] Vexillarius, Ivory here. Perimeter secure.
+104 [?] Damn, I really hate guard duty.
+105 [?] /~~~Camp town ladies sing the song, doo-dah, doo-dah...~~~/
+106 [?] Here goes my last pinch of tobacco.
+107 [?] Now where did I put that whetstone.
+108 [?] Die, profligate! Hyah! Hyah! Hyah!
+109 [?] Halt, in Caesar's name! ...Gotcha, hehehe...
+110 [?] Oh Suzie... I miss you, honeybunny.
+111 [?] I wonder how you're supposed to hold this spear...
+115 [N] Howdy! I'm Ivory. Recruit Ivory. What's your business here?
+116 [P] Uhm... nothing. Just want to see the camp.
+117 [P] I don't like your kind. Bugger off!
+118 [N] WHAT did'ya just say? Repeat that, shitface!
+119 [P] I... I'm sorry, fella. Didn't want to piss you off, really.
+120 [N] Go away or I'll have to call the vexillarius. I mean it!
+121 [P] Yeah, right. Try and make me!
+122 [P] I'm going. And believe me, I won't miss your sorry face.
+123 [P] I'm goin', I'm goin'...
+124 [P] Do you know who you're talkin' shit to, maggot?!
+125 [N] Well... nope. Doesn't ring a bell.
+126 [N] Yeah? Well... I think that's okay. Yep, go straight inside.
+127 [P] OK, great, thanks. See you around!
+128 [P] Thanks. And by the way, what's happenin' lately?
+129 [N] I'm busy. Can't be bothered really right now.
+130 [P] That's the spirit, always on duty! Keep up the good work!
+131 [P] Right. Whatever.
+132 [P] You idiot! What if I was your enemy? You didn't even tell me to hand over my weapons! You call yourself a guard?!
+133 [N] Well, I...
+134 [P] And look how you're holding that spear! Jeez, you could put your own eye out!
+135 [N] Uh...
+136 [P] Everyone makes mistakes. Just make sure you won't do that again, OK?
+137 [N] I will.... Uh, I mean, I won't! Thanks!
+138 [P] Right... see you later.
+139 [P] Uh what?! Your grandma could do better than you! You are a disgrace to the uniform! Who is your commander, maggot?
+140 [N] Vexillarius Terrence...
+141 [P] Great! I'll tell him what an imbecile you are! Dismissed!
+142 [P] You don't recognize me, smartass? The Legion knows my name.
+143 [N] Sir? Is it YOU, sir? I mean, of course it is! This is Recruit Ivory on guard duty, gate sector, sir! Perimeter secured, sir!
+144 [P] Good. That's very good, Ivory. What's your real name, again?
+145 [N] Uh, Robert. Or Bobby. My friends call me Bobby...
+146 [P] But we're not friends, Robert. As I see it, you're an outsider, is that correct? How did you end up in the Legion?
+147 [P] You're not from around here, are you, Bobby? How come you're wearing Legion red?
+148 [N] Well... I wasn't always... They took me.
+149 [P] They took you, huh? From where?
+150 [N] Uh... a village on the Platte! It isn't there anymore.
+151 [P] A whiner in Caesar's Legion? Not a chance! Get out of my sight, or you'll be in great trouble, you hear?!
+152 [N] But sir...
+153 [P] No buts! Get away before I report you personally!
+154 [P] I am not a sir, I work for a living, you moron! You will call me by my name, understand?
+155 [N] Er, you sound just like the vexillarius, sir.
+156 [P] Whaaat?! How do you mean, like the vexillarius?
+157 [P] The vexillarius? I've eaten bigger men than him for breakfast. Got a problem with that?
+158 [N] Nnnnooo... not a problem, sir!
+159 [P] Goood. 'Cause you'll be next, you shitface!
+160 [P] That's more like it. Continue your duty, soldier. Dismissed!
+161 [P] Great. Now tell me why you flinch every time his name comes up!
+162 [P] Don't tell me you're thinking of running, or I'll...
+163 [N] Well, uh... I... I want to go home. Except there isn't one.
+164 [P] Want to run, huh? This gets more interesting by the minute. Give me the whole story, boy!
+165 [P] That makes no difference. A deserter is a deserter. Your commander will hear of it.
+166 [+/P] Funny you don't know me. I'm
+167 [N] Well, if I tell you, I'd have to kill you.
+168 [P] What?
+169 [N] I'm joking. Chill out. Say... you don't know me, do you?
+170 [P] You heard me. Now get out of my way.
+171 [N] Oh no, I won't! You will leave this area, immediately!
+172 [P] Then prepare to meet your fate...
+173 [P] Allrightee then, I'll be gone till you count to ten.
+174 [N] There's nothing to talk about, really. I came along with Cruz. There were also Gunner and Razorjack, but... they didn't make it.
+175 [P] Oh. I'm sorry for them. But what happened to them, then?
+176 [N] We... we couldn't stand it. The burning villages... the dead... They made us watch the crosses go up, and they called it a lesson. That was beyond anything we... But what could we do about it? We were just boys.
+177 [P] Now, when did they take you?
+178 [N] Just when the storms broke last spring. They came up the river road at dawn. You... you must've heard. Everybody on the Platte heard.
+179 [P] I've heard. So, how did you end up here?
+180 [N] Well, they marched us west with the slaves, deep into the dry country. We waited out the storms in the ruins. Then they brought us here, to wait some more.
+181 [P] And then?
+182 [N] We didn't have enough food, or water... Boys were too weak to walk... The ones who can't walk, they give them to the river. Razorjack was first to go. Then it was Gunner. Cruz carried me the last two days, or I'd be in the river too.
+183 [P] That's all, boy?
+184 [N] I suppose so. Cruz will tell you the same. But... what are you going to do with me?
+185 [P] What am I going to do with you?! You really want to know?! You're a coward and a deserter in the making! Terrence will hear about this!
+7600 [P] You're not from around here, are you, kid? How come you're wearing Legion red?
+7601 [P] What am I going to do with you?! You really want to know?! You're a coward and a deserter in the making! Your commander will hear about this!
+186 [P] Nothing. You are a good soldier, Ivory, and an even better man. Keep your head down, and live.
+187 [N] Really? Wow! You... that's the first decent thing anyone's said to me since the river.
+188 [P] No problem. But now, don't forget about your duty. See ya around.
+189 [P] Right. Maybe you can't even piss straight, but they'll make you into a real mean, lean, killing machine!
+190 [N] Uhmmm... thanks.
+191 [P] Now, back to your duty, on the double!
+192 [+/P] . Everybody in Dogtown knows who I am.
+193 [P] I'll get you out of here. There's a way.
+194 [N] Out? ...Don't say it so loud. They crucify you just for saying it. ...How?
+195 [P] Leave that to me. Keep your head down till then.
+196 [N] Anything yet? Every night I dream about the river.
+197 [N] Perimeter secure. Really secure, this time.
+198 [N] Howdy! Uh... you lost, friend? Me too, kind of.
+199 [Pd] Me not lost. Bye.
+210 [P] [Leave.]
+900 [N] Alarm! ALARM! Vexillarius!
+29001 [D] Ivory told you how the Legion took him.
+7500 [Pd] You sad? Why you here?
+7501 [N] Sad? Yeah, kind of. The Legion burned my village on the Platte and took me. My friends died on the march. Cruz carried me, or I would be in the river too. I want to go home. Except there is no home now.
+7502 [Pd] Me get you out. Me promise.
+7503 [Pd] You good man. Keep head down. Live.
+7504 [Pd] Okay. Bye.
+7505 [Pd] Me figure out. You wait.
+1143 [N] Ma'am? Is it YOU, ma'am? I mean, of course it is! This is Recruit Ivory on guard duty, gate sector, ma'am! Perimeter secured, ma'am!
+1152 [N] But ma'am...
+1154 [P] I am not a ma'am, I work for a living, you moron! You will call me by my name, understand?
+1155 [N] Er, you sound just like the vexillarius, ma'am.
+1158 [N] Nnnnooo... not a problem, ma'am!
+### dtjacklin |  =  | пол по прототипу: ?
+100 [D] You see a crisp NCR quartermaster with a clipboard, out of place among the salvagers.
+101 [D] You see Quartermaster Jacklin of the NCR.
+102 [D] You see an NCR officer whose uniform stays clean in Dogtown. Her smile is all business.
+9 [?] Raising a hand to an NCR officer, that's a rope-and-a-tree offense back home, citizen. Reconsider.
+10 [N] Quartermaster Jacklin, New California Republic, Dogtown logistics. If you're here to work, the salvage rolls are full. If you're here to trade, be brief. Which is it?
+11 [N] Ah, our Circle Junction contractor. The wagons are already rolling east, don't fret. The Republic keeps its bargains. Was there something else?
+20 [N] Quartermaster, NCR. I administer the Republic's arrangement with the Dogtown salvagers. On paper, at least. They dig, they haul, they keep themselves fed and safe from the dogs, and the Republic's share waits in a strongroom for a caravan that stopped coming years ago. I keep the ledger against the day the road reopens. Was there something else?
+21 [N] The wrecked turntable at Circle Junction. Yes, I'm aware. Strategic little junction, that. Four rail lines from one ring. The Republic can move your scrap. Real trucks, real cranes, and all the salvager labor you'd ever need. Our price is non-negotiable. When the turntable turns again, it turns for the NCR. We'll garrison it. Your tribals may stay, as Republic subjects, under Republic law. That's the offer.
+23 [N] Done. The wagons roll within the week, and a garrison detachment behind them to secure the asset. You've made the right choice, citizen. The sentimental choice would've left those people with a pretty totem and no future. Tell the tribals the Republic looks forward to counting them among its own.
+50 [N] Big... wagons. Yes. The Republic has those. You want them to carry metal. Fine. But the Republic keeps the shiny train-circle after. Understand? Nod if you understand. ...Good enough.
+400 [+/F] [She makes a notation on her clipboard.]
+401 [?] Every asset accounted for. That's the Republic way.
+402 [?] These salvagers would starve without us. Ungrateful, mostly.
+403 [?] Four rail lines from one ring. Mm.
+404 [?] Civilization, citizen. It's coming whether you like it or not.
+420 [+/F] The Republic's time is valuable.
+421 [?] Come back when you're damn well serious.
+422 [?] [She returns to her clipboard.]
+423 [?] Next.
+200 [P] Who are you?
+201 [P] I need heavy transport to repair Circle Junction's turntable. Can the NCR help?
+202 [P] Agreed. The NCR gets the turntable. Roll the wagons.
+203 [P] No. The Iron Rivers won't sell their totem to the Republic. [Leave]
+204 [P] Hm, I'll think it over. [Leave]
+210 [Pd] Me need big wagons for train-circle.
+399 [P/Pd] Er, nothing. [Leave]
+211 [Pd] [You don't know what a turntable is. You know she wants the spinny train thing, and she'll give you wagons for it.] Okay! You get spinny train thing. Give wagons.
+212 [Pd] No. Spinny thing is ours. Bye.
+213 [Pd] Me think. Bye.
+7100 [P] Shove your Republic up your ledger.
+7101 [N] Colorful. I'll note it in the margin, citizen. The offer's good until the Republic runs out of patience.
+7102 [P] Fine. Go over the deal again.
+### dtjeb |  =  | пол по прототипу: ?
+100 [D] You see a watchful salvager with a rifle blocking the way up.
+101 [D] You see Jeb, one of the camp's gate guards.
+102 [D] He's a quiet young man who watches you like a snake he isn't sure is dead.
+1 [?] Hold it. Don't want to have to shoot you. Bullets are scarce and we need them for the dogs.
+3 [?] Heh. Then we're in agreement. You a trader?
+5 [?] Yeah? Not to call you a liar, but you're tooled up like someone who means a *shitload* of harm.
+7 [?] Good point. Hm.
+10 [N] Dammit. Go on through. But don't go thinking we're helpless. We've got a big ol' mutie with us.
+11 [N] Yeah? You a trader?
+70 [N] You're back. Camp's right up top - unless there was something else?
+13 [N] Best news I heard in months. We got more salvage up here than we can wipe our asses with, and nobody to sell it to.
+15 [N] NCR said they'd send caravans to buy up the scrap we found...but they never showed. I got genuine Old World tech in my stash, and now I'm thinking I won't get to sell it before I get et.
+17 [N] Sure, we got walking wounded up in camp. The dogs hit us hard when they drove us down this way. Jimmy T's doing his best, but he's no surgeon. Hands are too big to stitch.
+19 [N] Then you might be just the one we're looking for. We ain't none of us fighters, and this city's got us on the run.
+21 [N] Shoot.
+23 [N] Us? We're digging for freedom. NCR's got us on work release. We dredge up enough Pre-War tech out of these old towers, we get to be regular citizens.
+25 [N] Rabid goddamn things. Been here since long before anyone found this place, we think. Running in packs through the streets down there, inbreeding, sicker and meaner every generation.
+27 [N] They're not scared of humans. Won't run if you fire on them. And they work as a pack. You ever end up down on street level, look up and see a dog watching you...run.
+29 [N] Because more will come. Streaming past each other just to be the first to sink their teeth into you. Shit, I can't even stand to...ugh. We lost one man to them already.
+35 [N] We had a camp way across town, closer to the streets. That was a mistake. Dogs found a way up, got past our barricades. Most of us barely got out in one piece. One of us didn't.
+37 [N] So now we stay high. Move from 'scraper to 'scraper, use bridges and elevators. Climb where they can't reach us.
+39 [N] All I'll say is this. The stories are true. There *is* a fortune to be made here, if you're fast and quiet and you stay off the streets. And stick to your own claim. There's a good few of us digging here now, and nobody likes being stolen from.
+40 [N] Sure. Head on in before the dust storms flare up again. And mind your step going up, now. It's a hell of a long way to fall.
+41 [N] Oh, shit. You're...a woman.
+45 [N] Aw, shit. Sorry, I just...damn it. For a moment there I didn't think you was real. You're the first female I've seen in months that wasn't grinning from a magazine cover or running around on all fours covered in hair and boils.
+47 [N] Listen, Porter's going to want to know you've come. Just head on right through to the camp and...uh...make yourself at home.
+51 [N] Sorry. *Sorry*. Go on through, now.
+55 [N] What? Of course we shoot the dogs. We have to.
+57 [N] Look, I don't know what your game is-
+59 [N] Oh, hell. What are you, some kind of simpleton? How'd you even get all the way out here, anyhow?
+62 [N] Look, just get inside, quick. Maybe Porter can figure out what to do with you. Shit, can't believe I was spooked by a goddamn moron...
+31 [N] Oh, *shit*. JIMMY!
+2 [?] Can't say I'm too keen on you shooting me, either.
+4 [?] I don't mean any harm. Just passing through.
+6 [?] Damn right I am. So if I *was* here to cause trouble...you think you'd be able to do anything with that peashooter there to stop me?
+8 [?] Sure I am. You never can be too careful out in the wastes.
+12 [P] Amongst other things - and only what I can carry on me. Looking to barter?
+16 [P] Actually, I'm a doctor. Anything I can do to help around here?
+18 [P] More of a mercenary. Odd jobs taken. Problems solved. People killed. That kind of thing.
+20 [P] I have a few questions.
+22 [P] What are you doing here, exactly?
+24 [P] What was that you were saying about the dogs?
+30 [P] Afraid of wasting bullets? Relax. You'll be hitting the ground before your finger's done squeezing that trigger.
+32 [P] So I can go on through?
+33 [P] I'll head on into camp, then.
+34 [P] Strange place to make camp, all the way up here.
+38 [P] I'd like to know about Dogtown.
+42 [P] Well observed.
+43 [P] You mind lowering that gun so we can talk face-to-face?
+44 [P] And you're a man. A dead one, more specifically.
+50 [P] Keep goggling at me like that, I'm liable to do you harm.
+53 [Pd] No shoot. Me here want talk.
+54 [Pd] You shoot doggies?
+56 [Pd] You. Shoot. Doggies?
+58 [Pd] YOU SHOOT DOGGIES? RAAAARGH!
+60 [Pd] Buh.
+61 [Pd] Uh.
+300 [P/Pd] [Continue]
+900 [Pd] Me go now.
+910 [F] Keep your dead friend where I can see him, digger. We've had glowing ones wandering in off the north road, and nobody here can tell the difference at rifle range.
+950 [N] Different gate, same job. Bullets go further here. Fewer dogs to spend them on.
+951 [P] [Leave.]
+7100 [P] Out of my way, gate dog.
+7101 [P] On the run from puppies, huh?
+7102 [N] Puppies. Go down to street level and say that. I'll watch through the scope. Won't take long.
+### dtjerky |  =  | пол по прототипу: ?
+106 [D] Dog meat dries on the jerky racks, still bloody in the middle.
+360 [D] You look over the drying strips. Raw at the core, blood-dark, flies cycling from carcass to rack. This 'jerky' is a gut-sickness lottery. Someone should tell Porter this meat needs to be cooked through, for Chrissake.
+361 [D] Strips of dog meat drying in the wind. Looks about as appetizing as it sounds.
+362 [D] The jerky racks. You've seen what you needed to see. The camp's meat handling is the problem.
+### dtjim |  =  | пол по прототипу: м
+102 [D] You see an older salvager with more tools than a hardware store. He nods kindly.
+152 [N] The old man pats your shoulder. "There's a good kid. Off you go."
+199 [P] Bye-bye.
+400 [N] Hello there, youngster. Mind the cables on your way through. This camp is held together with wishes and my wire.
+401 [P] Who are you, old timer?
+402 [P] Whose crew are you on, then?
+410 [N] Oh, Uncle Jim, everybody calls me. Forty years of machines. Pumps, presses, one memorable elevator. These old hands still know their business, so the young ones keep me fed. Fair trade.
+411 [N] Well, Porter's a good man. Best I've served under, and I've served under some. But youngster... a man my age wants *one* big find before the end. One. Something with his name on it. Hardin talks like he knows where it is, and I'm old enough to want to believe him.
+499 [P] Thanks. Take care, old timer.
+7100 [P] Hardin's using you, you old fool.
+7101 [N] Maybe he is, youngster. Fools are what old men get to be. Young ones could stand to learn some manners first.
+7102 [P] Sorry, old timer.
+### dtjimmyt |  =  | пол по прототипу: ?
+100 [D] You see a huge, stoop-shouldered super mutant with surprisingly delicate hands. He chuckles to himself.
+101 [D] You see Jimmy T, the salvagers' medic.
+199 [D] You see a huge super mutant in empty wire-frame glasses, chuckling: "heh-heh-heh."
+1 [?] Heh-heh-heh. Come on right in. We were just having a smoke, Garcia and me, and a chat about the good old times. He doesn't say much, not these days. Ain't that right, Garcia?
+3 [?] They call me Jimmy T...or the Doc, if you feel like being polite. Most people don't. Pleased to meet you, heh-heh-heh.
+151 [N] Well, look who it is! Garcia and me were just talking about you, heh-heh-heh. Come in. What can I do for you?
+152 [N] Back again, heh-heh-heh. What's up?
+153 [N] Anything else? Heh-heh-heh.
+29284 [N] Folks 'round Dogtown been sayin' ugly things about you... and a mutant learns quick who spells trouble, heh. I'll hear you out. Don't make me sorry for it.
+179 [N] You got Garcia back on his feet. Good of you - even if it means I'll have to listen to him yammering from his bed all damn day. Heh-heh-heh.
+180 [N] Sorry - don't think I've got anything that could cure whatever the hell's wrong with you, heh-heh-heh. Best you stay out of here, there's lots of sharp objects lying about.
+5 [?] No - NCR don't take many Muties prisoner. For some reason. Heh-heh.
+7 [?] I don't think they felt they had any choice in the matter, heh-heh-heh.
+9 [?] One word of advice. Every man here is on work release. Which means every man here wants to reform. Every man here *regrets* what he's done. So every man here tends to get a mite agitated about being asked why he's here. Understood?
+11 [N] Well...shit. Never told anyone about this before. Didn't think I'd be telling anyone about it now.
+13 [N] Used to live up in the north. Small village there. I settled, read a few Pre-War medical journals, tried to help them out as best as I could. Better than a shaman, anyway.
+15 [N] One day, the snow started falling. We thought, it'll pass. Snow kept falling. Piled up around the rooftops. Brahmin began to die. We started to evacuate. I went up to one of the elders' huts - he lived out on the edge of town - to try and persuade the stubborn old bastard to leave.
+17 [N] That was when the storm really hit. Snow piling upon snow. Maybe I could've left then, but there was no way he'd have made it. We decided to sit it out. Biggest mistake of my life. The storm only got worse.
+21 [N] At first we thought they'd come and rescue us. After the first week, it became...obvious that they'd left us for dead. The old man had some beans. I remember those beans better than the vat itself. We made them last. They were disgusting, heh-heh-heh-heh.
+23 [N] And then the beans ran out, and we began to starve.
+25 [N] Cut a long story short, they dug me out five weeks later. I was sick, and emaciated...but I was still alive.
+28 [N] It was his idea. He kept saying, "Jimmy, I sure as hell can't eat you, and it isn't as if we're both getting out of this alive."
+30 [N] I said, "Phil, why don't I just take a leg to begin with? We can both eat it and then we'll see if the situation's changed." He said he was fucked if he was going to lie there with me taking limbs off him, eating his own limbs, and that I should just man up and wallop him over the head with the saucepan.
+32 [N] Five days later, I gave in. I know I shouldn't have. But I was starving, and my head turned weasel on me. "He wants this," you say to yourself. "You'd be doing him a kindness." Didn't matter that I'd probably eat him, then starve to death myself later on anyway. I just wanted one more day, that was all. One more day of life.
+34 [N] Came up behind him. Thought it might be better if he didn't know it was coming. But the old bastard heard me. Last thing he said was, "Well, Jimmy, it sure was beautiful, wasn't it? Just for a while."
+350 [N] What came after that...I'll spare you. When they dug me out, five weeks later, I was the only one who walked away from that hut. That's all you need to know, friend.
+39 [N] They had the NCR arrest me for practicing medicine without a license. Guess they weren't sure they could prove what I did...or maybe they thought the village would lose trade if word got around about what I'd done.
+41 [N] Heh-heh-heh-heh.
+45 [N] Heh-heh-heh-heh. Ho-ho-ho-ho-ho. To answer your question...
+47 [N] I'm sorry. No - you're the first visitor we've had in months who hasn't tried to shoot us, bite us, or blow us into smithereens, heh-heh-heh. So your prisoner could be out there - but if he is, he isn't friendly.
+53 [N] Not licensed, heh-heh-heh. Not trained, either. Used to run with a tribal village. Tried my best to patch them up when I could, read whatever books I could find...but I'll admit there's some gaps in my knowledge. Maybe one big crevasse or two. Heh-heh-heh.
+55 [N] Hnh. That'd be kind. Extremely kind of you.
+59 [N] There. That's a few hours I'll not get back, and I'm still not sure what that lump on Reilly's head was - but I've learned more from you than from ten years of books. Thank you, friend.
+63 [N] I can sure as shit give it a try...but I can't promise you won't walk out worse than you walked in. Depends what's wrong with you, I suppose. Heh-heh-heh. Costs you $20.
+64 [N] Looking to see your protege's skills in action, eh? Heh-heh-heh. All right, step on in. I'll do this for free.
+68 [N] And there we have it. Heh-heh-heh. Good as new.
+72 [N] Since you helped us out, this one's for free. Lie down, now.
+73 [N] Since you helped me out, this one's on the house. All right. Try to relax.
+74 [N] All right, lie down and try to relax. I've got one of the text-books open around here somewhere...
+78 [N] Now, just let the Auto-Doc kick in, and you should be falling under in five, four, three, two...what the *hell* is that? ...I...uh. I thought you had a broken leg and a severe case of guinea worm disease, but you were perfectly healthy. You may just have been poisoned. Sorry about that, heh-heh-heh. Here's your money back.
+178 [N] Now, just let the Auto-Doc kick in, and you should be falling under in five, four, three, two...what the *hell* is that? ...I...uh. I thought you had a broken leg and a severe case of guinea worm disease, but you were perfectly healthy. You may just have been poisoned. Sorry about that, heh-heh-heh. Good thing it was on the house.
+79 [N] Well, I think I fixed you up partway at least. But I don't understand what's wrong with your...hm. One of life's great mysteries. Heh-heh-heh-heh.
+80 [N] All right. That could've gone worse. Thought we were in trouble when the scalpel got lodged beneath your...ah, you don't need to know every little detail. Heh-heh-heh.
+82 [N] We had to leave our last camp in a hurry, heh-heh-heh. Little matter of a hundred or so Dogtown hounds coming after us. Garcia fell, hit his head, hasn't woken up since.
+84 [N] If you've got any medical skill, feel free to take a look at him. I bandaged him up but damned if I can see how to make him open his eyes.
+89 [N] Few things, as a matter of fact. There's the issue with our drug stockpile. I know Porter's looking for a Geiger Counter. Me, I could do with some medical equipment. Then there's the scurvy.
+102 [N] There was the drugs, the Geiger Counter, the medical equipment, and the scurvy.
+96 [N] We've got plenty of medical supplies stashed away. Some of it's Pre-War, but functional...we think. Some of it I got from Eddie Galenski when he came down from Boulder. Trouble is, I don't have a goddamn clue what half of it is.
+98 [N] Porter said I should just test it on a few of the boys, stick a needle in their arm and see if they feel stronger or happier or if their heads swell up and explode. He was joking - I think. Heh-heh-heh.
+103 [N] We've been having trouble moving through the north-eastern districts. There's lizards there - geckos with radioactive skin, we think they breed in some of the high-rad areas. We can stay high, of course, but...they're starting to climb.
+109 [N] I...wuh...well, sure, we can dredge all of that up. Just give me a sec to write it all down. After all, we're salvagers, heh-heh-heh. Wait - are you saying you can find us a Geiger Counter?
+116 [N] I'll go tell Porter we can test it later today. Thanks. Here - caps. I asked the boys to chip in for your finder's fee, and then I banged their heads together until they agreed to pay up. Heh-heh-heh.
+121 [N] Nothing glamorous, heh-heh-heh. I need proper, professional-grade medical equipment, the kind doctors use in NCR or at Hoover Dam. I'm doing the best I can right now with old string and a pair of gardener's shears.
+124 [N] The boys aren't what you'd call models of fitness and health. They've been living off NCR dry rations since they arrived, and it's starting to show. Red bleeding gums, teeth exposed. Ideally I'd get them some fresh fruit, but there aren't exactly a lot of orchards in Dogtown, heh-heh-heh.
+131 [N] Perfect - I'll tell Porter to start sending the boys in as they come back into camp. Here, heh-heh-heh. For your trouble.
+140 [N] What else? That was it. Damn it all, you don't do things by halves, do you?
+142 [N] Perfect! Look at all those shiny scalpels and interesting new toys, heh-heh-heh. Now I just need to figure out what all of this does...uh, give me a moment, will you? I'm just going to call in Spineless Stu for a 'routine examination'.
+164 [N] Heh-heh-heh. Marvelous. Thanks - here, you may as well take a few choice items. Give me a minute while I divvy up the stock.
+167 [N] Mutants can't breed, heh-heh-heh. Might as well not even have a dick. So relax - you're safe around me. As for the rest of them...
+169 [N] I try and collect dirty magazines for them out of the salvage, tell them to keep masturbating. They're just frustrated, is all. Let 'em know they better not try anything and they'll back off quick enough.
+158 [N] For you? Sure. Just don't tell Porter I was selling off our medical equipment, heh-heh-heh. He might get the wrong idea.
+159 [F/N] Sorry. Essential medical supplies is all I've got. Can't just go handing them out to strangers, heh-heh-heh.
+182 [?] Biggest mistake of your life.
+183 [?] Heh-heh-*cough*
+4 [?] I didn't expect to see a Super Mutant all the way out here.
+6 [?] But they made an exception in your case.
+8 [?] Why were you imprisoned? What did you do?
+10 [P] I'm not trying to judge anyone, Jimmy. I was a prisoner myself up until recently, in a place called Tibbets. If you don't feel like you can trust me with your story, I completely understand - but if you'd like to tell me, I'd sure be interested in hearing it.
+18 [P] So you were trapped?
+20 [P] It's a fascinating story about weather, but honestly - I was hoping for some spicy anecdotes about criminal activity.
+26 [P] Er, you *ate* him?
+27 [P] Oh. Oh, I think I'm going to throw up.
+35 [P] So the villagers had the NCR arrest you for cannibalism?
+36 [P] I don't know what to think about your story, Jimmy. Guess I'll have to mull it over for a while.
+37 [P] I can't judge you. Seems to me you did the same thing anyone would've, under those circumstances.
+38 [P] You fucking *ate* someone. That's just...you disgust me, Jimmy, honestly.
+40 [P] Survival is for the fittest, Jimmy. You survived, he didn't. Handwringing over it's nothing but weakness.
+42 [P] I'm sorry, I didn't mean to pry. Let's change the subject.
+43 [P] Knew there had to be something to wipe that stupid grin off your face. See you around, 'Doc'.
+44 [P] All right, enough small talk, Specs. I'm here looking for a prisoner. A man named Daniel. Have you seen him, or are you just going to stand there chuckling away like a goddamn imbecile?
+46 [P] You already have.
+49 [P] All right, no joy then. See you around...Jimmy.
+52 [P] Oh, so you're a doctor?
+54 [P] Look, I've got some time to kill. Why don't I sit down with you and talk you through some more advanced medical practice?
+61 [P] Can you heal me?
+69 [P] All right, go to it.
+70 [P] I think I'll pass, actually.
+81 [P] What's wrong with Garcia?
+87 [P] I was looking for work. Anything going?
+88 [P/Pd] Goodbye.
+90 [P] Tell me about the drug stockpile.
+91 [P] What about a Geiger Counter?
+92 [P] Medical equipment. Maybe I can help out there. Tell me more.
+93 [P] Er...scurvy?
+106 [P] Hm. I'll try and find you a Geiger Counter, then. What else was there?
+107 [P] A Geiger Counter? I don't suppose you happen to have three doses of Rad-X, a non-functioning Pip-Boy, some kind of toolkit, duct tape, nuts, bolts, copper wiring, and a bottle of Nuka-Cola for me to drink while I'm being really seriously fucking impressive?
+110 [P] No, Jimmy, I'm saying I can *make* one. Fetch me everything I've asked for.
+125 [P] I think I might have just the thing. Fresh fruit for your boys.
+127 [P] You've already got hesperedin tablets in your stockpile - they're loaded with Vitamin C. Just dose your boys up with one tablet a day.
+128 [P] I'll look for some fruit or vitamins, then. What were the other tasks?
+137 [P] Here's a doctor's bag - will that be enough medical equipment?
+138 [P] I've found a Geiger Counter. Here you go.
+139 [P] Actually, forget it. I had other questions...
+156 [P] I took a look at your drugs stockpile and made an inventory. Here you go.
+157 [P] Do you have anything to trade?
+166 [P] You seem a lot more relaxed around me than everyone else.
+300 [P] [Continue]
+360 [N] (He shuffles in late, wiping his big hands on a rag. Something dark is caked under the nails, and he smells of copper.) Heh... heh-heh. Sorry. Was... out. Walking. What is it you need?
+361 [P] That's blood on you, Jimmy. And it isn't from any surgery.
+362 [N] ...You kill so many, out there. So many. And you leave them where they fall. So much good meat, just... left. For the dogs. For the worms. I only take what you already left behind, friend. I *never* touch the living. Not since the storm. You have to believe that. ...But please. Don't tell the boys. They'd drive me out into the packs, and then who stitches them back together when the dogs come?
+363 [P] Your secret's safe with me, Jimmy.
+364 [P] You're a monster. (Leave.)
+370 [N] Heh-heh-heh. Well, now. Come in, come in. It ain't every year a brother walks through that door. Big fella, way out here, all in one piece. We were just having a smoke, Garcia and me, and a chat about the good old times. He doesn't say much, not these days. Ain't that right, Garcia?
+371 [N] Heh-heh-heh. Come on right in, friend. A ghoul, way out here. You know, you hold together better than most of my patients. Professional observation. Heh. We were just having a smoke, Garcia and me, and a chat about the good old times. He doesn't say much, not these days. Ain't that right, Garcia?
+29001 [D] You sorted out Jimmy T's unlabeled drugs.
+29002 [D] You found a Geiger counter for the salvagers.
+29003 [D] You cured the salvagers' scurvy.
+29004 [D] You found a doctor's bag for Jimmy T.
+2900 [N] Jimmy T's grin dies the instant the big shape fills the doorway behind you. The flower. The heavy brow. "...No. No, that's... that ain't..." He won't look at her. "That old hospital, east side of the ruins. Don't... don't take her there. Please. Just... don't."
+2901 [P] You know her, don't you?
+2902 [P] (He's terrified of her. Let it go, for now.)
+2910 [N] I don't... I never... It's an old face, is all. Bad old memories. A man does things, back against the wall, that he... Leave it. Please, friend. Some graves you don't dig up.
+2911 [P] [Leave it.]
+2920 [N] You went to Lowry. You talked to the cold woman. And now you know what I am. What I really am. Not the doctor. The other thing.
+2921 [P] I know what you did to Beatrice. Say it.
+2922 [P] (Not now.)
+2930 [N] Frost had a chair. A machine that showed you the rotten things you ever done, over and over, till you broke. She sat me in it once. Once was enough. After that... after that I did whatever she asked, so I'd never sit in it again. // I brought her people. I strapped 'em down. I held 'em while the machine did its work, and I whispered I was sorry, and I did it anyway. I told you I did a terrible thing to survive a winter. I never told you I did terrible things to survive *years*.
+2931 [P] And Beatrice?
+2934 [P] [Let him finish.]
+2932 [N] "She trusted me. Another mutant, big and scared, and she looked at me like... like I was safe. Like I was kin. And I walked her to that chair myself, because if I didn't bring Frost somebody, it'd be me back in it." He looks at Beatrice. "You don't even remember, do you? The machine took that too. You've been carrying nothing all these years, and I've been carrying all of it. I'm sorry. God, I'm so sorry. It never even helped me sleep."
+2933 [N] There was a mutant like me. Big and gentle. She looked at me like I was kin, and I walked her to Frost's chair myself, because it was her or me back in it. The machine took her memory. She walks around out there carrying nothing, and I've carried all of it. It never even helped me sleep.
+2940 [N] Beatrice studies the trembling giant. "You that scared, back then? Scared like Beatrice in chair?" Jimmy nods. "...Beatrice not hate you for scared. Beatrice no have room for hate. Never learn it."
+2941 [P] She's already forgiven you. Live up to it. Be the doctor now.
+2942 [P] You'll live. But you'll carry it. Don't you ever forget her name.
+2943 [P] Some debts only close one way. (Attack.)
+2945 [N] Jimmy waits. He doesn't defend himself, and he doesn't run. Whatever you decide, he'll accept it.
+2950 [N] Jimmy T weeps. "I'll try. I swear it. Every stitch I sew out here, that's for her. For all of 'em. I'll be the doctor I only ever pretended to be."
+2951 [P] [Leave him to his work.]
+2955 [N] "...That's fair. That's more'n fair. I'll keep her name. I'll keep all their names. It's the only honest thing I've got left." He goes back to his patients.
+2956 [P] [Leave.]
+2960 [N] Jimmy T doesn't raise his hands. He just closes his eyes. "Yeah. Yeah, okay. Tell her... tell her I'm sorry."
+900 [Pd] Okay. Bye.
+9800 [N] [He comes in late, wiping his hands on a rag that is already dirty. There is something dark under the nails, and a smell off him like a handful of coins.] // [The chuckle arrives half a second late.] Heh... heh-heh. Sorry. Was... out. Walking. // Terrible business, the last few days. All those people. Terrible. // What is it you need, friend?
+9801 [Pd] You look grey. You want me to go get you some food?
+9802 [N] [The rag stops. For once there is no heh-heh anywhere near him.] // I'm sorry? // [You say it again. There is stew at the camp fire. It is no trouble.] // [He sits down on the edge of the cot, quite suddenly.] Heh. Heh-heh. Oh... oh, that's... // Do you know, friend, I have been in this camp two years, and I have been called a great many things, mostly to my face, because I am rather large and it makes people bold. And I have an answer for all of them. // Nobody has ever offered to fetch me my dinner. I've no answer for that at all. // No. No, thank you, friend. I've... I've eaten. // Go on. Go and see to your own. And... don't come looking for me at night. Not you. I'd rather you didn't.
+9803 [Pd] Okay. Me will come back in the day. Feel better.
+380 [N] Heh. Broken Hills. You grew up watchin' folks stitch a mutie's arm and a human's leg on the same table, didn't you? Most smoothskins come in here holdin' their breath, waitin' for me to bite. You just walked right in. Sit down, then. Doc's got time for a Hills kid. What ails you?
+29270 [P] That stockpile of city medicine you can't read, let me put it to work.
+29271 [N] A chemist. A *real* one, not a tribal man guessing at labels. Half that pile could be saving lives and half could be killing them, and I can't tell which is which. Cook me something I can trust and I'll see you paid.
+29272 [N] I know roots and poultices. Tribal medicine. These bottles with city names on them, I can't make heads or tails of. If you know your reagents, take the bench. Turn that stockpile into something I can hand a sick man without praying over it, and there's caps in it for you.
+29273 [P] Let me cook a batch from the pile.
+29274 [P] Let's settle my cut first.
+29275 [P] Nah, never mind.
+29276 [N] Heh-heh-heh. Beautiful work. Properly cut, properly dosed. I could hand any of this to a child. The camp will eat for a week on what this saves us. Take your share.
+29277 [N] Good, honest batch. Nothing fancy, nothing wasted, just medicine that does what the label says. Here's your cut.
+29278 [N] *cough* *cough* Whoa! No, no, that one turned on you. Reaction ran hot and spoiled the lot, and now the crew's muttering about the mutant who hired a cook that gasses the place. Wash up. We'll say no more about it, but that one stung the name.
+29279 [N] You've been over that stockpile hard enough for one day. Anything else you cook now you'll be cooking tired, and tired chemistry is how people get poisoned. Come back tomorrow.
+29280 [N] Slow going today. Half the reagents were gone bad before you started. You salvaged a little. Better than nothing, but not by much.
+29281 [N] I'd love to haggle, but I don't hand a bigger cut to a stranger I've never watched work. Show me a few good batches first and we'll talk numbers.
+29282 [+/N] You've earned it. I'll add
+29283 [+/N] percent to your cut on the next batch. A good chemist's worth keeping happy.
+372 [P] The Jackals up north still tell stories about a Healer with magic in his hands.
+373 [N] The pack. Heh. Heh-heh. They still tell it, huh? Good days, some of those. They shared their meat with me. You understand what that means, with them? Family. And then... then it got told different, and I came south. Whatever the pack sings about old Jimmy... some of it's even true.
+700 [P] Jimmy, you treat men with those hands, and they're filthy. Wash before you cut, every time, and you'll lose fewer patients.
+701 [N] HA! ...heh. Heh-heh. ...Sepsis. Yes. The old books said, and Jimmy forgot. Water and lye, before every cut. You have made Jimmy a better doctor, heh-heh. That is not easy.
+702 [P] The camp should follow your lead. I'll talk to Porter about it.
+703 [N] HA! Heh-heh-heh... city hands, city rules! Jimmy's hands have always been lucky hands. Come back when you can tell Jimmy *why*, in doctor words, and Jimmy will listen properly.
+184 [Pd] Me no sick. Me want work.
+185 [N] Work? Heh-heh-heh. Well, aren't you a determined little thing. All right. I need three things, and none of them needs a head for numbers. A clicky box that tells you when the air will make you sick. People call it a Geiger counter. A doctor's bag, the black kind full of shiny tools. And fruit. Any fruit at all. My boys' teeth are coming loose.
+186 [Pd] Me find. Me bring!
+187 [N] Back again, my little helper? Heh-heh-heh. Got something for old Jimmy?
+188 [Pd] Me bring clicky box.
+189 [Pd] Me bring doctor bag.
+190 [Pd] Me bring fruit.
+191 [Pd] What you need again?
+192 [Pd] Heh-heh. Bye.
+193 [P] What were those jobs again?
+950 [N] Heh-heh. Real walls, a real infirmary, and the boys eat their greens now whether they like it or not. If you're bleeding, sit down. If you're buying, I've got the good stuff.
+951 [P] [Barter]
+7500 [Pd] Jackal men say you Healer. Magic hands.
+7501 [Pd] Me count all bottles. Here list.
+7502 [Pd] You hurt Beatrice. You tell!
+7503 [Pd] What you do to Beatrice?
+7504 [Pd] Beatrice forgive you. You be good doctor.
+7505 [Pd] You live. You no forget her name.
+7100 [P] What's so funny, ugly? Your face?
+7101 [N] Heh-heh. Can't help it. Tried for years. You'll get used to it, or you'll get out.
+7102 [P] They should've just shot you instead.
+7103 [N] Heh-heh. Plenty have tried. Most of 'em ended up on my table, and I fixed 'em anyway.
+7104 [P] Fine. Why'd they take you?
+7105 [P] Not trained? Great. I'll go get stabbed somewhere cleaner.
+7106 [N] Heh. A quack's all the doctor there is out here. You want the chuckle with your stitches, or without?
+7107 [P] I'm not letting a butcher near me.
+7108 [P] Can't read the labels? What are you, a mutie?
+7109 [N] Heh-heh. Read 'em fine. Just can't tell what they do. Keep laughing and you can be the one I test 'em on.
+7110 [P] Glowing geckos? Shoot 'em, eat 'em, move on.
+7111 [P] Bleeding gums? Tell 'em to chew harder.
+7112 [P] Cook your own poison, Doc.
+7113 [P] Lucky hands? You've been rotting people for years, you big ape.

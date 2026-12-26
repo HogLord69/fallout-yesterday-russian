@@ -1,0 +1,648 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Belle=Белль; Betty=Бетти; Born Ghoul=Рождённый гуль; Bull=Бык; Caesar=Цезарь; Caius Drusus=Гай Друз; Can=Банка; Centurion=Центурион; DONE=ГОТОВО; Don't=Не пасс; Done=Готово; Felix=Феликс; Florence=Флоренс; Good=Хорош; Hank=Хэнк; Horatio=Горацио; Jillian=Джиллиан; Leave=Выйти; Level=Уровень; Long=Долгое; Marty=Марти; Measles=Мизлс; Name=Название; Post=Столбик; Rolf=Рольф; Still=Самогонный аппарат; Straight=Число; The Reservation=Резервация; The=Автомобиль; Well=Колодец; You=Вы
+### rebetty | Betty = Бетти | пол по прототипу: ?
+100 [D] You see a grey-haired ghoul polishing a heavy suit of armor.
+101 [D] It's Betty, the Reservation's armorer.
+102 [D] You see a ghoul working a dented breastplate with practiced hands. The metal is scarred by gunfire.
+200 [?] Yeah? What d'you want?
+202 [?] Eh, just passing through.
+203 [?] I had a question for you.
+204 [?] Betty... about Jillian.
+205 [?] Uh, never mind. Goodbye.
+230 [N] Haven't seen your face around the Post before, and I'd remember a face like that. What d'you need?
+231 [+/P] Easy, now. The name's
+232 [+/P] . Always good to meet another ghoul out here in the sand.
+233 [Pd] Pretty lady!
+234 [P] Guess not. And you are?
+235 [P] Neither have I. Not that it's any of your damn business, corpse-face.
+236 [P] Sorry, wrong person. Be seeing you.
+260 [N] Well, ain't you a breath of clean air. Manners are rarer'n an honest slaver out here, mister. Name's Betty. I do armor.
+261 [N] Well, ain't you a breath of clean air. Manners are rarer'n an honest slaver out here, lady. Name's Betty. I do armor.
+262 [P] So tell me, Betty, what's your story around here?
+290 [N] Name's Betty. Yours?
+291 [+/P] Right, where are my manners. Betty, I'm
+293 [P] Never mind that. What's your story?
+294 [P] You don't get my name, leather-face.
+295 [P] Look, I have to go. Goodbye.
+320 [+/N] Alright,
+321 [+/N] , what is it you want?
+322 [P] Just your story, that's all.
+323 [P] Oh, nothing, really. Goodbye.
+350 [N] Say that again, mister. I dare you.
+351 [N] Say that again, lady. I dare you.
+352 [+/P] You're right, that was uncalled for. The name's
+353 [P] Blow it out your rot-hole, hag.
+354 [P] Uh, no. Forget it. Goodbye.
+380 [N] Aww. You lose your mama, sweetie?
+381 [Pd] I like you.
+382 [Pd] You *stink*!
+410 [N] Hah! Aren't you a peach.
+411 [Pd] We friends?
+440 [N] Sure, sweetie, we're friends. Here, somethin' shiny for you. [She presses a bottle cap into your hand.] Now run along, Betty's got work.
+441 [Pd] Thank you, Betty-lady!
+470 [N] Go on. Shoo.
+471 [Pd] M'kay.
+500 [+/N] Hey,
+501 [+/N] . Didn't scare you off, then. Good.
+502 [P] Good to see you too, Betty. Got a minute? Wanted to ask you something.
+503 [P] Piss off, you dried-up old hag.
+504 [P] Just checking in on you. See you around.
+530 [N] Back again.
+9806 [N] Back again, and welcome. Word around the Reservation's been kind to you, and folk here don't warm to just anyone. What can I do for you?
+9807 [N] Back again. Folk here have had plenty to say about you, and none of it good. I'll do business, caps is caps, but don't get comfy at my bench.
+531 [P] Got something I wanted to ask you.
+532 [Pd] Betty-lady!
+560 [N] Betty's too busy to play right now, sweetie.
+561 [Pd] You're no fun!
+562 [P] Aww!
+590 [N] Oh, I work the armor here. Leather, metal, anything that'll turn a bullet. Hank's the gun man. I'm the one keeps folks alive long enough to fire 'em. Ain't a soul in the wastes knows plate and hide better'n Betty.
+591 [P] What's it like, working alongside Hank?
+592 [P] Who else is there around the Post?
+593 [P] What can you tell me about the Reservation?
+594 [P] Betty... about you and Hank. Can we talk?
+595 [P] Listen, I have to be going. 'Bye for now.
+596 [P] Can we trade?
+620 [N] Hank? He's... he's alright. Been runnin' this Post longer'n either of us can rightly remember. Good head for tradin'. Good man.
+621 [P] "Good man," huh? You said that soft.
+650 [N] Don't you go readin' into things. We just work the same dirt, is all.
+651 [P] You've got feelings for him. Don't you?
+652 [P] Okay, okay, I'll drop it. Can I ask you something else?
+680 [N] A hundred and twenty years walkin' this earth and I never did learn to keep my damn face shut. Yeah. Alright? Yeah. Not that it matters a lick.
+681 [P] Why wouldn't it matter?
+682 [P] I won't say a word. Something else, though?
+683 [P] I see. I'll leave you to it, Betty. Goodbye.
+710 [N] 'Cause Hank don't want me. He wants her. That smoothskin he keeps, Jillian. Moons over her like a schoolboy while I stand here mendin' his caravan guards' plate. So no. It don't matter.
+711 [P] That's rough, Betty. Can I ask you something else?
+712 [P] I'm sorry to hear it. I'd best head off. 'Bye, Betty.
+740 [N] Around the Post? Uh, there's Hank, o' course. Horatio and his slavers, when they roll through. And her. The smoothskin. Jillian.
+741 [P] What can you tell me about Jillian?
+742 [P] You said "her" like it's a curse.
+743 [P] Just them, then. Can I ask something else?
+744 [P] Thanks. I'd better be going. 'Bye.
+770 [N] She's Hank's. His property. Bought her off Measles, way I heard it, and keeps her in a rad suit so the Reservation don't cook her before her time. Pretty little thing. Breathin', which is more'n I can say for my chances.
+771 [P] Why do you put up with her?
+772 [P] Hm. Can I ask about something else?
+800 [N] 'Cause she's got everything I want just by havin' a pulse and a face that ain't slidin' off, that's why. You seen the way Hank looks at her? Go on, ask me somethin' else before I say somethin' I regret.
+801 [P] Why don't you just get rid of her, then?
+802 [P] What's her story?
+830 [N] Huh. You think I ain't dreamed it? One little accident, that's all it'd take. But she's Hank's property, and layin' a hand on another ghoul's property earns you the Endless Walk.
+831 [P] Grim. Ask you about something else?
+860 [N] Hm, 'cause there ain't a thing I can do. He wants her, not me. And I ain't fool enough to earn the Endless Walk over some smoothskin. So I fix armor, and I wait. Been waitin' a long time.
+861 [P] Maybe I could help. Can I ask about something else first?
+862 [P] I understand. I'd best be going, Betty. Goodbye.
+890 [N] The Reservation? *snort* Well, a poisoned rock in the middle of nowhere that folks are too stubborn or too broke to leave. Includin' me.
+891 [P] Tell me more.
+892 [P] I see. I've got things to do, Betty. 'Bye for now.
+920 [N] What d'you want to hear about? The ground, or the folks who run it?
+921 [P] The land itself.
+922 [P] The people running it.
+950 [N] The land, huh. There's fewer worse patches of dirt in the wasteland, and I've seen a few.
+951 [P] Go on.
+980 [N] It's the radiation. Cooks the smoothskins slow, turns 'em to ghouls or turns 'em to corpses. Nothin' grows here worth eatin'. That's why we're beholden to the slavers for supply.
+981 [P] The radiation doesn't touch you?
+982 [P] Then why does anyone stay?
+1010 [N] Ha! Touch me? Mister, I *am* the radiation. Been a ghoul longer'n you've been alive. The rot can't do a thing to me it ain't already done.
+1011 [N] Ha! Touch me? Lady, I *am* the radiation. Been a ghoul longer'n you've been alive. The rot can't do a thing to me it ain't already done.
+1012 [P] So why does anyone stay in a place like this?
+1013 [P] Charming picture. What about the folks running it?
+1014 [P] Could I ask you about something else?
+1040 [N] I figure nowhere else'll have 'em. A ghoul ain't exactly welcome in a smoothskin town, and there's good scavengin' in the ruins if the rads don't get you first. So we stay. We stay.
+1041 [P] I need to know about the people running it.
+1042 [P] Huh. Rough deal. There's something else I wanted to ask.
+1070 [N] Horatio runs the slave trade out the big tent. Brings in the workforce, the food, the supplies we can't scratch out of the dirt ourselves. Charmin' fella.
+1071 [P] Damn. Sounds like he's got you over a barrel.
+1072 [P] Who else pulls the strings?
+1100 [N] Got the Post over a barrel, and he damn well knows it. But there's bigger players in the Reservation than Horatio. Folks you don't want lookin' your way.
+1101 [P] Bigger players like who?
+1102 [P] What do you make of the place yourself?
+1130 [N] The kind that decide who walks the Endless Walk and who don't. That's all you're gettin' out of me on that. Ask Hank if you're feelin' brave.
+1131 [P] What do you make of the Reservation yourself?
+1132 [P] Okay. Time for another question?
+1133 [P] I'll do that. Thanks for your help, Betty.
+1160 [N] Alright. Me and Hank. What about it.
+1161 [P] You've held onto this a long time. Maybe it's time you told him how you feel.
+1162 [P] Wait, before that, can I ask you something else?
+1163 [P] Sorry. Another time, Betty. I have to go.
+1190 [N] Tell him? Ha. And watch him look at me the way he looks at everything that ain't Jillian? No thanks.
+1191 [P] Come on, don't be a coward. He can't say no if you never ask.
+1192 [P] I've seen how he leans on you, Betty. That's not nothing. He might surprise you.
+1193 [P] Okay. You're right, it's not my business. Be seeing you.
+1220 [N] Maybe. But he's got eyes only for her. Long as she's here, I don't stand a chance.
+1221 [P] Then maybe the situation with Jillian needs to change. And you're the one who can change it.
+1222 [P] So do something about her! You going to fix armor until the world ends?
+1223 [P] Let me chew on that. Meantime, can I ask you something else?
+1224 [P] Right. I'd best be going. 'Bye for now.
+1250 [N] How d'you mean, change it?
+1251 [P] Do I have to spell it out? She's the only thing standing between you and what you want.
+1252 [P] You know Jillian's situation better than she'd like. If anyone can find a way to loosen Hank's grip on her, it's you.
+1280 [N] You know what? You're right. It's about damn time I stopped waitin' and started thinkin' on how to fix this.
+1281 [P] Good. But be careful, Betty. Remember the Endless Walk.
+1282 [P] Before you do anything rash, let me see what I can find out about Jillian first.
+1283 [P] Actually, forget I said anything. Can we talk about something else?
+1310 [N] If you can help without bringin' the Endless Walk down on my head, then... I'd be grateful.
+1311 [P] Don't mention it. I'll come back when I've got something.
+1312 [P] Meantime, can I ask you about something else?
+1313 [P] No promises. 'Bye for now.
+1340 [N] Listen, mister. I know you mean well, pokin' at this. But some things a body's got to deal with alone. Leave it be.
+1341 [N] Listen, sister. I know you mean well, pokin' at this. But some things a body's got to deal with alone. Leave it be.
+1342 [P] Please, Betty. I really think you should hear me out on this.
+1343 [P] I can respect that. Can I ask you something else, then?
+1370 [N] No! And drop the damn subject before I drop it for you.
+1371 [P] Please!
+1372 [P] For pity's sake, you are one stubborn, miserable hag!
+1373 [P] Alright, I take the hint. Something else, then?
+1374 [P] Well, I tried. 'Bye for now.
+1400 [N] Read my cracked lips: *no*.
+1401 [P] Pretty please!
+1402 [P] You really *are* one stubborn, miserable hag!
+1430 [N] Ask away, mister.
+1431 [N] Ask away, sister.
+1432 [P] So, have you given any more thought to Hank?
+1433 [P] Come to think of it, I've got better things to do than listen to you. Forget it.
+1434 [P] Nope. Slipped my mind. I'll be back when I remember what it was.
+1460 [N] You think that mouth of yours is clever, do you?
+1461 [P] I'm sorry, Betty. Sometimes I don't know what gets into me. Forgive me?
+1462 [P] You're a waste of good rot, you cheap piece of trash.
+1490 [N] Fine. But talk to me like that again, fellow ghoul or not, and I'll fit you for a coffin. Understood?
+1491 [P] Understood. Can I ask you about something else?
+1492 [P] Forget it. You're a mouthy old hag who needs putting in her place.
+1493 [P] Sure. I'll see you around sometime.
+1520 [N] Kiss my leathery ass.
+1521 [P] Pff!
+1550 [N] She's gone. Jillian's gone! I never... I never thought it'd actually happen!
+1551 [P] What are you going to do now?
+1552 [P] That's quite a turn. Well, goodbye.
+1580 [N] I don't *know*! Hank's tore up somethin' awful, and if the elders start askin' how a smoothskin walked off in the night, I...
+1581 [P] Hey. Easy. Breathe.
+1582 [P] Slow down. Are you afraid they'll blame you?
+1610 [N] This is happenin' too fast!
+1611 [P] What do you think you should do?
+1612 [P] I can see you're rattled. I'll leave you to it.
+1640 [N] The elders. If they get it in their heads that I had a hand in Hank losin' his property, that's the Endless Walk for me. I need to think, and I need to think smart.
+1641 [P] The elders? Who decides the Endless Walk?
+1642 [P] Okay, I'll leave you to it. 'Bye.
+1670 [+/N] Well, if it ain't
+1671 [+/N] . Betty's always got time for you.
+1672 [P] Hello, Betty. There's something I wanted to ask.
+1673 [P] Piss off, Betty.
+1674 [P] Sorry, wrong place. 'Bye for now.
+1675 [N] Well, look who's back. Betty's always got time for you.
+1680 [N] Sorry. Ain't seen you round the Post before. Name's Betty. I do armor. If you came for Hank, he ain't fit for company today.
+1681 [P] What's wrong with Hank?
+1683 [N] His girl's gone. Jillian, the smoothskin he kept. Gone in the night, and the whole Post's whisperin'.
+1684 [P] You look pretty shaken yourself.
+1700 [N] The hell's gotten into you?
+1701 [P] You heard me.
+1702 [P] Sorry. Long day. Forget I said it.
+1730 [N] After everything? What brought *this* on?
+1731 [P] I did my part. Now I want nothing more to do with you.
+1760 [+/N] Well... alright,
+1761 [+/N] . Just watch your mouth in future.
+1762 [P] Sure, sure. Can I ask you about something?
+1763 [P] I will. Goodbye for now.
+1764 [N] Well... alright. Just watch your mouth in future.
+1790 [?] Take it back, my leathery ass. I'm grateful for what you did, but I don't take crap from anyone. Piss off yourself.
+1791 [P] - DONE -
+1820 [N] FINE!
+1850 [N] Nobody you'd want to meet. The old ones, ghouls who been here since before the Post had a name. They keep the law, and their favorite punishment is the Walk.
+1851 [P] Is there a way to keep them from suspecting you?
+1852 [P] What makes them think you'd be involved at all?
+1853 [P] I'll leave you to it. Goodbye.
+1880 [N] 'Cause everyone on the Post knows I couldn't stand her. If somethin' happened to Hank's smoothskin, mine's the first name they'll spit. God, I still can't believe she's really gone.
+1881 [P] Then let's make sure they've got no reason to look your way.
+1910 [N] Can you? Truly? 'Cause if they call the Walk on me, there ain't no comin' back from it.
+1911 [P] First, is there anyone who could actually point a finger at you?
+1912 [P] Did anyone see Jillian go?
+1940 [N] Point a finger? What d'you mean?
+1941 [P] Anyone who saw you near her, or heard you wish her gone.
+1970 [N] See her go? Not that I know. She just... wasn't there come mornin'.
+1971 [P] Then there's no one who can place you anywhere near it?
+2000 [N] Oh, Lord. The Post's heard me curse her name. What the hell do I do?
+2001 [P] Let's not panic. Let's think this through.
+2002 [P] You should be scared.
+2030 [N] Oh no. Oh no, no, no...
+2031 [P] You need to lie low and say nothing.
+2032 [P] Wait, it might not come to that.
+2060 [N] They'll take me! Now you've said it I *know* they will!
+2061 [P] Then lie low. Say nothing to anyone.
+2062 [P] Listen to me. It's not going to come to that.
+2090 [N] What do you mean, lie low?
+2091 [P] Stay put. Keep your head down. Act like you never even noticed she was gone.
+2120 [N] [Betty nods numbly.]
+2121 [P] Well, goodbye.
+2150 [N] Okay. I'm listenin'.
+2151 [P] The elders only care about the law being kept and Hank being kept quiet. Give them nothing to chew on and they'll let it lie.
+2152 [P] Hmm. Sorry. I can't think of a way.
+2181 [P] Grieve with Hank. Be the one who's there for him now she's gone. Nobody suspects the woman holding him up.
+2210 [N] Be there for him? After all this time, just walk up and be there for him?
+2211 [P] Exactly. He's hurting. He needs someone. Let it be you, the way it should have been all along.
+2240 [N] You're right. Damn it, you're right.
+2241 [P] Go slow. Let him lean on you. Don't push, and never let on you wished her gone.
+2270 [N] [Betty listens, rapt.]
+2271 [P] Do that, and one day he'll look up and realize the one who stayed was standing right beside him the whole time.
+2300 [+/N] Damn it! Damn you! I could kiss you,
+2302 [P] Glad I could help.
+2303 [N] Damn it! Damn you! I could kiss you!
+2330 [N] It ain't gonna be easy. But for the first time in a hundred years I've got a real chance, and I mean to make it count.
+2331 [P] I'll leave you to it.
+2360 [N] There is... one thing. But I can hardly say it.
+2361 [P] Go on, you can tell me.
+2362 [P] Never mind. Let me ask you about something else instead.
+2363 [P] Sorry, I have to go. Goodbye.
+2390 [N] I want to give Hank somethin'. A gesture, like. But I lose my nerve every time I get near him. I can't do it myself.
+2391 [P] You want me to bring it to him for you?
+2392 [P] What did you have in mind?
+2420 [N] Would you? I fixed up a fine set of armor, best work these old hands ever turned out, so a man like Hank could walk the Post safe. Take it to him. Don't say it's from me. Just let him have it.
+2421 [P] Of course. I'll see he gets it.
+2450 [N] A set of armor. The finest work I've ever done. But that ain't the point. The point is I can't face him. Will you carry it for me?
+2480 [N] [She presses a bundle into your arms.] Here. Just... don't let him laugh at it. And don't tell him it was me. Not yet.
+2481 [P] I'll handle it with care. Anything else?
+2510 [N] That's everything. Thank you.
+2511 [P] Consider it done, Betty.
+2540 [N] Go on, then. Before I change my mind.
+2541 [P] Alright. Can I ask you something else before I go?
+2542 [P] I'll go do that now. Goodbye.
+2570 [N] After what you did for me? Come see me anytime.
+2571 [P] Thanks. When's a good time?
+2572 [P] On second thought, can I ask you about something else?
+2600 [?] I already told you, silly, anytime. Come find me whenever you're passin' through.
+2601 [P] Alright. Can I ask you something else in the meantime?
+2602 [P] Thanks, I'll do that. 'Bye for now.
+2630 [N] Give it a day or two, let me work up my nerve with Hank. Then come see how it went.
+2660 [N] What can I do for you?
+2661 [P] Is there anything I can do to help you with Hank?
+2662 [P] Can I have a look at your trade goods?
+2663 [P] Mind if I check on how things are going with Hank?
+2664 [P] Actually, there's nothing I need right now, thanks.
+2690 [N] Told you I was the best. Come back when your hide needs mendin'.
+2691 [?] You're worth every cap.
+2692 [?] Thanks. Have you got time to talk about something else?
+2693 [P] That did it for me. Thanks, Betty, I'll be going now.
+2720 [?] Yeah. I reckon so.
+2721 [?] Sorry, that must still be a sore subject. Can I talk to you about something else?
+2749 [N] Yeeash, 300 pounds of green muscle and only one brain cell. Here to trade for armor with Betty, one of the best? Then let's strike a deal. Otherwise, no lollygagging.
+2750 [N] Yeeash, a smoothskin. Here to trade for armor with Betty, one of the best? Then let's strike a deal. Otherwise, no lollygagging!
+2751 [P] Straight down to business? Alright.
+2752 [P] Sorry, don't want to trade.
+2753 [Pd] We haggle waggle.
+2754 [Pd] Sorry, no haggle waggle.
+2800 [N] Three days. Three days, an' Hank ain't said one word about it. Not a nod, not a look. Did you even give it to him?
+2801 [P] Er, not yet. I still have it. I'll take it to him now.
+2802 [P] No. I kept it.
+2803 [N] Then go. Now. Before I lose my nerve for the both of us.
+2804 [P] Okay, okay. I'm going.
+2806 [N] Course you did. Best work these old hands ever turned out, an' it's walkin' round on *your* back. I shoulda known better than to trust you with anything that mattered. Buy somethin' or get out!
+2807 [P] Betty...
+2810 [N] He's wearin' it. Walks the Post in it like he was born in the thing. He don't know it was me... an' that's alright. For now. *ahem* Well? What do you want?
+2811 [P] Yeah. He looks good in it.
+2815 [N] You *told* him?! He came by. Said thank you. Said it proper, lookin' me right in the eye. A hundred years, an' nobody ever looked at me like that. Don't you dare tell nobody I said that.
+2816 [P] Your secret's safe with me.
+2821 [Pd] Still got it. Me take it now.
+2822 [Pd] Me keep it.
+2823 [Pd] Me go.
+2824 [Pd] Sorry.
+2825 [Pd] Okay. Bye.
+6100 [P] There's more to it than that, isn't there? What's really holding you back, Betty?
+6110 [N] Her. Jillian. That smoothskin Hank keeps. Long as she's under his roof, breathin' and battin' those eyes, I don't stand a chance an' I know it. A pretty little slave girl I ain't allowed to touch.
+6111 [P] And if Jillian weren't in the picture anymore? Let me see what I can do, Betty.
+6112 [P] That's rough. Let me ask you something else.
+6113 [P] I've heard enough. Goodbye, Betty.
+6120 [N] You'd... you'd do that? For me? Hank won't give her up easy, mind. He's soft on that girl. But he's a tradin' man to his bones. Everything's got a price with Hank. Go work on him. An'... thank you.
+6121 [P] Leave it to me. I'll go talk to Hank.
+9800 [Pd] [Don't run along. Sit on the step and watch her work.]
+9801 [N] [You sit down on the step of the truck with your bottle cap and watch her work.] // [Betty grumbles for a bit, then gets on with a rivet. She talks while she works, mostly to herself: the leather, how nobody in this valley knows metal from tin, a hide the caravan cured so badly last month she could have wept.] // ...an' I says to Hank, I says, you'd not let a hide go out like that, an' he give me that look he does an' said Betty, you'd argue with the weather, an' I laughed like a damn girl an' had to go behind the truck... // [She stops. Her hands go still on the rivet, and she looks at you very hard, waiting for the little smile, the *ohhh, is that how it is*.] // [You are looking at the rivet. You want to know how it works.]
+9802 [Pd] How do you make it go in like that?
+9803 [N] [A pause.] // [Then Betty lets out a breath she has apparently been holding for about eleven years, and shows you the rivet, and explains it at some length, and her voice is not the voice she uses on smooth skins.] // [And a bit later, without any run-up at all:] // I'm soft on him. // [She says it to the rivet.] Hank. I'm soft on Hank, an' I have been since before the wall went up, an' everybody at this post knows it exceptin' the one, an' he's soft on that poor woman he keeps, an' there it sits. // [She turns the piece over.] I have never once said that out loud. Not to Marty, not to Florence, not to my own self. Because sayin' it makes it a *thing*, an' a thing gets passed round, an' it'd get to him, an' then I'd have to watch him be kind about it. // [She glances at you.] // Sayin' it at you ain't sayin' it. It goes in an' it stops there, don't it. It don't come out the other side an' walk round the yard. // [She goes back to the rivet, and she is almost cheerful.] // Right. You come an' sit on that step whenever you like, an' I'll do the talkin', an' you needn't understand a word. // ...I'm soft on him. // [She says it again, just to hear it, and nothing whatsoever happens, and that is exactly what she wanted.]
+9804 [Pd] Okay. Me will come back and sit.
+9805 [Pd] Me want to trade.
+7300 [P] The Endless Walk?
+7301 [N] Stripped bare, clothes and caps and all, and marched off into the wastes. Nobody's ever walked back, far as I know. So no. She breathes. Lucky her.
+9950 [Pd] Hi, Betty. Me want ask thing.
+### reborn |  =  | пол по прототипу: ?
+100 [D] You see a Born Ghoul, its scars too neat to be radiation's doing. It watches you coldly.
+200 [N] Belle wastes herself talking to smooth-skins. Measles plays his little games with them. Whatever you are, you are not worth my breath. Move along.
+201 [N] Still here. Still nothing to me. Go.
+202 [P] [Leave it be.]
+900 [N] Not now. Not you. ...go somewhere else. Seriously. Go.
+901 [Pd] Okay. Bye.
+### rebornrv |  =  | пол по прототипу: ?
+100 [D] You see a Born Ghoul like Measles and Belle, its scars too neat to be radiation's doing.
+### recaius | Caius Drusus = Кай Друз | пол по прототипу: ?
+100 [D] You see a broad man in a heavy environmental suit, with a big handgun.
+101 [D] It's Caius Drusus, the Legion slaver.
+102 [D] You see a man wearing an environmental suit like armor, a big .45 on his hip.
+200 [?] - Starting conditions for the conversation with Caius -
+201 [?] - The player has never spoken to Caius before -
+202 [?] - The player has spoken to Caius before -
+203 [?] - The player has spoken to Caius and has made a good impression upon him. -
+230 [N] Yes? And what the hell is it you want?
+231 [N] Well. What brings a live one to my pens?
+232 [+/P] Well met. My name's
+233 [+/P] . What is it you do here?
+234 [P] Aren't you the most imposing thing I've seen in fifty miles? What's *your* name, soldier?
+235 [P] Hello. What's your story?
+236 [P] How about you take a long march without your Rad-X, you slaving pig?
+237 [Pd] Who you, big man?
+238 [P] Sorry, I can't stop to talk. I'll see you around.
+260 [+/N] Well met,
+261 [+/N] . I am Caius Drusus, Centurion of Caesar's Legion. It is a rare pleasure to meet a civ-il-ized face out here among the savages and the rot. This is the Reservation's slave market, and, Caesar forgive me, it is I who supply it.
+262 [N] Well met, woman. I am Caius Drusus, Centurion of Caesar's Legion, and the pleasure is mine. This is the Reservation's slave market, and, Caesar forgive me, it is I who keep it stocked.
+263 [P] Good to meet you too, Caius. Can I have a look at your stock?
+264 [P] Caesar forgive you? You take no pride in this posting? What's wrong with it?
+265 [P] What can you tell me about the Reservation?
+266 [P] What can you tell me about the Legion?
+267 [P] Well, good fortune to you. I haven't all day to stand and talk. Be seeing you.
+290 [N] The name is Caius Drusus. I run the Legion's slave trade in this region.
+291 [P] Do you have any stock for sale?
+292 [P] What can you tell me about your supply runs?
+293 [P] I see. Goodbye.
+320 [N] Now you speak my language. Indeed I do. You wish to inspect them?
+321 [P] Yes.
+322 [P] No. Goodbye.
+350 [N] Now, my cohort works the country between the Reservation and the Legion's holdings to the east.
+351 [P] There are two slave boys down on Sub-Level 1 who want out. Would you take them east with your column?
+352 [P] What can you tell me about the Legion's holdings?
+380 [N] You again. What is it you want?
+2732 [N] Word has reached Mars' Glory about you, degenerate. They say you free the Legion's property and spill the Legion's blood. Caesar keeps a cross for men like you. Speak, and pray I don't decide to send you to it.
+2733 [N] Ah, a fellow servant of the trade. Your name is spoken with respect at Mars' Glory, and Caesar rewards those who keep his pens full. Speak freely, friend. What business brings you?
+381 [P] Can I look over your stock?
+382 [P] I need to ask you about something.
+383 [P] Listen. I've been talking to the ghouls, and they say you've been gouging the Reservation on your prices. Badly.
+384 [P] Piss off, you jumped-up legionary.
+385 [P] Just saying hello. See you around.
+410 [?] You return,
+411 [?] . What is it you need?
+412 [?] Caius. Can I look over your stock?
+413 [?] Caius. I need to ask you about something.
+414 [?] Caius. Just passing through. See you around.
+440 [N] I beg your pardon?
+441 [Pd] Hee hee!
+442 [Pd] *Leave*
+470 [N] By Caesar's beard. Has this creature no keeper?
+471 [Pd] You look after me?
+500 [N] I do *not* help you. You will go the hell away. *Now.*
+501 [Pd] *Sob*
+502 [Pd] *Blow raspberry*
+530 [N] Who in Caesar's name are these two you speak of?
+531 [P] Rolf and Felix Baxter. Brothers. You don't know them?
+532 [P] Forget them for now. Let me ask you a question.
+533 [P] Never mind. Goodbye.
+560 [N] No. Should I?
+561 [P] They're kept here in the Reservation, so I thought you might have seen them.
+562 [P] Uh, I don't know.
+590 [N] Well, I have not. They want moving east, do they? Why do they not come and ask me themselves?
+591 [P] I don't suppose they know you. I'm trying to help them, is all.
+592 [P] I doubt they get out much. And I'm not sure they can be trusted.
+620 [N] I do not haul untrustworthy cargo in a Legion convoy. Tell me more of them.
+621 [P] Two young ones. Both their parents are dead.
+650 [N] Then who are they?
+680 [N] I see. Nothing keeps them here, and they wish to be quit of this pit. I cannot fault them for that.
+681 [P] So will you take them east, next time your convoy runs?
+682 [P] I imagine you'll want paying if you agree to take them.
+710 [N] Of course. So long as they understand that passage with the Legion is bought, not begged. And it will not be cheap.
+711 [P] How much?
+740 [N] You know it.
+741 [N] You know it, woman.
+770 [N] Let me reckon it.
+771 [P] - WAIT -
+800 [N] Very well. Tell them the price is one thousand caps, for two head, and the risk of strangers in my column.
+801 [P] I'll pay it on their behalf. [Pay him.]
+802 [P] That's robbery. I'll pay half, or no deal.
+803 [P] I'll have to go and find that kind of coin.
+830 [N] Done, and the coin counted. Tell them to be at my wagons by dawn, three days hence. The column does not wait for stragglers.
+831 [P] Understood. Goodbye.
+832 [P] I don't know why I just did that. Goodbye.
+860 [N] Hmph. Very well. Half is better than nothing, I suppose.
+861 [P] [Pay him.]
+862 [P] Actually, forget it. Goodbye.
+890 [N] Half, then, and done. Tell them to be at my wagons by dawn, three days hence.
+891 [P] I'll do that. Goodbye.
+920 [N] You jest, surely. I am the one doing you the service, and taking the risk of two strangers in my column. One thousand caps. Take it or leave it.
+950 [N] You plainly haven't the coin, so cease wasting a Centurion's damn time.
+980 [N] Good fortune finding it. Be quick. The Legion does not stay in one place for long.
+981 [P] Forget the two of them for now. Let me ask you a question.
+982 [P] Thanks for the tip. I'll bear it in mind. Goodbye.
+1010 [N] My men? If you think it will do you any good.
+1011 [P] You don't sound overly fond of them.
+1012 [P] Okay, then maybe I'll ask you something else.
+1013 [P] I suppose not. Be seeing you.
+1040 [N] Her? Do not be fooled. See the decanus, there, Cassia. Sharp as a blade, and twice as eager to use it, would you not say?
+1041 [N] Her? Do not be fooled. Cassia, my second. A capable soldier, but her head is full of notions about how the Legion's business should be run. I daresay she fancies herself in a Centurion's cloak.
+1042 [P] Hm. Capable enough, I suppose.
+1043 [P] And the other one, the big one, there?
+1044 [P] So that's Cassia. Can I ask you about something else?
+1045 [P] Look, I have to be going. I'll see you around.
+1070 [N] So I thought, until I had served a season beside her. One of those who believes herself clever. It breeds ambition. I daresay she sees herself in my cloak.
+1071 [P] I see. Could I ask you about something else?
+1100 [N] Him? I never troubled to learn his name. The men call him the Bull. You can see why.
+1101 [P] What's his story?
+1102 [P] Well, no. Why's that?
+1103 [P] I suppose so. Can I ask you about another thing?
+1104 [P] I should get going. Bye for now.
+1130 [N] What of it? The man is a damn slab of muscle and little else!
+1131 [P] I take your meaning. So what's his story?
+1132 [P] Ha. Can I ask you about another thing?
+1160 [N] Before he came to me, they say he was an ordinary enough fellow. Then a raider's club caught him across the skull, out east. He went down hard and did not wake for two days.
+1161 [P] Go on...
+1190 [N] When he woke he was never the same. A sullen bastard to this day. You'll not get a word nor a smile out of the ox.
+1191 [P] It damaged him that badly?
+1192 [P] So that's the Bull. Can I ask you about something else?
+1193 [P] Much as I love a good story, I must be moving on. Goodbye for now.
+1220 [N] Just so. Which is why I let him near no drink nor chem while he serves under me. A rattled skull is a poor thing to gamble on twice.
+1221 [P] So that's your command. Mind if I ask you another question?
+1222 [P] If you can't abide your own men, you're a fool for keeping them.
+1223 [P] An honor to meet you all. I'd better get moving.
+1250 [N] This is the Legion's slave line, out of the Reservation. Did I not say as much already?
+1251 [P] What do you make of the Reservation?
+1252 [P] I suppose not. See you around.
+1280 [N] You don't know the Legion's holdings? Ha. Then I almost envy you your ignorance. Fortified camps, east of here, where Caesar's law is the only law. Whatever a soldier needs, he finds there.
+1281 [P] Could you tell me how to reach them?
+1282 [P] Look at the time. I'd better move along. See you.
+1310 [N] Now that will cost you. A hundred caps.
+1311 [N] Now that will cost you, woman. A hundred caps.
+1312 [P] Here's your coin.
+1313 [P] I'll pay half that and not a cap more.
+1314 [P] I could just ask someone else for free.
+1315 [P] Can you tell me about the Reservation instead?
+1316 [P] I need to sell something to raise the coin. Let's trade.
+1317 [P] Forget it. Let me ask you something else instead.
+1340 [N] Done. Attend, then. [He draws a map in the dust with his boot.] Here is the Reservation, where we stand. North lies that way, mind.
+1341 [P] Okay. With you so far.
+1370 [N] ...and here, to the east, the Legion's camps. And this, between the two, is the same damn road my column has trudged more times than I care to count.
+1371 [N] ...and here, to the east, the Legion's camps. And this, between them, is the same goddamn road my column has trudged more times than I can count. Forgive the soldier's tongue, woman.
+1372 [P] You're not happy on this line? What's wrong with it?
+1373 [P] Could I march with your convoy, next time it runs east?
+1374 [P] Most useful, thanks. Can I ask you a question about something else?
+1375 [P] Thanks. Time I got moving. Be seeing you.
+1400 [?] Nice try. A hundred caps, or no deal.
+1401 [?] Very well, here's your coin.
+1430 [N] Then go and ask them. I am no herald for hire.
+1431 [N] Then go and ask them, woman. I am no herald for hire.
+1432 [P] At least let me ask you about something else!
+1433 [P] You're a real bastard.
+1434 [P] Maybe I'll do that. Goodbye for now.
+1460 [?] What is this? You haven't even the coin! Away with you, beggar.
+1461 [?] What is this? You haven't even the coin! Away with you!
+1462 [?] Wait. I've something I could sell you. Let's trade.
+1490 [N] The Reservation? The sooner my business here is done and I am gone, the better.
+1491 [P] Why don't you like it here?
+1520 [N] The place is drenched in radiation. It takes its toll on those who live here, in case you had not noticed.
+1521 [P] No, I can't say I had noticed.
+1522 [P] If it's so radioactive, why do you come here at all?
+1523 [P] Radioactive? No one told me! Sell me some Rad-X, quickly!
+1550 [N] Hmm. Let us simply say you would be a fool to grow fond of anyone here. They tend not to last.
+1551 [P] That bad? I need to buy some anti-rad drugs off you, now!
+1552 [P] Can I ask you about something else?
+1580 [N] Do not trouble yourself over me. My men and I keep Rad-X enough. The Bull will not touch the medicine, so I crush it into his rations when he is not looking.
+1581 [N] Do not trouble yourself over me, woman. My men and I keep Rad-X enough. The Bull will not touch the medicine, so I crush it into his rations when he is not looking.
+1582 [P] What does the radiation do to the folk here?
+1583 [P] I'd best buy some off you, too. And quickly!
+1584 [P] What are the Legion's camps like?
+1585 [P] Can I talk to you about something else?
+1610 [N] Of course I am not cheap. Why in Caesar's name should I be?
+1611 [P] Aren't you worried someone else will undercut you?
+1612 [P] I don't know. Can I ask you about something else?
+1640 [N] No other trader dares this stretch. I hold the trade with these ghouls because no one else is fool enough to want it.
+1641 [P] Why? What's wrong with it?
+1642 [P] Well, at least business is good. Can I ask you another question?
+1643 [P] Well, enough. See you around.
+1670 [N] What's wrong with it, he asks. What is right with it, more like. The coin is fair enough, but by the gods, this is the dullest, deadest damn stretch of wasteland a soldier ever drew.
+1671 [N] What's wrong with it, she asks. What is right with it, more like. The coin is fair, but forgive the soldier's tongue, woman. This is the dullest, deadest goddamn stretch of wasteland I ever drew.
+1672 [P] It doesn't sound so bad if the coin is good.
+1673 [P] Sorry to hear it. Mind if I ask you about something else?
+1674 [P] Better dull than shot at. See you around.
+1700 [N] ...and the Reservation is dangerously irradiated.
+1701 [P] You've plenty of Rad-X; what's the trouble?
+1702 [P] I can imagine how that would keep other traders away.
+1730 [N] Ah, that's the least of it. Between us? The men Caesar saw fit to send me leave a damn great deal to be desired.
+1731 [P] Why not be rid of them and take on a better command?
+1732 [P] So why not request another posting? The Legion is vast, surely?
+1733 [P] Your men? Not the finest company, then?
+1734 [P] Look, I have to be going. See you around.
+1760 [N] Have you not been listening? For one, no other trader will come near the Reservation on account of the radiation.
+1761 [P] Then why not ask for a different route?
+1762 [P] Could you tell me about your men?
+1763 [P] Let me ask you about something else.
+1790 [N] Oh, there are other postings. But none pay the Legion so well as this one. I am a Centurion, but I am no fool for glory. This trade is fat enough to justify the tedium of coming here.
+1791 [P] And your men don't liven up the march?
+1792 [P] I see. Have you time for another question?
+1793 [P] Ah, that makes sense. I must be going now, though.
+1820 [N] You wish to march with the column, do you?
+1850 [N] I suppose we could manage you, should you try anything clever.
+1851 [P] Easy! I only want passage. I'll give you no trouble.
+1852 [P] Come to think of it, this may be a poor idea. I'll see you later.
+1880 [?] No. A soldier does not turn his back on a stranger in the wastes, as I'm sure you understand.
+1881 [?] I understand. Can I ask you about something else, though?
+1882 [?] Be like that, then, you bastard.
+1883 [?] Very well. Thanks anyway. Goodbye.
+1910 [N] Just as well. And should raiders come for the column, another pair of ready hands is never unwelcome.
+1911 [P] No trouble. I can handle myself in a fight.
+1912 [P] Sounds dangerous. I think I'll pass. Though I still need to ask you about something else.
+1913 [P] I've changed my mind, come to think of it. Goodbye.
+1940 [N] One more thing. Harbor no notion of pay. You guard the column, the column keeps you fed and breathing. That's the offer.
+1941 [P] Ha. Food and breathing. It's a deal.
+1942 [P] Hmm... I'll think on it. Can I ask you about something else?
+1943 [P] Dangerous and unpaid? I'll leave it. Speak another time.
+1970 [N] Good. Be here by dawn, three days hence.
+1971 [P] Understood. See you then.
+1972 [P] I'll be here. I've another question, if you don't mind.
+1973 [P] Actually, I've changed my mind. See you later, all the same.
+2000 [N] You'd do well to reconsider those words. Do not imagine I would hesitate to kill you.
+2001 [N] You'd do well to reconsider those words, woman. Do not imagine I would hesitate to kill you.
+2002 [P] My apologies. I don't know what came over me. Let me look over your stock and buy something, by way of apology.
+2003 [P] Fuck you!
+2030 [N] Bull. Kill this one!
+2031 [N] Bull. Kill her!
+2032 [P] Let's go!
+2033 [P] *gulp!*
+2060 [N] So the ghouls fancy they know the market better than a Centurion of the Legion, do they?
+2061 [P] I wouldn't say they think they know better, as such.
+2062 [P] Come on, you know your prices are extortion.
+2090 [N] So I charge above the odds? I see no competition hereabouts. What the hell is it to you, in any case?
+2091 [P] Look, I know you only price so high because you despise this posting...
+2092 [P] Let's just say I've an interest in it.
+2120 [N] Well, what then?
+2121 [P] They say your prices are far more than the Reservation can bear.
+2150 [N] Go on, I'm listening...
+2151 [P] Look at the larger picture. Your prices are strangling the trade here.
+2180 [N] You think so?
+2181 [P] I'll admit I'm no merchant, but yes, I do.
+2182 [P] The Legion's other lines are ripe with chances to grow your operation.
+2210 [N] Mm.
+2211 [P] All that waits for you here is an early grave, mourned by none but your gouged customers.
+2240 [N] And what would you have me do about it, since you know all the damn answers?
+2241 [P] Look to the other lines. They're not so stale and worn as this one.
+2270 [N] When you put it so... I suppose you have the right of it.
+2271 [P] I'm glad you agree. What do you say?
+2300 [N] Very well, I must break out of this rut... but I cannot simply abandon my post and go hunting new ground. It could take months, and I am not so rich as that.
+2301 [P] Suppose I asked around for you? I've a great deal of travelling to do.
+2302 [P] Well, I suppose you're stuck here, then. See you around.
+2330 [N] You would do that for me? That would serve me well.
+2331 [P] Maybe I could march east with your column and ask around while you do your business.
+2332 [P] No trouble. I'll ask around at my next stop. Can I ask you about something else?
+2333 [P] Actually, forget it. I'll be too busy. See you later.
+2360 [?] You've spoken to me of this already. Do not raise it again!
+2361 [?] No, listen, Caius. You really need to hear me out.
+2362 [?] You're right. Well, can I ask you about something else?
+2363 [?] Cantankerous bastard.
+2364 [?] Not my loss. Be seeing you.
+2390 [?] I *said* do not trouble me with that again, dammit!
+2391 [?] Caius, if you'll just give me a chance...
+2392 [?] Very well, my apologies. It was worth a try. Can I still ask you something else?
+2393 [?] Don't raise your voice at me, you thug.
+2420 [?] You are out of your depth, boy. Go tell it to someone who gives a damn.
+2421 [?] You are out of your depth, woman. Go tell it to someone who gives a damn.
+2422 [?] Well, can I ask you about something else?
+2423 [?] You've a smart mouth, Caius, and I've half a mind to shut it for you.
+2424 [?] *Shrug* Not my loss. Be seeing you.
+2450 [N] Talk in the wastes is not free. Fifty caps, and I'll tell you what you wish to know.
+2451 [N] Talk in the wastes is not free, woman. Fifty caps, and I'll tell you what you wish to know.
+2452 [P] I'll pay you half that.
+2453 [P] No deal. Be seeing you.
+2480 [N] This one is on the house.
+2482 [P] Can I ask you about your men?
+2483 [P] Where do your convoys run?
+2484 [P] Care to tell me why you're such a bastard?
+2485 [P] Come to think of it, we've covered everything. Thank you. Goodbye for now.
+2510 [N] Done. What do you wish to know?
+2540 [?] I could be selling my stock instead of talking to you. Fifty caps, or no deal.
+2541 [?] No offense, woman, but I could be selling my stock instead of talking. Fifty caps, or no deal.
+2542 [?] Fine. Here's your coin.
+2543 [?] Not if I must pay that much. Goodbye.
+2570 [N] Suit yourself. I am a busy man. Come back when you've something to sell, or something to buy.
+2571 [P] Now you mention it, let's see if we can do business.
+2572 [P] Come on, don't be such a miser. It's important you tell me what I need to know.
+2573 [P] Fine. I'll be off, then.
+2600 [?] If it's talk you want, go earn some coin until you can afford it.
+2601 [?] Let me sell you some of my gear.
+2602 [?] How about I beat it out of you?
+2603 [?] Fine. I'll be back.
+2630 [N] The Legion always has need of good stock, and coin for what it can use. Was there anything else?
+2631 [P] Whew. You sure aren't cheap.
+2632 [P] The ghouls told me you overcharge. They weren't joking!
+2633 [P] Thanks. Have you time to answer a few questions?
+2634 [P] I suppose you think it clever, charging prices like these.
+2635 [P] That did it for me. See you around.
+2700 [P] [Offer the holodisk.] I have a holodisk detailing a tribe called the Twin Mothers: fields, numbers, defenses, the works. Everything the Legion would need to take them whole. Name your price.
+2701 [N] Pacifists. Fertile land, and they will not raise a hand to stop us. You have handed Caesar a ripe plum. Here, take your caps, and know that a canyon full of the Bright Moon's children will wear the collar because of you.
+2702 [P] A pleasure doing business.
+2703 [Pd] [Hold out the holodisk.] Disk got tribe place on it. You want? You pay.
+2710 [P] Those slaves you've got tied up are dosed to the eyeballs: psycho, stimpaks, something to make them stand up straight for the sale. They'll be dead inside a week. Your buyer is paying top caps for corpses that don't know it yet.
+2711 [N] You have a good eye, and a big mouth. If that ghoul foreman hears you say what you just said, it costs me a very profitable arrangement, and it costs *you* nothing to keep walking. So I would rather pay a sharp-eyed stranger than kill one and draw a crowd. Name a number, and forget what you saw.
+2712 [P] Sensible. Name a fair one yourself, and I forget everything.
+2713 [P] No deal, centurion. The ghouls are going to hear all about it.
+2714 [N] A pleasure doing business with a practical person. The slaves die, Horatio buys more, and you and I never had this conversation. Vale.
+2715 [P] Never happened. [Leave.]
+2716 [N] Then you are a damn fool who has made an enemy of Caesar's Legion for a ghoul's gratitude. Run and tell your rotting friends, then. See how far your word gets you in there. But we are not finished, you and I.
+2717 [P] We'll see. [Leave.]
+2720 [N] An abomination, walking free. Were this Legion land you would already be burning on a pile. It is not, and I am a practical man. Speak your business, creature, and be quick about it.
+2721 [N] A ghoul. As if this damn rotting town needed one more. Caesar teaches that your kind are refuse, but even refuse carries caps, on occasion. What do you want?
+2730 [N] Half. You stand in my camp, among my column, and you offer me half. Understand what you have just told me. Your friends' lives are worth to you exactly one half of what I judged them worth. I will remember the figure. It will not be the one you pay.
+2731 [P] [Continue]
+900 [Pd] Okay. Bye.
+2900 [P] What became of the Baxter boys?
+2902 [P] ...Damn you, Caius.
+2903 [P] Sold? I paid for their passage!
+2910 [N] Delivered, both of them, and turned loose at the edge of our lands. The Legion has use for those who serve it well, and that includes keeping a bargain with you.
+2911 [N] The two strays? Sold at the eastern camps, at a fair price. They are strong, and the Legion has need of strong backs.
+2912 [N] And they had their passage. To the camps. Where else does a Legion column go?
+9000 [?] A slaver who introduces himself. That's a new kind of stupid, stranger.

@@ -1,0 +1,183 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bozar=Бозар; Brotherhood=Братство; Can=Банка; Chief Engineer=Главный инженер; City=Город; Dianne=Дайанна; Don't=Не пасс; Downtown Engineering=Центр, инженерный район; Downtown=Центр города; Gate=Ворота; Generator=Генератор; Good=Хорош; Leave=Выйти; MediMatrix Particle Composer=Композитор частиц MediMatrix; North Gate=Северные ворота; Otto=Отто; Pavel=Павел; Rim=Колёсный диск; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### hddeaden |  =  | пол по прототипу: ?
+102 [D] This is the body of one of the engineers from the Engineering Facility. Someone left it here in the open as a warning.
+### hddebris |  =  | пол по прототипу: ?
+100 [D] You see a heap of cannibalized construction debris.
+101 [D] You see a sagging shelf of debris on the dam face. It holds the toxic lake back.
+102 [D] [Four solid charges, wedged deep into the right seams, would drop this shelf into the dam face, and the dam with it.]
+103 [D] You put your shoulder into it. The debris doesn't so much as shift. You'd need explosives, not fingers.
+104 [D] That won't so much as scratch a pile this size. It'll take real demolition charges, C4 or dynamite.
+105 [D] "HEY! STEP AWAY FROM THERE!" One of the guards spots you at the debris and levels his rifle. So much for doing this unseen.
+110 [+/D] You wedge a charge deep into the debris. (
+111 [+/D] of 4 set.)
+120 [N] Four charges are seated in the load-bearing rubble, fuses trailing. All that's left is to decide how you light them, and whether you plan to be standing here when they go.
+121 [P] Rig a delayed detonator and slip away before it blows. [Rig it.]
+122 [?] Me set the slow-boom and run away first. [Rig it.]
+123 [P] No time for finesse. Set a short fuse and run for it.
+124 [Pd] Light it now and run! Run run run!
+125 [P] [Leave the charges where they are for now.]
+130 [D] You thumb the delay and walk toward the North Gate. You're most of the way up the access road when the first charge goes. Then the shelf gives way. Behind you, the Rim collapses onto the dam face and the dam breaks. A wall of green water swallows five years of Hoover Dam in under a minute. You don't look back.
+140 [N] Without the guards' bodies cooling and a calm hand, the longest fuse you can trust is about ten seconds. Ten seconds won't get you clear of a blast that drops a dam. You'd be setting a very expensive way to kill yourself, and everyone within a mile.
+141 [P] Some things are worth going out for. [Light the fuse.]
+142 [Pd] BOOM is worth it! Me press the button! [Light the fuse.]
+143 [P] ...No. Not like this. [Back away.]
+150 [D] The fuse burns down. You get three running steps before ten seconds is up. Then comes a white light and a wall of water, and that is the end of you and all of Hoover Dam.
+### hddgasn | Crimson Assassin = Багровый убийца | пол по прототипу: ?
+100 [D] You see a figure in Brotherhood colors.
+102 [D] You see scavenged Brotherhood armor on a hired killer, not a paladin.
+### hddgdec | Governor Dodge = Губернатор Додж | пол по прототипу: ?
+100 [N] Keep walking, friend. I'm a nobody wearing a somebody's face, same as the others. If a shot comes, it isn't meant for me... probably.
+101 [P] Right. Keep your head down.
+200 [F] They've shot the Governor!
+300 [D] You see a well-toned man in a suit.
+301 [D] You see another of the Governor's stand-ins, in the same suit and posture.
+400 [Pd] [Not the man. Wrong man. You wander off.] Bye, not-the-man.
+### hddgdodg | Nervous Aide = Нервный помощник | пол по прототипу: ?
+100 [D] You see a well-toned man in a suit.
+102 [D] He keeps fixing his collar and eyeing the rooftops. This stand-in likes being called Governor.
+200 [N] You're my detail? Good. Stay close. I am... that is, I'm standing in for the Governor. A body double, nothing more. Though I'll thank you to call me "Governor" all the same. Appearances. It's what separates a republic from a mob.
+202 [P] Who are you, really? Under the suit.
+203 [P] You're not a decoy at all. Your hands shake because it's your neck on the line. You're Dodge.
+206 [P] Save it. Stay behind me and keep moving.
+211 [N] Who am I? A clerk with a passing resemblance and a foolish sense of duty. They pulled me off a ledger in the Hall of Records this very morning. Terrifying work, this. I don't know how the real Governor sleeps at night. ...Very little, I'm told. Poor man.
+212 [P] Right. The Hall of Records. Keep walking.
+220 [N] Keep your voice down. Please. Yes. A frightened man is safest in a crowd of his own doubles. If they learn which one is real, I'm a dead man, and the Republic dies with me. So walk me to that table, friend, and let me be a nobody a little longer.
+221 [P] Then let's move, "nobody."
+230 [N] You can stop guarding the decoy now. There never was one. Joseph Dodge. Lieutenant Governor. The first face I've shown outside that monitor screen in years, and I showed it to you, because you kept me breathing long enough to sign. The others were the doubles. I was the man.
+231 [P] Then let's get you to that table.
+232 [P] Huh. You used me as bait and never said a word.
+240 [N] I did. Had I told you, you'd have guarded me carefully, obviously, and Ailis's shooter would have seen it in your posture from a hundred yards. I needed you to guard a nobody. I'm sorry for the deceit. I am not sorry to be alive. Come. Let's end this war before someone reloads.
+241 [P] Fine. The table's this way.
+250 [N] [He signs, and the Brotherhood's envoy signs beneath it.] The guns go quiet by nightfall. You asked me once for a real say in this city. There's a seat on the Council with your name on it, and the run of my armory besides. Take your pick.
+251 [P] [Take the Bozar.]
+252 [P] [Take the Gauss rifle.]
+253 [P] Well, thanks, but the peace is enough. Keep your guns.
+260 [N] The ink's long dry, and the Dam is quiet. Come by City Hall, the front door this time, not the monitor.
+261 [P] Thanks. I'll do that. Good day, Governor.
+300 [F] We... we made it.
+400 [Pd] [There are a great many words happening and none of them are for you. But the man is safe, and he is looking at you like he wants something, so you point at the paper and nod encouragingly.] Me don't know words. You do the paper thing. Me watch.
+401 [Pd] [You point at the biggest one.] Me want the *big* gun.
+402 [Pd] [You point at the shiny one.] Me want the shiny gun.
+403 [Pd] Okay. Bye, quiet man.
+9800 [Pd] Me no want a gun. Guns is loud.
+7100 [P] Great. If they start shooting, I'm using you as a sandbag.
+7101 [N] A sandbag. Yes. That is rather the idea, isn't it? I'd thank you not to sound so cheerful about it.
+### hddgenv |  =  | пол по прототипу: ?
+100 [D] You see a hooded man in Brotherhood robes.
+107 [D] You see Pavel, the Brotherhood's envoy.
+101 [D] This is the Brotherhood's envoy. He keeps one hand near the folder on the table.
+102 [D] You see a Brotherhood paladin in power armor.
+103 [D] The envoy's guard looks over anyone who comes near the table.
+104 [D] You see a leather folder with two sheets of paper in it.
+105 [D] It's the peace treaty. Most of it is water quotas and lists of prisoners. Nobody has signed it yet.
+106 [D] It's the peace treaty, signed by the Republic and the Brotherhood.
+200 [N] I'm here for the Governor. Last time they sat me in front of a screen and called it a meeting.
+201 [P] He's on his way.
+202 [P] Who are you?
+203 [P] Somebody wearing your armor just shot at us.
+206 [Pd] Boss man coming. Me bring him.
+210 [N] Pavel. I'm a scribe. The Elders talk, I write it down, and then I have to carry it past people with guns.
+211 [P] Okay, stay here. I'll bring him to you.
+220 [N] *Our* armor? I only brought the one man, and he hasn't moved. Go through their pockets. Somebody paid for this.
+221 [P] Yeah, I'll do that.
+230 [N] So that's what he looks like. Get him over here and let's sign, before somebody else starts shooting!
+231 [P] I'll talk to him.
+232 [Pd] Me get him.
+240 [N] Both copies are signed. Now I just have to get mine home.
+241 [P] Well, have a safe trip.
+242 [Pd] Bye, hood man.
+300 [F] Talk to the scribe.
+301 [F] Keep your hands where I can see them.
+302 [F] Don't touch the folder.
+400 [D] The Brotherhood's envoy is dead. Nobody will sign a treaty today, and the war goes on.
+7100 [P] Shut your hole and get your pen out, you robed prick.
+7101 [N] The pen's right here. You're the one who's missing a Governor.
+### hddgsign |  =  | пол по прототипу: ?
+100 [D] The Governor's party moves out onto the Rim. Three men in identical suits, and only one of them the Republic can't afford to lose. Keep them moving. Keep them alive.
+101 [D] The Brotherhood's envoy is waiting at the table outside Milko's store, at the far end of the Rim.
+### hddianne | Dianne = Дайэнн | пол по прототипу: ?
+100 [D] You see a young NCR engineer.
+101 [D] You see Dianne.
+102 [D] You see a young, attractive woman in her late twenties. A small badge identifies her as Dianne.
+150 [F] Watch your step! Don't touch the wires.
+151 [F] All systems operational, maintaining peak efficiency.
+152 [F] Generator 3 online and humming smoothly.
+153 [F] Generator 6 operational, powering the entire facility.
+154 [F] Radiation contamination within acceptable parameters.
+155 [F] Filtrator Unit running at full capacity.
+156 [F] Operating at optimum capacity, maximizing resource utilization.
+157 [F] Yeah, listen to her purr...
+158 [F] Remember, hands off the controls. Safety first.
+159 [F] Purifier Unit online. I think.
+160 [F] Wishing you a safe and productive day ahead!
+161 [F] Apologies, I'm tied up with urgent tasks at the moment.
+162 [F] I'm rather swamped with work right now...
+163 [F] Please wait until after the ongoing test concludes.
+164 [F] It might be prudent to recalculate those factors...
+165 [F] Keep an eye out for any rodents near the generators. We don't need any mishaps.
+166 [F] Cleanser Unit's operational, maintaining pipeline cleanliness.
+167 [F] Refiner Unit's churning away.
+168 [F] Decontaminator Unit's fully functional.
+169 [F] Sanitizer Unit's up and running, maintaining minimum water purity standards.
+170 [F] Scrubber Unit's diligently performing its duty.
+171 [F] Sterilizer Unit's operational.
+172 [F] Purge Unit's engaged.
+200 [N] Can I help you with something?
+201 [P] You promised to go on a date with me if I saved the world. Well, here I am, the savior of the world.
+202 [P] What are you doing here?
+203 [P] Would you be interested in going on a date with me?
+204 [P] Please continue with your work. Goodbye.
+230 [N] Right now? Otto, Pierre and me are trying to crack the water filtration problem. Make the filtered water fit to drink.
+231 [N] I've been Otto's assistant here at Downtown Engineering.
+232 [P] How did you get involved in this project?
+233 [P] What's your impression of working with Otto?
+234 [P] Would you appreciate some assistance?
+235 [N] I'm the Chief Engineer here at Downtown Engineering.
+260 [N] Well, I was NCR Army before, 5th Engineering Company. After the mess at Burham Springs they sent me to help Otto. I've learned a ton from him, but this damn filtration problem is a tough nut.
+261 [P] How did you handle the transition from being a soldier to an engineer?
+262 [P] The Burham Springs incident?
+263 [P] Thank you for sharing.
+290 [N] The transition wasn't seamless. I was accustomed to following orders and completing objectives. Here, it's a different ball game. We're constantly problem-solving on the fly. It's demanding, but also rewarding. I enjoy my work.
+291 [P] Understood. Farewell.
+320 [N] Yes, he's an odd character, but he's got a good heart. He's a walking toolset, and that's quite a sight to see. He's taught me a lot and I've been able to apply my organizational skills to benefit our work. But Otto's sometimes a bit of a slob, I guess it comes with the age.
+321 [P] If Otto were to depart, would you be prepared to assume the role of Chief Engineer?
+322 [P] Thank you for making time to answer my queries. Goodbye.
+350 [N] Absolutely. I've learned a great deal from him, and although it would be a challenge, I'm confident I could handle the responsibility.
+351 [P] Appreciate your insight.
+380 [N] Sure! We could use the help. Otto'll be glad to hear it. Go talk to him.
+381 [P] Acknowledged. Farewell.
+410 [N] Burham Springs was a disaster for the Army. Seems like stuff blew up and let loose a bunch of burning gas.
+411 [P] Could you indicate Burham Springs' location on the map?
+412 [P] The NCR seems to be experiencing a series of setbacks, each surpassing the last. How much further can it decline? So long, suckers.
+413 [P] Wish I could see that in person. It must have been better than the pre-war fireworks. Anyways, I have to run.
+440 [N] Sure, but why would anybody go there on purpose? It's hell on earth. Maybe worse.
+441 [P] I'm quite adaptable. I'll investigate personally.
+470 [N] Thank you for the offer, but I'm already involved with someone else.
+471 [P] [Kneel down and beg her for a date.]
+472 [P] Disappointing. The good ones always seem to be taken.
+500 [N] Sir, get up. Please. My people are watching. Getting on your knees won't change my answer.
+501 [N] Ma'am, I implore you to stand. My colleagues are present. Your conduct won't affect my perception of you.
+502 [P] OK, what *would* make you change your mind about me then?
+503 [P] [Concede defeat, for now.]
+530 [N] Oh I don't know, maybe if you save the world. Yeah, that would make me go on a date with you. Save the world first and then come back for the girl.
+531 [P] Hmph! Is there any other condition? [Retreat while retaining some dignity.]
+532 [P] Marvelous, it's settled then! [Depart with a smug, turning back to blow a kiss.]
+560 [N] Oh dear, yes... about that. I made that remark to deter you permanently. I never imagined you'd *actually* save the world. Fate has a peculiar sense of humor, it seems.
+561 [P] [Extend your hand.] Milady, shall we? I've arranged a table for us at Pablo's.
+590 [N] Sure. I'm Dianne, by the way.
+591 [P] [Walk into the night with your date.]
+600 [N] You know what? You're sweet, and you are *years* too young for where this evening was headed. Walk me home and we'll call it a lovely dinner. [The night ends there.]
+601 [P] [Say goodnight.]
+300 [N] Aw. Can I help you, sweetheart? You look a little lost. Hoover Dam's a big, loud place, easy to get turned all around in. You just keep yourself out of trouble, now, and stay well clear of the soldiers when they're doin' their arguin'.
+301 [Pd] Nice lady. Bye, nice lady.
+29000 [P] How are the dam's power generators holding up? Could they run any better?
+29001 [N] Oh, a great deal better! They *turn*, but nobody's properly tuned them since before my time. There's honest power going to waste in there.
+29002 [P] All right, I'll take it to the Governor.
+29003 [P] Hm. I'll think on it.
+2950 [P] Doc Yuri's Auto-Doc needs a MediMatrix Particle Composer installed. Could you do it?
+2951 [Pd] Doc box broken. You fix?
+2952 [N] The Followers' Auto-Doc? I'd love a look at it! Tell Dr. Yuri I'll come by after my shift.
+7300 [P] Hm, could I tune them myself?
+7301 [N] If you've the head for the science and the machines, you could recalibrate them yourself. Governor Dodge has been after more output for years. Take it to him and he'll probably be over the moon.
+7100 [P] Then why haven't you tuned them, genius?
+7101 [N] Because I'm busy keeping the rest of this dam lit. *Genius.* Ask nicer next time and you might get a nicer answer.

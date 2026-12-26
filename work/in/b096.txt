@@ -1,0 +1,439 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Ailis McLafferty=Айлис Маклафферти; Ailis=Эйлис; All=Все; Brotherhood=Братство; Can=Банка; Canyon=Каньон; City=Город; Clean=Чист; Dave=Дэйв; Dead=Мёртв; Don't=Не пасс; Downtown=Центр города; Exit=Выход; Farmer Dave=Фермер Дэйв; Good=Хорош; Grand Canyon=Гранд-Каньон; Leave=Выйти; Level=Уровень; NCR Army Barracks=Казармы армии НКР; None=Нет; People=Люди; Play=Играть; Police Chief=Начальник полиции; Prisoner=Заключённый; Private Rock=Рядовой Рок; Raiders=Рейдеры; Ralph Peoples=Ральф Пиплс; Rhea=Рея; Rim=Колёсный диск; Rock=Камень; Ryan=Райан; Salty Sergio=Солёный Серхио; Science=Наука; Start=Старт; Tandi=Тэнди; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### hdralph | Police Chief = Начальник полиции | пол по прототипу: ?
+100 [D] You see an armored man wearing a "Hoover Dam Police Chief" badge.
+101 [D] You see Ralph, the tough-as-nails Police Chief.
+102 [D] You see a tall, somewhat lanky man with chiseled features and leathery, weather beaten skin.
+150 [D] Under the influence of alcohol or drugs. That's a violation of NCR law. You're going to sleep it off in a cell. Come along, and don't make this difficult.
+200 [N] Hello and welcome. I'm Hoover Dam Police Chief, Ralph. What brings you here?
+201 [P] Hoover Dam Police Chief?
+202 [P] Could you tell me more about this place?
+203 [P] I have some questions for you.
+204 [P] I'm here to stir up some trouble...
+205 [P] I have a crime to report!
+206 [P] Nothing, just checking to see if you're on your toes. Goodbye.
+207 [Pd] You're vewy hot!
+208 [Pd] Hughn!
+209 [Pd] Nuthin.
+230 [N] Hello again. What business do you have here this time?
+881 [N] Hello again. You keep your nose clean, and folks on this dam speak well of you. What do you need?
+889 [N] I know your reputation, and I don't care for it. No proof yet, but step out of line on my dam and you'll see the inside of a cell. State your business.
+231 [P] Tell me about the Hoover Dam Police.
+232 [P] Tell me about this place.
+260 [N] We're the Hoover Dam Police. We keep the peace around here.
+261 [P] What is this building? Is it a police station?
+262 [P] You think you're so tough? I could take on your pitiful rag-tag officers with one hand tied behind my back!
+263 [P] I see. And who are you...?
+264 [P] I wanted to discuss some matters with you...
+265 [P] You're doing a great job. Goodbye.
+290 [N] This is our headquarters. We receive reports from our officers here. We also have a small armory, detention cells, and an office for citizens who have business with us.
+291 [P] This is pathetic. You couldn't maintain order in a graveyard. Or a morgue.
+292 [P] Sounds a lot like a police station...
+293 [P] Nice, though a little bit claustrophobic. I think I'll just leave.
+320 [N] Sir, if you break the law, you'll be dealt with just like any other criminal! Carry on with your business and don't do anything stupid. Farewell!
+321 [N] Ma'am, if you break the law, you'll be dealt with just like any other criminal! Carry on with your business and don't do anything stupid. Farewell!
+322 [P] No need to get excited. I'll just leave you to your own macho problems.
+323 [P] Whoa, easy there. I just wanted to ask you something.
+324 [P] That's it, bitch. You just signed your death warrant.
+350 [N] What is it that you want to report?
+351 [P] Nothing. It was just a misunderstanding.
+352 [P] If I told you, they'd kill me. And maybe you too. I can't risk putting you in danger. I must go!
+353 [P] Pierre is a Brotherhood of Steel spy!
+354 [P] I think you're hot and intriguing!
+380 [N] Now listen here, we're as close as it gets to law and order in this dustbowl. Don't have all the training? Maybe, but not for long. The NCR's doing their damndest to whip us into shape. We're just a ragtag group of folks, see, citizens with a backbone, out here tryin' to uphold a semblance of law. We're the people. The people are us. You get that, and you get what we're trying to do here.
+381 [P] I see. And who am I speaking to...?
+382 [P] You still look like a fool to me, and I don't like fools...
+383 [P] The NCR? What about them?
+384 [P] What kind of training are you referring to?
+385 [P] Respect for the law? It seems like a rather peaceful community...
+386 [P] I think I've learned enough about the Hoover Dam Police for now. Goodbye.
+410 [N] I'm Hoover Dam Police Chief, Ralph Peoples. I oversee all the officers in Hoover Dam, except the NCR Rangers. It's a pleasure to meet you.
+411 [+/P] I'm
+412 [+/P] . Pleased to make your acquaintance. I have some questions for you...
+413 [+/P] , and I don't think that's important to you right now. What is important are my questions...
+414 [+/P] , and I'm one rough and tough son-of-a-bitch!
+415 [P] I'm known as the Prisoner, but I must be going.
+416 [P] [Walk away, showing disrespect.]
+440 [N] I once knew a Vault Dweller who thought he could disarm a plasma grenade with a screwdriver. You make him look like a Brotherhood of Steel Scribe.
+441 [Pd] Hah!
+470 [N] Why... thank you. It's always nice to receive a compliment, even from someone as special as you. Alright, now run along. If you get lost, just ask one of the officers for help.
+471 [Pd] Gheh!
+500 [N] That's cute, but you're not my type. Besides, I'm on duty.
+501 [P] Oh, darn...
+530 [N] Those NCR folks, they've been good for something, helping us sharpen up our shooting and throwing some light weapons our way. They've got this pipe dream, see, of making the wasteland something less than a hellhole, keeping the peace and all. But damn it, they're spread thinner than a coat of paint on a deathclaw. They're hunting for more boots on the ground, more warm bodies to carry a badge. Yet, they're tight-lipped, always playing their cards close to the vest. You'll find 'em holed up in City Hall, plotting and scheming in the shadows.
+531 [P] I already know all about the NCR. I've been working with them while you were still eating sugar bombs for breakfast, lunch and dinner. Let me ask you something else.
+532 [P] Let me ask you something else.
+533 [P] I see. I'll go talk to them.
+560 [N] The NCR's been pretty handy, I'll give 'em that. They've beefed up our small arms know-how, even got us dancing the deadly tango of martial arts. Every one of my officers now can throw a punch that'd make a super mutant think twice.
+561 [P] That kind of training. But I wanted to know something else...
+562 [P] I'd like to know more about that. I'll seek him out.
+590 [N] Sure, the Hoover Dam's a picture of calm, but don't you believe for a second any place is rid of crime completely. We got our own piles of poor and plenty of pissed-off folks, cooking up their share of petty mischief. Then there're these greenhorns from out of town, always looking to stir up a hornet's nest. And let's not forget those damn Brotherhood patrols, always poking their noses where they ain't welcome. Thank the stars, the NCR's got our backs in giving them the old one-two.
+591 [P] Let me ask something else...
+592 [P] You make a valid point... But I still don't know who you are, sir...
+593 [P] How sweet. You're just a puppet for the NCR. I'd like to see you try to push me around...
+620 [N] What else?
+621 [P] I'd like you to summarize your role once more.
+622 [P] I'd like to ask about the NCR.
+623 [P] I'd like to discuss officer training...
+624 [P] How did you end up here in Hoover Dam?
+625 [P] Nothing, I suppose. Goodbye.
+626 [P] I want to know how many bullets I can lodge in your brain before you die, you police swine!
+627 [P] How do you feel about the war?
+650 [+/N] Thank you for reporting this. But I know Pierre well and he's not a former Brotherhood Scribe. He and the engineers are on our side. They did so much for the NCR. So there's nothing to worry about. But don't mention this to Major Fleming. Old wounds, you know. Thanks for doing your civic duty,
+652 [P] My mistake then. Let me ask you something else.
+653 [P] Somehow, I feel like a fool now. Goodbye.
+654 [P] But he admitted. And there's evidence on his computer!
+680 [N] Drifted from one hellhole to another. Thought I'd never find a place to rest my boots until Governor Dodge came along.
+681 [P] It must've been tough out there on your own. How did you survive?
+682 [P] Alright, I have to go now. So long.
+710 [N] Out there you shoot straight, or somebody buries you crooked.
+711 [P] Is that why you agreed to be the police chief here?
+712 [P] How insightful. Let us finish our discussion some other time.
+740 [N] Partly. Dodge saw potential in this place, and I saw potential in Dodge. He needed someone to keep order, and I know a thing or two about that.
+741 [P] Tell me something else.
+742 [P] Well, thanks for sharing your story with me. Good luck.
+770 [N] War? Two sides arguing, and my deputies dig the graves. I worry it'll rip this place apart one day.
+771 [P] What will you do if the Hoover Dam community collapses?
+772 [P] That's grim. So long.
+800 [N] I'll do what I always do. Keep moving, keep surviving. There's always scum out there needs dealing with. But let's hope it doesn't come to that, eh?
+801 [P] We'll do what we can to prevent it.
+802 [P] Speaking of that, I better move on. Goodbye.
+830 [N] That's all anyone can ask, kid. But it ain't just about choosing sides. It's about protecting the home you've got. Keep that in mind, and you'll do alright.
+831 [P] Thanks for that. Goodbye.
+860 [N] If you say so. Yeah, we'll investigate. Eventually.
+870 [N] A super mutant. Well. Welcome to Hoover Dam. I'm Ralph, Police Chief. We keep the peace here for everyone, and I do mean everyone, so long as they keep it back. What brings you here?
+871 [N] A ghoul. Fine by me. Steer clear of the intakes and the Downtown's more excitable citizens, and we'll have no business together. I'm Ralph, Police Chief. What brings you here?
+880 [N] [The Police Chief salutes you.] I've kept the peace on this dam through riots, sieges and three currency changes. Never saluted anybody. The one who stopped the rockets gets the first. What do you need?
+882 [N] Your paperwork's a mess, flagged for a charge the file won't back. Wrong person, most likely. Far as the Dam's concerned, your slate's clean. Keep it that way.
+883 [N] Slaver, says your sheet. The Dam does business with worse, so I won't run you off, but I'll be watching. No chains change hands on my beat. Understood?
+884 [N] Ate a man. I've catalogued all kinds of trouble that cross this dam. That one still sits wrong. Keep to yourself.
+885 [N] Assault, and worse if the record's straight. I run a tight beat here. Start something and you'll learn how tight. We clear?
+886 [N] Thief, your file says. Everything worth stealing on this dam is behind a man with a rifle. Keep your hands to yourself and we won't have words.
+887 [N] Chem charges. Hell, half the dam runs on stims and worse. I don't care what you use. I care that you don't sell to my workers.
+888 [N] I read your sheet before you walked up. You've got a past. Most that come through the Dam do. Keep it civil under my watch and it stays a past.
+600 [Pd] Okay. Bye, hat man.
+890 [N] The Dam's got more trouble than it's got badges. You look like you can handle yourself.
+891 [P] Deputize me.
+892 [P] Not my line of work.
+893 [N] You're carrying my badge. Clean up the roads and your name grows. In here, there's always a shift that pays. What do you need?
+894 [?] I'll take the old sheriff's office.
+895 [?] Shut the office down.
+896 [P] Who's wanted these days?
+897 [N] [He pins a battered tin star to your chest.] There. You're a deputy of Hoover Dam. Don't make me regret it.
+898 [P] Right.
+899 [?] The old sheriff's office down the block's stood empty since Cooper caught a slug. It's yours now, Sheriff. It'll draw a salary long as you keep the door open and the peace kept. Come by to collect whenever.
+900 [?] Hand the keys back, then. Office is shut.
+901 [N] Standing paper's on three kinds of trash. Raiders, bandits and slavers. Put one down and folks out there learn your name. Bring one in alive and it builds faster, but you'll need the rank and the stomach to take him without finishing him. The caps come from the shifts you pull here in town.
+902 [P] That tin star on your desk, you hiring deputies?
+903 [N] Save it. I know what you get up to out past the checkpoints. And before you start lying to me, I'm not taking the badge back. Out here a body does what it must to keep eating, and I've hanged better men than you for less. The star stays on you. The paper still pays. But the day your name turns up on *my* side of the ledger, I'll come for you myself, and I won't be sorry about it. We understand each other?
+950 [P] You look like you value good information, Chief. I get around, and I hear things.
+951 [N] A snitch. Well. I've got four officers for a town this size, and everybody knows their faces. A stranger's ears go places a badge can't. Fifty caps a tip, out of the evidence budget, *if* it checks out, and *if* I didn't already know it. Lie to me once and we're done. What have you got?
+952 [P] There's a working still down in Baseline. The trogs rigged it to a shower line with filtration rejects. Rotgut by the jarful, no license, no inspection.
+953 [P] That drifter calling himself "Rick Thompson", out east on the Jericho road? Check your wanted sheets. That's Ryan, the Tibbets escapee with paper on his head.
+954 [P] You've seen the glassy eyes around town. I can tell you how the smooch gets in: the routes, the volumes, when the shipments move.
+955 [P] Crimson Caravan's books don't add up, Chief. Ailis McLafferty is running something crooked behind that ledger of hers, and I've seen enough of it to know where to dig.
+956 [P] There's more. You interested?
+957 [P] Uh, sorry, that's all I've got for now, Chief.
+958 [D] Chief Peoples now treats you as his trusted informant.
+959 [N] That's three for three that checked out. In this office, that makes you something rarer than an honest man. A useful one. [He lays a shotgun and shells on the desk, and a purse beside them.] Unclaimed and off the books as of now. The caps are yours too. Keep your ears where they've been, and this office stays open to you.
+960 [?] Trogs cooking shine through a shower line. If that's the worst Baseline gets up to, I'll count my blessings. But if that rotgut blinds somebody, it lands on *my* desk. I'll have the deputy chief send a man to look it over. [He pays you.] It checks out. Good ears.
+961 [?] Ryan. Well, I'll be damned... "Rick Thompson." I'll wire the marshals and the caravan posts. Mind, if you're chasing that bounty yourself, this changes nothing. Paper pays whoever brings him in. That's real work. Appreciated.
+962 [?] Routes and volumes! That's more than my precinct has put together in months. The Downtown boys won't act on it, and the town would riot if I burned the pipes in the Pits. But when the order comes down to move on this filth, it'll be *your* map we move by. It checks out.
+963 [?] McLafferty. I *knew* those books were crooked, and couldn't prove a line of it! This ties to an open case, so I'll say no more than this. Take what you've seen to Captain Stiller and the Governor's people, and see it through. Do that, and Hoover Dam owes you more than my evidence budget can pay. [He pays you anyway.] It checks out.
+29120 [P] [Pull a deputy shift: run the cells, walk the watch.]
+29121 [N] Good shift. Better than good. People are already asking who the new deputy is. [He pays you, plus a bonus.]
+29122 [N] Streets quiet, cells full. That's the job. [He pays you out.]
+29123 [N] Slow day. Nothing doing, but the peace held. [A few caps for your trouble.]
+29124 [N] That was sloppy. Prisoner slipped his cuffs in front of the block. That costs you, deputy.
+29125 [N] Paid rounds are done for today. Come back tomorrow.
+29126 [P] Haggle the day's rate first.
+29127 [+/N] Fine. An extra
+29128 [+/N] percent on the day rate. Earn it.
+29129 [N] Nope. You're too green to name your rate, deputy. Work some shifts first.
+29132 [P] [Hold court over a prisoner.]
+29133 [N] [A landmark judgment: the fines fill the coffers, and your name as the law grows.]
+29134 [N] [A sound session. The guilty pay, the innocent walk. The fines cover the costs and then some.]
+29135 [N] [A wobbly session: the case barely holds, and you recover only a fraction of what it cost to convene.]
+29136 [N] [A mistrial. The costs are gone and your name suffers.]
+29137 [N] Court costs money. You don't have it. Come back when you do.
+29138 [N] Court's done for today. Tomorrow.
+29140 [P] [Check the wanted board.]
+29141 [N] Board's empty. Nothing worth your time. Check again next time you're through.
+29142 [N] Take your pick. Dead or alive, it pays. A live one for the cells does more for your name. Good hunting.
+29143 [N] Take your pick. [He tosses you a set of steel cuffs.] And take these, for any you bring in breathing. Dead or alive, the bounty pays. But a live one in the cells does more for your name. Now go earn it!
+29150 [Pd] You need hitter? Me hit bad men.
+29151 [Pd] Me want star!
+29152 [Pd] Me do guard work.
+29153 [Pd] Who me go get?
+7300 [P] What's the work?
+7301 [Pd] What me do?
+7302 [N] Here's how it works. There's paper out on raiders, bandits and slavers. Put one down out on the roads and you build a name as a lawman. In town, I've always got a shift needs pulling. *That's* where the caps are. Interested?
+7100 [P] Fifty caps? Do your own snitching, Chief.
+7101 [P] A badge? Cops just get shot first.
+7102 [N] Yeah, they do. Mostly the ones who mouth off at the desk. You want the work or not?
+7520 [Pd] Me no want.
+### hdranger | Ranger = Рейнджер | пол по прототипу: ?
+100 [D] You see a person in dusty combat armor with a trenchcoat and gas mask.
+101 [D] It's still a well-armed stranger.
+102 [D] This person carries clean, well-polished weapons and wears some kind of badge on the chest.
+103 [F] We're looking for slavers. Seen any, stranger?
+104 [F] Greetings stranger. Sure hope you're not a slaver - for your own sake.
+105 [F] Nice meeting you, stranger. Don't mind us and there won't be any trouble.
+106 [F] We're the NCR Rangers - we make the world a better place. Just thought you'd like to know.
+107 [F] We're Rangers. Killing slavers is our business.
+108 [+/F] Damn, slave-lover. You're gonna die hard!
+109 [+/F] Shit - I warned you!
+110 [+/F] Your type ain't needed around here - so die.
+111 [+/F] Always the guns. Doesn't anybody just surrender anymore?
+112 [+/F] Well, that's it - open season!
+113 [+/F] Uh -- I'll go get reinforcements. Don't move!
+114 [+/F] "We can take 'em," she said. Sure!
+115 [+/F] Ow-ow-ow-ow-ow!
+116 [+/F] Crap! I'm out of here!
+117 [+/F] I'm not dying for this!
+118 [N] I see you got a tattoo there -- the mark of the slavers. You wouldn't be a slaver now, would you?
+119 [P] Yes.
+120 [P] No.
+121 [N] Too bad - for you. We're the NCR Rangers. Ever heard of us? We kill slavers.
+122 [N] You are such a lying sack of shit. Take 'em!
+123 [N] Greetings, stranger. We're the NCR Rangers. Who be you?
+124 [P] None of your business.
+125 [N] Say, I've heard that name. You're a Ranger, aren't you?
+128 [N] Fine, be anti-social. At least you're not a slaver. Goodbye.
+129 [N] Pleased to meet you, fellow Ranger. Keep your eyes clear for trouble. See you around.
+7520 [Pd] No tell you.
+### hdrhea | Rhea = Рея | пол по прототипу: ?
+100 [D] You see a dog.
+101 [D] You see Rhea, the Major's dog.
+102 [D] You see a kind-looking dog.
+### hdrim | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] The view from the Rim is stunning, with the mutant-infested lake stretching out on one side and the rugged river canyon on the other.
+200 [D] The scorch-marks by the door have been scrubbed, but not gone. The Battalion's killers came for your household and left as corpses. Word of it will travel.
+201 [D] Something is wrong at home. You were away when the Battalion's assassins came, and this time they got through. You count your household, and one is missing.
+### hdrimgrd |  =  | пол по прототипу: ?
+100 [D] You see an NCR trooper.
+101 [D] You see an NCR trooper stationed at Hoover Dam.
+102 [D] You see an New California Republic trooper.
+103 [?] The Dam's chasm is deeper even than the Grand Canyon.
+104 [?] Well, you sure found that out yesterday.
+105 [?] You mean when you kicked my cattle prod down the Rim and I had to use the elevator to get it back?
+106 [?] I didn't kick the damn thing, you dropped it. Get over it, butterfingers!
+107 [?] How about I kick your cattle prod and you go down?
+108 [?] I don't know. It looks pretty deep, and somehow I think you'd follow it.
+109 [?] But you'd have to go down anyway. You couldn't just afford to lose your favorite prod.
+110 [?] I'd make you go down for it.
+111 [?] But then, you couldn't be certain if I brought it back?
+112 [?] You're right. You'd probably get lost down there.
+113 [?] I didn't get lost yesterday. Guess I'm the "swift learner" type.
+114 [?] Well then, perhaps you should keep practicing. Hold your prod and stretch your arms in front of you...
+115 [?] Don't even think about it. Trick me once, shame on you. Trick me twice, shame on me.
+116 [?] Come on, I'm only trying to help you. A few more courses and you'll be a man!
+117 [?] No thanks, I'm man enough already. I've got a prod...
+118 [?] Oh yeah, and what the hell'd you do without it if you were attacked?
+119 [?] I'd manage. After all, I dispatched that rat yesterday...
+120 [?] Oh yeah. And you nearly broke your arm while at it.
+121 [?] That's one nearly too many. I'm doing just fine.
+122 [?] Just like when you ate those poisonous roots? I thought you were going to kick the bucket!
+123 [?] They looked just like those edible roots you had shown me earlier!
+124 [?] Face it, you don't know the first damn thing about survival.
+125 [?] That's because I lived in Shady Sands, you nitwit. I never even been out until I was 25.
+126 [?] Then you don't know what you're missing. The sun, the wind, the glowing sand...
+127 [?] At least I saw some electronic stuff. Like jukeboxes. Say, they look like the one you broke...
+128 [?] I don't remember any jukeboxes.
+129 [?] You know, the one you bought?
+130 [?] I didn't break it. It was broken before that.
+131 [?] Yeah, not before you pounded the crap out of it with a hammer.
+132 [?] Look, the salesman said it would make music. How else was I supposed to get any sound out of it?
+133 [?] Well, you're supposed to plug it in and... oh, never mind...
+134 [?] Yeah, whatever. Just keep an eye out for anyone suspicious and enjoy the view.
+135 [F] Halt! Who goes there?
+136 [F] Sir!
+137 [F] It's a pleasure to meet you, sir.
+138 [F] Sir, you may use the elevator. The area behind me is not accessible nor safe.
+139 [F] We're guarding the debris, sir. From strangers. And saboteurs.
+140 [F] Pssst! Don't pay attention to my companion, sir. A little retarded, that one is.
+142 [F] Ma'am.
+143 [F] It's a pleasure to meet you, ma'am.
+144 [F] Ma'am, you may use the elevator. The area behind me is not accessible nor safe.
+145 [F] We're guarding the debris, ma'am. From strangers. And saboteurs.
+146 [F] Pssst! Don't pay attention to my companion, ma'am. A little retarded, that one is.
+### hdrnggrl | Ring Girl = Девушка с ринга | пол по прототипу: ?
+100 [+/F] Round
+### hdrock | Private Rock = Рядовой Рок | пол по прототипу: ?
+100 [D] You see a clumsy guard.
+101 [D] You see Private Rock.
+102 [D] You see a guard guarding the staircase down. You see a guard whose armor doesn't seem to fit very well, and the helmet continues to fall over his eyes constantly. You see a guard so slow that it's nearly impossible to outsmart him, let alone establish communication.
+200 [N] Sir! This is the NCR Army Barracks. Can't let you through, sir.
+201 [N] Ma'am! This is the NCR Army Barracks. Can't let you through, ma'am.
+202 [P] Why not?
+203 [P] Identify yourself.
+204 [P] Allow me through, or things could get messy.
+205 [P] Understood. Farewell.
+230 [N] Sir, this is a high-security zone. Orders are orders. No password, no entry.
+231 [N] Ma'am, this is a high-security zone. Orders are orders. No password, no entry.
+232 [P] No worries, I know the passwords: "Citadel, Secret, 123."
+233 [P] Don't you trust your own kind?
+234 [P] Of course, I know the passwords. [Read the passwords from a restored paper.]
+260 [N] Those aren't the passwords.
+261 [P] Yes, they are. They changed them, and you're not informed.
+262 [P] My apologies, I misspoke.
+290 [N] Very well, you may pass.
+291 [P] Have a pleasant day.
+320 [N] What do you mean?
+321 [P] Would you trust your own family, like your mother, father, or sweet old grandma?
+350 [N] Yes, indeed.
+351 [P] And who else would you trust? Your uncle, perhaps? Do you even know what an uncle is?
+352 [P] And who else would you trust? Your aunt, maybe? Do you even know what an aunt is?
+380 [N] Well... An uncle is... An uncle!
+381 [P] We are family too; your father's sister's granddaughter was my mother's cousin, making me - your uncle.
+410 [N] U... Uncle?
+411 [+/P] Indeed! It's me, Uncle.
+412 [+/P] Wouldn't want to upset your dear uncle, right?
+440 [+/N] Uh... Of course, Uncle.
+441 [+/N] Please, go ahead.
+442 [P] That a boy!
+470 [N] Well... An aunt is... An aunt!
+471 [P] We are family too; your father's sister's granddaughter was my mother's cousin, making me - your aunt.
+500 [N] Aunt?
+501 [+/P] Yes, it's me, Aunt.
+502 [+/P] Wouldn't want to disappoint your dear aunt, would you?
+530 [+/N] Uh... Of course, Aunt.
+560 [N] I'm Private Rock Smith! They say I got my name because I'm as smart as a rock. But don't be fooled! I'm an immovable, rock-solid, guard!
+561 [P] What type of weapon are you carrying?
+562 [P] Well then, keep up the good work being a "rock."
+590 [N] This is Mrs. Smith! They only trust me with this damn gun because apparently "I'd end the war singlehandedly" with anything else.
+591 [P] Uh, OK. Can I pass now?
+592 [P] Uh, OK. Goodbye.
+620 [+/N] Hello, Uncle
+621 [+/F/N] Please, proceed.
+622 [P] Thank you, nephew.
+623 [+/F] Sir
+624 [?] Ma'am
+650 [+/N] Hello, Aunt
+680 [N] Seems you're even dumber than me. Fine, you can enter, but be cautious. These are the NCR Army Barracks - don't touch anything or wander off, or the forcefield might give you a hell of a nasty surprise. Remember, no touching, no eyesighting! What you see is what you forget! Alright, proceed!
+681 [Pd] Ooookey! Thank U!
+900 [Pd] Okay. Bye.
+### hds1c |  =  | пол по прототипу: ?
+100 [D] You have discovered Sub-Level-1-Classified. The area's structural integrity has been compromised, and there is murky, yellow-green water all over the floor.
+110 [D] The floodwater is gone and the breach in the wall is sealed with fresh ferrocrete. Followers engineers move between the consoles; the pre-war science lab has power again. Someone has strung a work-light over the old central computer.
+### hds1ccmp | Computer = Компьютер | пол по прототипу: ?
+102 [D] This appears to be the last operational computer in this flooded facility.
+105 [D] This is a Mach IV Computer hooked into the facility's mainframe.
+106 [D] It's not broken so there's nothing to repair.
+107 [D] It doesn't seem to be trapped.
+200 [N] [This seems to be the last operational computer in this flooded facility. The interface is unlocked for unrestricted use.]
+201 [P] [Access the facility's mainframe.]
+202 [P] [Leave it be.]
+230 [N] [A logo for something called "S1C" spins on the screen before being replaced by a glaring "ERROR" message.]
+231 [P] [Attempt to salvage any retrievable data.]
+232 [P] [Exit]
+260 [N] [You manage to uncover some data within the mainframe's database. You could transfer it to your computer's holodisk.]
+261 [P] [Copy entry "Project Chimera"]
+262 [P] [Copy entry "The Story of Hoover Dam"]
+290 [N] "'Project Chimera' data successfully transferred to a holodisk on computer 'Supervisor-S1C'."
+291 [P] [Return]
+320 [N] "'The Story of Hoover Dam' data successfully transferred to a holodisk on computer 'Supervisor-S1C'."
+264 [P] [Play back the facility's final security recording.]
+265 [N] [One surveillance file survived the flood, timestamped the night the bombs fell. The system offers to replay it.]
+266 [P] [Watch it.]
+267 [P] [Not now.]
+268 [P] [Unlock the laboratory fabrication suite and put the lab benches to work.]
+400 [D] S1C SECURITY ARCHIVE  //  10.23.2077  //  03:47:12
+401 [F] Quiet shift.
+402 [D] ...reactor nominal. Specimen holding sealed. All stations green.
+403 [F] PROXIMITY ALARM
+404 [D] 03:51:40  //  SUBLEVEL BREACH -- MULTIPLE CONTACTS
+405 [D] Hei Gui... they're inside!
+406 [D] They blow the specimen holding. And the viral vault beside it. Not theft. Spite.
+407 [F] GRAAAA--
+408 [D] 03:53:02  //  CONTAINMENT LOST
+409 [F] ISOTOPE SHIELDING FAILURE
+410 [D] 03:59:18  //  FLOOD PROTOCOL ENGAGED -- SEALING S1C
+411 [D] -- SIGNAL LOST --
+### hdscmpit |  =  | пол по прототипу: ?
+100 [D] The air is thick with the pungent smell of toxic chemicals seeping from the empty generator holes, amidst evident structural damage. You can hear sounds of movement in the darkness. You are not alone.
+101 [?] You inhaled toxic air.
+102 [D] The Scum Pits have fallen silent. Nothing hostile stirs down here anymore.
+120 [D] The Scum Pits are unrecognizable. Rows of hydroponics troughs run wall to wall under grow-lights, heavy with wheat and corn. Farmhands move between the rows. Farmer Dave got his farm.
+121 [D] The toxic holes are gone, sealed under welded steel plates, and the hydroponics rig is up. Pumps, troughs, and grow-lights, all wired in. No crops yet.
+122 [D] The worst of the mess has been cleared. Steel plates cap the old generator holes, the debris is hauled off, and the air no longer burns your lungs. The chamber is empty now, ready to be built out.
+103 [D] You pry a broad plate of chitin from the giant ant queen's carcass as a trophy.
+### hdscribe | Engineer = Инженер | пол по прототипу: ?
+100 [D] You see an engineer.
+101 [D] You spot someone dedicated to their tasks at the Engineering Facility.
+102 [D] You see a skilled engineer, fully engrossed in the work.
+200 [F] Research is like unraveling a captivating mystery to me. I find it truly fascinating.
+201 [F] Our focus lies in studying ancient technologies and striving to develop groundbreaking innovations.
+202 [F] These terminals could use some improvements. Perhaps relocating the display over here would be beneficial.
+203 [F] Will the universe continue its expansion, or will it eventually collapse upon itself? The cosmic future is an enigma.
+204 [F] Designing equipment, weapons, and supplies is a thrilling endeavor that keeps us on our toes.
+205 [F] Science! Nothing beats it.
+206 [F] Fun fact: The sun operates as a colossal nuclear reaction, although it differs from the fusion that brought about the downfall of the old world. It involves fission instead.
+207 [F] Did you know that a black hole is, in essence, a gateway to another universe? I've meticulously mapped it out on paper. It's unfortunate that space travel won't be feasible until long after my time.
+208 [F] Remarkably, the hydrogen atom consists of 99.9843425% empty space. Mind-boggling, isn't it?
+209 [F] Someday, time travel might become a reality, enabling us to rectify the catastrophe that befell our world in the past. Although it begs the question: If we were successful, would we still possess the motivation to journey back? My head starts to ache just contemplating it.
+210 [F] I'm quite fond of those antiquated books and magazines, but they've become increasingly scarce.
+211 [F] Knowledge is the ultimate source of power.
+212 [F] The written word holds more potency than any weapon.
+213 [F] Pierre is an exceptional colleague.
+214 [F] Apologies, but I'm currently on the verge of a potential breakthrough. I'm unable to engage in conversation right now.
+215 [F] Please refrain from disturbing me. I'm fully absorbed in finalizing my research.
+216 [F] Ah, fellow seeker of knowledge! What brings you to the realm of engineering today?
+217 [F] Curiosity seems to radiate from your presence. Is there a specific aspect of our work that piques your interest?
+218 [F] If you have any questions about our research or need assistance with technical matters, feel free to inquire. I'm here to help.
+219 [F] The pursuit of understanding is an eternal journey. Together, we unravel the mysteries of science and forge a brighter future.
+220 [F] Gears, circuits, the next discovery... that's what gets me up in the morning.
+221 [F] Our engineering prowess intertwines artistry and science, giving birth to innovation that shapes the very fabric of our world.
+222 [F] Let the winds of curiosity carry us to uncharted realms, where we unravel the secrets that lie hidden in the realm of possibility.
+223 [F] The collaboration between the brilliant minds within these walls ignites a beacon of progress, guiding us towards a future brimming with limitless potential.
+224 [F] Together, we are torchbearers of enlightenment, unraveling the mysteries of science and forging a brighter path forward.
+### hdsergio | Salty Sergio = Солёный Серхио | пол по прототипу: ?
+100 [D] You see a friendly person.
+101 [D] You see Salty Sergio, a merchant.
+102 [+/F] Nuts, bolts, wheels, spokes... Salty Sergio's got your buildin' needs covered!
+103 [+/F] Come on, I got cats to feed!
+104 [+/F] Concrete, rebar, and occasional wood - everythin' you need for buildin'!
+105 [+/F] From nails to nuts, Sergio's got the construction stuff you need!
+106 [+/F] Buildin' your dream shack? I got the goods to make it real!
+107 [+/F] Salty Sergio's: where every cap helps me feed my feline family members!
+108 [+/F] Don't let your plans crumble - stock up on solid supplies here!
+109 [+/F] Meow! My cats say you need some cement today!
+110 [+/F] From blueprints to bolts, I've got what you need to build BIG!
+111 [+/F] Helpin' you build a better house, one brick at a time!
+112 [+/F] Got a project? Get your materials here and keep my cats purrin'!
+113 [+/F] Sergio's shop: where sturdy supplies meet kittens!
+114 [+/F] I've got the materials you need to build!
+115 [+/F] Buildin' your raft, one plank at a time!
+116 [+/F] Don't let your dreams fall apart, shop at Salty Sergio's!
+117 [+/F] Got a hammer? I've got nails!
+118 [+/F] Sergio's specials: the best deals for the best builds!
+119 [+/F] Cats need food, and you need materials - let's barter!
+120 [+/F] Quality construction goods for every builder!
+121 [+/F] Nails, boards, and beams - everythin' you need for sturdy dreams!
+122 [+/F] Shop here!
+123 [+/F] Build your outhouse with the best!
+200 [N] Would you like to trade with Salty Sergio?
+201 [N] Hey there! It's really great that you dropped by. Would you like to trade some things with Salty Sergio?
+202 [N] Would you be interested in a little trade at Salty Sergio's?
+250 [P] That'd be good.
+251 [P] Sorry, have to keep on moving.
+252 [Pd] Yah. Me got stuff!
+253 [Pd] Me go.
+260 [N] Good tradin' with you. Good luck in your travels.
+261 [P] Bye.
+270 [N] Glad to have you back. Can I interest you in somethin' else?
+### hdshowr |  =  | пол по прототипу: ?
+100 [D] You see a shower fed by untreated dam water. The drain stinks, and the trogs won't touch it.
+101 [D] Since the scribes' filters went in, the shower runs clear. By Baseline standards, it's luxury.
+102 [D] A neat copper line taps the shower feed and snakes through the tiles toward the kin's still.
+103 [D] You strip down and wash. The water slicks your skin like machine oil and leaves it prickling. You feel cleaner, and worse.
+104 [D] You scrub under the clear, cold water until your skin glows. The dust, and some of the radiation, swirls away down the drain.
+105 [D] You wash up in the clear, cold water. No rads to rinse off today, just honest dirt. You step out feeling almost civilized.
+106 [D] You run a quick analysis of the spray. Heavy solvent load, dissolved metals, and a radiation count far past anything you would call bathwater. The trogs are right to keep clear of it.
+107 [D] You run a quick analysis of the spray. The scribes' filtration rig has done its work. Solvents trace, metals negligible. Clean enough to drink, though the kin would call that a waste of good pipe water.
+### hdstat | Statue = Статуя | пол по прототипу: ?
+100 [D] You see: Statue
+101 [D] There's a small plaque at the base. It reads, "To our President Tandi, the first victim of the NCR-Brotherhood war: When the world seems barren, let the fertile ground of your dreams yield the fruits of possibility. So it was with Tandi and her belief in the New California Republic."
+### hdstill |  =  | пол по прототипу: ?
+100 [D] You see a taped-up still fed off the shower through one grimy, discarded filter.
+101 [D] The trogs' still runs clean now, with two good filters and a gauge on the condenser.
+102 [D] A crate of full bottles sits by the clean-running still. It smells like real whiskey now.

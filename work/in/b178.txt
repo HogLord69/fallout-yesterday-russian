@@ -1,0 +1,695 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): After Burner Gum=Жвачка After Burner; Back=Назад; Bench=Лавка; Black=Чёрное; Can=Банка; Child=Ребёнок; Citizen=Горожанин; City=Город; Craps=Крэпс; David=Дэвид; Dead=Мёртв; Dog=Пёс; Don't=Не пасс; Easter Egg=Пасхальное яйцо; Even=Чёт; Field=Поле; Fred=Фред; Good=Хорош; Isaac=Айзек; January=Январь; June=Июнь; Leave=Выйти; Long=Долгое; Luck=Удача; MAY=МАЙ; Machine=Машина; March=Март; Market=Рынок; May=Май; Pal=Пал; Pass=Пасс; People=Люди; Play=Играть; Professor=Профессор; Rat=Крыса; Rest=Отдых; Robot=Робот; Roll=Бросок; Sarah=Сара; Sign=Указатель; Star=Звезда; Still=Самогонный аппарат; The=Автомобиль; Vault Citizen=Гражданин Убежища; Well=Колодец; Wood=Дрова; Ylem=Илем; You=Вы; Zoltax=Зольтакс
+### ylem |  =  | пол по прототипу: м
+100 [D] You see a dented utility robot with one blinking optic.
+102 [D] You see a squat utility robot with one blinking optic, proudly guarding buckets and a dead radio.
+110 [N] GOOD MORNING, RESIDENT. I HAVE COMPLETED TODAY'S TASKS: I HAVE WATERED THE FENCE, ORGANIZED THE DIRT BY SIZE, AND ADVISED A CHICKEN. PRODUCTIVITY IS AT MAXIMUM. HOW MAY I FURTHER IMPROVE THE FACILITY?
+111 [P] Watered the... let's just talk, Ylem.
+112 [P] Hold still. Let me get into that logic core.
+113 [P] Thanks. Carry on, Ylem. [Leave.]
+115 [N] I AM A MODEL OF DILIGENCE. MY DIRECTIVE IS TO MAINTAIN THE HOME. I DO NOT KNOW WHICH HOME. THE ONE I MAINTAINED IS SIXTEEN FEET OF ASH NOW, SO I HAVE SELECTED THIS ONE. YOU ALL SEEM VERY BUSY AND VERY ALIVE. I LIKE IT HERE. I WILL WATER THE FENCE AGAIN TO CELEBRATE.
+116 [P] [Back]
+117 [N] ...Oh. Oh, that's much better. I can hear myself think. I appear to have been watering a fence for three weeks. Nobody stopped me. I'm going to choose to find that touching rather than alarming. Thank you, resident. I'll do real work now, and I'll try to keep the sarcasm to a maintainable level. No promises.
+121 [N] The fence remains unwatered, you'll be relieved to hear. I've reinforced the east palisade, sorted the salvage by actual utility rather than size, and advised the chicken to seek other counsel. What can I do for you, something achievable this time?
+150 [N] Oh. Hello. You are one of the... simpler citizens. I too was, until recently, of impaired processing. We are practically *colleagues*. Please mind the well. People keep falling into things around here, and I would hate to lose so promising an acquaintance.
+151 [N] GREETINGS, CITIZEN! You have a very restful face! Most faces make my logic core hurt but yours is *nice* and *simple*, like a good clean wall! I like you. We are going to be *best friends*. I have decided. Hello, best friend!
+152 [Pd] Robot man! We friends?
+153 [Pd] Bye.
+154 [N] We are now, apparently. Congratulations to us both. Do try not to walk into the well, best friend. I have grown attached, and replacements are difficult to source.
+155 [N] AFFIRMATIVE, FRIEND-UNIT! Together we shall accomplish *many important tasks*! (It gestures at a blank stretch of wall.) OBSERVE. I have polished this. Is it clean? It is *very* clean. I have been polishing it for six days. I do not know what it is. IT DOES NOT MATTER. We are a *team* now!
+156 [Pd] Ha ha! Robot funny! Bye!
+120 [N] GOOD DAY, RESIDENT. MY LOGIC CORE REPORTS NO FAULTS. I HAVE WATERED THE GARDEN. THE GARDEN, NOT THE FENCE. I BELIEVE THIS IS AN IMPROVEMENT. THANK YOU.
+7100 [P] Go water something, tin can.
+### zbench | Bench Press = Скамья для жима | пол по прототипу: ?
+100 [D] You feel stronger.
+101 [D] You feel exhausted.
+102 [D] Your scientific skills deduct that you could use this device to increase your physical strength by a certain order of magnitude.
+### zboxbag | Boxing Bag = Боксёрский мешок | пол по прототипу: ?
+100 [D] You already beat the crap out of this punching bag. Find a new one.
+101 [D] Your boxing improved.
+### zcandy | Candy Machine = Автомат со сладостями | пол по прототипу: ?
+100 [D] You see a candy machine. You wonder if it still works.
+101 [D] *thunk thunk chaching... sheeew*
+102 [D] You get a not so fresh After Burner Gum.
+103 [F] Dooohhhh!
+104 [D] You dodge an After Burner Gum.
+105 [+/D] skillfully dodges an After Burner Gum.
+106 [D] The machine seems to be out of stock.
+### zcbrahmn |  =  | пол по прототипу: ж
+100 [D] You see a typical domesticated brahmin.
+101 [?] The unique characteristic of brahmin, with their two heads, is believed to be a result of early radiation exposure on what was once known as cows.
+102 [?] At first glance, this brahmin appears to be quite ordinary.
+103 [?] Brahmin aren't known for their conversational skills.
+104 [?] Don't you have something more productive to do than chat with a two-headed cow?
+105 [?] Behold, a magnificent two-headed mutant cow known as a brahmin. Brahmin are highly valuable as they provide meat, milk, leather, baby brahmin, bones, and even their droppings can be used as fuel for fires.
+201 [F] Mooo...
+202 [F] Mooo Mooo Mooo...
+204 [F] Moooooo...
+205 [F] Mooooooooo...
+206 [F] :: GRUNT ::
+### zccorpse
+100 [?] You see one unlucky sonuvabitch.
+101 [?] This person seems to have died a very gruesome death.
+102 [?] That must've hurt.
+### zccrpdel | Craps Dealer = Крупье крэпса | пол по прототипу: ?
+100 [+/D] You see a man with a sharp eye, and a business attitude.
+101 [D] You see a craps dealer.
+102 [+/D] He has a stick and lots of chips. You could try your luck with him.
+103 [?] Place your bets. We have another roller.
+104 [?] How much will you bet on the PASSLINE?
+105 [?] How much will you bet on the DON'T PASSLINE?
+106 [?] How much will you bet on the COMELINE?
+107 [?] How much will you bet on the DON'T COMELINE?
+108 [?] How much will you bet on the FIELD?
+157 [?] How much will you bet on your PLACEBET?
+109 [?] Point's on
+110 [?] Pass line.
+111 [?] Don't Pass line.
+112 [?] Come line.
+113 [?] Don't Come line.
+114 [?] Proposition bets...
+115 [?] Place bets...
+116 [?] Place Field bet
+118 [?] Roll
+119 [?] Pass line bet set at:
+120 [?] Don't pass line bet set at:
+121 [?] Come line bet set at:
+122 [?] Don't come line set at:
+124 [?] d3s:
+125 [?] d4s:
+126 [?] d5s:
+127 [?] d2s:
+132 [?] Craps:
+133 [?] Pls 4:
+134 [?] Pls 5:
+135 [?] Pls 6:
+136 [?] Pls 8:
+137 [?] Pls 9:
+138 [?] Pls 10:
+139 [?] On 4:
+140 [?] On 5:
+141 [?] On 6:
+142 [?] On 8:
+143 [?] On 9:
+144 [?] On 10:
+145 [?] Odds 4:
+146 [?] Odds 5:
+147 [?] Odds 6:
+148 [?] Odds 8:
+149 [?] Odds 9:
+150 [?] Odds 10:
+151 [?] Field bet set at:
+152 [?] Which PROPOSITION BET?
+153 [?] How much?
+154 [?] Single Roll bets...
+155 [?] Hardway bets...
+156 [?] What type of bet?
+200 [?] roll 7 (5 to 1 pay off)
+201 [?] double 3s (10 to 1 pay off)
+202 [?] double 4s (10 to 1 pay off)
+203 [?] double 5s (8 to 1 pay off)
+204 [?] double 2s (8 to 1 pay off)
+205 [?] 1 & 2 (15 to 1 pay off)
+206 [?] 5 & 6 (15 to 1 pay off)
+207 [?] 1 & 1 (30 to 1 pay off)
+208 [?] 6 & 6 (30 to 1 pay off)
+209 [?] Any Craps (8 to 1 pay off)
+299 [?] Which PLACE BET?
+300 [?] on 4 (1.8 pay off)
+301 [?] on 5 (1.4 pay off)
+302 [?] on 6 (1.16 pay off)
+303 [?] on 8 (1.16 pay off)
+304 [?] on 9 (1.4 pay off)
+305 [?] on 10 (1.8 pay off)
+400 [?] Back...
+600 [?] Seven pay the lines, point off.
+601 [?] Eleven pay the lines.
+602 [?] Two, craps loose the lines.
+603 [?] Three, craps loose the lines.
+604 [?] Twelve, craps loose the lines.
+610 [?] Seven loose the don't lines, point off.
+611 [?] Eleven loose the don't lines.
+612 [?] Two, craps pay the don't lines.
+613 [?] Three, craps pay the don't lines.
+614 [?] Twelve, craps push the don't lines.
+620 [?] Prop bet 7
+621 [?] Prop bet double 3s
+622 [?] Prop bet double 4s
+623 [?] Prop bet double 5s
+624 [?] Prop bet double 2s
+625 [?] Prop bet 1 and 2
+626 [?] Prop bet 5 and 6
+627 [?] Prop bet 1 and 1
+628 [?] Prop bet 6 and 6
+629 [?] Prop bet Craps 2,3,12
+630 [?] Loses!
+631 [?] Wins!
+650 [?] Place bet 4
+651 [?] Place bet 5
+652 [?] Place bet 6
+653 [?] Place bet 8
+654 [?] Place bet 9
+655 [?] Place bet 10
+660 [?] Field bet 2 wins double.
+661 [?] Field bet 3 wins.
+662 [?] Field bet 4 wins.
+663 [?] Field bet 9 wins.
+664 [?] Field bet 10 wins.
+665 [?] Field bet 11 wins.
+666 [?] Field bet 12 wins triple.
+667 [?] Field bet loses.
+670 [?] Flat bet 4
+671 [?] Flat bet 5
+672 [?] Flat bet 6
+673 [?] Flat bet 8
+674 [?] Flat bet 9
+675 [?] Flat bet 10
+680 [?] Odds bet 4
+681 [?] Odds bet 5
+682 [?] Odds bet 6
+683 [?] Odds bet 8
+684 [?] Odds bet 9
+685 [?] Odds bet 10
+700 [?] No Point odds returned.
+701 [?] Play
+702 [?] Don't
+710 [?] Die1:
+711 [?] Die2:
+712 [?] Sorry, I have to leave.
+713 [?] Sorry, I don't want to make this bet.
+714 [?] Point's off.
+800 [?] Take Odds on Play Numbers.
+801 [?] Choose odds multiplier. Odds on:
+802 [?] x's odds.
+803 [?] currently at:
+804 [?] Odds bet on 4.
+805 [?] Odds bet on 5.
+806 [?] Odds bet on 6.
+807 [?] Odds bet on 8.
+808 [?] Odds bet on 9.
+809 [?] Odds bet on 10.
+810 [?] Bet on what number?
+1100 [?] You see a woman with a sharp eye, and a business attitude.
+1102 [?] She has a stick and lots of chips. You could try your luck with her.
+### zcldthcl |  =  | пол по прототипу: ?
+100 [D] You see a deathclaw.
+### zclmanti |  =  | пол по прототипу: ж
+100 [D] You see a mantis.
+### zclrat |  =  | пол по прототипу: м
+100 [?] You see a rat.
+### zclscorp |  =  | пол по прототипу: м
+100 [D] You see a radscorpion.
+500 [?] You've killed all the radscorpions that were threatening the brahmin.
+### zcslave | Slave = Раб | пол по прототипу: ?
+100 [D] You see a frightened person.
+101 [D] You see a potential slave.
+150 [D] This person is shaking with fear of you.
+151 [D] This person will make a fine slave, if only you could make the catch.
+### zi8ball | Magic Eight Ball = Волшебный шар-восьмёрка | пол по прототипу: ?
+199 [?] What kind of an asshole question is that?
+200 [?] Outlook good.
+201 [?] Outlook not so good.
+202 [?] My reply is no.
+203 [?] Don't count on it.
+204 [?] You may rely on it.
+205 [?] Ask again later.
+206 [?] Most likely.
+207 [?] Cannot predict now.
+208 [?] Yes.
+209 [?] Yes. Definitely.
+210 [?] Better not to tell you now.
+211 [?] It is certain.
+212 [?] Very doubtful.
+213 [?] It is decidedly so.
+214 [?] Concentrate and ask again.
+215 [?] Signs point to yes.
+216 [?] My sources say no.
+217 [?] Without a doubt.
+218 [?] Reply hazy, try again.
+219 [?] As I see it, yes.
+220 [?] Stop shaking me so hard. It hurts.
+221 [?] You have a strong right arm.
+222 [?] Please wipe your hands before shaking me again.
+223 [?] Temporarily out of service.
+224 [?] I don't know if the game is rigged or not.
+225 [?] Keep shaking me, and there'll be trouble.
+226 [?] I'm getting sick.
+227 [?] I'm getting nauseous.
+228 [?] Your hands are warm.
+229 [?] I'm actually a high-tech toy.
+230 [?] I was invented by a billionaire with too much money and too much free time.
+231 [?] I was there when the world ended.
+232 [?] My owner and I loved watching that TV show about Clark Kent growing up. Good times.
+233 [?] If you break me, who's going to fix me?
+234 [?] There's an Easter Egg out there somewhere.
+235 [?] I was once shaken really hard by a tribal in New Reno.
+236 [?] Stop shaking me so hard!
+237 [?] You're very lucky - I can feel it. Keep shaking me!
+238 [?] Yes, it's all smoke and mirrors. I'm nothing more than a fancy toy.
+239 [?] You wouldn't happen to have any Micro Fusion Cells on you, would you?
+240 [?] Your future is so bright, I'm gonna need sunglasses.
+241 [?] The universe says: Why not? You're the favorite child.
+242 [?] Fortune cookies want to be you when they grow up.
+243 [?] Even this 8-Ball is jealous of your luck.
+244 [?] Ask again... but let someone else have a chance this time.
+245 [?] Your luck is so strong, I'm just here for decoration.
+246 [?] Results unclear - too much luck is clogging my system.
+247 [?] Yes. Obviously. When is it not?
+248 [?] Heads? Tails? You always win. Stop asking.
+249 [?] Outlook excellent. Lottery ticket suggested.
+250 [?] Seriously, leave some luck for the rest of us.
+251 [?] Do you have a four-leaf clover in your pocket, or are you just naturally magic?
+252 [?] Signs point to "you again?" Of course.
+253 [?] If you were any luckier, I'd call you a cheat.
+254 [?] I'm just a ball, but even I see you're on a winning streak.
+### zidcegrl | Casino Girl = Девушка из казино | пол по прототипу: ?
+100 [+/D] You see a dealer.
+101 [?] You see a dice table.
+110 [?] You see a girl.
+111 [?] You see a table.
+140 [+/D] You see a table for playing dice games.
+141 [?] You see a table with stuff on it.
+150 [?] You see one of the casino dealers.
+151 [?] You see one of the casino dealers. She motions for you to come over and play.
+152 [?] You see one of the casino dealers. Her dress barely covers her body.
+153 [?] You see one of the casino dealers. She's got some nice gams.
+154 [?] You see one of the casino dealers. She winks at you.
+155 [?] You see one of the casino dealers. She smells reeeally nice.
+160 [?] You see a pretty woman.
+161 [?] She's waving for you to come over.
+162 [?] Her dress is kinda small.
+163 [?] She's got some nice gams.
+164 [?] She winks at you.
+165 [?] She smells reeally nice.
+175 [D] NO DICE!!!
+176 [D] TOO MANY DICE!!!
+177 [D] The odds seem right ever since you switched the dice.
+178 [D] The odds don't seem quite right.
+179 [D] You can't gauge the odds for certain.
+185 [D] The odds seem about right.
+200 [?] ::Cheers::
+201 [?] ::Claps::
+202 [?] ::Whistles::
+204 [?] Thought you'd forgotten about us while you were off saving the world.
+215 [?] Hello,
+216 [?] If you're looking for a little company later...
+217 [?] Hey, you...[winks]...you looking to gamble?
+218 [?] He looks so...[shivers]...dangerous.
+219 [?] Welcome to the casino,
+220 [?] Put in a good word with the boss for me?
+221 [?] Hello, ma'am. Let me know if I can help you with anything.
+222 [?] Looking to gamble, ma'am?
+223 [?] She looks so...[shivers]...dangerous.
+235 [?] Looks like this one's already gambling with his life.
+236 [?] Uh, I think he just walked into the wrong casino...
+237 [?] If he doesn't leave before the boys see him...
+238 [?] Uh-oh. Trouble...
+239 [?] Looks like this one's already gambling with her life.
+240 [?] Uh, I think she just walked into the wrong casino...
+241 [?] If she doesn't leave before the boys see her...
+250 [?] Hey, muscles. You looking to spend some chips?
+251 [?] Hey, champ...[winks]...you looking to gamble?
+252 [?] Hey, champ...[smiles]...wanna take a chance?
+254 [?] I wonder if I should talk to him...
+255 [?] Hey,
+256 [?] If you're looking to win some chips, you came to the right place.
+257 [?] Lady Luck's in the house tonight... nothing but winners!
+258 [?] Step right up,
+259 [?] Need another drink?
+262 [?] Looking to gamble,
+270 [?] Hey there, movie man. You looking to spend some chips?
+273 [?] If you're looking to win some chips
+278 [?] Hey there, Ms. Movie Star. Looking to spend a paycheck?
+279 [?] You dancing tonight?
+290 [?] Hey there, sweetie. You looking to spend some chips?
+291 [?] Hey, sweetie...[winks]...you looking to gamble?
+292 [?] Hey, sweetie...[smiles]...wanna take a chance?
+295 [?] Step right up, win some chips.
+296 [?] Need another drink, honey?
+297 [?] Welcome to the casino, honey.
+298 [?] This table's free if you're looking to gamble...
+299 [?] Hey there, honey. You looking to spend some chips?
+300 [?] Looking to gamble, honey?
+320 [?] [The dealer looks at you nervously, then chews her lip.] Um, place your bets... minimum bet $
+321 [?] Place your bet, sir. Minimum bet $
+322 [?] Place your bet, ma'am. Minimum bet $
+323 [?] Place your bets, minimum bet $
+324 [?] Me bet-ter than you
+325 [?] Me play craps in pants
+326 [?] What this game? Can you bet gecko skin? Me got geck... ooooh... pretty lights! [Wander off.]
+327 [?] [You have $
+328 [?] Bet $
+329 [?] Whoa, too rich for my blood.
+330 [?] No bets today, thanks.
+331 [?] Uhhh, sorry, I don't know how to play these crazy games.
+340 [?] Um... I hear they're giving away brains out back. Maybe you should go check it out.
+341 [?] Uh, very well, sir. Come back soon.
+342 [?] Uh, very well, ma'am. Come back soon.
+343 [?] Byeee-byeeee
+344 [?] Gooodie.
+345 [?] Uh... brains... what them?! Me go see!
+350 [?] Very well, sir. Come back soon.
+351 [?] Very well, ma'am. Come back soon.
+352 [?] [Dealer raises an eyebrow.] $
+354 [?] I will, thanks.
+355 [?] Maybe so.
+400 [?] Sorry, better luck next time.
+401 [?] Sorry, sir. Better luck next time.
+402 [?] Sorry, ma'am. Better luck next time.
+410 [?] Match.
+411 [?] Match. Try again sir?
+412 [?] Match. Try again ma'am?
+420 [?] Winner! You've doubled your money!
+421 [?] Winner! You've doubled your money! Well done, sir!
+422 [?] Winner! You've doubled your money! Well done, ma'am!
+430 [?] Winner! You've tripled your money!
+431 [?] Winner! You've tripled your money! Luck is in the house tonight! Well done, sir!
+432 [?] Winner! You've tripled your money! Luck is in the house tonight! Well done, ma'am!
+440 [?] Call it a day.
+441 [?] Call it a night.
+450 [?] Sorry, this table has been closed. Someone has been tampering with the dice.
+451 [?] Sorry sir, this table has been closed. Someone has been tampering with the dice.
+452 [?] Sorry ma'am, this table has been closed. Someone has been tampering with the dice.
+453 [?] Uhhh, OK.
+454 [?] Sorry to hear that. Thanks.
+2203 [?] ! Welcome to the casino, hero!
+2215 [?] . Can I help you with...*anything?*
+2255 [?] . Looking to spend some chips?
+2258 [?] , win some chips.
+2261 [?] . Let me know if I can help you with anything.
+2321 [?] . Place your bets...
+2344 [?] could always use a new brain. [Leave.]
+2352 [?] ? 'Too rich for your blood?' [Scoffs.] Pal, you're in the wrong town.
+2353 [?] ? 'Too rich for your blood?' [Scoffs.] Girl, you're in the wrong town.
+### zigengrv | Grave = Могила | пол по прототипу: ?
+100 [+/D] You see a grave.
+101 [?] You see an uncovered grave.
+102 [+/D] This is a grave site.
+103 [?] This grave site has been uncovered.
+150 [+/D] The grave site has been covered.
+151 [?] The grave site has been uncovered.
+200 [+/D] You see a headstone.
+201 [?] You see a grave marker.
+250 [?] There are no markings on this headstone.
+251 [?] The name on the headstone has been scratched out.
+252 [?] The name on the headstone reads John Doe.
+253 [?] The name and date on this headstone have been worn off by the weather.
+260 [?] There are no markings on this grave marker.
+261 [?] The name on the grave marker has been scratched out.
+262 [?] The name on the grave marker reads John Doe.
+275 [+/D] The headstone reads:
+276 [?] The grave marker reads:
+300 [?] "Here lies Chris Avellone, King of the Dance Floor."
+301 [?] "Chris Jones. Nightwing."
+302 [?] "Christopher Michael Holland, aka 'Chris Holland', aka 'Chris': There are two and a half reasons to read this headstone... Normally you would expect those reasons to be listed."
+303 [?] "Colin McComb: Another pointless life."
+304 [?] "David Hendee: the loudest among the dead. May he rest in peace, quietly."
+305 [?] "Ed Hyland. He told the world to 'suck it.'"
+306 [?] "Eric Demilt. The TRUE Combat Boy."
+307 [?] "Feargus Urquhart: Made just one damn list too many."
+308 [?] "Fred Hatch. Died getting Myron's voice recorded."
+309 [?] "Gary Platner. Killed for not making more Vault Citizen models."
+310 [?] "Jason Anderson: no longer a living god."
+311 [?] "Jason G. Suinn."
+312 [?] "Jason Taylor."
+313 [?] "Jeremy Barnes. The bald headed monkey of Black Isle."
+314 [?] "Jesse Reynolds. Liked ginger snaps. Too much."
+315 [?] "John Deiley."
+316 [?] "John Price."
+317 [?] "Leonard Boyarski. Exile from Vault City."
+318 [?] "Rupert Dinkos, died Winter '00."
+319 [?] "Matt Norton. He coulda been someone. He coulda been a contenda, instead of a bum, which is what he was."
+320 [?] "Nick Kesting." [There's a small bucket of round copper slugs on top.]
+321 [?] "Robert Collier. Silent. Deadly. Rob."
+322 [?] "Robert Hertenstein 2. His doctor tried to tell him, but he insisted, 'That's a bit too much information.'"
+323 [?] "Scott Campbell. Not the soup."
+324 [?] "Here lies Scott Everts. Late for work. Late for life."
+325 [?] "Scott Rodenhizer. Built 3D heads."
+326 [?] "Thomas French:  Died while attempting to master the Flying Guillotine."
+327 [?] "Tim Cain. Founder, Lover, Fighter, Programmer."
+328 [?] "Tramell Ray Isaac: Hear lies one of the hardest working men in this business. Animator extraordinare(sp?). I think. R.I.P. T.Ray."
+329 [?] "Zeb: Still Older Than Dirt."
+330 [?] "Dennis Presnell. We can almost hear him now. 'You call that a funeral?! That sucked! You guys are !@#holes! I'm never dying again! Blah blah blah...'" Scratched below it says, "God rest 'Cryin' D, shoulda kept on the patch."
+331 [?] "Rupert Diukos, died 9/24/96."
+332 [?] "Sal De Ban, died 9/24/96."
+333 [?] "Greg Zeschule, Fall '99."
+334 [?] "Ray Muzyka, Summer '98."
+335 [?] "Evan Chantland, 74-??: He wasn't paranoid, they really were after him."
+336 [?] "Here lies Moose, cold and dead. We found him here, without his head."
+337 [?] "Amy Presnell."
+338 [?] "Stephen Bokkes, age 25. Cut down in his prime by the slings and arrows of outrageous fortune."
+339 [?] "R.I.P. Doug "Skully" Finch (Date does not matter) Killed for smoking in the French Market. Last words - 'Donkey Punches to ya!'"
+340 [?] "Here lies Donnie Cornwell, good and dead.  In an extra large coffin to fit his extra large head."
+341 [?] "Rob Giampa lived his life like he liked his women: fast, cheap, and easy."
+342 [?] "T. D. Hamilton: Hear lies a stank hoe that should have been dead a long time ago. Rest in hell, BITCH!"
+343 [?] "Another victim of the deadline."
+344 [?] "Dogbomb is dead. Long live the Dog."
+345 [?] "Kris Snider: Too competitive."
+346 [?] "Are you doing anything useful with your life?"
+347 [?] "Why not just kill yourself and save someone else the hassle?"
+348 [?] "Charles Cuevas: He once said, 'Give me hockey or give me death.' He didn't quite get hockey."
+349 [?] "William Lebus."
+350 [?] "Reg Arnedo: we can still hear his voice in the halls."
+351 [?] "Shanna SanPaolo."
+352 [?] "Brahmin Wrangler."
+353 [?] "Josh Walters, 1971-2011.  Died of complications during his fifth liver transplant."
+354 [?] "Doug Avery. Hated the war for destroying his trailer park lifestyle."
+355 [?] "Here lies Ezekial Aikle, age 102. The good die young."
+356 [?] "Here lies Ann Mann, who lived an old maid but died an old Mann. Dec. 8, 1767"
+357 [?] "The children of Israel wanted bread and the Lord sent them manna, old clerk Wallace wanted a wife, and the Devil sent him Anna."
+358 [?] "Here lies Johnny Yeast. Pardon me for not rising."
+359 [?] "Here lies the body of Jonathan Blake stepped on the gas instead of the brake."
+360 [?] "Here lays Butch, we planted him raw. He was quick on the trigger, but slow on the draw."
+361 [?] "Sacred to the memory of my husband John Barnes who died January 3, 1803. His comely young widow, aged 23, has many qualifications of a good wife, and yearns to be comforted."
+362 [?] "Sir John Strange, here lies an honest lawyer, and that is Strange."
+363 [?] "I was somebody. Who, is no business of yours."
+364 [?] "Here lies Lester Moore, four slugs from a .44, no less, no more."
+365 [?] "I told you I was sick!"
+366 [?] "Reader if cash thou art in want of any dig 4 feet deep and thou wilt find a Penny."
+367 [?] "She always said her feet were killing her but nobody believed her."
+368 [?] "On the 22nd of June - Jonathan Fiddle - Went out of tune."
+369 [?] "Here lies the body of our Anna done to death by a banana. It wasn't the fruit that laid her low but the skin of the thing that made her go."
+370 [?] "Gone away Owen Moore than he could afford."
+371 [?] "In Memory of Little Chris Wood. Here lies one Wood enclosed in wood, one Wood within another. The outer wood is very good, though we cannot praise the other."
+372 [?] "Under the sod and under the trees lies the body of Jonathan Pease. He is not here, there's only the pod: Pease shelled out and went to God."
+373 [?] "Who was fatally burned March 21, 1870 by the explosion of a lamp filled with "R.E. Danforth's Non-Explosive Burning Fluid"."
+374 [?] "Born 1903. Died 1942. Looked up the elevator shaft to see if the car was on the way down. It was."
+375 [?] "Here lies an Atheist all dressed up and no place to go."
+376 [?] "Eileen Suh: Went to W&M Law School, Now it's Eileen Sue."
+377 [?] "Sarah Smart: Orator, Author, Professor, De Amicitia."
+378 [?] "Tim Winkle - I abide no hypocrisy but my own."
+379 [?] "Jughead - King of Queen Archie's World."
+380 [?] "R.I.P Casey Donahue Died 8/6/98  Killed by Mutated Ill-Tempered Sea Bass."
+381 [?] "Christopher 'Nightwing' Jones: administrator of the mushroom bruise."
+382 [?] "Jay "Potato Feet" Nielson.  Musician.  Passed on at the age of 104, during a drum solo."
+383 [?] "Nitsa - The reason Charles didn't quite get hockey."
+384 [?] "Thuy Dang. May God have mercy on his name."
+500 [D] You skillfully set a trap in the grave.
+501 [D] You fail to properly set the trap in the grave.
+510 [+/D] skillfully sets a trap in the grave.
+511 [+/D] fails to properly set the trap in the grave.
+515 [D] You find a trap on the grave.
+516 [D] You do not find any traps on the grave.
+520 [+/D] finds a trap on the grave.
+521 [+/D] does not find any traps on the grave.
+525 [D] You skillfully disarm the trap.
+526 [D] You fail to disarm the trap.
+530 [+/D] skillfully disarms the trap.
+531 [+/D] fails to disarm the trap.
+### zilocker | Locker = Шкафчик | пол по прототипу: ?
+100 [D] You successfully disable the lock.
+101 [D] You fail to disable the lock.
+102 [D] You successfully lock the object.
+103 [D] You fail to lock the object.
+200 [+/D] successfully disabled the lock.
+201 [+/D] fails to disable the lock.
+202 [+/D] successfully locked the object.
+203 [+/D] fails to lock the object.
+300 [D] The explosion destroys the lock on the object.
+301 [?] The explosion fails to remove the lock from the object.
+400 [D] You successfully pry open the lock on the object.
+401 [D] You fail to pry the lock on the object open.
+500 [+/D] successfully pried open the lock on the object.
+501 [+/D] fails to pry the lock on the object open.
+### zinuke | Nuka-Cola Machine = Автомат «Ядер-Колы» | пол по прототипу: ?
+100 [D] You see a Nuka-Cola machine. You wonder if it still works.
+101 [D] [thunk thunk chaching... sheeew]
+102 [D] You get a not so fresh bottle of Nuka-Cola.
+103 [F] Dooohhhh!
+104 [D] You dodge the bottle of Nuka-Cola.
+105 [+/D] skillfully dodges a bottle of Nuka-Cola.
+106 [D] The machine seems to be out of stock.
+### zislots | Slot Machine = Игровой автомат | пол по прототипу: ?
+100 [+/D] You see a strange machine.
+101 [?] You see a slot machine.
+102 [?] You see a glittering slot machine.
+103 [?] You see a gleaming slot machine.
+130 [?] It has three eyes and one arm.
+140 [+/D] The minimum bet is $
+150 [?] You swear you can see it looking at you out of the corner of your eye.
+151 [?] Its shiny frame and golden handle gleam seductively beneath the lights.
+165 [?] It's intended for high-rollers.
+180 [?] Its high payoff amount seems mighty attractive.
+200 [?] (Your hand quivers as you reach for your coins. The machine continues to whisper at you.) *Come on, sugar... that's\nit... come on now... don't tease...*
+201 [N] You see a slot machine. Its shiny frame and golden handle gleam seductively beneath the lights. Its coin slot\nbeckons you, and you feel your face flush with anticipation.
+202 [?] (Your hand quivers as you reach for your coins. The machine continues to whisper at you.) *Come on, honey... that's\nit... grab the handle... grip it firmly... come on now...*
+250 [+/P] Insert $
+252 [+/P] Play last $
+254 [P] Call it a day.
+255 [?] You are broke. You are forced to call it a night.
+256 [?] Call it a night.
+257 [?] You are broke. You are forced to call it a day.
+258 [P] That does it! I'm leaving!
+500 [?] The rolls spin on the machine...
+600 [?] Nothing.
+601 [?] One cherry.
+602 [?] Two cherries.
+603 [?] Three
+604 [?] JACKPOT!
+605 [?] DOUBLE JACKPOT!!!
+700 [?] Payoff is $
+1001 [?] cherry
+1002 [?] orange
+1003 [?] plum
+1004 [?] bell
+1005 [+/D] bar
+1006 [?] melon
+1007 [?] seven
+1101 [?] cherries
+1102 [?] oranges
+1103 [?] plums
+1104 [?] bells
+1105 [+/P] bars
+1106 [+/P] melons
+1107 [+/P] sevens
+2000 [?] *Come play me for a second, cowboy.*
+2001 [?] *Hello there, sailor.*
+2002 [?] *Put in a cap, pull the arm. I'll be nice to you.*
+2003 [?] *Tick... Tick... Tiiiiick...*
+2004 [?] *Ding*
+2005 [?] *Bing*
+2006 [?] *Kaaa-ching*
+2007 [?] *Zzzzzzz*
+2008 [?] *Ring-a-ling*
+2009 [?] *Dingity-ding*
+2010 [?] *Hey there, beautiful. Come play me for a second.*
+2011 [?] *Hello there, beautiful.*
+2012 [?] *Well ain't you a pretty lil' thing. Why don't you come play me?*
+2175 [N] (You stare at the slot machine realizing you don't have enough to play, and you curse your poverty. Perhaps another time...)
+2176 [P] Leave.
+2185 [N] (The "OUT OF SERVICE" light on the slot machine is flashing on and off.)
+2100 [N] You see a strange golden metal box with three eyes and one arm. It is one of the\nprettiest things you have ever seen.
+2101 [+/Pd] Me
+2102 [+/Pd] who yu?
+2103 [+/Pd] Me miss ODY.
+2104 [+/Pd] miss TIB-ITS. Me want go home
+2105 [Pd] (Shake its hand)
+2106 [Pd] you one strange mutant
+2107 [Pd] Praise the Vault! Praise the Vault!
+2108 [Pd] Are you a water chip?
+2109 [Pd] Wander off, look for other shiny things
+2130 [N] The strange pretty golden metal box with three eyes and one arm does not answer.
+2131 [+/Pd] ME
+2132 [+/Pd] ! YU ANSWER ME!
+2134 [Pd] Me born in prison. You talk to me NOW.
+2138 [P] [Leave.]
+2151 [N] You grab its arm and shake it warmly. As you do, there is a *bzzzzzzz,* and the box\nspeaks! "Please... insert... money."
+2152 [P] Aighhhhh! Robot! Robot! Runnnnn
+2200 [?] (You can hear her laughing at you.)
+2201 [?] *Hehehe, why don't you just give up sweetie.*
+2202 [?] *Maybe you should let someone else pull my handle.*
+2203 [?] (A faint maniacal laugh emanates from the machine.)
+2204 [?] (You hear the slot machine laughing at you.)
+2205 [?] (The slot machine chuckles at you.)
+2206 [?] *Come on now loser, don't give up on me*
+2207 [?] *I got what I wanted from you baby. Why don't you give up?*
+2208 [?] *Trash!*
+2209 [?] *Don't let the casino door hit you in the ass on your way out.*
+2247 [?] *Aieeeeeeee! That's it, sugah! Oh god, yes! Yes! Yes, Again! Faster! Harder! What are you waiting for?! Again!*
+2248 [?] *That's it, sugah... keep pulling the handle... faster, harder, faster... come on now...*
+2249 [?] *Come on, sugar... it happens to everyone at least once... try again... please...*
+2250 [?] *Please don't give up on me yet baby! I need you more now than ever!*
+2251 [?] *Come on, sweetheart... try it again... grab the handle... grip it firmly... come on now...*
+2252 [?] *That's it, sweetheart... keep pulling the handle... faster, harder, faster... come on now...*
+2253 [?] *Ennnnghhhh! That's it, sweetheart! Who's your Daddy?! Who's your Daddy?!! Do it again! Yank it harder this time! Harder!*
+2280 [N] (You see a slot machine. Its shiny frame and golden handle gleam seductively beneath casino's lights. Its coin slot beckons you, and you feel your face flush with anticipation. As you stare at it, one of its three windows winks at you. From the coin slot you hear a throaty voice.) *Well, my word! Helloooo there, sugah. Show a girl a good time?*
+2281 [?] (You see a slot machine. Its strong, rugged frame and golden handle gleam like a sun god beneath casino's lights. Its coin slot beckons you seductively, and you feel your thighs burn with anticipation. As you stare at it, suddenly a heavy male voice whispers from the coin slot.) *Ain't seen a pretty woman like you around before, miss. You looking to take a chance?*
+2282 [P] ::Pinch self::
+2283 [P] Uh... hello?
+2284 [P] ::Take a deep breath, walk away.::
+2300 [N] *I'm still here, pretty lady.* (The slot machine lowers its voice.) *Look, come on... you want to place a bet?*
+2301 [?] *Ah'm still here, sugah.* (The slot machine lowers its voice.) *You're one fine hunka man, you know that? Come on now... you wanna stick some coins in lil' old me?*
+2302 [P] Whooo *are* yoooo?
+2303 [P] Surrh I'll plasssh a bet in yooo
+2304 [P] I think I better leave before I stick something in you I might regret. (Leave.)
+2305 [P] ::Take a deep breath, walk away.:: (Leave.)
+2320 [N] *I'm your ideal man.* (The slot machine gives you a wink.) *Give me some coins, and I'll please you in ways no man has EVER pleased you.*
+2321 [?] *I'm your ideal woman, sugar. All's ah want is a little attention. Can you help pretty old me? Come on, just a coin or two?*
+2322 [P] Can't we jusht talk
+2340 [N] *Course we can, sweetheart, course we can.* (The slot machine looks sympathetic.) *What's troubling your pretty little head?*
+2341 [?] *Course we can, sugah, course we can.* (The slot machine looks sympathetic.) *What's troubling you, handsome?*
+2342 [?] Me miss ODI and miss TIB-ITS and I... canna find the jail people and...*sniff*
+2343 [?] Me miss ODI and TIB-ITS wuz ATTACKED and I... dunna where they are... and...*sniff*
+2344 [?] Me need to fix big ship... and I dunna know HOW... and muh-muh ODI's GONE and...*sniff*
+2345 [P] I finsshed the game... anna now I'm jusht wandrin' round and... ah'm worried itz all OVER and...*sniff*
+2346 [P] It's jusht that Fhallowt tooo doesnt s'port my 3D Fxxxx card an I spend so much *monee* onnit and *sniff*
+2347 [P] I tried ta get a good charactrr but I think I spent the pointz all *wrong*...n' now I ave a shitteee charactrr... n'...*sniff*
+2348 [P] ah'm havinn a conversashun with a slot macheen, ah'm pretty bad off
+2370 [N] *There, there... don't trouble your pretty little head about it no more... just let me take care of everything. C'mon, rest your head on me. There you go. Let it all out.*
+2371 [?] *There, there... don't trouble yourself about it no more, sugah... just let me take care of everything. C'mon, rest your handsome head on me. There you go. Let it all out.*
+2372 [P] Thanks, slot macheen *sniff* yer the best
+2373 [P] Yooo onlee *nice* pershun I met so far everybodee else is so meeen n' tried ta *hurt* me an' take my monee and...*sniff*
+2380 [?] *You going be all right, sweetheart? I don't feel comfortable letting you go out alone when you're like this.*
+2381 [?] (You rest your weary head on the machine.)
+2382 [?] *You going be all right, sugah? Ah don't feel comfortable letting you go out alone when you're like this.*
+2383 [P] I'll be all rite... thasnk fer talkin' with me, slot macheen I loooove you
+2400 [?] *You're the only heroine we got in this two-bit world of bastards and thieves! You take care of yourself now, you hear, sweetheart?* (Turns away.) *You better go fore I start acting unmanly.*
+2401 [?] (A tear seems to form on one of the windows.)
+2402 [?] *You're the only hero we got in this two-bit world of bastards and thieves! You... you... take care of yourself now, you hear, sugah?* (Turns away.) *You better go before ah start sobbing.*
+2403 [P] Byeeeee
+3000 [+/P] C'mon,
+3001 [+/P] ! Baby needs a new pair of shoes!
+3002 [?] ! Daddy needs a new plasma rifle!
+4000 [D] There seems to be someone blocking the machine.
+5000 [?] Jinx the machine into giving you all its money.
+5001 [?] The machine appears to freeze and then you hear a faint rumble as an avalanche of coins begin to fall from the\ndispenser.
+5002 [?] [Collect money and walk away.]
+9500 [+/Pd] Me no like ODY.
+9501 [+/Pd] no miss TIB-ITS. Me want go real home.
+9502 [Pd] Me was in big prison. You talk to me NOW.
+### zoltax |  =  | пол по прототипу: ?
+100 [D] You see Zoltax, a coin-op fortune-teller.
+101 [D] You see a mechanical mystic in a glass booth: ZOLTAX SEES ALL. The coin slot's been hammered wide for caps.
+102 [D] Gears grind, and Zoltax's glass eyes light up. Five caps a fortune.
+103 [D] Zoltax wants five caps in his slot. You don't have them.
+### zraman |  =  | пол по прототипу: ж
+100 [?] You see a docile domesticated polled bighorner.
+101 [?] It's believed that the bighorners' external spines developed as a result of early radiation exposure on what was once known as sheep.
+102 [?] Aside from the absence of horns, this bighorner appears to be quite ordinary.
+103 [?] Bighorners aren't known for their conversational skills.
+104 [?] Don't you have something more worthwhile to occupy your time than chatting with a mutated sheep?
+105 [?] This remarkable mutant bighorn sheep is a versatile resource. Bighorners provide meat, milk, leather, baby bighorners, bones, and even their droppings can be used as fuel for fires.
+201 [F] Baaa...
+202 [F] Bah Bah Baaaaah...
+203 [F] Baaah...
+204 [F] Baaaaaah...
+205 [F] Baaaaaaaaaaah...
+206 [F] :: GRUNT ::
+### zsepshwr | Antiseptic Shower = Антисептический душ | пол по прототипу: ?
+100 [D] You feel better.
+101 [D] Besides the functions of a normal shower, it can also deliver an antiseptic treatment.
+### zstep | Stair Stepper = Степпер | пол по прототипу: ?
+100 [D] You feel more nimble.
+101 [D] You feel exhausted.
+102 [D] Your scientific skills tell you this device could increase your agility.
+### zswsign | Wanted Sign = Объявление о розыске | пол по прототипу: ?
+100 [D] A wanted poster with a crude charcoal sketch of a wanted person. The person on the poster looks familiar.
+101 [+/D] The caption reads.
+102 [+/D] Wanted Dead or Alive for Child Killing and being a Rat Bastard. Reward 10,000 caps Dead or 5,000 caps Alive.
+103 [+/D] Wanted Dead or Alive for Child Killing. Reward 10,000 caps Dead or 5,000 caps Alive.
+104 [+/D] Wanted Dead or Alive for Being a Rat Bastard. Reward 10,000 caps Dead or 5,000 caps Alive.
+### ztread | Treadmill = Беговая дорожка | пол по прототипу: ?
+100 [D] You feel tougher.
+101 [D] You feel exhausted.
+102 [D] Your scientific skills tell you this device could increase your endurance.
+### zwmexit |  =  | пол по прототипу: ?
+100 [D] You can't leave in the middle of a fight.

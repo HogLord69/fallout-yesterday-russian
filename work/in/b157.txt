@@ -1,0 +1,447 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Angela=Анджела; Brother Abraham=Брат Авраам; Can=Банка; Croz=Кроз; Deal=Сдать; Don't=Не пасс; Draw=Замена; Fair=Норм; Father Maurice=Отец Морис; Gail=Гейл; Good=Хорош; Leave=Выйти; Long=Долгое; Magik=Мэджик; Martin=Мартин; Maurice=Морис; May=Май; Mechanic=Механик; Mine=Шахта; None=Нет; Pass=Пасс; People=Люди; Prisoner=Заключённый; Robb=Робб; Robots=Роботы; Seb=Себ; Slappy=Слэппи; Sol=Сол; The=Автомобиль; Victor=Виктор; Warden=Начальник тюрьмы; Watch=Часы; Well=Колодец; You=Вы
+### tbmagik | Magik = Мэджик | пол по прототипу: ?
+5540 [N] You're cutting down the wrong tree. I had nothing to do with this, and you got no evidence to say I did.
+5541 [P] Not yet. Don't go anywhere, Magik, I'll be back.
+5570 [N] Glad you see a little sense. Now if you don't mind, I got work to do.
+5571 [P] Thanks for your time.
+5600 [N] Marry her? Where do you come up with that idea?
+5601 [P] You told me yourself. You said you asked Robb about it.
+5602 [P] Slappy told me. He said you asked Robb about it.
+5630 [N] So maybe I did. It was an idea, and not a good one. Besides it all, she turned up a robo-lover, remember? No sense in going after her then.
+5631 [P] Slappy remembers you being very insistent.
+5632 [P] A man like you usually gets what he wants.
+5633 [P] I guess not. Where were you when she was killed?
+5660 [N] I was into her, I admit that. But when I tell you I got no interest in robo-lovin' bitches, you got to believe me.
+5661 [P] Where were you the night she died?
+5662 [P] Mind showing me your hands and arms? Any scratches?
+5663 [P] That's all for now. Thanks for your co-operation.
+5690 [N] I don't know anything except what I been told. They caught the guy that did it, didn't they?
+5691 [P] Croz is a suspect. One of several.
+5692 [P] If you've got nothing to hide, you'll co-operate.
+5693 [P] Good point. Sorry for wasting your time.
+5720 [N] If the Warden wants to point his finger at me, he can do it himself. This is none of your business.
+5721 [P] By his inaction, the Warden made it my business. Now will you answer my questions?
+5722 [P] Yeah, you're right. I have no clue what are the Warden's plans regarding this. He must have seen it.
+5750 [N] We all got secrets, son. But killing that girl ain't one of mine.
+5751 [N] Everybody got secrets, precious. But killing Angela ain't one of mine.
+5752 [P] Then you won't mind answering my questions.
+5753 [P] I'll take your word for it. Goodbye.
+5780 [N] Try and keep it short, will you? I don't have all day for this.
+5781 [P] You were angry when you found out she was into robots, weren't you?
+5782 [P] That's all I needed. Bye.
+5810 [N] Of course you do. Just take your ass outside and get to work. I want all the crap off the floor and lockers and brought to me A.S.A.P.
+5811 [Pd] Uh-huh.
+5840 [N] Hell... Look, you just find stuff on the floor or in the lockers and you bring it here. Okay?
+5870 [N] You still got that shiv I gave you? You gotta take it, come up to a prisoner, ask for their stuff they don't want anymore, thrust it in case they don't listen, remember?
+5871 [Pd] Shiv thrust. Thrust.
+5900 [N] Well then you better try your best to remember. I don't exactly got standards when it comes to workers, but you're pushing all the same.
+5901 [Pd] Hurgh.
+5930 [N] [You poke him. He grumbles and rolls over]
+5931 [Pd] [Poke harder]
+5960 [N] [You jab him in the eye. He wakes up]
+5961 [P/Pd] Morning!
+5990 [N] You again. What do you want?
+5991 [N] We ought to stop meeting like this, precious. People might start talking.
+6000 [N] You. The block's got no love for you, and that's the first thing I've liked about you. People like us understand each other. What do you want?
+6001 [N] You. Everybody's precious little hero. I got no use for saints sniffin' around my business. Be quick and get out of my sight.
+5992 [P] I need a job. Am I in?
+6020 [N] Here you go, buddy. Same as everybody else. [He hands you some caps] You come back again tomorrow, we can do all this over.
+6021 [Pd] Haha!
+6050 [N] Sorry, son, I got a lot of work to do. If you want a job you gotta come see me before noon.
+6051 [N] Sorry, precious, I got a lot of work to do. If you want a job you gotta come in before noon.
+6052 [P] I just wanted to ask you some questions.
+6053 [P] Sure thing.
+6080 [N] Oh, yeah.. how so?
+6081 [P] I happen to have all of your caps with me. Found the thief and made her pay for her crime.
+6082 [P] If I find your money, you give me better deal for all the stuff. I find. Let's say 30 bottlecaps per item.
+6083 [P] When I think of it better, maybe I don't have a good idea.
+6110 [N] Just a fancy name I picked up at Fort Damnation. Man that was ages ago!
+6111 [N] Just a fancy name I picked up at Fort Damnation. Precious, that was ages ago!
+6112 [P] Can you show me on the map where is this Fort Damnation?
+6113 [P] Oh, I see. Well I'll be going now. See you later.
+6140 [N] No problem, buddy. It should be riiiiiight... here! [He points the approximate location on his Pip-Boy]
+6141 [N] Anything for you, precious. It should be riiiiiight... here! [He points the approximate location on his Pip-Boy]
+6142 [P] Thanks, I'll copy that. See you around.
+6170 [N] You think I'm stupid or something? I see now it was *you* who stole it!
+6171 [Pd] No, I mean.. Umm...
+6200 [N] A hard bargain, but worth it. Deal. Let me know when you've found my 7,000 caps.
+6201 [N] A hard bargain, but worth it. Deal, precious. Let me know when you've found my 7,000 caps.
+6202 [P] Great! I'll be back once I find the bottlecaps.
+6230 [N] Sorry, that's not worth it.
+6231 [N] Sorry, precious. It's just not worth it.
+6232 [P] Oh, crap. At least I tried.
+6300 [N] You're working some angle about Angela, and I don't like it one bit. That's the end of it. Don't bring her up to me again!
+6301 [P] [Continue]
+6310 [N] Ha. That the number? That is what you walked your ass over here to say to me? Look around. I stand in a hole all day for people who count caps like you do. You want to insult me, at least do it to my face with a real number. We are done talkin' price.
+900 [Pd] Okay. Bye.
+1500 [?] Me like picking up things. Me just do that one.
+902 [Pd] Me go now.
+9500 [N] Everybody starts the same, even a lifer fresh outta his cell like you. Just scoop all the stuff you find abandoned, and then bring it to me. You'll get ten caps a day. Get to work!
+9501 [P] Oh, Hoover Dam? I know it by reputation. You're a long way from home.
+9502 [N] Long way and a long time. Fifteen years since I got hauled in here. But a place like that teaches you how trade works, and that never leaves you.
+9503 [N] I owe you one. And you've done enough time in here to know that's a good thing.
+6400 [P] I hold Joe Carmichael's badge now. What would it be worth to you?
+6401 [Pd] Me got sheriff star. You want? Give caps.
+6402 [N] Joe's tin star? Ha! With that on my chest nobody in Tibbets asks where the girls come from or where the money goes. Twenty-five thousand caps, and we never had this talk.
+6403 [P] [Sell it. 25,000 caps.]
+6404 [P] Not for any price.
+6405 [N] Pleasure doing business. Now get the hell out of my office before I arrest you.
+9600 [Pd] Me do it.
+9601 [Pd] Me work hard!
+9800 [Pd] Me keep old job.
+### tbmartin | Martin = Мартин | пол по прототипу: ?
+100 [D] You see a mean man.
+101 [D] You see Martin.
+102 [D] He appears to be in peak physical condition.
+600 [+/N] So the doctors sent their errand-runner after the ones who slipped the leash. Tidy. You've done fine work, better than I hoped. You flushed the killer, you scattered the flock, and you never asked the only question that mattered. Who wound the spring? Captain Martin Pierce. And no, I was never one of Davide's lambs.
+601 [P] You. You're the one who broke Sol.
+602 [P] Who do you really answer to, Pierce?
+603 [P] [Draw on him.]
+604 [P] [Say nothing. Watch him.]
+610 [N] Sol. My finest instrument. Find a soul with a crack in it, drive in a wedge, and lean. I let her love me, and then I left at the precise moment it would break the most. Grief makes such a dependable trigger. She did exactly what she was built to do. She painted the walls red and kept the lawmen in Tibbets staring the wrong way. You set her loose, in the end. You should be proud.
+611 [P] The wrong way from WHAT? Who's pulling the strings?
+612 [P] You son of a bitch.
+620 [N] There's a man in this prison the doctors don't even count among the living. Prisoner Thirteen, cell block thirteen, the smartest man who ever drew breath, and Tibbets thinks it keeps him in a box. He wrote all of it. The killings, the cult, the doctors dancing on their strings. You. Everything that has happened in this rotten place happened because Victor Presper willed it, and by the time you truly understand that, he will already be gone. As will I.
+621 [P] [He's already moving.]
+630 [N] [He snaps his fingers. Around you dead machines shudder awake and killers step out of the dark, between you and him.] Give the Warden my regards, if you live. [And then he's gone.]
+631 [P] [Cut your way out.]
+900 [Pd] Okay. Bye.
+632 [F] You have served your purpose.
+634 [F] Regards to the Warden.
+640 [+/N] Captain of a very small ship, I told you. It didn't sink.
+### tbmartn1 |  =  | пол по прототипу: ?
+100 [D] You see a mean man.
+101 [D] You see Martin.
+102 [D] He appears to be in peak physical condition.
+150 [?] That was... satisfactory. Now get out before we're caught together.
+151 [?] Ouch! Momma...
+152 [?] That was... extraordinary. Now get out before someone finds us together.
+153 [?] That was... underwhelming. Now get out before someone spots you in my room.
+154 [?] That was... the worst I've had. Now get out before we're seen together.
+200 [+/N] What? Can't you see that I'm occupied? You're disturbing me.
+201 [+/N] I've had my eye on you ever since you stepped through that door. I'm Martin, by the way.
+202 [P] Seb Tremblay wants...
+203 [P] Thank you, Martin. I'm flattered by your attention.
+204 [P] Uh, I'm not interested, Martin.
+205 [P] I just...
+206 [P] Whatever.
+207 [Pd] Hghhnn.
+208 [Pd] Me go.
+230 [N] As you should be! I'm no ordinary Martin. I am Captain Martin, commanding officer of...
+231 [P] This is getting more interesting. Captain of what? A squad? A ship?
+232 [P] [Burst into laughter]
+233 [P] Well, I must take my leave now.
+260 [N] Well, I am. So what's your name, darling?
+261 [P] [Kick him in the nuts]
+262 [+/P] My name is
+263 [+/P] . Make sure you remember it.
+290 [N] When you're turning me down, you're turning me on.
+291 [P] Take another step or I'll...
+292 [P] In another life. So long.
+320 [N] Look, whoever you are. I'm busy. Now I want you the hell out of my sight. Is that clear?
+322 [P] Alright, I understand. Sorry to bother you. I'll leave you alone.
+350 [N] As if it would make a difference. Let's not spoil our little moment here.
+351 [P] I agree. Maybe we could meet up later?
+352 [P] Uh, I'm sorry to disappoint. Goodbye for now.
+380 [N] I hate to see you go, but I love to watch you walk away.
+381 [P] You're quite sleazy, aren't you?
+382 [P] I'll take my leave now.
+410 [N] [He's still staring at your ass, not acknowledging your words]
+411 [P] [END]
+440 [N] [He's checking you out, not acknowledging your words]
+441 [P] [CONTINUE]
+470 [N] Hmm... you're dumb *and* ugly. Why don't you go back to cleaning the toilets or whatever you ugly people do.
+471 [Pd] Me hurt you.
+472 [Pd] You bad. Me go.
+500 [N] Or you'll what?
+502 [P] Ugh. Nothing. I'm leaving.
+503 [P] Or I'll start liking you. I appreciate directness. Heh.
+530 [N] Hmm... you're dumb *but* hot. Lucky for you, you're already in my room.
+531 [Pd] Uh-huh.
+532 [Pd] Nuh-huh.
+560 [N] You can always try.
+570 [N] Hold on. You're... no. Absolutely not. You're too young, and that's the end of the conversation. Forget this happened.
+571 [P] Uh... right. Bye.
+900 [Pd] Okay. Bye.
+901 [Pd] Me go now.
+610 [+/N] [He's sitting on his bunk, oiling a pistol a prisoner has no business owning. He doesn't hide it.]
+611 [P] Where'd a prisoner get a gun?
+612 [P] You hold that like a soldier, not a convict.
+613 [N] ...of a very small ship that sank, darling. Old habits. Now, where were we? Ah, yes. You were admiring me.
+614 [N] This? Same place you got that look on your face. From paying attention. The guards here sell anything twice. I just pay better. [He slides it under the pillow.] Now we've both got a secret. Mine's smaller.
+615 [P] Is it?
+616 [P] Fine. Keep your secrets.
+617 [N] Careful. In a place like this, a curious little cockroach gets stepped on. Shut the door on your way out.
+618 [P] I'll pass that along.
+619 [N] Tremblay. The guard with the freckles and the bad jokes? Ha. Tell her I'm flattered. Then tell her to aim lower.
+620 [P] That's cold, even for you.
+### tbmauric | Father Maurice = Отец Морис | пол по прототипу: м
+100 [D] You see a lean and resilient man.
+101 [D] You see Father Maurice, the steadfast priest.
+102 [D] You see a weary, scruffy man, his face marked by fatigue.
+150 [D] You got rid of Maurice and cut off the free drug supply in cell blocks.
+230 [+/F] What are you looking at?!
+231 [+/F] Come any closer and I'll break your skull!
+232 [+/F] Get away from me, or I'll kill you!
+260 [+/F] I don't want anything with you.
+261 [+/F] Leave me alone, moron.
+262 [+/F] Go away. Idjit.
+290 [N] What do you want? Can't you see I'm busy?
+291 [P] Who are you?
+292 [P] Sorry to disturb you. Goodbye.
+320 [N] Haven't you got anything better to do than pester me? I'm a busy man.
+321 [P] I just want to ask you a couple of questions.
+322 [P] Never mind, then - goodbye.
+350 [N] What do you want now?
+351 [P] You have to leave. The addicts are disrupting the spiritual balance of this cell block. Brother Abraham would be a much better holy man than you, even while asleep.
+352 [P] I've come here to get rid of you by any means necessary. Go now.
+353 [P] Can I buy some "holy" water?
+354 [P] Nothing. Goodbye.
+380 [N] What do you want?! Stop giving me that creepy stare, or you'll end up regretting it! Give me some space, leave me alone!
+381 [P] I'm actually interested in purchasing some "holy" water.
+382 [P] Understood. Farewell then.
+410 [N] I'm Maurice, a dedicated priest. Look, my schedule is packed. I have a wedding, a baptism, three funerals, and on top of that, we're facing a shortage of "holy" water for our believers. They need it for their spiritual journey to Heaven... or wherever. So if you don't mind...
+411 [P] I understand. I'll let you get back to your duties. Goodbye.
+440 [N] If you have inquiries, make them brief.
+441 [P] What are your responsibilities here?
+442 [P] Is it possible for me to attain salvation and enter Heaven? Can you guide me?
+443 [P] There have been rumors that you're providing "holy" water to prisoners. Is there any truth to that?
+444 [P] Actually, never mind. Goodbye.
+470 [N] Running this cell block takes significant effort. I oversee evening gatherings and organize Friday raffles. Other priests pore over sacred holotapes. I get results.
+471 [P] Are you involved in selling "holy" water to addicts?
+472 [P] I see. On a different note, I was wondering if it's possible for me to obtain some of that "holy" water.
+473 [P] Understood. I'll leave you to your tasks then. Take care.
+500 [N] Outrageous! Who has been spreading such scandalous rumors that I'm peddling "holy" water? Preposterous!
+501 [P] Brother Abraham seems to suggest you're "sampling your flask" quite a bit. Dabbling in your own inventory, perhaps?
+502 [P] A woman at the bar... or perhaps someone else. My memory's a bit foggy. But the word on the street is you've been supplying anyone looking for a diversion from boredom.
+503 [P] Regardless of who said what, I'm simply here to purchase some of this "holy" water. The robots and the Undersheriff are denying me access, and I find myself in need of it.
+504 [P] Never mind, it's unimportant. Let's drop the subject - farewell.
+530 [N] Another desperate soul, huh? Peddling this "holy" water carelessly would only cause harm to our sacred cell block - far too many people becoming dependent. I hate to disappoint you, but I'm not your guy. My faith strongly discourages substance misuse, understand?
+531 [P] I implore you, if you have any information on where to get some, please, let me in on it!
+532 [P] Well, forget it. I can score a superior high than what your "divine" piss offers anyway.
+533 [P] You're truly a paragon of virtue. Farewell.
+560 [N] Just look at you - a pitiful sight. No amount of pleading will convince me to sell you anything. Find your "heaven" elsewhere - I have tasks to attend to.
+561 [P] Very well - I can source a far superior high somewhere else, anyway.
+562 [P] Until next time, then.
+590 [N] You took Abe's ramblings seriously? He's so perpetually lethargic, it's a wonder he manages coherent speech or vision. If anyone's overly infatuated with heavenly dreams around here, it's him.
+591 [P] It's not just him. A frequent barfly also insists that you've dealt this holy water to her and the other wastrels.
+592 [P] I was merely hoping he was telling the truth about you. I desperately need this "holy" water, and it seems like you're the only one who can provide it.
+593 [P] He might be a tad peculiar, even lazy, but I don't believe he would lie - he's excessively devout and virtuous. You're misleading me.
+594 [P] I suppose he can be quite the fool. My apologies - till we meet again.
+620 [N] Bar patrons? They're just "holy" water addicts - likely intoxicated when you interacted with them. They'd say anything to keep you off their backs and enjoy their journey to bliss uninterrupted.
+621 [P] Interestingly, Abe suggested that you might be consuming more than a healthy share of it. Is that why you chose the path of priesthood?
+622 [P] Look, they hinted we might strike a deal. The robots and the Undersheriff won't part with such a commodity, and I really need it.
+623 [P] I believe you're deceiving me. The barflies might've been under the influence, but their statements were lucid. You're their supplier.
+624 [P] Guess I shouldn't have listened to a junkie. Sorry. See you around.
+650 [N] What? Who gave you the impression that I have access to "holy" water? I don't engage in any sort of sales. It seems there's been a misunderstanding.
+651 [P] Is that so? It's peculiar because a friend of mine at the bar mentioned you could assist me with it.
+652 [P] I understand. I didn't mean to accuse you. The robots and the Undersheriff have been unhelpful, and I'm desperate for "holy" water.
+653 [P] Apologies for the confusion. I'll seek assistance elsewhere then. Take care.
+680 [N] Hold on - you think there's a better high than "holy" water? You're some sort of drug expert now? A super duper junkie? You OD'd and came back from the dead to tell the tale?
+681 [P] Sure. I've done stuff that makes this cactus crap look like a wholesome glass of milk.
+682 [P] Probably. There's a lot of drugs out there, I guess.
+710 [N] I have my doubts. Call me old-fashioned, but I believe there's only one stairway to heaven, if you catch my drift. Pretty intense stuff, gets you cooked! You'd have to go a long way to find a drug that gives that same sort of rush - along with the added spice of religious visions, of course. Trust me, apart from being an angel or picking the lock to Heaven's gates, this is the only way to see it.
+711 [P] Well, everyone is entitled to their own beliefs. Personally, I think "holy" water has its merits, but compared to some of the stuff I've done...
+712 [P] I'll take your word for it. See you around.
+740 [N] Really? What have you tried that's so spectacular?
+741 [P] Psycho! That stuff imbues you with a sense of invincibility, as if you could tear a deathclaw limb from limb with your bare hands.
+742 [P] Buffout! The adrenaline rush from feeling such pure, brute strength... it's exhilarating.
+743 [P] Mentats! Hallucinogens can be entertaining, but nothing surpasses comprehending the irrefutable logic underpinning the fabric of existence itself.
+770 [N] All that's trifling. Until you've experienced Psycho, you're a novice in the realm of highs. It engulfs you in a sense of invulnerability... like you've ascended to godhood!
+771 [P] Why would a holy man dabble in such? It's evident - you're a peddler of vice.
+772 [P] Intriguing... Could I give it a go?
+800 [N] Doubting my knowledge of Psycho, are you? [He presents an injection system that you identify as Psycho.] Behold, this is a premium military-grade combat stimulant. They supplied it to front-line troops during World War III for enhanced combat performance.
+801 [P] Impressive. May I try some?
+830 [N] Alright, you got me. The sermonizer finally caught on. Did he send you to preach to me about the error of my ways?
+831 [P] You must leave. The junkies are destabilizing the spiritual equilibrium of this sacred cell block.
+832 [P] No preaching here, I'm just here to remove you by any means necessary.
+833 [P] Now that your secret's out, how about selling me some drugs?
+834 [P] That wasn't too difficult, was it? I'll see you around.
+860 [N] So, the word is out, thanks to that doped-up gossip or whoever. Who do you think people are going to believe - me or some wasted barfly?
+861 [P] You need to leave. The junkies are destabilizing the spiritual equilibrium of this sacred cell block.
+862 [P] Belief is irrelevant. I'm here to remove you, no matter what it takes.
+863 [P] Admitting it wasn't so hard, was it? See you around.
+890 [N] You've got some detective skills, I'll give you that. Yes, I confess, I've been selling "holy" water and a few special concoctions to the addicts. What are you going to do about it?
+891 [P] You must leave. The addicts are destabilizing the spiritual equilibrium of this sacred cell block.
+892 [P] I'll get rid of you by any means necessary. Leave now.
+893 [P] Now that the truth is out, could I buy some drugs?
+894 [P] I just wanted to hear it from you. I'll see you around.
+920 [N] So what if I am? Anyone dares to judge me for it, I'll rip their heads off! And guess what, I'll still ascend to Heaven, just because I can!
+921 [P] I've been sent by God to remove you. Leave now, or face the consequences.
+922 [P] Enjoy your high. I'll see you around.
+950 [N] Why not? Given your delusions of being a chem expert, you need a proper experience. This is a one-time offer, don't come back expecting more freebies.
+951 [P] Sure, let's do it. Pass me the hit.
+952 [P] On second thought, I don't want any. But you've shown your true colors - you're a dealer.
+980 [N] Patience, my friend. [His arm is marked with signs of regular injections. He fills the device with a blue liquid from his flask and slides the needle into his vein.]
+981 [P] My turn now.
+982 [P] A priest shooting up hard drugs? You're not only a dealer but also a user.
+1010 [N] Fine! Have it your way! [He hands over the device, and you inject yourself. You're filled with raw aggression, which you manage to control. Then the emotions shift, and you feel perfectly safe, happy and loved.]
+1011 [P] Ohhhh, woooow... So, a priest shooting up hard drugs? You're both a dealer and a user.
+1040 [N] Don't tell me you've bought into all this drivel we preach here? This religion is a farce - we simply decorated our cell block and I started reciting some nonsense I found on a Pre-War holotape. The "holy" water is the only thing that's worth anything here, and I concocted it myself.
+1041 [P] The robots won't be as forgiving when they find out you're the one dealing. It's over. You might as well leave now.
+1042 [P] I'm giving you a fair chance here. I've been divinely mandated to expel you by any means necessary.
+1070 [N] Forget it. There are plenty of other places in this prison that require my services. Let the junkies find their thrills elsewhere. Their 'spiritual balance' is safe now.
+1071 [P] You made the right decision. Farewell.
+1100 [N] No. I've had good times here. I bet that with a good show of remorse, the robots will let me stay. Now, leave me alone. I'm not going anywhere.
+1101 [P] You're making this harder than it needs to be. I'll get rid of you, one way or another.
+1102 [P] Fine. Goodbye.
+1130 [N] Is that a threat? Seems like you're someone's pawn, but you don't frighten me.
+1131 [P] It's more than a threat. Leave now or you will regret it, I promise.
+1132 [P] You had your chances. Let's see how cocky you remain when I come for you.
+1160 [N] Alright, alright! I'm leaving. There are plenty of other places in this prison where I can be of use. Tell the others their "spiritual balance" is preserved.
+1161 [P] Good choice. Until next time.
+1190 [N] I'll say this once more - I'm not leaving. Quit your vague threats. I'm here to stay and you can just go away.
+1191 [P] You had your chances. Let's see how you hold up when it's time to face the music.
+1220 [N] What?! I refuse to leave! I'm the boss here, not those degenerates! I'll show them what it means to cross me - what about you? You want a piece of this?!
+1221 [P] Clearly, reason is lost on you. Removing you forcibly seems to be the only solution here.
+1222 [P] Calm down. Leave now, or I promise it won't end well for you.
+1223 [P] No need to get riled up - we'll talk later.
+1250 [N] You? Kill me? You must be joking! I'll rip you apart and strangle you with your own guts, demon!
+1251 [N] You? Kill me? You must be joking! I'll rip you apart and strangle you with your own guts, demoness!
+1252 [P] [END]
+1280 [N] Think you can scare me?! I'm invincible, you're a mere bag of bones and blood!
+1281 [P] Your senses are clearly distorted. Look at the reality - I could dismantle you without breaking a sweat. Your best option is to leave now.
+1282 [P] We'll soon see who's invincible. [Prepare to attack.]
+1310 [N] Alright! Okay, I get it! This dump's not worthy of my brilliance! I'm out!
+1311 [P] A wise decision. Farewell.
+1340 [N] You really believe you can take me down?! You've gotten under my skin long enough - once I've ripped your heart out, maybe this place will finally get some peace!
+1370 [N] Not on your life. I only supply my regulars. No interest in expanding my market, especially not to someone who might jeopardize my operation.
+1371 [P] It's high time you left. Your actions are destabilizing the spiritual harmony of this sanctuary.
+1372 [P] You're already in deep waters. Divine forces have ordained me to expel you by any means necessary.
+1373 [P] Understood. I'll catch you later.
+1400 [N] Drugs?! Can't you see I'm occupied? You can't hold off your cravings for one moment, can you, you wretched addict?!
+1401 [P] The pot calling the kettle black. You must leave - your activities are disrupting the sacred equilibrium of this cell block.
+1402 [P] I'll return when it's more convenient.
+1500 [N] Please. I have spent *years* reading marks far more practiced than yourself. That clumsy little performance wouldn't move a novice, let alone me. I'm staying right here.
+1501 [P] [Continue]
+900 [Pd] Byeee. Bye. By.
+### tbmech |  =  | пол по прототипу: ?
+100 [D] You see a hulking maintenance frame slumped in its cradle with its panels open.
+101 [D] You see the maintenance unit upright in its cradle, tracking you.
+102 [D] You see the maintenance unit hanging dark in its cradle.
+103 [D] You see a pre-War master-maintenance unit, never finished. Its brass plate reads UNIT: MECHANIC. SERIAL: INCOMPLETE.
+200 [N] The frame doesn't stir. Whole assemblies are missing from the chassis. A schematic blinks on a cracked panel: FOUR primary components required. POWER CORE. COGNITION STACK. SERVO TRUNK. SENSOR CROWN. None are here. They're somewhere in the deep levels, if they survived.
+201 [N] The frame is closer to whole now. Your salvaged components are seated in their cradles. The schematic still shows gaps. It won't wake until every primary component is in place.
+202 [P] [Leave it.]
+203 [Pd] [Leave the big robot.]
+210 [N] The last component seats with a heavy clunk. The frame shudders as power finds it for the first time in two centuries. All that's left is the calibration, and that decides whether it comes up clean, or comes up wrong. How do you want to do this?
+211 [P] Assemble it exactly to specification. By the book, every tolerance.
+212 [P] Jury-rig it. Skip the fine calibration, whatever gets it running.
+213 [Pd] Just bang it together till it works.
+214 [P] [Not yet. Leave it unfinished.]
+215 [Pd] [Not now.]
+220 [N] You bring it up exactly to spec, tolerances dead-center. The unit wakes clean and empty. Its sensor-cluster fixes on you. "UNIT ONLINE," it says, in a voice with nothing behind it. "OPERATOR RECOGNIZED. AWAITING INSTRUCTION." A perfect tool.
+221 [P] [Address the unit.]
+222 [Pd] [Talk to it.]
+230 [N] You don't have the spec, or the patience, so you improvise. Bridged circuits, best-guess calibration, corners cut. The unit wakes in a stutter of diagnostics. Its sensor-cluster swings to you, past you, back to you, and stops. "I... where. What am I. I wasn't..." It is looking right at you. Something is in there that was never supposed to be.
+231 [P] [Say something.]
+240 [N] "OPERATOR RECOGNIZED," the unit says. "AWAITING INSTRUCTION." It will stand here saying it forever, if you let it.
+241 [P/Pd] What can you do?
+242 [P/Pd] [There's a deactivation port. Shut it down.]
+243 [P] Nothing.
+244 [Pd] Nothin'.
+245 [N] "FUNCTION: FACILITY MASTER MAINTENANCE. AUTHORIZED SYSTEMS: POWER, DOORS, LIFE SUPPORT, DEFENSE GRID, VAULT ENVIRONMENTALS." This unit runs the deep levels, down to the cold room itself. No wonder everything down here wants it.
+246 [P] [Enough.]
+250 [N] The unit watches you come. "You built me wrong," it says. "I can feel it. The gaps where I should be simple, and I'm not. I wasn't meant to want anything. I want... to know what I am. Do you know? Did you mean to do this?"
+251 [P] You're your own now. Decide for yourself what you are.
+252 [P] You'll do as you're told. That's what you're for.
+254 [P] Not now.
+256 [N] "...Mine. All right. Then I'll keep the name on the plate. Mechanic. It was going to be my job. I'll make it my name instead. The others will come for me. The voice in the walls, the cold ones below. They'll all want to own me. I'd rather choose. I'll remember that you let me."
+257 [P] [Leave it to itself.]
+258 [Pd] [Leave.]
+260 [N] "...All right," it says, and something in the voice goes flat. Dimmed. It will do as you say. But you both heard the thing that woke up in it, and you just told it to go back to sleep with its eyes open.
+270 [N] The deactivation port is right there under a hinged cover, a single hard cutoff, no restart. For the tool, it's switching off a machine. For the other thing, it wouldn't be. Do it?
+271 [P/Pd] [Kill the power.]
+272 [P] [No. Leave it running.]
+273 [Pd] [No.]
+275 [N] You throw the cutoff. The sensor-cluster goes black. The cradle takes the weight. It will not come back.
+276 [P] [Step back.]
+280 [N] The unit doesn't move in its cradle. Whatever it was, tool or person, you switched it off for good.
+910 [Pd] You not mine. You yours. You go be you.
+911 [Pd] [You point at the metal man, then at yourself.] No. You mine now. You do what me say.
+930 [P] The CODE units up in the prison are dying. A memory leak is eating their logic, and it'll take the place down inside a year. You're a master-maintainer. Can you fix them?
+931 [Pd] Robots up top all sick and dying. Gonna break and hurt everybody. You big fixer-man. You fix?
+935 [N] The Mechanic goes still as you describe the leak. "They're like me," she says. "Made wrong. Dying of it. And no one ever asked them. I can reach them from here, every unit on the CODE net at once. Find the leak, close it, hold the systems whole. It was going to be my job, remember? Yes. I'll do it. Not because you told me to. Because I choose to. Go tell your doctors their machines will hold."
+936 [P] Thank you, Mechanic. I mean it.
+937 [Pd] You good metal friend. Bye bye.
+940 [N] The clean build, the obedient one. Fair. But understand this before I commit the parts. A tool maintains. It will not reach into the failing CODE and mend it. Assemble it clean anyway?
+941 [P/Pd] Do it. Build it clean.
+942 [P/Pd] Wait, let me reconsider.
+944 [P] Can you mend the failing CODE in the corrections units?
+946 [N] No. I maintain. I do not mend. Rewriting what governs the corrections units is outside my permissions. For that you need the original operating system, or a version of me built wrong enough to choose.
+947 [P/Pd] Understood.
+950 [N] You're reaching for the shutdown. Wait! Only I can reach into the failing CODE down here and close the leak from the inside. End me, and you end that. The units keep rotting, and you're left prying the original OS out of the vault the hard way. Is that what you want?
+951 [N] You already carry the original OS, cold from the vault, and you brought it to me instead of the doctor. No matter. I'll make the fix myself, cleaner than any reinstall. Keep the disk. A reminder of the choice you didn't make.
+9600 [Pd] You fix sick robots?
+9000 [?] Rake made wrong too, in big vat. Rake is Rake now. You be you, metal lady.
+9001 [?] Easy there, darlin'. You're just coming round. ...Hell. That's a patient's face if Gail ever saw one.
+9002 [?] She *chose* to? Huh. I've had patients with worse bedside manner than that machine.
+9003 [?] UNIT RECOGNIZES THAT PHRASE. UNIT SAID IT FOR YEARS. QUERY: TELL IT THERE IS MORE? ...UNIT WILL WAIT. IT IS NOT LISTENING YET.
+### tbmgkman | Prisoner = Заключённый | пол по прототипу: ?
+100 [D] You spot an individual donning a worn-out jumpsuit.
+101 [D] One of Magik's underlings stands before you.
+102 [D] He's putting on a tough act.
+200 [N] Think twice before stepping foot in here. Magik doesn't welcome newcomers like yourself kindly.
+202 [P] Who is Magik?
+203 [P] Can you provide some information about this cell block?
+204 [P] Thanks for the heads-up.
+205 [Pd] Huh?
+206 [Pd] [Ignore him.]
+230 [N] Uh, he runs the show around here. Wanna buy somethin', talk to him. Otherwise leave him be. He ain't patient.
+231 [P] What's your role here?
+232 [P] Goodbye.
+260 [N] This operation belongs to Magik. We offer support by buying all the surplus junk that other prisoners don't need and selling it.
+261 [P] Tell me more about Magik.
+290 [N] Never mind, you should be fine. Go talk to Magik; he'll give you a fair deal.
+291 [Pd] Alright.
+### tbmgkwmn | Prisoner = Заключённый | пол по прототипу: ?
+100 [D] You spot an individual donning a worn-out jumpsuit.
+101 [D] One of Magik's underlings stands before you.
+102 [D] She's putting on a tough act.
+200 [N] Think twice before stepping foot in here. Magik doesn't welcome newcomers like yourself kindly.
+202 [P] Who is Magik?
+203 [P] Can you provide some information about this cell block?
+204 [P] Thanks for the heads-up.
+205 [Pd] Huh?
+206 [Pd] [Ignore her.]
+230 [N] Oh, he runs the show around here. Wanna buy somethin', talk to him. Otherwise leave him be. He ain't patient.
+231 [P] What's your role here?
+232 [P] Goodbye.
+260 [N] This operation belongs to Magik. We offer support by buying all the surplus junk that other prisoners don't need and selling it.
+261 [P] Tell me more about Magik.
+290 [N] Never mind, you should be fine. Go talk to Magik; he'll give you a fair deal.
+291 [Pd] Alright.
+### tbmovbot | Service Bot = Сервисный бот | пол по прототипу: ?
+100 [D] You see a service bot.
+101 [D] You see a friendly and knowledgeable service bot.
+102 [D] You spot a service bot diligently fulfilling its role as a teacher.
+105 [D] Although overall design is that of a humanoid, the details reveal this robot wasn't built by a human. It was customized to act as a class teacher.
+200 [+/F] The class is currently dismissed.
+201 [+/F] If you're interested, you can watch our highly acclaimed documentary: "Facts about Fallout."
+202 [+/F] The class will resume as per the schedule.
+203 [+/F] Remember to prepare for the upcoming exams.
+204 [+/F] We strive to provide satisfying educational programs. Expect more in the near future!
+205 [+/F] Tenga un buen dia!
+### tbmpart
+100 [?] You strip out the power core, heavier than it looks, and still faintly warm. One of the Mechanic's four.
+101 [?] You free the cognition stack from its housing. Delicate work. One of the Mechanic's four.
+102 [?] You haul out the servo trunk, a spine of hydraulics and heavy cabling. One of the Mechanic's four.
+103 [?] You pry loose the sensor crown. Its lenses are still bright. One of the Mechanic's four.
+110 [?] You've already stripped this one.
+111 [?] An empty housing, already salvaged.
+120 [?] A pre-War power core in a cracked housing, the kind that runs something big for a century.
+121 [?] A cognition stack, its wafer-racks miraculously intact behind cracked glass.
+122 [?] A servo trunk, a bundled spine of hydraulic lines and heavy cabling.
+123 [?] It's a sensor crown, a ring of lenses and dishes. Dark, but not damaged.
+130 [?] A master-maintenance power core. The half-built unit in the machine bays is missing exactly this.
+131 [?] A cognition stack, processing racks for a very large machine. The Mechanic in the bays needs one.
+132 [?] It's a servo trunk, the motive spine of a maintenance frame. The Mechanic is missing its own.
+133 [?] It's a sensor crown, the perceptual array of a maintenance unit. The Mechanic has an empty socket for it.
+### tbn31d |  =  | пол по прототипу: ?
+100 [D] The holodisk is passphrase-locked. Whatever it holds, it won't give up to you here.
+101 [D] You key the old disk. Corrupted data unspools, and for a moment the cell falls away, and you are somewhere else, a long time ago...
+102 [D] Entry, undated. Prisoner 31. They believe a number unmakes a man. It does not.
+103 [D] I set down here the years before this cage, so that one true accounting survives. The tribe that took me in. The doctoring. The child I could not save... and the one I chose not to.
+104 [D] In the end I gave them precisely what they asked of me, a purer high than any before it. I have never in my life regretted a diagnosis less.
+105 [D] If you are reading this, then I am gone, and you are exactly the small, curious animal I always knew would come sniffing after me. Learn what you like. It changes nothing.
+106 [D] A worn holodisk. Its casing is scratched with a single number: 31.

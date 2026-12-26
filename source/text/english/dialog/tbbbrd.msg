@@ -1,0 +1,1 @@
+{100}{}{Looks like there are no job notices stapled here, only childish drawings made by patients.}

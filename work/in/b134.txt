@@ -1,0 +1,451 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Belle=Белль; Bench=Лавка; Betty=Бетти; Born Ghoul=Рождённый гуль; Can=Банка; Children=Дети; Clean=Чист; Clive=Клайв; Colonel Green=Полковник Грин; Dead=Мёртв; Doctor=Доктор; Don't=Не пасс; Earth=Земля; Excellent=Отл; Felix=Феликс; Good=Хорош; Green=Зелёное; Hank=Хэнк; Horatio=Горацио; Junk=Хлам; Leave=Выйти; Level=Уровень; Low=Низкий; Measles=Мизлс; None=Нет; Nuclear Nellie=Атомная Нелли; Rolf=Рольф; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### remeasle | Measles = Корь | пол по прототипу: ?
+9850 [Pd] Scabby man go fort. Wait for me.
+9851 [Pd] Scabby man come with me again!
+9880 [Pd] Scabby man go fort. Do letters.
+9881 [Pd] Gimme caps.
+9882 [Pd] Stop work. Just rest.
+9883 [Pd] Go work again.
+9884 [Pd] What else happen?
+9885 [Pd] Send letter. Free.
+9886 [Pd] No caps, no letter.
+9887 [Pd] Give all caps back.
+9888 [Pd] Keep some caps. Nobody know.
+9889 [Pd] Me make deal!
+9890 [Pd] No. Wait for normal run.
+9600 [Pd] Measles. What you think about?
+9601 [Pd] Who fix me?
+9602 [Pd] Okay. Me remember.
+9603 [Pd] Okay. Me come back later.
+9604 [Pd] Okay. We go.
+9605 [Pd] Okay. You go look.
+9606 [Pd] Okay. Go home now.
+9607 [Pd] Tibbets is jail. Big lizards there. Why?
+9608 [Pd] Maybe.
+7300 [P] Born ghouls? How many of you are there?
+7301 [N] Ah, there are only a handful of us in all the world. Dr. Clark, he says we are the future.
+7302 [P] And New Canaan?
+7303 [N] New Canaan, the Mormons. Fewer guns, they say, but they breed like rabbits an' they do not know how to quit.
+7304 [P] And the canyon?
+7305 [N] An' that great canyon... *whistle* ...you could hide an army in those rocks. Or dig somethin' far worse out of them.
+7306 [P] What can I do about it?
+7307 [N] Hmm. Keep the rads off you. Clean water. The RadAway, when you can spare it.
+7308 [P] And if it gets worse?
+7309 [N] When the noise gets loud behind your eyes... you find me. I will not let you do a thing you cannot take back. Not to me. Not to the others.
+7310 [P] Then why send me to him?
+7311 [Pd] Cut-up man? Why me go?
+7312 [N] But he knows the born from the made better than anythin' breathin'. If anybody can slow what is in you, amigo, it is him. Go careful. An' go soon.
+7313 [P] You still haven't said what's in it for me.
+7314 [N] As my man now, you have the run of the town an' the lower levels. Take what you need from our stores, our best gear. But remember, amigo... you will be watched. So no funny business, eh?
+7315 [P] What's in the armory?
+7316 [N] Ammo by the crate, at prices that will make you weep with joy! Better guns than you will find anywhere in this wasteland.
+7317 [P] What else is in it for me?
+7318 [N] An' the doctor's people will sell you Rad-X, Rad-Away, med-kits, stimpaks, cheap as water. Walk out of here loaded for bear. All it costs you is a few kind words to some frightened humans.
+7319 [P] What do you want done?
+7320 [N] Find the thief. Kill him. Bring me his head an' our property, an' Measles will show you just how grateful the Reservation can be. Comprende?
+7321 [P] Why does it matter to you?
+7322 [N] Horatio is short his shipment an' the doctor is short his catalysts.
+7100 [P] None of your business.
+7101 [P] Yeah. A stiff breeze could take you.
+7102 [N] Many thought so, amigo. They are not around to argue. Ask your questions, an' mind the breeze.
+7103 [P] Born ugly. Your mother must be proud.
+7104 [N] She was, amigo. Measles remembers who speaks of his mother, an' how. Ask, an' be quick.
+7105 [P] Aw. Poor little zombie. Want a hug?
+7106 [P] You'd die for him? Go ahead, then.
+7107 [N] Not today, amigo. An' talk quiet. Here, words about the doctor walk faster than you do.
+7108 [P] Boring. Like this conversation.
+7109 [P] Nobody watches you because nobody cares.
+7110 [N] Si. An' that is how the skinny one gets close enough to whisper in your ear. Remember it, amigo.
+7111 [P] Keep dreaming, doorman.
+7112 [P] Then you're no use to me.
+7113 [P] I don't have to prove a damn thing.
+7114 [N] No, amigo, you do not. An' Measles does not have to leave his door. Pride is cheap. The rest costs.
+7115 [P] Kill 'em yourself, skinny. Scared you'll snap in half?
+7116 [N] Measles does plenty, amigo, skinny or no. This job wants hands nobody traces back to me. Yours, if you are more than talk.
+7117 [P] Scared of a bunch of trash-pickers? Ha! You're a joke, Measles.
+7118 [P] Cut the questions, slaver.
+7119 [N] Slaver, si. An' you come to the slaver for a slave. Funny world, amigo. So. Why do you want her?
+7120 [P] Shove your caps up your bony ass.
+7121 [P] Keep your nose out of my pack.
+7122 [N] Heh. A nose like mine smells money through lead, amigo. Is still there, the offer. Caps, an' heavy.
+7123 [P] Lost your own shotguns? Embarrassing.
+7124 [N] Si. Embarrassin'. For the thief, soon. You want the work, amigo, or only the joke?
+7125 [P] Laugh it up. You'll see.
+7126 [P] Smart. Thinking's not your job.
+7127 [P] Go wait for your doctor's whistle.
+9950 [Pd] Gun man Hank say bad things. About big bosses here.
+9951 [Pd] Legion man cheat slave boss. Slaves look good, then they die.
+9952 [Pd] Me got glowy rocks. Scabby man want?
+9953 [Pd] Scabby man got job for me?
+9954 [Pd] Okay. Me kill junk people.
+9955 [Pd] No.
+9956 [Pd] Junk people already dead.
+9957 [Pd] Okay. Me go.
+### remilt |  =  | пол по прототипу: ?
+100 [D] You see a wiry ghoul in a scorched apron barking orders over the din.
+101 [D] You see Milt, the shop foreman.
+102 [D] You see a small, quick-handed ghoul in a leather apron burned through in a dozen places.
+300 [N] Huh. Don't get many new faces on my floor. Milt's the name. I run the smithing down here, arms and armor both. You lost, or you got business?
+301 [N] Back again. What the hell do you need? Make it quick. The line doesn't run itself.
+302 [N] What else? The line doesn't run itself.
+310 [P] Set me up. I need to work on my gear and lay in some ammo.
+311 [P] The forge air down here is killing your slaves. A filter would save you money.
+312 [P] Uh, about that air fan I'm supposed to fix...
+313 [P] What is this place? What do you do down here?
+314 [P] Nothing right now, thanks. Back to work, Milt.
+321 [P] Alright.
+320 [N] Best-equipped hole in the wasteland, that's what. I was a gunsmith for a raider crew, hundred-odd years back, till a rival outfit settled our differences with a satchel of grenades.
+330 [N] Alright, you're cleared to be down here, so you're cleared to use the shop. I can set you up to tune a weapon or run off a batch of ammo, long as I've got the stock for it. Look, it's not charity, mind. Everything's got a price, and the price is whatever I say it is.
+331 [P] Thanks, Milt.
+340 [N] Huh. Filter, eh. You know, the coughing *does* cost me. Every time a crew of slaves keels over I lose a week to training the replacements, and the line falls behind, and Green's people start asking why the ammo quota's short. Fine.
+341 [P] I'll get it running. Sit tight.
+345 [N] Damn fan's still dead, and my slaves are still coughing. It's in the armor bay, under the coal pile. Grab a shovel, clear it out, and see if you can coax it back to life. It'll take a decent hand with machines. Come find me when it's turning.
+346 [P] Right. I'm on it.
+350 [N] [He can hear the fan from here, a low thrum under the machine noise.] Well, I'll be damned. It's actually pulling the smoke out. That's production I won't lose and slaves I won't have to break in. A deal's a deal. My prices just dropped fifteen percent for you, and that's for good. And go on, take some ammo off the rack, on the house. What's your poison?
+351 [P] 10mm AP.
+352 [P] .223 FMJ.
+353 [P] 5mm AP.
+354 [P] Keep the ammo. The discount's plenty. Thanks, Milt.
+360 [N] [He tosses you the boxes.] There you go. Come back when you need work done. Your caps are good here, and now they go further. Now let me get back to it.
+900 [N] Aye. You buying, or are you standing in my damn light?
+901 [Pd] Me buy shiny thing?
+902 [Pd] Bye, hammer man.
+903 [Pd] Okay. Bye.
+904 [Pd] Me go now.
+905 [F] Shop's for folks cleared to be down here. You ain't.
+906 [F] Get off my floor!
+9800 [Pd] Me want to buy things.
+29040 [P] [Put me on your bench for a shift.]
+29041 [N] A real smith. Good. I'm always short a set of hands that knows a sear from a spring. Bench is yours when you want it, and the shop keeps a cut of what walks out.
+29042 [N] You know one end of a file from the other? I've got more damn work than hands and a line that doesn't stop. Take a bench, do honest work, I pay honest coin and keep a cut. Botch a customer's piece and it's my floor's name on it, not just yours. So don't.
+29043 [P] Work a shift at the bench.
+29044 [P] Settle my cut before I start.
+29045 [P] [The masterwork.] I've got a commission worth building.
+29046 [P] Actually, never mind.
+29047 [N] *That* is one hell of a piece of work. Groups true, action like silk. Word of a job like this runs the sub-level, and there's coin in it besides. Do that again and folks'll be asking for *you* by name.
+29048 [N] Good. Sold before it cooled. Keep that up and the floor stops watching your hands. Come back tomorrow.
+29049 [N] [Something cracks under your hands.] Ah, hell. That was a customer's. Now I wear it. The shop's name is what pays for a rushed hand, not yours alone. Take more care, or take fewer shifts.
+29050 [N] That's the paying work done for today. The rest is just making chips. A tired hand ruins good stock. Off my floor. Tomorrow.
+29051 [N] Quiet day. Did some tuning and filing for a little coin, but nothing that makes a name.
+29052 [N] Haggle? Make a damn name first, then talk terms. Right now you take my rate and you're glad of the bench.
+29053 [+/N] Fine. I'll bump your cut
+29054 [+/N] percent this run. A smith who can talk trade's worth a little more than one who only files. Now get to it.
+29055 [N] I've been at this a hundred years and I don't build many like *that*. Your patron's going to weep and pay whatever you ask. [He hands you a fat purse.] Nice work, smith.
+29056 [N] Good build. Proofs clean, sells well. Your patron's happy and so's your purse. That's a masterwork earning its name.
+29057 [N] [He counts a thin return.] Buyer lowballed you and you took it to move the piece. Materials mostly back, not much over. Some days the commission just doesn't land. Next one will.
+29058 [N] [The piece fails on the range.] Damn! That's the materials gone and a story that'll follow you, the master who turned out a lemon. Small guns have to be *proved*. Learn to shoot the thing before you stake your name on it.
+29059 [N] A masterwork eats good stock and good primers, and your purse is too light to cover it. Come back flush.
+29060 [N] One masterwork's in your hands today and that's plenty. A piece like that isn't a thing you rush two of in a day. Come back tomorrow with a clear head.
+29061 [N] A commission like this is master's work, and you're not there yet. Put in your shifts, make your name, then we'll talk.
+370 [P] I brought gas masks for your slaves. Cheaper than burying them, and your line keeps moving.
+371 [N] [He turns a mask over in his hands.] Masks. Hell, why didn't I think of that? Cheaper than digging out the fan, and they'll keep a crew on its feet a good while longer. A deal's a deal. Your prices drop, and take your pick of ammo.
+372 [Pd] Me got face things. For coughing people.
+380 [P] There's a coal seam in the Blackfoot mines. Your forges could use it.
+381 [N] Coal? Hell yes I want coal! The forges eat it faster than the slaves can haul it, and the stuff out back burns like wet leather. Tell the Blackfoots I'll take whatever they send. Here, for the trouble of setting it up.
+382 [Pd] Me find black burny rocks. In dog-people cave. You want?
+7300 [P] And how'd you end up down here?
+7301 [N] Huh. Wandered in here on a rumor, and Colonel Green liked what I knew about firearms enough to put me over the works. Been turning out guns, armor, and ammo ever since.
+7302 [P] Who do you answer to down here?
+7303 [N] I don't touch the politics. Clark, Green, whoever's damn god this century, it's all the same to my ledger.
+7304 [P] Okay, where do I start?
+7305 [N] You wanna make yourself useful, there's the way. The old vent fan's in the armor bay, buried under years of coal spill. Dig it out, get it turning again, and I'll make it worth your while.
+7306 [P] What does it run on?
+7307 [N] It runs off facility power, so you just need to clear it and fix it. You got a hand for machines?
+7100 [P] Relax, old man. Your line'll keep.
+7101 [N] Not on your time it won't. Every minute you waste costs me a crate. Talk or get off my floor!
+7102 [P] Fine. I'll talk.
+7103 [P] Guns for anyone? Then gimme one free. I'm anyone.
+7104 [N] Free's what got my old crew blown to bits. The ledger's kept me breathing a hundred years. Want charity, go kneel for Clark.
+7105 [P] I'm done here.
+7106 [P] Blown up by a satellite and you still talk this much?
+7107 [P] Do your own damn filing, Milt.
+9000 [?] Dat how a slaver count, fren. Mi count di same way once. Mi nah proud of it.
+### renuke |  =  | пол по прототипу: ?
+100 [D] Nothing remains of the Reservation but a wide black crater, still radiant with heat and worse. The gate towers, the trading post and the sub-levels where Clark kept his war are all fused to glass. The ghouls who had outlived the end of the world once did not outlive this.
+### rerolf |  =  | пол по прототипу: м
+100 [D] You see a skinny slave boy with a mouth on him.
+101 [D] You see Rolf Baxter.
+102 [D] You see a skinny teenage slave in a sweaty smock. His eyes keep going to the door.
+210 [N] But if he's... Hey! Who the hell are you?
+211 [+/P] I'm
+212 [+/P] . What about you?
+213 [P] Oh, sorry, I was just passing. What's your name?
+214 [P] Someone who doesn't take kindly to loudmouthed brats, that's who I am.
+215 [P] I was just leaving.
+216 [+/Pd] Me
+217 [+/Pd] . Who you?
+218 [Pd] Me going now.
+220 [N] Me? I'm Rolf Baxter, this here's my brother Felix. Now get out of here, this is a private conversation.
+221 [P] I'll go in a minute. Can I ask you a few questions?
+222 [P] What are you two talking about?
+223 [P] Okay, okay, I'm leaving. Enjoy your conversation.
+224 [Pd] Hello Rolf! Hello Felix!
+225 [Pd] Going now. Bye-bye!
+230 [N] You wanna say that again, stranger?
+231 [P] I'll dumb it down for you. Either you start talking straight or I knock your teeth down your throat.
+232 [P] Never mind. I'll leave you to it.
+240 [N] What? You don't get to ask me a question, I told you we're busy! Get lost!
+241 [P] I only want to help.
+242 [P] Watch your tongue kid, if you want to keep it in your head.
+243 [P] Fine, I'm leaving.
+250 [N] Help? Who the hell are you, the Good Smithsonian?
+251 [P] Something like that. What's the problem?
+252 [P] That's 'Samaritan'. What's the problem?
+260 [N] You got some nerve. You wanna fight me, you'll have to fight all the slaves in the pens.
+261 [P] Gotta start somewhere, right? Might as well work my way up from you.
+262 [P] Good point. I'll leave you to it.
+270 [N] Okay man, okay, take it easy. We're just talking here.
+279 [N] Okay lady, okay, take it easy. We're just talking here.
+271 [P] That's better. Now, tell me something.
+272 [P] Too late, kid. Time to die.
+280 [N] I thought so. Now get out of here, leave us alone.
+281 [P] [Leave.]
+290 [N] Man, you picked the wrong kids on the wrong day. You're gunna get it now!
+299 [N] Lady, you picked the wrong kids on the wrong day. You're gunna get it now!
+291 [P] [Fight.]
+300 [N] Whatever, just keep it quick.
+301 [P] What were you guys talking about?
+302 [P] Have either of you seen any escaped prisoners come through here?
+303 [P] What are you two doing down here?
+304 [P] What can you tell me about this place?
+305 [P] Can I talk to Felix for a moment?
+306 [P] I'll leave you to it. Goodbye.
+310 [N] You see me and Felix here? We ain't sick yet, but if we stay down here it won't be long before we get it. That's why we're leaving.
+311 [P] Looks to me like you're just standing there.
+312 [P] Hmm. I see. What's stopping you?
+313 [P] Leaving? That makes two of us. Goodbye.
+320 [N] My problem? My problem is I'm trying to talk to my brother here, and some jerk won't leave us the hell alone, that's my damn problem!
+329 [N] My problem? My problem is I'm trying to talk to my brother here, and some nosy lady won't leave us alone, that's my damn problem!
+321 [P] You keep talking to me like that, I'll give you something a lot more serious than that.
+322 [P] I think I can solve that one. Goodbye.
+330 [N] Well... [He glances nervously at his brother.]
+331 [P] [Continue]
+332 [P] Actually, forget it. Sorry, I have to go.
+340 [N] Nope.
+350 [N] Born here. Gunna die here, way things are looking.
+351 [P] What about your parents?
+360 [N] Nothing you can't work out on your own. Stay here, die here.
+370 [N] Felix doesn't talk. I talk for him.
+380 [N] I'm getting to there, damn it! See, there's nothing out there but desert for days, and we don't got the supplies to make it. Which is why... we're gunna rob the store-room.
+381 [P] Stealing supplies off this lot? That's pretty low.
+382 [P] I think I can help you.
+383 [P] Whoa, hold on. I don't want anything to do with this.
+390 [N] Well... yeah, but what else are we gonna do? We don't have a choice. The slaves are all dying down here, and it's gunna take us too!
+391 [P] I understand. I think I can help you.
+392 [P] Right... I don't want anything to do with this.
+400 [N] Yeah? What you gunna do?
+401 [P] Leave that to me. Wait here, I'll be back.
+410 [N] You don't? Then what are we talking for? Get out of here, and don't you say a damn word to anybody.
+420 [N] Yeah, yeah, we'll be here. Hey, thanks.
+430 [N] Dead. Are we done yet?
+431 [P] Uh, I had another question.
+440 [N] What the... you crazy in the head? [He glances at his brother.] Hey... you wanna do us a favor there, big guy?
+449 [N] What the... you crazy in the head? [He glances at his brother.] Hey... you wanna do us a favor there, lady?
+441 [Pd] Yes please!
+442 [Pd] No! Going now, bye-bye!
+450 [N] Okay, here's the deal. You see that room down the hall? The one with the ghoul out front?
+451 [+/Pd] sees it.
+452 [Pd] Store-room!
+460 [N] Okay. Well, me and my brother here, we need to get in there. Understand? But that ghoul out front, he's a bad man. You get me?
+461 [+/Pd] Bad man? *Bad* man?
+462 [+/Pd] smash bad man!
+463 [+/Pd] doesn't know what is happening.
+470 [N] Yeah! Yeah, you smash the bad man. Then you come back here and tell Rolf and Felix.
+480 [N] We... uh... lost something in there. Don't worry about it, it's complicated. You gunna help us or not?
+481 [+/Pd] likes to be helpful!
+482 [+/Pd] still confused. What makes bad man bad?
+490 [N] Alright! Thanks a heap, big guy. Just come back after you're done.
+499 [N] Alright! Thanks a heap, lady. Just come back after you're done.
+491 [Pd] Okay! Bye Rolf! Bye Felix!
+500 [N] [He sighs.] Never mind. You get out of here, me and my brother need to talk.
+501 [Pd] Bye Rolf! Bye Felix!
+510 [N] So, what's the plan?
+511 [P] I had a little chat with Clive. You shouldn't have any trouble getting into the store-room.
+512 [?] I talked to Milt. He's agreed to give you the supplies you need.
+513 [P] I talked to Caius, the slaver. He'll take you, but it'll cost.
+514 [P] I talked to Caius, the slaver. He's agreed to take you east with his column.
+515 [?] I talked to Betty. She's agreed to take you with her next time she goes out.
+516 [P] There isn't one, not yet. Can I ask you a few things first?
+517 [P] Plan? Oh, right, that plan. Forgot all about that. I'll be back later.
+520 [N] You did? Hey, you hear that Felix? We gotta get going!
+530 [N] He did? Damn, you must be one smooth talker. Get your things together, Felix, we're outta here!
+531 [P] His column leaves at dawn, three days from now.
+540 [?] She did? Hot damn! Get your things together, Felix, we're getting out!
+541 [?] She leaves in a few days.
+550 [N] So, what happened?
+551 [+/Pd] smashed bad man!
+552 [+/Pd] Bad guy confuse
+553 [+/Pd] . Says *you* are bad men!
+554 [+/Pd] Nothing happen.
+555 [+/Pd] goes now.
+560 [N] You did? Nice work! We have to go get... uh... our thing. That we lost. In the store-room. Thanks for your help!
+561 [Pd] Okay! Bye-bye!
+570 [N] He said what? Son of a...
+571 [+/Pd] Rolf and Felix are bad guys? Maybe
+572 [+/Pd] should smash you?
+580 [N] Whoa, whoa, no way! Listen, thanks for your help and all, but me and Felix got some stuff to talk about, you better get going.
+581 [Pd] Not before I smash you!
+582 [Pd] Okay, bye-bye!
+590 [N] Look at me. Look at Felix. If we could afford to get out of this place, don't you think we would've *done it already*?
+591 [P] Okay. I'll try to work something out.
+600 [N] Yeah, don't you worry about that. Everybody down here knows when the slave columns come and go. We'll be there.
+601 [P] Good luck on your journey.
+610 [N] Thanks. And hey, who knows... maybe we'll catch up out east.
+620 [N] You again? What?
+630 [N] We're ready. Soon as that column moves, we're gone.
+900 [Pd] Okay. Bye.
+### rescaven | Map Script = Скрипт карты | пол по прототипу: ?
+310 [+/D] [Across the camp you see Klik against a fuel drum with some wiry picker's hands full of her. She sees you watching, winks, and does not stop.]
+311 [?] [Klik ducks out of a lean-to tugging her armor straight, a young picker stumbling out behind her.]
+312 [?] [Two pickers half-carry a third, beaming, away from Klik's tent. Klik lounges in the flap, already sizing up the next one. For a heartbeat, that includes you.]
+313 [?] [Somewhere behind the tents Klik's laugh goes low and filthy, answered by a man's helpless one. The camp pays it no mind.]
+300 [+/D] [You catch sight of your wife pressed close to some picker behind the drums. She sees you see her and tips you a lazy wink. To Klik this is no betrayal at all.]
+301 [?] [Klik emerges from a stranger's lean-to and plants a proprietary kiss on you as she passes, smelling of someone else. In her world you are still hers; she is simply also everyone's.]
+302 [?] [A young picker slinks out of your wife's tent. Klik follows, spots you, and grins, no apology in it. "Young is young," her look says.]
+303 [?] [You nearly walk into Klik with her arms around a broad-shouldered picker. She does not spring apart; she tries to pull you into the tangle too. You extract yourself.]
+320 [D] [The pickers mutter as you pass. "...Klik's eye on this one," says one. "Poor doomed thing," another snorts.]
+321 [D] [The muttering follows you through the camp. "...the outlander, again." "Practically Klik's now." "Think it'll last long enough to give her a brood?" Low laughter.]
+322 [D] [The pickers dip their heads as you pass. "Klik's-mate," one names you. You belong to the camp now, it seems.]
+323 [D] [The pickers watch you cross the camp, muttering in their clacking tongue. It is plainly about you, and some kind of joke. You'd have to learn their speech to know how bad.]
+330 [D] [The talk in the camp stops when you walk in, and the pickers glare at you. You killed Klik, their leader. They are waiting for the day you come here weak. You won't be welcome here again while any of them lives.]
+331 [D] [Somewhere a picker is keening, and one by one the others take it up until the camp wails for Klik. They do not blame you. In this one thing, you, the widowed one, are one of them now.]
+340 [D] [The camp is a knot of shouting. Klik is laid out in her own tent with her throat opened, and beside her lies a picker's knife. They are already arguing over which of their own did it; two are being held apart. Nobody is thinking about the Reservation at all.]
+341 [D] [Half the tents are struck and gone. Someone was put to death for Klik's murder, and it settled nothing. You cut out whatever held these people together, and another season will leave no pickers here at all.]
+### rescomp |  =  | пол по прототипу: ?
+100 [D] You see a working Old-World terminal scrolling green text.
+101 [D] You see Sub-Level 1's general computer, startlingly clean and working for its age.
+200 [N] RESERVATION SUB-LEVEL NET: GENERAL TERMINAL 1. Full access granted.
+201 [N] RESERVATION SUB-LEVEL NET: GENERAL TERMINAL 1. Credentials unrecognized. Restricted mode. You coax loose the few files left open to the public shift.
+210 [P] [Work schedules]
+211 [P] [Intake / disposal ledger]
+212 [P] [Query: "procreation"]
+213 [P] [Archive: the Founder]
+214 [P] [Ordnance notes]
+215 [P] [Facility chronology]
+219 [P] [Log off]
+220 [N] Rotations scroll past: lab-tech shifts, guard reliefs, incinerator duty, elevator watch, chem-lab draws. Dry stuff, but read it right and it's a map of who's where and when, all through the sub-levels.
+230 [N] Two columns, kept with an accountant's care. HUMAN STOCK -- RECEIVED. HUMAN STOCK -- INCINERATED. The second number chases the first, close behind, all the way down. A body count, filed under supply.
+240 [N] PROJECT: NEW BORN GHOUL. Ghouls are sterile, so a human "catalyst" is opened up and used to gestate a Born Ghoul. Success rate: two percent. The other ninety-eight percent, catalyst and failure both, go to the incinerator. The project lead is named on every page.
+241 [P] Who's running this?
+242 [N] A single flagged line surfaces before the system locks you out of the rest: "procreation trials continuing; catalyst stock expended on schedule." Catalyst. You don't like the sound of that word here.
+243 [N] CHIEF OF PROCREATION RESEARCH: Dr. SEBASTIAN, Sub-Level 3, Green Room. Two "successes" on record: subjects MEASLES and BELLE. The rest of his file is a list of the dead.
+250 [N] FOUNDING HISTORY OF THE RESERVATION, in the Reservation's own reverent words: Dr. Willem Clark, savior of the Children of the Wasteland, who walked into the fire and came back to lead the ghouls to the Promised Earth.
+260 [N] ORDNANCE, restricted notes: "NUCLEAR NELLIE -- L3. Insufficient fissile material for a true device; loaded instead with a dirty shell to seed a target zone. Awaiting (1) a suitable enemy and (2) repair of the heavy lift. On completion, the Founder intends delivery by rail." Someone has been very patient about mass murder.
+270 [N] FACILITY CHRONOLOGY -- LOS ALAMOS / "THE RESERVATION". The record scrolls up cold and dateless of feeling:\n1943 -- Los Alamos Nuclear Research and Development facility, code name RESERVATION, completed. Joins the Manhattan Project.\n2063 -- Dr. Willem Clark appointed head of all scientific work; Colonel Green appointed head of security.\n2065 -- facility ordered to develop nuclear missiles for orbital launch platforms.\n2072 -- completed B.O.M.B. missiles shipped to space centers for installation. Process slow but ongoing.\n2076 (Oct) -- B.O.M.B. production suspended, budget cuts. Facility placed on reserve.\n2077 -- the bombs fall, several close by. Radiation seeps into the sub-levels.\n2087 (Dec) -- the survivors, now ghouls, emerge after ten years below. Twelve, Clark among them, set out to find others.\n2088 (Dec) -- only Clark returns, with dozens of ghouls gathered in the wastes.\n2089 (Jan) -- the Reservation proclaims Clark its leader. The doctrine of the Promised Earth begins.\n2198 -- the ghouls confirm they are sterile. Clark and Sebastian begin the procreation work.\n2220 -- the purchase of human slaves for the experiments begins.\n2227 (Jul) -- first Born Ghoul successfully birthed; the human host dies, as all will.\n2227 (Aug) -- the first Born Ghoul is named Measles. Only three more will be born by 2253. Success rate: two percent.\n2242 -- Nuclear Nellie made functional; a dirty shell prepared. The heavy lift remains broken.\n2249 -- lucrative slave trade established with Caesar's Legions and the Blackfoot.\nThe record ends there. The rest, it seems, is still being written.
+500 [P] [Back]
+900 [N] [The screen is full of green squiggles.] [One long list has names and a second column with only two different squiggles in it. If you could read, you would be reading which of them went to the work floor and which went to the incinerator.] [You cannot read.] [You press a button. The box beeps, so you press it again.]
+901 [Pd] Me pressed all the buttons! Bye, beepy box.
+7300 [P] [Scroll to the footnote]
+7301 [N] One dry footnote at the end. The Founder has not been seen in person by more than a handful in nearly fifty years. He speaks only through the screens now, and keeps to Sub-Level 3.
+### rescore |  =  | пол по прототипу: ?
+100 [D] You see a working Old-World terminal scrolling green text.
+102 [D] You see the Main Computer core: blinking memory banks around one battered console.
+300 [N] RESERVATION MAIN CORE. B.O.M.B. / HERMES PROGRAM ARCHIVE.
+310 [P] [Read: the programs]
+311 [P] [Decrypt the Hermes-XIII launch codes]
+312 [P] [Don't crack the cipher. Pry the physical code module out of the console and pocket it whole.]
+319 [P] [Log off]
+320 [N] The archive is vast. The B.O.M.B. orbital-missile program the Reservation built before the war, the Hermes launch series that would have carried them up, telemetry, failure reports, chains of command.
+330 [N] You go into the cipher layer by layer, and it comes apart under your hands. HERMES-XIII LAUNCH AUTHORIZATION: GRANTED. You copy the codes down. You never had to look Willem Clark in his ruined face at all.
+331 [P] [Continue]
+332 [N] The launch authorization sits right there behind an encryption wall. Without a serious science hand, you'll never crack it. You'd need Willem's blessing instead, or a thief's touch, to lift the code module out of its cradle whole.
+333 [N] You don't fight the encryption. You fight the housing. A thin blade and a careful hand lift the code-storage module out of its cradle and into your palm, cipher and all. Whatever launch computer it was cut for can read it. The HERMES-XIII LAUNCH AUTHORIZATION is in your pocket, whole.
+500 [P] [Back]
+29001 [D] You obtained the Hermes-XIII launch codes.
+900 [N] [The screen is full of green squiggles.] [Most of them are shaped like rockets.] [You cannot read.] [You press a button. The rockets do not go anywhere. The box beeps, so you press it again.]
+901 [Pd] Me pressed all the buttons! Bye, rocket box.
+902 [Pd] [There is a little shiny brick *inside* the box. Your fingers already know how to make shiny things come loose from where they live.] Take shiny brick.
+903 [N] [You do not press the buttons. Wiggle, pull, and a little shiny brick pops out of the box into your hand. It has rockets on it.] [Somewhere there is a machine that *can* read. It will know what to do with the brick. The brick is yours.]
+904 [Pd] Shiny brick mine now! Bye, rocket box.
+### rescvpkr | Scaven-Picker = Сборщик-старьёвщик | пол по прототипу: ?
+100 [F] This is our territory.
+101 [F] You're not wanted here.
+102 [F] I think you need to pay a toll.
+103 [F] We don't usually scavenge off the living.
+104 [F] That's some nice stuff you have there.
+105 [F] You'll pay for this.
+106 [F] Next time.
+107 [F] Running's a bitch!
+108 [F] You get to keep your stuff... this time.
+200 [F] Thiis ote surrto riry.
+201 [F] Yonowahe u'retrented.
+202 [F] Ine thill payyou toa tonk ed.
+203 [F] Weusscali n'tu dovenge offally theving.
+204 [F] Thasonis tuyouhathe t's mece ffvere.
+205 [F] Yopa u'lly foth ris.
+206 [F] Neti xtme.
+207 [F] Rubi anni ng'stch!
+208 [F] Yogeto keyo stu thiti utep urff... sme.
+### resebast |  =  | пол по прототипу: ?
+100 [D] You see a small, grotesque ghoul in a filthy surgical smock.
+101 [D] You see Dr. Sebastian.
+102 [D] This ghoul looks like he drove straight here from a monster-movie makeup session, only the twisted, melted ruin of his face is, in fact, his real face. Dr. Sebastian. Nutcase extraordinaire. His face is a nightmare.
+200 [F] I love the look in the eyes of my subjects.
+201 [F] So much to learn. So little of you left.
+202 [F] Hold still. It's better if you hold still.
+203 [F] The doctor is in.
+300 [N] Don't mind the cold chair and restraints. I just want to have a moment with you, before we begin.
+310 [P] What, what is this!
+311 [P] We can switch places to change that.
+312 [P] What do you want?!
+320 [N] It's funny how everyone asks the same questions. The panic in your voice is sweet.
+330 [N] I hope your body proves as sharp as those words. Can you feel it? I'm giddy as a goon about it!
+340 [N] Horatio didn't tell you? Of course he didn't. Welcome to the Natural Born Ghoul Project! I'm your host. You won't survive. It will be very painful. Let's begin!
+313 [P] Wait!!
+400 [N] A visitor! And a whole one, at that. Doctor Sebastian, at your service. Willem lets me keep my little workshop down here, away from squeamish eyes. You're not squeamish, are you? No, no. You've seen the inside of things, haven't you? What can the doctor do for you?
+401 [N] Back again! Good, good. The doctor does so enjoy an audience. What is it?
+410 [P] Er, what exactly is it you do down here?
+411 [P] What can you tell me about Belle?
+412 [P] That face of yours... who were you, before?
+413 [P] I've seen enough. [Leave]
+420 [N] The Natural Born Ghoul Project! My life's great work. You see, we of the Reservation cannot make more of ourselves, not the ordinary way; the gift of ghoulhood sterilized us as it saved us. A cruel joke, until I unraveled it. The smooth skins, you see, are the missing ingredient: catalysts, hosts, raw material. It costs them everything, of course. I go through a great many. But when it *works*... ah! Then we get a Belle, and every scream was worth it. Here, take my notes. Soon there will be a thousand like her, and no more need for your kind at all. "Repudiate the downtrodden, the oppressed, and the persecuted... but know well that the Children of the Wasteland shall inherit the Promised Earth." The doctor's own words! And who do you suppose *builds* those Children, hm? Not the prophet on his screen. Me. With these hands. [His records copy to your device.]
+421 [P] [Step back.] That's... quite enough, doctor.
+431 [P] ...I see. Something else, then.
+441 [P] And so here you are.
+430 [N] Belle. My masterpiece. Two years now and she has not so much as caught a chill. Radiation-proof, and lovely enough to stop a heart. She is proof. Proof that it *can* be done, and done beautifully. She could carry the next generation herself, if she'd only take. The doctor keeps... encouraging her. She'll come round. They always come round, in the end.
+440 [N] Before? Before I was the finest reconstructive surgeon three states could boast. Faces were my art.
+450 [N] A brother! And what a specimen. Look at that tissue retention, that gait! Doctor Sebastian, at your service. Tell me, when the glow took you... quickly? Slowly? Any... generative function remaining? Forgive me, forgive me. Professional interest. What can the doctor do for you?
+451 [N] Oh, *my*. The virus's masterwork, in my humble workshop. The vats sculpted you. Crude tooling, magnificent result. Doctor Sebastian, at your service. My own work concerns the glow, not the vat, but an artist appreciates a colleague's hand. What can the doctor do for you?
+452 [N] A ghoul. A ghoul *woman*. Walking in. Freely. Madam, you have no idea, or perhaps you do, how rare you are. Doctor Sebastian, utterly at your service. Do sit. Anywhere. Everything in this lab can wait.
+460 [P] Doctor... something is happening to me. In the blood. I lose time. The wild ones don't look so wild to me any more. I'm slipping.
+461 [N] Oh. Oh, you poor, magnificent creature. You're going feral. Decompensating. I see it. There, behind the eye. Yes. I can hold it back. Not cure. There is no cure, child, only the leash. But I brew a draught, from my Born-Ghoul work, that keeps my Belle herself on the worst nights. It will cap the rot low, so long as you keep the rads off you. The only question, as ever, is what the doctor gets in return.
+462 [P] Then study me. Do what you have to.
+463 [P] I'll pay. Keep your instruments to yourself.
+464 [P] Just give me the formula. I know enough to dose myself.
+465 [P] Not yet.
+466 [N] Marvellous. *Marvellous.* Hold still. A sample here, a sample there, nothing you'll miss, and this, drink this, all of it. [It burns going down. Then the red noise behind your eyes sinks to a murmur, and your hands feel like your hands again.] There. You'll be back, of course. They always come back. And when you do, I'll have learned such things from what you've given me. Off you go, my leashed little wonder.
+467 [N] Caps. How pedestrian. Very well. Your coin spends. [He counts it, then works quickly: needle, glass, the draught poured down.] Drink. All of it. [The rot behind your eyes dims; your hands come back to you.] It will hold, so long as you keep the rads off. Do come back when the leash frays, and do reconsider letting me actually *look* at you. A mind like mine, wasted on your modesty.
+468 [N] A colleague. How rare and how damned dull. [He recites it: reagents, proportions, the marrow-chelation trick, and watches you mix and dose yourself.] There. Competent. The rot is capped; keep the rads off and it holds. A pity. You'd have made such interesting notes.
+469 [N] You haven't the coin, and you won't let me study you, and you can't brew it yourself. Then we have nothing to discuss, do we. Come back when you can pay, in caps, or in kind. The rot will make you more agreeable in time.
+471 [P] It's quieter. Thank you, doctor.
+900 [N] Oh, hello. No screaming. No questions. [He measures your shoulders and skull with callipers, writes something down, and takes your pulse. You hold still, rather pleased by the attention.] Excellent frame. Excellent frame, and a remarkably placid disposition, and no one at all is going to come looking. Do you know, I have been asking Willem for exactly this for eleven ye... [A speaker somewhere says something clipped, in Green's voice.] ...ah. Later, then. Don't wander off, will you.
+901 [Pd] Doctor man measured me! Me was good! Bye!
+902 [Pd] Okay. Bye.
+9800 [Pd] What is in the big green jars?
+9801 [N] [The callipers go back in the pocket.] // Oh, you dear thing. Come and see. // [He walks you to the vats, two of them, tall as a man, full of a thick green light, and inside each one there is a person, floating, with tubes going into them at the arm and the belly and the throat.] // This is it. This is the future of my people, right here, in eight hundred litres of medium. // [He taps the glass.] The ghoul doesn't breed. <WARYEARS> years we didn't breed, and every ghoul alive was a smooth-skin who got unlucky, and when the last of us died that was to be the end of the Children of the Wasteland forever. I *ended* that. Four times. Four Born Ghouls, conceived and carried and birthed, and one of them walks around this town making the young men stupid. // Four times in eleven years. And none at all since Belle, and Belle was two years ago. // The host doesn't survive the birth. They never have. It's a limitation of the process and I haven't solved it. // [He is already moving on. You are not. You are looking into the left-hand vat.]
+9802 [Pd] Which one is which?
+9803 [N] [Sebastian stops.] // I beg your pardon? // [Them. The two of them. That one and that one: one has a bad tooth, you can see it from here, and one has a mark on the arm like a bird. Which one is which?] // [He looks at the vats for a long time.] // ...Host Eleven and Host Twelve. // [His hand comes up slowly to his mouth.] // [You wait. You are still looking at the one with the bird.] // I don't know which is which. I've never needed to. They arrive prepared: Milt sends them up from the pens, and they're washed and they're put in, and I have my numbers and my numbers are sufficient. // Belle's host was called Anne. // [He sits down on a stool.] I selected her. Personally. I went down to that dreadful room with a lamp and I looked at forty people and I *chose*, because the host isn't a vessel, the host is half of everything, and in the year of Belle I still knew that. // And then it worked, and I stopped going down. Milt started sending. Whoever was to hand. Whoever was nearly finished with anyway. // Two years. Twelve hosts. Twelve consecutive failures, and I've spent them all adjusting my medium. // You can't possibly understand what you have just done. Which is, I think, why you were able to do it. // [He stands, briskly, the delight back.] Come here. You've been enormously useful and I'm going to tell you exactly what goes on under this town.
+9804 [Pd] Okay. Is the bird one going to be all right?
+9805 [Pd] Me don't want to look any more. Bye.
+370 [N] Bleeding! And walking! Do sit. I should very much like to observe the clotting before you go and ruin it with a bandage.
+371 [N] Envenomed. How marvellous. Which one bit you? No, don't tell me. Let me watch the progression and guess.
+372 [N] You're carrying quite a dose. Do you know what that does to living tissue over time? I do. Intimately. Sit.
+373 [N] Intoxicated. A pity. It muddies any damn reading worth taking. Come back when your blood is honest.
+9806 [N] "A *colleague*." The word comes out wet. "Do you know how long it's been since anyone in this place understood what I'm *doing*? Come. Come and see the work." He is already walking.
+7370 [P] Um, what happened to your own face?
+7371 [N] When the damned bombs took my own face and left me... this... Heh. ...oh, I raged. I tried to graft a corpse's skin over the wreckage, to pretend I was still one of them. Imagine!
+7372 [P] What made you stop?
+7373 [N] It was Willem who found me at it, and Willem who showed me that I hadn't been ruined at all. I'd been *promoted*. The next step of man. I've been repaying that kindness on his behalf ever since, one subject at a time.
+7100 [P] Get away from me, you freak.
+7101 [P] God, your face. Ever think of a bag?
+7102 [N] A bag! Oh, I tried a dead man's face once. It didn't take. Yours, now... yours has *such* good bones. Do keep insulting me.
+7103 [P] Forget it. Something else.
+7104 [P] You're a butcher with a diploma.
+7105 [N] A butcher wastes nothing, you know. Neither do I. But I'll write your name down, and when your file reaches my table, I'll remember.
+7106 [P] Who cares what you were?
+9950 [Pd] Doctor, me sick inside. Me lose time. Wild ones look like friends now.
+9951 [Pd] Okay. Doctor look at me.
+9952 [Pd] Me pay caps. No poking.
+9953 [Pd] Not now.
+9954 [Pd] Thank you, doctor man.
+9000 [?] Breeding pits with a doctor's diploma. I got out of that queue once, stranger. Let's not stand in it.

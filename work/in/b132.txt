@@ -1,0 +1,396 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bear=Медведь; Betty=Бетти; Can=Банка; Children=Дети; Colonel Green=Полковник Грин; Don't=Не пасс; Draw=Замена; Good=Хорош; Green=Зелёное; Hank=Хэнк; Horatio=Горацио; Jillian=Джиллиан; Kurisu=Курису; Leave=Выйти; Long=Долгое; May=Май; Measles=Мизлс; Men=Мужчины; More=Далее; Mormon=Мормон; Post=Столбик; Red=Красное; Still=Самогонный аппарат; The Reservation=Резервация; The=Автомобиль; Wall=Стена; Watch=Часы; Well=Колодец; You=Вы
+### remeasle | Measles = Корь | пол по прототипу: ?
+100 [D] You see a wiry young ghoul with two bulbous tumors swelling from his neck.
+101 [D] It's Measles, one of Willem Clark's bodyguards.
+102 [D] His scabs and missing teeth are oddly even, as if planned. He looks harmless.
+200 [?] I think I feel that last one a little.
+201 [?] This hurt a little, but I've had worse.
+202 [?] Nothing like a bit of pain to make a real man out of you.
+203 [?] You got the stimpacks, amigo? I could used one, here.
+230 [?] Ay... I don' think I can go on much more.
+231 [?] Puta! This hurt real bad, you know.
+232 [?] Estoy pedo... we rest soon, okay?
+233 [?] I don' feel this bad since Sebastian's needles.
+260 [?] I wonder when my frien' show up again.
+261 [?] Ay! I hope we get moving again, soon.
+262 [?] This is no place for a man to be left standing.
+263 [?] I got better things to do than stan' here all day.
+290 [?] I got a bad feeling about this place...
+291 [?] I think we should go soon, okay?
+292 [?] I hope you're not thinking about staying too long.
+293 [?] The sooner we're gone, the better.
+294 [?] ¿Qué pasa? Can we go soon?
+295 [?] I don' mind telling you I am a little afraid.
+320 [?] Take it easy, amigo.
+321 [?] ¿Qué te pasa?
+322 [?] I did not mean to get in your way, amigo.
+323 [?] I didn't see you there, <DUDENAME>.
+324 [?] Lo siento. I'll move.
+325 [?] ¿Cómo?
+350 [?] So much water. The doctor will not believe me.
+351 [?] Maybe we check out Dusty's place?
+9840 [?] This is where all the drinking water comes from.
+440 [N] Buenos dias, Senor. I am Measles. Not many strangers come walkin' into the Reservation. What brings you?
+441 [N] Buenos dias, Senorita. I am Measles. Not many strangers come walkin' into the Reservation. What brings you?
+442 [P] I was wondering what you do here.
+443 [P] Why are you talking like that?
+444 [P] I'm just leaving, actually.
+470 [N] Me? I keep Dr. Clark safe. His bodyguard, you would say. Lookin' at me, I know, you wonder how such a skinny ghoul keeps anybody safe, eh?
+471 [P] Who is Dr. Clark?
+472 [P] What's it like, guarding him?
+473 [P] Goodbye.
+500 [N] Que? Why am I talking like what?
+501 [P] You sound foreign.
+502 [P] You sound like an idiot.
+503 [P] Never mind. Who are you, anyway?
+504 [P] I must leave.
+530 [N] I soun' foreign to smoothskin ears, si. My people came up from the southlands long ago, an' this is how we talk. Me, I was whelped right here. You get used to it, amigo.
+531 [N] I soun' foreign to smoothskin ears, si. My people came up from the southlands long ago, an' this is how we talk. Me, I was whelped right here. You get used to it, Senorita.
+532 [P] "Whelped"? You were born a ghoul?
+533 [P] The southlands? Is that near here?
+534 [P] I see. Please tell me what you are doing here.
+560 [N] Wha' d'you mean, "I soun' like an idiot?"
+561 [P] I'm talking about that silly voice you're putting on.
+562 [P] Sorry, it's just that your accent sounds strange.
+563 [P] Never mind. So what do you do, anyway?
+564 [P] You're not worth the time. Goodbye.
+590 [N] Si. My people are from the south. That is why I soun' different to you. I would let it go now, amigo.
+591 [P] That explains why you sound like such an idiot.
+620 [N] Cuidado, zurramato. You do not want to keep pushin' Measles. Comprende?
+621 [N] Cuidado, panocha. You do not want to keep pushin' Measles. Comprende?
+622 [P] Don't you speak to me like that, asshole.
+623 [P] I apologize. May I still ask you a question?
+650 [N] So wha' you gonna do about it, big man? Go on. I been itchin' for a reason all day.
+651 [N] So wha' you gonna do about it, lady? Go on. I been itchin' for a reason all day.
+652 [P] [Draw weapon.]
+680 [N] Ask your question, amigo.
+681 [P] Where do you come from?
+682 [P] Actually, I don't have anything I need to ask you. Goodbye.
+710 [N] Hola again, amigo. What can Measles do for you?
+711 [N] Hola again, Senorita. What can Measles do for you?
+712 [P] About you travelling with me. What do you say?
+713 [P] I'm just stopping to say hello. Goodbye for now.
+740 [N] I am a son of the Reservation, Senor. Born here, in the hot dust, same as the lizards.
+741 [N] I am a son of the Reservation, Senorita. Born here, in the hot dust, same as the lizards.
+742 [P] That explains why you sound like an idiot.
+743 [P] I see. Please tell me what you do, here.
+770 [N] You look at me an' you see a ghoul, si? But I was not cooked into one like the old ones. I was born this way. Whelped down in the doctor's labs, an' I lived. Most do not.
+771 [P] The future? What does he mean by that?
+772 [P] I have to be going.
+800 [N] Ah, who knows what the doctor means. Big ideas, that one. Me, I jus' know I came out of the womb already ugly, an' saved myself the trouble of the radiation later. Heh-heh.
+801 [P] Where exactly were you born?
+802 [P] Are there really so few born ghouls?
+803 [P] Why do you stay in a place like this?
+830 [N] Right here, in the Reservation. Down in the old tunnels beneath the labs, where the ghoul families keep their young safe from the sun an' the smoothskins both.
+831 [P] Tunnels? What is down there?
+860 [N] A whole world, amigo. Old service tunnels, the bones of the labs from before the war. My people have lived down there since the sky burned an' everyone above blew each other to ash.
+861 [P] Why was this place bombed so badly?
+862 [P] You mean your people are basically vault-rats?
+890 [N] Rats. Bums. Whatever the smoothskins call us to feel taller. We are a proud people, an' we survived where their kind did not. I would remember that, if I were you.
+891 [P] I'll call whomever I like whatever I like.
+920 [N] Watch your mouth. Especially when you drag my people into it.
+921 [P] Maybe you should fuck off, corpse.
+950 [N] Hm, few enough that you could count us on the fingers of two hands an' have some left over. A ghoul who can father a child? The doctor guards us like treasure.
+980 [N] Between us? The doctor has... ideas about fixin' the problem. Makin' more of us, on purpose. But that is doctor talk, an' above my head.
+981 [P] - MORE -
+1010 [N] More born ghouls, stronger ones, made on purpose instead of by luck. A whole people who do not fear the radiation, who inherit the earth after the smoothskins choke on it. Or so the story goes. Do not ask me the science of it.
+1011 [P] And you believe all that?
+1040 [N] I believe in keepin' the doctor breathin' an' myself fed, amigo. The big dreams, I leave to bigger heads.
+1070 [N] Where else would I go? Out there it is all smoothskins who would put a bullet in me for the color of my hide. In here, I am somebody. The doctor's own hand. Still... a man wonders what he is missin', no?
+1071 [P] You'd like to see the outside world?
+1100 [N] Ay. More than I say out loud. All my life these same walls, these same tunnels. To walk in a place the doctor has never seen... to bring back what I find for him... that would be somethin'.
+1130 [N] Ha! Near here? No. When I say the south, I mean the deep south, past the old border. My grandfathers walked up from there before the bombs fell. A long way to walk on ghoul feet.
+1131 [N] Ha! Near here? No, Senorita. When I say the south, I mean the deep south, past the old border. My grandfathers walked up from there before the bombs fell. A long way to walk on ghoul feet.
+1132 [P] Oh, so your family came from the far south?
+1133 [P] Don't laugh at me. You're the one who talks like an idiot.
+1160 [N] Long before my time, si. They settled here, went down into the tunnels when the sky burned, an' came out ghouls. So this dust is the only home I have ever known.
+1161 [N] Long before my time, si. They settled here, went down into the tunnels when the sky burned, an' came out ghouls. So this dust is the only home I have ever known, Senorita.
+1162 [P] If you were born here, what is it exactly that you do?
+1190 [N] Dr. Willem Clark? He is the closest thing this place has to a god. He leads the ghouls of the Reservation, an' there is not a soul here who would not die for him. Me included.
+1191 [P] Does everyone really follow him that closely?
+1192 [P] Excuse me, I have to go.
+1220 [N] Me, I am one of three who guard the doctor's person. Where he goes, we go. When he sleeps, one of us does not. It is a great honor. Also very borin', between you an' me.
+1221 [P] Who are the other two guards?
+1222 [P] Who else matters around the Reservation?
+1223 [P] Boring? So you'd rather be doing something else?
+1224 [P] May I ask you a question about something else?
+1250 [N] I love the doctor like a father, amigo. But standin' at a door all day while the whole world turns out there... a young ghoul dreams of more, si.
+1251 [N] I love the doctor like a father, Senorita. But standin' at a door all day while the whole world turns out there... a young ghoul dreams of more, si.
+1252 [P] What kind of "more" did you have in mind?
+1280 [N] The doctor sits at the top, si. Under him there is Colonel Green, who runs the fightin' men. An' the traders, Hank an' Betty, who keep us in guns an' armor. Everyone else jus' tries to stay useful an' stay breathin'.
+1310 [N] Hank, he runs the tradin' here. Betty, she works the armor, leather an' metal, an' she is the best there is. Jus' ask her!
+1311 [P] Tell me more about Betty.
+1340 [N] There is a big slab of a ghoul we call the Wall, who could stop a brahmin with his chest. There is a quiet one who scares even me a little. An' there is me, the skinny one nobody watches. That last part, I do not mind at all.
+1341 [P] And where would I find the doctor?
+1342 [P] What makes the three of you his choice?
+1370 [N] The doctor keeps to the old command bunker, at the heart of the Reservation. You will not get near him without passin' the Colonel's men, an' us. But if your business is good, maybe that can be arranged.
+1371 [P] I'll see about that. Goodbye.
+1400 [N] Betty, she is a good lady under all the bark, but she has a temper like a brahmin with a burr, an' she has no love for smoothskins. Mind how you talk to her, amigo.
+1401 [N] Betty, she is a good lady under all the bark, but she has a temper an' no love for smoothskins. If you are a ghoul, she will warm to you. If not... mind how you talk to her, Senorita.
+1402 [P] I'd like to meet her. Where is she?
+1403 [P] I'll behave myself, don't worry. Where can I find her?
+1404 [P] What does Betty do?
+1430 [N] You want Betty? Look for the grey-haired ghoul woman bent over a pile of armor, cursin' at it like it owes her caps. That is her. Do not tell her I sent you laughin'.
+1431 [P] I'll go and speak to her now. Goodbye.
+1460 [N] I dream of travelin'. Of seein' the places the doctor only reads about. Hoover Dam. The Mormon city out east, New Canaan. The great canyon to the north. To walk them with my own feet an' bring the tale home.
+1490 [N] But a bodyguard does not leave his charge, si? Not unless the doctor himself says go. So I stand at my door, an' I dream, an' I wait for my chance.
+1491 [P] And if that chance came along?
+1520 [N] Then I would take it in a heartbeat, amigo. To travel with someone like you, to see it all at last... I would be the happiest ghoul in the wastes!
+1521 [P] I do a lot of travelling. Maybe you should come with me.
+1550 [N] Ay, amigo, you don' know how much I wan' to say yes. But I am the doctor's man. I cannot jus' walk out the gate. You would have to take it up with Dr. Clark himself. If *he* says go... then I am yours.
+1551 [N] Ay, Senorita, you don' know how much I wan' to say yes. But I am the doctor's man. I cannot jus' walk out the gate. You would have to take it up with Dr. Clark himself. If *he* says go... then I am yours.
+1552 [P] I'll speak to Dr. Clark, then.
+1580 [N] The doctor does not hand his people to jus' anyone. He would want to know you are a friend to ghoulkind first. Prove that to him, amigo, an' who knows.
+1581 [N] The doctor does not hand his people to jus' anyone. He would want to know you are a friend to ghoulkind first. Prove that to him, Senorita, an' who knows.
+1582 [P] How would I prove I'm a friend to ghouls?
+1583 [P] In that case, can I ask you a question?
+1610 [N] Help us. Show the doctor the smoothskin world does not have to be our enemy. Be our... how did he put it... our ambassador of good will. Do that, an' Dr. Clark may offer you more than a handshake.
+1611 [P] Where do I start?
+1612 [P] Let me ask you a question instead.
+1640 [N] Go an' speak to Dr. Clark, or to Colonel Green if the doctor will not see you yet. Tell them you would take the hand of friendship out into the wastes. I think they will know what to do with you.
+1641 [P] Where do I find Dr. Clark?
+1642 [?] Where do I find Betty again?
+1700 [N] Jus' give me a moment. I collect my things, say 'goodbye' to my friends, here. Then I be with you.
+1701 [P] - WAIT -
+1702 [P] I only asked to see if you'd changed your mind. I'll come back when I'm ready for you to join me.
+1730 [N] Well, this is it, I guess. I hope I do the right thing! Lead the way, amigo.
+1731 [N] Well, this is it, I guess. I hope I do the right thing! Lead the way, Senorita.
+1732 [P] Welcome aboard, Measles.
+1733 [P] Let's go.
+1760 [N] Oh... well, okay. Come an' speak to me again when you are ready to go.
+1761 [P] I'll be back in a while.
+1790 [N] Ha! Eager? I never saw past my own front gate until you came along. Of course I gawk like a child. Is that a crime now?
+1791 [P] It's more than gawking. You study the settlements we pass like you're counting the guns.
+1792 [P] Maybe. You just seem... wound a little tight about it.
+1793 [P] Okay, forget it. Never mind.
+1820 [N] You have sharp eyes, amigo. Bueno. A bodyguard learns to watch. He counts the doors. He counts the guns. Old habit. It means nothing, I promise you.
+1821 [P] Habits like that get people killed. Whose side are you really on, Measles?
+1822 [P] ...Okay. Just habit, then.
+1850 [N] Wound tight! Ha! My mother, she used to say the same. When Measles wants somethin', he wants it with his whole heart. An' right now, what I want is to see everything before I die. Come. The daylight, she is wastin'.
+1851 [P] Then let's move.
+1880 [N] I am on the side of my people, amigo. Same as I have always been. You had best hope those are your people too. Now. We walkin', or standin' here makin' each other nervous?
+1881 [P] ...Let's keep moving.
+1970 [N] You want to know what Measles makes of all these grand places we have seen? Bueno. Sit a moment.
+1971 [P] Go on.
+1972 [P] Uh, never mind.
+2000 [N] That Hoover Dam... madre de dios. All that water, all that power, an' soldiers thick as flies to guard it.
+2001 [P] You sound like you're sizing them up for a war.
+2002 [P] Hm. Interesting. Anyway.
+2030 [N] Ha! A war! You make me sound like a general, amigo. No, no. Measles jus' has an eye for who will prosper an' who will not. A bodyguard habit. The doctor, he will find it all very... interestin', when I tell him.
+2031 [P] Heh. I'll just bet he will.
+3260 [N] What will I tell the doctor? The truth, amigo. Which places are strong. Which are weak. Which are... a problem, let us say. He likes to know these things. It keeps our people safe, no?
+3261 [P] A problem for whom, exactly?
+3290 [N] For whoever the doctor decides. That is his business, not mine. Me, I jus' walk, an' I watch, an' I remember. You have been a good friend to Measles. That much is true.
+3292 [P] ...Right. Let's move on.
+3740 [N] Si, ask me anything, amigo. Measles has all the time in the world... or at least until the doctor calls.
+5029 [N] Ay, no. Not with a face like that.
+5030 [+/F/N] Measles does not follow the ugly ones. Adios.
+5031 [N] You already got too many friends followin' you, amigo. Measles likes his elbow room. Come back when there is space.
+5033 [P] Oh. Shame. Later, then.
+5032 [N] These people here, they hate you. An' Measles, he lives here. You think I walk out the gate at your side? No. Get lost.
+5034 [P] Then I'll drag you out by your scabby neck.
+5040 [N] Willem, he says go, so I go. The open road, new places to see... si, why not, eh? Lead on, amigo.
+5050 [+/F] Ay, adventure!
+5060 [N] Que pasa, amigo?
+5061 [N] You need something, jefe?
+5062 [N] I am ready when you are.
+5063 [N] These are strange places you take me, amigo. I remember them all.
+5090 [N] Gracias! Good as new.
+5091 [N] Ah, that is much better. You have the healing hands.
+5092 [N] Bueno. I feel strong again.
+5093 [N] You patch me up good, amigo.
+5094 [N] Eh, I was barely scratched, but gracias.
+5095 [N] I didn' really need it, but I take it.
+5096 [N] A little fussing never hurt, si.
+5097 [N] Ay, that one I needed. Gracias.
+5098 [N] Better. Not perfect, but better.
+5099 [N] The pain, she backs off a little. Gracias.
+5100 [N] You out of medicine, amigo?
+5101 [N] Save your medicine for when I really bleed, eh?
+5102 [N] That did nothing, jefe. Nada.
+5120 [N] You want me to wait here? Bueno. I keep my eyes open.
+5121 [N] Si, I stay. Don' forget about me, eh?
+5122 [N] I wait. But no' forever, amigo.
+5123 [N] Here is fine. I watch the road.
+5130 [N] Hola, amigo. Stop a moment. The way your eyes go flat... the way you taste the air like the wild ones. I know that look. I was born wrong, si, but you, you are *going* wrong. It is the rot in the blood.
+5131 [N] Well, there is a man at the Reservation. Sebastian. A doctor, of a kind. He cuts up ghouls to learn what makes us tick, an' mostly they do not tick after.
+5132 [P] You can tell? How bad is it?
+5133 [P] Is there anyone who can help me?
+5134 [N] Oh, bad enough I smell it before you speak. Not so bad you cannot come back from it... yet.
+5135 [P] Huh. I'll remember that.
+5150 [N] You want it put away? Okay, okay.
+5151 [N] As you say, amigo.
+5152 [N] No weapon. For now.
+5180 [N] I stay close, jefe.
+5181 [N] I hang back, give you room.
+5182 [N] I keep a middle distance. Bueno.
+5210 [N] How close you want Measles?
+5211 [N] Where you want me, amigo?
+5212 [N] Say the word.
+5240 [N] You want to see what I carry?
+5241 [N] Take a look, amigo.
+5242 [N] My things are your things, jefe... mostly.
+5270 [N] You want the armor off? Strange, but okay.
+5271 [N] If you say so, amigo.
+5272 [N] There. Happy?
+5300 [N] Give me a blade or my two hands, amigo, an' I show you something.
+5301 [N] Guns are fine, but up close is where Measles does his best work.
+5302 [N] I fight best when they don' see it coming.
+5330 [N] You come back for me! Bueno, let us go.
+5331 [N] Ready again, amigo? Lead on.
+5403 [P] Anything on your mind, Measles?
+5405 [N] Ay, amigo, all these years behind Reservation walls, an' now the whole wide world. Where do we go next, eh? Somewhere big.
+5406 [P] You seem awfully eager to be out here, Measles.
+5400 [N] I have been thinkin' on the places we passed. Big things happenin' out here. Strong places, weak places. The doctor would give his good eye to know what these eyes have seen.
+5401 [P] What do you make of them?
+5404 [P] You watch awfully close for a tourist, Measles.
+5402 [P] Keep your mind on the job, Measles.
+5410 [N] Amigo... these eyes have seen more than any ghoul of the Reservation ever has. I think it is time I went home an' told Dr. Clark all of it. Will you take me back, when you can?
+5411 [P] We'll head to the Reservation soon.
+5412 [P] Not yet. There's more to see first.
+5413 [P] What exactly are you going to tell Clark?
+5420 [N] The doctor has what he needs now, amigo. Whatever comes of it... you remember that Measles never lied about likin' you. That part was always true.
+5421 [P] ...Right. Let's move.
+5430 [P] Tell me about yourself, Measles. Where have you been?
+5431 [N] Nowhere, amigo. Twenty-six years, an' the farthest I go is the trading post. The doctor says go, see the world, find the towns that will trade with ghouls. So here I am, seein' it.
+5432 [P] Then let's keep moving.
+990 [P] Trade, you said. You've never asked one merchant about it. You count guns. What are you really out here for, Measles?
+991 [N] You were payin' attention. Most never are. Si, the trade talk is a coat. Nobody looks twice at a skinny ghoul gawkin' at the big world, an' men talk freely in front of a fool. The doctor did not send me out to see the wonders of the world. He sent me to walk in *your* shadow, count who you know, an' learn which of these fat little towns has a soft wall an' a short watch. I have even liked *you*, an' that was never in the script. But if the doctor's need an' yours ever pull two ways... you know whose hand I am.
+992 [P] So every friendly word was a line in a report.
+993 [P] Then we understand each other. Keep walking, eyes open, both of us.
+994 [P] You've been Clark's eyes this whole time. Give me one reason I shouldn't put you down right here.
+995 [N] Not every word, an' that is what makes it work. I do like you. I will also write down the names of the people you trusted where I could hear it.
+996 [N] Bueno. You do not mind this face. I can walk a long road with one like that. So we go on, you at your work, me at mine, an' neither of us pretendin' the other is blind. The doctor will like you. Do not take that as a comfort.
+997 [N] Because I am worth more to you breathin' than cold, amigo. I know the doctor, an' I know which of his *other* eyes are watchin' *you* now. That is a thing you will badly want told. An' puttin' me down does not take back what the doctor already knows. Put it away. We both know you will not. That, too, goes in the report.
+998 [P] [Say nothing, and let it lie.]
+6000 [P] Does the Reservation have any troubles a friend could help with?
+6010 [N] Troubles, si. You want to make yourself useful... an' rich? We have a... pest problem. The Scaven-pickers. Every time those rag-pickers come sniffin' round the Tradin' Post, somethin' goes missin'. Sometimes a lot of somethin's.
+6011 [P] Then why not just kill them?
+6012 [P] I'll take care of it. What's the pay?
+6013 [P] Sorry. Not my problem. Goodbye.
+6014 [N] Word travels. They say you have gone an' got sweet on that rag-picker queen. Klik. Measles has a pest problem. *Her* pests. Whenever those Scaven-pickers come sniffin' round the Post, somethin' walks off. I want them gone. An' I want to see whether your word is worth more than your sweetheart.
+6015 [N] So you went an' *wed* the rag-picker queen. Klik. Then hear Measles careful, amigo. The Scaven-pickers are a pest, an' I want them culled. Her scavengin' little tribe, root an' branch. Do it, an' I will know exactly what your pretty vows are worth. Refuse... an' I will know that too.
+6016 [P] The Scaven-pickers? They're already dead.
+6020 [N] Ay, if only. I waste the ones that come to the Post, an' word gets back to the rest, an' then? Retaliation. An' I do not know how many of them there *are* out there. Could be a dozen. Could be a thousand. I do not care to wake a sleepin' giant, comprende?
+6030 [N] Bueno! Then it is your problem now. How you do it, Measles does not care. Kill them, trick them, poison them. Only, it must *never* lead back to me or the Reservation.
+6031 [P] Understood. I'll be in touch.
+6040 [N] Still thinkin' it over? The Scaven-pickers will not thin themselves out. The offer is good whenever you have the stomach for it.
+6041 [N] The Scaven-pickers, si? Kill them, move them, poison them. Measles does not care how, only that it cannot touch the Reservation. An' remember, you are bein' watched. Come back when the pests are gone.
+6042 [P] Yeah, yeah. I'm working on it.
+6050 [N] Gone? All of them? Ha! I knew I picked the right one. Now... somethin' worth more than caps. Let Measles show you a few things about fightin' up close. Where to slide the knife so they stop movin' quick. Consider it a gift, from one killer to another.
+6051 [P] Thanks, Measles.
+6052 [N] You went an' did it, then. Her people, your *wife's* people, cold in the dust, an' here you stand waitin' on your reward. Heh-heh. Measles *knew* it. Underneath the smoothskin skin, you are just like me. There is a thing you want, an' there is nothin' livin' you would not step over to have it. Come. Measles will show you where the knife goes, so they stop movin' quick.
+6060 [N] The Scaven-pickers are handled, amigo, an' you an' me both came out ahead. Good work. The doctor sleeps a little easier now... not that he will ever know it was us.
+6061 [P] See you around, Measles.
+6200 [N] Amigo. I could not help but overhear you an' Hank back there. Tibbets, you said. Now where does a wanderer like you come to learn a name like that, eh?
+6201 [P] That's my business. Not yours.
+6202 [P] It's a prison. The NCR keeps deathclaws and prisoners locked up there. Why do you care?
+6210 [N] Bueno, amigo. A man is entitled to his secrets. Finish whatever business you came for, an' then you move along, si? Do not get comfortable.
+6211 [P] Understood.
+6220 [N] Interesting. Ver' interesting. You know, amigo, Dr. Clark would give a great deal to hear this from your own lips. You should go an' speak with him. I think you would find it worth your while.
+6221 [P] Maybe I will. We'll see.
+6320 [P] Measles, I need to get that smoothskin slave, Jillian. It's a matter of life and death.
+6300 [N] The gun-smith's little pet? Hank guards that one jealous. What could a wanderer want with a broke-down slave girl bad enough to bring it to Measles, eh?
+6301 [P] She's from Tibbets. She carries something I need, something bigger than all of this. I have to get her out.
+6302 [P] Er, never mind. Forget I asked.
+6310 [N] Tibbets. There is that word again! This is above Measles, amigo. But Dr. Clark would want to hear this from you, an' he is the only man on this rock who can put the girl in your hands. I will bring you to him. But the doctor never gives without askin' somethin' back. Come ready to bargain, si?
+6311 [P] Understood. Appreciate it. Take me to him.
+6330 [P] I need to talk to Dr. Clark. It's about the Hermes XIII launch codes, and a lot is riding on it.
+6331 [N] Hermes. Now *there* is a word Measles never hear from a smoothskin before. The doctor will want this from your own mouth, amigo. Come, I take you down to his screen myself. But you bargain with *him*, not with me, si?
+6332 [P] Lead the way.
+6400 [N] Amigo, amigo. A face like yours, it has seen some country, si? Tell me, where do your boots take you, out there in the big empty? Any real towns? Places with walls, with people who remember how to build a thing?
+6401 [P] I passed through New Canaan. The Mormon town.
+6402 [P] I've been to Hoover Dam.
+6403 [P] Nowhere you'd care about.
+6410 [N] Now *that*... that is exactly what Measles hoped to hear. Listen. A smoothskin looks at a ghoul an' sees a monster, a walkin' disease, never a neighbor. It is fear, si? Only fear. But you... you walk their towns, an' you walk with us, easy as breathin'. What the Reservation needs is a face like yours. An ambassador of good will. You take our word to those human towns, you open the door a crack, an' everybody eats better for it. What do you say?
+6411 [P] Alright. I'll be your ambassador.
+6412 [P] And what do I get out of it?
+6413 [P] I'm not interested in being anyone's errand boy.
+6414 [P] There's a knife behind that smile. You don't want an ambassador. You want a scout. Someone to walk into those towns and mark the soft spots for you. I'll pass.
+6415 [N] Ai, such suspicion in one so young. You wound me, amigo. But Measles does not argue with a man who has made up his mind.
+6416 [P] We're done here. Consider the offer declined.
+6420 [N] Ahh, but this is the beauty of it. You get *in*. Past the gate, into the town proper, where the smoothskins never set foot. You go see Colonel Green, an' he opens the armory to you.
+6421 [P] When you put it that way... alright, I'm in.
+6422 [P] Nah. Still not enough. I'll pass.
+6430 [N] A hard bargainer. Good, good. Then let us stop dancing. Caps, amigo. Cold, heavy caps in your hand, on top of the gate an' the guns an' the medicine. You would be a damn fool to walk away from all that for the sake of soundin' tough. So... do we have a deal?
+6431 [P] ...Fine. For the caps, I'm your ambassador.
+6432 [P] No. My answer's no.
+6440 [N] You are a stubborn one. Alright. This is not how Measles usually does business, but... come. There is a screen in the back office. Let me put you through to the doctor himself, Dr. Willem Clark. He does not do this for just anyone, understand? Will you hear him out? Just that. Just listen.
+6441 [P] Fine. Patch him through. I'll listen.
+6442 [P] No. I'm done here.
+6450 [N] [The screen blinks on, and a lean old ghoul regards you.] Thank you for indulging an old man. I am Willem Clark. I will not insult you with a sales pitch; Measles has surely done enough of that. Let me be plain instead. I have built something here. A place where my people are safe and useful. All I want is for the rest of the world to see us as partners, not as things to be burned. But fear does not answer letters, and it will not shake a ghoul's hand. It needs a human face it can trust. It needs you. Help me open that first door, and I promise you the Reservation will be a friend to you for the rest of your days.
+6451 [P] ...You've made your case, doctor. I'll do it.
+6452 [P] Pretty words. My answer is still no.
+6460 [N] Hah! I knew it. I knew the moment I saw you. Welcome, ambassador! The gate is open to you now, an' so is the town. Go, see Colonel Green, take his fine guns an' his cheap medicine. An' when you are among the smoothskins... remember your friends here, si? Measles will remember you.
+6461 [P] I'll keep that in mind. Later, Measles.
+6462 [N] [He pays you.] There. Never let it be said Measles does not pay what he promises. The gate is yours now, ambassador, an' the town, an' the good colonel's armory besides. Spend it in good health. An' remember your friends.
+6470 [N] As you like, amigo. The offer does not spoil. When you are out there among the frightened little men an' you find yourself wishin' you had cheaper bullets an' a door that opens... you know where Measles keeps his stool. We are patient people.
+6471 [P] We'll see. Goodbye, Measles.
+6480 [P] About that ambassador business... I've been thinking it over.
+6500 [N] Hold here. The doctor wants eyes on these soldiers, an' no eyes read the dark better than mine. Keep the wind in your face an' your gun quiet till I come back. Comprende?
+6501 [P] Go. I'll cover the approach.
+6502 [P] Not yet. Stay close for now.
+6510 [N] [Hours later, Measles is beside you again.] It is all true, an' worse. Republic regulars, a full battalion by the cookfires. Crew guns on the walls, wire on the gates, supply carts rollin' on a soldier's clock. The doctor must hear this from my mouth, word for word. Take us home. To the Reservation.
+6511 [P] Back to the Reservation, then.
+6512 [N] [Hours later, Measles is beside you again.] The fort is mended. Men on the gate, windmill turnin', an' the two-headed Bear on the pole. You put that up there, amigo? The doctor worries about the Republic comin' east, an' you fly its flag for it. He must hear this. Take us home.
+6513 [N] [Hours later, Measles is beside you again.] Walls patched, gate manned, an' the Legion's gold eagle on top. The Legion sells us slaves, si, we know them. But Caesar's flag on a Republic fort, right on the rail line? The doctor will have questions. Take us home.
+6514 [N] [Hours later, Measles comes back.] There is a dead dog on the pole, amigo. The skin of one. Hangdog colors. But the walls under it are good as new, an' it was the Republic that built them. That is the part the doctor will ask about. Take us home.
+6515 [N] [Hours later, Measles comes back.] Fresh mortar, men on the gate, somebody cookin' beans. An' nothin' on the pole. Your people, an' no flag? The doctor likes to know whose guns he is lookin' at. Take us home.
+6516 [N] [Hours later, Measles comes back.] No flag, just a rope on the pole, tied in knots. An' that burned man, walkin' the wall all by himself. He looked right at me, amigo. He did not shoot. Take us home before he changes his mind.
+6517 [N] [Hours later, Measles comes back.] They have a noose on the pole where the flag goes. The burned man runs it now. I watched a trader come up the road, see that rope an' turn his brahmin around. Smart man. We do the same, si? Take us home.
+6518 [N] [Hours later, Measles is beside you again.] Red pennant on the pole, wagons in the yard, a clerk countin' crates. The Crimson Caravan has got itself a fort. Merchants, si, but merchants behind the Republic's walls. The doctor will want to know. Take us home.
+6519 [N] [Hours later, Measles is beside you again.] Wagons, mules, water barrels, an' the Three-Some Caravan's pennant on the pole. Half the drivers are asleep in the Republic's bunkrooms. One snores so loud I could have robbed him twice. But the walls are good, an' the doctor will ask about the walls. Take us home.
+6530 [N] [Hours later, Measles is beside you again.] Someone has raised that dead fort back up. Fresh mortar in the walls, the windmill turnin', men on the gate an' a flag on the pole. Your flag. The doctor will want to hear that part too. Take us home.
+6531 [N] [Hours later, Measles comes back.] No army, amigo. Trappers, skinners an' fur men, squattin' in the Republic's old bunkrooms, pelts dryin' on the walls. But they are the Republic's walls still, an' the Republic always comes back for its walls. The doctor will understand. Take us home.
+6532 [N] [Hours later, Measles comes back.] Burned out. Bodies in the yard, the gate down, not one soldier standin' post. But the walls stand, an' the guns are still up on them. The Republic built that place for war, so far east of anywhere it has a right to be. The doctor will understand. Take us home.
+6600 [P] About that Legion trader. He's been cheating your slave foreman blind.
+6601 [N] Is that so. Dosin' the stock to fake a healthy sale, an' our Horatio payin' top caps for slaves that die in a week. The Legion thinks we are slow because we are patient. You have done the Reservation a kindness. The doctor will hear how a human looked out for his Children. Consider the town open to you.
+6602 [P] Glad to help. [Leave.]
+6610 [P] Hank. The gunsmith. He talks against the folks who run this place when he thinks no one's listening.
+6611 [N] Hank. The newun. We suspected. We could never prove. But a smooth-skin, come to us with the rope already in their hands... the doctor will find that *very* interesting. Hank walks the Endless Walk at dawn, an' his little mechanic goes to the smiths where she belongs. You gave up one of your own kind to help ghouls cull a traitor. Willem Clark is going to want to meet a human like you. The town is yours.
+6612 [P] Do what you have to.
+6620 [P] Got any work? Something worth my time.
+6622 [N] Maybe I do, at that. A caravaner hit a Legion hand-off on the western trails. Crates of our shotguns, our Rad-X, an' two slaves bound for the sub-levels. Gone.
+6623 [P] I'll bring you his head. [Leave.]
+6621 [P] [You set the caravaner's head on Measles' table.] Your thief. And your crates.
+6631 [N] Ha. Ha! You brought it *all* back. [He pays you.] The bounty, an' more than the bounty, because you helped ghouls an' asked so little. The doctor has to see this for himself. Come. Willem Clark wants to look at the human who cares. The town, the levels, they open for you now.
+6632 [P] Thanks. Lead the way, Measles.
+6633 [N] Ha. The thief, an' the crates. An' the two slaves? Gone. Well... shotguns, at least, do not run away in the night. The doctor has to see this for himself, smoothskin. Come. The town, the levels, they open for you now.
+6540 [F] You thought I would let you touch him? Estupido. Daddy stays. *You* go.
+29001 [D] You gained entrance into the Reservation.
+29002 [D] You took Measles on as a travelling companion.
+29003 [D] You sold the Ciphers' enriched uranium to the Reservation.
+6640 [N] Ahh. Now *that*... that is not brahmin feed you are hauling. Refined. Enriched. You know what a thing like this is worth to the right buyer? Measles knows. Forget the tin soldiers out west an' their reactor toys. We pay in caps, an' we pay heavy. So. Do we talk business, or do we just admire the scenery?
+6641 [P] What does the Reservation want with weapons-grade uranium?
+6642 [P] It's yours. Take the lot. [Hand over the enriched uranium.]
+6643 [P] Sorry. It's not for sale.
+6650 [N] Power. Light. Warmth. Medicine. You have seen how we live down there in the dark, makin' do. The doctor dreams of a Reservation that glows like the old cities did, that never again has to beg the wasteland for a thing. Uranium is the seed of all that. What did you *think* we wanted it for?
+6651 [N] Heh. Ahh. You have been down the levels. You have seen the Nellie in her cradle. Then let us not waste each other's breath on lamps an' stimpaks. You know what she eats. You know what the doctor means to do to the world that burned my people once already. The only question left, smoothskin, is whether you would rather be paid for the fuel... or lie awake wondering who else sold it to us. Well?
+6660 [N] [Measles counts the crates, then pays you.] Beautiful. *Beautiful.* Ha! The doctor will weep. Whatever comes of it, an' something *will* come of it, you remember you had a hand in it. Measles will remember. Go with the ankh.
+6661 [P] Much obliged. Pleasure.
+6644 [P] About this refined uranium I'm carrying...
+360 [F] Ay, amigo, this waste, she remind me of the Reservation. Big, empty, an' full of things want to eat you. I kind of like it, you know?
+361 [F] Before you, amigo, the longest road I walk is from the elevator to the trading post. This one is better.
+362 [F] You a good boss, frien'. You don' look at my face like it gonna fall off. Most people, they do. Measles don' forget a kindness like that.
+363 [F] My skin itch when the wind come off the mountains. Rads, maybe. Or the sun. In the tunnels we do not get so much sun, you know?
+364 [F] We keep walkin', we keep breathin'. That the whole trick out here, amigo. No secret to it.
+365 [F] You got water? Estoy... eh, I'm dry. A ghoul don' die from thirst, but Dios, it ain't comfortable neither.
+366 [F] Sometime at night I hear the old tunnel songs in my head. The old ones sing them in Spanish. Me, I only keep the tune. Hmm-hmm, hmm...
+367 [F] Stick close, frien'. Somethin' out here always watchin'. Measles been ambushed enough times to feel it on the back of his neck.
+368 [F] The Reservation, amigo. My old stompin' ground. Feels strange, walkin' in the front gate like a visitor.
+369 [F] Careful here, frien'. This place look quiet, but the Reservation always got teeth. I should know. I left most of mine in these tunnels.
+370 [F] All my life, these same faces. The Reservation is family, you know? A ghoul don' get much family. I miss 'em out there, the ugly sons of dogs.
+371 [F] [Measles runs a hand along a wall only he seems to recognize.]
+372 [F] You stopped Presper, amigo. The big reset. Boom... no boom. My people are what the last end of the world left behind. This time you turned it back. Gracias, frien'.
+373 [F] All my life I hear the wasteland is dyin'. An' here it is, still breathin'. Because of you. Que milagro.
+374 [F] [Measles laughs, a dry rattling sound, and shakes his head at a world that refused to end.]
+375 [F] The Reservation. Gone, amigo. The tunnels where I was born, the doctor. I walk out to see the world, an' the world walk in behind me.
+376 [F] So many times I said goodbye to that place. This time it don' say nothin' back. Dios. It hurts fresh.
+377 [F] [Measles holds an imaginary hat over his chest.]
+378 [F] Big Bear, the mutant. Folk cross the street when they see the two of us comin', amigo. A ghoul an' a super mutant. Ha! Like the wasteland sent its two ugliest sons to walk you home. I like him.
+379 [F] Bear reads books, you know that? A two-meter mutant with a poetry habit. The world made us to scare people, an' we went an' got *gentle* instead. Spite, maybe. Good spite.
+380 [F] [Measles and Bear keep watch over the camp together, saying nothing.]
+381 [F] That one, the Hanged Man, I know his kind, amigo. They come through the trading post with rope an' a smile. A man with a hole where his conscience oughta be. Keep him in front of you. Always in front.
+382 [F] He looks at me like I'm meat gone bad. Fine. I looked at worse than him an' walked away. But you... you he'd sell for a bottlecap an' sleep fine. Don't turn your back, frien'.
+383 [F] [Measles keeps an eye on the Hanged Man, one hand never far from his weapon.]
+384 [F] The Blackfoot woman, Kurisu, she got the eyes of a warlord an' the heart of somethin' still fightin' to get out. I seen it before, amigo. Hard people ain't always born hard. Somebody *made* her that way.

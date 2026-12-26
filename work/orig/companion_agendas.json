@@ -1,0 +1,67 @@
+{
+    "recon": [
+        {
+            "pid": 16777413,
+            "gvar": 850,
+            "sites": [
+                {
+                    "area": 9,
+                    "bit": 1,
+                    "seen": "Measles drifts to the rail and stands a long while taking in the sweep of the dam. \"Big,\" he says, to nobody in particular. \"Bigger than they told me.\""
+                },
+                {
+                    "area": 17,
+                    "bit": 2,
+                    "seen": "Measles walks the length of New Canaan without hurrying once, counting doors the way an old man counts his change."
+                },
+                {
+                    "area": 15,
+                    "bit": 4,
+                    "seen": "Measles lingers at the mine mouth longer than the cold should allow, breathing the air in like it tells him something."
+                }
+            ],
+            "readyMask": 3,
+            "readyBit": 8,
+            "ready": "Measles has gone quiet these last few miles. Whatever he came out here to see, it seems he has seen enough of it."
+        },
+        {
+            "pid": 16777443,
+            "gvar": 3563,
+            "sites": [
+                {
+                    "area": 5,
+                    "bit": 1,
+                    "seen": "Alexandra's eyes go flat and professional as the tribe's paint comes into view. \"Craig runs a raider crew outta here. There's coin on that skull -- Bob's paper. I don't forget a price.\""
+                },
+                {
+                    "area": 2,
+                    "bit": 2,
+                    "seen": "Alexandra thumbs a folded contract in her coat as Dogtown's lamps come up. \"Miguel Vargas. El Diablo. Works nights, kills for the joy of it. Somebody will pay well to close that ledger.\""
+                },
+                {
+                    "area": 9,
+                    "bit": 4,
+                    "seen": "Alexandra reads the wanted paper tacked up outside Hock-it-to-Bob's the way other folk read scripture. \"...I know half these faces. Hell -- with the right partner I could clear this whole board.\""
+                },
+                {
+                    "area": 11,
+                    "bit": 8,
+                    "seen": "Alexandra wrinkles her nose at the ghoul-town stink and grins anyway. \"Ingmar. Slaver, bleeds Hoover's caravans dry. Rotten meat -- but the bounty spends the same as any.\""
+                },
+                {
+                    "area": 14,
+                    "bit": 16,
+                    "seen": "Alexandra scans the wrecked launch site with a hunter's patience. \"Kyle the Hook works these roads with the Rusty Hooks. Good paper. Worth the walk out this far.\""
+                },
+                {
+                    "area": 16,
+                    "bit": 32,
+                    "seen": "Alexandra's gaze snags on a doorway and holds. \"Ryan Mitchell drank in a place like that once. A murderer, and worse than that. Bob wants him cold. So do I.\""
+                }
+            ],
+            "readyMask": 4,
+            "readyBit": 64,
+            "ready": "Alexandra keeps circling back to the same arithmetic on the road. \"All that paper, walkin' around loose out here. We're leavin' money in the dirt, pardner. Ask me about it sometime.\""
+        }
+    ]
+}

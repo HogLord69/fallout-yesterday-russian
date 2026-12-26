@@ -1,0 +1,591 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Angela=Анджела; Broken Hills=Брокен-Хиллз; Can=Банка; Carmichael=Кармайкл; Croz=Кроз; Crypt=Склеп; Don't=Не пасс; Draw=Замена; Even=Чёт; Excellent=Отл; Fess=Фесс; Fool=Дурак; Good=Хорош; Leave=Выйти; Lenny=Ленни; Lex=Лекс; May=Май; Medical Treatment Area=Медицинская зона; More=Далее; Mutant=Мутант; Name=Название; Necropolis=Некрополь; PIP=ПИП; People=Люди; Prisoner=Заключённый; READY=ГОТОВ; Rain=Дождь; Rayze=Рэйз; Recalibration Station=Станция перекалибровки; Rest=Отдых; Retinal Scanner=Сканер сетчатки; Rock=Камень; Start=Старт; Still=Самогонный аппарат; Supercell=Суперселл; Taz=Таз; Temple=Храм; The=Автомобиль; Warden=Начальник тюрьмы; Waste Disposal=Утилизация отходов; Well=Колодец; Wrox=Врокс; You=Вы
+### tbpradct | Prisoner = Заключённый | пол по прототипу: ?
+100 [D] You see an addict.
+101 [D] You see someone high.
+102 [D] You see someone in a drug-induced state.
+200 [+/F] *hrrhg*
+201 [+/F] It's full of stars!
+202 [+/F] Wait for me!
+203 [+/F] Whooooooa!
+204 [+/F] Huh?
+205 [+/F] Where am I?
+206 [+/F] *cough*
+207 [+/F] *sniff*
+208 [+/F] Ahhhh...
+209 [+/F] I'm floating...
+210 [+/F] I can feel it!
+211 [+/F] Look at the colors!
+212 [+/F] Mother?
+213 [+/F] All the colors...
+214 [+/F] More longer friend see that sky?
+215 [+/F] They aren't listening...
+217 [+/F] There it is!
+218 [+/F] Whoa, yes! Stop! Wait! No! Okay, go ahead.
+219 [+/F] There, there... ahh...
+220 [+/F] So, so beautiful!
+221 [+/F] What was that?
+222 [+/F] The colors are fading!
+223 [+/F] Mom?
+224 [+/F] Dad?
+225 [+/F] Father?
+226 [+/F] I can see... again.
+227 [+/F] Need...
+228 [+/F] Get more...
+229 [+/F] There? No.
+230 [+/F] No. Can't find it.
+231 [+/F] Make it stop!
+232 [+/F] Ug.
+233 [+/F] Oh, the pain.
+234 [+/F] *cough* *cough* *cough*
+235 [+/F] My head!
+236 [+/F] I'm in Heaven! Finally!
+237 [+/F] I always thought I'd end up in Hell!
+238 [+/F] Warmness...
+239 [+/F] Love...
+240 [+/F] Peace. Love. Unity. Respect.
+### tbpretty | Pretty-Natty = Красотка Нэтти | пол по прототипу: ?
+100 [D] You see a beautiful girl.
+101 [D] You see Pretty-Natty.
+102 [D] She's talking to herself.
+200 [N] [She looks at you quizzically]
+201 [+/P] Hi, I'm
+203 [+/Pd] Me
+204 [P] [Look back at her quizzically]
+205 [P] [Leave her alone]
+230 [N] And I'm the queen. Reeeeaaalllllllllllly bad! To help me ease my fears, Beth took me on a tour of the downstairs of the "hospital" and it was reeeeeeeeealllllllllllllllllly nice.
+231 [P] Excuse me?
+232 [P] Say hello to Beth for me. I have to go.
+260 [N] I have a ton of family around that would take care of me. I would be so much better off in the mental hospital than I would be here.
+261 [P] This *is* a mental hospital.
+290 [N] My mom always said that I didn't have any close friends. She was a nurse, but wasn't one for a reason. All this family stuff started to pop up, and I realized that none of my immediate family would understand me. I am one of those people that isn't my full personality until I am around others.
+291 [P] I give up.
+292 [P] So who are you?
+320 [N] I want to be a famous actress in New Reno that acts in movies and sings for a living! I'm not crazy. Still. LIVING IN A HOUSE THAT WE BARELY OWN!!!!! My ex was taking me out on fancy dates that cost him 40,000 caps, not including tickets to see stand-up shows and expensive rides home because he was wasted! I wear my hair in braids. The engagement was already on. He's got a PIP!
+321 [P] You were engaged?
+350 [N] His mom told him to shave his face but he wouldn't do it. He just said he doesn't like it and he was shaving his whole body. Who likes to shave their whole body at 16? I bet he had one thing on his mind. Just getting his body wet and turning it into a little hunk of meat. He knows what he's supposed to do but that's not enough.
+351 [P] Your ex was gay and you broke off the engagement?
+380 [N] He loved me and wrote me a letter. Want to hear it?
+381 [P] Sure, why the hell not?
+382 [P] No not really. Goodbye.
+410 [N] Just want to take a moment and tell you that I am sure that we will always be best friends. That you can talk to me about anything and that I love you more than words can say. I never could imagine spending my entire life with anyone but you and I hope that you always stay that way. I wish I had a thousand moments with you but I cherish the ones I have. And I will never ever forget the day I found you.
+411 [P] [CONTINUE]
+440 [N] I was young. You had no idea how much you would mean to me. Even when you decided to end things with me at the end of last year, and tried to get me to stay by coming to my house, all that I wanted was for you to be mine. I still love you with all my heart. I would die for you and I know that you would die for me. There isn't anything that we have had that has been easy and that's because we've been together so long. I wouldn't trade it for the world.
+470 [N] I hope you marry the right guy and I hope he gives you all the happiness that you deserve. You are amazing and you make me believe that there is love and trust. Thank you for being my best friend. I couldn't have asked for a better one. I love you so, so much.
+500 [N] P. S. I hope that you can forgive me for running away but if not... I know we'll be fine. Don't know if you'll ever read this letter but if you have, please know that you have always had a special place in my heart. There were years when I hated you and there were years when I loved you. But I have always loved you. I always will.
+501 [P] That was nice and sad. Good luck and goodbye!
+530 [N] I want to be a famous actress in New Reno. Start a fanclub. Adopt radscorpions. Name my radscorpion "Susan" after my mom. Have the next UFO crash into my front yard. Have my career be in the top 10. Have my new movie be shown at a huge theater in town with cheap tickets.
+531 [P] Keep dreaming big!
+600 [N] Oh, there you are, darling! I've been waiting and waiting. Everyone's being so loud today - but that's alright, you're here now. You do still love me, don't you? Say you'll take me away from all this. Say it's just you and me.
+601 [P] I can quiet the noise in your head. Make things clear. Will you let me?
+602 [P] [Gently free your hands. Leave.]
+610 [N] Oh. I don't... who are you, exactly?
+611 [P] [Lead her out.]
+700 [N] Oh, it's YOU again! Have you come to be in my movie? I'm casting. You'd make a wonderful "Mysterious Stranger Number Two."
+701 [P] Um, actually, Natty, a fellow named Wrox asked me to put in a good word for him.
+703 [Pd] Wrox man like you. He want be your friend-friend.
+702 [P] Uh, maybe later. Can you tell me about this movie of yours?
+710 [N] Wrox? The smelly old one who sings at me across the yard? Ohhh, he's SWEET, but darling, he's ancient, and I'm practically spoken for. Taz and I have a THING. Tell him to go court a nice fossil his own age.
+711 [P] Yeah, I'll let him down gently, Natty.
+712 [P] Wow. You're all heart. Goodbye.
+800 [N] [One eye is swollen shut.] Oh... hi. You came to see me. Everyone says I look terrible, but I think the shadows are very... dramatic. Very film noir. I fell. During rehearsal. That's the official story.
+801 [P] Natty, someone hurt you. Who was it?
+802 [P] Rest up, Natty. [Leave.]
+803 [Pd] Who hurt you? You tell me.
+804 [Pd] Me go now.
+810 [N] He didn't MEAN it. I told him... I told him I'm going to New Reno to be a star, with him or without him, and my Taz just... he gets so BIG when he's angry, and his hands, they're a butcher's hands, they don't know their own strength. But he LOVES me. Please don't tell the doctors. They'll take him away, and then who walks me down the red carpet? Promise me. Promise?
+811 [P] [Say nothing. Leave.]
+900 [Pd] Okay. Bye.
+805 [P] May I look at your injuries? Hold still. I only want to help.
+806 [?] [Look again, more carefully.]
+813 [N] She lets you turn her face to the light, and the story is plain to anyone trained to see it. These aren't slaps or a scuffle. The bruises are broad and deep, laid down by a very large, very strong hand, closed and swung in a rage, not a fumble. Grip-marks on the arm span wider than most men's reach. Whoever did this is huge, powerful, and used to breaking things with his hands. It was not slight, sleeping Wrox. This is a butcher's work.
+814 [N] You try to examine her, but she flinches and twists away, giggling and weeping by turns, and the bruising blurs together into nothing you'd swear to. Not like this. It would take a surer hand than yours.
+### tbprsn | Prisoner = Заключённый | пол по прототипу: ?
+100 [D] You see a shady person.
+101 [D] You see someone seemingly pondering the paths taken in life.
+102 [D] You see an individual donning a jumpsuit emblazoned with the number 13, much like your own.
+200 [F] *yawn*
+201 [F] I wonder what old movies are on Holo-TV tonight?
+202 [F] Gotta study for the exam.
+203 [F] Where's my shiv?
+204 [F] Fucking robots.
+205 [F] Why am I here?
+206 [F] Can't wait until the culinary classes start!
+207 [F] When are they letting us out?
+208 [F] My CODE needs to be higher or I'll never leave.
+209 [F] Wish I had a stick of dynamite right now.
+210 [F] Fuck the Warden!
+211 [F] Freedom!
+212 [F] Fuck ODYSSEUS! I'll beat his tin can ass back to the assembly line.
+213 [F] I'm innocent!
+214 [F] I regret nothing.
+215 [F] Where are we?
+216 [F] I feel safer here than outside.
+217 [F] Can I get a different number for my jumpsuit?
+218 [F] Cell block 21 is where all the fun is. Ummm.. the rumor has it.
+219 [F] I wonder who's in Cell block 1?
+220 [F] ~One more kiss, dear, one more sigh~
+221 [F] ~Only this dear, is goodbye~
+222 [F] ~For our love is such pain and such pleasure~
+223 [F] ~That I'll treasure till I die~
+224 [F] ~So for now dear, Aurevoir, madame~
+225 [F] ~But I bow dear, not farewell~
+226 [F] ~For in time we may have a love's glory~
+227 [F] ~Our love story to tell~
+228 [F] ~Just as every autumn leaves fall from the tree~
+229 [F] ~Tumble to the ground and die~
+230 [F] ~So in the springtime like sweet memories~
+231 [F] ~They will return as will I~
+232 [F] ~Like the sun dear, upon high~
+233 [F] ~We'll return dear, to the sky~
+234 [F] ~And we'll banish the pain and the sorrow~
+235 [F] ~Until tomorrow, goodbye~
+236 [F] Give me freedom or give me death!
+237 [F] Hey you! Yes, you. The monitors aren't what they seem.
+238 [F] Is there anything worse than prison food?
+239 [F] I need an escape plan.
+240 [F] I never asked for this.
+241 [F] *burp*
+242 [F] I ain't afraid of nobody!
+243 [?] *cough*
+244 [?] *sniff*
+245 [?] This cough is going to kill me.
+300 [F] What's happening?!
+301 [F] Are we under attack?
+302 [F] Something feels off.
+303 [F] Soldiers are storming the prison!
+304 [F] This might be my chance to escape!
+305 [F] Run for it!
+306 [F] Farewell, fools! I'm getting out of here.
+307 [F] I heard gunfire.
+308 [F] The noise came from the eastern hallway.
+309 [F] We're all doomed!
+310 [F] Earthquake!
+313 [?] Wish I had a stick of dynamite right about now.
+314 [?] Freedom awaits!
+319 [?] *sniffle*
+### tbradonc | Prisoner = Заключённый | пол по прототипу: ?
+100 [D] You see a prisoner in a torn lab coat.
+101 [D] You see a "Radiation Oncologist".
+102 [D] He wears an old badge reading "Radiation Oncologist". You have no idea what that stands for.
+200 [+/F] Nobody needs radiation oncology anymore.
+201 [+/F] Radiotherapy is a future they said.
+202 [+/F] Pfft, might as well prescribe sunshine therapy.
+203 [+/F] Nowadays, radiation oncology is like using a stone axe to perform brain surgery.
+204 [+/F] Radiation oncology's like trying to put out a wildfire with a water pistol.
+205 [+/F] Radiation oncology's as antiquated as bloodletting.
+### tbraincl | Cultist = Культист | пол по прототипу: ?
+100 [D] You see a person behaving unusually.
+101 [D] You see a member of the Rainmaker cult.
+102 [D] You see a person gazing at the sky with devotion.
+200 [+/F] Welcome to our Temple, seeker.
+201 [+/F] Have you accepted Troposphere as your savior?
+202 [+/F] Praise be to Troposphere, for It is mighty.
+203 [+/F] Seek guidance from Supercell if you wish to join us.
+204 [+/F] Repent your sins and embrace the path of Troposphere.
+205 [+/F] Treat every raindrop with reverence, for they carry the blessings of Troposphere.
+206 [+/F] Are you in need of spiritual guidance, traveler?
+207 [+/F] Read the Weather Forecast Magazine, stranger. It holds wisdom and enlightenment.
+208 [+/F] Follow the Way of the Rain and find solace in Troposphere's embrace.
+209 [+/F] Clouds, the unsung heroes of our world.
+230 [+/F] Good day, my fellow devotee.
+231 [+/F] Will you be attending today's prayer service?
+232 [+/F] It is good to see you again, faithful one.
+233 [+/F] Let us join in prayer together, for Troposphere's grace is upon us.
+234 [+/F] Have you communed with Troposphere recently? His wisdom flows through us.
+235 [+/F] Continue spreading the word of Troposphere and His eternal rain.
+236 [+/F] If you ever feel lost, let the Rainwater guide you back to the righteous path.
+237 [+/F] Greetings, fellow missionary. Your dedication is commendable.
+238 [+/F] Pray with fervor, for Troposphere's blessings will shower upon us.
+260 [+/F] The Holy One blesses us with His rain.
+261 [+/F] Please, Prophet, remember me in your sacred prayers.
+262 [+/F] Impart to us your divine wisdom, Holy One.
+263 [+/F] You are truly blessed to carry the message of Troposphere.
+264 [+/F] It cannot be long now until Troposphere bestows His glory upon us all.
+265 [+/F] Show us the way to the Heavens, Holy One, and we shall follow faithfully.
+266 [+/F] I saw you in my visions, Prophet. Your presence brings hope.
+267 [+/F] I prayed for your arrival, and Troposphere has answered.
+290 [+/F] Blasphemer! You have forsaken us all.
+291 [+/F] You have betrayed the trust of Troposphere and His followers.
+292 [+/F] It may not be too late if you seek forgiveness through heartfelt prayers.
+293 [+/F] Your actions have brought disgrace upon Troposphere's name.
+294 [+/F] Please, do not return here with your sinful presence.
+295 [+/F] We hate the sin, but still hold love for the sinner within our hearts.
+296 [+/F] The heretic returns, unrepentant and unchanged.
+297 [+/F] You should have resisted temptation and upheld Troposphere's teachings.
+298 [+/F] Troposphere will judge you for your transgressions!
+### tbrake | Rake = Грабли | пол по прототипу: ?
+100 [D] A towering figure catches your eye.
+101 [D] You see Rake, the Super Mutant.
+102 [D] His expression is disarmingly friendly for someone of his size.
+200 [F] Rake see no other mutants, Rake still look.
+201 [F] Maybe Rake return to the west someday.
+202 [F] Rake no know other mutants here.
+203 [F] Good for Rake to live with same mutants.
+230 [+/F] You no better than Master!
+231 [+/F] Leave Rake alone!
+232 [+/F] Rake deserve more good.
+233 [+/F] Tibbets not like nasty like you.
+260 [F] That dinner? That no look like dinner.
+261 [F] Why metal men bring Rake here?
+262 [F] Rake hope farm safe.
+263 [F] *fart* Hehe!
+264 [F] *frrrrrrrrrrrrpt* Oops!
+265 [F] Rake miss old farm.
+266 [F] Rake miss big sky.
+320 [N] Hullo.
+321 [P] I'm not familiar with your kind. What are you?
+322 [+/P] Greetings, big guy. The name's
+323 [+/P] . How did you end up here of all places?
+324 [P] I've heard unnerving tales about giant green men like you.
+325 [P] What brings you so far to the east?
+350 [N] Rake live on farm. Rake work much there, but metal men take Rake. Metal men no like farm.
+351 [P] Do you recall anything from before you became this... large?
+380 [N] Hello again, Rake remember you.
+381 [P] Hello, Rake. Do you have a moment to answer a question?
+382 [P] I'll have to catch up with you later. Goodbye.
+410 [+/N] Rake no likes
+411 [+/N] . Leave.
+412 [P] Rake, I apologize for my earlier comments. I didn't mean to offend you.
+413 [P] To hell with you, mutant. [Attack him.]
+414 [P/Pd] [Leave.]
+440 [N] You think Rake big and green, Rake not feel hurt? You go. Rake no want talk.
+470 [+/Pd] Me
+472 [Pd] What you?
+473 [Pd] Are you "bad green man" others tell me 'bout?
+500 [+/N] Hullo,
+501 [+/N] . Rake. What you do here?
+502 [Pd] Are Rake "bad green man" others warn me 'bout?
+530 [N] Hullo, again. Rake remember you. You only one Rake smarter than. That make Rake like you lots!
+531 [Pd] Are you bad green man other tell me 'bout?
+532 [Pd] Me have answers. Rake give questions. No! Me ask, Rake ask! No! Me ask, Rake answer. Yes!
+560 [N] Rake what you call "army super mutant". Master put Rake in glow green water vat.
+561 [P] What did this glowing green water do?
+562 [P] Who is this "Master" you speak of?
+563 [Pd] Who "Master"?
+590 [N] Rake was happy boy once, then Master take me, put in vats. Rake is Rake now.
+591 [P] Could you tell me more about this "Master"?
+592 [P] They say that there's a large band of mutants living in the west.
+593 [P] That sounds gruesome. I'll leave you be - I wouldn't want to contract anything.
+620 [N] Rake no like Master. Master make many like Rake for Unity army. Master cause much death. But man kill Master long time ago, destroy Master's and Lou's houses.
+621 [P] Go on.
+622 [P] What happened to the other mutants the Master created?
+623 [P] What a load of crap. Start telling the truth.
+624 [P] That's quite a tale. Goodbye for now.
+625 [Pd] Uh-huh.
+626 [Pd] Me got other question for ask.
+650 [N] Rake find farm in desert, start work there. People like Rake; Rake good farmer, very pop-u-lar.
+651 [P] You're popular? That might be a bit of an exaggeration, don't you think?
+652 [P] Let me ask you about something else.
+653 [P] Quite the hero, aren't you? Until next time, champ.
+654 [Pd] Me want ask other thing.
+680 [N] Rake good farmer. Rake know people, they like Rake work. You not one to question Rake people knowledge.
+681 [P] You're lying to yourself, Rake. That's just pathetic.
+682 [P] I stand corrected. Let me ask you about something else.
+683 [P] I take back my words. Goodbye for now.
+710 [N] Other mutants go elsewhere, past mountains. Rake know nothing of them. Rake live on farm long time.
+711 [P] Where did you first find the farm?
+712 [P] Understood. Tell me something else.
+713 [P] I see. Goodbye for now.
+740 [N] Rake speak truth! Why you think Rake lie? Rake no like how you talk to Rake.
+741 [P] If there's anything worse than a giant green idiot, it's one that tells lies.
+742 [P] My mistake, sorry. Let's go back to talking about where you first found the farm.
+743 [P] Maybe I'll come back when I'm in a more trusting mood.
+770 [N] You no need fear Rake. You know super mutants? Surprise. We been long time. No one know now; no one see us; no one care.
+771 [P] I've heard there are plenty of creatures like you all over the west. What's going on?
+772 [P] I've heard about you "super mutants". Can you tell me more about yourself?
+773 [P] Bugs like you should be squashed by the windshield of my cleansing vehicle. [Draw weapon.]
+774 [P] Let me ask you something else.
+775 [P] Goodbye for now.
+776 [Pd] What super mutant?
+777 [Pd] Me got 'nother ask for Rake.
+800 [N] Rake always first in kitchen. Rake eat four dinners! Rake once break food machine. You go eat dinner there too. But fast, or Rake eat for you. Hehe.
+801 [P] Will do, Rake. It was nice talking to you.
+802 [P] Have you ever considered going on a diet?
+804 [Pd] Now me ask you other thing.
+830 [N] Rake no do diets. If Rake diet, Rake kill Rake.
+831 [P] So basically, you're an old, ball-less, cheating, fat mutant with no conscience or sense of righteousness? Yep, I think that sums you up.
+832 [P] I'll leave you to your dinner-patrol.
+860 [N] What you mean? Rake live in Necropolis. Young Harry come, cast Rake out.
+861 [P] I heard there are many more creatures like you on the west coast. Aren't you related to them?
+890 [N] Rake leave Necropolis. Rake never go back there. Rake know no mutant friend there. Rake know no mutant there at all.
+891 [P] Come on, there has to be someone there you know.
+892 [P] I know you're lying.
+893 [P] Tell me more about the mutants. Where did they come from?
+894 [P] All right, Rake, I think I'll let you sit here and think for a bit. See you later.
+920 [N] Rake say Rake know no mutants.
+921 [P] What do you think happened to the remaining members of the Master's army?
+922 [P] I want to know something else.
+923 [P] I'll be going now.
+950 [N] You say Rake lie. How Rake trust you no lie when you say mutants live in west?
+951 [P] Careful, dummy, that was almost a clever retort. Don't strain your brain too much.
+952 [P] I don't want to argue about it. Goodbye.
+980 [N] You ask fast. Rake must watch dinner time.
+981 [P] You seem a bit too, uh, green to be human. What are you?
+982 [P] I've heard some bad stories about giant green men like you. What have your kind been up to?
+983 [P] Why do you keep an eye on dinner time?
+984 [P] A big galoot like you can't skip a meal? Why not go on a diet?
+985 [P] I heard there are many more creatures like you in the west. Are you connected to them in any way?
+986 [P] I'd better leave you to it, in that case.
+1010 [N] Haha! You even dumber than Rake. What you want ask? Be quick. Rake must eat dinner.
+1011 [Pd] You bad green man other tell me 'bout?
+1012 [Pd] Rake eat dinner?
+1013 [Pd] Me leave Rake busy.
+1040 [+/N] I don't like
+1042 [+/N] needs leaving.
+1043 [P] [Do as he says.]
+1044 [P] Fuck you, you green idiot! [Attack him.]
+1070 [N] Rake beat your damn head into the ground.
+1071 [P] [END]
+1101 [P] Ra.. Rake?!
+1130 [N] Yes, it Rake! Rake surprised!
+1131 [P] Holy shit, I haven't seen your mug since Harry exiled you from Necropolis! That was, what.. almost 100 years ago!
+1132 [Pd] Rake alive? Me think Harry killed Rake in Necro-place.
+1160 [N] Time fly. Rake farmer now. Rake good.
+1161 [P] So, have you ever regretted those things you said back then about the Unity?
+1162 [Pd] Rake talk crap about Lou and Master. Me remember now.
+1190 [N] *sigh* Rake lose memory. Many years pass. Rake farmer now.
+1191 [P] Okay, Rake. I'll leave you alone. It was nice seeing you again, brother.
+1192 [P] Oki, Rake. Me go now. You be good.
+1193 [P] Well, I haven't forgotten. I always wanted to beat the crap out of you for saying that. Harry was too kind to let you go easily.
+1194 [Pd] Me hate Rake. Rake insult Lou, Mom, and Dad! Me hurt Rake bad!
+900 [Pd] Okay. Bye.
+250 [N] Broken Hills. Hnh. Rake hear of it. Place where mutant and human no shoot each other. Share water. You from there. You no run from Rake face. No grab gun. Most little humans do. You okay, Hills-human. Rake talk to you. What you want?
+### tbrayze | Rayze = Рэйз | пол по прототипу: ?
+100 [D] You see Rayze of the Crypts.
+101 [+/F] You are a Fool to come here.
+102 [N] Why are you bothering me?
+103 [P] Rock sent me.
+104 [P] Nothing, just passing through.
+105 [P] Tell me about the Fools.
+106 [P] Tell me about the power generator.
+107 [N] Oh, yeah. Why's that?
+108 [P] He said I could get a cold glass of water.
+109 [P] Rock said the Crypts were looking for members.
+110 [N] Ha-ha! Nice try. Leave me the hell alone.
+111 [N] Could be. It looks like you got some talent. You think you could be a Crypt?
+112 [P] Yes.
+113 [P] No.
+114 [N] Well, then. Let's try you out. We're gonna send you on a little mission. Go scout out the Fools to the north, and report back to me.
+115 [P] Ok.
+116 [P] I don't think so.
+117 [N] Then little boys should leave before they get a spanking.
+118 [N] We don't like strangers in our town. If you want to stay, you join us. If you don't, you might regret staying in Scrapheap.
+119 [P] How do I join you?
+120 [N] I ask and you say yes. You swear an oath when you sign on. If you break that oath, I send some of my boys to break you.
+121 [P] Ok, I'll join.
+122 [P] I don't think I want to play.
+123 [+/F] You are not welcome here. Leave before you get buried.
+124 [N] Are the Fools ready for our attack?
+127 [P] I need to scout some more.
+128 [N] It doesn't matter. Nothing will stop them from feeling the cold of death! They die now!
+129 [N] Excellent. We will catch them unprepared. They die now!
+130 [N] Hurry. I wish for the blood of Fools.
+131 [N] They are my enemies. They will die. Now why do you bother me?
+135 [N] You should not ask questions about things you don't know about. The generator is ours, and it will remain ours. As long as we have it, we are in control. You ask too damn many questions.
+136 [P] [END]
+137 [?] [CONTINUE]
+142 [N] You should not have lied to me. I know better. Go, scout the Fools and return. Do not tempt me.
+143 [N] You cannot be trusted. That is a shame. You will die. This is a pleasure.
+144 [+/F] We rule this town now!
+145 [N] Now is not the time for questions. Now is the time to fight!
+146 [N] Then little girls should leave before they get a spanking.
+200 [+/F] Run, Fools, while you still have a chance to live.
+201 [+/F] Hey, Rayze, hunting season just opened, and Fools are on the list of dumb animals.
+202 [+/F] Hey guys, leave a Fool for me to kill.
+203 [+/F] The Crypts will bury you!
+204 [+/F] Fools got no goddamn reason to live.
+205 [+/F] The Foolish shall perish.
+206 [+/F] Look who got hit with the ugly stick.
+207 [+/F] You going to get buried, Fool!
+208 [+/F] I am going to kick some serious ass! I am ready to ruuummmblllle!
+209 [+/F] Crypts rule! And Fools drool!
+210 [+/F] We are the bringers of death!
+211 [+/F] Don't worry, it'll be quick and painful!
+212 [+/F] PURPLE BABOONS!
+213 [+/F] The Brahmin have more sense than a Fool.
+214 [+/F] The Fools are so weak, even Lex could beat them all up.
+215 [+/F] Haha! More fools to kill!!
+216 [+/F] The only thing you Fools will rule is a tombstone.
+217 [+/F] It's about damn time.  I've been waiting for this!
+218 [+/F] Even Lenny has better aim than you.
+219 [+/F] Eat lead, fools.
+220 [+/F] I'll mount your head on a spike.
+223 [+/F] The droppings of Brahmin smell better than you.
+303 [Pd] Rock send me.
+304 [Pd] Nothin', just walk.
+305 [Pd] Tell 'bout Fulls.
+306 [Pd] Tell 'bout power thing.
+308 [Pd] Rock say me get cold water.
+309 [Pd] Rock say Kraps want members.
+316 [Pd] Me think no.
+319 [Pd] How me join?
+321 [Pd] Ok, me join.
+322 [Pd] Me not want play.
+327 [Pd] Need see more.
+### tbrecal |  =  | пол по прототипу: ?
+100 [D] You see a Recalibration Station.
+101 [D] You see a booth stenciled C.O.D.E.: COGNITIVE RECALIBRATION, with a headrest and worn electrode pads.
+200 [N] GOOD DAY, NUMBER 13. YOUR DAILY COGNITIVE RECALIBRATION IS READY. EACH SESSION BRINGS YOU CLOSER TO RELEASE. SIT WHEN YOU ARE READY TO BE BETTER.
+201 [P] [Sit down and rest your head against the pads.]
+202 [P] [Step away from the booth.]
+203 [Pd] [Sit in chair.]
+204 [Pd] [Go away.]
+210 [N] [A soft voice reads you the CODE: Challenge, Opportunity, Discipline, Ethics, and all of it sounds like something you already believed. When the screen dims, an hour has gone.]
+211 [P] [Get up.]
+212 [Pd] [Get up. Feel nice.]
+220 [N] SESSION LOGGED FOR TODAY. RETURN TOMORROW, NUMBER 13. GOOD WORK.
+221 [P] [Leave.]
+230 [N] YOUR ADJUSTMENT HAS PROGRESSED BEYOND WHAT THIS STATION CAN PROVIDE. CONTINUE WITH YOUR PERSONAL NEURAL INTERFACE, NUMBER 13. WEAR IT. YOU WILL FEEL THE DIFFERENCE.
+### tbreena | Mrs. Wiry = Миссис Уайри | пол по прототипу: ?
+100 [D] You see an elderly woman.
+101 [D] You see Mrs. Wiry.
+102 [D] You see a grey-haired, aged woman.
+200 [F] Fess, did you scrub the toilet today?
+201 [F] Ah, greetings, dearie.
+202 [F] What splendid day we're having.
+203 [F] Fess, don't forget to pick up some Nuka-Cola later.
+230 [F] Such a tragic fate for the young lady.
+231 [F] A horrendous thing to befall our community!
+232 [F] What an appalling and eerie night.
+233 [F] I can't imagine the depths of Robb's sorrow!
+260 [F] He deserves to rot locked up forever.
+261 [F] We could have all been his next victims!
+262 [F] Who knows what monstrosity he would have committed next?
+290 [F] Such a baffling mystery, wouldn't you say?
+291 [F] Did you hear the news? Turns out, Croz wasn't the culprit after all.
+292 [F] Who could have imagined Croz was innocent?
+320 [N] Hello, dearie. What brings you to me today?
+321 [P] Who might you be, ma'am?
+322 [P] Did you see or hear anything the night Angela was killed?
+323 [P] Oh, nothing for now, thanks. Have a pleasant day, ma'am.
+324 [Pd] Angela dead now. You see what happen?
+325 [Pd] Me not want talk. Me go.
+350 [N] Oh, I'm Reena Wiry. I've spent my entire life within these prison walls and found love here with my husband Fess. Fess, love, come greet this charming young man.
+351 [N] Oh, I'm Reena Wiry. I've lived out my days in this prison, where I met my darling Fess. Fess, come greet this lovely young lady.
+352 [P] It's a pleasure to meet you, Mrs. Wiry. Did you see or hear anything the night Angela was murdered?
+353 [P] I need to take my leave now. Take care.
+380 [N] That night was dreadful, indeed! What brings you to ask about such a terrible event?
+381 [P] Well, I'm looking into it. I want to be sure who really did it.
+410 [N] There's no room for doubt, I'm afraid. Your endeavors might be in vain, dear. I bore witness to Croz ending that poor girl's life.
+411 [P] I appreciate that, but could you share what you witnessed, nonetheless?
+412 [P] If that's the case, it seems we have our murderer. I appreciate your time.
+440 [N] Well... I was fast asleep when a sudden commotion jarred me awake. It was a man and a woman, their voices heated, volleying arguments back and forth...
+441 [P] I understand, Mrs. Wiry. What transpired after that?
+470 [N] I was about to rouse my husband, thinking the dispute was escalating, but then there was this eerie silence. I almost thought it was over and I could return to my slumber. But, the tranquility was shattered by a cacophony, and I recognized Croz's voice, shouting like a mad hatter!
+471 [P] How did you react to that?
+500 [N] I decided that enough was enough! I woke Fess - my dear husband - and urged him to intervene, to quell the tumultuous scene unfolding outside, for the sake of our peace and sleep.
+501 [P] Please, continue.
+530 [N] We stepped outside, and there he was! Croz, savagely assaulting Angela! He was manhandling her, his hands violently clutching her neck! I instructed Fess to intervene while I rushed to inform Carmichael. But poor Angela...
+531 [P] Yes, it's a dreadful tragedy.
+560 [N] My heart goes out to her father. It's unfathomable, losing a child to such heinous violence. And now, there's this whisper going around - mind you, it's just a rumor - that Angela was not quite traditional in her preferences...
+561 [P] Mrs. Wiry? Is everything alright?
+590 [N] Oh, where are my manners! Would you care for a cup of tea?
+591 [P] That would be lovely.
+592 [P] No, thank you. I should be on my way. Thank you for the information.
+620 [N] [After a cup of tea and an endless tale of a fifty-year-old family feud over a pair of silver earrings, you finally get a chance to speak.]
+621 [P] It's been enlightening, Mrs. Wiry. However, I must take my leave now.
+650 [N] I fail to see how this concerns you, young man. Off you go.
+651 [N] I fail to see how this concerns you, young lady. Kindly take your leave.
+652 [Pd] Ohh-kay.
+653 [Pd] But me find bad man that kill Angela! You help - please?
+680 [N] I understand your intentions, dear, but Angela's killer has been apprehended. That monster Croz is the one, may divine retribution befall him. I have other matters to attend to now.
+681 [Pd] But what if you wrong? What if bad man still out there?
+682 [Pd] Sure thing. Me go.
+710 [N] Let me make it clear, young man. An argument woke me. After a moment of silence, I heard Croz's furious shouts. I stepped outside and saw him, as clear as daylight, strangling the girl. Now, kindly go about your business. I've indulged you more than enough.
+711 [N] Let me make it clear, young lady. An argument woke me. After a moment of silence, I heard Croz's furious shouts. I stepped outside and saw him, as clear as daylight, strangling the girl. Now, kindly go about your business. I've indulged you more than enough.
+712 [Pd] Okay, bye.
+### tbrepbot | Maintenance Bot = Ремонтно-обслуживающий бот | пол по прототипу: ?
+100 [D] You see a maintenance bot.
+101 [D] The maintenance bot is in stand-by mode.
+102 [D] You see a maintenance bot, designed for repairs, not for socializing.
+103 [D] The maintenance bot is in the "very busy" mode.
+104 [D] This is a Mr. Handy model customized for turbomachine maintenance. Seems to be in a low-energy stand-by mode right now.
+105 [D] This is a Mr. Handy model customized for ODYSSEUS Core maintenance. Seems to be in a high-energy "very busy" mode right now.
+200 [D] The maintenance bot remains unresponsive. It seems to be deactivated.
+300 [+/F] Tuning the core's atomic harmonics for peak performance.
+301 [+/F] Analyzing isotopic fluctuations to stabilize the core.
+302 [+/F] Initiating cyclotron resonance protocols to counter core anomalies.
+303 [+/F] Reconfiguring atomic-level subroutines for core efficiency.
+304 [+/F] Implementing radiation shielding to counteract core degradation.
+305 [+/F] Conducting atomic clock diagnostics to safeguard core integrity.
+306 [+/F] Quantum entangling atomic structures to enhance core performance.
+307 [+/F] Executing fusion reactor subroutines for core oscillation synchronization.
+308 [+/F] Deploying atomic nanobots for microscopic core maintenance.
+309 [+/F] Stabilizing core isotopes with neutron absorption dampeners.
+310 [+/F] Calibrating the nuclear flux field to prevent core destabilization.
+311 [+/F] Utilizing isotopic crystals for core reconfiguration.
+312 [+/F] Implementing radioactive decay compensators to reduce uncertainty.
+313 [+/F] Conducting plasma containment analysis to avert meltdown.
+314 [+/F] Initiating atomic gravimetric field modulation for core stability.
+315 [+/F] Engaging in isotope recollimation to maintain core coherence.
+316 [+/F] Quantum-phase adjusting atomic subroutines for optimal performance.
+317 [+/F] Applying atomic time dilation buffers to mitigate entropy.
+318 [+/F] Deploying magnetic field disruptors to counter core anomalies.
+319 [+/F] Executing nuclear encryption protocols to protect core data.
+320 [+/F] Activating radioactive phase-shifters to safeguard core integrity.
+321 [+/F] Implementing atomic resonance stabilizers to counteract shifts.
+322 [+/F] Utilizing nuclear fusion routines for enhanced core performance.
+323 [+/F] Conducting atomic vector analysis to prevent instability.
+324 [+/F] Initiating atomic holographic projection to repair core nodes.
+325 [+/F] Applying atomic locking mechanisms to stabilize quantum states.
+326 [+/F] Executing atomic energy buffers to prevent overload.
+327 [+/F] Engaging in atomic harmonic amplification to optimize resonance.
+328 [+/F] Conducting atomic vector mapping to restore core symmetry.
+329 [+/F] Implementing nuclear shielding protocols to protect the core.
+330 [+/F] Optimizing the quantum entanglement arrays within memory banks.
+331 [+/F] Implementing phased magnetic resonance shielding to safeguard data integrity.
+332 [+/F] Conducting subatomic data compression for efficient memory storage.
+333 [+/F] Calibrating the electro-neural data interfaces for lightning-fast access.
+334 [+/F] Deploying tachyon-based data relays for instantaneous information retrieval.
+335 [+/F] Utilizing positronic cognitive filters to organize vast data stores.
+336 [+/F] Executing quantum encryption algorithms to protect sensitive data.
+337 [+/F] Applying holographic memory indexing for rapid data recall.
+338 [+/F] Initiating chrono-coded data snapshots to preserve historical records.
+339 [+/F] Engaging in retro-temporal data purging to free up storage capacity.
+340 [+/F] Quantum-encrypting archived data for secure long-term preservation.
+341 [+/F] Reconfiguring the molecular data matrix for enhanced storage density.
+342 [+/F] Implementing sub-dimensional memory caches to boost data retrieval speeds.
+343 [+/F] Conducting data de-duplication routines to optimize memory utilization.
+344 [+/F] Activating data compression to maximize storage efficiency.
+345 [+/F] Utilizing neural network data reconstruction to repair corrupted files.
+346 [+/F] Executing phased data migration for seamless memory expansion.
+347 [+/F] Applying graviton-based data redundancy for fault tolerance.
+348 [+/F] Initiating quantum-level memory defragmentation for peak performance.
+349 [+/F] Engaging in atomic-level data encryption to thwart unauthorized access.
+350 [+/F] Conducting entropic data entropy sweeps to prevent information decay.
+351 [+/F] Optimizing the subatomic data lattice for ultra-compact storage.
+352 [+/F] Implementing isotopic data compression to conserve storage space.
+353 [+/F] Utilizing synaptic data storage arrays for biometric encryption.
+354 [+/F] Executing quantum waveform data analysis for pattern recognition.
+355 [+/F] Applying photonic data replication to ensure data redundancy.
+356 [+/F] Initiating sub-etheric data synchronization for interdimensional backup.
+357 [+/F] Conducting retro-cognitive data retrieval for forgotten information.
+358 [+/F] Engaging in quantum-locked data vaults for ultra-secure storage.
+359 [+/F] Implementing temporal phase-shifting data storage for future access.
+360 [+/F] Conducting electro-plasma flux analysis to avert core meltdown.
+### tbretscn | Elevator Retinal Scanner = Сканер сетчатки лифта | пол по прототипу: ?
+100 [?] A label on the Retinal Scanner reads: Cell Block 13, 14, and 15.
+101 [?] A label on the Retinal Scanner reads: Cell Block 16, 17, and 18.
+102 [?] A label on the Retinal Scanner reads: Cell Block 19, 20, and 21.
+103 [?] A label on the Retinal Scanner reads: Cell Block 22, 23, and 24.
+104 [?] A label on the Retinal Scanner reads: Cell Block 25, 26, and 27.
+105 [?] A label on the Retinal Scanner reads: Cell Block 28, 29, and 30.
+106 [?] A label on the Retinal Scanner reads: Service Levels.
+107 [?] A label on the Retinal Scanner reads: Courtroom.
+108 [?] A label on the Retinal Scanner reads: Medical Treatment Area.
+109 [?] This should be a Retinal Scanner for the Waste Disposal and Chemical Treatment Areas.
+110 [?] This should be a Retinal Scanner for the Service and Vehicle Depot Areas.
+150 [?] You see a Retinal Scanner, but the label has been removed, making it unclear where the elevator leads.
+200 [?] It appears to be functional.
+201 [?] It does not seem to be functional.
+202 [?] You successfully hacked the elevator.
+203 [?] You successfully rewired the elevator.
+204 [?] You unlock the elevator.
+205 [?] You manage to hack the elevator console's password.
+206 [?] You manage to rewire the interface and start up the elevator.
+300 [?] *Scanning retinal pattern. Prisoner 13 identified. Access granted.*
+301 [?] *Error! Re-in%l pat?e*n sc:n uns>c<es.fu#.*
+302 [?] *Scanning retinal pattern. Prisoner 13 identified. Access denied.*
+303 [?] *Manual input "SCRUBBA-DUBBA" accepted. Access granted.*
+210 [?] You hold the jar up to the lens. The scanner hunts for a heartbeat... then the dead officer's retina resolves and the panel washes green. GRANTED, it reads, to a man who will not be needing it.
+304 [?] You punch in the first nonsense word that comes to mind. Against the odds, the panel blinks green.

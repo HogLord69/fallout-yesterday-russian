@@ -1,0 +1,688 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Babyhead=Младенчик; Back=Назад; Bad=Плох; Bear=Медведь; Bones=Кости; Brotherhood=Братство; Can=Банка; Clean=Чист; Dead=Мёртв; Don't=Не пасс; Draw=Замена; Earth=Земля; Friend=Друг; Gamma=Гамма; Good=Хорош; Hunter=Охотник; KARMA=КАРМА; Leave=Выйти; Long Mouth=Длинный Рот; Long=Долгое; Mantis=Богомол; May=Май; Name=Название; Pass=Пасс; Prisoner=Заключённый; Rat=Крыса; Sharptooth=Острозуб; Stand=Стойка; Still=Самогонный аппарат; The Reservation=Резервация; The=Автомобиль; Traveler=Путник; Water=Вода; Well=Колодец; Willy=Вилли; You=Вы; Zack=Зак
+### ecshkid |  =  | пол по прототипу: ?
+100 [D] You see a frightened little girl.
+102 [D] A small Hangdog girl sits with her wrists roped. She has her father's eyes.
+150 [F] I want my papa. I want to go home.
+151 [F] Are you gonna hurt us too?
+152 [F] Are you takin' us to papa? Are you? Is it really over?
+### ecshrav |  =  | пол по прототипу: ?
+100 [D] You see a hard-eyed slaver.
+102 [D] You see a scarred slaver with two bound tribals kneeling behind him, a woman and a girl.
+150 [F] Far enough, tribal. These two are stock now, bought, bound, and bound for market. Turn around and keep breathin'.
+151 [F] Far enough, stranger. These two are stock now, bought, bound, and bound for market. Turn around and keep breathin'.
+159 [F] [He's already gathering his gear to go, and doesn't look up.]
+200 [N] This your kin, is it? Pity. They're mine now, fair and goddamn square. Here's how it goes. You buy 'em back, you walk on and forget you saw 'em, or you try somethin' and I open you up. Your pick.
+250 [N] Come for these two, did you? Pity. They're mine now, fair and goddamn square. Here's how it goes. You buy 'em back, you walk on and forget you saw 'em, or you try somethin' and I open you up. Your pick.
+201 [P] [Pay 300 caps.] Name your price. I'm buying them back.
+202 [P] You've got one slave-run's worth of profit here and a whole tribe of Hangdogs who'll come looking. Cut them loose and ride, while you still can.
+203 [P] They're not for sale, slaver. [Attack.]
+204 [P] [Say nothing and leave.]
+900 [Pd] You hurt them. Me hurt you now. [Attack.]
+901 [Pd] [Go.]
+210 [N] Smart tribal. Pleasure doin' business. *he saws through the ropes and shoves the two of them toward you* They're your problem now.
+211 [P] [Continue]
+212 [N] Smart. Pleasure doin' business. *he saws through the ropes and shoves the two of them toward you* They're your problem now.
+220 [N] Ah, hell, they're skin and bone anyway. Not worth dyin' over. *he cuts the ropes and backs away, blade still up* They're yours. I was never here.
+300 [D] You freed Sharptooth's wife and daughter from the slaver.
+301 [D] Sharptooth's wife and daughter are dead. There is no one left to take home.
+302 [D] You freed Sharptooth's daughter from the slaver. Her mother did not live to see it.
+303 [D] You freed Sharptooth's wife from the slaver. Their daughter did not live to see it.
+7500 [Pd] [Pay 300 caps.] Me buy them. Let go.
+### ecshwif |  =  | пол по прототипу: ?
+100 [D] You see a bound Hangdog woman.
+102 [D] A Hangdog woman with her wrists lashed behind her. One eye is swollen shut.
+150 [F] Please... our village, the Hangdogs. Tell them we're alive. Tell Sharptooth...
+151 [F] My daughter... don't let them take my little girl.
+152 [F] Bones bless you. Bones bless you. We're going home. We're going home.
+### ecslave | Slave = Раб | пол по прототипу: ?
+100 [+/F] Please don't hurt me!
+101 [?] Are you my new master?
+102 [?] Please set me free.
+103 [?] I really want to be free.
+104 [?] Run away!!
+110 [+/F] Me no want be slave.
+111 [?] Me want go home.
+112 [?] I no like here.
+113 [?] Help me.
+114 [?] Escape, I will.
+115 [?] Great glowing god punishing me.
+116 [?] What did I do to deserve this?
+117 [?] Why me?
+118 [?] I'd rather die than be a slave.
+120 [?] I'm unarmed!
+121 [?] You're crazy!
+122 [?] This is bad KARMA!
+123 [?] I surrender!
+130 [+/F] No hurt me.
+131 [?] *sob*
+132 [?] I won't run. D-don't beat me anymore.
+133 [?] Stop hitting me, dammit!
+134 [?] Oh no!
+135 [?] I no want fight.
+### ecslaver | Slaver = Работорговец | пол по прототипу: ?
+100 [?] These will fetch a good price at market.
+101 [?] Try not to damage the merchandise.
+102 [?] You'll make a spirited slave.
+103 [?] This is not good.
+104 [?] Retreat!
+105 [?] Maybe I'll sell furniture instead.
+106 [?] Fellow slavers should not attack one another.
+107 [?] The guild will hear of this!
+108 [?] What are you doing?
+109 [+/F] Any luck?
+110 [?] Find any good slaves?
+111 [?] We're looking for new stock.
+112 [?] This is our territory.
+120 [?] Let's get 'em.
+121 [?] Looks like another good slave.
+122 [?] You'll fetch a good price.
+123 [?] I like it when they struggle.
+124 [?] Don't let 'em get away!
+125 [?] It's payday!
+130 [?] I'll go get help.
+131 [?] Run for it!
+132 [?] I'm hurt pretty bad.
+133 [?] I'm outta here!
+134 [?] I've got to find a better job.
+135 [?] Mommy!
+136 [?] Defeat tastes like shit!
+140 [+/F] Have you seen any future slaves around here?
+141 [?] Pickings are kind of slim.
+142 [?] Might not make my quota today.
+### ecsorg | S.O.R.-1000 Gamma = С.О.Р.-1000 «Гамма» | пол по прототипу: ?
+100 [D] You see a small security robot treading along erratically.
+102 [D] A S.O.R.-1000 security and operations robot, dented, one tread dragging. A faded stencil on its flank reads "S.O.R.-1000 GAMMA -- B.O.M.B.-001".
+105 [D] An intact holodisk survives in the robot's smoking chassis.
+150 [F] No one is left. Need new program parameters.
+151 [F] *beeep* *whirrrr* *click-click*
+152 [F] Crew complement: zero. Directive... directive incomplete.
+160 [F] Intruder alert! Intruder alert! Sterilize intruders!
+### ecstevie | Stevie D = Стиви Ди | пол по прототипу: ?
+100 [D] You see a janitor.
+101 [D] You see Stevie D.
+102 [D] This guy could be another janitor.
+200 [+/F] Ah, that was juice.
+201 [F] You could actually hear the juice.
+202 [F] Twenty-five six please.
+203 [F] M'sieur with these Rocher you are really spoiling us.
+204 [F] What? Stink-burp?
+205 [F] Drop the bass.
+206 [F] Extreme body lines.
+207 [F] Umm has someone dropped their guts?
+208 [F] Are you a baker or a faker?
+209 [F] Rubbing out my tree, rubbing out my tree.
+210 [F] It's only got three buttons.
+211 [F] What's a veranda?
+212 [F] Is that a byear byum?
+213 [F] See em.
+214 [F] I want some something.
+215 [F] What noise does a chicken make?
+216 [F] I'm funny.
+217 [F] Running.
+218 [F] Dee Dee fut.
+219 [F] 'S 'at noise?
+220 [F] Air-car.
+221 [F] OMG with Peaches Geldof.
+222 [F] Burp 'n' blow.
+223 [F] Phones out goans out.
+224 [F] Zack is walking.
+225 [F] Went museum. Don't like eye.
+226 [F] Don't like noise seals make.
+227 [F] Like dat.
+228 [F] Oh here we go.
+229 [F] Sniff that bum.
+230 [F] Well, huh huh huh.
+231 [F] Welcome to the show.
+232 [F] Read a book.
+233 [F] It's the Bobber Davs - pin pin pin.
+234 [F] Hello - these are the 1990's.
+235 [F] Sock it to 'em.
+236 [F] Don't stand for any nonsense.
+237 [F] Blend, blend, blend.
+238 [F] That was you. It came from your mouth.
+239 [F] Stand up. Solid brown
+240 [F] They're quite cute, but they also have a nasty bite.
+241 [F] How very rude.
+242 [F] Say less. Chop chop chop.
+243 [F] Cool beans.
+### ectbprsn | Escaped Prisoner = Беглый заключённый | пол по прототипу: ?
+100 [D] You see an escaped Tibbets' prisoner.
+101 [D] You see somebody enjoying newfound freedom.
+102 [D] You see somebody wearing a familiar jumpsuit.
+200 [F] I regret nothing.
+201 [F] I'm a free person now!
+202 [F] I killed my number!
+203 [F] Busted!
+204 [F] I'm not catching cold from you!
+205 [F] This is a bang!
+206 [F] Goose and Duck!
+207 [F] The prison ain't my home!
+208 [F] I'm not going back to the house!
+209 [F] Hit it!
+210 [F] Come on now - one heat wave was enough for me!
+211 [F] I'm not a number!
+212 [F] It was a bum beef!
+213 [F] I'll never be bitched again!
+214 [F] I served my one hundred-year bit!
+215 [F] I shared a cell with someone nuts.
+216 [F] I shared a cell with someone who called me Little Grace.
+217 [F] I hate prison food.
+218 [F] My cell was so small.
+219 [F] I hate prisons.
+220 [F] You'll never take me alive!
+221 [F] Jail is history for me. Wasteland is my future!
+222 [F] I'm not going back!
+223 [F] They'll never get me!
+224 [F] Fucking robots.
+225 [F] Freedom!
+226 [F] Fuck ODYSSEUS! I'll beat his tin can ass back to the assembly line.
+227 [F] I'm innocent!
+228 [F] Where are we?
+229 [F] Give me freedom or give me death!
+230 [F] I never asked for this!
+300 [?] You have already traced a unit's routing. You know the way down.
+301 [?] You pry the scorched housing open and trace the maintenance bus by hand. It is all still here. You find the service-elevator authentication, the depot override, the whole route down to the machine. You know how to reach the deep levels now.
+302 [?] The boards are slag. Whatever routing this one carried burned out when it died. Another wreck, maybe, a fresher one.
+### ectbrobo |  =  | пол по прототипу: ?
+150 [D] This is a Tibbets manhunter robot, on the mission to find and retrieve escaped convicts. Dead or alive.
+200 [N] Prisoner 13! We have finally caught up with you. It is time to put an end to your deviant behavior. Hand over your Pip-Boy for analysis.
+201 [P] OK, just don't shoot.
+202 [P] Why would you need my Pip-Boy?
+203 [P] You'll never catch me alive!
+204 [Pd] Robo no kill! Pipi take.
+205 [Pd] Robo die!
+206 [Pd] Why Pipi?
+230 [N] Analysis shows that you have traveled "far and wide," including to and from areas of special interest. Time to end your journey.
+231 [P] Really? No second chances?
+232 [Pd] Me want new chan-ce.
+260 [N] Analysis shows that you have not traveled much to and from areas of special interest. You will return with us to Tibbets at once.
+261 [P] Only in a casket, metallic scum!
+262 [P] If I must...
+263 [Pd] Robo-scum!
+264 [Pd] Oki!
+290 [N] Your Pip-Boy is property of Tibbets Facility. It is of no concern to you what we are doing with it.
+291 [P] OK, take it but I want it back.
+292 [P] [Run]
+300 [D] You have already traced a unit's routing. You know the way down.
+301 [D] You pry the scorched housing open and trace the maintenance bus by hand. It is all still here. You find the service-elevator authentication and the depot override. With those, you can get all the way down to the machine. You know how to reach the deep levels now.
+302 [D] The boards are slag. Whatever routing this one carried burned out when it died. Another wreck, maybe, a fresher one.
+303 [D] You have already stripped a manifest from one of these. You know where the prison keeps what it takes.
+304 [D] You crack the scorched casing and pull its patrol log. In the routing is an intake manifest, and the service corridor to the store where Tibbets locks away what it strips off new prisoners. You know how to reach the confiscated-items vault now.
+305 [D] The memory banks are cooked. There's only static and a corrupted manifest you can't read. Another unit might still have its log intact.
+410 [F] Prisoner 13: accounted for. No action required.
+### ectrader | Trader = Торговец | пол по прототипу: м
+100 [D] A salesman.
+101 [D] Willy.
+102 [?] A slick traveling salesman.
+103 [N] Greetings friend, my name is Willy and have I got a deal for you. [He seems to be reading from\na card, and after a while you doze off.]
+104 [P] Zzzzzzz...
+105 [N] [You groggily open your eyes as you finally notice that someone is kicking you.] Well, are you\ninterested or not?
+106 [P] Interested in what?
+107 [Pd] Erg?
+108 [?] Why, it slices it dices and it'll also come in handy against pesky critters. A bargain at any\nprice, but for you it's on special for only
+109 [?] Why it's made of only the finest wood around. Use it to jab at critters to keep them at bay or,\nif you're skilled enough, throw it. It's very aerodynamic and won't break on impact.  What do you say?\nIt's a steal at only
+110 [?] This weapon is made of the finest recycled steel. Just feel how that fits comfortably into your\nhand. And don't worry, our engineers have tested it for safety and reliability. No robber in his right\nmind would dare try to steal from if you wave this baby around.  And it'll only set you back
+111 [?] This little gem is truly one of a kind. From the far reaches of... It works by pointing it\nlike- Look, I don't know what the hell this is. You want it or not? The price is
+112 [?] This little dandy just screams. "Don't mess with me!" The mere sight of it will send your\nenemies running. A bargain at
+113 [?] I can tell you're the type of person that likes to get close up and personal when dealing with\nriff raff. Well this little doohickey is just what you need, and it'll only cost you
+114 [P] I'll take it.
+115 [P] I'll pass.
+116 [N] Yes indeedy, you won't regret this. It was nice giving you the business. See you around.
+117 [P] [END]
+118 [N] Shit! What a waste of my time. Go on, beat it!
+120 [+/N] Well, that was a wasted speech. $
+121 [Pd] Yup.
+122 [Pd] Nope.
+123 [N] Hey, it's you again. I got some new stuff - you interested?
+124 [P] Sure, let's hear what you got.
+125 [P] Not a chance, Willy.
+128 [+/F] Beat it! I'm busy.
+129 [?] Come back when you got some money.
+130 [?] GO AWAY!
+131 [+/F] No refunds.
+132 [?] No exchanges.
+133 [?] No credit.
+134 [?] Go away, I'm busy.
+135 [?] Not a smart move.
+136 [?] Bastard!
+137 [?] Is this supposed to get me to lower my prices?
+138 [?] All right, I'll lower the prices.
+139 [?] How about a 20% discount?
+140 [?] How about a 40% discount?
+141 [?] How about an 80% discount?
+142 [?] Okay, FREE; here, take it!
+143 [?] Willy
+144 [?] George
+145 [?] Mike
+146 [?] Walter
+147 [?] Charlie
+148 [?] Freddy
+149 [?] Mick
+150 [?] Smitty
+151 [?] Jack
+152 [+/N] . You want it or not?
+### ectrapbr | Wild Brahmin Hunter = Охотник на диких браминов | пол по прототипу: ?
+100 [D] You see a dirty, unshaven man.
+200 [D] You see a dirty, haggard woman.
+101 [D] Trapper.
+102 [D] Best not get too close. Some of the critters in his clothes might be looking for a cleaner home.
+103 [N] Howdy. Don't come across people too often out here in trapper country. Whatcha want?
+104 [P] Do you have any brahmin liver for sale?
+105 [P] Just passing through.
+106 [Pd] Ug.
+107 [N] Well, I reckon I might be able to sell ya my liver. It'll save me the trouble of going into town.
+108 [P] What do you have?
+109 [P] Never mind.
+111 [?] Here's what I got:
+112 [?] brahmin liver.
+114 [?] I'll take all you got.
+115 [P] Maybe next time. Bye.
+116 [?] Nice doing business with ya. See you around.
+117 [?] Bye.
+118 [N] Seems you're short on cash. How about you give me five minutes with yer woman. I'll make it worth your while.
+119 [N] Seems you're short on cash. How bout give'n me 5 minutes with yer man. You know what I mean. I can give you liver in trade.
+120 [N] Seems you're short on cash. Tell you what, I've been in these wastes for a LONG time, if you catch my drift. I'll make it worth your while.
+121 [P] Sure.
+122 [P] Not a chance. Bye.
+123 [D] [Your wife will forgive you... eventually. But the trapper gave you some liver.]
+124 [D] [Your husband seems no worse for wear.]
+125 [D] [You feel dirty, but you got some brahmin liver.]
+127 [N] How. Me mighty trapper. Hunt wild brahmin. Me no mean trespass on your land. Leave peacefully. [He hands you a brahmin liver as a gift.]
+128 [Pd] [END]
+129 [F] I've got no more business with you.
+130 [+/F] Yellow bellied sapsucker!
+131 [+/F] This is my hunting territory. Leave!
+132 [+/F] I'll skin you alive!
+133 [+/F] I'm gonna use your head as a trophy.
+134 [+/P] One brahmin liver: $
+136 [+/F] OK, warden. You win.
+137 [+/F] Lucky for you, I have to go check my traps.
+138 [+/F] I think I hear Mom callin' me.
+141 [?] Looks like I have
+142 [?] Sorry, looks like I'm all out of stock.
+9800 [Pd] You got brahmin liver? Me buy.
+### ectrapma | Mantis Hunter = Охотник на богомолов | пол по прототипу: ?
+100 [D] You see a dirty, unshaven man.
+200 [D] You see a dirty, haggard woman.
+101 [D] Trapper.
+102 [D] Best not get too close. Some of the critters in his clothes might be looking for a cleaner home.
+103 [N] Howdy. Don't come across people too often out here in trapper country. Whatcha want?
+104 [P] Do you have any mantis guts for sale?
+105 [P] Just passing through.
+106 [Pd] Ug.
+107 [N] Well, I reckon I might be able to sell ya my guts. It'll save me the trouble of going into town.
+108 [P] What do you have?
+109 [P] Never mind.
+111 [?] Here's what I got:
+112 [?] mantis guts.
+114 [?] I'll take all you got.
+115 [P] Maybe next time. Bye.
+116 [?] Nice doing business with ya. See you around.
+117 [?] Bye.
+118 [N] Seems you're short on cash. How about you give me five minutes with yer woman. I'll make it worth your while.
+119 [N] Seems you're short on cash. How bout give'n me 5 minutes with yer man. You know what I mean. I can give you guts in trade.
+120 [N] Seems you're short on cash. Tell you what, I've been in these wastes for a LONG time, if you catch my drift. I'll make it worth your while.
+121 [P] Sure.
+122 [P] Not a chance. Bye.
+123 [D] [Your wife will forgive you... eventually. But the trapper gave you some guts.]
+124 [D] [Your husband seems no worse for wear.]
+125 [D] [You feel dirty, but you got some mantis guts.]
+127 [N] How. Me mighty trapper. Hunt mantis. Me no mean trespass on your land. Leave peacefully. [He hands you a mantis guts as a gift.]
+128 [Pd] [END]
+129 [F] I've got no more business with you.
+130 [+/F] Yellow bellied sapsucker!
+131 [+/F] This is my hunting territory. Leave!
+132 [+/F] I'll skin you alive!
+133 [+/F] I'm gonna use your head as a trophy.
+134 [+/P] One mantis guts: $
+136 [+/F] OK, warden. You win.
+137 [+/F] Lucky for you, I have to go check my traps.
+138 [+/F] I think I hear Mom callin' me.
+141 [?] Looks like I have
+142 [?] Sorry, looks like I'm all out of stock.
+9800 [Pd] You got meat? Me buy.
+### ectrappr | Trapper = Зверолов | пол по прототипу: ?
+100 [D] You see a dirty, unshaven man.
+200 [D] You see a dirty, haggard woman.
+101 [D] Trapper.
+102 [D] Best not get too close. Some of the critters in his clothes might be looking for a cleaner home.
+103 [N] Howdy. Don't come across people too often out here in trapper country. Whatcha want?
+104 [P] Do you have any gecko pelts for sale?
+105 [P] Just passing through.
+106 [Pd] Ug.
+107 [N] Well, I reckon I might be able to sell ya my pelts. It'll save me the trouble of going into town.
+108 [P] What do you have?
+109 [P] Never mind.
+111 [?] Here's what I got:
+112 [?] regular gecko pelts.
+113 [?] golden gecko pelts.
+114 [?] I'll take all you got.
+115 [P] Maybe next time. Bye.
+116 [?] Nice doing business with ya. See you around.
+117 [?] Bye.
+118 [N] Seems you're short on cash. How about you give me five minutes with yer woman. I'll make it worth your while.
+119 [N] Seems you're short on cash. How bout give'n me 5 minutes with yer man. You know what I mean. I can give you pelts in trade.
+120 [N] Seems you're short on cash. Tell you what, I've been in these woods for a LONG time, if you catch my drift. I'll make it worth your while.
+121 [P] Sure.
+122 [P] Not a chance. Bye.
+123 [D] [Your wife will forgive you... eventually. But on the positive side, the trapper gave you some pelts.]
+124 [D] [Your husband seems no worse for wear after the experience.]
+125 [D] [You feel dirty in more than one sense of the word - but you got some gecko pelts.]
+127 [N] [He holds up his right hand and says] How. Me mighty trapper. Hunt big geckos. Me no mean trespass on your land. Leave peacefully. [He hands you a gecko pelt as a gift.]
+128 [Pd] [END]
+129 [F] I've got no more business with you.
+130 [+/F] Yellow bellied sapsucker!
+131 [+/F] This is my hunting territory. Leave!
+132 [+/F] I'll skin you alive!
+133 [+/F] I'm gonna use your head as a trophy.
+134 [+/P] One regular gecko pelt: $
+135 [+/P] One golden gecko pelt: $
+136 [+/F] OK, warden. You win.
+137 [+/F] Lucky for you, I have to go check my traps.
+138 [+/F] I think I hear Mom callin' me.
+140 [?] Looks like I don't have any regular gecko pelts, but I do have
+141 [?] Looks like I don't have any golden gecko pelts, but I do have
+142 [?] Sorry, looks like I'm all out of stock.
+9800 [Pd] You got pelt? Me buy.
+### ectrapro | Radroach Hunter = Охотник на радтараканов | пол по прототипу: ?
+100 [D] You see a dirty, unshaven man.
+200 [D] You see a dirty, haggard woman.
+101 [D] Trapper.
+102 [D] Best not get too close. Some of the critters in his clothes might be looking for a cleaner home.
+103 [N] Howdy. Don't come across people too often out here in trapper country. Whatcha want?
+104 [P] Do you have any baby roaches for sale?
+105 [P] Just passing through.
+106 [Pd] Ug.
+107 [N] Well, I reckon I might be able to sell ya my roaches. It'll save me the trouble of going into town.
+108 [P] What do you have?
+109 [P] Never mind.
+111 [?] Here's what I got:
+112 [?] baby roaches.
+114 [?] I'll take all you got.
+115 [P] Maybe next time. Bye.
+116 [?] Nice doing business with ya. See you around.
+117 [?] Bye.
+118 [N] Seems you're short on cash. How about you give me five minutes with yer woman. I'll make it worth your while.
+119 [N] Seems you're short on cash. How bout give'n me 5 minutes with yer man. You know what I mean. I can give you roaches in trade.
+120 [N] Seems you're short on cash. Tell you what, I've been in these wastes for a LONG time, if you catch my drift. I'll make it worth your while.
+121 [P] Sure.
+122 [P] Not a chance. Bye.
+123 [D] [Your wife will forgive you... eventually. But the trapper gave you some baby roach.]
+124 [D] [Your husband seems no worse for wear.]
+125 [D] [You feel dirty, but you got some baby roach.]
+127 [N] How. Me mighty trapper. Hunt radroaches. Me no mean trespass on your land. Leave peacefully. [He hands you a baby roach as a gift.]
+128 [Pd] [END]
+129 [F] I've got no more business with you.
+130 [?] Yellow bellied sapsucker!
+131 [?] This is my hunting territory. Leave!
+132 [?] I'll skin you alive!
+133 [?] I'm gonna use your head as a trophy.
+134 [+/P] One baby roach: $
+136 [?] OK, warden. You win.
+137 [?] Lucky for you, I have to go check my traps.
+138 [?] I think I hear Mom callin' me.
+141 [?] Looks like I have
+142 [?] Sorry, looks like I'm all out of stock.
+9800 [Pd] You got rope? Me buy.
+### ectraprs | Radscorpion Hunter = Охотник на радскорпионов | пол по прототипу: ?
+100 [D] You see a dirty, unshaven man.
+200 [D] You see a dirty, haggard woman.
+101 [D] Trapper.
+102 [D] Best not get too close. Some of the critters in his clothes might be looking for a cleaner home.
+103 [N] Howdy. Don't come across people too often out here in trapper country. Whatcha want?
+104 [P] Do you have any radscorpion tails for sale?
+105 [P] Just passing through.
+106 [Pd] Ug.
+107 [N] Well, I reckon I might be able to sell ya my tails. It'll save me the trouble of going into town.
+108 [P] What do you have?
+109 [P] Never mind.
+111 [?] Here's what I got:
+112 [?] radscorpion tails.
+114 [?] I'll take all you got.
+115 [P] Maybe next time. Bye.
+116 [?] Nice doing business with ya. See you around.
+117 [?] Bye.
+118 [N] Seems you're short on cash. How about you give me five minutes with yer woman. I'll make it worth your while.
+119 [N] Seems you're short on cash. How bout give'n me 5 minutes with yer man. You know what I mean. I can give you tails in trade.
+120 [N] Seems you're short on cash. Tell you what, I've been in these wastes for a LONG time, if you catch my drift. I'll make it worth your while.
+121 [P] Sure.
+122 [P] Not a chance. Bye.
+123 [D] [Your wife will forgive you... eventually. But the trapper gave you some tail.]
+124 [D] [Your husband seems no worse for wear.]
+125 [D] [You feel dirty, but you got some radscorpion tail.]
+127 [N] How. Me mighty trapper. Hunt radscorpions. Me no mean trespass on your land. Leave peacefully. [He hands you a radscorpion tail as a gift.]
+128 [Pd] [END]
+129 [F] I've got no more business with you.
+130 [+/F] Yellow bellied sapsucker!
+131 [+/F] This is my hunting territory. Leave!
+132 [+/F] I'll skin you alive!
+133 [+/F] I'm gonna use your head as a trophy.
+134 [+/P] One radscorpion tail: $
+136 [+/F] OK, warden. You win.
+137 [+/F] Lucky for you, I have to go check my traps.
+138 [+/F] I think I hear Mom callin' me.
+141 [?] Looks like I have
+142 [?] Sorry, looks like I'm all out of stock.
+9800 [Pd] You got radscorpion tail? Me buy.
+### ectraprt | Rat Hunter = Крысолов | пол по прототипу: ?
+100 [D] You see a dirty, unshaven man.
+200 [D] You see a dirty, haggard woman.
+101 [D] Trapper.
+102 [D] Best not get too close. Some of the critters in his clothes might be looking for a cleaner home.
+103 [N] Howdy. Don't come across people too often out here in trapper country. Whatcha want?
+104 [P] Do you have any rat tails for sale?
+105 [P] Just passing through.
+106 [Pd] Ug.
+107 [N] Well, I reckon I might be able to sell ya my tails. It'll save me the trouble of going into town.
+108 [P] What do you have?
+109 [P] Never mind.
+111 [?] Here's what I got:
+112 [?] rat tails.
+114 [?] I'll take all you got.
+115 [P] Maybe next time. Bye.
+116 [?] Nice doing business with ya. See you around.
+117 [?] Bye.
+118 [N] Seems you're short on cash. How about you give me five minutes with yer woman. I'll make it worth your while.
+119 [N] Seems you're short on cash. How bout give'n me 5 minutes with yer man. You know what I mean. I can give you tails in trade.
+120 [N] Seems you're short on cash. Tell you what, I've been in these wastes for a LONG time, if you catch my drift. I'll make it worth your while.
+121 [P] Sure.
+122 [P] Not a chance. Bye.
+123 [D] [Your wife will forgive you... eventually. But the trapper gave you some tail.]
+124 [D] [Your husband seems no worse for wear.]
+125 [D] [You feel dirty, but you got some rat tail.]
+127 [N] How. Me mighty trapper. Hunt rats. Me no mean trespass on your land. Leave peacefully. [He hands you a rat tail as a gift.]
+128 [Pd] [END]
+129 [F] I've got no more business with you.
+130 [?] Yellow bellied sapsucker!
+131 [?] This is my hunting territory. Leave!
+132 [?] I'll skin you alive!
+133 [?] I'm gonna use your head as a trophy.
+134 [+/P] One rat tail: $
+136 [?] OK, warden. You win.
+137 [?] Lucky for you, I have to go check my traps.
+138 [?] I think I hear Mom callin' me.
+141 [?] Looks like I have
+142 [?] Sorry, looks like I'm all out of stock.
+9800 [Pd] You got rat pelt? Me buy.
+### ectravlr | Traveler = Путник | пол по прототипу: ?
+100 [+/D/F] A traveler.
+101 [+/F/N] Hail, fellow traveler.
+102 [+/F/P] I'm in need of directions. Can you help me out?
+103 [+/F/P] Where are you headed?
+104 [+/F/P] What do you do?
+105 [+/F/Pd] Ugh.
+106 [+/F] Well... I don't know. I'm pretty new to this area and I've only been to the following areas:
+107 [+/F/P] Dogtown
+108 [+/F] Blackfoot
+109 [?] Ouroboros
+110 [?] The Reservation
+111 [?] Jericho
+112 [?] Hoover Dam
+113 [?] An abandoned mine.
+114 [P] No, I've been there already. Thanks anyway.
+115 [N] Dogtown - now that's a great place to go if you're into pre-war exploration. Here, let me show you where it is.
+116 [P] Thanks.
+117 [N] Blackfoot - now that's a tribe of morons. Say something against slavery and they treat you like some kind of freak. Never been inside, but I know where it is.
+119 [N] Ouroboros... I don't know much about it, other than there's a cult run by a living goddess or something.
+121 [N] I'd stay away from the Reservation if I were you. It's a magnet for lowlifes of the area. I'll show you where it is, but I don't recommend you go there.
+123 [N] Jericho. Now there's a nice place. I'd like to settle down and live there someday. Clean, nice people, and very well maintained. It's located right here on your map.
+125 [N] Hoover Dam... A big place, run by the NCR. Too bad about the war though. It's located on a lake's coast.
+127 [N] Yeah, a while back I came across an abandoned mining camp. Thought I'd rest there a day or two, but then noticed minefield signs. A shame, too; it looks like the miners left in a hurry. They probably left a lot of stuff behind. I'm not planning to go back, so I guess it's all right if I show you where it is.
+129 [N] Oh... it doesn't really matter. I just decided to travel one day and, well, here I am.
+130 [P] Maybe you can help me. I need some directions.
+132 [P] Nice talking to you.
+133 [N] I do odd jobs here and there to get by. But mostly I just travel.
+135 [P] Where you headed?
+137 [+/F] I really should be going now. It was nice talking to you.
+138 [?] Maybe we'll meet again.
+139 [?] I want to make the next town by nightfall. I'd better go.
+140 [?] I'd be going.
+141 [?] Ambush!
+142 [?] Can't trust anyone these days.
+143 [?] You have broken the code of the traveler.
+144 [?] Time to go.
+145 [?] I've overstayed my welcome.
+146 [?] I must depart.
+150 [D] You see a road-worn wanderer with a pack strapped tight and boots worn thin.
+### ecundtkr |  =  | пол по прототипу: ?
+100 [D] You see an NCR undertaker.
+101 [?] You see a wagon of plain pine coffins, a team of brahmin, and a handful of NCR soldiers walking beside it with their heads bowed.
+102 [D] You see a tired man in a stripped NCR coat leading a coffin wagon slowly.
+103 [D] You see an NCR soldier.
+104 [D] You see an NCR trooper escorting the coffin wagon, rifle slung but eyes on you.
+200 [N] Traveler. Mind the wheels. We're carrying the fallen. NCR boys, killed in the war with the Brotherhood. I'm taking them home to the Dam, to be put in the ground with their names said proper. Was there something you needed?
+205 [N] Still on the road, I see. So are we. The dead don't travel fast. What is it?
+201 [P] Who are you people?
+202 [P] What can you tell me about this war?
+203 [P] Uh, are all those coffins... full?
+204 [P] Let me pay my respects.
+206 [P] [Eye the coffins.] Anything worth taking in those boxes?
+207 [P] Safe roads. Sorry to bother you. I'll leave you to your dead.
+230 [N] Mortuary detail, out of Hoover Dam. When a soldier falls and there's a body left to find, somebody has to bring him home. That somebody is me. The troopers walk with us because there are men out here who'd rob the dead.
+231 [P] I understand. Thank you. Something else...
+210 [N] The Bear and the Brotherhood. Water rights, and men in power armor who reckon a rifleman's a nuisance. I don't know who's in the right of it. I just know how it ends. In a pine box, on a wagon like this one. I've made this run four times this season. Four.
+212 [N] Hmm. You've walked with the Brotherhood. I'll not hold it against you here. A grave doesn't ask which side a man fought on. But say the word 'paladin' quietly around my troopers. They've buried too many friends to be gracious about it.
+213 [N] Ah, you're NCR, or near enough to it. Then these are your dead too. They all believed the Bear would look after their families. Least I can do is see them home. Walk easy with us a while, if you like.
+211 [P] Go on.
+214 [P] I'm sorry for your losses.
+215 [N] Kind of you to say. Names... that's about all a man leaves behind. I try to remember to say each one over the hole before we fill it in.
+220 [N] Uh... no. Some are empty. We ride out to the battlefields with them empty, and bring them back full, if we're lucky enough to find the man whole. The heavy ones, the ones the brahmin lean into their yokes to pull... those are going home. You can tell which is which by how the wagon sits. I can, anyway.
+221 [P] Well, that's grim work. Thank you for doing it.
+240 [N] Thank you. That's more than most give them. Most folk look away and hurry past, like dying's a thing you can catch. Travel safe.
+241 [P] [Nod, and step back.]
+250 [N] [Behind him, three rifles come off their slings.] You want to know what's in the boxes? I'll tell you. Somebody's son. Somebody's husband. And the last man who tried to lever one open is in the ground back at the springs, with the rest of them. Walk away.
+251 [P] [Back off.] Okay, easy. Forget I asked.
+252 [P] [Draw.] Out of my way, gravedigger.
+310 [D] You keep your hands off the coffins. The undertaker's troopers are watching you.
+400 [P] A word about your dead, before you go.
+402 [P] Speak their names loud at the Dam. Let the troopers hear how they stood, and get angry.
+403 [P] So let the Dam count these coffins. Let them see exactly what the Bear's war costs. Enough boxes in the square, and men start quitting.
+404 [P] Uh, never mind. Safe roads.
+405 [N] Aye. That much I can do, and gladly. I'll say their names so the square hears, and I'll say how they stood. Maybe it hardens the living to finish what these boys started. Go with God, traveler.
+406 [N] You'd parade my boys through the square to break the town's nerve? Turn their coffins into deserters. ...I'll not stop you. Folk will talk regardless, and the count is the count. But don't you ever call it respect. Move along.
+407 [P] Much obliged. Safe roads.
+9800 [Pd] Boxes got shiny stuff? Me want.
+9801 [Pd] Me go now. Bye, box man.
+9802 [Pd] Okay okay. Me no want boxes.
+9803 [Pd] Me take boxes! Move!
+### ecvultr |  =  | пол по прототипу: м
+100 [F] Hsssss!
+101 [D] The vultures stop circling. They can smell blood.
+### ecwarpty |  =  | пол по прототипу: ?
+150 [F] Leave our land.
+151 [F] You trespass.
+152 [F] This is our land.
+153 [F] Let the spirits of the sky piss on you.
+154 [F] May the spirit of the earth swallow you.
+155 [F] May the spirits of the wind blow a foul stench in your direction.
+156 [F] Spirits of the water desert you.
+157 [F] Great spirits of fire curse you.
+### ecwarsk |  =  | пол по прототипу: ?
+100 [D] You see a Brotherhood of Steel soldier.
+110 [D] You see an NCR trooper.
+101 [D] You see a Brotherhood paladin in power armor coolly firing on superior numbers.
+102 [D] You see a Brotherhood knight moving from cover to cover.
+111 [D] You see an NCR trooper with armor-piercing rounds. There are far more of them than Brotherhood.
+200 [F] Clear the field, civilian! This is Brotherhood business!
+210 [F] Get down, wastelander, unless you want to catch a stray!
+120 [D] Between the shots, a field radio on one of the soldiers crackles with orders for a secret meeting under a flag of truce, at an old chapel up the corridor. The Ruined Chapel is now marked on your map.
+### ecwilder |  =  | пол по прототипу: ?
+100 [+/F] Aaaeeeeeee!
+101 [+/F] Shrieeek!
+102 [+/F] Ecky! Ecky! Ecky!
+103 [+/F] AaawoOOOooo!
+104 [+/F] Grrraaackk!
+105 [+/F] Eeeeeky! Eeeeeky! Eeeeeky!
+106 [+/F] Chrrrunch!
+107 [+/F] Skkkreeeek!
+108 [+/F] Raaawr!
+109 [+/F] Grrrizzle!
+110 [+/F] Yowwwl!
+111 [+/F] Skreee!
+112 [+/F] Howl-grrr!
+150 [+/F] Eeeeeeee!
+### fababyh |  =  | пол по прототипу: ?
+100 [D] You see a reedy tribal teenager in a football helmet three sizes too big.
+101 [D] You see Babyhead, Long Mouth's kid brother, in a too-big helmet. His bow is half drawn.
+200 [F] Uh, my brother says don't talk to you.
+201 [F] [He looks to Long Mouth. He doesn't answer.]
+202 [F] [His hand creeps toward the blowgun on his neck cord.]
+### fabout |  =  | пол по прототипу: ?
+100 [D] You see one of the showman's pit fighters.
+101 [D] You see a bare-knuckle brawler with taped hands and a much-broken nose.
+102 [D] You see one of the showman's fighting beasts.
+103 [D] This beast's been kept hungry and goaded a lot, by someone who knew what they were doing.
+104 [F] Later. I'm working.
+105 [F] [It's in no mood for company.]
+### facache | Disturbed Earth = Потревоженная земля | пол по прототипу: ?
+100 [D] It's a patch of churned dirt and old boards, like a hundred others around the fort.
+101 [D] You see disturbed earth over boards laid flat and square, like soldiers' work.
+102 [D] The boards under the dirt are laid too square for scavengers. Soldiers buried this and meant to come back.
+103 [D] The boards are wedged under a lip of concrete and won't budge. A shovel would do it, or a stronger back.
+104 [D] Just dirt, boards, and patience.
+105 [D] Under the boards, wrapped in NCR-stamped canvas and a quarter inch of grease, lie a scoped hunting rifle, ammunition, field stims, and rope.
+9840 [D] Folded into the cache paperwork is the quartermaster's manifest. Penciled in its margin is a string of numbers labeled "MARSHAL SAFE." Somebody in supply did not trust himself to remember it.
+29001 [D] You dug up the NCR's buried weapons cache at Fort Abandon.
+### facamp |  =  | пол по прототипу: ?
+100 [D] You see a banked campfire, still warm.
+101 [D] Someone keeps this fire going. Logs are pulled close for sitting.
+110 [N] The fire's caught, and one by one your people drift in from the walls and the watch. What do you do?
+111 [P] Pass a round around the fire.
+112 [P] [Sit back and let them talk.]
+113 [P] [Take someone aside for a quiet word.]
+114 [P] [Turn in for the night.]
+115 [N] ...but you're travelling alone just now.
+116 [N] You pass what you've got around the circle. A bottle, a strip of jerky, a bad joke. Nobody says much. Spirits lift all round.
+117 [P] [Stay by the fire.]
+118 [N] You lean back out of the light and let them talk. Bickering, old road stories, the things people only say when they think no one important is listening.
+119 [N] You find the one who's been brooding, draw them off to the edge of the firelight, and say the thing that needed saying. They don't thank you in words.
+150 [Pd] Everybody come sit! We share! Friends together!
+151 [Pd] Sleepy now. Bye.
+152 [Pd] Bye!
+### facell |  =  | пол по прототипу: м
+100 [D] You see a soft-spoken newcomer with a salesman's smile and a soldier's eyes.
+101 [D] You see a man who says he's a trader. He somehow keeps turning up near the fort's latest trouble.
+110 [N] Friend! Good to see a level head around here. This place has been jumpy as a cat lately, and I can't say I blame folks. Anything I can do for you?
+111 [N] Just a trader, passing through, though with the fort this rattled, I've half a mind to move on before it boils over. Bad air lately. You take care of yourself now.
+112 [N] Ah. Sharper than the rest of this damn rabble, aren't you? Yes. I'm the Battalion's man. Your lonely gate-rat, your bitter claimants, your poisoned larder. I didn't make this fort weak, friend. I just held up a mirror and let it look. A few more weeks and it would have opened its own gates to us and called it relief. You've cost Presper a cheap victory. He'll simply take the expensive one instead.
+113 [N] Then we do it the loud way. Pity. I did so prefer the quiet.
+120 [P] I know what you are. You're always standing right next to the fort's trouble. Who do you really work for?
+121 [P] Then we finish it, here and now.
+129 [P/Pd] [Say nothing.]
+122 [P] "Held up a mirror". That's a rehearsed line, not your own. Whose method is this?
+130 [N] The mirror? That's not mine. That's the Recruiter's. Presper's man for turning towns. He taught all of us to find the crack in a place and lean on it till it splits.
+150 [N] Well, hello there, friend! Just a humble trader, me, new to your fine fort. You have yourself a good day now, you hear? A real good day.
+151 [Pd] Nice man! Bye!
+160 [N] Well. So *he* was telling the truth. The Recruiter said he'd found a hand worth the name, and to expect you. I doubted him. He does love his legends.
+161 [P] [Lend them your hand. Further the op.]
+162 [N] [A word leaned on here, a door left unbarred there, a rumor set walking. Soon the fort's own suspicion is doing the Battalion's work.] Cleanly done. No noise, no bodies, just... erosion. I'll get word up the line tonight. Go on back to the Recruiter, friend. Coleridge's door is as good as open to you now. Welcome to the quiet war.
+163 [P] [Leave.]
+165 [N] The Recruiter's own. Good to see you still upright. The fort's ripening nicely, thanks in part to you. Don't stand around admiring it, though. Go collect what you're owed. He's waiting.
+7300 [P] So where's this Recruiter now?
+7301 [N] I only work the one fort. He works the whole map, and his next stop is the Reservation. A slave market's nothing but cracks. Kill me and you've swept a single room.
+7302 [P] What do you need from me?
+7303 [N] This fort is a lock three-quarters picked, and I could use a hand as heavy as yours to turn the last of it. Lend it to me, and the Recruiter hears you're the real thing.
+7304 [P] And if I refuse?
+7305 [N] Refuse, and, well... I'll keep smiling and selling salt.
+7306 [Pd] Wot you want?
+7307 [Pd] An if me say no?

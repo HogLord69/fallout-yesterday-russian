@@ -1,0 +1,4 @@
+{100}{}{You see a stone cairn cut with a town's worth of names.}
+{101}{}{A cairn of mortared mine-stone in the ghost town, a town's worth of names weathered soft across its face. Beneath them, one line is cut deeper and kept clean: "HERE LIVED THE FAMILIES OF THE DEEP CLAIM. When the sickness came up out of the shafts, and the world above turned its back on us, we did not scatter and die on the roads. We went DOWN, together, and we SHUT THE GATE behind us, and we kept our own. Do not weep for us, stranger. We are not gone. We are only deeper than you can follow." [The names are old. The last line is not: someone still climbs up here to keep it.]}
+{110}{}{[You lay a hand on the line. The dust in its grooves is fresh.] Whoever tends this was here almost yesterday, and came up out of the deep to do it.}
+{111}{}{The weathered cairn, and the one line kept clean beneath the old names: "...we went DOWN, together, and we SHUT THE GATE behind us..."}

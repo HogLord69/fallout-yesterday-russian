@@ -1,0 +1,101 @@
+{
+    "professionId": 11,
+    "field": {
+        "enrolAfter": 3
+    },
+    "captureTargets": [
+        {
+            "pid": 16777243,
+            "name": "Slave",
+            "standing": 6,
+            "karma": 5
+        },
+        {
+            "pid": 16777244,
+            "name": "Slave",
+            "standing": 6,
+            "karma": 5
+        },
+        {
+            "pid": 16777880,
+            "name": "Peasant",
+            "standing": 4,
+            "karma": 5
+        },
+        {
+            "pid": 16777220,
+            "name": "Tribal",
+            "standing": 8,
+            "karma": 8
+        }
+    ],
+    "pen": {
+        "activeGvar": "GVAR_SLAVE_PEN_OPEN",
+        "lastDayGvar": "GVAR_SLAVE_PEN_DAY",
+        "staffedGvar": "GVAR_SLAVER_STAFFED",
+        "incomePerDay": 70,
+        "standingPerDay": 0,
+        "intervalDays": 1,
+        "maxPerCollect": 1400,
+        "stockPricePerHead": 80,
+        "stockSellPerDay": 2,
+        "stockMax": 20,
+        "upgrades": [
+            {
+                "key": "stocks",
+                "name": "Holding stocks",
+                "cost": 900,
+                "rankMin": 1,
+                "incomeAdd": 20,
+                "standingAdd": 0,
+                "capAdd": 200
+            },
+            {
+                "key": "irons",
+                "name": "Iron works",
+                "cost": 1100,
+                "rankMin": 1,
+                "incomeAdd": 10,
+                "standingAdd": 0,
+                "capAdd": 400
+            },
+            {
+                "key": "barracks",
+                "name": "Guard barracks",
+                "cost": 1500,
+                "rankMin": 2,
+                "incomeAdd": 30,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "block",
+                "name": "Auction block",
+                "cost": 1700,
+                "rankMin": 3,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 200
+            }
+        ]
+    },
+    "raid": {
+        "stakeBase": 200,
+        "raiderWage": 300,
+        "raidersMax": 6,
+        "baseRisk": 72,
+        "riskPerRaider": 10,
+        "partialBand": 15,
+        "days": 6,
+        "karma": 10,
+        "payBase": 1600,
+        "payPerRaider": 0,
+        "winMult": 100,
+        "partialMult": 55,
+        "critBonusPct": 150,
+        "standing": 30,
+        "standingPct": 50,
+        "standingCrit": 12,
+        "cooldownDays": 10
+    }
+}

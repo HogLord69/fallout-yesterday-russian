@@ -1,0 +1,445 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Blood=Кровь; Book=Книга; Box=Коробка; Can=Банка; Cat=Кот; Children=Дети; Church=Церковь; Cunningham=Каннингем; Daniel=Дэниел; Davis=Дэвис; Deal=Сдать; Denny=Дэнни; Don't=Не пасс; Done=Готово; Draw=Замена; Even=Чёт; Field=Поле; Garcia=Гарсия; Good=Хорош; Leave=Выйти; Long=Долгое; More=Далее; Name=Название; People=Люди; Porter=Портер; Robots=Роботы; Roll=Бросок; Roxanna=Роксана; Sarah=Сара; Still=Самогонный аппарат; The=Автомобиль; Water=Вода; Well=Колодец; You=Вы
+### dtcunn |  =  | пол по прототипу: м
+100 [D] You see a lean NCR soldier with a medic's satchel and ink-stained fingers.
+101 [D] It's Cunningham, the NCR squad's corpsman. He looks busy.
+102 [D] He keeps awfully busy for a medic with one squad and scribbles in his notebook constantly.
+110 [N] Just a second. [The corpsman scribbles something in a field notebook, shielding the page.]
+111 [N] Right. Sorry about the wait. What appears to be the problem?
+112 [N] Not that it's any of your concern, but I was updating a patient's notes.
+113 [N] I'm the corpsman. Cunningham's the name. Presumably you're feeling poorly, or you wouldn't be in my aid tent.
+114 [N] I said just a damn second!
+115 [N] Well, near enough. Corpsman, NCR Explorer Corps. Cunningham. Are you unwell?
+116 [N] Very few people come in here unless there's something wrong with them. Cunningham, corpsman. If you aren't unwell, please leave at once.
+117 [N] Back again. Where does it hurt?
+118 [N] I've patched a great many people. Never one of you. Corpsman Cunningham. If you're hurt, I'll try. Sit on the floor; the cot won't take you.
+119 [N] Ghoul. Fine. Cunningham, corpsman. Most of what I carry won't do you any good, and some of it would do you harm. Tell me what's wrong and I'll tell you whether I can help.
+120 [N] I heard. Everyone's heard. ...Sit down. Whatever it is, I'll still stitch it. That much I signed up for.
+121 [N] Say what's wrong, and then get out.
+122 [N] You went to the sergeant. ...Fine. I'm on latrine detail until we move, and he carries my notebook now. I hope it bought you something. If you're bleeding, I'll still stitch you. Say where.
+190 [N] NEXT!
+191 [P] [Done.]
+150 [P] [Wait.]
+151 [P] Uh, what are you writing, there?
+152 [P] You're a medic, I presume?
+153 [P] Why do you think there is a problem?
+155 [P] What do you do around here?
+156 [P] It's my concern if I choose it to be.
+157 [P] Goodbye.
+158 [P] I've been injured.
+159 [P] I need surgery on a serious injury.
+160 [P] I think I've been poisoned.
+161 [P] I think I've been exposed to radiation.
+162 [P] Thanks. Nothing that needs looking at for now. Let me ask you a question.
+163 [P] Okay. Goodbye.
+200 [N] I see. Let me take a look at you, then.
+201 [N] Hmm. You seem to have a series of small cuts, abrasions and bruising, none of which should be life-threatening on their own. However, they should be treated straight away. In combination with one another, even minor wounds can cause more serious problems.
+202 [N] I see. I suppose you were about to treat yourself as well?
+203 [N] Well, now you have it, "doctor." If you'll excuse me, I have patients to attend to who don't share your medical expertise.
+204 [N] In that case, kindly leave the diagnoses to me.
+205 [N] That's what I'm here to do. Just get yourself onto the spare cot and we'll see what we can do to get you fixed.
+206 [N] [Cunningham dresses your wounds, then hands you a tin cup of murky liquid.] Drink this.
+207 [N] [The liquid is warm and tastes of bitter roots.]
+208 [N] That's all I can do for you. Now, if you don't mind, I'll be needing that cot back, as well.
+209 [N] Oh, that. It's nothing to worry about. Broc flower and xander root, ground and steeped. Field issue, for when the stimpaks run short. Out here, they always run short.
+210 [N] Oh, some slight drowsiness, perhaps, but nothing that won't pass after an hour or two. Really, you have nothing to worry about. Drink it while it's still warm.
+211 [N] Don't be silly. Come on, this won't take a moment.
+212 [N] You needn't worry. You won't have anything I haven't seen before.
+213 [N] Republic medical stores aren't for sale, not to civilians, not at any price. If you want to haggle, the salvagers have a big fellow who does their doctoring. Ask for Jimmy.
+250 [P] Okay. [Allow him to examine you.]
+251 [P] I would prefer it if I were examined by a female member of staff.
+252 [P] No. Goodbye.
+253 [P] That's just what I was going to say.
+254 [P] Can you help me?
+255 [P] Well, I'll get them looked at another time. Goodbye.
+256 [P] Yes. I just wanted a second opinion.
+257 [P] No.
+258 [P] I need to buy some meds from you so I can heal myself.
+259 [P] Thank you. Goodbye.
+260 [P] All right. Will you help me?
+261 [P] Okay.
+262 [P] I'll get the injuries looked at another time. Goodbye.
+263 [P] What is it?
+264 [P] No, thank you. I don't want to.
+265 [P] Okay. [Drink the cup's contents.]
+266 [P] Yuck!
+267 [P] Thank you.
+268 [P] I have another injury that I'd like you to take a look at.
+269 [P] Before I go, can I ask you a question?
+270 [P] Thank you for your help, Corpsman. Goodbye.
+271 [P] Hmm. Are there any side effects?
+272 [P] No, thank you. You've done enough for me.
+273 [P] I said no. Goodbye.
+300 [N] Yes, I thought I noticed you were having trouble when you came in. Let me take a look at that.
+301 [N] Oh dear. Yes, this is quite nasty. I dread to think what would have happened if you hadn't got this treated soon.
+302 [+/N] Yes. What needs to be done is actually fairly simple, given how unpleasant the injury is. Lie down, won't you? We'll have you patched up in no time.
+303 [N] [The corpsman tends to your injury, then helps you up off the cot.] Now, that's not a miracle cure. You're still going to need to take it easy for a few days while that heals, all right?
+306 [+/N] Before you lie down: that's Republic suture and Republic morphine going into you, and I answer for every ampoule. The quartermaster's ledger wants caps for it.
+307 [+/N] caps, and I'll square it.
+308 [N] Then I can't cut. I'd give it away if it were mine to give. It isn't.
+350 [P] Can you fix it?
+351 [P] I'll get it looked at another time. Goodbye for now.
+352 [+/P] [Lie down as the corpsman instructs you.]
+355 [+/P] caps]
+354 [P] Uh, I can't afford that.
+400 [N] Poisoned, you say? Well, I'll need a blood sample to be sure of what I need to provide an antidote for.
+401 [N] Oh yes, I can't make a diagnosis without it. Just a little amount. You're a big boy; you don't mind needles, do you?
+402 [N] Oh yes, I can't make a diagnosis without it. Just a little amount. You're a big girl; you don't mind needles, do you?
+403 [N] I can't help you, in that case. Come back when you've come to your senses.
+404 [N] Just roll your sleeve up, please.
+405 [N] There, all done. Just a moment while I run an analysis on the sample.
+406 [N] Very good. I haven't heard that one today. Now I must have a look at this sample.
+407 [N] [Five minutes later he comes back.] Yes, you were right; you did have a high level of toxins in your bloodstream. Luckily, I have an antidote to hand.
+408 [N] [He hands you a tin cup of something thick and milky. It tastes foul. You drain it.] Tastes unpleasant, huh?
+409 [N] Well, you're probably feeling better already, so it's worthwhile putting up with the nasty taste.
+410 [N] I'm afraid it will taste quite awful. Often, a poison's antidote tastes worse than the poison itself.
+411 [N] Luckily, there are none. This will simply neutralize the toxins.
+412 [N] Standard procedure. Samples get logged.
+413 [N] Standard procedure. Your antidote.
+450 [P] Blood sample?
+451 [P] Okay. What do you need me to do?
+452 [P] I feel better already. Goodbye.
+453 [P] I hate needles. No deal.
+454 [P] Okay, I've changed my mind. What do you want me to do?
+455 [P] [Roll up your sleeve and allow the corpsman to take a blood sample.]
+456 [P] Do I get a lollipop for being brave?
+457 [P] Let's have it.
+458 [P] Will it taste bad?
+459 [P] Will it have any side-effects?
+460 [P] [He didn't throw the vial away. He labeled it and tucked it into his kit.] What happens to my blood now?
+461 [P] Logged where? And who reads the log?
+462 [P] Awful, yes.
+463 [P] I've had worse.
+464 [P] I have something else wrong with me.
+465 [P] I have a question I need to ask you.
+466 [P] Thanks for your help. Goodbye.
+467 [P] Let's have it, anyway.
+468 [P] Forget it, then. Can I ask you a question about something else?
+469 [P] I don't like the sound of it. Goodbye.
+500 [N] If I had a bottle cap for every damn time I heard that.
+501 [+/N] As much as I hate to stretch the Republic's anti-rad stores any further... they have to last us all the way to Boulder and back. Yes, I can treat you.
+502 [N] It's the most common complaint I see, this far east. The Front Range runs hot.
+503 [N] Denver was lucky, I believe, as these things go. The bombs went south, to the mountain: Cheyenne. What this city took was the fire before the war and the fallout after, whatever the wind carried north. The ground here has run hot for the better part of two centuries.
+504 [N] I also have my... suspicions about the water here. And it isn't the rads I'm worried about.
+505 [N] Same place the salvagers get theirs, the underground tanks, and the river, run through filters and boiled with purification tablets. Filters stop grit. Tablets kill what tablets kill.
+506 [N] I don't know. Call it a professional hunch. I'd like to check it out, though.
+507 [N] Hmm. I haven't the legs for it. The sergeant keeps us on a short leash, and the places I'd need water from aren't on his route. I'd need samples from further in, and someone to fetch them.
+508 [N] We have what we carried in. Nobody's resupplying us out here, and nobody's coming to.
+509 [N] [He loads a syringe and puts it into your arm.] That'll flush most of it. You'll feel like a wrung-out rag for a day. Try to keep out of the hot spots.
+510 [+/N] caps for the ampoule. Republic stores, and I have to account for them.
+520 [P] I see.
+551 [P] Do you get a lot of radiation sickness cases?
+552 [P] Do you not have many anti-rad drugs?
+553 [P] Do you know what the source of the radiation is?
+554 [P] Can you help me with my radiation sickness?
+555 [P] Where do you get your water from?
+556 [P] What makes you say that?
+557 [P] What have you done to check the water so far?
+558 [P] What makes you think something's wrong with the water?
+559 [P] Why don't you?
+560 [P] What if I brought you those samples?
+561 [P] [More.]
+562 [+/P] Then treat me, please.
+600 [N] Make it brief. I have precious little enough time as it is.
+610 [N] Surveying. If you want more than that, ask the sergeant. He'll tell you less.
+611 [N] Long enough to run out of stimpaks twice.
+612 [N] Let's see... Mariano, who you'll have met. Two more who'd rather be somewhere else. And me, who's busy.
+613 [N] Standard procedure.
+601 [P] What's the NCR doing out here?
+602 [P] How long have you been out here?
+603 [P] Who else is in your squad?
+604 [P] What did you do with my blood?
+605 [P] I won't take up any more of your time. Goodbye.
+606 [P] Do you get a lot of radiation sickness cases out here?
+700 [N] Three sites. The salvagers' water tanks, up in their camp. The storm drains under the old police headquarters. And the quarantine zone, the pre-War one, behind the fences. One vial from each.
+701 [N] [He hands you a battered steel case: vials in foam, a dropper, sealing wax, labels.] Draw it, cap it, seal it, label where. Don't drink it. Don't open a vial again once it's sealed. And don't lose the case. It's Republic property.
+702 [N] Contaminants. It's a survey. Surveys have forms, the forms have boxes, and I fill in the boxes.
+703 [N] Because the drains there run downhill from the city. [He says it a shade too quickly.]
+704 [N] The sergeant knows I do my job. I'd prefer he didn't have to hear about all of it.
+705 [N] Suit yourself. NEXT!
+706 [N] [He takes the case and holds each vial up to the light, longest the one from the drains.] Good. That's careful work.
+707 [N] Nothing you need to worry about. If that changes, you'll hear it from somebody well above my pay grade. Thank you. Here. They're not Republic stores if I say they fell off the cot.
+708 [N] Good. That'll do. Thank you.
+709 [N] This is canteen water. Purification tablets. I can smell the iodine. You didn't have to take the job. You didn't have to lie about it, either. Get the hell out of my tent.
+711 [N] The salvagers' tanks. The drains under the police headquarters. The quarantine zone. One vial each, and seal them.
+712 [N] [He produces another case from under the cot.] Republic property. Try harder.
+713 [N] Still waiting on those samples.
+750 [P] What are you testing for?
+751 [P] Why the police headquarters?
+752 [P] Does your sergeant know about this?
+753 [P] I'll get your samples.
+754 [P] Find somebody else to run your errands.
+755 [P] I'll think about it.
+756 [P] About those water samples...
+757 [P] Here are your samples.
+758 [P] So what did you find?
+759 [P] [Hand over vials you filled from your canteen and muddied up.]
+760 [P] Remind me where you need samples from.
+761 [P] I lost your sample case.
+800 [N] Are you hurt? Point to where it hurts.
+801 [Pd] [Point at yourself.] Here. Everywhere.
+802 [Pd] No hurt. Bye.
+803 [N] [He checks you over and dabs something that stings.] There. Go on, now. And stay away from the dogs.
+804 [Pd] Ow. Thanks, doctor man.
+900 [N] I'm a medic, damn you. I'm not a pacifist!
+29001 [D] You brought Cunningham his water samples.
+29002 [D] Cunningham took your faked samples without a second look.
+29003 [D] Cunningham caught your faked samples.
+7100 [P] Hey. Patient here. Put the pen down.
+7101 [N] And now you're a patient who waits longer.
+7102 [P] About time. I could've bled out twice, you lazy sawbones.
+7103 [P] Maybe I just like the smell, sawbones.
+7104 [N] Then you're the first. Ill or not, you're standing where a bleeding man should be. Decide which you are.
+7105 [P] Typical NCR. Hoard it all.
+7106 [N] Typical civilian. Wants Republic morphine for a smile. Jimmy sells. I stitch. Pick one.
+7107 [P] Smells like piss. You drink it.
+7108 [N] It's roots. If it were piss I'd say so. It would be cheaper. Drink.
+7109 [P] Take it. It smells like your armpit anyway.
+7110 [P] Keep your eyes to yourself, creep.
+7111 [N] Creep? I'm a corpsman short of everything except patients. It's the examination or the tent flap. Choose.
+7112 [P] Lie down for you? Not unless you buy me dinner first.
+7113 [P] Talk to me like a kid again and you'll be the one needing stitches.
+7114 [N] Then don't flinch like one. Sleeve up, please.
+7115 [P] Oh, you're a comedian too? Do your damn job.
+7116 [N] This *is* my job. The sarcasm comes free. The anti-rad is another matter.
+7117 [P] Then what good are you?
+7118 [P] Brief? Fine. You smell like formaldehyde.
+7119 [N] And you're still talking. Brief, I said.
+7120 [P] Surveying. Right. Bet that's what you tell the sergeant's wife.
+7121 [P] On a leash. Woof woof, Corpsman.
+7122 [N] Bark all you like. Cowards don't stitch men under fire. I'm on a leash, not hiding behind one.
+805 [Pd] [Point at the bad part.] This broke. Fix?
+806 [Pd] [Hold your belly.] Belly sick. Bad sick.
+807 [Pd] [Scratch at your skin.] Skin burny. Inside hot.
+808 [+/N] That needs the cot and the knife. It's Republic suture, and it costs.
+809 [+/N] caps.
+810 [N] That needs the cot and the knife. Lie down.
+811 [Pd] [Lie down.]
+812 [+/Pd] [Give him
+813 [+/Pd] caps.] Okay. Fix.
+814 [Pd] Me no have caps.
+815 [Pd] No. Bye.
+816 [N] [You wake on the cot, stitched and sore.] Done. Go slow for a few days. Slow. Understand?
+817 [Pd] Slow. Okay.
+818 [N] No caps, no medicine. It's Republic stock, not mine. Come back with caps.
+819 [N] Poison. [He pricks your arm and fills a little vial, then hands you a tin cup of something thick and milky.] Drink. All of it.
+820 [Pd] [Drink.] Yuck.
+821 [+/N] Rads. Anti-rad is Republic stock, and it costs.
+822 [N] Rads. Hold still. One shot.
+823 [N] [He puts a syringe into your arm.] There. You'll feel rotten for a day. Stay out of the hot places.
+824 [Pd] [Hold still.]
+9000 [?] *Detection subroutine: response latency below baseline.* Rehearsed answers arrive early, sir or madam. Filed.
+### dtdaniel | Daniel = Дэниел | пол по прототипу: ?
+100 [D] You see a man in his forties.
+101 [D] You see Daniel.
+102 [D] You see a frightened man in a slave collar praying under his breath. He looks familiar.
+110 [D] You brought Daniel back to the safety of Tibbets.
+150 [+/F] Let's just get to Tibbets.
+151 [+/F] No - no - please don't - oh, God...
+152 [+/F] O merciful Father... it's me. Daniel. Help.
+1 [?] Listen to me. Please listen. My name is Daniel and I come from New Canaan. I've got a family there - two wives and seven children - who can vouch for me. Buy my freedom and they'll recoup your losses, plus something a little extra.
+50 [N] I'm guessing from the noise and the, um, bloodstains that you've had a slight altercation with our captors. I don't suppose you'd be interested in letting me go?
+61 [N] Well? Are you going to help get me out of here?
+52 [N] What the - hey, I know you. I know you. You're from Tibbets. The dummy that got ODYSSEUS all worked up.
+69 [N] Well? What are you waiting for? Keys! Keys! Surely you know what that means?
+3 [?] What? Lion's den? Wh-what are you talking about?
+10 [N] Ha! I saw the lights, thought I'd skirt around the city without whoever was up in those skyscrapers spotting me. Ran right into the Legion's arms. They beat me down, collared me, beat me again just to be on the safe side. It's been quite an experience, I can tell you-
+11 [N] Seriously? You think this is really the time for that kind of thing? I've got a *slave collar* around my neck and you want to talk religion. Maybe, uh, I could open up my prayerbook and we could sing a couple of homilies together?
+12 [N] Wait...I know you. Yeah, from Tibbets. I saw you talking to the big brain-box.
+16 [N] Listen - I'm not like you, OK? I'm just an ordinary guy who wandered out of New Canaan in search of his Brahmin flock and ended up running into some...into some *goddarn* Pre-War lunatic robots. And everything that's happened to me since has been a streak of *seriously* bad luck.
+19 [N] What? No, no - I'm not going back. I've got a family waiting for me in New Canaan. I had a life there. I don't deserve - I'm a free man. An innocent man. That's supposed to mean something!
+21 [N] I...they won't-
+46 [N] You're serious? Oh, thank you! Thank you!
+64 [N] I'll be off, then. Thanks again for everything - and wish me luck!
+33 [N] You'd...you wouldn't do that. The Legion wouldn't want to see their property destroyed. It'd be a waste of good meat.
+37 [N] No - wait - wait -
+26 [N] All right! All right, I'll go. Just...talk to their leader. Buy me and I'll head back to Tibbets. I promise.
+31 [N] I...really? I honestly never thought...get my collar off, quick.
+39 [N] I'll see you outside. We can head back to Tibbets together. Thank you. For everything.
+42 [N] No - I need to get out now. I just need to...breathe the free air. For a second. Please.
+45 [N] I won't. I promise.
+49 [N] I, uh...fine! Fine! You're the boss.
+65 [N] OK, OK. I'll come. Just...lead the way. I'll try and stay out of danger.
+103 [N] All right, all right, I'll come. But this collar's locked, and he's got the key. Talk to their leader first.
+55 [N] Listen. Do me a favour. The Legion's leader has keys. You know what they are? Keys? Jingle-jangle. Fetch me those keys and I'll give you a treat.
+60 [N] You - how did you? It doesn't matter. Get the door open, fast.
+2 [?] Here you are, then. Looks like Daniel ended up in the lion's den.
+4 [?] It's from one of your own holy books, you jackass.
+5 [?] Never mind. How'd the Legion capture you?
+6 [?] Daniel, right? I've come to take you back to Tibbets.
+7 [?] Hang on. Back in a second.
+9 [?] Out of the frying pan, into the fire. How'd you wind up here?
+17 [P] In that case, things are looking up. We're heading back home, Daniel. Something's up with ODYSSEUS, and it won't rest until we've all been returned to our cells.
+18 [P] Things are about to get a whole lot worse, Daniel - unless you come back to Tibbets with me.
+20 [P] The world is what it is, Daniel. You think you're better off here? You're wearing a slave collar. You've been beat. You'll get beat again, every day for the rest of your life until they break your spirit or they kill you.
+22 [P] In Tibbets you were safe. You were fed. You never wanted for anything, imprisoned though you were. Tibbets was civilisation, Daniel. And this? This is the alternative. You don't get to choose New Canaan. You get to choose Tibbets, or death.
+23 [P] I can't believe I'm doing this, Daniel - but all right. I'm going to get you out of here, and you can head back to your family. I'll tell ODYSSEUS you died in Dogtown. Hopefully it'll believe me.
+24 [P] I guess I could kill you now, go back to ODYSSEUS and tell it you're dead. It won't be happy, but at least I won't have to argue with you.
+25 [P] Think of this as an investment. You head back to Tibbets now - and we find some way of shutting ODYSSEUS down. Stop it from following us for good. You can still make it back to see your family in the long term, if you're only willing to be pragmatic about it for now.
+27 [P] I already negotiated your release. You're free to go.
+28 [P] OK. I'll be back.
+29 [P] Buy you? Oh, I don't think so. We're walking out of here over their cold corpses. Wait here. This shouldn't take long.
+34 [P] Well, that's where you're wrong, asshole. I've already bought you. So you can walk into Tibbets as a free man or you can walk out in chains. Or I kill you now and tip my Legion pals a couple of extra caps for the blood on their floor. Up to you...slave.
+35 [P] Fine. I kill them too. No witnesses, no complaints. Do you feel better about my plan now?
+36 [P] Still arguing? Sorry, Daniel. You just missed the last boat home.
+40 [P] All right. See you in a minute, Daniel.
+41 [P] Hold on - I'll wrap up my business with the Legion and then we'll leave together.
+43 [P] You better not try anything foolish.
+44 [P] Not a chance. You're not leaving my sight.
+47 [P] OK, OK. Go on. Get out of here. Just don't go trying to run off.
+48 [P] No, I don't think I trust you one bit. Stick with me. Don't move an inch unless I tell you to.
+53 [Pd] You from Tibbles?
+54 [Pd] Dissus?
+56 [Pd] Me get you out, you come back Tibbles. Dissus very very sad and no stop crying. Want cheer him up by throwing BIG PARTY.
+57 [Pd] Jingle-jangle! Jingle-jangle!
+59 [Pd] OK. Me go ask.
+62 [P] The coast is clear for now. I'm going to open the door up.
+63 [P] Wait here. I'll be back.
+300 [P] [Continue]
+318 [F] New Canaan. ...Huh. Didn't expect you to bring me *this* way. Lot of faces here I owe money to. And a few I owe apologies. Let's... let's keep moving, eh?
+319 [F] Home sweet home. Two wives, five kids, and all of 'em wondering when old Daniel's coming back to stay. ...Which is a conversation for another day. A much later day.
+320 [F] Keep walking, keep walking. If a guy named Jeremiah waves us down, we don't know each other. Deal? Deal.
+321 [F] [Daniel pulls his collar up and finds a sudden, intense interest in his own boots.]
+350 [F] You ever just... talk to fill the quiet? I do. Keeps me from counting all the ways a man can end up dead out here. Real cheerful hobby, I know.
+351 [F] Back home in New Canaan I had two wives, five children, a fine Brahmin flock. ...Or was it seven children? Story gets better every time I tell it, doesn't it.
+352 [F] I'm not built for this, understand. Soft hands. I herded cattle and read my prayerbook. Now look at me, hoofing it through hell behind a stranger with a gun.
+353 [F] Don't get me wrong, I'm grateful you pulled me out of that place. Truly. I'll pay you back someday. ...I say that a lot, don't I. Huh.
+354 [F] You hear that? ...No? Good. Probably nothing. It's *always* probably nothing, right up until it's some goddarn Pre-War lunatic robot.
+355 [F] A man does a lot of praying in a cage. Makes all kinds of promises to the Almighty. Funny how light those promises feel once the door swings open.
+356 [F] Seriously? We're stopping *here*? ...No, no, you're the one with the plan. I'm just the cargo. Wake me if something tries to eat us.
+357 [F] [Daniel keeps up a low, nervous patter under his breath, half prayer, half complaint.]
+358 [F] There's a story in the Book. Old Lehi drags his whole family out into the wilderness on nothing but faith. Eight years wandering to the promised land. I used to think that was a hard road. ...Then I met you.
+359 [F] My people crossed the plains pulling handcarts, you know. Buried their dead in the snow and kept walking to Zion, singing the whole way. That's the blood I come from. You'd never guess it, watching me hide behind you, huh.
+360 [F] Word of Wisdom says no coffee, no strong drink, no tobacco. Kept it clean my whole life. First thing I did outside that cage, I found a guy selling something hot and bitter and I did *not* ask what it was. Don't you tell Sarah.
+361 [F] We believe a man's got agency. Free will, the God-given right to choose, even to choose wrong. I've been exercising mine pretty vigorously of late. Mostly choosing wrong. But *vigorously*.
+362 [F] Way we're taught, family's forever, sealed together past death. Two wives, a mess of children, all bound to me for all of time. That is a considerable amount of forever to be walking away from. I try really hard not to do the arithmetic.
+363 [F] Nephi, Lehi's boy, when the Lord asked hard things of him, he'd just say 'I will go and do.' No arguing, no dawdling. Off he went. My version runs more like 'I will go and do... eventually. Probably. If the weather holds and nobody's shooting.'
+364 [F] New Canaan, we called it a new Zion. Whitewashed walls, orchards heavy in the fall, folks who'd give you the coat off their back. Prettiest, kindest place you ever saw. ...And I keep finding reasons not to go home to it. You tell me what that says about a man.
+365 [F] I still pray, most nights. Habit more than hope. I figure the Lord's heard all my excuses two, three times over by now. He's a patient audience, I'll give Him that. More patient than my wives.
+366 [F] Did my mission when I was young, out two-by-two, preaching door to door. Learned I could talk my way into any kitchen in the territory and out of any trouble I talked myself into. Turns out that's a portable skill. The Lord provides. Even to the likes of me.
+367 [F] There's a line I always did love: 'men are, that they might have joy.' That's the point of the thing, way we teach it. Joy. The Almighty's got a sense of humor, turning that verse loose out *here*. But I keep looking for the joy anyhow. Stubborn that way.
+368 [F] Tithing: back home you give a tenth of all you've got to the Church, and it keeps the community standing. Out here I give a hundred percent of my attention to not dying. Different sort of devotion, but you can't fault my commitment.
+369 [F] [Daniel hums an old New Canaan hymn under his breath, half-remembering the words.]
+370 [N] We walking, or we talking? ...We can do both, you know. I'm a champion multitasker when I'm nervous, and friend, I am *always* nervous. Go on. What's on your mind?
+371 [N] New Canaan. ...Aw. Where do I even start. Picture a town with *white* walls. Real whitewash, kept fresh, out here where everything's the color of dried blood. Orchards inside the walls, and a chapel with actual glass in the windows. // My people crossed the plains on foot once to raise a Zion in the desert, and after everything burned, we went and did it *again*. Folks who'll take a stranger in and never ask what he's running from. Kindest people you'll ever meet. Which is exactly the trouble, see. You can't lie to kind people forever. They just keep on believing you.
+372 [N] Why don't I go home? ...Because everybody there *loved* me, that's why. Two wives who deserved a better man than they got. Children who think their papa's off doing something *important*, instead of getting collared by Legionnaires. // An elder named Jeremiah who vouched for me personally, and who'll look at me real quiet and *disappointed* when I come back through that gate with a story that doesn't hold together. A man can face down a lot out here. Muties. Slavers. Robots that eat people. But that look? ...I'd sooner take my chances with the robots. That's the honest truth, and I don't hand those out often.
+373 [N] You want the whole sermon, or the traveler's version? ...Traveler's it is. We believe God never stopped talking, that there are prophets walking around still. We believe in agency. Free will, handed out on purpose, knowing full well some of us would steer straight for the ditch. // I took the scenic route there myself. And we believe family is forever, sealed past death. A whole faith built on second chances. ...Yeah. I can talk it real pretty. Talking it was always the part I had a gift for.
+374 [N] Do I believe it? ...Some days. More than I let on. Less than I ought to. Faith's not a coin in your pocket you can check on. You have to keep picking it back up, every morning, collar or no collar. And I have been... inconsistent. // But there's one card I never let go of, not for a single minute in that cage. That second chances are real. That a promise-breaking, silver-tongued coward might still walk home someday and be forgiven. I have to believe that one. ...Come on. Let's walk. I always did talk better moving.
+380 [P] Tell me about New Canaan. The place you keep not going back to.
+381 [P] Your faith. Tell me for real, not the version you sell.
+382 [P] Um, never mind. Let's just keep moving.
+383 [P] Then why won't you go back, Daniel?
+384 [P] You talk it pretty. But do you BELIEVE it?
+385 [P] [Ask him something else.]
+386 [F] A cheat, a thief, a smuggler. Why, we're practically family, you and me. Your secrets are safe with me, friend. I've got a hundred of my own, and I haven't told a soul the truth about one of them.
+387 [F] Wanted, are you? Well now, isn't that something. An outlaw keeps the very best company, present company most humbly included. We'll do just fine together, you and me.
+390 [D] Daniel is gone and his cell is open. There's a battered Lil Pip 3000 in the straw, with his prisoner number etched on the casing. Tibbets will want to see this.
+### dtdanner |  =  | пол по прототипу: ?
+100 [D] You see a wiry salvager leaning on the wall with a smug little smile.
+102 [D] He's lean and smirking, with the loose, jittery look of an old ganger.
+110 [N] Well now. Used to run with a slaver outfit, me. Best damn days of my life. The things we did to the merchandise, whew. Some of it'd curl your hair. What's the matter? Too much for you, or you just jealous you missed out?
+111 [N] Look at this one. Bet you think you're something special, walking in here like you own the dust. Used to run with a mean crowd, me. Did things that'd curl your hair. What's the matter? Cat got your tongue, or you just scared shitless?
+112 [P] [Just look at him, level, until he's finished.]
+113 [P] Nice try. You want a reaction? You'll be waiting a while.
+114 [P] Say one more word and I'll put you face-down in the dirt.
+115 [N] Ha! Cold as a well-digger's boot, this one. Most folk go red in the face or go for a blade. You didn't so much as blink. I like that. Danner. I just like to see what a body's made of before I bother learning its name. You passed.
+116 [N] Whoa, whoa, easy there, killer. It's just talk. It's always just talk, with me. You all get so damn *wound* up. Sit down before you sprain something.
+117 [P] [Let it go.] ...Whatever. You're not worth the effort.
+118 [P] I won't tell you again.
+119 [N] There's the ice-water. What do you need?
+150 [N] You know what they're all sayin' about you? Sayin' you're dumber'n a box of rocks and about half as pretty. ...Well? That get your blood up? Huh? Don't it?
+151 [Pd] Ha ha ha! Rocks funny!
+152 [Pd] You a nice man!
+153 [Pd] Ummm. Bye.
+154 [N] Ha! ...well, I'll be damned. Can't get a rise outta what don't even know it's bein' got at. You win, friend, fair and square. Ain't a needle sharp enough for a hide that thick and that *happy*. Danner's the name. You're all right by me.
+155 [Pd] [Big smile.] Bye man!
+156 [N] There's my happy idiot. What is it?
+157 [Pd] Hi Danner! Bye Danner!
+90 [P] Appreciate it. Later.
+### dtdavis |  =  | пол по прототипу: ?
+100 [D] You see a salvager sitting on a scrap heap. He holds the side of his head.
+101 [D] You see Davis, clearer-eyed than before, but no less sour.
+102 [D] He's furious, with dried blood in one ear. He keeps cocking his good ear at any sound.
+110 [N] WHAT? ...oh. What do you want? Make it quick. My head's splitting and I don't hear half of what anybody says any more.
+111 [P] Who are you?
+112 [P] What happened to you?
+113 [P] Hold still. Let me take a look at that head.
+114 [N] Davis. That's my claim you're standing on, so mind your damn feet. I put blood into that ground and I'm not giving it up. Not to Jack, not to the NCR, not to you.
+115 [N] Huh. Me and Garcia found the Box. We tried to crack it and that lunatic Bombay Jack's charges went off in our faces. Garcia's a vegetable in the infirmary. Me, I can't hear for shit and my skull feels like a cracked egg. And Jack? Still breathing. I aim to fix that, soon as I can walk straight.
+120 [N] ...The ringing's gone. Huh. I can hear the wind again. You actually know what you're doing. Fine. Thanks. Don't expect me to say it twice. Here, take some caps off my claim, and don't make it weird.
+121 [N] You poke at my head like that again with those clumsy damn hands and you'll be the one needing a doctor. Leave it.
+122 [D] (You work carefully, and the ringing in his ears fades. He glares, but the fury's gone out of it a little.)
+123 [D] You prod at the injury, but you're no doctor. Davis shoves your hand away with a snarl.
+130 [N] Head's clear. Ears work. Still owe Jack a bullet, and I'll collect. What do you want.
+29001 [D] You treated Davis' concussion and deafness.
+150 [N] WHAT? ...oh. Slow one, are you? That's just *perfect*. I can't hear worth a damn and you can't think worth one. We'll get a whole lot done, us two. Get off my claim. Go on. GO ON.
+151 [Pd] Head hurt?
+152 [Pd] Bye.
+153 [N] WHAT? ...yeah. Yeah, my head hurts. Mines did it. Long story, and you wouldn't follow the half of it. Unless you got a doctor's hands hid in them dumb mitts, you're no use to me. Beat it.
+154 [Pd] Ugh. Bye.
+900 [Pd] Okay. Bye.
+90 [P] Let me ask you something else.
+91 [P] Wouldn't dream of it.
+119 [P] Never mind.
+7100 [P] Should I shout, or just use small words?
+7101 [N] Shout all you like. I'll hear you fine while I'm breaking your nose. What do you want?
+7102 [P] Ha! Blew your own faces off. Did you at least get the Box open?
+### dtdenny |  =  | пол по прототипу: ?
+100 [D] You see a cheerful salvager working a claim. He grins when he spots you.
+102 [D] You see a sunny-faced salvager working his rubble. An old brand scars his neck.
+110 [N] A new face! Haven't seen one of *those* in a dog's age. Welcome, welcome. Denny's the name. Don't get many visitors out here that aren't on four legs and foaming at the mouth.
+111 [N] Back again! Good, good. What can I do you for?
+112 [P] Who are you?
+113 [P] What's it like, living out here?
+114 [P] That's a brand on your neck.
+115 [P] You ever think about leaving Dogtown?
+119 [P] See you around.
+120 [N] Uh, just Denny. One of Porter's salvagers, and proud of it. Got my own claim and everything. Over there, see, the one with the blue rag on the pole? That's mine. First thing in my whole sorry life that ever *was* mine. You should come by sometime. I'll show you the good scrap.
+121 [N] Oh, it's hard. There's the dogs, the dust, the storms that come screaming down the avenues. Buried two friends this year already. But you know what? Out here nobody tells me where to stand or what I'm worth. I dig, I keep what I find, I eat what I earn. That's more than the damn wall ever gave me. It's a good life, if you don't mind the teeth in it.
+122 [N] Yeah. NCR gave me that. Branded me, and worse, for... ah, doesn't matter what for. Water under the bridge. No sense hauling that around when I've got good scrap to haul instead, eh?
+123 [N] Leave? Give up my claim? No. No, I don't think about that, and I'd take it kindly if you didn't bring it up to me again. Folk who talk about leaving are folk who've forgotten what we came out of. This ground is *mine*. I am not going back to being nobody.
+130 [N] A whole *fort*? People who'd be *glad* of me? And a good woman, you say? I never leave here because leaving meant being nobody again. But this is being *more* of somebody. I'll come! Tell your Roxanna that Denny's on his way, and Denny's a *hard* worker.
+131 [N] Look at me. A fort at my back, honest work in my hands, and *her*, who could've had anybody and looked at *me*, the one everybody in Dogtown looked past. I thank whatever's up there every morning. And I thank you. You didn't find me a roof. You found me a *life*.
+140 [P] Denny, there's a place at my fort for a good man. And there's a woman there, Roxanna, who keeps the whole thing standing and could use one at her side.
+141 [P] She keeps the place standing. You'll like her. Everybody does. Go on. She'll be glad of you.
+150 [N] Here we all are! Real walls, too. Porter says this is home now. I just haven't found my own spot in it yet.
+151 [P] There's a spot for you here. And Roxanna, who keeps this place standing, could use a good man at her side.
+152 [N] Roxanna? *Her*? And a spot of my own, inside real walls? That's not being nobody. That's being *somebody*. Count me in.
+153 [Pd] You stay. Nice lady Roxanna need good man.
+154 [Pd] Bye, smiley man!
+29001 [D] You found enough men to settle Fort Abandon.
+200 [N] Oh... hey. Hey, it's you. Everything's... it's good. Fine. Busy, is all, lot going on these days. You, uh... you need something?
+201 [N] ...I can't. Not now. Please. Just... leave me be. There's nothing you want from me worth the saying.
+202 [+/N] How did you... I never meant it to be anything. They didn't want anything *big*, just word. Who came and went, what we had, where we were soft. A man found me, said the Republic threw me away like garbage, called me a nobody, and here was a chance to matter again, to *be* somebody. And I listened. But I swear to you on my life, I never knew what they'd do with it.
+203 [+/N] I killed her. Not with my hand, but I opened the door for them. I told them things. And they used what I gave them to... to... She's dead because I wanted to be somebody.
+204 [+/N] What happens to me now. ...Don't dress it up. Do what you have to do. I earned it.
+205 [+/N] I'll do anything. Name it, I'll do it. I can't give her back, I know I can't, but let me *do* something with what's left of me. Please. Please don't just make it a waste on top of a waste.
+206 [N] Yes. Everything. The man's name, where the drop is, the signal they use. I'll swear to it in front of the whole fort. It won't make me clean. Nothing does. But maybe it makes me useful, one last time. Thank you. For not just putting me down like I deserve.
+207 [N] Alright. The fort's justice. That's fair, more than I gave her. I won't run. I've got nowhere left worth running to.
+208 [N] Yeah. Yeah, okay. Go on, then.
+220 [N] I gave them everything I had. Whatever the fort decides to do with me, I did one thing right, at the end. She'd have wanted me to. I think. I have to think that.
+221 [N] I go where the fort says I can go, and nowhere else. It's what I've got left. It's more than I gave her, so I won't complain about it.
+230 [N] Good work out there. Real good. The fort held. ...I'm glad. I am. I'm just glad it's over.
+231 [N] Don't. Don't look at me like that. I thought it was only talk. A few words in the right ears, a few crates gone bad. Then the gates were open and there were rifles on the walls. They let me stay. That's the worst of it. They let me stay.
+210 [P] It's you at the gate. Skimming. Passing word out to them. I know.
+211 [P] Then help me end it. Turn on them, everything you know.
+212 [P] You'll answer to the fort for this.
+213 [P] [Attack] You're done.
+250 [N] A new face! And a... well, hello there, friend! Denny's the name. You're welcome in this camp, and don't let a soul tell you different.
+251 [N] Back again! Good, good. Always nice to see a friendly face, specially a simple, honest one.
+259 [N] Anything else? Denny's all ears.
+252 [Pd] This your home?
+253 [Pd] Doggies here?
+255 [N] See the blue flag? That patch of dirt right there, that's *mine*. First thing that was ever mine in my sorry life. Feels damn good. Real, real good.
+256 [Pd] Pretty flag!
+257 [N] Oh, there's dogs all right, mean ones, too damn many teeth. You keep up high and close to the fires, y'hear? I'd hate for the mutts to make a meal of a nice soul like you.
+258 [Pd] Doggies bad. Me stay high.
+900 [Pd] Okay. Bye.
+90 [P] Let me ask you something else.
+7500 [Pd] You! You help bad men at gate!
+7501 [Pd] You help fort now. Tell all.
+7502 [Pd] Fort punish you.
+7100 [P] Wow. A rag. Can I touch it?
+7101 [N] Laugh if you want. That rag's *mine*, which is more than anybody ever let me have before.
+7102 [P] Buried two friends? Probably the smart ones.
+7103 [P] What'd they brand you for? Stealing?
+7104 [N] Told you it doesn't matter. Ask me something else, friend. Please.

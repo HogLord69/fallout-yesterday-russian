@@ -1,0 +1,362 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Bear=Медведь; Bob=Боб; Broken Hills=Брокен-Хиллз; Brotherhood=Братство; Bunker=Бункер; Can=Банка; City=Город; Clean=Чист; Don't=Не пасс; Done=Готово; Dorris=Доррис; Downtown=Центр города; Drill Sergeant Pain=Сержант-инструктор Пейн; Dusty=Дасти; Fair=Норм; Fire=Огонь; Good=Хорош; Green=Зелёное; Interior=внутри; Leave=Выйти; Mallet McBride=Маллет Макбрайд; Mallet=Киянка; May=Май; Men=Мужчины; Mitch Stiller=Митч Стиллер; Mormon=Мормон; NCR HQ=Штаб НКР; NCR Ranger=Рейнджер НКР; Papers=Бумаги; Rim=Колёсный диск; Robots=Роботы; Scum Pits=Ямы отбросов; Still=Самогонный аппарат; Tandi=Тэнди; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### hddodge | City Hall Intercom = Интерком мэрии | пол по прототипу: ?
+2688 [P] You can't garrison what you can't reach, and you can't tax it either. Charter it free, a friendly township, and the road stays open. That's the honest deal.
+2689 [P] Make it a protectorate. It pays the Republic its levy and keeps its own guns.
+2690 [P] Take it back in full. A garrison, the tax rolls, the Bear over the gate. Fort Aradesh, the Republic's again.
+2691 [P] Let me think on the terms.
+2692 [N] Ha! A fort that keeps the eastern road open and asks the Republic for nothing. No levy to collect, no garrison to feed. That's the one deal in this sorry Republic I can put before the Council and not be laughed out of the room. Free charter it is. You keep your fort, we keep the road. Done.
+2693 [N] I'd like to. I would. But the Council won't set its name to a charter that gives back *nothing*: no levy, no soldiers, no say. To them that's a hole in the map. So it pays in, or it's ours in truth. Which will it be?
+2694 [N] A protectorate. Your walls, your guns, your law, and a share of your take in the Republic's coffers each season, for the Bear's friendship and the Bear's markets. Fair to both, which means neither of us loves it. That's how you know it'll hold.
+2695 [N] Then Fort Aradesh comes home. I'll cut orders for a garrison, put it on the tax rolls, and the Bear flies over that gate by right this time, not by one wanderer's whim. You've handed a shrinking Republic a fort on its eastern edge and asked for no throne in return. I've been governor a long time. That doesn't happen. The NCR won't forget it. Neither will I.
+2699 [P] Good. That's settled, then.
+29001 [D] You got the City Council members back to City Hall meetings.
+29002 [D] You extinguished the fires at Burham Springs.
+29003 [D] The NCR and the Brotherhood have agreed to terms. A public signing has been arranged.
+29004 [D] You brokered the salvage-trade route between Dogtown and the NCR.
+2700 [N] Nearly there. The Brotherhood has agreed to terms. But their envoy won't sign a treaty with a face on a screen. They want the Governor of Hoover Dam across the table, in the flesh.
+2701 [P] I'll guard your decoy. Point me to him.
+2703 [P] Find someone else. I don't babysit politicians.
+2710 [N] Report to the staging point by City Hall. Your man's the jumpy one who won't stop calling himself "Governor". Treat him like the genuine article, whether he is or not. Keep him moving, and for the Republic's sake keep your eyes on the rooftops. Go!
+2711 [P] On my way.
+2720 [N] [The monitor shows only a still portrait and a line of text.] THE GOVERNOR IS NOT AVAILABLE. He is, one might say, rather occupied staying alive at the moment. Attend to your duty.
+2721 [P] [Leave.]
+2730 [P] About these "Powder Gangs" raiding the eastern rails, what's the story there?
+2731 [N] Ah. So they've reached your road too. The Powder Gangs are mine, in a manner of speaking. My great work, and my great shame. When the Republic passed its Expansion Act, the dream was a railroad east, steel rails to bind the frontier back to Shady Sands. Work for the desperate. A symbol of a nation still growing. I believed in it. I still do.
+2732 [P] Go on.
+2733 [N] They gave the work to me. A caravan master knows roads, they reasoned, so let him build one. We laid track through country that wanted no railroad, blasting cuts through the rock with demolition powder. Drifters, debtors, convicts working off their sentences with a sledge. Hard men, on the promise of an honest wage at the end of the line. And for a season the rails went down, and it was good.
+2734 [P] And then?
+2735 [N] And then the coffers ran dry. The war with the Brotherhood swallowed what caps the Republic had, and we couldn't pay a rail gang at the ass-end of nowhere. The wages simply... stopped. So they did what any starving man does. They kept the powder we'd put in their hands, and turned it on the rails they'd broken their backs to lay. I made them. I armed them. And I left them out there. They're not raiders, whatever the bounty sheets say. They're a bill the Republic refused to pay, walking the wastes with dynamite.
+2736 [N] Then you've spoken with their foreman. He told you true. The war with the Brotherhood drained the treasury, the wages stopped, and they turned the powder we'd given them on the rails they built. They're no simple raiders. They're a debt the Republic refused to pay, and the debt is mine. If you can find a way to make it right with them out there, short of the noose, you'd do more good on that road than I've done with all my treaties in here.
+2738 [P] Let me ask you something else.
+2739 [P] A heavy story. Thanks for your time. Goodbye, Governor.
+2740 [N] Almost. The Brotherhood will sign. But I won't walk to that table, not yet. I lost another squad last week, gone over the wall in the night with their rifles, to Presper.
+2745 [N] There was a treaty. There isn't now. Word came down the river. Brixley's gone, and whoever holds Maxson's Bunker today sent our envoy home with a message I won't repeat in front of my guards. I'm not walking three decoys to an empty table. If it's war they want, they'll have it.
+29010 [D] A quartermaster's clerk hands you a scuffed field radio along with the paperwork. "Command net. Keep it on you, keep it charged, and answer when it calls."
+900 [Pd] Okay. Bye.
+901 [Pd] Me go now.
+9820 [Pd] Me guard him. Me is strong.
+29011 [D] You secured your audience with Governor Dodge.
+9860 [Pd] What NCR want up north?
+9861 [N] Up north? It's... complicated. See, there's a town up north called Burham Springs. It's on fire. A big, big fire, and it's been burning for years and years. I need that town. If somebody made that fire go out, I'd shake hands with the New Canaan folks and we'd all be friends. Fire out, then come and tell me. Can you remember that?
+9862 [Pd] Me put fire out!
+9863 [N] That's the spirit. Fire out, then come back and tell me. And be careful, now. Fire is hot.
+9865 [Pd] Fire go out! Robots spray fire!
+9866 [N] Well, I'll be damned. You actually did it! I didn't think anybody could. I'm sending a whole bag of caps out through the tunnel, just for you. You're a hero of the NCR, you know that? A real hero.
+9867 [Pd] Me hero! Bye-bye!
+9868 [Pd] Fire hot. Me no go.
+9870 [Pd] Me make power box go better!
+9871 [N] The generators? That's a big job for anyone, my friend. The engineers down below could use a careful pair of hands. There's a key coming out through the tunnel for you, for the door on the catwalk. If you can make them run better, you come back and tell me.
+9872 [Pd] Me try!
+9873 [Pd] Power box go better now!
+9874 [N] You know, I think you're right. The lights have been more reliable. Thank you, my friend. Hoover owes you.
+9875 [Pd] Me wanna help boss city too!
+9876 [N] You want to help run the city? Well... the city council's empty, and I can't govern Hoover all alone. Find the old council members and ask them to come back to their seats. Can you do that for me?
+9877 [Pd] Me find! Me ask!
+9878 [Pd] Council peoples back in chairs!
+9879 [N] They're back, all of them. You did that. The Republic thanks you, my friend.
+9880 [Pd] Me blow up Brotherhood house! War all done!
+9881 [N] The Brotherhood... gone. It's over. Whatever it cost, it's over. I'll have a gun sent out to you with Hoover's thanks. Pick whichever you like.
+9882 [Pd] Me want shooty-shooty gun!
+9883 [Pd] Me want zappy gun!
+9884 [Pd] Me find monster lab under stinky pits!
+9885 [N] A laboratory... under the Scum Pits? And full of monsters. My friend, if you can clear those monsters out, our scientists would be over the moon. Come back when it's safe.
+9886 [Pd] Me go smash monsters!
+9887 [Pd] Monster lab all clean! Monsters dead!
+9888 [N] Ha-ha! All of them? You're a wonder. The scientists will have that lab running in no time. Thank you, my friend.
+9889 [Pd] Me make Mormon peoples and NCR be friends!
+9890 [N] New Canaan and the Republic... at peace, on paper, with their names on it. And you brought it all the way here. Well done, my friend.
+9896 [Pd] Dig-dig peoples say NCR mans already in Dogtown. Sergeant Butch!
+9897 [N] A Sergeant Butch Mariano. In Dogtown. I never sent anyone to Dogtown, my friend. Thank you for telling me. I'll look into this.
+9898 [Pd] Flag on me fort!
+9899 [N] Your fort... would you fly the Republic's bear over it? It would mean a lot to the folks back home.
+9900 [N] You put the bear up! The bear's flying in the east again. Thank you, my friend.
+9901 [Pd] Ranger lady come to me fort.
+9902 [N] My Ranger... is dead. That was a bad thing, my friend. A very bad thing.
+9903 [N] The Ranger's papers came through. Your fort is yours, fair and legal, and a friend to the Republic. Good.
+9904 [Pd] Me fort, what it be for NCR?
+9905 [N] Well, my friend, that's the question. Your fort can be free and pay nothing. Or it can keep its own guns and pay the Republic a little each month. Or it can be the Republic's again, with soldiers and the bear over the gate. Which do you want?
+9906 [Pd] Fort be free! No pay!
+9907 [Pd] Fort keep guns. Pay little bit.
+9908 [Pd] Fort be NCR again.
+9909 [Pd] Me think more.
+9910 [N] Ha! A free fort that asks for nothing. ...All right. I can sell that to the Council. Done.
+9911 [N] The Council won't give a fort away for nothing, my friend. It has to pay a little, or be ours. Which one?
+9912 [N] Your fort, your guns, and a little for the Republic each month. Signed. Thank you, my friend.
+9913 [N] Then it's the Republic's again. Soldiers, the bear on the gate, the whole thing. That's a fine gift you've given us, my friend.
+9914 [Pd] Tell me story!
+9915 [N] Maybe another day, my friend. Running a Republic outpost keeps me very busy. But it's always nice to see a friendly face.
+9916 [Pd] Okay! Bye-bye!
+9917 [Pd] Me ask other thing.
+2760 [N] Terms? For a fort you've given away? The Republic will deal with whoever holds those walls now, and that isn't you, stranger.
+9841 [D] The monitor shows an empty office chair. Nobody answers.
+7300 [P] So what's your price?
+7301 [N] I've no use for a treaty with New Canaan while their nearest neighbor is a smoking deathtrap. So here's my price. Put out the fires in Burham Springs, and I'll sit down with your prophet as equals.
+7302 [P] What would Burham get out of it?
+7303 [N] Mining could resume, the town could rebuild, and I'd have my outpost. Can you manage the impossible?
+7304 [P] How dug in are they?
+7305 [N] Dug in proper: gun-ports, checkpoints, supply trains running on a schedule. That is an army on this region's eastern doorstep, and it answers to no government I can raise on the radio.
+7306 [P] Can the Republic drive them out?
+7307 [N] We don't have the men to pry them out of there. I doubt anyone does.
+7308 [Pd] Soldiers dig in deep?
+7309 [Pd] You make soldiers go away?
+7310 [P] Who took it?
+7311 [Pd] Who take me fort?
+7312 [N] A full battalion of Republic regulars, the Third, the one that, word is, went dark under that scientist Presper, came up out of the wastes and took it from you. Dug in proper. Gun-ports, checkpoints, supply trains on a schedule.
+7313 [P] The Republic took my fort?
+7314 [Pd] NCR take me fort?
+7315 [N] Understand me. That is *not* the Republic. The Third answers to no government I can raise on the radio. You raised that place from the dead, and a rogue army walked in and took the keys. I'm sorry for it.
+7316 [P] Will you help me take it back?
+7317 [Pd] You help get me fort back?
+7318 [N] We haven't the men to pry them loose.
+7320 [P] Yeah, they're alive, and still salvaging.
+7321 [N] Figured the dogs and the raiders finished them long ago. This is good news. That salvage operation was sound policy. Old-World materiel out of the Dogtown ruins, feeding the Republic's industry.
+7322 [P] Will the Republic trade with them?
+7323 [N] Well, if their foreman is still holding that camp together, the Republic will honor the original arrangement. Fair rates. Supplies, medicine, ammunition, caps, whatever they need. You bring me back what they want in trade, and I'll cut the quartermaster's orders myself.
+7325 [P] Huh. Then who are those men?
+7326 [N] Now, we've had men walk off their posts this past year. Good soldiers, some of them. They turned up later in strange company. If one of them is calling himself an explorer out there, he isn't exploring for me.
+7330 [P] What's stopping you?
+7331 [N] Er, I haven't stepped past that door in years. Tandi went out in the open once. They buried what was left.
+7332 [P] How will you get there alive?
+7333 [N] I'll be three men at once. Three decoys will walk to the signing. Only one is real, and not even my guards will know which.
+7334 [P] Where do I come in?
+7335 [N] I need someone I trust outside my own house to shield one of them. Walk my decoy to that table alive, and the war ends. Will you do it?
+7336 [P] Why not your own guards?
+7337 [N] Because Major Fleming would sooner see this peace die than signed, and I think half his damn men take Crimson coin.
+7338 [Pd] Why you no go?
+7339 [Pd] How you no get dead?
+7340 [Pd] What me do?
+7341 [Pd] Why not you guards?
+7342 [P] What would it take for you to sign?
+7343 [N] Half the men left on my gate are drinking his caps at Dusty's, and I can't tell you which half. Clean that rot out of my garrison, and I'll sign.
+7344 [Pd] What me do so you sign?
+7100 [P] Come and take it back, then. With what soldiers?
+7101 [N] Nothing, as you well know. Gloating at a governor with no soldiers is cheap sport, <DUDENAME>. May I finish?
+7102 [P] Go on, then.
+7103 [P] No. I've heard enough.
+7104 [P] I don't need a pat on the head from a TV set.
+7105 [P] Your flag? I've been wiping my boots on it.
+7106 [N] Men have died under that flag, <DUDENAME>. Wipe your boots somewhere else, not in my office!
+7107 [P] Fine. Other business.
+7108 [P] The Republic gets nothing. Not a cap, not a man.
+7109 [N] Then the Republic gives nothing back. No charter, no road, no friends in the Interior. Come back with something I can sign.
+7110 [P] Thanks are free. Pay me or shut up, Governor.
+7111 [P] Some governor. Your own army's running off and selling itself.
+7112 [N] I know who wears our uniform on my orders. Who wears it without them is a different question, and not one I like.
+7113 [P] Still hiding behind that screen, Dodge?
+7114 [N] Alive behind a screen beats dead behind a podium. A great many people want this face, <DUDENAME>. What do you need?
+7115 [P] Burning dump or nuked dump. Real tough choice, Governor.
+7116 [N] Laugh all you like. Those dumps are what I have, and I'd rather pay for an outpost than take one. Want the price or not?
+7117 [P] Your mess, Governor. Clean it up yourself.
+7118 [P] What kind of governor's scared of his own guards?
+7119 [N] Scared of guards with Presper's caps in their pockets? Yes. So would you be, if you had any sense. Will you help?
+7503 [Pd] Me got caravan book! Bad lady book!
+7530 [Pd] Me got fort. Send wagons to fort?
+7531 [Pd] Okay! Bye, boss man.
+7541 [P] Uh, fires that have burned for years? How would anyone put them out?
+9000 [?] A council that hires a man without asking where he's from. Caravans got robbed that way, partner.
+9001 [?] If Fleming were Enclave, Dodge wouldn't be guessing, partner. We were trained not to leave that much showing.
+### hddorris | Dorris = Доррис | пол по прототипу: ?
+100 [D] You see the NCR HQ receptionist.
+101 [D] You see Dorris, the receptionist.
+102 [D] She's attractive, lively, and has a colorful vocabulary.
+199 [N] You. Again. What do you want now, slubjacker?
+200 [N] Hey there, you slubjacking piece of shit. Show me your NCR Citizenship Papers. If you don't have them, tough luck, I can't help you.
+201 [P] Chill out, I'm an NCR Special Agent.
+202 [P] Check out my NCR Ranger badge.
+203 [P] Yeah, I got them right here.
+204 [P] I just got a few questions.
+205 [P] I don't have the Papers.
+230 [N] Hold the fuck on, I gotta run them through our damn database to check if they're legit.
+231 [P] Sure thing.
+232 [P] Actually, I'm in a hurry and don't have time to wait.
+260 [N] If you got any damn questions, ask someone else.
+261 [P] I was just wondering if your old man's a mechanic, 'cause you got a fine-ass body.
+262 [P] Yeah, whatever. Later.
+290 [N] Toss them over here, we'll take a damn look in a sec. [Takes the Papers and speaks to an approaching soldier.]
+291 [P] Here you go.
+320 [N] What the hockey puck? Who the hell are you? I know *everyone* around here, and your ass *ain't* one of them. I'll have your ass arrested right now, you dumb fucking crackpipe.
+321 [P] Shit! Time to get the hell outta here!
+322 [P] I didn't know what I was doing... They fuckin' lied to me... I'll spill everything...
+350 [N] Well, fuck me sideways, motherspanker! Ain't that a fuckin' surprise. Go on ahead and talk to Governor Dodge, I'll give you access.
+351 [P] Thanks, I guess.
+380 [N] Everything's fuckin' fine. Go ahead and talk to Governor Dodge, I'll authorize your damn access. Have a fuckin' nice day, you cockgobbling shitstain.
+381 [P] [END]
+410 [N] Shut your zamboni and stop pushin' your luck, you dump truck.
+411 [P] You're no fun. I thought receptionists were supposed to be more fuckin' lively.
+412 [P] Good advice. I'll leave you to your receptionist bullshit.
+440 [N] While I fuckin' prefer my job here, I'm also a goddamn soldier. And the fuckin' army ain't supposed to be a fuckin' walk in the park. Excuse the fuck outta me.
+441 [P] Figures...
+470 [N] Thanks for the fuckin' funny compliment, but I'm already fuckin' taken. Now, excuse the shit outta me.
+471 [P] Oh...
+472 [P] Oh, taken? By who?
+473 [N] By somebody who don't lean on my desk spittin' pickup lines. And before you ask, no, it ain't one of the boys in this building. Now beat it.
+1200 [?] The fuckin' war ain't over!
+1201 [?] Take his ass out, squad!
+1202 [?] I ain't fuckin' goin' back into action!
+1203 [?] We need your fuckin' ammo. Sorry, boy!
+1204 [?] Get that fucker, he looks like a Brotherhood Pig!
+1205 [?] Squad, get in fuckin' position!
+1206 [?] Enemy contact! Engage that motherfucker!
+1207 [?] Shoot him down and grab his fuckin' ammo!
+1208 [?] You shouldn't have fuckin' come here.
+1209 [?] Watch this fuckin' trick I picked up in the 13th Infantry Division.
+1210 [?] Watch this fuckin' trick I picked up in the 4th Armored Division.
+1211 [?] Watch this fuckin' trick I picked up in the 1st Marine Division.
+1212 [?] Watch this fuckin' trick I picked up in the 2nd Cavalry Division.
+1213 [?] Let me define FUBAR for you, dumbass.
+1214 [?] You're gonna get fuckin' bitched.
+1301 [?] Take her out, squad.
+1302 [?] Your fuckin' trip ends right fuckin' here and now.
+1303 [?] Get that bitch, she looks like a Brotherhood Bimbo!
+1304 [?] What the fuck do you want - our ammo? Waste her ass!
+1305 [?] She won't put up much of a fuckin' fight.
+1306 [?] It's a fuckin' shame - kill her!
+1307 [?] Kill her and grab her fuckin' ammo!
+300 [N] Papers. NCR Citizenship Papers. ...you don't got any, do you? An' you don't got the *sense* the good Lord gave a brahmin to go fake yourself a set, neither. Beat it, slubjacker. This here's NCR ground an' you plain ain't NCR. Git, before I decide to make it fun.
+301 [Pd] Mean lady! ...Bye, mean lady.
+302 [Pd] Me got shiny pin! Ranger pin!
+303 [N] A Ranger vouched for *you*? Governor's in there. Don't touch nothin'.
+304 [Pd] Me no touch. Thank you, mean lady!
+### hddrill | Drill Sergeant Pain = Сержант-инструктор Пейн | пол по прототипу: ?
+100 [D] You see a formidable super mutant.
+101 [D] You see Drill Sergeant Pain.
+102 [D] The super mutant is barking out orders with authority.
+130 [D] The demanding exercises finally come to an end after a week, leaving you utterly fatigued.
+131 [D] You've enhanced your proficiency in close-quarters combat.
+132 [D] Your date with the handsome drill sergeant is over.
+150 [F] Good! Joint locks, now!
+151 [F] White, take a break.
+152 [F] Green needs more damn practice.
+153 [F] Feet under you!
+154 [F] Your hands are weapons! Use 'em!
+155 [F] Try hittin' the dummy, Private!
+156 [F] Again! Faster!
+157 [F] Everybody runs outta muscle! Then what?
+158 [F] You swing wild, you already lost!
+159 [F] He's got a knife! Pretend he's got a knife!
+160 [F] Let him come to you! Let him come!
+161 [F] Don't back off, and don't fight his weight! Use it!
+170 [F] Kick!
+171 [F] Punch!
+172 [F] Throw!
+173 [F] Dodge!
+174 [F] Down!
+200 [N] All right, break! Sir! Drill Sergeant Pain, sir! What do you need?
+201 [N] All right, break! Ma'am! Drill Sergeant Pain, ma'am! What do you need?
+202 [P] What brings you here?
+203 [P] Can you teach me the art of combat?
+204 [P] Tell me about your combat style.
+205 [P] Who are your trainees?
+206 [P] Any plans for the evening?
+207 [P] Could you explain what a drill sergeant does?
+208 [P] Nothing much, just observing.
+230 [N] Hand-to-hand. Some day these boys drop their rifles in the mud, and all they got left is their hands. I make sure that day ain't their last.
+231 [P] What specific techniques do you teach?
+232 [P] Could you share some wisdom with me?
+233 [P] Personally, I feel naked without a good gun. This seems impractical.
+234 [P] The path of a true soldier. Farewell.
+260 [N] Outstanding! Fall in, sir!
+261 [P] [Follow Pain's instructions.]
+262 [?] Outstanding! Fall in, ma'am!
+290 [N] Hell, you could run this class yourself. I got nothin' left to show you.
+291 [P] Is this truly my limit?
+320 [N] Hm, bit of everything. Pre-war special forces moves, some foreign stuff, and a whole lot of dirty street fighting. Whatever works.
+321 [P] Who originally developed it?
+322 [P] Is it an effective combat style?
+323 [P] Who are your typical students?
+324 [P] This seems too brutal for my taste. Farewell.
+350 [N] Who made it up? Hell, no idea. Some Grand Master. Name's been lost for decades.
+351 [P] Is the technique effective?
+352 [P] Regrettably, it's a mystery. Farewell.
+380 [N] Effective? A Master drops a bigger man with a gun. A Grand Master? Nothin' touches him. Not even bullets, they say.
+381 [P] Could you teach me some of these techniques?
+382 [P] Sheesh! One thing's certain - you can't dodge a bullet. Bye.
+383 [P] Fascinating, but I must be on my way.
+410 [N] NCR Army recruits. Green as grass. I teach 'em to fight when the gun jams, and how to get in close on the Brotherhood.
+411 [P] Could you share some insights with me?
+412 [P] How does martial arts help against the Brotherhood of Steel?
+413 [P] That's all I needed to know. Thank you!
+440 [N] Brotherhood leans on their tech. Get inside those big guns and a Paladin's just a man in a heavy can. Knock him over, he's a turtle on his back!
+441 [P] Any idea where they are located?
+442 [P] Could you teach me a thing or two?
+443 [P] Tell me about the techniques you pass on to your students.
+470 [N] East of the Dam, somewhere. Nobody tells a sergeant more than that.
+471 [P] Oh, I see. So long then.
+500 [N] Me? Nothin'. Uh... Hey. You wanna go out sometime?
+501 [P] Sure, what time?
+502 [P] Oh, this isn't what I meant. I can't, I'm married...
+503 [P] I wouldn't go out with you if you were the last mutant on the planet.
+530 [N] Dinner. Nineteen hundred. Don't be late!
+531 [P] Alright, see you then. [Arrive early to ensure punctuality.]
+532 [P] Alright, see you then. [Arrive exactly at the designated time.]
+533 [P] Alright, see you then. [Make him wait to express your disinterest.]
+560 [N] Take five! Drink some water! What do you need, sir?
+561 [N] Take five! Drink some water! What do you need, ma'am?
+590 [N] What do I do? Got a creed for that. We all know it by heart: "I am a Drill Sergeant. I will assist each individual in their efforts to become a highly motivated, well disciplined, physically and mentally fit Soldier, capable of defeating any enemy on today's modern battlefield."
+591 [P] [CONTINUE]
+620 [N] "I will instill pride in all I train, pride in self, in the Army, and in country. I will insist that each Soldier meets and maintains the Army's standards of military bearing and courtesy, consistent with the highest traditions of the NCR Army."
+650 [N] "I will lead by example, never requiring a Soldier to attempt any task I would not do myself."
+680 [N] "But first, last, and always, I am a New California Republic Soldier, sworn to defend the constitution of the Republic against all enemies, both foreign and domestic. I am a Drill Sergeant."
+681 [P] Quite an inspiring creed. Thank you and goodbye.
+682 [P] Choices, choices. Farewell.
+710 [N] Hey. That was... real good. We do this again sometime? Yeah? See ya!
+711 [P] [Give him a goodbye kiss.]
+712 [P] Right...
+740 [N] Watch it. You're walkin' through my damn class.
+741 [Pd] You smart!
+742 [Pd] Wot u teach?
+743 [Pd] U teach me good?
+744 [Pd] Uuk?
+745 [Pd] Uh, sorry!
+770 [N] Thanks. Now beat it!
+800 [N] Nothin' here for you, numbskull.
+830 [N] Can't talk. Class is runnin'.
+860 [N] I *said* get off my mat! Don't make me say it again!
+861 [Pd] U stoopid!
+890 [N] That's enough of your crap. Team, looks like we've got a new sparring partner!
+891 [Pd] Heeeelp!
+900 [N] All right, *break*! Well, would you look at *that*. One of my own! Proper bone density! Shoulders you could mount a weapons platform on! I am Drill Sergeant Pain, and these soft little recruits are my burden. How may I assist you?
+901 [N] All right, break! A ghoul! Outstanding endurance profile. Your kind marches through rad-fields my sorry-ass recruits cry about *walking past*. I am Drill Sergeant Pain, at your service! How may I assist you?
+910 [N] Broken Hills. Hah! So you were raised in the one stinking town where a human learns to hold a line next to a mutant and not piss his britches doin' it. You've got the makings, groundpounder. Now state your business, before I find you a shovel.
+### hddrop |  =  | пол по прототипу: ?
+100 [D] You see a hollow strut with a suspiciously neat end cap.
+102 [D] You see a conduit strut with a new, machined end cap. Someone opens it regularly.
+110 [D] The strut is empty now. You've already taken what was hidden here.
+111 [D] Inside the strut is a waxed cylinder, and inside that, a single onionskin page of ciphered five-letter groups. But whoever wrote it was sloppy in one place. A handwritten margin note, unciphered, a supply clerk's shorthand: "GANNON - E. holdings - asset in place - await BOMB confirm - no exfil." You fold it away. That is not a caravan hand's mail.
+120 [D] Inside the strut is a waxed cylinder holding a page of ciphered five-letter groups. Old spycraft, military, by the discipline of it. It means nothing to you, just someone's coded mail. You put it back where you found it.
+### hddtne | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You have entered Downtown, nestled within the shadow of Hoover Dam, which towers over the river canyon. The residents here appear to be more at ease compared to those on the Rim.
+200 [F] Nothing better than to relax after a long caravan run with buddies and a crate of beer.
+201 [F] Guys, check out that hot redhead over there. I'm getting ALL sort of ideas.
+202 [F] Heheheh!
+203 [F] Hehe!
+204 [F] Heheeeheeh!
+205 [F] Heheeeh!
+206 [F] Maybe I should "ask" Dusty for some freebies.
+207 [F] Hmmm, that big ugly freak of nature is in the way.
+208 [F] Boys, you take care of the thing and I'll keep Dusty away.
+209 [F] Tonight's the night we kick some green ass AND get laid.
+210 [F] Hold it! Hoover Dam Police. Back off the bouncer, NOW!
+211 [F] Still standing, big lady? Good. Dusty'd have skinned me if you weren't.
+212 [D] Mitch Stiller and officers pile in, rifles up. The thugs don't get a second round.
+300 [D] The neighbors are still talking about it. The Battalion sent killers to your door, and you sent them back in the meat wagon. Downtown sleeps a little easier knowing they can bleed.
+301 [D] The little house is dark. You were away when the Battalion's assassins came for your household, and this time they got through. One of your loved ones is dead. Downtown looks away when you pass.
+400 [F] Mallet! Ya been sniffin' 'round mah Mary-Jo!
+401 [F] Whoa, big fella! I paid fair. Ask Dusty, it's all business.
+402 [F] Business, he says.
+403 [D] Billy-Bob beats Mallet McBride to death in the street.
+404 [F] Trogs in Downtown! Open fire!
+405 [F] Where's that Mallet at? Ay'll tear this town apart lookin'!
+406 [D] Billy-Bob's kin fall on the police and the NCR troopers in front of Dusty's.
+407 [D] The last of Billy-Bob's kin break and run for the dark below. The street falls quiet.
+420 [D] Bullet holes pock the front of Dusty's, and the street has been scrubbed clean. Downtown finished Billy-Bob's war without you.
+421 [D] Mallet McBride is dead. Billy-Bob found him before the police found Billy-Bob.
+### hddtnw | Map Script = Скрипт карты | пол по прототипу: ?
+100 [?] This engineering facility may not match the sophistication of the one on the Rim, but its size, bustling activity, and efficiency make up for it.
+101 [D] Muddy bare footprints, a lot of them, lead from the catwalk ladder east toward Dusty's. Somewhere over there, people are shouting.
+### hddtse | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You have entered Downtown's residential neighborhood, purposefully constructed to honor and accommodate war veterans. However, it hasn't been spared from the Brotherhood's shelling over the years.
+### hddtsw1 | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] Of all the strange places to grow wheat and corn, the top of a dam generator building has to be one of the strangest. But, thanks to the hard work of Hoover Dam residents, wheat and corn do grow very nicely here.
+### hddtsw2 | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] A recent fire has ravaged the small farm in this area, leaving behind charred ruins. The flames have consumed almost everything in their path.

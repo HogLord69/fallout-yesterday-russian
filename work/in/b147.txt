@@ -1,0 +1,335 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Amplifier=Усилитель; Ash=Зола; Back=Назад; Bad=Плох; Bear=Медведь; Bone=Кость; Can=Банка; Carmichael=Кармайкл; Don't=Не пасс; Done=Готово; Downtown=Центр города; Draw=Замена; Empathy Amplifier=Усилитель эмпатии; Fortuna=Фортуна; Friend=Друг; Good=Хорош; Hope=Хоуп; Leave=Выйти; Marcus=Маркус; Mark=Марк; Mine=Шахта; Nell=Нелл; None=Нет; People=Люди; Rest=Отдых; Rim=Колёсный диск; Skeletal Reinforcements=Скелетные усиления; Still=Самогонный аппарат; Sulik=Сулик; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### tbashly |  =  | пол по прототипу: ?
+13611 [?] Remember lying awake back in Tibbets, guessing what was past the wire? Now we're standing in it. I don't much care where we go next, as long as I'm the one carrying your bandages.
+12801 [?] These are gentle people. Why do you look at them like they're a problem to solve? ...They're not, you know.
+12802 [?] Hey, their healer showed me a root poultice for burns. It works better than most of my kit, and it doesn't come in a box with a skull on it. I'm trading her two bandage rolls for the recipe.
+12803 [?] I counted the children's teeth while you were haggling. Nearly all there! Do you know how rare that is? I want to stay one more day and find out what they're eating. Then I want to steal it.
+12809 [?] It could be something, this place. It isn't yet, and I think some of that's on us. On you, lately. But the bones are good.
+12810 [?] If this is going to be ours, I want the infirmary upwind of the corral. I've stitched people up next to brahmin before. I know exactly what gets in.
+12811 [?] When this fort's done I'm putting a school right there, by the gate, so the first thing anybody sees coming in is kids being bored by arithmetic. Don't you dare argue.
+13821 [?] It's a place. We're in it. Can we keep moving?
+13822 [?] Nowhere special. Eyes open, canteen full, same as anywhere.
+13823 [?] Nothing much here, but I don't mind the walking when it's with you. Where to next?
+12409 [?] Mark. I haven't got the energy to be careful about him right now, so... he watches you like he's counting something. I don't trust it, and neither should you.
+12410 [?] Hmm. He's a good shot and a closed door. Polite, cold, always half a step back. I keep waiting to find out what he's actually here for. Watch him.
+12411 [?] Mark makes my neck itch. He's been nothing but polite, which is almost worse. Just don't tell him anything you'd hate to hear said back to you. Trust me on this one.
+12417 [?] Why is he still with us? He kills like it's breathing, and you let him. Don't ask me to smile about it. I won't.
+12418 [?] That one frightens me, and I don't scare easy anymore. There's nothing behind his eyes but the next body. The days he's with us are days I'm counting.
+12419 [?] I need you to hear me, because I love you. The Hanged Man is going to get someone killed, and it won't be an enemy. Cut him loose. Please. For me.
+12425 [?] Her. She sells people, and you keep her close, and lately you don't even mind. I don't have a joke for that one.
+12426 [?] Alexandra's good at what she does. What she does is put chains on folks for coin, and then she sleeps just fine. I've checked. We are not going to be friends.
+12427 [?] You know how I feel about the slaving. But she hauled you out of that mess in the canyon. I saw it. So she and I have a truce. A cold one. Don't push it.
+12433 [?] Bear's fine. He's about the only one of everybody here I'd turn my back on right now. Make of that what you will.
+12434 [?] I like Bear! He's my best patient. Tell him there's a bullet in his shoulder and he says 'ah,' turns the page, and holds still while I dig. You could learn from him, you know. You squeal.
+12435 [?] Bear's my favorite of the bunch, and I'm counting you as competition. He's gentle in a way that probably costs him something, given what he is.
+13997 [?] Not right now. Ask me again when I remember why I trust you.
+13999 [?] Haven't got a thought on that one worth sharing. Ask me something else?
+12065 [?] Hey. That was decent. I don't always say it, but I see it. Don't let this place talk you out of being like that.
+12066 [?] Back there, that was the good version of you. The one I grew up next to.
+12067 [?] I was so scared all this would make you hard, like it makes everybody else. It didn't, and I'm really glad. Don't get smug.
+12070 [?] I saw what you did. I'm not going to pretend I didn't. I just don't have anything nice to say about it, so I'm not going to say anything.
+12071 [?] That wasn't you. Or it wasn't the you I signed on with. Tell me it sat wrong with you too. Please.
+12072 [?] I keep waiting for you to say something that makes it okay, and you don't, and I'm starting to think you can't. That scared me more than the thing itself.
+12075 [?] We're both still breathing, so I'll call it a win and patch the rest. Try to give me fewer holes to close next time, all right?
+12076 [?] That was ugly, but it was them or us, and I'm glad it wasn't us. Hold still. You're bleeding and pretending you're not. Classic you.
+12077 [?] You kept us alive back there. All of us. I had my kit open the whole time and barely needed it. Let's keep it that way.
+12208 [?] Me? I'm good. Better than good. I get to fix people *and* see the world with my best friend. Save the worrying for yourself, you're worse at ducking than I am.
+12209 [?] Bit banged up, but nothing I can't stitch on the walk. Don't fuss. If I start fussing over *me* we're both in trouble.
+12210 [?] Not great. I'm hurting more than I'm letting on. I'll manage. I always do. But maybe we hole up soon? For me?
+12211 [?] It's bad. The limb's not working right and pretending won't fix it. I need to stop and set it before I make it worse. I'd tell *you* the same thing.
+12212 [?] Me? Fine. ...Well. There is something I asked you about, is all. No rush. I just think about it some nights.
+12213 [?] Holding up fine. It's just... I asked you for something a while back, and it's still not done. So I'm asking again. It matters to me. Are you even hearing me when I talk?
+12214 [?] I'm good. That thing I asked you for? Forget it. I stopped counting on it. I'm fine. Let's just keep moving.
+12251 [P] About what happened back there.
+12252 [P] You holding up, Ash?
+12253 [P] Ever fought one of those before?
+12254 [P] That one back there, what did you think?
+12321 [?] I went round them after, in case one was still breathing. None were. I'm not talking about it right now, okay?
+12322 [?] One of them had a bandage on his arm. Neat work, too. Somebody out there patched him up so we could shoot him. Think about that for a second, then don't.
+12323 [?] I hate the human fights most because I know exactly where a bullet goes in. I've dug that bullet out of other people. If one's still breathing after, I get to try. Promise me that.
+12326 [?] Don't. Whatever that was, it was somebody's kid before the rads got hold of it. I don't want to talk about it.
+12327 [?] A lot of what people spit the word "mutie" at are just folks the radiation caught. Some turn cruel. Plenty don't. I try hard to remember the difference. I wish more people bothered.
+12328 [?] I know it would have killed us. I still looked at its face after, and there was a person in there once. I'll be quiet for a bit, if that's okay.
+12336 [?] Can we please not do that again? I'm low on splints, and that thing had more teeth than I have bandages.
+12337 [?] Those things still put my heart straight in my throat. Claws like that, and *fast*? We got lucky back there. Next time, can we get lucky from farther away?
+12338 [?] The big ones scare me half to death, deathclaws, the giant stingers. But I stopped shaking the moment I looked over and saw you still standing. Now I just look at you.
+12341 [?] Vermin. Fine. At least I don't have to feel anything complicated about a giant rat. Small mercies today.
+12342 [?] Rats, geckos, whatever that thing was. Nature being nature. No guilt, no fuss. But don't let them bite you. They carry things you don't want.
+12343 [?] Vermin I can live with. You shoot it, it's dead, and there's no widow to tell. I'd still like a look at your ankles, please.
+13401 [?] Carmichael. There's a name I was hoping to leave behind me. Ask me about him when we're a hundred miles from Tibbets, not standing here.
+13402 [?] Carmichael runs Tibbets like a trap. He smiles the whole time you're stepping into it. I grew up under him. Watch your footing.
+13403 [?] Carmichael? He's the reason kids in Tibbets learn to lie before they learn to read. Whatever he offered you, the real price is written somewhere you didn't think to look. I know him. Let me help you read the fine print.
+13409 [?] Marcus. Polite enough. He looked at me like I'd blow over in the first hot wind.
+13410 [?] Marcus told me humans are all 'soft parts'. As your medic, I'd like it on the record that he's right. I just would have said it with a bedside manner.
+13411 [?] Marcus is a sheriff without a town, out walking for people who need one. I like him. I'd like him even more standing between me and anything with teeth.
+13417 [?] That tribal fellow. Seemed decent. I wasn't really in the mood to make a new friend back there, but... decent.
+13418 [?] Sulik? He takes medical advice from a dead grandfather, and he wouldn't let me look at him. 'A little smoke, a little think,' he told me. Some medicine.
+13419 [?] Sulik's the kind you meet once and remember for years. Bone through the nose and the best manners in the wasteland. If we run into him again, I'm checking that liver whether he likes it or not.
+13617 [?] If you're carrying the Blue Flu, so am I. Same block, same paste, same air. So don't expect me to keep my distance. I'd only be stepping away from myself.
+13618 [?] I keep thinking about the paste. Every morning of my life, gray and lukewarm, and I hated it, and all that time it was holding a fever down. I owe that damn slop an apology. I still don't want seconds.
+13619 [?] Medic's view? Far as I can tell, somebody in a lab took a cold and made it mean, then let it ride in people who never felt sick a day. When we find whoever can cure it, I'm first in line with my sleeve rolled up. Right behind you.
+13625 [?] One way, the console said. I read it twice. I came anyway, so let's not talk about us right now. Who's hurt? Show me.
+13626 [?] I keep looking out that window. Tibbets is down there somewhere, and from up here I can cover it with my thumb. All those years, under a thumb.
+13627 [?] We broke out of one sealed box and climbed into a bigger one with worse air. Okay. I've got a full kit and one very bad joke saved for when we win. You'll hear the joke last.
+13633 [?] It's over. You can stop asking me what we're doing out here. I'm still deciding whether I like the answer.
+13634 [?] Folks keep asking me what you're really like. I tell them you snore and you never clean your boots. Somebody has to keep you human.
+13635 [?] I've been thinking about that school again. Now there's time for it. You'd come teach a class, wouldn't you? First aid. I'd grade you hard.
+12255 [P] What should we be doing next, you think?
+12256 [P] How are you finding life out here?
+12129 [?] I keep thinking about who we've left hurting behind us. We move so fast from one crisis to the next that we never stop to see whether we did more harm than good. ...Do you ever think about them at all?
+12130 [?] Next? I'd like to restock before we do anything brave. I'm down to two stimpaks and a bandage roll I've washed four times. Heroics go a lot better with supplies.
+12131 [?] I keep a list, you know. Everybody I've patched up since Tibbets, name and town. Next, I'd like us to swing back through a few of those towns and see who's still alive. Humor me. It's a short detour.
+12225 [?] Out here? It's hard, and it's lonely, and lately it's felt a little like you've forgotten I'm a person and not just a medic who walks behind you. But I chose it. I chose *you*. So I'll keep walking. ...Could you look back at me sometimes, though? Just now and then?
+12226 [?] Life out here? I've learned to sleep sitting up, eat lizard without making a face, and stitch a cut by moonlight. The lizard took the longest.
+12227 [?] Traveling? I love it! Is that a strange thing to say? It's cold and it's dangerous and I miss having a real bed, but I get to wake up next to my oldest friend and go *do* something that matters. I'm patching up strangers in towns I can't pronounce and watching you become... whoever it is you're becoming. I wouldn't trade it for a warm bed anywhere.
+12257 [P] Do you ever miss anyone who isn't with us these days?
+12258 [P] What do you make of who I married?
+12259 [N] Who are you thinking of?
+12265 [P/Pd] Xian.
+12282 [P/Pd] Mary-Jo.
+13209 [?] Mark? I... suppose I wonder where he got to. He kept things from us, from me, especially, so I never quite knew where I stood with him. Hard to miss someone you never really got to know. But the camp's easier without his watching-everything silence, I'll give him that.
+13210 [?] Do I miss Mark? Some. He was calmer in a fight than anyone, and under all that guardedness I think there was a decent man trying to get out. I hope wherever he is, he let him out. You don't ride beside someone that long and just forget them.
+13211 [?] Mark? Yeah. Yeah, I miss him. He never let anyone close, but once or twice, when he thought no one was looking, he'd do something plainly kind and then pretend he hadn't. I liked those moments. I hope he's alright, wherever he ended up. If you ever cross him again, tell him Ashley wondered.
+13233 [?] Bear? He frightened me at first. All that size. We never got close. He never gave me one reason to be scared, and I judged him by his face anyway. Not my finest moment.
+13234 [?] Do I miss Bear? I do, actually. He's the only one who ever wanted to trade books with me. I gave him a Followers' field manual, he gave me a book of poems, and we both pretended we'd read the other one. I read his, cover to cover. I hope he got to page forty.
+13235 [?] Bear? Oh, I miss him terribly. Do you know he used to talk about his seed beds when he thought the fighting was done for the day? This huge creature, blood still on that claw, worrying about frost. If you find him, you tell him his medic still thinks of him. Please.
+13041 [?] You married Xian? Well. She corrected my dosage chart in front of a patient. She was right, which made it worse. If she makes you happy, that's your business, not mine.
+13042 [?] Xian's your wife now? She's a good match for you, I think. Sharp and principled. I give it a week before she's testing your canteen and timing how long you wash your hands.
+13043 [?] You and Xian! Oh, I'm so pleased. She's the kind who could've used all that brilliance for herself and instead spends it trying to un-poison the world. And the way she looks at you when she thinks no one's watching, all that careful composure just falls right off her. I couldn't have picked you a better one myself, and believe me, as your oldest friend, I'd have had opinions.
+13177 [?] You married Mary-Jo? She's... sweet. Very sweet. Not the sharpest, but there's not a mean bone in her. She trusts everybody.
+13178 [?] Mary-Jo's your wife! Oh, she's a dear. She lets me patch her up and thanks me like I gave her a present. She loves you like the sun rises and sets on you, you know.
+13179 [?] You and Mary-Jo... oh, that just warms me right through! She asked me to teach her stitches. Her first one went through my sleeve. Her tenth was better than mine.
+950 [P] Ash, I've taken a dose: rad-sick, or poisoned. Can you treat it?
+951 [N] Hold still. This'll sting. ...There. Whatever bit you, I've drawn it back out. Don't thank me, just stop walking into things that bite!
+952 [N] Poison's out. That much I can do anywhere. But you're carrying a dose of rads too, and *that* I can't flush on the roadside. Get me back to my clinic and I'll do it properly.
+953 [N] Hmm. This one's a bad brew, deeper than I can chase down out here with what's in my bag. I've blunted the worst of it, but get somewhere I can lay you down before it turns. Promise me.
+954 [P] I promise. Thanks, Ash.
+955 [N] Crap, rads. I can't pull those out at the side of a road. I need my dispensary, the anti-rad, a proper regimen. Get me back to the clinic and I'll flush you clean. Until then, stay off the hot ground.
+163 [?] Remember the scrap runs, back home? You always found the good stuff first. Used to drive me right up a wall... I've almost forgiven you.
+164 [?] This smells like the back lot behind the mess, where we'd hide when chores came calling. God, we were awful! Best days of my life, though.
+165 [?] You ever think about the old place? Us up on the water tank at dusk, counting caravan lights till somebody hollered us down?
+166 [?] Still can't believe they locked *us* up. You, maybe, but me? I barely broke anything that wasn't already broke.
+167 [?] Remember me teaching you your letters off those torn-up magazines? Half the words were guesses. Good guesses, though. We turned out okay.
+168 [?] Whatever else this rotten world's taken, it didn't get *this*: you and me, still walking, still us.
+169 [?] Bet nobody from back home would believe where we ended up. "Those two? Out *there*? Doing *that*?" Heh. Look at us now.
+170 [?] You've still got that same stubborn set to your jaw you had when we were nine years old. Don't ever lose it. It's how I always know it's really you in there.
+171 [?] Huh. Back in the old block. It's smaller than I remember. Everything from back then is. We used to think this place was the entire world, you and me. Now we've seen the actual sky.
+172 [?] That's our old corner, right there. Where we'd unfold those Followers' pamphlets under the one working light and read till lockdown. Everything I am started in that corner.
+173 [?] Funny. I dreamed about getting *out* of here for years, and now that I'm back, with you beside me, it just feels... small. Like a coat that doesn't fit anymore. C'mon. We don't live here now.
+174 [?] You want a piece of them? You come through *me* first.
+175 [?] Lay one hand on my friend and I will *end* you. Try me.
+176 [?] Big mistake. That's *my* people you're squaring up to.
+177 [?] Back *off*! I mean it. You really do not want to do this.
+178 [?] Nobody gets to them while I'm still standing. Nobody.
+179 [?] Oh, you picked the wrong day, and the *wrong* friend to threaten.
+180 [N] Hey. Hold up a second. Before whatever's waiting on the other side of that. I know what this is. This is it, one way or the other. So I'm saying it now, in case there's no good moment later. Whatever's through that door, I'm walking through it *with* you. Not behind you. Beside you. Same as it's been since the scrap yards. I'm ready when you are. Are you?
+181 [P] Whatever's on the other side, we face it together.
+182 [P] Stay behind me when it starts. I mean it, Ash.
+183 [P] Aw, don't go getting sentimental on me now.
+184 [N] Together. God, I love that word out of your mouth. Okay. *Okay!* Then let's go end this thing. ...And hey, whatever happens in there, thank you. For coming back for me in that cell, all those years ago. For the miles since. You gave me a whole life I wasn't supposed to get. Now quit making me leak and let's *move*!
+185 [N] Behind you. Sure. Whatever you say. C'mon. Let's finish this.
+186 [N] Ha! Yeah, yeah. Sentiment off, tough guy, message received. ...But you heard me. Doesn't un-count just because you grumbled through it. Come on. Let's go.
+187 [P/Pd] Let's go.
+190 [N] ...Oh. Hey. Don't... don't come close, I might be catching. It's nothing. I've been running the ward day and night and I just... picked something up, is all. Occupational hazard. Go on, I'll be fine. There's folk out there who need... *cough* *cough*... who need seeing to...
+191 [P] Lie back down. Doctor's orders. *My* orders, this time.
+192 [P] Hey. You'll ride it out. You always do.
+193 [P] Rest. I'll look in on you later.
+194 [N] [You sit through the fever with her, and in the small hours it breaks.] You stayed. Nobody stays for the one who does the staying. ...Thank you. God, thank you! Now help me up. There's a ward full of people who've been waiting on me.
+195 [N] [You leave her the medicine and go. A day later the fever has broken on its own, and she's back at the ward.] Oh. You're back. I pulled through. I usually do. Somebody's got to, and it's always me who stays for it. ...It's fine. I'm not sore about it. There's just always so much to *do*, isn't there? What do you need?
+196 [N] [You stay, and you *work*, the way she taught you. She watches you set her own drip.] Heh. ...Look at *you*. You actually know what you're doing. I taught you that! Nine years old, back home. You stayed, and you knew how. That's the dream, right there. Now quit fussing and help me up. I've got a ward to get back to, and so, apparently, do you.
+197 [N] ...You came down. Into the *dark*. After *me*. Do you... do you understand how that... I've always been the one who climbs down after everybody else. Boulder. The fights where you're bleeding out and I'm already running. That ward. I never let myself think what it would feel like if somebody came down after *me*. You *always* come back for me. That cell in Tibbets, and now a hole full of ants! I swear, if it's the last thing I do, I am going to be *worth* a friend like that. ...Now get over here, you.
+198 [P/Pd] Come here, Ash.
+260 [N] You got *married*! You absolute... you got married, and you're standing *here* telling me instead of off somewhere being disgustingly happy... okay. *Okay!* A toast. To the both of you! Look at you, building a whole *life* out here in all this rubble!
+261 [P] Just... you're really okay? With all of this?
+262 [P] You'd like them. I think you really would.
+263 [P] What about you, Ash? Don't you ever want that?
+264 [P] Thanks, Ash. That means everything.
+265 [N] Really, really. Look, some folks are built to be somebody's great love. And some are built to be somebody's *rock*: the one who's just *there*, no matter what falls down. I know which one I am. I chose it. I'd choose it a hundred times over. So go on, go be somebody's happy ending. I'll be right here, like always.
+266 [N] Oh, I *fully* intend to. Somewhere quiet, no witnesses, and I'll explain very sweetly and in great detail exactly what becomes of anyone who ever makes you cry. Best-friend privileges, strictly non-negotiable. Relax. I'm kidding. Now quit stalling and go, you've got somebody waiting on you.
+267 [N] Me? Nah. My heart's already spoken for, by about a thousand kids who don't have a school yet, and a whole busted wasteland that needs its wounds stitched. *That's* my great romance. ...Go on. Go be married. It suits you!
+946 [?] We came up behind the same wire, you and me. Nobody who grew up on the outside will ever really get that, what it does to you, that place. Doesn't matter how far we run now. Tibbets made us both. ...Glad it made you, at least. Kept me from being the only one.
+948 [?] ...I know what you've done. I don't have words for it. But I'm not leaving. Somebody has to remember who you were before all this. Looks like that somebody's me.
+949 [?] I hear what they call you now, in the towns. Well, I don't care! You could be the most hated soul in this dead world and I'd still be right here, walking where you walk. That's not going to change. Not ever. Whatever's out there, you've got me.
+956 [?] Let 'em talk. They never met you. I did. I'll take my word over theirs any day of the week.
+957 [?] Rough day? Mine too. Holler if you need stitches.
+958 [?] You know what I like about you? Same thing I liked when we were nine. It's still in there, under all of... this. I check. It's still there.
+959 [?] Rough road you've been walking lately. I'm not asking you to change it. I'm just telling you I'm on it too. Right here. That's all.
+960 [Pd] Ash. What you want? Big want, inside?
+961 [N] My big want? Ha. Okay, simple version, just for you. There's these people called the Followers. They go into the worst places there are, and they fix people up, and they teach kids to read, and they don't want anything back. I want to be like them. A school, a real one, with the doors open. The kids get their letters and their stitches.
+962 [Pd] That good want! Me help Ash!
+963 [N] You'd help? Ha. 'Course you would. You always did, even when we were little and it got us both in trouble. Okay. Someday, then. You and me.
+965 [Pd] Yes! Me help make school! Real one!
+966 [Pd] World bad for soft stuff. Ash be careful.
+967 [Pd] School stupid. Kid dream.
+968 [Pd] We go look at wall town! Together!
+969 [Pd] Man give food. Food good.
+970 [Pd] Okay, Ash.
+971 [Pd] Not our fight. Leave it.
+972 [Pd] Ash come walk with me again!
+974 [Pd] School good, Ash?
+975 [Pd] Me dig in old school by wall town. Find books!
+976 [Pd] You ask Followers for help?
+977 [Pd] School got trouble?
+978 [Pd] What now? Dry Wells?
+979 [Pd] Keep door open. Fort people watch.
+980 [Pd] Make wall. Lock door at night.
+981 [Pd] Bad men go away. Leave it.
+982 [Pd] Me stand by school door! Bad men go away!
+983 [Pd] School yours. You do good alone.
+984 [Pd] Keep school small. Ash stay safe.
+985 [Pd] School break soon. Bad world.
+986 [Pd] Kids still learn. That good.
+987 [Pd] We fix it. One brick.
+988 [Pd] Ash make same thing as bad man.
+989 [Pd] Make school other place. Me come too.
+990 [Pd] Let it go, Ash.
+991 [Pd] Always end bad. Soft things die.
+992 [Pd] Teach on road. Me walk with Ash.
+993 [Pd] Ash! Come with me again!
+994 [Pd] Me and Ash. Together. Always.
+995 [Pd] Ash stay back. Me go first.
+996 [Pd] No mushy stuff, Ash.
+997 [Pd] Ash okay? Not sad?
+998 [Pd] Ash like them. Me know it.
+999 [Pd] Ash want marry too?
+1000 [Pd] Thanks, Ash. Ash best friend.
+1002 [Pd] What we doing out here, Ash?
+1003 [Pd] This place. Good or bad?
+1004 [Pd] That thing back there. Bad?
+1005 [Pd] You fight that thing before?
+1006 [Pd] That one back there. Good one?
+1007 [Pd] Ash. Me good friend?
+1008 [Pd] What Ash want, out here?
+1009 [Pd] What we do next?
+1010 [Pd] Ash like road?
+1011 [Pd] Ash hurt?
+1012 [Pd] Our friends. Ash like them?
+1013 [Pd] Ash miss somebody?
+1014 [Pd] Ash like who me marry?
+1015 [Pd] Mark. Gun man.
+1016 [Pd] Rope man.
+1017 [Pd] Alex lady.
+1018 [Pd] Bear. Big one.
+1019 [Pd] Ash lie down. Me stay with Ash.
+1020 [Pd] Ash strong. Ash be okay.
+1021 [Pd] Ash rest. Me come back.
+1022 [Pd] Ash. Clinic. Show me.
+1023 [Pd] Ash stop clinic. Ash rest.
+1024 [Pd] Ash open clinic!
+1025 [Pd] Make clinic! Fort need doctor.
+1026 [Pd] Me work at clinic.
+1027 [Pd] Ash fix us?
+1028 [Pd] Me give caps. Buy good medicine. (500 caps)
+1029 [Pd] Clinic got problem?
+1030 [Pd] Stop sick! Spend caps!
+1031 [Pd] No caps. Close door.
+1032 [Pd] We save him. Together.
+1033 [Pd] He go to sleep. Let him.
+1034 [Pd] Fix him. Ash fix everybody.
+1035 [Pd] Bad man. Send away.
+1036 [Pd] Ash, me feel sick. Ash fix me?
+1037 [Pd] Me promise. Thanks, Ash.
+1038 [Pd] Ash. Make home. Ash rest feet.
+1039 [Pd] Fort. Ash keep clinic.
+1040 [Pd] Fort. Ash just rest. No clinic.
+1041 [Pd] My house in Hoover. Downtown.
+1042 [Pd] Fancy house on Rim.
+1043 [Pd] Ash! Friend! Ash come with me!
+14000 [?] A clinic. You. Look, I'd trust you with my life, you know that, but I wouldn't trust you with someone else's. Not yet. People who walk through that door are gonna be bleeding and scared and out of options, and they'll get whoever you are that day. Put in the work first. Learn the trade properly, get a real name for it, and then come back and ask me again. I'll say yes. Just not today.
+14001 [?] Ashley turns the idea over, and doesn't like all of it. "You're not a doctor. Not yet. But a ward doesn't need you to be one. It needs walls, a roof, and somebody to pay for the stimpaks. I can do the medicine. You can do the rest."
+14002 [?] [Buy the place outright. She'll do the medicine.]
+14003 [?] She signs nothing, because there's nothing to sign. "It's yours," she says, looking round the empty room. "Bought, not earned, and that's fine, most things out here are. Work a few shifts with me and it'll be both."
+14004 [N] You can't talk a clinic into existing, and I can't run one out of a satchel. Put the building up at the fort, walls, a roof, a door that shuts, and I'll fill it with the rest. Whoever you've got raising structures there can tell you what it costs.
+14005 [N] There's nothing to collect. A ward with nobody in it is just a room. I'm out here with you, not there with them. Settle me at the fort and it'll start earning.
+14006 [P] Um, Ash, I've learned enough to put an implant in. Would you let me?
+14007 [N] Well, you've had your hands inside enough people by now. And I'd rather it was you than a machine that hasn't been cleaned since before I was born. Go on.
+14008 [N] Hm, there's no room left in me. My body's taken all it'll take. You'd have to pull something out first, and I'd want a good reason.
+14009 [N] Let's see... you haven't got anything on you I can use. Bring me the hardware and I'll bring the arm.
+14010 [N] [You work slowly while she talks you through it. Afterward she flexes the arm, testing.] Ha! That's good work, that is.
+14011 [N] [It doesn't take.] Hey, the hardware's fine. Put it back in the bag and we'll try again when you've slept.
+14100 [P] Bio-Regulators
+14101 [P] Electropolymer Muscle Enhancers
+14102 [P] Empathy Amplifier
+14103 [P] Logic Sub-Processors
+14104 [P] Reflex Boosters
+14105 [P] Retinal Sharpeners
+14106 [P] Rad Filters
+14107 [P] Toxin Binders
+14108 [P] Skeletal Reinforcements
+14109 [P] NEMEAN Armor Implants
+14110 [P] NEMEAN Armor Implants, Stg. II
+14111 [P] PHOENIX Thermal Implants
+14112 [P] PHOENIX Thermal Implants, Stg. II
+14200 [?] Hold still, Ash. Let me look you over.
+14201 [?] She sits down on the crate without being asked twice, which tells you more about how she's been feeling than anything she'd say out loud. "Go on then, doctor. What've you got?"
+14202 [?] [Patch the wounds.]
+14203 [?] [Draw the poison out.]
+14204 [?] [Flush the radiation.]
+14205 [?] [Set what's broken.]
+14206 [?] [Treat the sickness.]
+14210 [?] You work, and she lets you, and afterwards she moves like someone who had forgotten what not hurting felt like. "Well," she says, a little gruffly. "That's me told. I've been putting that off for weeks."
+14211 [?] You check, and check again, and there's nothing there to fix. "I did tell you," Ashley says, entirely too pleased about it. "I'm the healthiest person in this fort and it's frankly an insult."
+14212 [?] You get as far as looking and know it's past you. Ashley sees it in your face and lets you off gently. "It's alright. Knowing what you can't do is most of the job. Come back when you've learned the rest of it."
+14213 [?] There's nothing in your training that covers that.
+14113 [P] Auto-Psycho
+14114 [P] Rad Filters, Stg. II
+14115 [P] Toxin Binders, Stg. II
+14220 [P] Ash, let me take one of those back out.
+14221 [N] Changed your mind, or changed your plan? Either way. Which one's coming out?
+14222 [N] [It comes out clean, and she hands it back to you.] Waste not. Someone'll want that.
+14223 [N] It won't come free, and pushing it would do more harm than the implant ever will. You close her up and leave it where it is.
+840 [P] Live at the fort, but just rest and keep the clinic shut.
+841 [N] Suits me fine. I'll set up at the fort and put my feet up a while. No clinic, no calls in the night, just me. You want me patching folk up again, you say so. I'll always say yes.
+842 [P] Open the clinic, Ash.
+843 [N] About time! A town this size, somebody's always bleeding somewhere. Send them my way. I'll have the place running by supper.
+844 [P] Close the clinic. Just rest here.
+845 [N] Done. Clinic's shut, I'm off the clock. I'll still be right here if somebody's dying on the doorstep. I'm not a monster. But the doors are closed. Go on.
+3000 [N] Oh... *oh*, it's you! It's really you! They split us into different blocks all those years ago, and I asked the trustees and the stupid robots about you till I finally dug up your number. You got my message, right? Then this morning they called you for trial, and here you *are*! Look at you!
+3001 [N] Oh my... oh, what did they... what did this place *do* to you, all those years we were split up? ...Hey. Hey, it's still you in there. I can see it. Same eyes. C'mere, you.
+3010 [?] Remember raiding the scrap bins behind the workshop block? You always found the good stuff first. Used to drive me right up a wall... I've almost forgiven you.
+3011 [?] You ever think about the old block? Us squashed up by the one window at dusk, counting the lights out past the wire till the guard-bots hollered us down?
+3012 [?] Still can't believe we were born on the wrong side of the wire. You, I get, trouble from the cradle, but me? I barely broke anything that wasn't already broke.
+3013 [?] Bet nobody back in the blocks would believe where we ended up. "Those two? *Outside*? Doing *that*?" Heh. Look at us now.
+3020 [?] Huh. Back in the old block. You only got a taste of this place. I got a whole lot longer. It looks smaller now. Everything does, since we've seen the actual sky again.
+3021 [?] That's my old corner, right there. Where I'd unfold those Followers' pamphlets under the one working light and read till lockdown, and wonder if I'd ever see home again. Or you. Then you turned up.
+3022 [?] Funny. I dreamed about getting *out* of here night after night, and now that I'm back, with you beside me, it just feels... small. Like a coat that never fit. C'mon. We don't live here now.
+3030 [?] The *sky*. Huh. All that time under a ceiling and I'd honest-to-goodness forgotten how big it is. Way bigger than I remembered.
+3031 [?] A horizon. A real one. I used to shut my eyes in that cell and try to remember what one looked like. I had it all wrong. It's better.
+3032 [?] We're *out*. We're actually out. Okay... okay... which way's home? No, don't tell me yet. Which way's everywhere *else*?
+3033 [?] Wind! I forgot about wind. You don't miss it till there's a wall in the way of it for... well. For too long.
+3040 [N] Ooh, opinions! I have *so* many, you have no idea. Lock a girl in a cell with nothing but Followers' pamphlets for company and see what happens. Who're we talking about?
+3045 [N] Together. God, I love that word out of your mouth. Okay. *Okay!* Then let's go end this thing. ...And hey, whatever happens in there, thank you. For finding me in that cell, back when I'd about given up on anybody ever coming. For all the miles since. You gave me a whole life I wasn't supposed to get. Now quit making me leak and let's *move*!
+3050 [?] I read what your file says you are. I knew you back when we were kids sneaking past the town watch. I know who you are under all that. Let the others read your record. I'll keep reading *you*. You're still my friend.
+3060 [?] I still think about your brothers and sisters, you know. Whether any of them are still back home, or if they got swept up the way we did. If you ever go looking, and don't tell me you won't, I'm coming with you. That's not a question.
+3061 [?] You turned up at the edge of town half-wild, with dirt in your hair and no notion what a cap was for. The town figured you wouldn't last the winter. I taught you the streets and you taught me which things out there are worth eating. Best trade I ever made.
+3070 [?] Same streets, same scrap heaps, same trouble. You and me, from the very start. They took me first, you know. I used to lie awake in here praying they'd never come for you too. ...Worst prayer I ever made, turns out. I have never been so glad to see anybody.
+3080 [?] Carmichael runs Tibbets like a trap. He smiles the whole time you're stepping into it. I lived under him long enough to learn that the hard way. Watch your footing.
+3090 [N] Can I tell you something that's been eating at me? Back at the fort, a water trader came through from a place called Dry Wells. Half a day out, dying of thirst and bad luck. Except he says it isn't dying anymore.
+3100 [F] ...It knows my name. I never thought it knew any of our names.
+7300 [P] What happened to it?
+7301 [Pd] What happen to town?
+7302 [N] Uh, there's a *wall* around it now. Fortuna, they call it. A gate, and a smiling man called the Provider who runs the whole thing, and everybody inside just *loves* him. Something's wrong with it. I can feel it.
+7303 [N] Look, somebody put a *wall* around it. Fortuna, they call it now. A gate, full plates, a smiling man everybody calls the Provider, and the folks inside just *love* him. And that trader wouldn't look me in the eye the whole time.
+7304 [P] So what are you going to do about it?
+7305 [Pd] What Ash do now?
+7306 [N] They're fed, and they're safe, and here I come with my books and my open door... I don't know if I've got a right. Will you come look at it with me? I need your eyes.
+7307 [N] Something's wrong in there. But they're fed, and they're safe... who am I to go knocking? Will you come look at it with me? I need your eyes.
+7310 [P] Ash, about you and me...
+7311 [Pd] Me and Ash...?
+7312 [P] Never? Not even a little?
+7313 [Pd] Never? Not little bit?
+7314 [P] Don't you want to know who it is?
+7315 [Pd] Ash want know who?
+7316 [N] And... hey. Before you get that worried look... no, you soft-hearted idiot. I'm not pining.
+7317 [N] Oh, I love you down to the bone and it was never like *that*, and thank god for it, because it means I get to keep you my whole life and never have to fight with you over a bathroom. You're my family.
+7318 [N] Now, who's the lucky soul, and do I need to take them somewhere quiet and explain how they'd better treat you?
+7320 [P] What about Nell?
+7321 [Pd] Who Nell?
+7322 [P] And Hope?
+7323 [Pd] Who Hope?
+7324 [N] Last I heard, she tried to run and got caught. Get her out and she's ours. She's a teacher born.
+7325 [N] Seems like she thinks Harvie hung the moon because her kids finally eat, and she's not *wrong*, that's the awful part. So we give her something realer than he did.
+7340 [N] Me? Better than I've got any right to be! You're here, and I think we might actually get *out*. I still can't stop grinning. Is that crazy?
+7341 [N] Look who wandered in! It's real nice, having you at the door instead of over my shoulder in a firefight. What do you need?
+7342 [N] There's nothing to collect. The clinic's shut while I'm resting. Say the word and I'll open it again.
+7343 [N] There's nothing to collect. The clinic's at the fort, and I'm living here now. Settle me at the fort and it'll start earning.

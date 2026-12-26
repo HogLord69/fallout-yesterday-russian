@@ -1,0 +1,494 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Bad=Плох; Can=Банка; Clive=Клайв; Colonel Green=Полковник Грин; Crater=Кратер; Dead=Мёртв; Don't=Не пасс; Done=Готово; Even=Чёт; Fair=Норм; Felix=Феликс; Florence=Флоренс; Fred=Фред; Good=Хорош; Green=Зелёное; Gristle=Гристл; Hope=Хоуп; Junk=Хлам; Leave=Выйти; Level=Уровень; Mags=Мэгс; Measles=Мизлс; Mine=Шахта; More=Далее; Murder=Убийство; Nuclear Nellie=Атомная Нелли; Otto=Отто; People=Люди; Rolf=Рольф; Start=Старт; Sticky Pete=Липучий Пит; Still=Самогонный аппарат; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### recaptv |  =  | пол по прототипу: ?
+200 [N] [The rope has rubbed their wrists raw.] You going to cut us loose, or are you his kind too?
+201 [P] [Cut the ropes.] You're free. Get out of here.
+202 [P] Measles wants you back at the Reservation. Start walking.
+203 [P] [Leave them be.]
+204 [Pd] Me cut rope. You go!
+205 [Pd] Scabby man want you. Go to him.
+206 [Pd] Bye.
+210 [F/N] [They don't wait to be told twice.] Thank you.
+211 [F/N] [Their shoulders drop. Neither of them argues.] Yes, boss.
+212 [P] [Leave.]
+### recarvn |  =  | пол по прототипу: м
+100 [D] You see a twitchy caravaner sitting on far more crated guns than he could have earned.
+200 [N] That's close enough, friend. I'm just a trader minding my own road. You want something, you say it from there, and keep your hands where I can see 'em.
+201 [P] Those are Reservation crates. Legion-stamped shotguns, Rad-X, and two slave collars in the dirt behind you. You didn't trade for any of it.
+202 [P] The ghouls at the Reservation want your head. I'm here to collect it.
+203 [P] Uh, never mind. Wrong man.
+210 [N] Okay. *Okay.* Look, I saw a Legion hand-off go sloppy, two guards down with the runs from bad water, so I helped myself. Who's gonna chase it? The glowies don't leave their fence and the Legion doesn't admit they got robbed. It was *free* money. We can split it. You and me. Nobody has to know.
+211 [P] Wrong. The glowies chase it. That's me. [Kill him.]
+212 [P] [Let him sweat, and walk away. You've heard what you needed.]
+220 [N] Should've taken the deal!
+900 [N] Well, look at this. Walk on, big 'un. Nothing here for you. [Behind him, one of two people chained to the axle shakes their head at you, hard.]
+901 [Pd] [The people are tied up. Tied up is bad.] Me *smash* bad man!
+902 [Pd] Bad man scary. Me go.
+### reclive |  =  | пол по прототипу: м
+100 [D] You see a bored ghoul guard leaning by a door.
+101 [D] You see Clive.
+102 [D] You see a slack-jawed ghoul guard with a club and nobody to use it on.
+210 [N] Wh... where are you going? You aren't s'posed to come in here!
+211 [+/P] I'm
+212 [+/P] . Who are you?
+213 [P] [Sucker-punch him]
+214 [P] I've got a proposition for you.
+215 [P] I go where I please. Out of my way, insect.
+216 [P] Oh, sorry. I'll leave.
+220 [N] Hey... don't I know you from somewhere?
+221 [P] You're thinking of someone else.
+222 [P] I was just leaving.
+230 [N] So... you got a little something for me?
+231 [P] Alright, let's get this over with.
+232 [P] In your dreams, little man.
+240 [N] I'm Clive.
+241 [P] You're Clive? And is this the store-room?
+242 [P] Milt sent me to talk to you.
+250 [N] Passes the time, I guess.
+251 [P] What's life like down here?
+252 [P] How's the guard business?
+253 [P] Have you seen any escaped prisoners come through here?
+254 [P] Milt sent me. Can I go in?
+255 [P] Bye.
+260 [N] [He takes a long, hard look at you, then steps aside with a slight whimper.]
+261 [P] [Leave.]
+270 [N] He did? What for?
+271 [P] He sent me to pick up some supplies for an expedition.
+272 [P] I'm a new guard.
+273 [P] Never mind, I think I'm confusing you with someone else.
+280 [N] Yeah. What's it to you?
+281 [P] You're the guy I'm looking for. Milt sent me.
+282 [P] Um, I wanted to ask you a few questions.
+290 [N] You got a what? Sorry mister, I don't like it like... that.
+299 [N] [He leers at you.] I'm listening.
+291 [P] It's not that kind of proposition.
+292 [P] If you let me through that door I'll make it worth your while.
+293 [P] I guess I'll be leaving.
+294 [P] Too bad. I'll go now.
+300 [N] An expedition? First I heard of it.
+301 [P] A team of scavengers is heading out. I'm here for water and meds.
+302 [P] The traders' water supply is contaminated. They've offered a generous sum for some of the Reservation's.
+303 [P] Never mind, then.
+310 [N] You are? What are you doing here?
+311 [P] I'm taking over your shift. You can go on home.
+312 [P] You're supposed to show me the ropes.
+320 [N] Ooh, it's been a while... [He ushers you through the door with a lusty grin.]
+321 [P] [Done]
+330 [N] [He looks relieved.] Okay, then. What are you talking about?
+339 [N] [He looks disappointed.] Just my luck...
+331 [P] I'm talking about money. Fifty caps for you to take a short break.
+332 [P] You're going to let me through, and in return I'm going to let you live.
+333 [P] I'm talking about the Baxter boys.
+334 [P] Nothing. Can I ask you something?
+340 [N] Hmm... alright, deal. You got ten minutes, now hand it over.
+341 [P] I changed my mind.
+342 [P] Don't spend it all at once.
+350 [N] Those kids? Milt told me to watch out for them. They're bad news.
+351 [P] Try to see it their way. They only want the chance for a happier life! Is that too much to ask?
+352 [P] Alright, forget them. I'll give you fifty caps to close your eyes and count to a thousand.
+360 [N] I don't believe you.
+361 [P] I don't care what you believe, you're getting out of my way. Now.
+362 [P] Go and ask Milt. He'll tell you.
+363 [P] Fine. I guess I'll go and get proof.
+370 [N] [You knock the life out of him. His eyes roll, his tongue pops out and he drops to the ground like a wet towel.]
+380 [N] Ow! What the fuck are you doing? I'm gunna make you pay for that!
+381 [P] [Hit him again]
+382 [P] Sorry! I thought you were someone else.
+390 [N] Well damn! Make good and sure next time!
+391 [P] Yeah, sorry about that.
+400 [N] Hmm... Well, what the hell do you want? You can't come through here.
+401 [P] Milt sent me.
+410 [N] And leave you standing here promising you won't go in while I'm gone? Nope. I'm not stupid. Not that stupid, leastways.
+411 [P] Look at my face, Clive. Is this a liar's face?
+412 [P] I'm going to go in there. You may or may not live long enough to watch me.
+420 [N] Forget it.
+429 [N] Sorry, lady. No can do.
+421 [P] Fine. Can I ask you something?
+430 [N] Well... alright, you look trustworthy enough. You wait right here, and make sure nobody else goes in there.
+431 [P] Hurry back!
+440 [N] Look, they're trouble, that's all they are. And if you go around associating with them, that means you're trouble too.
+441 [P] Okay, you had your chance. Now step aside before I cut you.
+442 [P] I just met them in passing. Can I ask you something else?
+443 [P] I'm leaving.
+450 [N] You don't scare me. Now get!
+451 [P] You asked for it!
+460 [N] Escaped prisoners? Uh, nope. Nobody comes down here but us and the slaves.
+470 [N] Huh. It's plenty damn dull. At least we're safe from raiders down here.
+480 [N] You tell me. You're the first person I had to deal with in weeks.
+490 [N] Hmm... seems awful sudden, you getting store-room duty on your first day.
+491 [P] Well, they didn't really give me the duty. I'm here so you can teach me the basics.
+492 [P] What can I say, I made an impression.
+493 [P] They said a rotting sack of beans could guard this room better than you, so I could hardly do a worse job.
+500 [N] Now I know you're lying. I'm not the one that trains the new guys.
+501 [P] Well, now's your chance to shine! What do you say?
+502 [P] Green's in a bad mood, and nobody else is available. What do you say?
+510 [+/N] That sounds like the Colonel, all right. I'll be back in a few hours to take over. Have fun,
+512 [P] Oh, I will.
+520 [N] Well, alright. You look like you can handle yourself. I'll be back in a few hours.
+521 [P] I'll be waiting.
+530 [N] Alright. Just stand here and don't let anybody in, especially those Baxter boys. That's pretty much all there is to it.
+531 [P] Got it.
+532 [P] What if there's a raid? Have you got any combat tips for me?
+540 [N] Great. I'm going to take a break, let you get a bit of practice. I'll be back in a few hours.
+550 [N] Hey, do I look like a soldier? Just point and shoot and shout like hell. I'll be back in a few hours to check on you.
+560 [N] Hey! Who are you?
+561 [+/Pd] I am
+562 [+/Pd] ! I am here to smash you!
+564 [Pd] Who are *you*?
+570 [N] Wait, let's talk about this!
+571 [Pd] No talking! Only smashing!
+572 [Pd] I smash you for Rolf and Felix!
+580 [N] Alright. I'm Clive. What do you want?
+581 [Pd] To smash you!
+582 [Pd] You let Rolf and Felix in!
+590 [N] [You clobber Clive into unconsciousness.]
+600 [N] The Baxters? They want to rob this place, I'm not letting them near it.
+601 [Pd] Rolf and Felix are bad guys?
+602 [Pd] Less talking! More smashing!
+610 [N] Look, they're nothing but trouble. Don't listen to anything they say.
+611 [+/Pd] Be quiet now.
+612 [+/Pd] needs to think.
+620 [N] You again.
+621 [Pd] Yes. I smash you now.
+622 [P] Hey Clive. I'm here to take over for a bit.
+623 [P] You remember our arrangement, Clive?
+624 [P] Can I ask you some questions?
+630 [N] Great! See you in a few hours.
+640 [N] Help! Someone help me!
+641 [P] [Fight.]
+650 [N] Sure I do! You're the asshole who cracked my skull! What the fuck are you doing here?
+659 [N] Sure I do! You're the bitch who cracked my skull! What the fuck are you doing here?
+651 [P] I came to make amends. I feel terrible about what happened.
+660 [N] Aah! You're gunna get it now!
+670 [N] I don't give a shit if you did! You don't just punch a fella and walk away! Put your hands up!
+680 [N] Sure. Fifty caps, hand them over!
+681 [P] [Pay the money]
+682 [P] I've changed my mind. Goodbye.
+690 [N] Knock yourself out. And don't get too greedy, either. There were questions after the last time.
+700 [+/F] Get lost.
+701 [?] [He turns his back on you.]
+900 [Pd] Okay. Bye.
+### refan |  =  | пол по прототипу: ?
+100 [D] You see a heavy iron housing, half-buried.
+101 [D] You see something big under the coal: a fan housing with ductwork running to the workshops.
+102 [D] The fan motor is clear of the coal now, sooty and dry. It just needs someone who knows machines.
+103 [D] The fan keeps turning, and the workshop haze is thinning toward the vents.
+110 [D] You can't get anywhere near the motor. There is a small mountain of coal on top of it, and your hands are not going to move it.
+111 [D] The motor is out in the open now, but it is seized solid with soot and dry bearings. This is a job for tools and knowledge, not for pulling on it.
+112 [D] It is running. Best thing you can do for it now is leave it alone.
+120 [D] You can't get at the workings. Whatever you mean to do to this thing, it starts with moving several hundred pounds of coal.
+121 [D] You kneel over the motor and understand, fairly quickly, that you are out of your depth. Somebody who actually knows machines could bring this back.
+122 [D] You scrape the packed soot out of the housing, free the bearings, and coax the feed back on. The motor grinds, hesitates... and catches. The blades haul themselves around, and all through the level the ducts begin to pull. The slaves who work in here will not notice today. Their lungs will.
+123 [D] You work at the bearings until your hands are black, and the motor still refuses to turn over. Not this pass.
+130 [D] You put your back into it. After a long while of filthy work the fan motor stands clear, seized but whole.
+131 [D] The motor is already dug out. Shoveling more coal around it will not improve matters.
+### refelix |  =  | пол по прототипу: м
+100 [D] You see a small, silent slave boy.
+101 [D] You see Felix Baxter.
+102 [D] You see a small, bony boy in a slave's smock who stays within a step of his brother.
+200 [+/F] [He looks at you, then at his brother, and says nothing.]
+201 [?] [He shakes his head and edges closer to Rolf.]
+202 [?] [He just stares.]
+### refgrist | Gristle = Хрящ | пол по прототипу: м
+100 [D] You see Gristle.
+102 [D] A thick-necked ghoul with a laugh like a cough.
+130 [F] Murder! The smoothskin's killin' our own!
+131 [F] That one did for Gristle. Get 'em!
+140 [D] That was the last of the three who tormented Florence. The shacks have gone quiet.
+141 [D] Somebody saw that. By nightfall the Reservation will know what you did.
+200 [F] Oi, janitor! Missed a spot! Heh-heh-heh! *wheeze*
+201 [F] Two hundred years and she's *still* pushin' a mop.
+202 [F] Junk lady's got herself a smoothskin. Picks up strays too, huh?
+203 [F] Heh. Heh-heh. *cough* Heh.
+204 [F] Hey, Floe! Found you more garbage... oh, wait, it's just your face.
+210 [F] Whaddaya want? Go bother the junk lady.
+211 [F] You smell like her piles.
+212 [F] Beat it, smoothskin!
+### reflorence |  =  | пол по прототипу: ?
+100 [D] A ghoul with many miles and plenty of attitude.
+101 [D] It's FLOE! Do try to pretend to be excited.
+102 [D] Floe (or Florence). Information seeker and gatherer of stuff. Easily annoyed, but you'd be too if surviving a radiation bath.
+110 [+/F] Rocks in their heads...
+111 [?] You really learn about a person by cleaning up after them.
+112 [?] Some people ignore the bath in bathroom.
+113 [?] I'm tired of playing 'shower' alone.
+114 [?] How can so much boredom and stupidity be in the same place? Oh, that's right, humanity in different forms is still... humanity.
+200 [N] Hello dum dum. What in tarnation are you doing skulking around here?
+201 [P] Uh, what?
+210 [N] Good golly, miss Molly! Do you not unnerstan' thee wurds springing forth from my lips? Today's kids leave much to be desired with me.
+211 [P] Did you get lost on the way to the hospital?
+220 [N] Oh, that's rich! Not as dumb as you seem? The jury's out. Anyway, is the squishy thing in your head not working? Look around. There are well-armed ghouls, gun turrets that'll relieve you of your skin and people looking for any excuse to operate on you. You stick out like a banana in a barn. What are you up to?
+221 [P] Nothing. Just looking around. Do I have to be up to something?
+222 [P] Trying to figure out a way to get past the gate.
+223 [P] I'm a ghoul. What's the problem?
+224 [P] I'm Super Dooper!
+230 [N] I don't believe it. You'd get more done taking a drink from the well. Skeedadle!
+231 [P] Ok...
+232 [P] I'm not done with my sight-seeing. Who are you to tell me what to do?
+240 [N] Are you bored. Feeling the need to embrace your mortality?
+241 [P] I have this burning urge to enter places I have no business being in.
+242 [P] I sense there is something important beyond the gate.
+243 [P] There's little else to do in this place.
+244 [P] Who are you, anyway?
+250 [N] Took you long enough to ask. You're like a doughnut that goes down hard.
+251 [P] Doughnut?
+252 [N] It's a pastry from way, way back. Talking to you makes me think it has more brains, too. Still you're not completely useless. Make it over? Come see me on the other side. Hope you know how to climb.
+253 [P] Hmm.
+260 [N] "Burning urge", huh? Are you certain it isn't something you got sleeping with someone? You know what they say about curiosity and the cat? Well, I doubt you'd care. I see you have rope. Use it at the north end of the gate. If you can manage to not get yourself splattered, see me on the other side.
+261 [P] Thanks.
+262 [N] Save it! Let's see what you got.
+263 [P] Right...
+270 [N] Ooooo! Senses tingling? Is that all!? It's important to others, not you. Try checking around. If you're not turned into hamburger, I'll be on the other side. Come see me.
+271 [P] Sure...
+280 [N] Only to someone with a myopic view. You are kinda accurate though. Try not to get swiss-cheesed with whatever shenanigans on the stove. I'll be on the other side to see if you arrive in one piece.
+281 [P] Nice meeting you...
+290 [N] You think they'll take it easy on you because of that? You'll be an endless walker, if luck intervenes, or chunks for the deathclaws before you know it. Take care in what you're about to do. I'll be on the safer side, listening for the fireworks. Much luck to you, outsider.
+291 [P] Waitaminute.
+300 [N] You're Dooper Stupor! Emphasis on dooper! With your mutant strength you could probably climb on up like a pro, but getting over in one green chunk is still the challenge. Come see me. If you make it.
+301 [P] Uh, huh...
+310 [N] Wow! Made it, you did.
+311 [P] Surprised, you are?
+320 [N] Aye. Were you playing dumdum back there? Very convincing. So, what are you really up to here?
+321 [P] First, who are you?
+322 [P] I'm exploring. Is that so hard to believe?
+323 [P] Why don't you tell me what's going on around here?
+324 [P] You seem to be different. I don't hear that air of superiority in your voice.
+330 [N] Call me Floe. I'm part of a dying breed. The kind that can use their brains properly. How about you?
+340 [N] No, it's just simple. Maybe that's you. I was expecting more. Very disappointed, me.
+350 [N] Have you noticed the Crater? It's up north. Probably just as radioactive as we are. Watch out.
+351 [P] Oh come on! I mean about this place.
+352 [N] Guess I can't call you dumb any more.
+353 [P] Good.
+354 [N] Being something of an outcast on the RES, no one pays much attention to me. I can go where I want. Except for the sub level, that is. Damn annoying. Dr. Clark runs the show. Follow him blindly at your own peril.
+355 [P] What's that necklace around your neck?
+356 [P] The RES?
+357 [P] Tell me about Dr. Clark.
+360 [N] Old Floe knows what it's like to be treated like trash. Learning the lessons of the past, lowers one's chances to repeat them. Just look around. It's very clear.
+370 [N] It's an ankh. A symbol of the low end thinking of today.
+371 [P] Go on.
+372 [N] Too many of the nearly brain dead cult chumps who blindly follow Dr. Clark's ghoul supremacy insanity, wear it. The ankh had higher meanings in early times. Amazing how something can be perverted so dang simply. You'd do well to stay out of the politics here.
+380 [N] It's short for the RESERVATION. You know, this place. Right here. Now. Where we're standing. Got it?
+381 [P] Oh, I got. And then some.
+382 [P] Er, could you repeat that?
+358 [N] So. Necklace, the good doctor, or are we done flappin' gums?
+390 [N] How much time ya got? He's in his lowest level bunker. Not a place you'll likely make it in, or out, alive, but I was wrong about you passing the gate, so we'll see. I'd be happy to fill your ears, but I want you to do something first.
+391 [P] Are you going to make me ask?
+392 [N] Go find the Scav Picker's camp. It's real close. Just outside of the RES. Speak to Klik, if you can.
+393 [P] Does he not speak?
+394 [N] I'd wager Klik is of the 'she' persuasion, but that armor makes it difficult to tell. No, it's just they speak in a tongue that is tough to process. I get by from reading their body language and tone, but it is a hard nut to crack.
+395 [P] Ok. So what do you want from them?
+396 [N] I love their off beat fighting ways. Get Klik to teach me, and I'll be as long in the tooth as you want.
+397 [P] If that means you'll tell me about this place, it's a deal.
+398 [P] What if I taught you?
+399 [P] Is there something else I could do?
+400 [P] I'm not interested.
+401 [P] You don't need to learn to fight. You don't need the approval of the ones who tease you. Be happy with yourself and ignore them.
+402 [P] Why do you want to learn to fight?
+403 [N] *She snorts.* Three in the shacks, Gristle, Sticky Pete and Mags, make sport of the old janitor every day of her life. "Floe, Floe, sweepin' slow." Let 'em try that on a ghoul who fights like a Scav.
+410 [N] You are making my day. Their camp is just outside of the RES. Can't miss it. Be safe.
+411 [P] On it.
+420 [N] Well hell, you think you could?
+421 [P] Sure. I'm decent at fist and feet.
+422 [P] On second thought, I'll get Klik to do it.
+430 [N] What I'd want would involve us not wearing anything, but that's only going to get you so far. I still want to learn Klik's fighting style. Is that something that tickles your fancy?
+431 [P] That is a persuasive argument. I'll be back after finding Klik.
+432 [P] Sounds good to me. Is there somewhere we can go?
+433 [N] Dream on, kid. Go find Klik.
+440 [N] Then our talk has run its course. Come back if you change your tune.
+441 [P] I'll think about it.
+442 [P] Nah, I'll do it.
+450 [N] Huh. Never heard it put like that. Maybe you got a point, and I don't need to crack skulls to be left be. Alright. I'll try it. And... thanks, kid. That means somethin'.
+451 [P] Take care of yourself.
+460 [N] There you are. Is it done?
+461 [P] Yes. Klik has agreed to train you. Just go see her.
+462 [P] I've learned at the master's feet. Shall we begin your training?
+463 [P] The Scaven-pickers are gone, but I know my way around a fight. Let me show you.
+464 [P] Uh, sorry, still working on it. I'll be back.
+470 [N] Look at you! All resourceful and honorable.
+471 [P] I don't know about "honorable", but...
+472 [N] Yes, yes. I'll keep up my end. Right after I return. This should keep you busy til I get back. It's a data disk on Dr. Clark. Try not to eat it.
+473 [P] I'll be waiting.
+474 [N] That was... wonderful! Wish I could stay there. Now I can learn any nitwit what fer! So, what can I do for you?
+480 [N] This is the most exciting conversation I've had in a long time. Oh, the things I'll be able to do with numb-skulls now. It brings me peace! [Florence grabs you and kisses you.]
+482 [P] Conversation has changed... since I remember.
+483 [N] Untwist your knickers and stand up straight. You'll survive.
+484 [P] I'm going to need a lot of time. You got any mouthwash?!
+485 [N] Keep smartin' off and I'll give you my special lip lock. Now, what can I do for you?
+490 [N] [You run her through the basics: footwork, guard, where a ghoul's hide is thinnest.] Hah! That'll do. That'll do just fine. Now I can learn any nitwit what fer! So, what can I do for you?
+495 [N] What can I do for you, kid?
+9808 [N] Well, if it ain't the Reservation's golden child. Even I've heard folk talkin' you up, and I don't impress easy, kid. What can I do for you?
+9809 [N] Word gets around this rock, kid, and the word on you ain't pretty. I'll deal, but watch yourself, I've got no patience for troublemakers today. What do you want?
+496 [P] What more can you tell me about Dr. Clark?
+497 [P] You aren't a believer?
+498 [P] Tell me about the lower levels.
+499 [?] Let's see what junk you've got for trade.
+500 [P] That's all for now, thanks. Be seeing you.
+501 [P] That big radioactive Crater everyone talks about, does anybody actually live out that way?
+502 [N] Out by the Crater? Ha! There's a knot of glowing ones clinging to that poisoned mountain. The Cinders, they call themselves, and now *there's* a colony with some sense left in it. My kind of ghouls, kid.
+503 [P] Good to know. Appreciate it. Anything else?
+510 [N] The disk wasn't enough for you?
+511 [P] Aww, come on...
+512 [N] Ok, ok. It's pretty simple. He's a nut. Ever since he got back, it's been 'I'm the shit this and that.' He's locked himself up in the lowest level. Hasn't graced us with his presence in decades. Images of his mouth pop up on-screen from time to time. To keep the 'savior' appearances, I imagine. Hopefully, he's gnarled up under his bed, dead as that 80's big hair band. Or was it the 2070's. I dunno, but I hope he kicked in the worst way possible. Green should be the one in charge.
+513 [P] Green?
+514 [P] You don't like Clark much.
+520 [N] "Colonel Green, to you civilian!" is what he'll say to you, if you call him that. Use his rank. He's cranky and too much of a hard ass, but he's better than what we got. Stay away from the politics around here, it's trouble. So, you wanted to hear about the lower levels, right?
+521 [P] Yup.
+522 [N] Well gather around. No fire, no marshmallows.
+523 [P] "Marshmallows"?
+524 [N] Kid, if you keep asking me about every old thing I mention, it's going to be a very long day. Go out more.
+525 [P] Alright.
+530 [N] I'm mostly ignored. It's a mixed bag, but makes it easy to snoop. Passes the time. I've heard things about a secret weapon, a program run by 'Doctor' Sebastian and we've had a lot of slave death. The elevator is farther up the path. Don't have a key, but that shouldn't stop you. It's not guarded, either.
+531 [P] Who's this doctor?
+532 [P] Weapon?
+533 [P] Slave deaths?
+534 [P] What's down there, anyway?
+535 [P] I guess that'll do it?
+540 [N] Chest-beating supremacy crap is just power-grab nonsense. It only 'works' for the ones at the top, but it's like a flesh eating disease. Most of the one's spouting that junk don't seem to mind. Must be a hoot watching people die cause you stir up shit. I prefer reading a good book or taking a walk, but that's me.
+541 [P] Ok, so what more can you tell me about Dr. Clark?
+542 [P] Fine. Tell me about the lower levels.
+550 [N] Good catch. No, I don't like him at all. He's like one of those schoolmates who can't be bother to flush the toilet, and blames you for it. That's the kind of brain damage that should disqualify people from any power position, but here we are. I don't see bees having this problem, and they make sweet and useful stuff while giving back. I've lives across two species and I'm still sad for both. Thanks for bringing down the mood.
+551 [P] Sorry.
+552 [N] Why not just ask your questions. I still have a glimmer of hope for you. After what you've done, it's earned.
+560 [N] Not sure if he is one, but that's what he calls himself. Haven't seen him in a time. Tried to sell me a mask made of human flesh once. Good riddance. Has a lab someone in the lower levels. I'd give him a wide berth.
+570 [N] Another one of Clark's pet projects. I don't know much, other than it's hush hush. Nothing good could come of it.
+571 [P] Guess I'll find out. Those slave deaths?
+572 [P] Hmm. Who's this doctor?
+580 [N] Some come up with holes they didn't have before going down and parts missing. Dead. I'm not sure if that's Sebastian's doing or are they being worked to death.
+581 [P] No one does anything about this?
+590 [N] Some of the different ghouls sleep down there. They won't bother you, unless you cause trouble, and they look less, let's say dead, than the rest of us. No one explains that one to me, either. There's blacksmithing and slave factory, too. Gets pretty smoky down there. Hope that getup of yours has its own air.
+600 [N] If you say so. Guess that's all the help I can give. I'll miss you, kid. It's been a nice reminder to see sparks of humanity in the young.
+601 [P] You've helped a lot.
+602 [P] Not so bad yourself.
+610 [N] Say something and get shot. Or it's the Endless walk of shame. A cute way of running a ghoul out of town. If you've met any of the banished ones, you'll know why that option is the worst of it. If what I've told you about Clark doesn't scream regime change, I don't know what more to say.
+611 [P] I see. You've been a great help.
+620 [N] Glad to have known ya, kid. Don't get killed out there, or in here.
+621 [P] Bye!
+630 [N] If our talk did some good, I can only hope. Bye now.
+700 [N] You buyin' or sellin'? Fair warning, it's mostly junk. Beautiful, beautiful junk.
+701 [P] Let's see your junk.
+702 [P] Maybe later.
+29001 [D] You helped Florence find her respect among the Scaven-pickers.
+900 [N] Hello, love. Now you listen, because I'm only saying it the once. That gate there? That's not a town. That's a *factory*, and the things it makes, it makes out of people like you and me, and mostly out of people like you. Water's that way. Two days' walk, there's a well, and there's folk who'll not ask you for anything. Go on. Off you pop. And don't dawdle at the fence.
+901 [Pd] Okay. Me go other way. Bye, sorting lady.
+9800 [Pd] Why is that one in that pile and that one in the other pile?
+9801 [N] [Florence stops with her hand halfway to a bit of bent tin.] // Beg pardon? // [The two piles. This one and that one. Why did the copper go in that one.] // [She looks at you. She looks at the piles. She waits for the joke, but you are kneeling down next to the small pile to see it better.] // ...Well. That one's got a use. That one's got a use I can't name yet. // [You nod, and pick up a curl of wire to look at it against the light.] // [And then she is off, and she does not stop for some while.] // That's a stripped relay coil, that is, and there's nothing in the world you can do with it today, but there's a fella on Sub-Level Two solders three of them together to make a hot plate, and I've seen it. That's a doll's arm. No use whatsoever. I keep it because it's a doll's arm and there aren't going to be any more of them, ever, and one day somebody'll want to know what a doll looked like. // That's a good screw. People laugh at that. A *good* screw, love, undamaged thread, and Milt's crew grind their teeth down every week for want of them and still walk past this pile. // Twenty years I've sorted in front of this town and nobody has ever asked me what the piles were *for*. They just look at the size of them.
+9802 [Pd] It is good sorting. Why do they laugh?
+9803 [N] [She puts the tin down.] // Because it's me doing it. // I was the janitor here. Before... before all this, when there was a before. I did the sleeping quarters. And when the world ended I was holding a mop, and I have been the woman who picks things up ever since, and in a town that's very proud of what it *builds*, the woman who picks things up is a joke. // There's three of them in the shacks that make a point of it. Every day. Bit of a routine they've got. They come past when I'm working and they do the voice. // I've decided I'm going to learn to fight. Properly. There's a woman camped out past the fence, Klik, her lot fight in a way that's all elbows and it looks like it hurts. I want to walk up to those three and I want it to stop. // [She goes brisk about it.] // I don't suppose you'd help me. You've not laughed once and I've been talking at you for ten minutes. // [She jerks her chin at the road.] Mind, I did tell you to go. Still telling you. Doesn't seem to take.
+9804 [Pd] Me will help. Me is good at elbows.
+9805 [Pd] Me got to go. Sorry, sorting lady.
+9806 [N] Oh, it's you. [She shifts a crate off the box beside her with her foot, making you a seat.] Go on then. What have you found?
+9807 [Pd] Me found a thing. It is shiny. You can have it for the pile.
+9810 [N] Oh. It's you. Well? Go on then. The three in the shacks, the ones that do the voice. How'd it go?
+9811 [Pd] Me hit the mean ones. With elbows. Like you wanted. They stop now.
+9812 [Pd] Me still doing it. Bye, sorting lady.
+9813 [N] [She goes very still.] // They came past this morning. And they started up with the voice. And then they saw me look at them. // And they went round the *other* way, love. Round the long way, so they'd not have to pass my piles. // I'm no good at this bit. So I'll just say the word and you can be off. // Thank you. Now go on. And mind the fence.
+9814 [Pd] You happy now! Bye, sorting lady.
+710 [P] If somebody here is making your life hard, there's a quieter way. I could make sure they never bother you again. Nobody would see a thing.
+720 [N] You're talkin' about killin' 'em. Gristle. Sticky Pete. Mags. Each of 'em holes up in a shack of their own, alone, 'cause nobody else can stand 'em either. Now you listen good, kid. Ghoul kills ghoul in the RES, it's the Endless Walk, and you ain't even one of us. Anybody sees you do it, they'll throw you out that gate in pieces, and all of 'em will wonder who put you up to it. So if you do it, you do it quiet. Nobody sees. Nobody hears. You hear *me*?
+721 [P] Nobody will see a thing. Consider it done.
+722 [P] On second thought, let's find another way.
+725 [N] Then I never asked. Come back when it's done, and not before.
+726 [P] Understood.
+730 [P] About Gristle, Pete and Mags...
+740 [N] Heard the shacks were quiet this mornin'. Heard folk sayin' maybe it was the rot, maybe the rads finally caught up with 'em. Don't tell me nothin' more, kid. A deal's a deal. Sub-Level 1, and the names of a few here who'd see Clark gone. Keep 'em under your hat. So, what can I do for you?
+745 [N] The RES heard what you did, and the lot of 'em is wonderin' who sent you. You were supposed to be *quiet*, kid. I ain't payin' for that. Not a cap, not a word. Get your ass away from my piles before somebody sees us talkin'.
+746 [P] ...Fine.
+7300 [P] Sense? On a poisoned mountain?
+7301 [N] They say living there is like standing in the sun itself, and it burns a few of 'em feral every season. But they'd sooner cook out in the open than crawl back here and kiss Dr. Clark's precious ankh.
+7302 [P] Huh. How are they getting on out there?
+7303 [N] Mind you, the caravans that trade with 'em say the Cinders are thinning. Folk walking off and not coming back, more than even that mountain can account for.
+7304 [P] What do you make of that?
+7305 [N] A doomed little town on a doomed little rock, and maybe something out there helping it along. You go that way, kid, you keep one eye behind you. That's free advice, and it's worth double what you paid.
+7100 [P] Done. You never shut up, do you?
+7101 [N] Says the one who's done all the askin'. Fine, dum dum. Off you pop. Floe's got piles to sort, and they talk back less.
+7102 [P] Glowing freaks on a rock. Your kind, all right.
+7103 [N] Freaks with more spine than this town, kid, and better manners than you. Mind your tongue or take it elsewhere!
+7104 [P] Fine. What else?
+7105 [P] Doomed town, doomed rock. Save the ghost stories for the kids.
+7106 [P] Beautiful junk? Lady, you need glasses.
+9000 [?] Otto knows this walk, ja. Otto walked it all the way to Hoover Dam, in rags.
+### refmags | Mags = Мэгс | пол по прототипу: ж
+100 [D] You see Mags.
+102 [D] A sharp-tongued ghoul woman with a hard stare and a loud voice.
+130 [F] Murder! The smoothskin's killin' our own!
+131 [F] They've done for Mags. Get 'em!
+140 [D] That was the last of the three who tormented Florence. The shacks have gone quiet.
+141 [D] Somebody saw that. By nightfall the Reservation will know what you did.
+200 [F] Look who's sorting her rubbish again. Charming.
+201 [F] Florence! Your *bucket* called. It misses you!
+202 [F] Some of us *built* this town. Some of us just picked up after it.
+203 [F] Don't you look at me like that, smoothskin.
+204 [F] Learning to fight, is she? At her age? I'll believe it when I see it.
+210 [F] If Florence sent you, you can tell her I said hello. Loudly.
+211 [F] I don't talk to the janitor's friends.
+212 [F] Move along. Shoo.
+### refpete | Sticky Pete = Липкий Пит | пол по прототипу: м
+100 [D] You see Sticky Pete.
+102 [D] A twitchy, greasy-fingered ghoul who touches everything and keeps whatever sticks.
+130 [F] Murder! The smoothskin's killin' our own!
+131 [F] They done for Pete. Get 'em!
+140 [D] That was the last of the three who tormented Florence. The shacks have gone quiet.
+141 [D] Somebody saw that. By nightfall the Reservation will know what you did.
+200 [F] Floe, Floe, sweepin' slow! Floe, Floe, sweepin' slow!
+201 [F] Ooh, a bottle cap! Better tell Floe. She'll want it for the pile!
+202 [F] Mine. That's mine. Don't you touch my stuff.
+203 [F] Old mop-hands thinks she's gonna learn to *fight*. Hee!
+204 [F] Sticky fingers, sticky fingers...
+210 [F] Got nothin' for you. Got nothin'. Go 'way.
+211 [F] You one of Floe's? Hee! Floe's got a *friend*!
+212 [F] Don't look at my shack. Nothin' in my shack.
+### refred |  =  | пол по прототипу: ?
+100 [D] You see a huge, weathered slave, black to the elbows with coal dust.
+101 [D] You see Fred, the old slave.
+102 [D] You see a big, coal-blackened man in his forties whose hands could still break a jaw.
+300 [N] You're no ghoul. Haven't seen a smooth face down here in... a long time. You want somethin' off me, or you just here to gawk like the rest? Keep it quiet, either way. They don't like us talkin'.
+301 [N] One of the masters. Come to have your fun, or work me till I drop? Get it over with and move the hell along. I got nothin' for you.
+310 [P] How does anyone survive a pit like this?
+311 [P] The way they treat you down here, it's wrong. I'd like to help you, if I can.
+312 [P] Just passing through. [Leave]
+320 [N] Damned if I know. Came in here five years back, skinny as a rail, figured I'd last a month, same as the others. But the work just... made me. Every day I'm bigger and harder than the last. The ghouls don't get it either. Spooks 'em a little. Now if one of 'em roughs me up too far, the bosses put *him* down for it.
+340 [N] Alright. You got an honest look, and I've learned to judge a face down here. If you mean that, about helpin', then listen close, and keep your mouth shut topside. Name's Fred. What d'you want to know?
+341 [N] Make it quick. What is it?
+345 [N] Words. I've heard a hundred faces say pretty words on their way past, right before they forgot I was alive. You'll forgive me if I don't spill my guts to a master on account of a kind sentence. Come back when you've given me a reason. Now let me work, before they notice.
+390 [N] Still here. Decided what you are yet? Another gawker, or somethin' else?
+350 [P] I'd like to know what it's like for the slaves down here.
+351 [P] What really goes on in the lower levels? What are the bosses planning?
+352 [P] If the slaves got the chance, would they fight?
+353 [P] Stay strong. I'll be back. [Leave]
+360 [N] I figure it's the air that does it. The forges never stop, and the smoke's got nowhere to go, and it eats the lungs right out of you. Most slaves last a year, two if they're lucky.
+361 [P] I'll talk to Milt about the air. Hang on.
+370 [N] You want the real rot? It's below, on the third level. I haul crates down there sometimes, and I keep my ears open.
+371 [P] Green needs to hear this. I'll see that he does.
+380 [N] Fight? There's forty of us down here, and most of us have buried a friend to the coal and the ghouls' amusement. We don't fight because a shovel don't stop a gatling gun, and a man alone just gets made an example of. But you give us a moment, real chaos, guns turned the other way, a door left open, and you'll find out fast that beaten ain't the same as broke. When you make your move against them, you get word to Fred. I'll have the pens ready.
+381 [P] When the time comes, be ready. You'll know it.
+900 [N] Listen to me. *Listen.* You can't be here. You see the ones with the collars? They were people who walked in through that gate, same as you just did. Some of 'em walked in cleverer than you and it didn't help 'em one bit. They're going to look at you and see a strong back and no tongue to complain with, and that is the best thing a man can be, *here*. [He turns you around to face the gate.] Go. Don't stop to look at a damn thing. Don't let one of 'em start talking to you kindly. *Go.*
+901 [Pd] Okay. Me go. Bye, big sad man.
+9800 [Pd] You look tired. Do you want to sit down?
+9801 [N] [Fred has turned you toward the gate. His hand stops.] // [The furnace roars. Somebody up on the walkway laughs at something.] // What? // [He looks tired. That is all.] // [You ask again.] // [His hand comes off your shoulder. He looks around the yard once, then back at you.] // Five years. // Five years in this hole and I have worked out exactly what I am to everybody in it. // To Milt I'm the one that doesn't break, so I get the loads that'd kill two men. // To the ghouls up top I'm a wonder, I'm the tough freak, they've a rule that says don't damage the Fred. To the fellas in the den I'm the one who lasted, so I'm the one they look at when it gets bad, and I have to have a face on for that. // And the strangers who come down here want to know what I *know*. What I've seen. Whether I'd fight. Whether I'd get the others to fight. // They all want more out of me. That's it. Everybody in this place looks at me and sees how much more there is left in there. // You looked at me and saw a bloke who'd like to sit down. // [And then, unsteadily:] // ...Aye. I would. I'd like that very much. // [He sits on the edge of the coal trolley, the shovel across his knees.] // [Then he looks up at you.] // Right. Now you listen, because I've decided something and I'm not going back on it. Come and find me when the yard's empty. There's things go on under this level that people need telling about, and there's near forty of us down here, and I've been waiting a long while for a reason.
+9802 [Pd] Okay. Me will come back when it is empty.
+9803 [Pd] Me can get you water first.
+9804 [N] [He puts the shovel down before you reach him.] All right. Ask me anything you like. I'll not be careful with you.
+9805 [Pd] Okay. Tell me about the ones under here.
+7340 [P] And when they don't last?
+7341 [N] Well, every time three or four go down at once, the rest of us break our damn backs coverin' the work till the next caravan brings fresh bodies.
+7342 [P] Well, can anything be done about the air?
+7343 [N] Uh, there used to be big fans: vents, filters, the whole works. Buried under coal now, dead for years. You want to do somethin' real for us? Talk to Milt, the shop foreman.
+7344 [P] Hm, why would Milt listen to me?
+7345 [N] Hm, he's a ghoul, but he thinks with his ledger, not his hate. Sell him on it savin' *him* money and he might just let you fix the thing.
+7346 [P] Let me ask you something else.
+7350 [P] Oh? What have you heard?
+7351 [N] Word is, there's a gun, a cannon, they call her Nuclear Nellie, big enough to throw a piece of the sun clean over the horizon. They couldn't feed her right, so they built a dirty bomb instead.
+7352 [P] A dirty bomb? For what?
+7353 [N] Far as I know, Willem means to drop it on one of the human towns.
+7354 [P] What else goes on down there?
+7355 [N] Uh... the doctor, Sebastian, he cuts people apart down there. Slaves. Tryin' to breed more of his kind off of us.
+7356 [P] Who should I tell about this?
+7357 [N] If there's a ghoul topside who don't hold with all that, and there is, name of Green, you take what I just told you straight to him. Somebody with guns needs to know.
+7100 [P] Gawk, mostly. Not much else to see.
+7101 [N] Then do it from over there. Foreman sees you jawin' at me, it's my back that pays for it, not yours!
+7102 [P] Still deciding. Don't hold your breath.
+7103 [P] Forty beaten men with shovels? Good luck.
+7104 [N] The masters down here priced us just like that, five years running. Go on and laugh. You won't be here when it stops bein' funny.
+7105 [P] Fine. Something else.
+7106 [P] I'm leaving.
+9806 [N] Under here? The ones in collars. The smoke gets in your chest and stays there. Most last a year. Two if they're lucky. [He picks the shovel back up.] Go on, now.
+9807 [Pd] Okay. Bye, Fred.

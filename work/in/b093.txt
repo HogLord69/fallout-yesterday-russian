@@ -1,0 +1,307 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bear=Медведь; Bench=Лавка; Bob=Боб; Brotherhood=Братство; Citizen=Горожанин; Clean=Чист; Cook=Повар; Counter=Прилавок; Dave=Дэйв; Deal=Сдать; Don't=Не пасс; Done=Готово; Downtown=Центр города; Dusty=Дасти; Even=Чёт; Fair=Норм; Germany=Германия; Good=Хорош; Junk=Хлам; Klaus=Клаус; Long=Долгое; Marcus=Маркус; Mark=Марк; MediMatrix Particle Composer=Композитор частиц MediMatrix; Men=Мужчины; More=Далее; Name=Название; Otto=Отто; Pablo Riviera=Пабло Ривьера; Pablo=Пабло; People=Люди; Phoebe=Феба; Rim=Колёсный диск; Scum Pits=Ямы отбросов; Sulik=Сулик; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### hdotto | Otto = Отто | пол по прототипу: ?
+12337 [?] Deathclaws and such have sehr gut claws. Otto wants a set. Better its hide than ours.
+12338 [?] Otto measured that hide. Thicker than the plate on a pre-war half-track. If Otto can tan it right, ja, he makes the best vest in the wasteland. Help Otto drag it, freund!
+13409 [?] Otto asked the big one what he shoots. He said 'whatever's shootin' at me.' That is not an answer, freund. Otto asked twice.
+13410 [?] Ah, Marcus is an old engine, ja? Original parts under a scarred casing, still turning over in rads that would seize a human solid. Otto would not change one bolt. Otto would like to look under the hood. Only look.
+13411 [?] Far as Otto knows, he ran a town until the mine stopped, freund. He did not sit beside it and cry. He picked up his feet and went to find a new one. At his size, this is heavy lifting.
+13417 [?] The tribal, Sulik. He walks the wasteland and carries almost nothing. Smart. Otto carries forty pounds of tools, and Otto's back is kaputt.
+13418 [?] Otto let Sulik hold a laser. A *laser*, freund! And he gives it back because he likes hammers better. Otto had to sit down. A good man. A terrible judge of weapons.
+13419 [?] Sulik. All those years on the road and his back is still straight and his jokes are still bad. Hard men crack under less. People call him simple. Feh! People are idiots.
+13997 [?] Nein. Otto has not decided about you, and until he does, Otto keeps his mouth shut. Ask again when he has. Now let Otto work.
+13999 [?] Hm. Otto has no opinion on that, nein. Ask Otto about something with parts.
+12251 [P] About what happened back there.
+12252 [P] You holding up, Otto?
+12253 [P] Ever taken one of those apart?
+12254 [P] That one back there. What does Otto think?
+13617 [?] A virus. Otto cannot hit it with a wrench, cannot shoot it, cannot even see it. Worst enemy Otto ever had. You keep your hands washed, freund, and Otto keeps his rifle clean. Each to his trade.
+13618 [?] Otto has been thinking. Word is, that prison computer kept you all quiet with paste. Clever. Evil, but clever. Otto would like to meet whoever thought of it. Otto would bring a wrench.
+13619 [?] Now it is a plague, ja? Some clever fool rebuilt a living thing like an engine and forgot to fit a brake. Worst kind of mechanic! And you got stuck with his faulty part. Otto does not scrap a good machine over one bad part. Komm.
+13625 [?] Up here a leaking seal matters more than anything you have to say, freund. Otto checks the seals. You go find the bad man.
+13626 [?] Look at these welds. Pre-war, perfect, not one bubble. Otto could cry. Then Otto remembers what they hold together, and Otto wants a crowbar instead.
+13627 [?] A machine this beautiful, built only to burn cities. Somebody has to switch it off, and Otto would rather it was someone who appreciates the wiring. Komm, freund. Hand Otto a wrench.
+13633 [?] Finished, ja. Otto's rifle needs cleaning. Otto's opinion can wait.
+13634 [?] Otto has decided. Now there is time, Otto builds the gun he has been drawing for forty years. It will be ugly. It will never jam. Otto names it after you, maybe. Maybe after Otto.
+13635 [?] The world got fixed, and Otto lived to see it. He would like to look at it closely before somebody breaks it again. Walk with Otto a while, freund.
+12129 [?] What next? Sleep, that's what. This outfit never lies down. Otto tells you now, so later Otto can say Otto told you.
+12130 [?] If Otto decides? Fix what is fixable, and don't chase the rest. Some towns want help. Some want an audience, and a smart man knows the difference. Point Otto at something that can really be *repaired*, a pump, a gun, a generator, and Otto repairs it. That's arbeit worth the sweat.
+12131 [?] Next? Next Otto finds you a better rifle, freund. You carry that one like a broom. Then we go save whoever you like. Otto is flexible about the saving. Not about the rifle.
+12225 [?] Out here? Hard on the tools, hard on the boots, hard on an old ghoul's back. Walk, walk, always we walk. Otto doesn't complain... much. But a proper workshop has a roof, and this does not. Otto misses roofs.
+12226 [?] Travel? Feh. Otto's feet were made for a workshop floor, and Otto still misses the smell of solder. But Otto came to see the mechanical wonders out here, and town after town has a new fault, a new machine nobody fixed yet. And the company is gut. That, Otto would not trade.
+12227 [?] How does Otto find the traveling? There's always some town with a gun nobody can fix. Otto fixes it. Then they feed Otto. Then they ask about the other gun. Freund, Otto has not paid for a meal in months. Best business Otto ever ran.
+12255 [P] What should we be doing next, you think?
+12256 [P] How are you finding life out here?
+12257 [P] Do you ever miss anyone who isn't with us these days?
+12258 [P] What do you make of who I married?
+12259 [N] Who are you thinking of, freund?
+12265 [P] Xian.
+12282 [P] Mary-Jo.
+13041 [?] You married Xian. Two years she counted her filter cartridges, ja? Otto checked her count once. Exact, to the last one. Otto has never trusted a person who makes no mistakes. Otto trusts her arithmetic.
+13042 [?] Xian is your wife. Gut! She asks Otto how a thing works, and then she listens to the answer. Nobody listens to the answer! You got a good one, freund. Do not touch her instruments.
+13043 [?] You and Xian. Three nights she argues with Otto about copper. Otto was right about the wire, she was right about the oxide, and neither of us admits it. Listen when she explains the boring parts, freund. That is how you keep a clever one.
+13177 [?] The trog girl? You married her. Billy-Bob's daughter, ja, and Billy-Bob is Otto's freund. Simple, sweet, and she laughs at Otto's jokes before he finishes them. Hurt her, and Otto and Billy-Bob will have words with you.
+13178 [?] Mary-Jo is your wife. A good-hearted girl. She thanks Otto for fixing a thing, and then she thanks the thing. Billy-Bob raised her well.
+13179 [?] You and Mary-Jo. Billy-Bob tells Otto all about the wedding. Down in the dark, the clan, him holding the shotgun and crying like a broken valve. Otto laughed until his ribs hurt. Then Billy-Bob showed Otto the shotgun.
+13209 [?] Mark? Gone, is he. Quiet fellow. Guarded. Otto asked him plenty and got a nod back. But solid in a fight, ja. That much Otto grants him.
+13210 [?] Otto thinks of Mark sometimes, ja. New at the Dam, that one, still finding his feet. He kept everybody at arm's length, and Otto understood, even if Otto couldn't get past it. He did good work and asked no favors. Otto hopes he is all right. He seemed to expect he would not be.
+13211 [?] Does Otto miss Mark? More than he guessed. Mark was a machine with the panels welded shut, and Otto spent our whole time wanting to look inside and see what made him tick. Never managed it. Otto thinks there was a *reason* welded in there. Men who seal themselves shut usually do it around a wound. If your road finds him, tell him old Otto would still like a look inside. Kindly meant, ja?
+13233 [?] Bear? Big fellow, gone now. Otto liked him fine. He never touched Otto's tools without asking first, which puts him above most of this crew, ja.
+13234 [?] Otto thinks of Bear, ja. One night Otto's flamer jammed, and Bear held the fuel tank still for two hours while Otto cleared the line. Not a word, hands like a vise. Best workbench Otto ever had. Otto misses the workbench. And the fellow.
+13235 [?] Does Otto miss Bear? Ja. Otto made him a new hinge for that claw glove, from a turbine bolt off the Dam, and Bear wore it every fight after. Didn't say thanks. Wore it. That is the best thanks a machinist gets.
+14000 [P] You spent a lifetime at the bench, Otto. That docking-clamp control chip the rocket needs, reckon you could build me one?
+14001 [N] Servo logic and a regulator. Ja. Fiddly. [A fortnight of evenings at the bench later, he hands you the finished chip.] There. Gut, honest arbeit, the first Otto has done in a long while. Felt right. ...Point Otto at the next thing, herr.
+14002 [P] Thanks, Otto.
+29020 [?] Nein, not yet, mein freund. A shop is the guns of this town coming through your hands, and folks trusting you did not miss anything. You are not there. Not yet! Arbeit. Learn the trade properly. When your hands know it without asking you, we open the door together, ja?
+29021 [?] Otto wipes his hands, slow. "You're no smith, herr. Otto has watched you handle a rifle and he won't lie about it. But a shop is a bench, a vise and a roof over both, and Otto has the hands. You want to own it? Own it. Just don't touch Otto's files."
+29022 [?] [Buy the workshop outright. Otto works the bench.]
+29023 [?] He grunts, which from him is a signature. "Yours. Bought. But the bench is still Otto's while he's standing at it. Put some hours in beside Otto and folks will start calling it yours for the right reason, ja?"
+29024 [N] Otto grunts. "A shop is a bench and a roof over it. Neither one is in a conversation, verstehen? Get one raised at the fort and Otto will set his tools down in it."
+29025 [N] "Nothing in the box," Otto says. "Bench is cold. Otto is out here hauling a pack. Put Otto back and it fills up again."
+29040 [P] [Settle my cut before I start.]
+29041 [N] *whistle* Hah! *That* is a piece of work, herr. The Dam will hear about this one. Coin *and* a name. Sehr gut, that's a good day at the bench.
+29042 [N] Clean. Solid. Paid for. *He pockets the take and slides you your cut.* This is the trade, herr. Honest iron, honest coin. Folks trust the shop a little more each time. Gut.
+29043 [N] *Something goes CRACK under your hands.* Ach... nein, nein, the receiver... That one was a customer's, herr. Now Otto has to tell him. The shop's good name pays for it. Slower next time, ja?
+29044 [N] Enough for today, herr. The paying arbeit is done. The rest is just fiddling, and a tired hand makes mistakes that cost caps. Come back tomorrow. The guns will still be broken.
+29045 [N] Eh. It was a slow day of tuning and filing, nothing that makes a name. Some coin, some goodwill. The trade is mostly days like this, herr. Is fine. Slow is fine.
+29046 [N] *snort* Haggle? You're still learning which end the bullet leaves, herr. Make a name first. *Then* the customers pay what you ask. For now you take the going rate and you are glad of it, ja?
+29047 [+/N] Ja, all right. Otto talks the customer up
+29048 [+/N] percent before you start. Now, to the bench.
+730 [P] Live at the fort, but just rest, keep the shop shut.
+731 [N] Ja, sure. Otto stays at the fort, puts the tools down a while. Even Otto cannot file a sear pin all his life, ja? No shop, no bench, just Otto, being lazy for once. You want the shop open again, you tell Otto. Is no trouble.
+732 [P] Open the shop, Otto.
+733 [N] Gut! A town needs a man who fixes things *proper*, no half-jobs. Send them to Otto. He will have the shop running before the coffee is cold.
+734 [P] Shutter the shop, just rest here.
+735 [N] Done. Shop is shut, Otto is off the clock. He still fixes your gun if you ask nice, for you always, but the counter is closed. Go, go.
+29049 [P] How are the dam's power generators holding up? Could they be pushed to give more?
+29050 [N] Turning, ja, but turning *sloppy*. Out of true, both of them, and nobody has tuned them proper in years. A careful hand with the science and the wrench could re-calibrate them, pull real power from the same old rattle.
+29051 [P] Recalibrate them myself. I might just do that.
+29052 [P] Huh. Something to chew on. Thanks for the tip.
+1710 [N] Otto looks at you, and Otto's belly says no, mann. Otto always listens to his belly. Maybe another day.
+6900 [+/N] *Otto stands over the man in the cradle.* "No one left to read it to Otto. No matter. Otto drew it. Otto can read it without him." *He lays his hands on the console.*
+6901 [N] *Otto finds the deadman's switch and rams the interlock home. The floor screams; the assembly arms freeze, the harvesters stutter and stop, and the clatter dies.* *Otto slumps against the dead console, alive, shaking.* "Done. It is done."
+6033 [N] The schematics are still down there in the pattern-store. Otto has not decided. Burn them, keep them... when Otto thinks he knows, his hands disagree.
+6034 [N] You burned them. Otto wasn't there to see it, and maybe that was a mercy, ja? Otto would have stood there with the match for an hour. Gone is gone. Otto is... lighter. And a little robbed.
+6035 [N] Otto has heard a thing. A ghoul in old armor who walked the same dead ground for years and years. The caravans say he is dead now. Shot where he marched. Otto asked what he looked like. A crooked left foot, they said. Mein Gott. Otto has been looking for that foot for a hundred years. It was Klaus. And the trail he wore runs west and south, to whatever he built.
+6036 [N] Klaus is dead. Otto never got to say his name to his face. But the machine he built from Otto's stolen mind is still out there, west and south, making weapons. Klaus walked a hundred years to end it. Otto will finish it for him.
+6037 [N] Klaus is dead. Not by your hand, and Otto is glad of that, at least. A hundred years of walking, and it killed him in the end. Otto wanted to be the one who brought him in. Otto was too late.
+29060 [P] Huh. Germany? So am I. I left before the bombs too.
+29061 [N] Was? Ein Landsmann! Two hundred years Otto has not heard this. Then you know, ja? Over there, everything worked. Here nothing works, so Otto has work.
+29062 [P] Huh. I'm not from here either.
+29063 [N] Two strangers in the land of opportunities. Hah! Look how the opportunities turned out, ja?
+29064 [P] I need to get to those generators to work on them, but the way in is locked.
+29065 [N] Ja, it stays locked, or all of Downtown wanders in to poke at the machines. Only Otto and the Governor have this key. Here. Now you have one too, so do not lose it, and leave the trogs be. They keep those generators turning better than most engineers Otto has known.
+29066 [P] Thanks. I had a few other questions.
+29067 [P] Okay, thanks. I'll get to work.
+29068 [Pd] Door by big hum machines is stuck. Me need go in.
+29069 [N] Stuck? Ja, it is locked. Here, this is the key. You go to the catwalk, you find the sign, you turn the key. Slowly, ja? And you do not hit the trogs.
+29070 [Pd] Me not hit! Bye!
+29071 [P] Dave needs the Scum Pits cleared, and the catwalk door to Baseline is locked.
+29072 [Pd] Plant man say you got key. Me go smash bugs in wet place.
+9850 [Pd] Otto come with me again! Bring hammer.
+9860 [Pd] Otto, you want house? Me got house.
+9861 [Pd] Fort. Make guns.
+9862 [Pd] Fort. Just rest.
+9863 [Pd] Hoover house.
+9864 [Pd] Rim house.
+9870 [Pd] Otto come with me! Fix stuff on road.
+9871 [Pd] Good. We go now.
+9880 [Pd] Talk gun shop.
+9881 [Pd] Stop work. Just rest.
+9882 [Pd] Open shop, Otto.
+9883 [Pd] Make it better. Here caps.
+9884 [Pd] What wrong at shop?
+9885 [Pd] Fair price. Good friends.
+9886 [Pd] Big price. They pay.
+9887 [Pd] Fix pretty gun! Me pay.
+9888 [Pd] Too hard. No.
+9889 [Pd] Sell guns. Caps is caps.
+9890 [Pd] No guns for bad men.
+9891 [N] Ah, herr! Otto is off the clock and enjoying it. Counter shut, tools oiled, and Otto has slept a whole night through. Being lazy is hard arbeit, ja? What do you need?
+9892 [N] Freund! Come in, come in. Otto keeps your place, fixes the dripping pipe, scares off the neighbors' kids. A ghoul with a front door, ja? Who would have thought. What do you need?
+2950 [P] Doc Yuri's Auto-Doc needs a MediMatrix Particle Composer installed. Could you do it?
+2951 [Pd] Doc box broken. You fix?
+2952 [N] A medical maschine? Ja, Otto has fixed worse. Tell the doktor Otto comes when the shift ends.
+7300 [P] The Endless Walker? You know him?
+7301 [N] Otto knows that walk, freund. It is Klaus. Mein bruder! The schwein who stole Otto's schematics and ran off to a war. Otto must find him. Otto doesn't know what's left of him to find. But Otto must.
+7302 [P] Why don't you tune them yourself?
+7303 [N] Otto, he has his water war to fight. But you... if you have the skill for it? Go and tell the Governor. Dodge would kiss you on both cheeks for more juice out of that dam.
+7100 [P] Generators. Snore. Wake me when something explodes.
+7101 [P] A crazy ghoul walking in circles? We got plenty of those.
+7102 [P] Ha! Your brother stole your toys and ran off to die?
+7103 [N] Ja. Otto said worse for a hundred years. It sounds different from your mouth, freund. Uglier.
+7104 [P] Forget I said it.
+7105 [P] Best mechanic? You're a greasy old braggart.
+7106 [N] Greasy, ja. Old, ja. Braggart? Find Otto a better mechanic, herr, and Otto will polish his boots for free.
+7107 [P] It's junk. Quit drooling over it.
+7108 [N] Junk! Herr, Otto has seen how you clean your own rifle. Otto takes no lessons in beauty from you. So. Fix her or not?
+7500 [Pd] Me find papers for you?
+7501 [N] Ja? Gut! Old papers, from before the war, with pictures of water machines. Maybe in Jericho. You find, you bring to Otto, ja?
+7502 [Pd] Okay! Me find papers!
+### hdpablo | Pablo = Пабло | пол по прототипу: ?
+100 [D] You see a man wearing a sombrero.
+101 [D] You see Pablo Riviera, the owner and proprietor of the Look Out Below Cantina.
+102 [D] He seems down for some reason.
+103 [D] He is his usual happy-go-lucky self.
+200 [+/F] In this town, you either adapt or te quedas atras. I'm just trying to roll with the punches, amigo.
+201 [+/F] Running a cantina without hooch is like trying to dance without music - no tiene sentido.
+202 [+/F] Back in the day, 3-Some Caravan Company was mi alma gemela. Now? It's complicated.
+203 [+/F] 3-Some Caravan won't deal with me; parece que soy el chico malo del barrio.
+204 [+/F] The war might as well be a sandstorm - todo el mundo afectado, and visibility is next to nada.
+205 [+/F] I used to pour drinks like poetry; now, it's more like a broken jukebox record.
+206 [+/F] Life gives you lemons, make a tequila sunrise. If the damn supply chain ever sends lemons.
+207 [+/F] Dusty seems to have it all figured out. Maybe I need to take a page from her playbook.
+208 [+/F] Loyalty in business is like salt in a margarita - too much, and it ruins the mix.
+209 [+/F] They say a cantina without patrons is like a night without stars. Right now, my sky is looking pretty empty.
+210 [+/F] I'd drink myself into a drunken stupor if I had enough liquor, but I do not.
+230 [+/F] ¡Salud to the savior of my cantina! Time to raise a glass and have good times.
+231 [+/F] My cantina is back in business.
+232 [+/F] Who would've thought? 3-Some Caravan Company is back and so is the good stuff behind the counter.
+233 [+/F] They say good things come to those who wait. Well, gracias a ti, the wait is finally over.
+234 [+/F] You're not just my amigo; you're the maestro. My cantina owes you big time.
+235 [+/F] I thought my luck had run dry but my amigo brought the rain of luck.
+236 [+/F] Cheers to my amigo - the smooth talker, the dealmaker, the one who brought the spirits back.
+237 [+/F] The cantina's stocked, the glasses are clean, and it's all thanks to my amigo.
+238 [+/F] If life gives you lemons, make a margarita. If life takes away your supplier, get my amigo to fix it.
+239 [+/F] They say actions speak louder than words. My amigo's a legend.
+260 [N] ¡Hola, my amigo! Welcome to the Look Out Below Cantina, where the finest spirits in Hoover Dam are served. I am Pablo Riviera, the owner and proprietor of this café, bar, and occasional B&B - or, as we from the south would call it, cantina.
+261 [P] You seem a bit down. What's going on?
+262 [P] What's your take on the NCR-Brotherhood conflict?
+263 [P] I could use a good night's rest and a decent meal. What's the deal?
+264 [P] Let's see what you're serving here.
+265 [P] Just passing through. Goodbye.
+290 [N] ¡Hola, my amigo! Long time no see. What brings you to the Look Out Below Cantina today?
+29080 [N] Ah, my amigo, the Dam sings your name these days! It does an old man's heart good to pour for a hero. Sit, sit. What can Pablo get for you?
+29081 [N] I hear the talk, amigo. Folks 'round the Dam say you're trouble, an' a place like mine can't afford trouble. Your caps are good... but please, no problems in here, eh?
+291 [P] Guess what? I managed to talk to 3-Some Caravan Company. They're willing to supply your cantina again!
+292 [P] Hey, Pablo! Just passing through and thought I'd drop by for a drink. How's business these days?
+293 [P] I could use a good night's rest and a decent meal.
+294 [P] About that house you were selling...
+295 [P] Just saying hello, Pablo. Take care.
+320 [N] Ah, my amigo, it's una triste tale. My supplier hasn't been able to restock my cantina for semanas now. No hooch means no customers.
+321 [P] Why not just find another supplier?
+350 [N] Easier dicho que done. I used to deal exclusively with 3-Some Caravan Company. Now, the only otro supplier in town, Crimson Caravan, supplies Dusty's Desires. She, I mean Dusty, has no such problems.
+351 [P] Why won't the Crimson Caravan Company work with you?
+380 [N] I won't work with them! I'm a proud man. Doing business with 3-Some's competidores? That's betrayal. They always respected me, always gave me fair prices.
+381 [P] What if I could help you with your supply problem?
+382 [P] Oh, look at the time. I really have to go.
+410 [N] Well, all I know is, it's bad for business. Caravans are getting raided, supplies are dwindling. It's a hell of a mess.
+411 [P] The Brotherhood is raiding caravans? Interesting. I'll see you later then.
+440 [N] Would you? Oh, that would be a lifesaver! If you can convince the 3-Some Caravan Company to supply me again, I'll make it worth tu while.
+441 [P] Consider it done.
+442 [P] I'm not sure I can help you with that. Goodbye.
+470 [N] Here's to new hope and stronger spirits, my amigo!
+471 [P] Cheers!
+500 [N] No way, en serio? That's fantastic news, my amigo! How did you pull it off?
+501 [P] Well, I have my own ways you know. But I reminded them of the fact your cantina is the heart of the Rim, often visited by their caravanners. It's in their best interest to keep it thriving.
+530 [N] This means the world to me. When can I expect the first shipment?
+531 [P] They'll be sending it over within the week. It's time to get those glasses polished and the spirits flowing again, Pablo.
+560 [N] You've turned my luck around, compadre. How can I repay you? Free drinks for life? Discounted hooch? Name it.
+561 [P] No need for that, Pablo. Seeing your cantina back in action is reward enough for me. Let's just call it a favor between amigos.
+562 [P] I'll take all the hooch that I can carry.
+563 [P] I won't have anything against a nice discount for me and my friends.
+590 [N] Gracias, my amigo. This town is lucky to have you. Here's to a thriving cantina once again!
+620 [N] Ah, business is picking up, gracias to you. Ever since 3-Some Caravan Company started supplying again, hemos tenido mas clientes. What can I get you?
+621 [P] Good to hear things are looking up. I'll take your special, the 'Ayayay' hooch.
+650 [N] Excelente choice, my amigo. One 'Ayayay' coming right up.
+651 [P] So, anything nuevo happening in town? It's been a while since we caught up.
+679 [+/N] Well, the war is over so folks are in high spirits.
+680 [+/N] Well, the war is still ongoing, but folks are trying to keep the spirits high.
+681 [P] Speaking of spirits, how's the caravans situation?
+682 [P] It has? Better go and check if he needs any help fixing it. See you, Pablo.
+683 [?] Dr. Yuri's Auto-Doc has given up the ghost though.
+709 [N] Crimson's out of business around here for good, I'd say. And estoy bien con eso. 3-Some treats me right, and los clientes like the change. Like a fresh breeze en el wasteland.
+710 [N] Seems like Crimson's keeping their distance, and estoy bien con eso. 3-Some treats me right, and los clientes like the change. Like a fresh breeze en el wasteland.
+711 [P] Glad to hear it. You've done a great job turning this place around. Here's to the cantina and its resiliente owner!
+740 [N] Cheers to that, my amigo! Gracias for stopping by, and enjoy your 'Ayayay.' If you need anything else, you know where to find me.
+770 [N] You got it, my amigo. I've got a room down the hall for weary travelers like yourself. A night's stay comes with a hot meal thrown in. You won't find a better deal in town. All that for mere 25 caps a night.
+771 [P] Yeah, sounds good. I'll take it.
+772 [P] I think I'll find another place to crash for the night. Thanks for the offer.
+800 [N] Great! And if you want something more permanent, I'm your guy. A place of your own, with a fancy view? Fair warning, it ain't cheap up front.
+801 [P] Steep, huh? How steep are we talking about here?
+802 [P] Thanks, but I'm not looking to settle down. After spending my entire life in an underground prison, run by pre-war machines, I am ready to travel and see the world. I mean, what's left of it, that is.
+830 [N] Enough to make your wallet shed a tear - 100,000 caps. But! If you've got a knack for solving problems, I might just reconsider the price. How about we call it a business investment?
+831 [P] Deal, Pablo. I'll see what I can do about that ridiculously high price. But first, that room and a hot meal sound perfect.
+860 [N] You got it, my amigo. The room is in the back. Enjoy your stay, and when you're ready to tackle a house of your own, you know where to find me.
+861 [P] Thank you. Goodbye.
+890 [N] Yes, my amigo. I am all ears.
+891 [P] Where is it located?
+892 [P] What is the current price?
+893 [P] That is all, thank you.
+920 [N] It's the gem of the Dam, my amigo. A cozy little palace perched right on the Rim. Oh, you won't believe the view! You can practically see the lake and further from the backyard. And the sunsets? Unreal. You'll feel like a President of the NCR.
+921 [P] Sounds tempting. What's the price tag on this gem?
+922 [P] That is all I wanted to hear, thank you.
+950 [N] It's a steal, I'm telling you. Only 100,000 caps. You won't find a better deal this side of the Dam.
+951 [P] Sold! Let's seal the deal. I could use a place with a view.
+952 [P] That's way too expensive for my pockets. So long, Pablo.
+980 [N] You helped me with the supply issue, and I reconsidered the price. How about we settle for 20,000 caps and call it a day?
+981 [P] That's too much for my pockets. So long, Pablo.
+1010 [N] Thank you, my amigo.
+1011 [P] [END]
+1100 [F] Amigo! The Crimson vipers are gone! Drinks are on the house tonight!
+29001 [D] You sorted out Pablo Riviera's supply problem.
+1120 [N] The war, amigo, she is like a sandstorm... ay. No. Not for you, amigo, and that's no insult. You want a drink, si? Bueno. *That*, Pablo can do.
+1121 [Pd] Me want drink! Me got shiny!
+1122 [Pd] Bye, drink man.
+1123 [N] There. Drink it slow, amigo. And mind the river on your way out, eh? It don't care how strong you are.
+1124 [Pd] Mmm! Good! Bye, drink man!
+386 [P] Your kitchen's slammed and you're a hand short. I'll work the grill for a cut.
+387 [N] Bueno! You keep them happy, and they keep buying. Here, your cut. The Look Out Below has not felt this alive since before the war, amigo.
+388 [N] Ay, slow hands tonight! You didn't lose me money, quite, but you didn't make me much, either.
+389 [N] Enough, enough! The night's custom is served. Come back tomorrow, eh?
+390 [P] Line 'em up. I'll pour another round.
+391 [P] Whew, that's enough for now.
+392 [N] Hahaha! Madre de Dios, you had the cantina eating out of your hand and drinking twice as fast! The Look Out Below has not seen a night like that since before the bombs. Your cut, amigo, and it is a *big* one.
+393 [N] Ay, ay, ay! You burned the pot, you spilled a man's drink in his lap, and the bastard swung on you. Now there is a chair broken and folk talking. Barely worth the wage. Slow down, eh?
+29012 [N] You work a kitchen, eh? A bar, a cart, a line... somewhere. I can always tell. This one is on the house, colega. One cook to another.
+29020 [+/N] You lean on the price. After a moment, a grudging nod:
+29021 [+/N] % more today, then. Ay, you're killing me.
+29022 [N] You push for a better cut, but there is no give in the price today.
+29023 [N] *snort* Terms? Cook me one good shift first, amigo! Then we talk.
+29024 [P] Haggle the day rate first.
+29025 [P] Good. Now put me on the line.
+29060 [P] [Pull taps behind the bar tonight.]
+29061 [P] [Work another.]
+29062 [N] Que noche, amigo! Whole cantina buying rounds and toasting the bar by midnight, and the till is happy. Your cut, and a good one.
+29063 [N] Glasses full, everybody easy, all night. The cantina made more with you behind the bar. Your share, amigo.
+29064 [N] Ay, a damn slow night, and you spilled more than you poured. At least you learned the taps, eh? Not much in it for either of us.
+29065 [N] Shit night, amigo. A brawl you never saw coming, and a walkout still bad-mouthing my cantina down the road. Cost more than you brought in. Go sleep.
+29066 [N] Bueno, that's the night. The barrels need a day, the regulars need their beds. Come back manana.
+29067 [P] [Haggle the night's rate first.]
+29068 [+/N] Okay, okay, an extra
+29069 [+/N] % tonight, and that's it. Now get behind the bar, amigo!
+29070 [N] Amigo, you barely pulled a tap in your life. Work some honest nights, then we talk.
+29071 [N] Ah, another cantinero! You watch my pour, not my customers. There's an apron on the hook if you want a night's work.
+29072 [N] Rate is the rate tonight. Take it or leave it, amigo!
+29079 [P] [That's enough for tonight.]
+7100 [P] Cheers, my ass. Pay me when it's done, amigo.
+7500 [Pd] Me want house! Big house!
+7501 [N] A house, amigo? Pablo has one. A little palace up on the Rim, with a view of the whole lake. 100,000 caps.
+7502 [N] A house, amigo? Pablo has one. It's a little palace up on the Rim, with a view of the whole lake. For you, 20,000 caps.
+7503 [Pd] Me buy! Here shiny!
+7504 [Pd] Too much shiny. Bye.
+### hdpeacec | Citizen = Гражданин | пол по прототипу: ?
+100 [D] You see one of Downtown's townsfolk.
+101 [D] You see a well-fed settler with no rifle, who moved down once it was safe.
+200 [F] Well, came down from the Rim last month. Got a roof, got work. Can't complain.
+201 [F] First night in years I didn't sleep with my boots on.
+202 [F] Caravans are running every week now. You can buy real coffee. Real coffee!
+203 [F] My brother's coming out from the Republic. Says if it lasts a year, he'll bring the kids.
+204 [F] Never thought I'd see kids playing in the street down here.
+205 [F] I'm putting a second room on the shack. Board by board.
+206 [F] The Army boys mostly just stand around now. Suits me.
+207 [F] Don't mind me. Just enjoying the quiet.
+210 [F] Howdy.
+211 [F] Good to see new faces down here.
+212 [F] Peace looks good on this town.
+213 [F] Hey, I know you. You're the one who ended the war.
+214 [F] Smell that? Somebody's baking.
+215 [F] Market's busier than ever.
+216 [F] Watch your step. They're digging a new foundation.
+217 [F] No more sirens. Took me a week to get used to it.
+300 [?] The shanties behind Dusty's are better kept than you remember: mended doors, swept floors, full pantries. Peace has been good to Downtown.
+301 [?] The row houses have filled up again. Through the doorways you see stocked shelves and families at their tables.
+302 [?] Downtown's houses look lived in again. Cookfire smoke, laundry on the lines, and pantries with something in them.
+### hdphoebe | Phoebe = Феба | пол по прототипу: ?
+100 [D] You see a dog.
+101 [D] You see Phoebe, the Major's dog.
+102 [D] You see a rather scrawny, dark-haired German shepherd with an intelligent look in its eyes.

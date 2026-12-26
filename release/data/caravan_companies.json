@@ -1,0 +1,1693 @@
+{
+    "professionId": 1,
+    "dispatch": {
+        "stakePct": 50,
+        "guardWage": 50,
+        "riskPerGuard": 5,
+        "maxConcurrent": 5,
+        "partialPay": 50,
+        "standingPct": 50,
+        "dispatcherDeadGvar": "GVAR_FAPC_ROXANNA_DEAD",
+        "masterlessPayPct": 70
+    },
+    "negotiation": {
+        "minRank": 1,
+        "maxPayBonusPct": 25,
+        "rushBonusPct": 15,
+        "rushDays": 5,
+        "bonusGvar": "GVAR_CARAVAN_PAY_BONUS"
+    },
+    "upgrades": [
+        {
+            "key": "guards",
+            "name": "Нанять ещё охрану",
+            "cost": 250,
+            "rankMin": 1,
+            "guardsAdd": 2,
+            "cartsAdd": 0,
+            "payBonusPct": 0,
+            "speedDays": 0
+        },
+        {
+            "key": "dogs",
+            "name": "Сторожевые псы",
+            "cost": 150,
+            "rankMin": 1,
+            "guardsAdd": 2,
+            "cartsAdd": 0,
+            "payBonusPct": 0,
+            "speedDays": 0
+        },
+        {
+            "key": "vehicle",
+            "name": "Бронированный тягач",
+            "cost": 600,
+            "rankMin": 2,
+            "guardsAdd": 0,
+            "cartsAdd": 2,
+            "payBonusPct": 20,
+            "speedDays": 3
+        },
+        {
+            "key": "robots",
+            "name": "Боевые роботы",
+            "cost": 1200,
+            "rankMin": 3,
+            "guardsAdd": 3,
+            "cartsAdd": 0,
+            "payBonusPct": 0,
+            "speedDays": 0
+        }
+    ],
+    "nukedAreas": [
+        {
+            "area": "New Canaan",
+            "gvar": "GVAR_ACT",
+            "value": 0
+        },
+        {
+            "area": "Ouroboros",
+            "gvar": "GVAR_ACT",
+            "value": 0
+        },
+        {
+            "area": "Crater",
+            "gvar": "GVAR_ACT",
+            "value": 0
+        },
+        {
+            "area": "Motherlode",
+            "gvar": "GVAR_ACT",
+            "value": 0
+        },
+        {
+            "area": "Black Canyon",
+            "gvar": "GVAR_ACT",
+            "value": 0
+        },
+        {
+            "area": "Fort Surrender",
+            "gvar": "GVAR_ACT",
+            "value": 0
+        },
+        {
+            "area": "Mountain City",
+            "gvar": "GVAR_ACT",
+            "value": 0
+        },
+        {
+            "area": "Thousand Greens",
+            "gvar": "GVAR_ACT",
+            "value": 0
+        },
+        {
+            "area": "Hangdogs",
+            "gvar": "GVAR_ACT",
+            "value": 0
+        },
+        {
+            "area": "Black Canyon",
+            "gvar": "GVAR_BC_FORT_STATE",
+            "value": 6
+        },
+        {
+            "area": "Fort Abandon",
+            "gvar": "GVAR_FA_GIVEN_TO",
+            "value": 2,
+            "valueMax": 2
+        },
+        {
+            "area": "Reservation",
+            "gvar": "GVAR_BOMB001_M3_TARGET",
+            "value": 11,
+            "valueMax": 11,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Dogtown",
+            "gvar": "GVAR_BOMB001_M6_TARGET",
+            "value": 2,
+            "valueMax": 2,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Boulder Dome",
+            "gvar": "GVAR_BOMB001_M6_TARGET",
+            "value": 1,
+            "valueMax": 1,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Blackfoot",
+            "gvar": "GVAR_BOMB001_M1_TARGET",
+            "value": 5,
+            "valueMax": 5,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Twin Mothers",
+            "gvar": "GVAR_BOMB001_M7_TARGET",
+            "value": 7,
+            "valueMax": 7,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Ouroboros",
+            "gvar": "GVAR_BOMB001_M4_TARGET",
+            "value": 10,
+            "valueMax": 10,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Mesa Verde",
+            "gvar": "GVAR_BOMB001_M7_TARGET",
+            "value": 6,
+            "valueMax": 6,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Nursery",
+            "gvar": "GVAR_BOMB001_M5_TARGET",
+            "value": 13,
+            "valueMax": 13,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Brotherhood of Steel",
+            "gvar": "GVAR_BOMB001_M8_TARGET",
+            "value": 8,
+            "valueMax": 8,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "New Canaan",
+            "gvar": "GVAR_BOMB001_M2_TARGET",
+            "value": 17,
+            "valueMax": 17,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Jericho",
+            "gvar": "GVAR_BOMB001_M2_TARGET",
+            "value": 16,
+            "valueMax": 16,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Burham Springs",
+            "gvar": "GVAR_BOMB001_M2_TARGET",
+            "value": 12,
+            "valueMax": 12,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Hoover Dam",
+            "gvar": "GVAR_BOMB001_M1_TARGET",
+            "value": 9,
+            "valueMax": 9,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Fort Damnation",
+            "gvar": "GVAR_BOMB001_M8_TARGET",
+            "value": 4,
+            "valueMax": 4,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Bloomfield Space Center",
+            "gvar": "GVAR_BOMB001_M1_TARGET",
+            "value": 14,
+            "valueMax": 14,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Circle Junction",
+            "gvar": "GVAR_BOMB001_M8_TARGET",
+            "value": 3,
+            "valueMax": 3,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Hoover Dam",
+            "gvar": "GVAR_BLEW_UP_HOOVER_DAM",
+            "value": 1
+        },
+        {
+            "area": "New Canaan",
+            "gvar": "GVAR_NC_DESTROYED",
+            "value": 1
+        },
+        {
+            "area": "New Canaan",
+            "gvar": "GVAR_NC_215",
+            "value": 4,
+            "valueMax": 4
+        },
+        {
+            "area": "Fort Abandon",
+            "gvar": "GVAR_WILLEM_NUKE_HIT",
+            "value": 78,
+            "valueMax": 78
+        },
+        {
+            "area": "Hoover Dam",
+            "gvar": "GVAR_WILLEM_NUKE_HIT",
+            "value": 9,
+            "valueMax": 9
+        },
+        {
+            "area": "New Canaan",
+            "gvar": "GVAR_WILLEM_NUKE_HIT",
+            "value": 17,
+            "valueMax": 17
+        },
+        {
+            "area": "Circle Junction",
+            "gvar": "GVAR_WILLEM_NUKE_HIT",
+            "value": 3,
+            "valueMax": 3
+        },
+        {
+            "area": "Jericho",
+            "gvar": "GVAR_WILLEM_NUKE_HIT",
+            "value": 16,
+            "valueMax": 16
+        },
+        {
+            "area": "Dogtown",
+            "gvar": "GVAR_WILLEM_NUKE_HIT",
+            "value": 2,
+            "valueMax": 2
+        },
+        {
+            "area": "Fort Damnation",
+            "gvar": "GVAR_WILLEM_NUKE_HIT",
+            "value": 4,
+            "valueMax": 4
+        },
+        {
+            "area": "Black Canyon",
+            "gvar": "GVAR_WILLEM_NUKE_HIT",
+            "value": 84,
+            "valueMax": 84
+        },
+        {
+            "area": "Fort Abandon",
+            "gvar": "GVAR_WILLEM_NUKE_HIT2",
+            "value": 78,
+            "valueMax": 78
+        },
+        {
+            "area": "Hoover Dam",
+            "gvar": "GVAR_WILLEM_NUKE_HIT2",
+            "value": 9,
+            "valueMax": 9
+        },
+        {
+            "area": "New Canaan",
+            "gvar": "GVAR_WILLEM_NUKE_HIT2",
+            "value": 17,
+            "valueMax": 17
+        },
+        {
+            "area": "Circle Junction",
+            "gvar": "GVAR_WILLEM_NUKE_HIT2",
+            "value": 3,
+            "valueMax": 3
+        },
+        {
+            "area": "Jericho",
+            "gvar": "GVAR_WILLEM_NUKE_HIT2",
+            "value": 16,
+            "valueMax": 16
+        },
+        {
+            "area": "Dogtown",
+            "gvar": "GVAR_WILLEM_NUKE_HIT2",
+            "value": 2,
+            "valueMax": 2
+        },
+        {
+            "area": "Fort Damnation",
+            "gvar": "GVAR_WILLEM_NUKE_HIT2",
+            "value": 4,
+            "valueMax": 4
+        },
+        {
+            "area": "Black Canyon",
+            "gvar": "GVAR_WILLEM_NUKE_HIT2",
+            "value": 84,
+            "valueMax": 84
+        },
+        {
+            "area": "Fort Abandon",
+            "gvar": "GVAR_BOMB001_M5_TARGET",
+            "value": 78,
+            "valueMax": 78,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Motherlode",
+            "gvar": "GVAR_BOMB001_M6_TARGET",
+            "value": 77,
+            "valueMax": 77,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Black Canyon",
+            "gvar": "GVAR_BOMB001_M3_TARGET",
+            "value": 84,
+            "valueMax": 84,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        },
+        {
+            "area": "Hangdogs",
+            "gvar": "GVAR_BOMB001_M4_TARGET",
+            "value": 18,
+            "valueMax": 18,
+            "requireGvar": "GVAR_ACT",
+            "requireValue": 3
+        }
+    ],
+    "companies": [
+        {
+            "id": 1,
+            "name": "Three-Some Caravan",
+            "homeArea": "Hoover Dam",
+            "statusGvar": "GVAR_WATER_CARAVAN",
+            "runsGvar": "GVAR_3S_CARAVAN_RUNS",
+            "roster": {
+                "masters": 1,
+                "drivers": 2,
+                "guards": 4,
+                "brahmin": 6,
+                "carts": 3,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Hoover Dam",
+                    "to": "Jericho",
+                    "goods": "water",
+                    "days": 49,
+                    "pay": 3000,
+                    "risk": 50,
+                    "standing": 60,
+                    "encTable": -1,
+                    "routedEffort": 2333
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Reservation",
+                    "goods": "water",
+                    "days": 58,
+                    "pay": 2400,
+                    "risk": 40,
+                    "standing": 45,
+                    "encTable": -1,
+                    "routedEffort": 2803
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "New Canaan",
+                    "goods": "goods",
+                    "days": 47,
+                    "pay": 2700,
+                    "risk": 45,
+                    "standing": 50,
+                    "encTable": -1,
+                    "routedEffort": 2276
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Blackfoot",
+                    "goods": "liquor",
+                    "days": 30,
+                    "pay": 2000,
+                    "risk": 55,
+                    "standing": 40,
+                    "encTable": -1,
+                    "routedEffort": 1436
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Fort Abandon",
+                    "goods": "supplies",
+                    "days": 35,
+                    "pay": 2200,
+                    "risk": 40,
+                    "standing": 45,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 1676
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Mesa Verde",
+                    "goods": "goods",
+                    "days": 49,
+                    "pay": 2600,
+                    "risk": 45,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_CIPHER_FOOD",
+                    "requireValue": 1,
+                    "requireValueMax": 1,
+                    "routedEffort": 2366
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Fort Surrender",
+                    "goods": "supplies",
+                    "days": 22,
+                    "pay": 2100,
+                    "risk": 42,
+                    "standing": 45,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORTSURR_RAID",
+                    "requireValue": 4,
+                    "routedEffort": 1037
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Fort Desolation",
+                    "goods": "supplies",
+                    "days": 2,
+                    "pay": 175,
+                    "risk": 35,
+                    "standing": 3,
+                    "encTable": -1,
+                    "routedEffort": 88
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Hangdogs",
+                    "goods": "war hounds",
+                    "days": 85,
+                    "pay": 2500,
+                    "risk": 44,
+                    "standing": 44,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_DT_LEGION_CAMP",
+                    "requireValue": 2,
+                    "routedEffort": 4073
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Twin Mothers",
+                    "goods": "medical supplies",
+                    "days": 45,
+                    "pay": 2500,
+                    "risk": 46,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_TM_CARAVAN",
+                    "requireValue": 1,
+                    "routedEffort": 2151
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Crimson Caravan",
+            "homeArea": "Hoover Dam",
+            "statusGvar": "GVAR_CHEM_CARAVAN",
+            "runsGvar": "GVAR_CRIMSON_CARAVAN_RUNS",
+            "roster": {
+                "masters": 1,
+                "drivers": 2,
+                "guards": 3,
+                "brahmin": 4,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Hoover Dam",
+                    "to": "Blackfoot",
+                    "goods": "chems",
+                    "days": 30,
+                    "pay": 1800,
+                    "risk": 35,
+                    "standing": 45,
+                    "encTable": -1,
+                    "routedEffort": 1436
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Reservation",
+                    "goods": "arms",
+                    "days": 58,
+                    "pay": 3200,
+                    "risk": 60,
+                    "standing": 55,
+                    "encTable": -1,
+                    "routedEffort": 2803
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Dogtown",
+                    "goods": "salvage",
+                    "days": 79,
+                    "pay": 2600,
+                    "risk": 45,
+                    "standing": 50,
+                    "encTable": -1,
+                    "routedEffort": 3814
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Jericho",
+                    "goods": "water",
+                    "days": 49,
+                    "pay": 2800,
+                    "risk": 45,
+                    "standing": 55,
+                    "encTable": -1,
+                    "routedEffort": 2333
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Fort Abandon",
+                    "goods": "arms",
+                    "days": 35,
+                    "pay": 2500,
+                    "risk": 45,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 1676
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Fort Damnation",
+                    "goods": "arms",
+                    "days": 26,
+                    "pay": 2900,
+                    "risk": 65,
+                    "standing": 55,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FD_CLUTCH",
+                    "requireValue": 2,
+                    "routedEffort": 1251
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Brotherhood of Steel",
+                    "goods": "arms",
+                    "days": 27,
+                    "pay": 3400,
+                    "risk": 50,
+                    "standing": 60,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_NCRBOS_ENDING",
+                    "requireValue": 1,
+                    "routedEffort": 1318
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Ouroboros",
+                    "goods": "salvage",
+                    "days": 42,
+                    "pay": 3600,
+                    "risk": 60,
+                    "standing": 65,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_OU_BOMB",
+                    "requireValue": 3,
+                    "routedEffort": 2023
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Motherlode",
+                    "goods": "ore",
+                    "days": 40,
+                    "pay": 2500,
+                    "risk": 45,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_ML_DISCOVERED",
+                    "requireValue": 1,
+                    "routedEffort": 1901
+                },
+                {
+                    "from": "Hoover Dam",
+                    "to": "Black Canyon",
+                    "goods": "supplies",
+                    "days": 30,
+                    "pay": 2300,
+                    "risk": 50,
+                    "standing": 48,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_BC_FORT_STATE",
+                    "requireValue": 5,
+                    "requireValueMax": 5,
+                    "routedEffort": 1441
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Rail Network",
+            "homeArea": "Dogtown",
+            "statusGvar": "GVAR_RAIL_NETWORK_REC",
+            "roster": {
+                "masters": 0,
+                "drivers": 1,
+                "guards": 0,
+                "brahmin": 0,
+                "carts": 0,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Dogtown",
+                    "to": "Circle Junction",
+                    "goods": "freight",
+                    "days": 9,
+                    "pay": 2200,
+                    "risk": 20,
+                    "standing": 45,
+                    "encTable": -1,
+                    "routedEffort": 1568
+                },
+                {
+                    "from": "Dogtown",
+                    "to": "Fort Abandon",
+                    "goods": "freight",
+                    "days": 15,
+                    "pay": 2600,
+                    "risk": 22,
+                    "standing": 55,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 2334
+                },
+                {
+                    "from": "Fort Abandon",
+                    "to": "Circle Junction",
+                    "goods": "freight",
+                    "days": 6,
+                    "pay": 2400,
+                    "risk": 20,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 1036
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Junction Caravans",
+            "homeArea": "Circle Junction",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 4,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Circle Junction",
+                    "to": "Dogtown",
+                    "goods": "goods",
+                    "days": 33,
+                    "pay": 2000,
+                    "risk": 30,
+                    "standing": 40,
+                    "encTable": -1,
+                    "routedEffort": 1568
+                },
+                {
+                    "from": "Circle Junction",
+                    "to": "New Canaan",
+                    "goods": "goods",
+                    "days": 28,
+                    "pay": 2600,
+                    "risk": 40,
+                    "standing": 50,
+                    "encTable": -1,
+                    "routedEffort": 1366
+                },
+                {
+                    "from": "Circle Junction",
+                    "to": "Fort Abandon",
+                    "goods": "supplies",
+                    "days": 22,
+                    "pay": 2200,
+                    "risk": 32,
+                    "standing": 42,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 1036
+                },
+                {
+                    "from": "Circle Junction",
+                    "to": "Twin Mothers",
+                    "goods": "medical supplies",
+                    "days": 20,
+                    "pay": 1700,
+                    "risk": 30,
+                    "standing": 42,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_TM_CARAVAN",
+                    "requireValue": 1,
+                    "routedEffort": 957
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Fort Abandon Caravans",
+            "homeArea": "Fort Abandon",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 4,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Fort Abandon",
+                    "to": "Hoover Dam",
+                    "goods": "goods",
+                    "days": 35,
+                    "pay": 2400,
+                    "risk": 45,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 1676
+                },
+                {
+                    "from": "Fort Abandon",
+                    "to": "Circle Junction",
+                    "goods": "supplies",
+                    "days": 22,
+                    "pay": 1700,
+                    "risk": 30,
+                    "standing": 40,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 1036
+                },
+                {
+                    "from": "Fort Abandon",
+                    "to": "New Canaan",
+                    "goods": "goods",
+                    "days": 38,
+                    "pay": 2000,
+                    "risk": 38,
+                    "standing": 45,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 1801
+                },
+                {
+                    "from": "Fort Abandon",
+                    "to": "Dogtown",
+                    "goods": "salvage",
+                    "days": 49,
+                    "pay": 1900,
+                    "risk": 35,
+                    "standing": 42,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 2334
+                },
+                {
+                    "from": "Fort Abandon",
+                    "to": "Twin Mothers",
+                    "goods": "supplies",
+                    "days": 24,
+                    "pay": 1900,
+                    "risk": 30,
+                    "standing": 44,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_TM_CARAVAN",
+                    "requireValue": 1,
+                    "routedEffort": 1147
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Motherlode Ore Caravans",
+            "homeArea": "Motherlode",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 2,
+                "brahmin": 5,
+                "carts": 3,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Motherlode",
+                    "to": "Hoover Dam",
+                    "goods": "ore",
+                    "days": 40,
+                    "pay": 2400,
+                    "risk": 48,
+                    "standing": 52,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_ML_DISCOVERED",
+                    "requireValue": 1,
+                    "routedEffort": 1901
+                },
+                {
+                    "from": "Motherlode",
+                    "to": "Circle Junction",
+                    "goods": "ore",
+                    "days": 19,
+                    "pay": 1800,
+                    "risk": 35,
+                    "standing": 42,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_ML_DISCOVERED",
+                    "requireValue": 1,
+                    "routedEffort": 907
+                },
+                {
+                    "from": "Motherlode",
+                    "to": "Dogtown",
+                    "goods": "ore",
+                    "days": 45,
+                    "pay": 2000,
+                    "risk": 38,
+                    "standing": 45,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_ML_DISCOVERED",
+                    "requireValue": 1,
+                    "routedEffort": 2154
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "name": "New Canaan Caravans",
+            "homeArea": "New Canaan",
+            "roster": {
+                "masters": 1,
+                "drivers": 2,
+                "guards": 3,
+                "brahmin": 4,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "New Canaan",
+                    "to": "Hoover Dam",
+                    "goods": "goods",
+                    "days": 47,
+                    "pay": 2200,
+                    "risk": 40,
+                    "standing": 46,
+                    "encTable": -1,
+                    "routedEffort": 2276
+                },
+                {
+                    "from": "New Canaan",
+                    "to": "Circle Junction",
+                    "goods": "goods",
+                    "days": 28,
+                    "pay": 1800,
+                    "risk": 34,
+                    "standing": 40,
+                    "encTable": -1,
+                    "routedEffort": 1366
+                },
+                {
+                    "from": "New Canaan",
+                    "to": "Dogtown",
+                    "goods": "goods",
+                    "days": 50,
+                    "pay": 2300,
+                    "risk": 42,
+                    "standing": 47,
+                    "encTable": -1,
+                    "routedEffort": 2378
+                },
+                {
+                    "from": "New Canaan",
+                    "to": "Fort Abandon",
+                    "goods": "goods",
+                    "days": 38,
+                    "pay": 2000,
+                    "risk": 38,
+                    "standing": 44,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 1801
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Blackfoot Caravans",
+            "homeArea": "Blackfoot",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 4,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Blackfoot",
+                    "to": "Hoover Dam",
+                    "goods": "powder and lead",
+                    "days": 30,
+                    "pay": 2300,
+                    "risk": 45,
+                    "standing": 48,
+                    "encTable": -1,
+                    "routedEffort": 1436
+                },
+                {
+                    "from": "Blackfoot",
+                    "to": "New Canaan",
+                    "goods": "arms",
+                    "days": 29,
+                    "pay": 2100,
+                    "risk": 40,
+                    "standing": 45,
+                    "encTable": -1,
+                    "routedEffort": 1391
+                },
+                {
+                    "from": "Blackfoot",
+                    "to": "Circle Junction",
+                    "goods": "coal",
+                    "days": 18,
+                    "pay": 1700,
+                    "risk": 36,
+                    "standing": 40,
+                    "encTable": -1,
+                    "routedEffort": 855
+                },
+                {
+                    "from": "Blackfoot",
+                    "to": "Fort Abandon",
+                    "goods": "ammunition",
+                    "days": 9,
+                    "pay": 2000,
+                    "risk": 42,
+                    "standing": 44,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FORT_ABANDON_CLAIMED",
+                    "requireValue": 1,
+                    "routedEffort": 418
+                },
+                {
+                    "from": "Blackfoot",
+                    "to": "Circle Junction",
+                    "goods": "water",
+                    "days": 18,
+                    "pay": 1500,
+                    "risk": 28,
+                    "standing": 40,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_BF_SELL_WATER",
+                    "requireValue": 3,
+                    "routedEffort": 855
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "name": "Mesa Verde Caravans",
+            "homeArea": "Mesa Verde",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 3,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Mesa Verde",
+                    "to": "Hoover Dam",
+                    "goods": "electronics",
+                    "days": 49,
+                    "pay": 2600,
+                    "risk": 50,
+                    "standing": 54,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_CIPHER_FOOD",
+                    "requireValue": 1,
+                    "routedEffort": 2352
+                },
+                {
+                    "from": "Mesa Verde",
+                    "to": "Circle Junction",
+                    "goods": "ore",
+                    "days": 27,
+                    "pay": 1900,
+                    "risk": 38,
+                    "standing": 44,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_CIPHER_FOOD",
+                    "requireValue": 1,
+                    "routedEffort": 1292
+                },
+                {
+                    "from": "Mesa Verde",
+                    "to": "Dogtown",
+                    "goods": "electronics",
+                    "days": 36,
+                    "pay": 2200,
+                    "risk": 40,
+                    "standing": 48,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_CIPHER_FOOD",
+                    "requireValue": 1,
+                    "routedEffort": 1739
+                },
+                {
+                    "from": "Mesa Verde",
+                    "to": "Twin Mothers",
+                    "goods": "goods",
+                    "days": 14,
+                    "pay": 1200,
+                    "risk": 28,
+                    "standing": 40,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_TM_CARAVAN",
+                    "requireValue": 1,
+                    "routedEffort": 669
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "name": "Reservation Caravans",
+            "homeArea": "Reservation",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 4,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Reservation",
+                    "to": "Hoover Dam",
+                    "goods": "goods",
+                    "days": 58,
+                    "pay": 2200,
+                    "risk": 46,
+                    "standing": 48,
+                    "encTable": -1,
+                    "routedEffort": 2803
+                },
+                {
+                    "from": "Reservation",
+                    "to": "Circle Junction",
+                    "goods": "scrap",
+                    "days": 41,
+                    "pay": 1800,
+                    "risk": 38,
+                    "standing": 42,
+                    "encTable": -1,
+                    "routedEffort": 1987
+                },
+                {
+                    "from": "Reservation",
+                    "to": "New Canaan",
+                    "goods": "produce",
+                    "days": 61,
+                    "pay": 2000,
+                    "risk": 40,
+                    "standing": 44,
+                    "encTable": -1,
+                    "routedEffort": 2943
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "name": "Jericho Water Caravans",
+            "homeArea": "Jericho",
+            "roster": {
+                "masters": 1,
+                "drivers": 2,
+                "guards": 4,
+                "brahmin": 6,
+                "carts": 3,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Jericho",
+                    "to": "Hoover Dam",
+                    "goods": "water",
+                    "days": 49,
+                    "pay": 2400,
+                    "risk": 44,
+                    "standing": 50,
+                    "encTable": -1,
+                    "routedEffort": 2333
+                },
+                {
+                    "from": "Jericho",
+                    "to": "Reservation",
+                    "goods": "water",
+                    "days": 62,
+                    "pay": 2000,
+                    "risk": 40,
+                    "standing": 44,
+                    "encTable": -1,
+                    "routedEffort": 2999
+                },
+                {
+                    "from": "Jericho",
+                    "to": "Dogtown",
+                    "goods": "water",
+                    "days": 50,
+                    "pay": 2200,
+                    "risk": 42,
+                    "standing": 46,
+                    "encTable": -1,
+                    "routedEffort": 2418
+                },
+                {
+                    "from": "Jericho",
+                    "to": "Hoover Dam",
+                    "goods": "salt",
+                    "days": 49,
+                    "pay": 1800,
+                    "risk": 46,
+                    "standing": 48,
+                    "encTable": -1,
+                    "routedEffort": 2333
+                },
+                {
+                    "from": "Jericho",
+                    "to": "Blackfoot",
+                    "goods": "salt",
+                    "days": 30,
+                    "pay": 2100,
+                    "risk": 48,
+                    "standing": 46,
+                    "encTable": -1,
+                    "routedEffort": 1448
+                },
+                {
+                    "from": "Jericho",
+                    "to": "Dogtown",
+                    "goods": "salt",
+                    "days": 50,
+                    "pay": 1900,
+                    "risk": 44,
+                    "standing": 45,
+                    "encTable": -1,
+                    "routedEffort": 2418
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "name": "Black Canyon Caravans",
+            "homeArea": "Black Canyon",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 3,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Black Canyon",
+                    "to": "Hoover Dam",
+                    "goods": "loot",
+                    "days": 30,
+                    "pay": 2200,
+                    "risk": 46,
+                    "standing": 48,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_BC_FORT_STATE",
+                    "requireValue": 5,
+                    "requireValueMax": 5,
+                    "routedEffort": 1441
+                },
+                {
+                    "from": "Black Canyon",
+                    "to": "Circle Junction",
+                    "goods": "explosives",
+                    "days": 42,
+                    "pay": 1900,
+                    "risk": 42,
+                    "standing": 44,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_BC_FORT_STATE",
+                    "requireValue": 5,
+                    "requireValueMax": 5,
+                    "routedEffort": 2004
+                },
+                {
+                    "from": "Black Canyon",
+                    "to": "Dogtown",
+                    "goods": "salvage",
+                    "days": 68,
+                    "pay": 2000,
+                    "risk": 42,
+                    "standing": 45,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_BC_FORT_STATE",
+                    "requireValue": 5,
+                    "requireValueMax": 5,
+                    "routedEffort": 3266
+                }
+            ]
+        },
+        {
+            "id": 13,
+            "name": "Fort Damnation Caravans",
+            "homeArea": "Fort Damnation",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 4,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Fort Damnation",
+                    "to": "Hoover Dam",
+                    "goods": "hides",
+                    "days": 26,
+                    "pay": 2400,
+                    "risk": 50,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FD_CLUTCH",
+                    "requireValue": 2,
+                    "routedEffort": 1251
+                },
+                {
+                    "from": "Fort Damnation",
+                    "to": "Dogtown",
+                    "goods": "salvage",
+                    "days": 55,
+                    "pay": 2000,
+                    "risk": 44,
+                    "standing": 44,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FD_CLUTCH",
+                    "requireValue": 2,
+                    "routedEffort": 2616
+                },
+                {
+                    "from": "Fort Damnation",
+                    "to": "New Canaan",
+                    "goods": "hides",
+                    "days": 34,
+                    "pay": 2100,
+                    "risk": 46,
+                    "standing": 46,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_FD_CLUTCH",
+                    "requireValue": 2,
+                    "routedEffort": 1634
+                }
+            ]
+        },
+        {
+            "id": 14,
+            "name": "Maxson Trade Convoy",
+            "homeArea": "Maxson Bunker Nuked",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 4,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Brotherhood of Steel",
+                    "to": "Hoover Dam",
+                    "goods": "energy cells",
+                    "days": 27,
+                    "pay": 2100,
+                    "risk": 42,
+                    "standing": 42,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_NCRBOS_ENDING",
+                    "requireValue": 1,
+                    "routedEffort": 1318
+                },
+                {
+                    "from": "Brotherhood of Steel",
+                    "to": "Circle Junction",
+                    "goods": "electronics",
+                    "days": 32,
+                    "pay": 2000,
+                    "risk": 40,
+                    "standing": 40,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_NCRBOS_ENDING",
+                    "requireValue": 1,
+                    "routedEffort": 1552
+                },
+                {
+                    "from": "Brotherhood of Steel",
+                    "to": "New Canaan",
+                    "goods": "medical supplies",
+                    "days": 44,
+                    "pay": 2400,
+                    "risk": 44,
+                    "standing": 44,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_NCRBOS_ENDING",
+                    "requireValue": 1,
+                    "routedEffort": 2093
+                }
+            ]
+        },
+        {
+            "id": 15,
+            "name": "Free Ouroboros Salvage",
+            "homeArea": "Ouroboros",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 4,
+                "carts": 2,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Ouroboros",
+                    "to": "Hoover Dam",
+                    "goods": "salvage",
+                    "days": 42,
+                    "pay": 3400,
+                    "risk": 58,
+                    "standing": 60,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_OU_BOMB",
+                    "requireValue": 3,
+                    "routedEffort": 2023
+                },
+                {
+                    "from": "Ouroboros",
+                    "to": "Mesa Verde",
+                    "goods": "salvage",
+                    "days": 27,
+                    "pay": 1600,
+                    "risk": 46,
+                    "standing": 46,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_OU_BOMB",
+                    "requireValue": 3,
+                    "routedEffort": 1292
+                },
+                {
+                    "from": "Ouroboros",
+                    "to": "Circle Junction",
+                    "goods": "salvage",
+                    "days": 6,
+                    "pay": 2400,
+                    "risk": 52,
+                    "standing": 52,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_OU_BOMB",
+                    "requireValue": 3,
+                    "routedEffort": 285
+                }
+            ]
+        },
+        {
+            "id": 16,
+            "name": "Blackfoot Slave Coffle",
+            "homeArea": "Blackfoot",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 2,
+                "carts": 1,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Blackfoot",
+                    "to": "Hangdogs",
+                    "goods": "slaves",
+                    "days": 55,
+                    "pay": 2800,
+                    "risk": 55,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_DT_LEGION_CAMP",
+                    "requireValue": 0,
+                    "requireValueMax": 1,
+                    "routedEffort": 2637
+                }
+            ],
+            "professionId": 11
+        },
+        {
+            "id": 17,
+            "name": "Reservation Slave Trade",
+            "homeArea": "Reservation",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 2,
+                "carts": 1,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Reservation",
+                    "to": "Hangdogs",
+                    "goods": "slaves",
+                    "days": 37,
+                    "pay": 2700,
+                    "risk": 55,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_DT_LEGION_CAMP",
+                    "requireValue": 0,
+                    "requireValueMax": 1,
+                    "routedEffort": 1792
+                }
+            ],
+            "professionId": 11
+        },
+        {
+            "id": 18,
+            "name": "Legion Slave Column",
+            "homeArea": "Hangdogs",
+            "professionId": 11,
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 3,
+                "brahmin": 2,
+                "carts": 1,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Hangdogs",
+                    "to": "Blackfoot",
+                    "goods": "slaves",
+                    "days": 55,
+                    "pay": 2800,
+                    "risk": 55,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_DT_LEGION_CAMP",
+                    "requireValue": 0,
+                    "requireValueMax": 1,
+                    "routedEffort": 2637
+                },
+                {
+                    "from": "Hangdogs",
+                    "to": "Reservation",
+                    "goods": "slaves",
+                    "days": 37,
+                    "pay": 2700,
+                    "risk": 55,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_DT_LEGION_CAMP",
+                    "requireValue": 0,
+                    "requireValueMax": 1,
+                    "routedEffort": 1792
+                }
+            ]
+        },
+        {
+            "id": 19,
+            "name": "Twin Mothers Caravans",
+            "homeArea": "Twin Mothers",
+            "roster": {
+                "masters": 1,
+                "drivers": 1,
+                "guards": 2,
+                "brahmin": 2,
+                "carts": 1,
+                "encounters": 0
+            },
+            "routes": [
+                {
+                    "from": "Twin Mothers",
+                    "to": "Circle Junction",
+                    "goods": "produce",
+                    "days": 20,
+                    "pay": 1500,
+                    "risk": 30,
+                    "standing": 42,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_TM_CARAVAN",
+                    "requireValue": 1,
+                    "routedEffort": 957
+                },
+                {
+                    "from": "Twin Mothers",
+                    "to": "Hoover Dam",
+                    "goods": "produce",
+                    "days": 45,
+                    "pay": 2400,
+                    "risk": 46,
+                    "standing": 50,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_TM_CARAVAN",
+                    "requireValue": 1,
+                    "routedEffort": 2151
+                },
+                {
+                    "from": "Twin Mothers",
+                    "to": "Fort Abandon",
+                    "goods": "produce",
+                    "days": 24,
+                    "pay": 1800,
+                    "risk": 30,
+                    "standing": 44,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_TM_CARAVAN",
+                    "requireValue": 1,
+                    "routedEffort": 1147
+                },
+                {
+                    "from": "Twin Mothers",
+                    "to": "Mesa Verde",
+                    "goods": "produce",
+                    "days": 14,
+                    "pay": 1200,
+                    "risk": 28,
+                    "standing": 40,
+                    "encTable": -1,
+                    "requireGvar": "GVAR_TM_CARAVAN",
+                    "requireValue": 1,
+                    "routedEffort": 669
+                }
+            ]
+        }
+    ],
+    "field": {
+        "minLoadPct": 40,
+        "intervalHours": 6,
+        "standing": 3,
+        "dailyMax": 12,
+        "runStanding": 8,
+        "enrolAfter": 3
+    },
+    "standingLoss": {
+        "failedPct": 50,
+        "totalFailedPct": 100,
+        "theftPct": 200,
+        "abandonedPct": 100
+    },
+    "critical": {
+        "bonusPct": 150,
+        "earlyPct": 60
+    },
+    "vehicleDispatch": {
+        "daysPct": 50,
+        "fuelPerStep": 25,
+        "standingPct": 50,
+        "payPct": 210,
+        "guardsMax": 6,
+        "perVehicle": {
+            "SEMI_TRUCK": {
+                "payloadPct": 170,
+                "thirstPct": 120,
+                "speedPct": 190
+            },
+            "HIGHWAYMAN": {
+                "payloadPct": 100,
+                "thirstPct": 100,
+                "speedPct": 100
+            },
+            "COP_CAR": {
+                "payloadPct": 85,
+                "thirstPct": 90,
+                "speedPct": 100
+            },
+            "DUNE_BUGGY": {
+                "payloadPct": 85,
+                "thirstPct": 70,
+                "speedPct": 90
+            }
+        }
+    },
+    "railFreight": {
+        "fuelPerPixel": 25
+    }
+}

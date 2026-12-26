@@ -1,0 +1,323 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Bad=Плох; Bear=Медведь; Bob=Боб; Bone=Кость; Brotherhood=Братство; Caesar=Цезарь; DONE=ГОТОВО; Diana=Диана; Don't=Не пасс; Done=Готово; Enzo=Энцо; Exit=Выход; Fair=Норм; Fast=Быстро; Good=Хорош; Green=Зелёное; Guard=Охранник; Guido=Гвидо; Kelvo=Кельво; Leave=Выйти; Long=Долгое; Marcus=Маркус; Men=Мужчины; Mine=Шахта; Name=Название; Orange=Апельсин; Red=Красное; Road=Дорога; Start=Старт; Still=Самогонный аппарат; Stranger=Незнакомец; Sulik=Сулик; The=Автомобиль; Vinnie=Винни; Well=Колодец; You=Вы
+### hangdman | Hanged Man = Повешенный | пол по прототипу: м
+12255 [P] What should we be doing next, you think?
+12256 [P] How are you finding life out here?
+12257 [P] Do you ever miss anyone who isn't with us these days?
+12258 [P] What do you make of who I married?
+12259 [N] Who's on your mind, stranger? Name them. I'll tell you what they're worth.
+12280 [P] Klik.
+12282 [P] Mary-Jo.
+13161 [?] You wed the tribal. I'll say this. She priced my coat at four caps. It cost me forty. She was right, and I've disliked her a little ever since. Fair trader, for a tribal.
+13162 [?] Klik's your wife. Word is her yard pays the crews a fair split when she could skim half. I'd skim. Anybody sane skims. Either she's a fool or she's cleverer than I am, stranger, and I don't care for either.
+13163 [?] You and the queen. I approve. She loves you and it hasn't made her stupid. Most who love go soft. Not her. She'd cut down an army to keep you, then go through their pockets after. I'd marry her myself, stranger, if I thought I'd wake up.
+13177 [?] You married the Dam girl? The giggly one? Of all the choices. She trusts everybody, and trusting everybody gets a body robbed, mostly by men like me. But your bed's your own affair. Don't expect me to coo over it.
+13178 [?] Mary-Jo. A Dusty's girl, made an honest woman, they say, at the end of her daddy's shotgun. I'm sorry I missed it. I respect Billy-Bob a good deal more than I respect you, stranger.
+13179 [?] The Dam girl unsettles me, and I'll admit it. She smiles at strangers, and somehow nobody's robbed her blind. Not even me, and I looked. Now let's talk about somebody I understand.
+13201 [?] The little healer? Gone, is she? Good. Her bleating over corpses wore on me like a stone in the boot, and she counted my pockets after every town. I don't miss her. Sentiment's a leash, stranger. She was all leash.
+13202 [?] Ashley. No, I don't miss her. She was decent, which is to say useless when the work turned red, and she watched me like I'd steal the bandages. I might have. The party's leaner without her. If you want mourning, look elsewhere.
+13203 [?] Do I miss the healer? Her kind irritates me because they're not entirely wrong, and that's hard to forgive. She looked at me with pity once. Pity, at me, like I was the one to be mourned. I've throttled men for less. But she walked toward the fighting to mend what we broke, and that takes a spine. I'll grant her that, now she's not here to gloat about it.
+13233 [?] The big mutant? No, I don't pine for him. He preached mercy at me. At *me*. As if a thing grown in a vat to break armies has any standing to lecture. The quiet's better than his company ever was. Ask me about somebody I liked. It's a short list.
+13234 [?] Bear. Built to tear a man in half, strong past any ten of us, and he spent it quoting dead poets. All that muscle sitting on a bookshelf. Do I miss him? No. I miss how fast people handed things over when he was standing there.
+13235 [?] Miss the mutant? I hated him. Know why? He was made what I only chose to be, a horror folk run from, and he looked at all that and picked gentle. Day after day, he picked it. That's an accusation, stranger. If *he* can hold mercy in hands like that, then my cruelty isn't nature. // It's a choice I made and kept making, at a price. I'd rather it were nature. So no, I don't miss him.
+545 [P] Those seeds are staged. The Twin Mothers plant. They don't burn. Who really did this?
+563 [N] You've a sharper eye than most. The ones who did this moved like drilled men, not a war-band. I've led enough of both to know the difference. The seeds, the flag, the 'tribal' arrows were all staged. I taught men that very trick, in another life. This was no tribe. This was the Legion, wearing a tribe's face.
+564 [P] Why frame the Twin Mothers, the peaceful ones?
+565 [N] Ha. Because that is how Caesar wins the wars he never has to fight. Burn a fort, blame the pacifists, and let the dog-tribes and the plant-tribes tear each other apart over it. No one counts the Eagle's dead while the tribes are busy killing their own.
+566 [P] Enough. Who are you?
+860 [N] You and I both know now it wasn't them. But the man I was doesn't much care whose blood pays, so long as someone's does.
+861 [P] They're innocent. It was the Legion, and you know it. I won't hunt the framed.
+862 [N] Aye. Then the tally dies with the lie that made it. Let the Twin Mothers plant in peace. It's more than I've any right to grant them.
+863 [N] Innocent. As if that word ever kept anyone breathing out here. Someone answers for this fort, but not by your hand, then. Have it your way.
+570 [F] ...stop counting them... I *drew* them the walls, the soft side, the water gate... so stop counting them at me...
+571 [D] Half-throttled, the man on the rope is talking to nobody, counting names against the creak of the hemp. You are close enough to hear which debts he counts.
+572 [D] You ease back before the sacking turns your way. Whatever the tribes say this man did, he says worse to himself.
+573 [N] You heard that. On the pole. A man on a rope tells the truth to the only honest audience he ever gets - the drop. No use selling you the polished version now, is there? Ask it, then. It's been asked louder, by worse.
+574 [P] I heard you on the scaffold. You were still counting the walls you sold. Say it with the sack off.
+890 [P] Go to Fort Abandon and stand down. Stay out of the ring.
+891 [N] A roof and a wall and no rope in sight. I can do that. I'll hold at the fort, boss, not the sand, just a back corner of it. Come find me when you've a use for a dead man.
+892 [N] Still breathing. Still no rope. You've a use for me, or are you just checking the corpse hasn't wandered off?
+893 [P] Come with me again.
+894 [N] The dead keep better pace than the living. Lead on.
+22065 [?] Mercy again. You're going to wear me out, stranger. Fine. I'll watch your back while they decide what to do with theirs.
+22066 [?] The gentle road. The spared ones remember faces, and not all of them are grateful. It bothers you. Good. Let it. I'll handle whatever comes back for us.
+22067 [?] Mercy, from you. Again. You know what that does to a man like me, stranger? It's an audit. You let one walk, and I think of the ones I didn't. Keep making it. I'll keep the receipts.
+22070 [?] There. Done, no apology. Don't look to me for applause, stranger. I'm fresh out, and the smell's turning my stomach. Walk.
+22071 [?] Ah. Cold work, no tremor. I didn't enjoy watching that, stranger, and I've a strong stomach. Next time, try hesitating.
+22072 [?] Come here. That, I'd have called perfect once. I'd have sat you down, told you we were the same, and meant it as a compliment. I'm telling you different now, stranger, because you stayed for me when nobody stays. That road ends in a ledger full of names. I drew walls for men like that. Don't you start drawing. I'll stand between you and the next one if I have to.
+22075 [?] They're dead and we're not, and I'll take it. You check their pockets. I'll mark the graves. Don't look so surprised, stranger.
+22076 [?] Good fight. Fast, nothing wasted. The medic will say words over the bodies, and I'll admit, I've started to listen. She goes on too long, but nobody down there's complained yet.
+22077 [?] You fought well, stranger. Patient, and nobody got hurt who didn't have to.
+22081 [?] You let him walk. I'd have tied his hands first, and taken his boots. But he's breathing and we're not digging, so I'll shut up.
+22082 [?] You do the work and you don't preach. You're decent company. Better than I've earned.
+22083 [?] Stranger, I like you. You see things plain and you still try to do right. It's an unlikely combination. I keep checking for the trick.
+22113 [?] My past is a bill I'm still paying. Ask me another day, when there's less owing.
+22114 [?] Well, I had faith once. Then I sold it, and a good deal else, to a man who paid in blood. Now I'm trying to buy some of it back. Prices have gone up. I can't say they're unfair.
+22115 [?] All right, stranger. I was a missionary once. Then I was a butcher's right hand, and good at it. They burned me and threw me in the canyon, and I'd call that justice if it had finished the job. Then you cut me down instead. So now I'm working it off, one name at a time. It's a long list.
+22129 [?] What next? Find somebody who needs a hand, and stop asking me like I'm the moral compass. I'm the cautionary tale. You asked my counsel. Go do some good. There. Counsel. No charge, for once.
+22130 [?] Next is simple. Find whoever's getting squeezed hardest and stand in front of them. Causes and speeches are decoration. What counts is who's still breathing when we leave. Point me at the next one.
+22131 [?] Here's counsel worth having. Stop hesitating. I've seen what you keep leashed, stranger. Use it to keep folks alive, not to make them afraid. You'll get fewer gifts that way, and fewer knives in the back. That's what's next.
+22208 [?] Unharmed. Judgment's still making up its mind about me. Save the bandages for the soft ones. The way they fight, they'll be along shortly.
+22209 [?] A scratch. I've had worse, and deserved most of it. Put that needle down, stranger. I've seen your stitching.
+22210 [?] ...worse than I'd like to say out loud. I'll walk on it if I have to. But find us ground to hold, and I'll mend. I'm not dying in front of you, stranger. You'd be kind about it, and I couldn't stand that.
+22211 [?] The limb's finished. We stop, I set it. And don't look at me like that, stranger. Like I'm worth the bandage. Bind it. There are people out there I'm meant to be standing in front of, and I can't do that lying here.
+22225 [?] The road? Long and dull, and the company could talk less. My feet hurt. But I'm worse company sitting still, so I walk.
+22226 [?] Road suits me. Out here I can see trouble coming, and these days I'd rather see it for somebody else's sake than mine. The food's bad, the ground's hard, and nobody asks me to dance. It's a fair home, stranger.
+22227 [?] I'll tell you how I find the road. Better than I deserve. I've worked alone most of my years, mostly because nobody who knew me would stand next to me. You do. Empty country, a job worth doing, and somebody at my back who cut me off a rope and kept walking with me. I didn't think I'd get that at all, stranger. I don't intend to waste it.
+22241 [?] My thoughts. Ask away. These days I even try to tell the truth. It's slow going, but I'm keeping at it.
+22248 [?] Which one? Go easy, I'm trying to think well of people now. It's costing me.
+22259 [?] Who's on your mind, stranger? Name them, and I'll tell you true.
+22321 [?] Men today. They know what they're losing. I give each of them a face in my head. Takes longer. I don't sleep any better for it, either.
+22322 [?] Human dead. They'd have left us lying in the sun without a second look. Dig anyway, stranger. I'll take the first turn with the shovel, and I'll complain the whole way down. Then we move on.
+22323 [?] You're still carrying them. The human ones. Good. Carry it. It keeps your hand honest. And when it gets heavy, hand me a corner. I've got the shoulders for it.
+22326 [?] Mutants. Big, green, and terrible at bargaining. I don't like them, stranger. The one who walks with us, though... I've said things about him I'd take back if he'd stop being gracious. I'll put down the ones who come at us. Not the one who doesn't.
+22327 [?] Super mutants, ghouls. I've no great love for either, and the stink doesn't help. But I've caught myself wondering what the burned ones were before the fire. I know a thing or two about burning. Put them down when we must. Just not with a smile.
+22328 [?] What do I feel, killing mutants? Less than I should and more than I'd like. When one dropped, I used to picture the big one who walks with us. Now I look round to check he's still standing. I still don't like him. I've stopped wanting him dead. Progress, of a sort.
+22336 [?] Beasts. It wanted to eat us, we declined. No guilt in that one, and I'll admit it's a relief to fight a thing that doesn't beg first.
+22337 [?] Deathclaws and the like. Top of their pile until something meaner turns up. Today that was us. The hide's worth something, stranger. Give it to somebody who needs boots.
+22338 [?] Know why I like fighting the big beasts? They don't lie. No speeches, no terms, it just comes straight at you with its mouth open. You fought it cool and kept yourself between it and the rest of us. I noticed, stranger.
+22341 [?] Rats. Kill them if they're in somebody's grain and leave the rest be. I'm not chasing one round a barn at my age.
+22342 [?] Rats, geckos, whatever crawled at us. Kill them if they bite, step around them if they don't. Geckos taste better than they look. The rats don't.
+22343 [?] Vermin don't trouble me much. A rat bites because it's hungry. I sold people because it was profitable, which makes the rat the more honest of us. I'll clear them out of a family's larder gladly. It's about the cheapest good deed going, and I need every cheap one I can get.
+22401 [?] The medic. Stitches up whatever the world throws away. She still looks at me like she's counting my sins. She's right to. I'm counting them too. We don't talk much, but I carry her bag when she lets me.
+22402 [?] Ashley. Kind. Too sure kindness is armor. She looks at me like a scorpion in her boot, and I've earned it. Still. She picks the soft choice, and lately it keeps working. I've stopped rolling my eyes. Mostly.
+22403 [?] I'll tell you about the medic, stranger. Once I'd have bet good caps she'd be dead inside a year. I'd have lost. She's still here, patching up men like me who don't deserve the thread. Anyone comes for her, they come through me. Least I can do.
+22425 [?] Alexandra. She prices people and doesn't blink. Count heads after she's been round the fire.
+22426 [?] The slaver doesn't pretend, and I respect that much. But I keep a closer eye on her than she knows. I'd hate for her to price anybody I've promised to stand for. We'd have words, and she wouldn't enjoy mine.
+22427 [?] Alexandra. I look at her and see me, a few years and a few hundred names ago. She's good at what she does and she sleeps fine. So did I, or so I told everyone. If there's a way back for her, I'd like to be the one who points it out. Somebody pointed it out to me. Cost them a rope.
+22433 [?] The mutant. Grows turnips, talks soft, built for killing and choosing otherwise. It disapproves of me. Can't say I blame it. Him. Can't say I blame him.
+22434 [?] Bear. Built for slaughter, buried in books, swearing that what you're made for isn't what you are. I used to call that the biggest lie in the outfit. I'm betting my soul on it now, so I'd better hope he's right.
+22435 [?] The mutant. I used to say the design always wins, stranger. Said it about him. He's betting a killer can choose different. I still don't like him. But I'd be a fool to bet against him.
+22801 [?] Look at them. No walls, no watch. I count the ways in, so somebody's standing there when the wrong sort comes.
+22802 [?] They share their bread and leave the gate open at night. The gate, stranger. Open. I can't enjoy the bread for looking at it. Tonight I'm shutting it myself, and they can call me rude.
+22803 [?] You see something worth protecting, and so do I. They're soft and they're happy, and somebody will come for them, because somebody always does. I used to be the somebody. So this time I'll be at the gate instead. Old habits have their uses, pointed the right way.
+22809 [?] Walls. Good. Build them strong, and watch who you hand the keys. Start with whoever asks for them nicely.
+22810 [?] This fort could be something. Strong gate, honest dealing. I sold a fort once, stranger. Drew them the walls, the soft side, the water gate. Let me help hold this one and maybe the books come closer to square.
+22811 [?] I'll tell you what this place could be. A home. This one I'd like to see stand. Put me wherever you think it'll break first. And find a better cook. Nobody can hold a gate on that stew.
+23161 [?] You wed the queen. She's got iron in her. I've seen her fight, and I've seen her keep her people fed, which is harder. She doesn't much trust me. Sound judgment, too.
+23162 [?] Klik's your wife. Her I respect, and not grudgingly. She leads a hard people through hard years, and she's still got the patience to haggle over a button. You chose well. Try to keep up with her.
+23163 [?] You and the queen. She'd stand between you and an army, and I'd feel sorry for the army. Well done, stranger.
+23177 [?] You married the Dam girl? The giggly one. She trusts everybody, and it makes me want to stand near her when the wrong sort comes along. Your bed's your own affair. I'll keep an eye out.
+23178 [?] Mary-Jo. A Dusty's girl, married, they say, at the end of her daddy's shotgun. I've heard of worse weddings. I'd have stood at the back of that one, stranger, kept my mouth shut, and eyed the cake.
+23179 [?] The Dam girl unsettles me. She trusts every stranger she meets. She even trusts me, and somebody must have warned her. Anybody tries to take advantage, they'll deal with me first.
+23201 [?] The little healer's gone? Hm. Her fussing over the dead wore on me. But she patched up folks I'd have walked past.
+23202 [?] Ashley. We didn't get on. She watched me like I'd steal the bandages, and she had good reason. But she'd patch you up first and argue with you after. I hope she's somewhere they appreciate it.
+23203 [?] Do I miss the healer? She looked at me with pity once, like I was the one to be mourned, and I wanted to throttle her for being right. She walked toward the fighting to mend what we broke. I spent my life walking the other way with the profits. Yes, stranger. I miss her. Don't make a thing of it.
+23233 [?] The big mutant? I'll admit I don't miss the sermons. He preached mercy at me whether I asked or not. Turns out he was right, which is worse. Nobody should have to lose an argument to a vat-grown scholar.
+23234 [?] Bear. Strong enough to tear a man in half, and he picked farming instead. I used to call that a waste. I miss the big bookworm, stranger. A little.
+23235 [?] Miss the mutant? I hated him, once. He was made what I only chose to be, and he chose gentle anyway. If *he* could hold mercy in hands like that, then the men I sold were my choice, not my nature. That's why I hated him. Now it's why I can't stop owing him. He showed me the bill, and I'm paying it. So yes. I miss him.
+23409 [?] Ah, the mutant. Too old to sell and too big to hang, and I've given up both trades anyway. Shame. He'd have fetched a price.
+23410 [?] Marcus wants a home for his kind in a hole that cooks you. I'd tell him the truth about it, stranger. He'd go down anyway. Somebody should pack him a lunch.
+23411 [?] Marcus will go down any pit after mutants he's never met. If he goes down this one, I'm walking behind him. He's big enough to hide behind.
+23417 [?] The tribal. Sulik. Pleasant enough fellow. Bone through the nose, prays to spirits. If they've an opinion of me, stranger, he's kind enough not to pass it on.
+23418 [?] Sulik. Combed the world for his kin, they say. A sensible man would have given up the first winter. Brave of him. Loud, but brave.
+23419 [?] Sulik's the life I didn't live, and I've stopped pretending it was the worse one. He lost his people and stayed kind. I lost mine and sold somebody else's. Then I hung at the end of a rope till you cut me down, stranger, the only mercy I ever got that I didn't buy. I'm working on the back payments.
+23609 [?] Why are we doing this? You've got your reasons, and lately they're mine too. That thing means to swallow people. I'd like to see it choke.
+23610 [?] Something up ahead thinks it's a god. I worked for one of those once, and helped him build his altar out of other people. This time I'd like to be on the side that knocks it down. Call it a refund.
+23611 [?] The others say we do this for the people who can't fight. Pretty words. It's still a lousy plan with lousy odds, stranger, and I'd follow you into it tomorrow. Today, if there's breakfast first.
+23617 [?] A plague. Can't bribe it, can't talk it down, can't run far enough from it. And you're carrying it, they say. Keep your canteen to yourself and we'll find who cooked this up.
+23618 [?] So it's a plague, and you're carrying it. Fine. The others fret about your blood. I'd rather fret about the man who turned sickness into a weapon. That's a man I'd like to see in the ground. Let's go.
+23619 [?] Plague, then. The others are scared of what's in your blood. I'm not. What scares me is the man who brewed it, murdering nations from a clean chair and calling it a plan. I know the type. I was the type, only smaller. Drew the walls, kept the ledger, never watched. I'd like to be standing there when his accounts come due. Lead on.
+23625 [?] The roof of the world. Nowhere left for him to run. There's a clock, they say. Then let's not waste it. I didn't walk all this way to stand idle at the end. Point me at him, stranger, and I'll keep the others standing.
+23626 [?] So it ends here, with him cornered and out of room and a clock counting down for all of us. This one pays nothing but the world keeps turning, and that's enough. Let me loose.
+23627 [?] Here at the end, I'll admit it. I've killed more than I can count and sold more than I killed, and none of it ever balanced. Now the worst thing alive is cornered up here, and I get to stand between him and everybody else. That's a payment I can make. Not the full debt, but a start. We stop his clock and we walk back down, both of us. You stayed when nobody stays. I'm staying too.
+23633 [?] You did it, stranger. I'd bet on the other fellow.
+23634 [?] Towns sing about you now. Somebody'll put me in the song as the villain who turned. I'd ask for a better verse, but I haven't earned one yet.
+23635 [?] I used to sell the end of the world by the town. You bought the whole thing back. I'll spend whatever's left of me making sure it stays bought.
+23821 [?] Empty. Nobody to rob and nobody needing help. I'll take the quiet. Keep walking, stranger.
+23822 [?] Nothing out here. No trouble, no profit, nobody in need. I call that a day nobody died. Keep moving.
+23823 [?] Nothing but distance. Plenty of room to think out here, stranger, and I don't recommend it. Walk on. Tell me a story, a joke, anything. I'll even laugh if it's short.
+23997 [?] No. Not yet. I've told enough lies for three lifetimes, and I'd rather give you nothing than hand you another one. Walk with me a while longer. When I've got something true, you'll have it.
+23999 [?] I've got nothing on that worth your time, stranger. Ask me who's lying to you. That I still know cold.
+950 [P] This fort needs a keeper, and I'd rather it was you than anyone. It's yours.
+951 [Pd] You keep fort. Fort is yours now.
+952 [N] *He looks up at the scaffold.* "I have made thee a watchman unto the house of Israel." I took that vow on the road, stranger. I did not think I would be given walls to keep it on. Not these walls. Not the ones I sold. Very well. I will stand the watch where the rope stood. Whoever comes over that wall will find me waiting, and the people inside will sleep.
+953 [P] Then keep it, watchman.
+954 [P] Not yet. Walk with me a while longer.
+955 [N] Go on, then. You go on, and I keep the watch. If you come back and find the gate shut, knock. I will know your step.
+956 [N] You're giving the ledger-keeper his own fort. The one he sold to the dogs. Do you understand what I'll make of it, stranger? Tolls on the road. A rope for anyone who won't pay. The tribes will learn to go the long way round. Say it again, so I know you meant it.
+957 [P] It's yours. Do what you want with it.
+958 [P] Not yet.
+959 [N] Then your traders will stop coming up this road, and I can't promise the ones who try will be safe. You'll always have a seat at my fire. Nobody else will.
+960 [N] Then I'll keep walking with you. The offer will keep.
+961 [N] Quiet night. The militia drills at dawn, and they hold a line better every week. What do you need?
+962 [N] Look who's come to visit the hold. The toll's waived for you, stranger. It's the only one I waive. What do you want?
+864 [+/F] One for the fort.
+865 [+/F] Eight, I said. I am still counting.
+1600 [F] The corporal looks at me like a prisoner sizing up her cell. Sensible girl. I have been one.
+1601 [F] She wants everyone to run their own life. Fine by me. Mine always ran better when someone else's stopped.
+1602 [F] Royce. They tell me you do not sleep anymore. Good habit. Keep it while I am around.
+1603 [F] The Blackfoot queen sold her own kin, and now she walks soft round anything in a chain. I sold strangers and walk however I please. One of us made the better bargain.
+1604 [F] The coffles I drove went past some chief like her, and she took her cut. Now she cannot look at a chain. Conscience comes cheap once you have been paid.
+1605 [F] Penance. She wears it like a collar. I would know a collar when I see one.
+1606 [F] The scout counts what we take off every carcass. "Only your share," she says. My share was always all of it.
+1607 [F] Iron Rivers. I have sold better trackers than her for less than this rifle cost me.
+1608 [F] She sleeps light and wakes with a knife in her hand. Good. Somebody in this outfit should.
+1609 [F] The witch-girl closes their eyes and says words over them. Wasted breath. The dead stopped listening.
+1610 [F] Hecate's daughter. I have met the mother's work on the road. Her girls do not scare easy. This one does not scare at all, and that I do not like.
+1611 [F] She counts her dead and grieves them. I count mine too. I just skip the grieving.
+1620 [?] That's the hanged one. Rope wouldn't keep him. Bad spirit, walkin' right beside you.
+1621 [?] Seen that face on the slave road, years back. Keep him away from the children.
+1622 [?] The rope-dodger! The pack hanged that one. Somebody fetch the Packleader.
+1623 [?] The dogs smell it on him. Old rope and an old debt.
+1624 [?] That man came to the fields once, with chains. Diana, keep the children inside.
+1625 [?] Peace to you, stranger. Not to him.
+1626 [?] That one has subtracted a great many. The sum follows him.
+1627 [?] A negative value walks beside you. It has been noted.
+1628 [?] Look at his eyes. He counts heads like the Caesar-men on the turntable.
+1629 [?] The Iron Rivers remember faces. I remember his.
+9850 [Pd] Rope man go fort. Wait.
+9851 [Pd] Rope man come with me again!
+7300 [P] Who led them?
+7301 [Pd] Who boss?
+7302 [N] At the front of them, giving the orders? A figure in a mask. Never raised a weapon. Never had to.
+7303 [P] And who knows where?
+7304 [N] One man knows *where*: a trader working out of Circle Junction, wiry little fellow, name of Kelvo. Get me to him, and we split it. Partners.
+7100 [P] Next time I'll let the rope finish the job.
+7101 [N] You had the chance, stranger, and you spent it cutting. That's a debt on you too. Mind it.
+7102 [P] Burned out by gardeners? Ha! What'd they do, compost you?
+7103 [P] Free, and worth every cap of it.
+7104 [P] Takes one to know one.
+7105 [P] Any drunk in the wastes knows of a treasure.
+7106 [N] And all of them are right. Somebody always buried something. The trick is knowing who. I know who.
+7107 [P] Lie to me again and I'll hang you myself.
+7108 [N] You'd have to queue, stranger. The line is long, and the last ones made a poor job of it. To the fort, then?
+7109 [P] Later. I'm not done being angry.
+7110 [P] Skim nobody but the dead? Thieves all say that.
+7111 [N] The dead don't complain, boss. The living do, loudly. Put me where you can count me, then, and count often.
+7112 [P] How much did you skim this time?
+7113 [N] *He doesn't look up from the ledger.* Exactly what I said I would. Nothing. Ask again and I start charging for the answer.
+7500 [Pd] Me kick wood. Rope man fall.
+7501 [Pd] Me stab rope man.
+7502 [Pd] Me cut rope up high.
+7503 [Pd] Fort people dead. Rope man want something?
+7504 [Pd] Okay. Me kill eight.
+7505 [Pd] No. Me no kill plant people.
+7506 [Pd] Rope man want be boss of fight-pit?
+7507 [Pd] Okay. Fight-pit yours now.
+### hcchem | Chemistry Set = Набор химика | пол по прототипу: ?
+100 [?] You see a chemistry set.
+101 [?] You see a Li'l Chemist.
+102 [?] You see a Li'l Chemist, a chemistry set that allows you create interesting concoctions.
+103 [?] Where do you want to start? You have four liquids in vials: Red, blue, yellow, and clear.
+104 [?] Red.
+105 [?] Blue.
+106 [?] Yellow.
+107 [?] Clear.
+108 [?] Make nothing.
+109 [?] You select the red. What do you want to mix it with?
+110 [?] Blue. This will make Purple.
+111 [?] Yellow. This will make Orange.
+112 [?] Clear. This will make Red.
+113 [?] Drink it.
+114 [?] Blue. This, you know, will make Jet, an addictive amphetamine-like drug... if you get the correct\ndosages.
+115 [?] Yellow. Your scientific mind realizes this will, if successfully mixed, make hydrochloric acid.
+116 [?] Clear. Your trained eye knows that this will make a powerful vitamin... but only if you measure\nthe correct amounts.
+117 [?] Stop now.
+118 [?] You select the blue. What do you want to mix it with?
+119 [?] Red. This will make Purple.
+120 [?] Yellow. This will make Green.
+121 [?] Clear. This will make Blue.
+122 [?] Red. This, you know, will make Jet, an addictive amphetamine-like drug... if you get the correct\ndosages.
+123 [?] Yellow. Before you mix it, you calculate the solution in your head. You know that it will make\nnitroglycerine, an explosive.
+124 [?] Clear. This will make a toxic chemical that is good for nothing but mimicking the effects of\nradiation.
+127 [?] You select the yellow. What do you want to mix it with?
+128 [?] Blue. This will make Green.
+129 [?] Red. This will make Orange.
+130 [?] Clear. This will make Yellow.
+132 [?] Blue. Before you mix it, you calculate the solution in your head. You know that it will make\nnitroglycerine, an explosive.
+133 [?] Red. Your scientific eye realizes this will, if successfully mixed, make hydrochloric acid.
+134 [?] Clear. You know that this will create a weak poison if you continue.
+136 [?] You select the clear liquid. What do you want to mix it with?
+137 [?] Blue, to make blue.
+138 [?] Red, to make red.
+139 [?] Yellow, to make yellow.
+141 [?] Yellow. You know that this will create a weak poison if you continue.
+142 [?] Blue. This will make a toxic chemical that is good for nothing but mimicking the effects of\nradiation.
+143 [?] Red. Your trained eye knows that this will make a powerful vitamin... but only if you measure\nthe correct amounts.
+145 [?] You've managed to create an interesting purple liquid. What do you want to do with it?
+147 [?] Put it in my inventory.
+148 [?] Hmmm. An interesting orange color. What are you going to do with it?
+151 [?] A strong red color. What now?
+154 [?] A sickly shade of green results. What now?
+156 [?] Put it away.
+157 [?] This is an interesting shade of blue. What are you going to do?
+159 [?] Save it for later.
+160 [?] This yellow looks like urine and smells worse. What are you gonna do?
+162 [?] Save it. It might be useful.
+163 [?] Ahh, sweet success. You've manufactured Jet. You could be very popular in New Reno with this.\nWhat are you going to do with it?
+165 [?] Save it to use on some unsuspecting sap.
+166 [?] Uh oh! You've created some weird toxic fume! You catch a whiff of it and you're out flat. You\nfeel like shit.
+167 [?] [DONE]
+168 [?] This stuff looks potent. What are you going to do with it?
+171 [?] Oh no! You mixed it too strong! It eats through the bottle and onto your hand! Ouch!
+172 [?] You've successfully created an explosive formula!
+175 [?] A jiggle here, a joggle there, and... uh-oh... BOOM!
+176 [?] Oh no! You idiot! You've just swallowed an explosive formula!
+177 [?] You feel a little funny. No, you feel a lot funny. In fact, you feel like your heart is\nspeeding up and the world is slowing down and you don't know what's happening and can't someone help\nyou because you don't know what this is oh no look out! AAAAAAH! YOU'RE FREAKING OUT!!!
+178 [?] You grimace at the taste and then realize that it's burning you all the way down. Ouch. OUCH.\nOUCH!! It's breaking apart your insides!
+179 [?] It's a little chalky, but you manage to choke it down. Oddly, you feel a little better now.
+180 [?] Ahh, what the hell. Despite the looks of it, you down the nasty brew. You immediately begin\nspitting and gagging.  You've been irradiated!
+182 [?] Well... all right. Reminiscing of the things you drank as a child, you tilt the\nbottle back and let it flow. Your stomach knots up as the fluid hits it. You feel like you've just\nbeen stung by a radscorpion.
+183 [?] Hey, it looks like water, so it must be as good, huh? As soon as the stuff hits your throat,\nyou realize you've made a mistake. This stuff BURNS. You're in pain for a long, long time.
+184 [?] A little of this, a little of that... wait a second... why is the bottle smoking... what's going\nwrong? OH NO! The bottle explodes in your face!
+185 [?] You mix the stuff together gleefully, hoping you've created the right mix of chemicals. Then\nyou sit and wait for your payoff. And you wait. And you wait. The liquid turns to a dull, sludgy\nbrown. It's wasted.
+186 [?] You've managed to create a potent vitamin. What do you want to do with it?
+189 [?] You've created a toxin! All right! What now?
+192 [?] You have successfully created a formula that simulates the effects of radiation poisoning. What\nwould you like to do with it?
+### hd3sdesk |  =  | пол по прототипу: ?
+102 [D] A modest computer rests atop a well-maintained desk.
+150 [D] You successfully planted the forged anonymous letter and a plastic explosive device inside the 3-Some office.
+151 [D] This appears to be a simple computer likely utilized for 3-Some Caravan's bookkeeping purposes.
+152 [D] It's not broken so there's nothing to repair.
+153 [D] It doesn't seem to be trapped.
+200 [N] [A computer sits atop the desk, powered off.]
+201 [P] [Place the forged anonymous letter and plastic explosive inside the desk drawer.]
+202 [P] [Activate the computer.]
+203 [P] [Leave it alone.]
+230 [N] [A welcome message on the screen reads,] "Welcome to the 3-Some Caravan Company Database. Please state your query."
+231 [P] [Enter "safe combination"]
+232 [P] [Exit]
+260 [N] "Please enter the correct password to proceed."
+261 [P] [Enter "Kikazaru Iwazaru Mizaru"]
+262 [P] [Enter "Mizaru Iwazaru Kikazaru"]
+263 [P] [Enter "Iwazaru Kikazaru Mizaru"]
+264 [P] [Enter "Mizaru Kikazaru Iwazaru"]
+265 [P] [Enter "Iwazaru Mizaru Kikazaru"]
+266 [P] [Enter "Kikazaru Mizaru Iwazaru"]
+267 [P] [Enter "password"]
+268 [P] [Enter "12345"]
+269 [P] [Enter "fearsome threesome"]
+290 [N] "Incorrect password entered. Intruder alert!"
+291 [P] Oops!
+320 [N] "Password accepted. The answer to the query 'safe combination' is '67 - 91 - 13'."
+321 [P] Nice!
+### hd3sgrd | 3-Some Caravan Security Guard = Охранник каравана «3-Some» | пол по прототипу: ?
+100 [D] You see a security guard.
+101 [D] You see a security guard working for the 3-Some Caravan Company.
+102 [D] You see a HUGE security guard. He's wearing a nice suit and looking at you suspiciously.
+103 [F] The bosses are inside.
+104 [F] You here for the next caravan run?
+105 [F] Keep walking.
+106 [F] I bet I could take a Brotherhood Paladin all by myself. But not Vinnie.
+107 [F] Welcome to the 3-Some Caravan Company.
+108 [F] Got business here?
+109 [F] Hoover Dam... all in all, a really cool town.
+110 [F] Put in a good word with the boss for me?
+111 [F] Uh, is there a problem?
+112 [F] Enzo's inside. Don't talk to me.
+113 [F] I'm not built for those long caravan runs.
+114 [F] Try not to make any trouble.
+115 [F] Don't make any trouble for us, we won't make any trouble for you.
+116 [F] Caravans come under regular attacks.
+117 [F] I really hope Guido doesn't put me on the next caravan.
+118 [F] We're much better than Crimson Caravan. Don't do any work for them.
+119 [F] You oughta think about working with us. We need someone like you here.
+120 [F] Don't be stupid and we'll get along.
+121 [F] Just between us, Vinnie scares me sometimes.
+122 [F] Pssst! The bosses were known as the Fearsome Threesome back in Shady Sands. Be mindful when around them.
+123 [F] It's hot in this suit but our professional image is way more important. That's what Enzo says.
+150 [+/F] I give up! Don't you worry, I'll disappear from this town for good.
+200 [+/F] You better secure that weapon right NOW.
+201 [+/F] You better stop that sneaking around shit right NOW.
+202 [+/F] I warned you, fool!
+203 [+/F] You're up to something!

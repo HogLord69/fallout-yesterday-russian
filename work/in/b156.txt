@@ -1,0 +1,568 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Angela=Анджела; Back=Назад; Can=Банка; Carmichael=Кармайкл; Croz=Кроз; Deal=Сдать; Don't=Не пасс; Even=Чёт; Good=Хорош; Leave=Выйти; Level=Уровень; Magik=Мэджик; Mechanic=Механик; None=Нет; People=Люди; Robots=Роботы; Security Hub=Центр безопасности; Service Level=Технический уровень; Start=Старт; Still=Самогонный аппарат; The=Автомобиль; Warden=Начальник тюрьмы; Welcoming Committee Director=Директор приветственного комитета; Well=Колодец; You=Вы
+### tbmagik | Magik = Мэджик | пол по прототипу: ?
+100 [D] You see a greasy man.
+101 [D] You see Magik, a criminal.
+102 [D] He looks like he's in charge.
+200 [+/F] Leave me alone.
+201 [+/F] I haven't been near her, I swear it.
+202 [+/F] I ain't saying nothing.
+203 [+/F] Just get out of here.
+204 [+/F] What's your problem?
+205 [+/F] I said I ain't been near her, now leave me be!
+230 [+/F] Came back, did you? Well this time I'm waiting for you!
+231 [+/F] Die, shithead!
+232 [+/F] Die!
+260 [F] Mmmn... zzz...
+261 [F] Zzz... mmm... right there...
+262 [F] Zzz... precious...
+263 [F] ZzzZZZZzzZZzz...
+290 [+/F] Guh? Hngh...
+291 [+/F] Uh? Hhmm... zzz...
+292 [+/F] Ggh... Zzz...
+320 [+/F] Wha? Who's there?
+321 [+/F] Get out! Get out you piece of shit, get out!
+322 [+/F] I'll kill you, you son of a bitch! Come here!
+323 [+/F] I'll rip your eyes out and spit in the sockets!
+324 [+/F] You're dead! You hear? Next time, you're a dead man!
+350 [F] Can't you idiots work any faster?
+351 [F] Mmm... smells like success.
+352 [F] You! Work harder!
+353 [F] Are you trying to put me out of business?! Work!
+354 [F] Good help is hard to find.
+355 [F] Hogg better come up with the goods next time.
+380 [F] When I catch that son of a bitch...
+381 [F] Oh he'll pay alright. He'll pay. He'll pay with his blood.
+382 [F] Thinks he can just steal from me? From ME?!
+383 [F] ... and then I'll cut him, and I'll slice him and I'll cut him some more...
+410 [F] Come back tomorrow.
+411 [F] We start work again in the morning.
+412 [F] You can keep working if you want, but I ain't paying you for it.
+413 [F] We're closed.
+440 [+/F] There's no place for you here.
+441 [+/F] You drag your knuckles somewhere else now, y'hear?
+442 [+/F] Are you lost?
+443 [+/F] The door's right over there.
+444 [+/F] Someone should put this idiot in a circus.
+500 [N] Then I hope you remember where the exit is.
+501 [P] [END]
+530 [N] Yeah?
+531 [N] Damn. Not every day we get something as precious as you in here. You looking for something?
+532 [P] I'm looking for Magik.
+533 [P] Nothing. Goodbye.
+534 [Pd] Hello little boy. What is your name?
+535 [Pd] [Wander off]
+560 [N] Congratulations, you found him. Who the hell are you?
+561 [N] That's my name. I'm surprised you didn't know it already. And who might you be?
+562 [+/P] Call me
+564 [P] My name is not important.
+590 [N] You think I give a shit what your name is? Just tell me what you want.
+591 [N] And precious little name and all. What can I do for you?
+592 [P] I'm looking for work.
+593 [P] I wanted to ask you some questions.
+594 [P] Maybe you'll remember my name when I carve it into your forehead.
+595 [P] Nothing for now.
+620 [N] You got that right. What do you want?
+621 [N] If you say so, precious. What can I do for you?
+650 [N] Yeah, what the fuck do you want?
+651 [P] I'm here for a job.
+652 [P] Hey, I heard you got robbed.
+653 [P] Just passing through. See you around.
+680 [N] This ain't a clubhouse, son, this is a place of work. If you ain't pitching in you should pitch out, if you get me.
+681 [N] This ain't a clucking circle, precious, this is a place of work. If you ain't pitching in you should pitch out, if you get me.
+682 [P] I want a job.
+683 [P] I have some questions for you.
+684 [P] I have some questions about Angela's death.
+685 [P] Sorry, wrong cell.
+686 [+/P/Pd] Huhh!
+687 [+/Pd] needs a job.
+710 [N] Didn't expect to see you here again. Did you like it so much the last time?
+711 [N] Well I'll be. Didn't expect to see you here again, precious. Was it so much fun the last time?
+712 [P] I need a job. Any openings?
+713 [P] I wanted to ask you something.
+714 [P] I had some questions about Angela's murder.
+715 [P] Just passing through. Bye.
+716 [Pd] Magik has a job?
+717 [Pd] Bye!
+740 [N] Is she coming? Angela?
+741 [P] I haven't spoken to her yet.
+742 [P] She told me she isn't interested.
+743 [P] Hold that thought, I'll be right back.
+770 [N] You want a job? Here?
+771 [P] Is that a problem?
+800 [N] Hey, I never turn down a pair of hands. I got a job for you, but you don't look like the type.
+801 [P] What type is that?
+802 [P] Tell me about the job.
+803 [P] You're right, this place is beneath me. I'll show myself out.
+830 [N] Just look at these idiots outside. They can't even tie their own shoes. Only reason they're here is they're too stupid to "clean." You don't exactly fit in.
+831 [P] You should show your friends a little more respect.
+832 [P] I'm not above getting down and dirty. Tell me about the job.
+833 [P] I'll think about it and get back to you.
+860 [N] No, son. You'll do it for ten, or you won't do it at all.
+861 [N] No, precious. You'll do it for ten, or you won't do it at all.
+862 [P] Ten it is. I'll get started.
+863 [P] You're about to lose a valuable asset here. What does another ten caps mean to you?
+864 [P] I guess this is goodbye then, Magik.
+890 [N] Every cap means as much as every other cap, that's rule number one. And with you I'm losing nothing I want. Move it.
+891 [P] I really need this job. I'll do it for ten.
+892 [P/Pd] [Leave]
+920 [N] Everybody starts the same, even fancy new folk like you. Just scoop all the stuff you find are abandoned, and then bring it to me. You'll get ten caps a day. Get to work.
+921 [N] Everybody starts the same, even a precious thing like you. Just scoop all the stuff you find abandoned, and then bring it to me. You'll get ten caps a day. You want it? Get started.
+922 [P] I'm on it.
+923 [P] A whole day's work for ten caps? I want twenty, not a cap less.
+924 [P] Wow, it just hit me I'd be stealing stuff for you. Not collecting anything "abandoned." I quit.
+950 [N] Lucky for you there's a "Shiva" spot that just opened. This silly bitch cut her thumb off today, she's no good to me now. You ever handle a shiv?
+951 [P] Never in my life.
+952 [P] Not really.
+953 [P/Pd] Once or twice.
+954 [P] Plenty of times.
+955 [P] A shiv is the extension of my soul.
+956 [+/Pd] isn't supposed to play with sharp thingy.
+957 [Pd] Shiv makes people cry red from their skin.
+980 [N] Well it's easy. And if you cut yourself up, I can always get someone else. Pays 20 caps a shift. Interested?
+981 [P] I'll do it.
+982 [P] Not in the least. Goodbye.
+983 [Pd] Interested.
+984 [+/P] likes his old job more.
+1010 [N] Maybe you'll leave with all your fingers. Pays 20 caps a shift. Interested?
+1011 [P] I think I'll stick to collecting.
+1040 [N] Good. So, you're a "Shiva" now. Congratulations. Here's the tool of the trade. You just approach others, make sure they see you can handle it and ask them if they have any possession they don't need but you might find useful. Simple. Just watch what everybody else does, you'll pick it up.
+1041 [P] A "Shiva?"
+1042 [P] OK. I'll do my best!
+1070 [N] You sure about that? If you won't get the chance to pass this up again.
+1071 [P] I wouldn't want to miss out. I'll take the promotion.
+1072 [P] I'm sure. I'm more suited to collecting work.
+1073 [+/Pd] want job with sharp thingy.
+1074 [+/Pd] want play only find abandoned thingy.
+1100 [N] Right. Wait, what? Fuck it, who cares, you wouldn't be the first. Pays 20 caps a shift, you in?
+1101 [P] I'm in.
+1102 [P] I'm out. As in leaving. Now.
+1103 [P] Yeah!
+1104 [+/P] like find abandoned thingy more.
+1105 [P] Out! Side! Outside! Bye!
+1130 [N] I knew you wouldn't last, but hell if you ain't a bigger pussy than I thought. Get lost, son, you can't handle it.
+1131 [N] I knew you wouldn't last, precious, but hell if that wasn't quick. Guess a girl like you ain't cut out for a man's work after all.
+1160 [N] Sure, it says here I'm short one no-good lazy asshole. If I remember, you about fit that description.
+1161 [N] Sure, I got space for you. But you didn't quite cut it last time, if I remember.
+1162 [P] Yeah, about the last time... Let me explain.
+1163 [P] Forget it, I'm not working for you.
+1164 [+/Pd] very unlucky last time. Lucky now.
+1190 [N] Save it, I could give a shit. If they got more than seven fingers, they're good enough to work for you. That's rule two.
+1191 [P] You won't be sorry.
+1192 [+/Pd] has eleven! Wait... one...
+1220 [N] You know the drill. Start inspecting the cell blocks.
+1250 [N] You know the drill. Grab a shiv and start negotiating with other prisoners.
+1280 [N] Let's just take a look... Hmm.
+1281 [P/Pd] [CONTINUE]
+1310 [N] But since I know you ain't exactly reliable, you got to pay something I call the Trust Tax. Pay's down to 8 caps.
+1311 [P] I can live with that.
+1312 [P] What? Ten was bad enough, no way I'm doing this for eight.
+1313 [+/Pd] tries harder this time.
+1314 [Pd] Nounounou! Byebyebye!
+1340 [N] Last I checked I was in charge of this operation, which also means I own every dipshit working for me. You got a problem? That's why I put a door in.
+1341 [P] Careful. An attitude like that can get a man killed.
+1342 [P] It was just an observation, it didn't mean anything. Tell me about the job.
+1370 [N] That's what I like to hear. Now get to work. And don't let me catch you slacking off.
+1371 [P] I'll make you proud.
+1372 [P] Don't worry, you won't catch me.
+1400 [N] Took my whole time here, but this here operation runs slicker than pigshit. I buy my stuff straight out of the cell blocks, clean them, pack them up and send them out the other door at twice the price. And no waste - I even got a guy who buys the junk from trashcans.
+1401 [P] Who do you sell your stuff to?
+1402 [P] Who would want to buy junk from you?
+1403 [P] Let me ask you something else.
+1430 [N] You never been to Hoover Dam? What, did you just fall from the sky yesterday? Give me your Pip-Boy, I'll show you. [He marks the location on your map]
+1431 [P] Thanks. Can I ask you something else?
+1460 [N] No idea and don't care really. They get rid of my trash and pay me for the privilege, and when a deal's that sweet you don't ask questions. All I know's they ain't from around here.
+1461 [P] Where can I find these people?
+1490 [N] Anyone who wants it. A lot of prisoners always need something the robots won't give them. When I remember how things were in Hoover Dam, back in the day, a tear almost forms in my eye.
+1491 [P] Hoover Dam? Where's that?
+1492 [P] Who do you sell the junk to?
+1493 [P] Let me ask something else.
+1520 [N] Can't tell you for sure. It's always someone else. They work down in the factory, they don't say where it goes or why they need it. But anything going anywhere goes the Security Hub, you could start looking around there. Security Hub is our Hoover Dam.
+1521 [P] Can you give me something more to go on? A name?
+1550 [N] I don't see why I should. I got a good thing going here, I don't need anybody wading in and messing things up.
+1551 [P] You'll be sorry if you don't.
+1552 [P] No reason, I'm just curious.
+1580 [N] Well go be curious somewhere else. This is a place of business.
+1610 [N] What? Hey, whatever those guys are mixed up in, it's got nothing to do with me. The guy I made the deal with called himself the Mechanic. That's all I know.
+1611 [P] Thanks. Let me ask you something else.
+1612 [P] That's all I needed to know. Goodbye.
+1640 [N] Lots of us came here from the outside, but some were born here. Word is, not long after the bombs is when this hotel started filling in with "guests" from all parts of the wasteland. Many robots help run the place. Some prisoners had nightmares about a big one that abducted them. Don't know much about that. Been living here ever since I was abducted 15 years ago.
+1641 [P] Tell me about the Welcoming Committee Director.
+1642 [P] What is there to do for fun around here?
+1670 [N] Robb's daughter. She's all grown up now, ain't a man in Tibbets who wouldn't want to do dark things to her, oh boy.
+1671 [P] Sounds like a real looker.
+1672 [P] Let me ask you something first.
+1700 [N] Just tell her I got no plans for tonight. If she wanted to come up here and talk about our future, I'd like that.
+1701 [P] I'll pass it on if I see her.
+1702 [P] I won't help you defile an innocent girl. Forget it.
+1730 [N] I owe you one. And once you've been around a while, you'll find out that's a good thing.
+1760 [N] Is that what you think? You've got me all wrong, son, all wrong. So unless you plan on picking up some stuff for me, I think it's time you moved your ass elsewhere.
+1761 [N] Is that what you think? You've got me all wrong, but I've seen that look before, you ain't changing your mind. I think it's time you moved on, precious. No good to nobody around here.
+1790 [N] WCD? He's one of those "die for the cause" retards, you know, robotic brain's all fucked up from something. But he ain't in charge, the Warden runs the place, or so he says. If you ask me, the only thing he has control over are those lower levels they're holed up in. Us out here, we run things for ourselves.
+1820 [N] Most folk end up in the Atom bar, it's the closest you'll get to a real bar in this place. The beer tastes like scorpion piss, but what can you expect? It's worth for the scenery. That Angela is a fine piece of ass, no doubt about it.
+1821 [P] Tell me about Angela.
+1850 [N] You want to know about me? Just look around you. Everything you see - that's me.
+1851 [P] Impressive. You must be one of the richest people around.
+1852 [P] I'm not sure I understand. All I see is a pawn shop owner who steals and underpaid thugs.
+1853 [P] Let me ask about something else.
+1880 [N] Pretty damn near, that's for sure. The only one making as much as me is the old Warden. And he wouldn't be doing nearly so well if it wasn't for Vault-Tec and me selling stuff so his factory slaves can spend their caps on something.
+1881 [P] Why do you treat your workers so badly?
+1882 [P] Tell me about the Warden.
+1910 [N] That's right. Free stuff I'm reselling, hungry customers and the guy who got rich.
+1911 [P] Do you ever feel guilty?
+1912 [P] Sounds like you're at the top of the food chain around here.
+1940 [N] You see anyone forced into this? You see anyone here who didn't choose to be? Hell, if it weren't for me, half these monkeys would turn up face down in a month. If you got a problem with the way I run my business, you can take it someplace else.
+1941 [N] You see anyone forced into this, precious? Anyone here who didn't choose to be? Hell, if it weren't for me, half these monkeys would turn up face down in a month. If you got a problem with the way I run my business, you can take it someplace else.
+1942 [P] Can I ask you something else first?
+1943 [P] I'll show myself out.
+1970 [N] He runs the biggest prison I've ever been in, that's a fact. Not in the best of health, so I've heard. If you can say that for a robot, you know. He'll probably hand it all over to one of his bots before he snuffs it. But that's just a theory of mine.
+2000 [N] Ask already, we're getting older here.
+2001 [P] Tell me about yourself.
+2002 [P] I want to know about your business.
+2003 [P] What can you tell me about Tibbets?
+2030 [N] Just get on with it, alright? I got things to do.
+2031 [P] Tell me about your business.
+2032 [P] Tell me about Tibbets.
+2060 [N] Of course I got a fucking job for you, I always got jobs. But pay's half, courtesy of that son of a whore who robbed me. Still want it?
+2061 [P] Sure.
+2062 [P] The pay was bad enough before, now it's just slavery. I'm out.
+2090 [N] It's not a secret. And when I catch whoever did it and put a big fat fucking hole in his head, that won't be a secret either!
+2091 [P] Any idea who it was?
+2092 [P] Are you still hiring?
+2093 [P] I sure hope you catch him... or her. See you around.
+2120 [N] I got a million ideas! Some punk's kid, maybe a bunch of them. Maybe one of these lazy dipshits thought he could help himself to overtime, or maybe one of those fucking junkie fucks needed a fix. Hell it could be even you!
+2121 [P] If you calm down, I might be able to help.
+2122 [P] I hope you catch whoever it was. Are you still hiring?
+2123 [P] Sounds like you've got some interesting theories. I'll leave you to it.
+2150 [N] You got balls, son, threatening me in my own damn cell. Now get the hell out before someone cuts them off and feeds them to you.
+2151 [N] You got nerve, precious, threatening me in my own damn shop. And if you do it again, I'll cut your tongue out. Now fuck off.
+2152 [P] Fight me!
+2180 [N] So why are you hanging around here? When you say you'll do me a favor, you don't come back until it's done.
+2210 [N] Then do it. The Angela I'm talking about isn't supposed to say no. I know she wants it, she's just teasing me.
+2211 [P] I think you may have misread the situation.
+2212 [P] I'll go and talk to her again.
+2240 [N] What? That's what she said? You sure you heard her right? Did you even get the right girl?
+2241 [P] It was her, trust me. Not interested.
+2242 [P] I'm fairly certain. I could go back and check.
+2270 [N] That ain't right. No, no, that ain't right at all. What's wrong with that bitch? Leading me on like that, then spitting in my face? She better have a damn good explanation why I wasted my time on her.
+2271 [P] I don't think she's the problem.
+2272 [P] It's not personal. I think she's gone off men in general.
+2273 [P] Nothing's wrong, she just needs time to think.
+2274 [P] Not my problem. I'll let myself out.
+2300 [N] Oh that's what I did, is it? Is it? You just tell me what you know and I don't, we'll see who's missing what.
+2301 [P] Try this: she's into robots.
+2302 [P] Have you looked in a mirror lately? Or ever?
+2303 [P] She's at a difficult stage in her life. She just needs to think.
+2330 [N] And just what are you saying by that?
+2331 [P] She's young and beautiful. Your face terrorizes small children. It's not a match.
+2332 [P] Look at yourself, Magik. You're pathetic. What would she see in you?
+2333 [P] You're way too old. She's better off with someone her own age.
+2360 [N] Take it from me, she still wants it. They all do, they're just scared to show it. And I know she's stubborn, but I gave her everything she asked for. Now it's time I get what's mine.
+2361 [P] I'm just telling you what she told me.
+2362 [P] She's a lot more than stubborn. She's into robots.
+2363 [P] She doesn't belong to you, Magik. Just back off.
+2390 [N] What's to think about? Magik wants to see you, you go see Magik. That bitch has been dancing around me for weeks, I'm starting to lose my patience.
+2391 [P] She's young and confused. She just needs time to get her life together.
+2392 [P] Magik. Listen. It's not happening. It's never going to happen.
+2420 [N] Don't feed me that. I've had better than her, younger too. I get around to every woman in this prison, and you know it ain't on looks alone. What counts around here are caps, and that's what I got a lot of.
+2421 [P] Not everyone can be bought.
+2422 [P] Just give her time, I'm sure she'll come around.
+2423 [P] Maybe she's put off by the freakish pervert thing.
+2450 [N] You talk that shit because you like the smell, son? Or did you piss your momma off and she dropped you? Because I'll tell you here and now, everybody got a price. And I can pay hers, so what's the problem?
+2451 [P] The problem is in your head. Why can't you accept it?
+2452 [P] The problem is she doesn't like men. Any of them. At least those not assembled in a factory.
+2453 [P] The problem is I don't want you anywhere near her.
+2480 [N] You don't look like you're kidding me.
+2481 [P] It's true. She told me herself.
+2510 [N] Well I gave her time. I gave her a whole bunch of time, and she's still shying. So cut the shit and tell me whatever it is you ain't telling me.
+2511 [P] I've told you what she told me. That's all I know.
+2512 [P] Angela just doesn't like men. Any men. At least those that aren't robots.
+2540 [N] Those her words or yours? Because I've known her a lot longer than you, and I know she was willing back then. So what's changed? What are you hiding from me?
+2541 [P] I'm not hiding anything. I'm telling you what she told me.
+2542 [P] Angela's... different.
+2543 [P] The only thing I'm holding back is the urge to kick your teeth in. Just leave her alone.
+2570 [N] Something stinks in here, and it ain't me or my toilet. I can tell a man when he's lying, and you're sure as hell doing it right now.
+2571 [N] Well something stinks in here, and it ain't me or my toilet. I paid plenty of women to lie to me, so I can tell when you're doing it right now.
+2572 [P] You're lying to yourself, Magik. She's not interested, and she never was.
+2573 [P] You want the truth? Angela's into robots. That's it.
+2574 [P] I'm through talking. Just leave her alone or you'll regret it.
+2600 [N] What? Wait, are you saying.... is she insane? What the fuck is wrong with that bitch?
+2601 [P] What can I say, it is what it is.
+2602 [P] No, she's sane. She just feels a robot resembling a human would protect her better. And wouldn't cheat on her.
+2603 [P] Rejecting you doesn't mean she's crazy.
+2630 [N] So you're defending her now? What the hell is that?
+2631 [N] What, you're her mother now? What the hell is that?
+2632 [P] Angela made her choice, and it wasn't you. Move on.
+2633 [P] I'm looking out for her best interests.
+2634 [P] *That* is the last warning you get. Leave her alone.
+2660 [N] So you're the guy, huh? I send you over there to do a favor for me and now you're fucking my woman? Is that it?
+2661 [N] She needs some bitch like you to protect her? You two starting a sisterhood or something?
+2662 [P] Right. So if you want her, you'll have to get through me.
+2663 [P] Exactly. So stop wasting your time. And she's not into men at all. She's into robots.
+2664 [P] It's got nothing to do with me. You missed the point.
+2690 [N] She's got her dad for that, she doesn't need you.
+2691 [P] She made her choice and you fell short. Live with it.
+2692 [P] I'm done talking. Leave her alone or I'll make you wish you had.
+2720 [N] Don't try that tough guy shit on me, it won't work. What do you think you can do to me? I could get any one of my fuckers to kill you just for overtime.
+2721 [N] Don't try that hard bitch shit with me precious, it doesn't work. What do you think you can do to me? I could get any one of my fuckers to kill you just for overtime.
+2722 [P] If you leave her alone, I'll give back all the money I stole.
+2723 [P] I need a second to snap your neck, sooner than they can reach me. Ready to give it a test?
+2724 [P] Fine, I'll tell you the truth. She's into robots. That is, robots that look like humans.
+2750 [N] You asked for it. And when you get to hell, you tell them who sent you.
+2751 [P] [Wait]
+2752 [P] [Attack]
+2753 [P] Alright, you caught me. I was bluffing.
+2780 [N] [Magik shouts at his workers] First one of you to kill this piece of shit gets a whole week of overtime! [The male thug responds first] Uh... maybe not. [The female thug replies] Not worth my life. Maybe if I was bigger. [The male thug runs in and attacks] Raaaaaagh!
+2781 [P] [Send him flying back in one hit]
+2810 [N] I knew you were a pussy. Now you tell me what the hell's wrong with Angela and you get to walk out in one piece.
+2811 [P] She's into robots. Robots that look like humans. That's the secret.
+2812 [P] I have no idea. You'll have to ask her.
+2840 [N] Uh...
+2841 [P] You were saying?
+2870 [N] Sure, of course, no problem. Forgotten her already. And hey, you know I was just kidding about all those things I said, right? She got under my skin for a minute, but there's no problem. None, not at all. It's all over with.
+2871 [P] I'm going. You hope you never see me again.
+2900 [N] Please... Heh... just don't kill me, alright? I'm begging you here. I'm all talk, you can see that. So why don't... oh god... Let's just... Why don't we all calm down, okay? Let's just calm down and forget about this.
+2901 [P] I'll forget about you. You forget about Angela.
+2902 [P] Sorry Magik, you can't unring the bell. This is the end for you.
+2930 [N] Hey... uh... Don't kill me. Please?
+2931 [P] Again. With conviction this time.
+2932 [P] That'll look great on your epitaph. Lights out, Magik.
+2933 [P] That was a warning. Stay away from Angela.
+2960 [N] So that was it all along. Damn it! That little whore had men queuing up around the block with their dicks in their hands, now she's into robots?
+2961 [P] Just keep it down. Not many people know.
+2962 [P] Great, now you know. I'm getting out of here.
+2990 [P] Can you hear alright? I said she's into ordinary men.
+2991 [P] Great, now you know. Bye.
+3020 [N] Are you fucking kidding me? Everybody needs to know. You know how much caps guys throw at her? She thinks she can just bat her pretty eyes and take it when all the time she's dreaming about an iron rod?
+3021 [P] She only just found out herself. Cut her some slack.
+3022 [P] Fine, whatever. I'm out of here.
+3050 [N] Forget it. That bitch scammed me. Scammed damn near every man in this prison. People are going to know what she's up to.
+3080 [?] Well I'll be. I didn't figure you for the jealous type, son. Like what you saw, did you? Thought you could have her all for yourself?
+3081 [?] Exactly. So unless you want trouble you'll stay away from her.
+3082 [?] No, it's got nothing to do with me. You missed the point.
+3110 [N] But that doesn't make any sense! Those sorts of looks she gave me in the Atom bar, they said one thing! Hell, I knew she was only after my caps! So's everyone else, I don't give a shit. What's she trying to do to me?
+3111 [P] She was earning her a free drink. You saw something that wasn't there.
+3112 [P] I guess we'll never know.
+3140 [N] I saw it in your eyes, precious. Moment I said the word I saw your face agreeing with me. You can't bullshit me.
+3141 [P] Alright, it's true. She's probably nuts. Now you know, keep it to yourself.
+3170 [N] Woah, no you don't. You just stand yourself right there and tell me what the hell this is.
+3171 [P] It's complicated.
+3172 [P] It's never going to happen. Ever. Do you need me to spell it out?
+3173 [P] She's into robots that look like humans. That's the story, and I don't care. I'm going.
+3200 [N] What's complicated? Magik wants to see you, you go see Magik. That bitch has been dancing around me for weeks, I'm starting to lose my patience.
+3230 [N] I know she's got to earn, but... Hell, I had every woman in this prison, why should she be different?
+3231 [P] But she is different. We both know it.
+3260 [N] I guess you're right about that. There's something about her face... those lips. She's pure, you know? Like even the wind never touched her.
+3261 [P] It probably didn't. So why do you want to take that away?
+3290 [N] I don't want her to be like all the others, of course I don't. But... You really think I'd change her?
+3291 [P] She'd never recover. She has to choose for herself.
+3320 [N] When you put it like that... I guess I could wait a few years. She'll be needing my charity soon enough.
+3321 [P] I'm glad you understand.
+3350 [N] I don't buy that shit for a second. You've been lying like a snake since you walked in, don't think I can't see it. So you better tell me whatever it is you know and I don't.
+3351 [P] She's into robots. Happy?
+3352 [P] What I know and you don't could take a while.
+3380 [N] Don't try and smart talk me. Just spill it, or I swear on the bones of my cock-eyed whore of a mother you won't leave here alive.
+3381 [P] She's into robots.
+3382 [P] What are you going to do? Bite my kneecaps?
+3410 [N] If I ain't mistaken, you're supposed to be working right now. Or did you quit?
+3411 [P] The man outside is half-asleep.
+3412 [P] I'm taking a short break.
+3413 [P] You can take this job and cram it up your ass. I quit.
+3414 [P] I'll get back to work.
+3415 [+/Pd] works hard.
+3416 [+/Pd] tired.
+3417 [Pd] What my job?
+3418 [Pd] Me forgot what me do.
+3419 [Pd] Me go back work now.
+3440 [N] He won't be working for me much longer. Now get back to work.
+3441 [P] That's it? Just get back to work?
+3442 [P] I thought you ought to know.
+3470 [N] What, you want a fucking medal or something? Nobody likes a rat, son, not even me.
+3471 [N] What, you want a fucking medal or something? Nobody likes a rat, precious, not even a pretty one like you.
+3500 [N] Your short break is cancelled. Get back to work.
+3501 [P] I just need to get some air.
+3502 [P] Sure thing, boss.
+3503 [+/Pd] very tired. Very tired.
+3530 [N] Did you just quit? Was that just me hearing you quit?
+3531 [P] No, this you hearing me quit. I quit.
+3532 [+/Pd] going to lie down.
+3533 [Pd] Feeling better now. Back to work!
+3560 [N] Sorry to hear that. Now get out before you get thrown out.
+3561 [P] What about my caps?
+3590 [N] Typical. I try to help some loser out and he spits in my eye. Well fuck you too, son, and get the hell out of my cell.
+3591 [N] Typical. I try to help some loser out and she just spits in my eye. Well fuck you too, precious, and you can get the hell out.
+3620 [N] Bottlecaps? Did I not just hear you quit? You get paid when you do the work.
+3621 [P] I didn't finish, but I did work. And I'm going to be paid.
+3622 [P] I didn't know that. I'll get back to work.
+3650 [N] You're a joke. You think I'm gunna pay you to stand around doing nothing and quit? Just get out.
+3680 [N] Alright, shit. I guess you got kids to feed like the rest of them. Take it and get out.
+3710 [N] Alright everybody, that's enough. Line up and find out what you're worth.
+3740 [N] Let's see what you've got... Oh, you worked harder than I figured you would. Here you go, you earned it.
+3770 [N] I call myself an honest man, so I'll pay you, but we both know you didn't earn it.
+3771 [P] What do you mean by that?
+3772 [P] OK.
+3800 [N] Here you go, precious. It breaks my heart to see a pretty thing like you working so hard.
+3801 [P] You might feel better if you paid me more.
+3802 [P] Charming. Goodbye.
+3830 [N] I might not know any of your names, but I know faces. And I've seen more of you entertaining yourself on Service Level than collecting stuff. Don't expect this much the next time.
+3860 [N] Oh I'd love to, believe me. A woman like you shouldn't have to work with her hands. If you come with me, I could let you do a real woman's job.
+3861 [P] I see where you're going with this. No chance. None. Nil. Zero.
+3862 [P] What kind of job?
+3863 [P] I don't think I'm interested.
+3890 [N] It's easy. Real easy. And it pays well. All you have to do is lie back here on my bed. You can even close your eyes if you want to. I can take care of the rest.
+3891 [P] Let's pretend I'm interested. How much are we talking?
+3892 [P] You're a scumbag, and I'm leaving.
+3920 [N] You don't know what you're missing. But you will, one day.
+3921 [P] Don't count on it.
+3950 [N] A beauty like you, I'd say you could name your price.
+3951 [P] Ten thousand.
+3952 [P] Five thousand.
+3953 [P] Two thousand.
+3954 [P] One thousand.
+3955 [P] I have another proposition.
+3980 [N] Even a rich man has his limits, precious. Three thousand.
+3981 [P] Ten thousand. I'm not budging.
+3982 [P] Four thousand, final offer.
+3983 [P] Three thousand. Deal.
+4010 [N] Deal! Let's get started, shall we?
+4011 [P] Just try to keep up.
+4040 [N] Yes?
+4041 [P] You pay me now and I won't wipe the floor with you.
+4042 [P] I leave now, and you sleep alone.
+4070 [N] Well like I said, I got limits. I guess we ain't going to do business.
+4100 [N] Yes! Four thousand I'll pay. Ooh, I love it when they haggle.
+4130 [N] Woah, hang on there kitten, no need to get all fired up. It was just a business proposition. If you won't take it, I know plenty others who will.
+4131 [P] You hit on the wrong girl today.
+4132 [P] You're a pitiful excuse for a man. I'm leaving.
+4160 [N] Do I look scared to you? Do your worst, bitch.
+4190 [N] [Magik is asleep, curled around a large bag]
+4191 [P] [Pry the bag loose]
+4192 [P] [Kill Magik]
+4193 [Pd] [Poke Magik]
+4194 [P] [Slip away]
+4195 [N] [Magik is asleep, curled around a pillow]
+4220 [N] [You slide the bag out of his arms, replacing it with a pillow]
+4250 [P] [Strangle him silently]
+4251 [P] [Crush his skull]
+4252 [P] [Choke him with your hands]
+4253 [P] [Choke him with a pillow]
+4254 [N] [How do you want to murder him?]
+4280 [N] [You tug at the bag, but he only grips it tighter]
+4310 [N] [You pinch Magik's windpipe shut. He thrashes, struggling for air, and eventually goes limp]
+4340 [N] [You take Magik's head in your hands and squeeze. His skull collapses]
+4370 [N] [You cover Magik's mouth with a pillow. He struggles for almost a minute before expiring]
+4400 [N] [You cover Magik's mouth and pinch his nose. His panic only accelerates the process]
+4430 [N] You gotta see her for yourself, you do. She's something else. First time I saw her, you know what I thought? There is a girl I would want to fuck for the rest of my life.
+4431 [P] How... romantic.
+4432 [P] You're a class act, Magik.
+4460 [N] She's the one alright. I even talked to her daddy about taking the vow. Never thought I'd find a girl I'd think about marrying, but there she is. Hey, that reminds me...
+4490 [N] Would you do me a favor? I just need to get a message to her.
+4491 [P] I wouldn't piss in your ear if your brain was on fire.
+4492 [P] What's the message?
+4520 [N] Hey fuck you too, asshole, I was only asking. If you don't want to help, what good is it you being here?
+4550 [N] What, are you nuts? Forget it, I don't even give a damn. Just get out of my cell before you hurt yourself.
+4580 [N] What? It's Magik, shit-for-brains, and I ain't a little boy. I'm the boss around here.
+4581 [+/Pd] Hello Magik Shit for Brains. My name is
+4582 [+/Pd] Boss? Very ugly for a boss.
+4583 [+/Pd] could die from looking at you too long.
+4610 [N] I'm uglier than most, but I got what it takes - brains and ambition. That's why a dummy like you only gets to collect junk off my floor. I'm guessing that's why you're here. You want the job?
+4611 [Pd] Can I have some money now?
+4612 [+/Pd] not supposed to take things from strangers.
+4640 [N] Hah-hah, real funny. You drag your knuckles all the way in here just to drool everywhere, or did you want a job?
+4641 [Pd] Can I have some money?
+4642 [Pd] I can make bubbles with my mouth.
+4670 [N] Not unless you work for it. Just go around the prison, and take anything you find and bring it to me. Easy, right?
+4671 [Pd] How much money will I have?
+4672 [Pd] Why you need stuff?
+4700 [N] Look meathead, I don't have time to play with you. You want the job, you take the job, or else you take that goo-goo shit of yours outside.
+4701 [Pd] How much money will I get?
+4702 [+/Pd] This cell smells like goo goo shit.
+4703 [+/Pd] is going outside.
+4730 [N] The pay's ten caps per shift. Look, see my fingers? Ten caps, one for every finger. Ten caps for you. Still with me?
+4731 [Pd] Yes.
+4732 [+/Pd] needs money, not small man's fingers.
+4760 [N] I ain't paying you in fingers, dummy, 'specially not mine. Look, you work for Magik, he gives you this much money. [He cups his hands together to show you]
+4761 [+/Pd] That is lots of money.
+4762 [+/Pd] accepts.
+4763 [Pd] Do you have any bigger hands?
+4790 [N] Great. Now start looking for stuff and bring it here.
+4791 [Pd] 'K.
+4820 [N] You better be as sneaky as you are stupid, meathead, else I'm just wasting my time here. You work for me, you get what everybody else gets. Not my fault if you can't count that high. Now do you want the job?
+4821 [Pd] Me no want job. Me want money.
+4850 [N] Well a job's just money you gotta sweat for. Last chance now, are you in?
+4851 [Pd] Yes! In!
+4852 [Pd] In where? Who you?
+4853 [+/Pd] go out.
+4880 [N] Son of a... I'm Magik, you god-damned retard, Magik! Now do you want the job, or do you want to get the out of my sight?
+4881 [Pd] Hello Magik You God Damned Reeeeeeeee-tard!
+4882 [Pd] Me want some money please. Thank you. Good night.
+4910 [N] Hell... I never thought I'd meet a man to say this to, but you could be twice smarter than you are now and you'd still be the dumbest shit in this place, and that's too dumb to work for me. Out!
+4911 [N] Hell... I never thought I'd have to say this, but you could be twice smarter than you are now and you'd still be the dumbest shit in this place, and that's too dumb to work for me. Out!
+4912 [Pd] Ug.
+4940 [N] That ain't none of your business. You want this job or not?
+4941 [Pd] Me want a job.
+4942 [Pd] Me want stuff. No! Two stuffs.
+4943 [Pd] Me go out.
+4970 [N] Well well, look who's here. I guess you heard about the little Angela, huh?
+4971 [N] Well well, look who's here. I guess you heard about your little friend, huh?
+4972 [P] That's why I'm here. I have some questions for you.
+4973 [P] I heard about it. It's tragic.
+4974 [P] No, what happened?
+4975 [P] I don't listen to rumors. Or idiots.
+5000 [N] Right. Did I kill her? No. Do I know who killed her? No. Do I give a shit she's dead? You can take a guess at that one. Are we done?
+5001 [P] What were you doing the night of Angela's death?
+5002 [P] You were angry when you found out she was into robots and not you, weren't you?
+5003 [P] She was strangled. She'd have fought back. Any scratches on you?
+5004 [P] Thanks for keeping it short. Bye.
+5030 [N] Seems like someone took it on themselves to right a wrong. Angela got her bitch face smacked in, she's dead.
+5031 [P] You don't seem too upset about that.
+5032 [P] Do they know who did it?
+5033 [P] Where did this happen?
+5034 [P] I'll go check it out.
+5060 [N] Yeah, they caught that drunk Croz. Shame a guy's got to blow up for doing what had to be done.
+5090 [N] Near a tram station. They caught Croz near the body, Carmichael has him locked up in his cell block.
+5120 [N] That's one word for it, sure. Me, I think she got what was coming to her.
+5121 [P] Did you have anything to do with this?
+5122 [P] See you around.
+5150 [N] Hell, son, how am I supposed to know? I don't keep track of which day is which. I was probably right here in my cell.
+5151 [N] Hell, precious, how am I supposed to know? I don't keep track of which day is which. I was probably right here in my cell.
+5152 [P] Bartender said he saw you at the Atom bar that night.
+5153 [P] Were you angry when you found out she like robots?
+5154 [P] Thanks for your co-operation.
+5180 [N] Angry? Sure, I get angry every time some bitch lies to my face. If I got angry enough to kill, there'd be a lot more of them dead than Angela.
+5181 [P] But Angela was special. You wanted to marry her.
+5182 [P] Where were you on the night of her death?
+5210 [N] What sort of question is that? I don't work with my hands, I work with my head. So no, no cuts on me. You check all you want.
+5211 [P] [Check him for cuts]
+5212 [P] I'd rather not. Just tell me what you did that night.
+5213 [P] Were you angry when you found out she was into robots?
+5214 [P] That's all I needed to know.
+5240 [N] Face it, she was a freak. No place in a prison for a girl like that. She had to be locked up by the doctors. It had to happen some time.
+5241 [P] Where did it happen?
+5242 [P] I'll check out what the doctors have to say.
+5270 [N] He said that, did he? Well, he's probably right. Not an unusual place for me to be.
+5271 [P] Convenient that you forgot to mention that. Anything else you're forgetting?
+5272 [P] Bartender also said he saw you talking to Croz.
+5273 [P] That's all for now.
+5300 [N] [He's grubby, but there are no obvious injuries on his body]
+5301 [P] Tell me where you were on the night of the murder.
+5302 [P] When you found out Angela was into robots, how did you feel? Angry?
+5330 [N] I don't like what you're implying. No, nothing else. I went to the Atom, had a few drinks and came back home, to my cell.
+5331 [P] Bartender mentioned you were talking to Croz.
+5332 [P] I'll be back. Your story better check out.
+5360 [N] So I had a few drinks with an old friend, what's it to you?
+5361 [P] What was the money for?
+5362 [P] Croz was angry at Angela, wasn't he? Almost as angry as you.
+5363 [P] That's all I needed. Thanks.
+5390 [N] What? What money, what are you talking about?
+5391 [P] Bartender saw you pay him. It looked like a lot.
+5420 [N] So I get good stuff off Croz, a laser pistol that time, what's the deal? They're hard to get around here, so they don't come cheap. Ask him if you want, that's what the money was for.
+5421 [P] Do you know what I think?
+5450 [N] We both got lied to, so yeah we were angry, we had a right to be. But I don't stick my neck out like that for a girl, any girl.
+5451 [P] Maybe not. Maybe that's what the money was for.
+5480 [N] I don't know what you think I am, but you're wrong. Whatever you got on Croz, I had nothing to do with this.
+5481 [P] We'll see about that.
+5510 [N] Go on then. Say it and get out of here.
+5511 [P] You killed Angela. You followed her out of the bar that night and you killed her.
+5512 [P] You paid Croz to kill Angela. You're too weak to do it yourself, so you got your buddy to do it.
+5513 [P] You're involved, and I'm going to find out how.
+5514 [P] You had nothing to do with this. You're in the clear.

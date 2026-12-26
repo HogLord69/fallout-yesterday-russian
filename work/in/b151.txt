@@ -1,0 +1,551 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Ash=Зола; Bad=Плох; Beer=Пиво; Can=Банка; Danika=Даника; Dead=Мёртв; Doctor=Доктор; Dog=Пёс; Don't=Не пасс; Eando Binder=Эандо Биндер; Earley=Эрли; Eugene=Юджин; Even=Чёт; Fergie=Ферги; Gail=Гейл; Good=Хорош; Green=Зелёное; Hope=Хоуп; Hospital=Больница; Leave=Выйти; Machine=Машина; Mine=Шахта; More=Далее; Officer Robb=Офицер Робб; Officer=Офицер; Robb=Робб; Robots=Роботы; Siren=Сирена; Start=Старт; The=Автомобиль; Warden=Начальник тюрьмы; Waste Disposal=Утилизация отходов; Watch=Часы; Well=Колодец; You=Вы
+### tbdocdor | Old Man = Старик | пол по прототипу: м
+100 [D] You see a tall, elderly man.
+101 [D] You see a gaunt man with piercing blue eyes. He hums to himself and pays you no attention.
+105 [?] There is no answer.
+106 [D] You can't reach him through the force field.
+200 [N] Hm. No. I don't think so. Run along. Go and find whatever it is you're meant to be doing. There's a good soul.
+201 [N] Well. A new face. Forgive the humming. Come, come. Don't mind the field, it's only there to make everyone feel safer. It's been some time since I had anyone to talk to who wasn't a machine. What would you like to talk about?
+202 [N] Forgive the humming, I thought I was alone. Oh. Oh, now you are a surprise. I can see it in your face. There's a mind behind those eyes, and do you know how rare that has become? Rarer than clean water. I have been starving for a conversation worth having, and I do believe you may be the first course I've been served in years.
+203 [N] Ask away. I'm not going anywhere.
+210 [P] What's that you were humming?
+211 [P] Who are you?
+212 [P] What are you in here for?
+213 [P] Huh. You sound like you miss the old world.
+214 [P] Tell me more about New York.
+291 [P] [Leave the old man alone.]
+299 [P] [Ask about something else.]
+225 [P] [Ask about another part of New York.]
+221 [P] The Statue of Liberty?
+222 [P] Times Square?
+223 [P] Central Park?
+224 [P] What about the neighborhoods?
+220 [N] That? Just an old song about New York. She was the capital of the world once, you know. I know every street of her, and there is little else to do in here but walk them in my head. Where shall I take you?
+229 [N] Where to next?
+230 [N] The Statue of Liberty. Whatever you were, wherever you'd fled from, you passed beneath her and you were told: here, you may begin again. They should have listened to her more closely. About who deserves to begin again, and who has forfeited the right. But that... that is an old man's argument with the dead. Never mind it.
+240 [N] Times Square, pulsing day and night. And beyond it, oh... the Empire State, the Brooklyn Bridge, and everywhere the crowds, the millions, each one certain they were the center of the world. I never minded the crowds. A crowd is just potential, waiting. Most of it wasted, of course. Most of it always is.
+250 [N] Central Park. A man could leave the roar of the city and, in ten minutes, find a bench by a quiet lake, and simply... be. That is what I miss the most. The quiet. Green and ordered, with everything ugly kept safely on the other side of the trees. I intend to have it back one day.
+260 [N] Ah, the neighborhoods, that was where she truly lived. SoHo, Chelsea, Harlem, Brooklyn.
+270 [N] Me? Oh, I'm nobody worth the ink. An old researcher. A scientist, when a clever man could still hope to mend the world instead of merely surviving it. Now I am a guest of this charming establishment, like yourself. I don't ask your name and history. I won't burden you with mine. Names are how the small feel large.
+280 [N] In here? A misunderstanding. Isn't it always? A matter of... jurisdiction. Of small men objecting to large ideas, as small men will. The food is dreadful and the company worse, present company excepted, but they do leave me alone with my thoughts. And a patient man can do a very great deal with his thoughts, if no one is watching too closely. Now, shall we talk of happier things?
+290 [N] Miss it? I grieve it. Do you know your Dante?
+226 [P] Could an ordinary man ever walk in a place like that?
+227 [N] In mine? No. Mine is all in my head, and that is one lock in this place they can't open. But you needn't take an old man's word for any of it.
+228 [P] [Step back.]
+7300 [P] Uh, no. Who was he?
+7301 [P] I know him. The nine circles of Hell.
+7302 [N] Forgive me, few do, now. He wrote of a man's journey down through the nine circles of Hell, each deeper than the last. And I have come to think the wasteland is exactly that. An Inferno, and we are all wandering it.
+7303 [N] You do? How rare. And I have come to think the wasteland is exactly that. An Inferno, and we are all wandering it.
+7304 [P] Hmm. Then there's no way out?
+7305 [N] But Dante's road did not end in Hell, you see. It climbed. Out, and up, into Paradise. That is the part everyone forgets.
+7306 [P] How does a man climb out?
+7307 [N] Hell is what you must pass *through* to earn the garden on the far side. The trick, my friend, is having the stomach to keep walking down when everyone around you has stopped to make a home in the fire.
+7310 [P] SoHo?
+7311 [P] Chelsea?
+7312 [P] Harlem?
+7313 [P] Brooklyn?
+7314 [P] And what's left of them now?
+7315 [N] SoHo, all cast iron and cobblestones.
+7316 [N] Chelsea, with its galleries and that lovely elevated garden.
+7317 [N] Ah, Harlem, where the jazz came pouring down 125th Street.
+7318 [N] Brooklyn: the brownstones, and people who knew one another's names.
+7319 [N] Gone now. Ash and glass and things that shamble in the dark. Somebody ought to have protected it. Somebody ought to protect the next one better.
+7320 [P] Then where could I see it for myself?
+7321 [N] There is a public SimTek in the service block, and it has a New York of its own. Not my New York. It shows her as she is now, drowned.
+7322 [P] Have you walked it yourself?
+7323 [N] I could never make myself walk it. But perhaps you should. Perhaps someone ought to look at what we let happen to her, while there is still someone left to look.
+7100 [P] You talk a lot for a man in a cell.
+7101 [N] Do I? Then one thing more. I remember the faces that were ever unkind to me. It passes the time. Now, where were we?
+7102 [P] Fine. Let's talk.
+7103 [P] Nobody cares about your dead city.
+7104 [P] So you got caught. Join the club.
+7105 [N] Caught? No. *Kept*. Caught would mean they understood what they had. They don't. Not yet.
+108 [D] The force field swallows your voice. The console beside it has an intercom.
+109 [F] How disappointing. I believe it's time I made my exit.
+110 [D] The old man has slipped away through the broken vent shaft.
+### tbdog | Abandoned Dog = Брошенная собака | пол по прототипу: ?
+100 [D] You come across a large, rugged dog with a wild appearance.
+101 [D] A dusty and forlorn dog catches your eye, displaying a docile demeanor.
+105 [+/F] *whimper*
+110 [N] Grrrrrr. Woof! Woof! Grrrrrr...
+111 [Pd] Woof, Arf, Arf?
+112 [P] [Locking eyes with the dog] Grrrr! Arrrrrgh! Grrrrrrrr!
+113 [P] Hmm, I bet you sound angry because you want something.
+114 [P] Are you hungry, boy? Let me check if I have a tasty treat to offer you.
+120 [?] Woof! [The dog leaps forward and snatches the jerky from your hand.]
+121 [N] Woof! [The mongrel happily snatches the yummy drymeat.]
+122 [Pd] Mmm, jerky.
+123 [P] Ah, poor thing, you must have been famished. [You pat the dog's head gently.]
+130 [N] Grrr. Woof! Woof!
+131 [Pd] Arf-arf, little doggy. Heh, heh.
+132 [Pd] Bye, doggy.
+133 [P] Apologies, no treats for you today, pup.
+134 [P] Shoo! Get out of here, you darn mutt.
+140 [N] Woof, woof. Woof-woof!
+141 [Pd] Woof, woof? Eru?
+142 [P/Pd] Good doggy, good boy.
+143 [P] You're hungry, aren't you, boy? I bet you'd love some delicious snacks. Let me check if I have something for you.
+200 [?] Woof! *pant, pant, pant... slurp!*
+201 [+/F] Woof-woof!
+202 [+/F] Arf!
+203 [+/F] Arf, arf, arf!
+204 [+/F] [Stares at you lovingly]
+205 [+/F] Woof!
+9800 [Pd] Doggy hungry! Me got meat!
+9801 [Pd] Wait. Me got meat for doggy.
+### tbdoom |  =  | пол по прототипу: ?
+100 [F] RECALIBRATING. RECALIBRATING. RE-
+101 [F] NON-COMPLIANCE. NON-COMPLIANCE. NON-
+102 [F] It's me. It's just me. I sweep this bay. I sweep it every day.
+103 [F] COMPLIANCE ENFORCEMENT.
+200 [?] You walked away. Down in the deep levels, the machines kept counting.
+201 [?] Somewhere below, a door cycled open and shut, open and shut, for no one at all.
+202 [?] Nobody upstairs noticed. Not yet.
+204 [F] ...POWER... CYCLING... CYC-
+### tbdrexle | Dr. Bree = Доктор Бри | пол по прототипу: ?
+100 [D] This woman's face is stern and determined.
+101 [D] Dr. Bree Drexle appears perpetually pissed.
+102 [D] Confidence radiates from this woman, as if she's accustomed to being in control. She regards you with a hint of disdain.
+150 [+/F] Move along. I'm too busy to chat right now.
+199 [+/N] [As you approach, she connects her Pip-Boy to yours.]
+200 [+/N] , how many times do I have to tell you? I can't provide anything without the proper forms.
+201 [P] Please, pretty please? All I need is... ummm... a Super Duper Stimpak!
+202 [P] [Frantically searching your pockets.] I could've sworn it was right here...
+203 [P] I have the forms right here.
+204 [P] Geez, do you always wake up on the wrong side of the bed?
+205 [Pd] You pretty.
+206 [Pd] I got form! I got form!
+207 [Pd] Uh oh. I forgot. I get forms. Bye-bye!
+230 [N] What on earth are you talking about?
+231 [P] Wait, you mean you don't know what it is either?
+260 [N] Ha! Unbelievable! You finally had the form, and you lost it?
+261 [P] Ohgodohgodohgodohgod, Danika will kick my ass!
+262 [P] Shit! Please, you have to help me out!
+290 [+/N] That's very flattering,
+291 [+/N] . Now, do you have the form or not?
+292 [Pd] Uh Uh. But you still pretty. Like bruc flowar.
+320 [N] Wha-? You even filled them out in triplicate!
+321 [P] Bet you thought this day would never come, huh?
+322 [Pd] Me gots forms goods, huhs?
+350 [N] Look, it's nothing personal, okay? I just need the forms. Come back when you have them.
+351 [P/Pd] [END]
+380 [N] Dr. Danika sent you?
+381 [P] Yeah. She asked me to collect a Super Duper Stimpak for her.
+410 [N] Why the hell would I do that?
+411 [P] Come on, Doc. I had it just a moment ago, I swear!
+440 [N] You moron. Come back when you have the damn forms.
+470 [N] Tell you what. We don't have a Super Duper Stimpak, never did. But here are two Super Stimpaks. And when you see her, ask where the fuck she was last night. I waited two hours for that idiot to sort out our inventory, and she didn't even show up!
+471 [P] Whoa, take it easy. I'm sure she had a valid reason.
+500 [N] She better have the best damn reason in the entire universe! If she pulls ANY more of that bullshit, I swear I'll decapitate her with my bare hands...
+530 [N] Okay, let's see. I'm supposed to give you... a doctor's bag. That should be everything.
+531 [P] Thanks, Doctor. See you later.
+532 [Pd] Yughuu! [Hug her.]
+560 [N] Calm down, Romeo. Come back when you have the forms, okay?
+590 [N] Wha...? I... I'll take that as a thank you, I guess.
+591 [Pd] Bye-bye!
+3000 [+/N] , fresh off the intake list, I see. Let me save us both some time. Look, I can't provide anything without the proper forms.
+3001 [P] Geez, did you wake up on the wrong side of the bed? Because I woke up in the wrong prison.
+3002 [N] Ha! Unbelievable! First time you come to my window, you actually had the form, and you already lost it?
+3003 [P] Got it right on the first visit. Bet you don't see that often, huh?
+### tbeando | Eando Binder = Эандо Биндер | пол по прототипу: ?
+100 [D] You see a heavy man.
+101 [D] You see Eando
+102 [D] You see a heavy man wearing glasses. He emits an unpleasant odor.
+200 [F] Can't talk. I'm hurting everywhere.
+201 [F] Got to make my quota for the day today.
+202 [F] Rusty bar goes in, nothing comes out... then you know it's liquified death.
+203 [F] Wish my shift wouldn't start so soon.
+204 [F] A beer'd hit the spot right about now.
+230 [F] Ahhh - that hits the spot.
+231 [F] Have to go back to work tomorrow.
+232 [F] Maybe I should make my own beer... nah.
+233 [F] This is good beer.
+260 [F] How am I going to eat now?
+261 [F] Never thought I'd miss that little goblin.
+262 [F] Maybe someone'll reopen the Waste Disposal.
+263 [F] He wasn't all bad - at least he paid us.
+264 [F] I need a new job.
+320 [N] Hey, how are you doing? You're not from around here, are you? The name's Eando Binder - how about you?
+321 [P] What's that smell?
+322 [+/P] That's a lot of questions. I'm
+323 [+/P] - I'm new here.
+324 [P] I don't have time for this right now. Goodbye.
+325 [Pd] Something stinky! What's that smell?
+326 [+/Pd] Me
+327 [+/Pd] . Hello!
+328 [Pd] Me go bye - me hurry.
+350 [N] What do you want? If the robots catch me chatting while I should be resting for my next shift, I can kiss half my pay goodbye.
+351 [P] Who are you?
+352 [P] What are you doing?
+353 [P] Sorry to bother you. Goodbye.
+354 [Pd] Who you?
+355 [Pd] What you do?
+356 [Pd] Okay. Me go now.
+380 [N] The name's Eando Binder. Listen, I really don't have time for this. If you really want to talk, come to the Atom tonight after my shift finishes.
+381 [P] Will do. Goodbye.
+382 [P] I wouldn't count on it. See you around.
+383 [Pd] Okay. Me see you later.
+384 [Pd] Maybe, maybe not - bye.
+410 [N] What's it look like? I work down in the Waste Disposal. If I deposit enough and don't waste time chatting with random people, I get to eat more that day.
+411 [P] Let me ask you some questions.
+412 [P] I'll leave you to it. Goodbye.
+413 [Pd] Me want to know stuff.
+414 [Pd] Okay, I get it. Bye bye.
+440 [N] Seriously, I can't talk to you right now. Since it looks like you won't leave me alone, let's talk in the Atom tonight.
+441 [P] Maybe I'll see you there. Goodbye.
+442 [P] Don't count on it. See you around.
+443 [Pd] Okay, me see you there. Bye-bye.
+444 [Pd] Maybe, maybe not. We see. Bye.
+470 [N] Hey, what's up? Goddamn, it feels good to get off work. Good company and good beer, my friend - that's what makes life worth living.
+471 [P] Hey, what's that smell?
+472 [P] What do you do for a living?
+473 [P] I hear that. See you around.
+474 [Pd] You good friend. Me go get good beer. Bye.
+500 [N] I can't stop to chat, or the robots will have my balls. I'll be in the Atom tonight if you're around.
+501 [P] What do you do here?
+502 [P] I just want to ask some questions.
+503 [P] Right. See you later.
+504 [Pd] Okay, bye-bye.
+530 [N] Yeah, I guess that'd be me. Hey, if you only had one set of clothes and you worked in Waste Disposal, you wouldn't smell so fresh either.
+531 [P] What do you do around here?
+532 [P] Tell me about the robots.
+533 [P] I guess not. But come on, at least bathe occasionally! Later.
+534 [Pd] You tell me - robots?
+535 [Pd] You too stinky. Me go, come back when you not smell so bad.
+560 [N] Damn! And I thought I smelled bad. You've been working at the Waste Disposal too, haven't you? For some reason, newbies always seem to stink worse in the first few weeks.
+561 [P] Whatever. Tell me about the robots.
+562 [P] At least I won't be working there my whole life. Goodbye.
+563 [P] Shit, yeah, that's nasty. I'm going to wash up. See you later.
+564 [Pd] That's not important. Now, you tell me about the robots in that stink-place.
+565 [Pd] Me not smell - it you who stinky. Me go.
+566 [Pd] Actually, you right - me smell sort of bad. Bye-bye.
+590 [+/N] It's real good to meet you,
+591 [+/N] . Hope you're enjoying Tibbets. It ain't so bad once you get used to it. Anything I can help you with, just ask.
+592 [P] I'll be back if I think of anything. Goodbye.
+593 [Pd] Me not need anything. Me go.
+620 [N] Uh, I work down in the Waste Disposal. It's a shitty job, but it pays. Of course, I spend most of my time in here every night, but... *burp*
+621 [P] Is the Waste Disposal hiring?
+622 [P] Thanks. Good talking to you. See you around.
+623 [Pd] You tell - can I get job at shitty place?
+624 [Pd] Who robots?
+625 [Pd] Urgh, you burp! Me go now.
+650 [N] Robots are always hiring. It takes a special kind of person to put up with their attitude and the working conditions. If you're looking to earn a few caps, go talk to them at the start of a shift. The elevator pass is "SCRUBBA-DUBBA".
+651 [P] Tell me more about the robots.
+652 [P] Thanks for the information. Goodbye.
+680 [N] What can I say? They are miserable, ugly little bastards. They treat the prisoners like shit - if it's bad for us, it's ten times worse for the newcomers.
+681 [P] Why's that?
+682 [P] Are they hiring at the moment?
+683 [P] Sounds like a great company. See you around.
+710 [N] The assholes think that just because they're running the show here, it gives them the right to exploit us as cheap labor. They're always harassing the new employees, offering them a few caps to buy extra meals while at the same time reducing portions of free meals.
+711 [P] And some of you take them up on that?
+712 [P] Hmm. Interesting. Thanks - see you around.
+740 [N] Sure, you've got desperate people here too. Also, some people see this as an opportunity to earn something extra. Funny, like we're ever leaving.
+741 [P] Are you sure it's just for the money?
+742 [P] Oh. That's sad. Thanks for sharing - see you around.
+770 [N] Yeah, I'm sure. Unless someone wants to be exploited just to keep their mind off stuff. There are many damaged people in here. Damn, I'm not sure if that's enough to keep them sane. Like, for example, Earley comes here and buys bad beer for his Challenge contest. He's either mean or cheap. Fucking nasty stories, I know - I'll spare you most of the details. Might write a book one day.
+771 [P] Yeah, thanks for that. See you around.
+772 [P] Maybe you can tell me the whole thing sometime. Goodbye.
+800 [+/N] Hey,
+801 [+/N] . When I told you that story the other night, I didn't expect you to go and disable the boss. Now we've all taken a pay cut, and the robots are twice as much of assholes... thanks a whole lot.
+802 [P] I don't know what you're talking about.
+803 [P] Sorry. Let me give you some compensation.
+804 [P] Not my problem. See you around.
+805 [Pd] Me not do it! Not me!
+806 [Pd] Me sorry. Make friends again - you want money? It present.
+807 [Pd] It no problem! Bye-bye.
+830 [+/N] . When I told you that story the other night, I didn't expect you to run off and kill the bastard. Now I'm out of a job, and so are a bunch of other people. Thanks a whole lot.
+860 [N] Yeah, right. Just a coincidence, I suppose?
+861 [P] Exactly. Later.
+862 [Pd] Me not know what that mean. Bye bye.
+890 [N] What? No, put that away! If the Warden thinks I had anything to do with this, finding a job will be the least of my worries! Go on, get out of here.
+891 [P] Fine. Goodbye.
+920 [N] What? No, put that away! If the boss thinks I had anything to do with this, a pay cut will be the least of my worries! Go on, get out of here.
+950 [+/N] The robots are always hiring. The elevator pass is "SCRUBBA-DUBBA". Listen,
+951 [+/N] - no offense, but I can tell you're a little slow. Nothing wrong with that, but if you work for them, make sure they don't try to cheat you. They like to take advantage of guys like you just to save a couple of extra caps.
+952 [+/N] - no offense, but I can tell you're a little slow. Nothing wrong with that, but if you work for them, make sure they don't try to cheat you. They like to take advantage of girls like you just to save a couple of extra caps.
+953 [Pd] Okay - they not try cheat me. Robots sound bad robots - tell more.
+954 [Pd] Me not slow! Me clever. Bye bye.
+980 [N] What can I say? Robots aren't nice - keeping us locked up and exploiting some of us in the factories is all they care about. The Warden is insane, though, no doubt about it.
+981 [Pd] He crazy? How know?
+982 [Pd] Me no care. Me need money - me get job from robo?
+983 [Pd] Vury-vury odd. Me go.
+1010 [N] Well, I've been here long enough to see that he's lost his marbles. There was a long period when he was convinced that the current year was 2077. It took a long time for the robots to fix him. But the robots also don't seem to know much, or they're not talking. It could be that our Warden is involved in something bigger here. I would love to explore the entire prison and find out its secrets.
+1011 [Pd] Hmmm... Me get job with robos? Maybe me make money and find answers too.
+1012 [Pd] Robos strange out here. Maybe one day I go, robos all normal. Bye bye.
+9500 [+/P] , from cell block 13, born and raised.
+9501 [+/N] . Pull up a stool. Good company and good beer, that's what makes this place bearable. Anything I can help you with, just ask.
+### tbearley | Earley = Эрли | пол по прототипу: ?
+100 [D] You spot a sly-looking character.
+101 [D] It's Earley, wearing a mischievous grin.
+102 [D] He exudes an air of shadiness.
+200 [+/F] I can see clearly now the rain has gone...
+201 [+/F] Blinded by the lights...
+202 [+/F] I'm stumbling around in the darkness...
+203 [+/F] Who turned off the lights? I can't see a thing!
+230 [F] 3,000 caps up for grabs!
+231 [F] Get your hands on free money!
+232 [F] The deal of the century awaits you!
+240 [+/F] You've ruined everything!
+241 [+/F] Cheater! I can spot one from a mile away.
+242 [+/F] I've lost my fortune! *sob*
+243 [+/F] Fuck my life!
+244 [+/F] Now I have to start from scratch!
+250 [+/F] Leave me alone!
+251 [+/F] I'm keeping my eye on you.
+252 [+/F] *glares angrily*
+290 [N] Why, howdy there, stranger! New in these parts of Tibbets, ain't ya? Folks around here call me Earley! So tell me, did ya step right up for the Spectacular Challenge, or are ya just sauntering through on this fine day?
+291 [N] Well, well, well, if it ain't a sight for sore eyes! Not every tick of the clock brings a splendid rose like yourself through my humble cell block. What brings you 'round, might you be yearning for the legendary Earley's Challenge, or are you simply hankering for some good ol' fashioned chinwag?
+292 [+/P] I'm
+293 [+/P] , and I know all about your "Challenge", Mr. Earley.
+294 [+/P] Pleasure to meet you, Mr. Earley. I'm
+295 [+/P] . You mentioned some kind of Challenge?
+296 [+/P] Hey there, I'm
+297 [+/P] . I was wondering if I could ask you a few questions?
+298 [P] Actually, Mr. Earley, I don't have time for a Challenge or a chat right now.
+299 [+/Pd] Me
+300 [+/Pd] . Challenge is bad.
+301 [Pd] Me like Challenge. What must I do?
+302 [+/Pd] . Want to talk.
+303 [Pd] Me go.
+320 [+/N] Ah, if it ain't my ol' chum
+321 [+/N] ! Ready to dance with lady luck again, are ya? Craving another whirl with my captivating game of wonders, aren't you?
+322 [P] I'm confident I can succeed this time, Mr. Earley.
+323 [P] Actually, not at the moment. Can I ask you a few more questions?
+324 [P] No, I'm in a hurry. Goodbye.
+325 [Pd] Me drink lots this time. Get beer.
+326 [Pd] Just talk, m'kay?
+327 [Pd] Bye.
+350 [+/N] So, what's tickling your curiosity today, friend? Got a burning question you're hankering to ask,
+352 [+/N] And how about you? You're here for a bit of lively banter, ain't ya, sweet
+353 [P] Can you tell me about Tibbets?
+354 [P] What's happening around here?
+355 [P] What is it that you do, Mr. Earley?
+357 [P] I'll come back later for a chat. Goodbye.
+358 [Pd] What in Tib-bits?
+359 [Pd] What happening here?
+360 [Pd] Who are you?
+362 [Pd] Me leave.
+380 [N] Tibbets, eh? Well, ol' Earley knows as much about it as any caged bird in this coop. Nothin' too fancy, just safe as houses.
+381 [P] Can I ask you something else?
+382 [P] Alright, thanks for the information. Goodbye.
+383 [Pd] Ask more?
+384 [Pd] Oh. Bye.
+410 [N] Why don't you hoist your eyes and soak up the atmosphere?
+411 [N] Whazzup, you ask? Just the usual, unless you're rarin' to throw your hat in the ring with your pal Earley.
+412 [P] Thanks, but I'm leaving now.
+413 [Pd] Oh. I see. Ask more?
+414 [Pd] Hmmm. Me go.
+440 [N] Oh, not much, just luxuriating in the comfort of my independent wealth. No need for this ol' boy to lift a finger.
+441 [P] Okay, got it. Do you have any other questions?
+442 [P] Alright, have a good one. Bye.
+443 [Pd] Ask another?
+470 [+/N] Heh-heh-heh! Well, well, ain't it a pleasure to see
+471 [+/N] . How's the world treating ya? Soaking up the sights?
+472 [P] I want to give it another shot. I'm ready this time.
+473 [P] How's it going? Your beer blinded me. That's how it's going.
+474 [P] I just wanted to *see* what you'd look like dead.
+475 [P] I don't feel like talking right now.
+476 [Pd] Me try Challenge. Me ready now.
+477 [Pd] Me no see! You make me no see!
+478 [Pd] Me see you dead!
+500 [N] Whoa, hold on there! I'm innocent as a newborn babe. If you've got a beef with the beer, take it up with the tin cans. They're the ones who served it.
+501 [P] Maybe the problem is with you. How are you going to fix it?
+502 [P] Perhaps you're right. Let me ask you something else.
+503 [Pd] You bad man. Bad, bad man! Make better!
+504 [Pd] Hmm. Me think you right. Question for Earley.
+530 [N] What of it? Look around, pal. See those tin soldiers? Just you try something, you'll be on my "Stupid Fuckup's Hall of Fame". Scram.
+531 [P] Guns or no guns, you've just said your last words, scum.
+532 [P] Make sure you watch your back when you're alone.
+533 [P] [Turn and leave.]
+534 [Pd] Me smash! Me crush! You DIE!
+535 [Pd] Me hide under you bed. Me hide in you closet. Me wait.
+536 [Pd] [Leave.]
+560 [N] Fantastic! Here's the deal. If you can down 10 top-notch craft beers in one go, I'll toss you a cool 3,000 caps. And worry not, the beers are on the house for the Challenge.
+561 [N] Well, darling. If you can chug down 10 craft beers in one sitting, there'll be 3,000 shiny caps waiting for you. And I'll be happy to pick up the tab for the beers.
+562 [P] That's a lot of beer, but I think I can handle it. You're on.
+563 [P] What's the catch?
+564 [P] 10 beers? I'm not sure I can handle that. Can I ask you some questions instead?
+565 [P] No, thank you. That's not my idea of a good time. Maybe someone else will give it a try.
+566 [Pd] Me drink.
+567 [Pd] No. Me talk?
+590 [+/N] Hold on there,
+591 [+/N] ! Sure, you're savvy to my little game. But don't forget, there's an easy 3,000 caps up for grabs! That kind of cheddar goes far in these parts. Just knock back 10 brews on the trot.
+592 [P] That's 3,000 reasons to give it a shot.
+593 [P] That's a tempting offer, but I don't think it's a good idea. Can I ask you some questions instead?
+594 [P] No, thanks. I'll be on my way.
+595 [Pd] Wow! That much. Me try!
+596 [Pd] No beer. Just talk?
+597 [Pd] Ah, bad beer. No talk. Bye.
+620 [N] Sharp as a tack, aren't ya? I like that. We brew our own beer, and let me tell ya, it's potent stuff. Even super mutants keel over after 8 or 9. So, out of sheer boredom, I started this little Challenge.
+621 [P] [CONTINUE]
+650 [N] I've got more caps than I know what to do with, so I figured I'd set some aside for anyone brave enough to down 10. Now don't get it twisted, I ain't parting with 3,000 caps for peanuts. It's a Challenge, not charity. You've got that glint in your eye that tells me I might be a little lighter in the pocket today. Pull up a stool and give it a whirl. As promised, beers are on me. Why the hell not?
+651 [P] Alright then, you're on. Line 'em up.
+652 [P] On second thought, maybe not. Mind if I ask you some questions?
+680 [N] Looks like ol' Earley has got the upper hand, eh? Don't sweat it. There's always another day to try your luck.
+681 [P] [END]
+710 [+/N] Alright then,
+711 [+/N] , here's numero uno. After this, you've got 9 more coming!
+712 [P] [Drink beer.]
+713 [P] On second thought, I'll pass. Maybe I'll try again another time. Bye.
+714 [Pd] Not drink now. Must go.
+740 [N] Well now, that didn't ruffle your feathers. One down! Ready for the next round?
+741 [P] Sure thing, bring it on. [Drink beer.]
+742 [P] Thanks for the free beer, but I'll stop here.
+743 [Pd] More! [Drink beer.]
+744 [Pd] No more. Must go.
+770 [N] Hey, you keep up this pace, those caps will be yours before you know it. Been a while since I had to pay out, but I reckon today could be your lucky day! Another one?
+771 [P] I haven't quenched my thirst yet. [Drink beer.]
+772 [P] I don't think so. Maybe another time.
+773 [Pd] Mmmm. Good. [Drink beer.]
+800 [N] You're really in it to win it, ain't ya? Good on ya. I ain't got time for quitters. Ready for numero 4?
+801 [P] Number 4 and more. [Drink beer.]
+802 [P] Thanks, but no thanks. I've had enough for now. Goodbye.
+803 [Pd] More for me. [Drink beer.]
+804 [Pd] Me have enough. Go now.
+830 [N] Here's number 5. Bottoms up.
+831 [P] *Buuuurrrp!* Okay, ready for the next one. [Drink beer.]
+832 [P] All done. No more. Thanks, but goodbye.
+833 [Pd] *Buuurrp!* Yum! More! [Drink beer]
+834 [Pd] Belly full. No more.
+860 [N] Well, well. Halfway home. You're gutsier than I pegged. But remember, the second half is the real kicker. Here's number 6.
+861 [N] Hmm. Seems you're a bit tougher beneath that soft exterior  than you look. Let's see how you handle number 6.
+890 [N] Your eyes look like they're swimming! Yup, you're seeing double. Here, just 4 more to the finish line.
+891 [P] I don't need to see, I just need to drink. [Drink beer.]
+892 [P] Which means I should quit while I still can.
+893 [Pd] Me good. Me drink. [Drink beer.]
+894 [Pd] Me not feel good. Must stop.
+920 [N] You've exceeded my expectations, not gonna lie. But maybe it's best to know when to fold. What do you say?
+921 [P] Are you trying to back out of our bet?
+922 [P] You might be right. Maybe I'll give it another shot another day. Goodbye.
+923 [Pd] Me want caps. You no get away!
+924 [Pd] Me done. You right. Go sleep. [Leave.]
+950 [N] No! No! Just pondering if you might be overdoing it, that's all. Here, what number were we on? Ah yes, number 7.
+951 [P] Actually, it's number 8.
+952 [P] Right, keep 'em coming. [Drink beer.]
+953 [Pd] No! Me drink 7. Want 8!
+954 [Pd] Ya, next. [Drink beer.]
+980 [N] Alrighty then. Number 8, comin' right up!
+1010 [N] Alrighty, moving on to number 8!
+1011 [P] Thanks. [Drink beer.]
+1012 [Pd] Beer good. [Drink beer.]
+1040 [+/N] Not many get this far. Only 2 left. Are you really sure you can handle this,
+1041 [P] I am, and I'll take number 9. Thank you. [Drink beer.]
+1042 [Pd] Me thirsty! [Drink beer.]
+1070 [N] Hmmm. This is the last one! Are you sure you've actually been drinking these?
+1071 [P] Yes, I've been drinking them. Now let's finish this. [Drink beer.]
+1072 [Pd] Me drink all. Me drink 1 more, too. [Drink beer.]
+1100 [N] I'm just trying to figure out where you stashed all those beers. No one should be able to knock back 10 craft beers!
+1101 [P] I did drink them all. Look all you want, but I finished them. Now, how about that payment?
+1102 [P] Just because I drank 10 beers doesn't mean you can't pay up.
+1103 [Pd] Me drink all! Me drink all! Where money?
+1104 [Pd] Me drink all. Give me money. Me must take money?
+1130 [N] I'm just saying, no one, and I mean no one, can gulp down 10 craft beers.
+1131 [P] You sat here and watched me drink every single one. Where are my caps?
+1132 [P] I'm not going to argue about it! Hand over the caps, Earley. Or maybe I should just take them?
+1133 [P] I've had enough of your weaseling. I'm leaving.
+1134 [Pd] Me drink. You pay.
+1135 [Pd] Me drink. You pay. Or, me take.
+1136 [Pd] Me no like you. Me go.
+1160 [N] Well, a deal's a deal. Here you go. [He tosses a hefty bag of caps onto the floor.]
+1161 [P] Thank you. Can I ask you some questions now?
+1162 [P] Thank you. Goodbye.
+1163 [Pd] Me get caps! Can ask questions?
+1164 [Pd] Money! Money! Money! Me happy!
+1190 [N] Not the smooth-talking type, huh? Well, hell, fine. Here's your reward. [He showers 3,000 caps onto the floor, catching the eyes of many in the cell block.]
+1191 [P] [Gather the caps and leave.]
+### tbeugene | Eugene = Юджин | пол по прототипу: ?
+100 [D] You see a disgruntled individual with a scowl on his face.
+101 [D] It's Eugene, a drug dealer and a professional asshole.
+102 [D] He eyes you suspiciously, radiating hostility. What an asshole.
+150 [+/F] I'll just step aside, don't want to get in your way. Heh.
+151 [+/F] I didn't really mean all those things I said earlier. I suffer from Tourette's, you know?
+152 [+/F] Would you harm an unarmed man?
+200 [N] You got ten seconds. Spill the damn password, or I blow your head off and feed it to the radscorpions. But hey, I'm open to a trade. Got some chems you might like.
+201 [P] Yeah, you and what army, you yellow-bellied piece of trash?
+202 [P] Hold on! I've got an urgent message for the doctors. If they find out you delayed me...
+203 [P] Oh, I don't know the password, but my friend Mr. Bottlecap does.
+204 [P] Give me a moment. I'm sure I have it somewhere around here.
+205 [P] Is your name Eugene? I noticed some graffiti with your name and "fans" over there.
+206 [P] Right, I'll be on my way then.
+207 [Pd] What?
+208 [P] Not much going on here, huh?
+230 [N] Nobody talks to me like that, you little punk! Turn around now, or my buddies over there will fill you with lead.
+231 [P] Buddies? Wha...? I don't see anyone here.
+232 [P] Yeah? Well, I didn't really want in anyway.
+260 [N] A message, huh? Well, I...
+261 [P] You know, if you let me through, I might put in a good word for you...
+262 [P] This message is more valuable than your life, scumbag. Let me in!
+290 [N] 3,000. And if you breathe a word about this, you're a dead man. Got it?
+291 [N] 3,000. And if you breathe a word about this, you're a dead woman. Got it?
+292 [P] Dead, you say? I can handle that!
+293 [P] Whoa, that's a bit steep. How about bringing it down to 2,000?
+294 [P] You must be crazy. No way I'm giving you three grand.
+321 [P] I had it in my pocket just a moment ago.
+322 [P] I, I...
+323 [P] [Start yelling random numbers, hoping to confuse him]
+324 [P] Alright, alright! Have you met my friend yet? His name is Bottlecap.
+350 [N] Message, my ass! No one gets in without the password. Get lost, you little turd!
+351 [P] [END]
+380 [N] Seriously? I guess it couldn't hurt. I messed up big time the other day and got a lot of crap for it. Alright, fine, you can go in. But if anyone asks, the password is 964-43-57, got it?
+381 [P] Thanks, dickweed.
+410 [N] Please. If it were that important, I'd already know. Now, do you have the password or not?
+411 [P] No, I don't. But you'll regret keeping me out. Heads will roll when the doctors find out.
+412 [P] Forget it, I'm out of here!
+440 [N] [He unlocks the trapdoor] Go down the stairs and head south. Watch your step, it's dark down there.
+441 [P] I can handle myself.
+470 [N] What the... How did you... huh?
+471 [P] Well, I know the password. I've been messing with you this whole time. Let me in now!
+500 [N] Alright, alright, fine. Just give me the damn money.
+501 [P] Pleasure doing business with you.
+530 [N] Fuck you! I'm already sticking my neck out, so you can pay up or get lost, asshole.
+531 [P] Hrrm. Alright, fine. Here are your fucking caps.
+532 [P] Screw you, the doctors, and this damn hospital!
+620 [N] 1! That's it, fool. The shop's closed.
+621 [P] Wait until I get my hands on you. We'll fix that loose tongue of yours.
+622 [P] Good riddance!
+650 [N] Go away! Shoo, you moron. We have enough lunatics here already.
+651 [Pd] Burgi!
+680 [N] Two things, moron. First, fuck you! Second, the shop's closed!
+681 [P] Is that how you speak to every stranger? Just wait until I get you, punk.
+710 [N] Ooooooooh, I'm shaking in my underpants from fear. Now scram, moron!
+740 [N] Well, the Hospital has seen an influx of newcomers lately. Fergie has been up to her usual slutty antics. Robots picked up a large group outside, calling themselves the Rainmakers. Sheesh!
+741 [N] Well, the Hospital has seen an influx of newcomers lately. Fergie has been up to her usual slutty antics. Robots picked up a large group outside, calling themselves the Rainmakers. Sheesh! And then Officer Robb made an odd late-hour visit. He bought a doctor's bag and seemed to need it badly for himself. He rarely comes here personally.
+742 [P] Interesting. I'll have to talk to him about that.
+743 [P] Thanks for the info. It's been helpful.
+800 [N] Nice try, smooth-mouth. I've heard that line a hundred times from turds slicker than you. Now get lost!
+801 [P] [Continue]
+810 [N] You gotta be shittin' me. That number ain't even in the same county as the number I said. You tryin' to haggle me? Me? I been robbed by better than you, and they at least had the balls to use a gun.
+### tbexped |  =  | пол по прототипу: ?
+150 [F] They give you a nod but keep watching the way ahead.
+200 [N] Dr. Siren sent us down to watch your back on this. Say the word and we move out.
+201 [P] We move out now.
+202 [P] Not yet. Hold here.
+210 [N] Right behind you.
+211 [N] We'll hold here till you're set. Come find us when you're ready.
+220 [N] Lead on. We're with you.
+221 [P] Stay close.
+222 [P] Head back. I've got it from here.
+230 [N] On your six.
+231 [N] Understood. Watch yourself down here.
+240 [F] The expedition falls back.
+250 [P] Radonc, patch me up.
+251 [N] Hold still. Deep breath. ...There. Try not to make me do that again.
+252 [N] You're barely scratched. I'll save the good stuff for when you've earned it.
+300 [?] Rake come. Rake break the metal ones.
+301 [?] Ooh, down into the dark. Bet there's throats down here.
+302 [?] Right. Yes. I'm a professional. This is fine. Everything is fine.
+310 [?] RAKE SMASH!
+311 [?] Hold still and let Gail work!
+312 [?] Don't get hit! I hate it when you get hit!
+320 [?] Good. Machine quiet now. Rake go. You not die. Good.
+321 [?] Aw, over already? Been fun, cutie. Try not to miss me too much.
+322 [?] Oh thank god. I mean... excellent work, all around. My work here is done.
+1700 [D] Rake stays behind. Siren's orders don't reach past Tibbets.
+1701 [D] Gail stays behind. Siren's orders don't reach past Tibbets.
+1702 [D] Radonc stays behind. Siren's orders don't reach past Tibbets.
+1703 [D] Rake falls back in at your side.
+1704 [D] Gail falls back in at your side.
+1705 [D] Radonc falls back in at your side.
+260 [Pd] We go now.
+261 [Pd] Wait here.
+263 [Pd] You go home.

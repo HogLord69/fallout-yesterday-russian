@@ -1,0 +1,1 @@
+{100}{}{High in the mountains, you find frozen ruins covered in a blanket of snow. Dark, ominous clouds hang over them.}

@@ -1,0 +1,473 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Bad=Плох; Bear=Медведь; Beatrice=Беатрис; Bob=Боб; Bone=Кость; Bones=Кости; Clean=Чист; Cook=Повар; Craig=Крейг; Downtown=Центр города; Dusty=Дасти; El Diablo=Эль Дьябло; Even=Чёт; Excellent=Отл; Fast=Быстро; Fire=Огонь; Good=Хорош; Horatio=Горацио; Ingmar=Ингмар; Job=Джоб; Leave=Выйти; Long=Долгое; Machine=Машина; Marcus=Маркус; Men=Мужчины; Murder=Убийство; Mutant=Мутант; Otto=Отто; People=Люди; Rat=Крыса; Rest=Отдых; Rim=Колёсный диск; Road=Дорога; Ryan=Райан; Sulik=Сулик; The=Автомобиль; Town=Город; Well=Колодец; You=Вы
+### hdbea | Beatrice = Беатрис | пол по прототипу: ?
+100 [D] You see a super mutant with a flower in her hair.
+101 [D] You see Beatrice.
+102 [D] She's big, bad, and about as smart as a bag of hammers.
+200 [N] Me Beatrice. Me keep bad people out. You good or bad?
+201 [P] I'd like to think I'm good. Dusty said you're a great bouncer.
+202 [P] I'd like to think I'm good.
+203 [P] I'm as bad as they get, rotten to the core type of person.
+204 [P] Ugh, I have to go.
+230 [N] Dusty nice. Dusty give Beatrice job. Beatrice protect Dusty.
+231 [P] Sounds like you two have quite a bond.
+232 [P] How did you end up here?
+260 [N] Beatrice not remember much. Wandered, fought, ate rats, lizards, humans... Then found this place. Found Dusty.
+261 [P] Ever thought of doing something more, Beatrice?
+290 [N] Dusty different. Dusty nice. Beatrice like Dusty.
+320 [N] Beatrice good at bouncing. Beatrice protect. What more?
+321 [P] Like being a bodyguard, perhaps?
+322 [P] Forget it, I guess this is the only thing you can do. So long.
+350 [N] Body...guard? Beatrice protect person?
+351 [P] Exactly. Someone who could use your help. Like me.
+380 [N] You... want Beatrice help? Beatrice protect you?
+381 [P] Yes, Beatrice. I could use someone strong like you.
+410 [N] Beatrice strong. Beatrice help. But Beatrice not leave Dusty. Sorry.
+411 [P] Too bad! Alright, if you change your mind let me know.
+440 [N] You help Beatrice. Beatrice help you. Beatrice travel and protect you. You talk to Dusty.
+441 [P] Oh, so you changed your mind finally? Beatrice, you'll be helping me in my journey across the wasteland. You sure you're up for it?
+442 [P] Sorry, it's not going to happen.
+470 [N] Beatrice strong. Beatrice ready.
+471 [P] Alright Beatrice, I have good news. Dusty is willing to let you go travel with me.
+472 [P] Alright Beatrice, I'll ask Dusty about the idea.
+473 [P] Actually, I changed my mind. It's best if you continue working for Dusty.
+500 [N] What you want from Beatrice?
+501 [P] Nothing.
+530 [N] Well Mr. Bad, you better be Mr. Good. Beatrice watch your goodness meter. Bye.
+531 [N] Well Mrs. Bad, you better be Mrs. Good. Beatrice watch your goodness meter. Bye.
+532 [P] [END]
+560 [N] You like Beatrice. Beatrice like you.
+561 [P] You're like me or you "like" me?
+590 [N] Beatrice like you.
+591 [P] Ah forget it.
+620 [N] Beatrice happy. Beatrice follow you. We kill and eat all bad ones.
+621 [P] Alright, whatever makes you happy. Let's go.
+622 [P] Oh boy.
+623 [P] No Beatrice, we're civilized people. Cannibalism is strictly prohibited. You eat everything but people. 'K?
+650 [F/N] 'K.
+651 [P] Alright, let's head out.
+680 [+/F/N] Beatrice strong. Beatrice protect and kick butt.
+681 [P] So you still don't remember anything about your past?
+682 [P] What do you think of Marcus?
+683 [P] What do you think of Bear?
+684 [P] I want you to leave.
+685 [P] Good to see you're doing well. Let's go.
+710 [N] Beatrice not sure where home is. Somewhere else. Beatrice kill and eat bad ones.
+711 [P] Yes, we know that part of the story. Is that all?
+740 [N] Beatrice remember army base with others like Beatrice. Nothing else.
+741 [P] Alright, let me know if you can recall anything else later.
+770 [N] Beatrice sad. Bye-bye, friends.
+800 [N] Marcus like Beatrice. Beatrice like Marcus.
+801 [P] You're like Marcus or you "like" Marcus?
+830 [N] Bear like Beatrice. Beatrice like Bear.
+831 [P] You're like Bear or you "like" Bear?
+860 [N] Beatrice like Marcus.
+890 [N] Beatrice like Bear.
+920 [N] Your face looks like poo. Beatrice not travel with poo.
+950 [N] You have many friends. Return to Beatrice when they die.
+980 [N] You Bad! Beatrice told you be Good!
+9750 [N] Beatrice happy. Beatrice follow you.
+9900 [N] Beatrice good.
+9910 [N] Beatrice 'K.
+9915 [N] Beatrice hurt.
+9920 [N] Hmmh.
+9930 [N] Beatrice wait.
+9995 [N] Beatrice smash!
+29001 [D] You help Beatrice win bar fight.
+5370 [F] Me watch your back. Bad people not sneak up. Not while Beatrice here.
+5371 [F] You good person. Beatrice can tell. Beatrice always tell good from bad.
+5372 [F] Me miss the door. Beatrice good at the door. Nobody get past Beatrice.
+5373 [F] We walk far. Beatrice legs tired. But Beatrice not complain. Much.
+5374 [F] You hungry? Beatrice hungry. Beatrice always hungry. Big girl need big food.
+5375 [F] Someone give you trouble, you tell Beatrice. Beatrice make trouble go away.
+5376 [F] Beatrice like you. You nice to Beatrice. Not many people nice to Beatrice.
+5377 [F] [Beatrice hums a tuneless song and cracks her knuckles.]
+5378 [F] This Beatrice's home! Beatrice work door here. Good door. Beatrice miss door.
+5379 [F] People here know Beatrice. They no mess with Beatrice. You safe anywhere with Beatrice. Extra safe here.
+5380 [F] Dusty place close! Beatrice work for Dusty. Dusty nice. Dusty Beatrice friend. You good boss too.
+5381 [F] [Beatrice nods at familiar faces along the dam.]
+5382 [F] Real bad man gone. You make him gone! Beatrice know you good.
+5383 [F] Everybody safe now. Not just Beatrice keep them safe. *You* keep everybody safe. Big job!
+5384 [F] [Beatrice claps her huge hands together once, loud as a thunderclap.]
+5385 [F] The door. Dusty place. All the people. Gone? All gone? ...Beatrice no understand. Beatrice protect them. That Beatrice job. But Beatrice not *there*.
+5386 [F] Beatrice big. Beatrice strong. But Beatrice no stop this. Nobody stop this.
+5387 [F] [Beatrice sits down heavily in the ash.]
+5388 [F] Jack simple, like Beatrice. Jack and Beatrice no have lots of words. No *need* lots of words. Jack get Beatrice. Beatrice get Jack.
+5389 [F] Jack strong like Beatrice. Bad people come, Jack hit high, Beatrice hit low. Bad people fall down. Then Jack and Beatrice laugh.
+5390 [F] [Beatrice and Jack sit together, saying nothing, both smiling.]
+5400 [F] ...Beatrice been here. Beatrice sure. Beatrice head hurt.
+5401 [P] Beatrice, this place. Do you remember it?
+5410 [N] Beatrice not like this place. Beatrice been here. Long time ago. Before Dusty. Beatrice not remember good. Just... cold. Cold lady. And Beatrice scared. Beatrice never scared. Beatrice want know why.
+5411 [P] We'll find out together. Stay close.
+5420 [N] Beatrice remember now. Cold lady. Dr. Frost. She put Beatrice in chair. Machine show Beatrice all bad things Beatrice do. All the eating. All the killing. She want fix Beatrice. Make Beatrice not monster. Make Beatrice regular lady.
+5421 [P] Do you want that, Beatrice? To not be a monster?
+5422 [P] Oh, Beatrice. That's a lot. Let's talk more later.
+5430 [N] No. In chair, long time ago, Beatrice think real hard. Beatrice monster on outside. Sure. Big. Ugly. Scary. But Beatrice know inside. Beatrice like Beatrice. Beatrice keep good people safe. Beatrice eat bad ones. Beatrice sleep just fine. Cold lady not make Beatrice hate that. That why machine break. Machine only work on people who hate self already. Beatrice not hate Beatrice. Never.
+5431 [P] Then that's settled. You're perfect as you are, Beatrice.
+5440 [N] Cold lady not cold now. Beatrice glad. She just sad. Real sad. Long, long time. Somebody need sit with her. Sit till she remember how not be sad. Beatrice good at sitting with people.
+5441 [N] Cold lady gone now. Beatrice little sad. Not because she good. She bad. But she hurt. Beatrice not like break things already broken. But now she no hurt anybody else. Beatrice okay. You do what need doing.
+5449 [P] [Let her hug you, very carefully.]
+5450 [+/F] Beatrice hungry. Bad one taste bad... Beatrice eat anyway.
+5451 [?] Mmm. Beatrice strong now.
+5452 [?] Beatrice no waste good meat.
+5455 [P] Beatrice, let's talk about what you eat.
+5460 [N] Beatrice eat all bad ones. People too, if bad. You say Beatrice can.
+5461 [P] I've changed my mind. No more eating people, just critters from now on.
+5462 [N] Beatrice only eat critters. No people. That rule you give Beatrice.
+5463 [P] Eh, never mind. Leave it how it is.
+5464 [P] New rule, Beatrice. You can eat the bad ones too, people included.
+5465 [N] ...'K. No people. Beatrice remember.
+5466 [P] Alright, Beatrice.
+5467 [N] Beatrice happy! Beatrice keep everybody safe and eat all the bad ones. Thank you.
+1200 [N] No. You not want be in place like this. Here what you do. You stay where Beatrice see you. No take free drink. Beatrice say out, you go out. You nod. 'K?
+1201 [Pd] [You nod very hard.] Okay, big lady. Me be good.
+1202 [P] Come with me again, Beatrice.
+900 [Pd] [You point at her, then at yourself, then at the road.] Big lady come with me? We be friends. Me carry things.
+901 [Pd] No. Bye.
+902 [Pd] Come with me! Please?
+903 [Pd] Okay. Me ask the bar lady first. Bye.
+904 [Pd] Okay! Bye!
+12240 [P] Beatrice, can I ask you about some things?
+12241 [N] Ooh. You want talk to Beatrice? Okay! Beatrice like talk. Ask.
+12242 [P] The people with us.
+12243 [P] What do you think we're doing out here?
+12244 [P] What do you make of this place?
+12245 [P] What do you think of me?
+12246 [P] Tell me about you, Beatrice.
+12247 [P] Never mind.
+12248 [N] Which person?
+12249 [Pd] Beatrice. You got think-thinks?
+12250 [Pd] Bye Beatrice.
+12260 [P] The nice medicine lady.
+12262 [P] The bad rope man.
+12267 [P] Otto. The fixing man.
+12269 [P] Jack. Your friend.
+12081 [?] You hit good people. Beatrice see. Beatrice keep *bad* people away from good people. That Beatrice job. ...Beatrice confused. You be good again. Please?
+12082 [?] You okay. You not hit good people, mostly. You let Beatrice keep bad people out. That nice. Beatrice like work for nice one.
+12083 [?] You *good* people. Best people. You help little ones. You not laugh when Beatrice talk slow. Beatrice stand in front of you. Beatrice take the hit. That how much. You Beatrice friend now. Forever.
+12113 [?] Beatrice? Beatrice big. Beatrice not remember much. Wander. Fight. Then find Dusty. Dusty give Beatrice job at door. Beatrice keep bad people out. Then you help Beatrice. Now Beatrice protect you. Good job too.
+12114 [?] People see Beatrice big. Think Beatrice only for hitting. Beatrice *like* hitting. Hitting bad ones fun. But Beatrice for keeping too. Keep door. Keep good ones safe. Beatrice know difference.
+12115 [?] Not many ask about Beatrice. Beatrice bouncer at Dusty place. Big bouncer. One night little one scared. She hide behind Beatrice. Bad men angry. Beatrice not scared. Beatrice smash bad men. Beatrice for standing in front of little ones.
+13609 [?] Beatrice get food. Beatrice get fights. Beatrice walk. Good deal.
+13610 [?] At Dusty's, Beatrice stand at door all night. Out here, Beatrice stand next to you all day. Same job. Door just walk around more. Beatrice like walking door.
+13611 [?] Beatrice used to have one door. Now no door. Just you. Beatrice stand by you instead. Better job. Nobody throw up on Beatrice.
+12801 [?] People here look at Beatrice. Then look at spear. Beatrice smile. Smile not help.
+12802 [?] Big man here want wrestle Beatrice. For fun. Beatrice win. Now big man give Beatrice necklace. Beatrice not know if that mean married.
+12803 [?] Old lady here braid Beatrice hair. Nobody ever touch Beatrice hair before. Beatrice sit very still whole time. Not break anything. Not even little bit.
+12809 [?] This place called Abandon? Bad name. Beatrice not abandon nobody. Beatrice pick better name. ...Beatrice still thinking.
+12810 [?] Our fort getting better. Beatrice good at gate. Keep bad ones out, let good ones in. All day. Beatrice keep gate? Please?
+12811 [?] Beatrice find good spot by gate. Put chair there. Beatrice chair. Nobody sit in Beatrice chair. Like Dusty door, only better. Friends inside this time.
+13821 [?] Empty place. No good people, no bad people. Nothing to keep. We walk more?
+13822 [?] Nothing here. Beatrice still watch. Bad people like empty places. Beatrice watch. You walk.
+13823 [?] Nothing here but us. That okay. Beatrice like walking with you. Beatrice watch behind. You watch front. Good team.
+12401 [?] Medicine lady *good*. She fix people. She fix Beatrice arm once. Gentle. Not stare funny. Beatrice like her lots. Beatrice keep bad people off her, she keep fixing. That deal.
+12402 [?] Ashley good one. Kind. Beatrice always stand between her and bad ones. Fixing hands important hands. Nobody hurt fixing lady. Beatrice not let.
+12403 [?] Beatrice like medicine lady. There. Beatrice say it. Medicine lady give Beatrice book with pictures. Bones. Many bones. Beatrice no read, but Beatrice look at bones every night. Beatrice always stand in front of Ashley. Always.
+12417 [?] No. *No.* Beatrice not like rope man. He *bad*. He like hurting. Beatrice smell it. Beatrice know hurting-man smell. Why he inside with us? Beatrice keep bad people *out*. He go *out*.
+12418 [?] Rope man bad one. Worst kind. He hurt because he like it. Beatrice watch him. All time. He go near good ones, Beatrice stand closer. One day he try hurt one of ours. Beatrice right there. Then Beatrice smash rope man.
+12419 [?] Listen. Please listen. Rope man hurt one of us soon. Not enemy. One of *us*. Beatrice know, like Beatrice know bad men at door. He have mean-smile. Beatrice *sure*. Beatrice not scared for Beatrice. Beatrice scared for little ones. Please. Send rope man away.
+12457 [?] Otto fixing man. Small, but not weak-small. Clever-small. He fix guns so good people safe. Beatrice like Otto. Otto teach Beatrice names of things. He call Beatrice good hammer. That nice, right? Good hammer useful. Beatrice like useful.
+12458 [?] Fixing man good. Grumpy, but good. Otto teach Beatrice names of things. Slow, so Beatrice understand. Not many people teach slow. Beatrice keep bad people off Otto. Otto keep fixing. Good team, Beatrice and Otto.
+12459 [?] Beatrice know secret about Otto. He act grumpy. Hide big heart. He fix things for people, then say it nothing. He watch small ones, quiet. Otto like Beatrice. Look like one thing. Inside, other thing. Beatrice like Otto lots. Bad people come for Otto, Beatrice get very, very angry.
+12473 [?] Jack! Jack Beatrice friend. Jack like Beatrice. Talk slow, think slow. Big heart, go fast. Beatrice and Jack look out for each other. Beatrice love Jack. Jack best.
+12474 [?] Jack good. Jack like Beatrice, inside. Jack laugh big and mean it. Beatrice keep every bad thing away from Jack. Forever. Jack never be sad. Jack not deserve sad.
+12475 [?] Jack important. Listen. Jack Beatrice best friend now. People say mean things to Jack. Jack laugh. Then Beatrice look at people. People stop.
+12065 [?] Beatrice see. Nice thing. Beatrice like.
+12066 [?] You do good back there. Make Beatrice job easy. Bad ones *out*, you stay good *inside*. Good day.
+12067 [?] Beatrice watch what you do back there. Beatrice heart get big. Mean thing easy. You do good thing. Beatrice *know* you good. Goodness meter go way up! Beatrice glad Beatrice protect *you*. You worth it.
+12070 [?] ...you hurt them. You not have to. Beatrice not like it. Please not do again.
+12071 [?] That mean, what you do. Beatrice see lots of mean at door. Beatrice not have many good people. You stay good one.
+12072 [?] Stop. Beatrice say hard thing. What you do back there, that bad-people thing. Goodness meter go down. Beatrice keep bad people out. But Beatrice not keep *you* out. You inside. You ours. You keep doing bad things, then bad inside walls. Beatrice not know how keep against that. Please. Be good again.
+12075 [?] We win! All ours okay? Good. Good. Beatrice keep bad ones off little... off crew. That job. You hurt? Beatrice look.
+12076 [?] Good fighting. Bad ones down, our ones up. Beatrice stand in front, like always. Nobody get past Beatrice. Not even one.
+12077 [?] Beatrice stand in front. Not fall down. That Beatrice part. Dusty pay Beatrice for this kind of work. You no pay. Beatrice do it anyway.
+12208 [?] Beatrice fine! Beatrice big. Big things not break easy. You not worry about Beatrice. Beatrice worry about *you*.
+12209 [?] Little bit hurt. Beatrice hurt lots before. Beatrice know little hurt, big hurt. This little. Not worry. Beatrice still stand in front.
+12210 [?] ...more than little, this time. Beatrice no like say. Big things not supposed to break. But Beatrice hurt lots. We stop? Beatrice need sit. Beatrice sorry. Beatrice not like needing.
+12211 [?] Beatrice arm not work right. Beatrice not protect good with broken arm. That scare Beatrice more than hurt. Beatrice not protect, what Beatrice *for*? We stop. Fix Beatrice. Please fix fast. Beatrice need stand in front of you again.
+12321 [?] People came. Bad people. Beatrice smash. Door closed.
+12322 [?] Those people bad. They come hurt us. Beatrice smash them. Beatrice smash bad ones and Beatrice sleep just fine. Good people, Beatrice never smash.
+12323 [?] At Dusty's door, bad man get one warning. Then *out*. Out here, no door. No warning. Just out. Beatrice like the door better. Door was fair.
+12326 [?] Big mutant-ones. Big like Beatrice. Slow like Beatrice. Beatrice remember army base, others like Beatrice. Maybe these ones from there? Beatrice get funny feeling. Bad ones, Beatrice smash anyway. That dumb?
+12327 [?] Mutant-ones hit hard. Beatrice hit harder. Nobody at Dusty's door ever hit Beatrice like that. Good fight. Beatrice keep score now. Beatrice winning.
+12328 [?] Beatrice look at faces after. Looking for face from army base. Not find one yet. Beatrice not know if she want to find. Beatrice keep looking anyway.
+12336 [?] Big animals. Beatrice not mind. Not mean, just hungry. Beatrice know hungry. Animal bite Beatrice, not you. Then Beatrice eat animal. Tasty. Big things bounce.
+12337 [?] Big claw-thing. Big as Dusty's bar. Beatrice punch it in nose. Nose very hard. Beatrice hand hurt now. Worth it.
+12338 [?] Beatrice like big beasts. Simple. Beast want eat. Beatrice say no. Beast not listen, like drunk at door. Beatrice throw drunk out. Beatrice throw beast out too. Different door.
+12341 [?] Little things. Beatrice squish. Squish easy. Squish gross. Beatrice wipe boot on rock.
+12342 [?] Rat-things tasty on a stick. Dusty cook them sometimes, call it mystery kebab. Beatrice know mystery. Beatrice eat anyway. Make fire?
+12343 [?] Little ones come in big bunch. Like drunks at Dusty's on payday. Beatrice not mind. Beatrice good at bunch. One, two, squish, out. Beatrice miss payday.
+13409 [?] Big lawman! Marcus! Beatrice like Marcus *so* much. Marcus big like Beatrice. Everybody like Marcus. Marcus keep bad people out of whole town. That Beatrice job, but *whole town*. Beatrice want be like Marcus.
+13410 [?] Marcus best. Big mutant, like Beatrice. Town people *glad* Marcus there. Not scared. Marcus keep door for whole town. Maybe someday people not scared of Beatrice too. Maybe.
+13411 [?] Beatrice like Marcus. Marcus big, green, like Beatrice, like Bear. Whole town let Marcus be sheriff! Nobody throw rocks. Beatrice want town like that.
+13417 [?] Tribal man, Sulik. Sulik not stare at Beatrice funny. Beatrice like Sulik.
+13418 [?] Sulik talk to Grampy Bone. Beatrice not see Grampy Bone. Beatrice say hello anyway. Grampy Bone not say hello back.
+13419 [?] Sulik say thank you to Beatrice. Men at Dusty's never say thank you to Beatrice. Beatrice like Sulik. Beatrice like Sulik a lot.
+13997 [?] No. Beatrice not know if you good right now. Beatrice not sure, Beatrice not open door. You be good. Ask Beatrice again. Beatrice want say yes.
+13999 [?] Hm. Beatrice not have think about that. Ask Beatrice different think?
+12251 [P] About what happened back there.
+12252 [P] You holding up, Beatrice?
+12253 [P] Have you fought one of those before?
+12254 [P] That one back there, what did you think?
+13617 [?] You got sick inside. Beatrice can't punch sick. So Beatrice punch for you instead. Anybody.
+13618 [?] At Dusty's, sick man come in, Beatrice throw him out. Now sick one is boss. Beatrice think hard. Beatrice decide you not count. Rule only for strangers.
+13619 [?] People look at you funny now. Step back when you come. Beatrice see. Beatrice step forward. Anybody say bad thing about you, Beatrice put them out the door. Every door.
+13625 [?] Beatrice no like you so much now. Beatrice come anyway. Floor too smooth. Window too big. Beatrice not look out.
+13626 [?] Soldiers up here. Same as trouble at Dusty's door. Too many, all think they tough. Beatrice know this job. Finally something make sense!
+13627 [?] Beatrice scared. Too high, too quiet, no door to stand at. So Beatrice stand at you. Bad man come down hall, he meet Beatrice first. Then he meet floor.
+13633 [?] Big thing done. Beatrice hungry.
+13634 [?] People in towns stare at you now. Like at Dusty's when rich man come in. Beatrice stand close. Rich man get robbed most.
+13635 [?] Beatrice think. Maybe Beatrice go see Dusty. Tell Dusty you go up in sky. Dusty not believe. You come too. You tell her.
+12129 [?] What next? Beatrice not know big plans. Beatrice know keep bad people away from good people. That always what next. Why you ask Beatrice?
+12130 [?] Next we eat. Beatrice hungry. Then plans. Plans better after food.
+12131 [?] Little people out there. Scared people. Nobody big protect them. So *we* go. We be big thing in front. Best job. Find scared ones. Beatrice smash bad ones.
+12225 [?] Road long. Beatrice feet tired. But Beatrice not mind walk with you. Beatrice not like alone. You not leave Beatrice behind. 'K? Even when Beatrice quiet.
+12226 [?] Beatrice like road. New places. New people to protect. Before, Beatrice protect one door. Dusty door. Now Beatrice protect *everywhere*. Bigger job. And road have friends. Beatrice have lots friends now.
+12227 [?] Before, Beatrice have Dusty. Dusty Beatrice friend. Other people scared of big Beatrice. Now Beatrice walk road, and lots people not scared. They call Beatrice friend. Jack Beatrice friend. You Beatrice friend. Road best thing. Feet tired? Beatrice not care. Beatrice walk forever, if friends walk too. Beatrice so happy on road.
+12255 [P] What should we be doing next, you think?
+12256 [P] How are you finding life out here?
+12257 [P] Do you ever miss anyone who isn't with us these days?
+12258 [P] What do you make of who I married?
+12259 [N] Who you think of?
+12265 [P] Xian.
+12282 [P] Mary-Jo.
+13041 [?] You marry Xian. Xian tell Beatrice drink less. Beatrice not like. But Xian fix sick kid once, no caps. So Beatrice not punch Xian.
+13042 [?] Xian your wife now. Xian make tea. Measure water with little glass. Measure leaf with little spoon. Beatrice just drink. Tea good. So Xian good.
+13043 [?] You and Xian. Xian sing when rain come. Bad singing. Very bad. Xian only sing when you there. Beatrice hear, not say. You sing too. You worse. Good.
+13177 [?] You marry Mary-Jo! Beatrice like Mary-Jo. Mary-Jo never mean to Beatrice. Mary-Jo smile big real smile when you near. Good.
+13178 [?] Beatrice keep bad men off Mary-Jo at Dusty's. Long time. Now that your job. Beatrice still check.
+13179 [?] Mary-Jo bring Beatrice pie at Dusty's door. Every night. Burnt pie. Beatrice eat it anyway. Now Mary-Jo bake for you. You eat it. All of it. Beatrice watching.
+13257 [?] Otto? Fixing man? Otto gone? Beatrice like Otto. Otto fix Beatrice big club. Otto not talk much. But Otto teach Beatrice names of things. Beatrice hope Otto fix things somewhere nice. Beatrice miss fixing man.
+13258 [?] Beatrice think about Otto. Otto gruff. Gruff mean grumpy, not mean. Beatrice learn that word. Otto not look at Beatrice like Beatrice dumb. Otto fix things. Beatrice watch. Otto tell Beatrice names of parts. Beatrice miss that.
+13259 [?] Beatrice miss Otto? Yes. Some people talk to Beatrice slow and loud. Like baby. Otto talk to Beatrice like regular person. Beatrice hand Otto tools. Otto say 'good, ja, that one.' Beatrice feel *smart*. Beatrice miss Otto lots. You find fixing man, tell Otto Beatrice remember all part names. Tell Otto Beatrice practice.
+13273 [?] Jack gone? Oh. Beatrice not like. Jack Beatrice best friend. Beatrice miss Jack. Where Jack go? Jack okay? Jack need looking after. Please, Jack okay?
+13274 [?] Beatrice miss Jack. Jack Beatrice *best* friend on road. Jack not scared of Beatrice. Beatrice not scared of Jack. People think Jack and Beatrice not smart. But we smart about important things. Beatrice hope Jack safe. Beatrice should protect Jack. Beatrice not there.
+13275 [?] Beatrice miss Jack? Beatrice miss Jack more than anything. Jack look at Beatrice and Jack *happy*. Jack think Beatrice *good*. Beatrice sad, Jack make Beatrice laugh. Jack scared, Beatrice stand in front. That best friends. Now Jack out there. Beatrice not there to stand in front. Please. You find Jack, bring Jack back. Or take Beatrice to Jack. Please.
+5470 [P] Beatrice, there's a kitchen at the fort now. Would you stay and run it? Feed folk. Eat what the wasteland leaves.
+5471 [N] A kitchen? For Beatrice? ...Warm place. Always something in pot. Yeah. Beatrice stay. Beatrice cook good. You come back, Beatrice feed you.
+5472 [N] You back! Good, good. Sit. Kitchen warm. Nobody ask Beatrice what in stew... and Beatrice not tell.
+5473 [P] Let's settle up. What has the cookhouse taken in?
+5474 [P] Grab your club, Beatrice. I need you with me again.
+5475 [P] Okay, thanks. Keep at it. I'll be back.
+5476 [N] [She digs a tin from under the counter and counts caps into your palm.] Beatrice keep good count. People pay, Beatrice save for you. All yours.
+5477 [N] Empty. Quiet few days. Nobody come eat. Come back when bellies empty.
+5478 [N] Road again? Good. Beatrice miss... outside food. Kitchen wait till we back. Go!
+5479 [P] Let's go.
+5480 [N] Boss, family come while you gone. Little ones. Skin and bones. No caps. Hungry eyes. Feed them? Or send them away?
+5481 [P] Feed them. Nobody goes hungry from my door.
+5482 [P] We cannot feed every stray. Send them on.
+5483 [N] Yeah. *Yeah!* Beatrice know you good. Cost little. Worth it. They tell people who feed them when nobody else do.
+5484 [N] Okay. Beatrice send them away. Beatrice not like. Little ones hungry. People hear full kitchen send hungry kids away.
+5485 [N] Boss, bad thing. Food go bad while you gone. Beatrice serve it before Beatrice smell it. Man get real sick. Man in bed. People start talk. You make it right with man... or let it go?
+5486 [P] Make it right. Cover his care, pay him back.
+5487 [P] Let it lie. Bad luck happens.
+5488 [N] Good. Beatrice send caps for his medicine. Beatrice tell him true, our fault. Cost caps. But now he tell folks cook own it, make it right.
+5489 [N] 'K. We say nothing. Man live. But man talk, boss. Now folks say our kitchen make people sick. Beatrice hear it when Beatrice buy meat.
+5490 [N] Boss! Maybe good thing. Caravan boss come. Want big *feast* tonight, whole crew. Pay lots caps. Big job, not much time. Maybe go bad. We do it? Or tell him we not ready?
+5491 [P] Yeah, take it. We can do this.
+5492 [P] Hmm. No, turn it down. We are not ready.
+5493 [N] We *did* it, boss! Feed whole crew. Caravan boss pay double. Food taste good! Now he tell every town about our kitchen.
+5494 [N] Job too big, boss. Half food cold. Half food burnt. Caravan boss yell in front of everybody. Beatrice sorry. Folks remember long time.
+5495 [N] We feed them. Barely. Nobody mad. Nobody happy. Long hard night, some caps.
+5496 [N] Maybe smart. Caravan boss grumble, take caps to other kitchen. No caps. But no big mess. Maybe tomorrow.
+5497 [P] Okay, thanks. Anything else happen while I was gone?
+5498 [P] Let us put some caps into this place. What could it use?
+5499 [N] Fix up kitchen? Here what Beatrice want, if we got caps.
+5500 [+/P] Big iron stove:
+5501 [+/P] Cold box for meat:
+5502 [+/P] Hire helper cook:
+5503 [+/P] Pretty sign out front:
+5504 [+/P] caps.
+5505 [N] Yeah! Beatrice use it good, boss. Cookhouse better now. Folks notice.
+5506 [N] Not enough caps yet, boss. Beatrice keep pot warm. Come back when we got more caps.
+5507 [P] That is all for now.
+5508 [P] Anything else for the place?
+5509 [N] [The pot's near scraped and your coin is thin: nothing to spare this week. You point them to the mission north. They shuffle off hungry.]
+5510 [N] [You can't afford to refund the sickened and dump the tainted stock this week. So you warn everyone in earshot and tip the rest of the batch into the slop. A couple who already ate grumble, but you didn't hide it.]
+5520 [P] Head to the fort and hold there. Keep the cookhouse cold.
+5521 [N] 'K, boss. Beatrice wait at fort. Cookhouse stay cold till you want it warm. Pots all empty. Feel like waste. But you say wait, so Beatrice wait.
+5522 [N] Beatrice here, boss. But Beatrice not cook. You say wait, not work. You say word, Beatrice make fires go. Fast! Before you done talking.
+5523 [P] Fire up the cookhouse after all.
+5524 [P] Leave the cookhouse. Just hold at the fort off the line.
+9850 [Pd] Big lady go fort. Rest.
+9880 [Pd] Big lady go fort. Cook food.
+9881 [Pd] Gimme caps.
+9882 [Pd] Make it better. Here caps.
+9883 [Pd] Stop work. Just rest.
+9884 [Pd] Go work again.
+9885 [Pd] What else happen?
+9886 [Pd] Feed them. Free.
+9887 [Pd] No caps, no food.
+9888 [Pd] Me pay. Make sick man better.
+9889 [Pd] Not my fault. Let it go.
+9890 [Pd] Yes! Big feast!
+9891 [Pd] No. Too big.
+9892 [N] Nothing Beatrice can buy now, boss. Keep caps.
+7100 [P] Maybe she had a point. You *are* a monster.
+7101 [N] Beatrice know. Lots of people say. Beatrice not think *you* say it. Beatrice remember now.
+7102 [P] You're a disgusting animal, you know that?
+7103 [N] Beatrice know what Beatrice eat. You know too. You say Beatrice can. So who disgusting, boss?
+7104 [P] Your stew smells like a dead brahmin.
+7105 [P] You poisoned a man. Clean up your own mess.
+7106 [P] A feast? You'd just eat the guests.
+7107 [N] *Beatrice frown.* Guests pay. Beatrice not eat people who pay. Beatrice not *stupid*, boss. We take job or no?
+7500 [Pd] You strong. You come protect me?
+7501 [Pd] Okay. Bye, big lady.
+7502 [Pd] Okay. We go now.
+7520 [Pd] Okay. Me come back.
+### hdbob | Bob = Боб | пол по прототипу: ?
+100 [D] You see a tough, no-nonsense man in his mid fifties.
+101 [D] You see Bob, the owner and proprietor of Hock-it to Bob.
+200 [N] Welcome to "Hock-it to Bob," a pawn shop and a bounty hunting agency. I'm Bob, the guy who runs the business. Take a look around, see if anything catches your eye.
+201 [N] Well, well, look who it is. Always good to see a returning customer. Take a look around, see if anything catches your eye.
+202 [P] Hey Bob, I've got news regarding the bounties.
+203 [P] Thanks, Bob. Pawn shops always seem to have something interesting in stock.
+204 [P] Bounty hunting agency?
+205 [P] What's your story, Bob?
+206 [P] I must have taken a wrong turn. Goodbye.
+230 [N] Oh, you know. New stuff all the time. Fresh scavenged guns, some decent armor, even a pre-war relic or two. Stock turns over every month, so check back. Take your time.
+231 [P] Let's see it.
+232 [P] Actually, let's trade some other time.
+260 [N] Ah, you've heard right. I take on bounties for those real low-life scum roaming around. If you think you can handle yourself, I might have a job for you. These bounties are for dead only. The mark needs to be whacked. Do not feel too bad about this because the bounties are for some true low-life scum.
+261 [P] I'm always up for a challenge. Who are the current bounties you have available?
+262 [P] I'm not so sure that work's for me. So long.
+290 [N] Well, let's see. There's Craig, the main Blackfoot raider leader. He's been causing havoc, terrorizing settlements, and pillaging caravans. The NCR wants him taken out.
+291 [P] Tell me more about Craig. What's his MO?
+320 [N] Craig is known for his ruthlessness and brutality. He's a skilled warrior and raider, leading a gang that has been a thorn in the side of the NCR. He's cunning, so be careful. The bounty of 1,000 caps is for him dead, not alive.
+321 [P] I'll track down Craig and make sure he meets his end.
+322 [P] Anyone else?
+350 [N] We have Miguel Vargas, also known as "El Diablo." This guy went crazy one night and killed six people in two different homes. They call him the 'Vampire Killer' because he bit his victims on the neck during or after killing them. Last anyone heard, he went east, maybe to Dogtown. I had an experienced bounty hunter look for him in Dogtown, but she never came back.
+351 [P] Sounds like a deranged individual. What's the reward for taking down "El Diablo?"
+380 [N] The bounty on Miguel Vargas is a substantial one - 1,000 caps. The authorities want him brought to justice, dead or alive. But be warned, he's dangerous and unpredictable.
+381 [P] I'll track down "El Diablo" and put an end to his reign of terror.
+410 [N] There's Nancy Haggard. Passing herself off as a trog, she's wanted for two assassination attempts on Governor Dodge. She's probably an undercover Circle of Steel member.
+411 [P] An undercover operative? That's intriguing. Do you have any more information on Nancy Haggard?
+440 [N] Nancy is a skilled and cunning operative. She's been able to maintain her cover for a long time. The NCR wants her dead before she takes out Governor Dodge. You know what they say, the third time's a charm.
+441 [P] I'll track down Nancy and ensure she faces the consequences of her actions.
+470 [N] We have Ingmar, a ghoul slaver who works for Horatio. He's wanted by the Hoover caravan companies for raids and kidnapping. He does most of Horatio's dirty work when gathering up slaves in the fields.
+471 [P] Tell me more about Ingmar. How dangerous is he?
+500 [N] Ingmar is a ghoul with a cruel streak. He's been causing trouble for the Hoover caravan companies, raiding their caravans and kidnapping their people. He's elusive, but I'm sure you're up to the task.
+501 [P] I'll hunt down Ingmar and put an end to his reign of terror. The caravans deserve some peace.
+530 [N] We have Kyle the Hook. He's wanted for raids on Hoover caravans and alleged involvement in the death of Bear, the greatest escort from 3-Some Caravan.
+531 [P] Who was Bear? And what can you tell me about Kyle the Hook?
+560 [N] Bear was an exceptional super mutant escort who protected the caravans with his life. His death was a tragedy, and we want justice. Kyle the Hook is suspected of being involved, but there's no solid evidence yet. We need to make him pay.
+561 [P] I'll investigate Kyle the Hook and find out the truth. Bear deserves justice.
+590 [N] Ryan Mitchell. Murder, rape, theft, assault, you name it. Drives for the Jericho water caravans now, which makes him a pain in the ass to grab.
+591 [P] Tell me more about Ryan Mitchell. How can I bring him to justice?
+620 [N] Look, Mitchell's dangerous. The rumors are ugly, but we need proof before we move. And his caravan buddies cover for him, so watch yourself.
+621 [P] I'll gather the evidence needed before taking down Ryan Mitchell. He won't evade justice forever.
+650 [?] Aren't you already chasing a bounty? Finish that one and then come back to me. This ain't no candy shop. Good luck.
+680 [N] News? As in good news?
+681 [P] I've completed the bounty for Craig, the raider leader.
+682 [P] I've taken care of the bounty for Miguel Vargas, aka "El Diablo."
+683 [P] I've completed the bounty for Nancy Haggard, the undercover Circle of Steel member.
+684 [P] I've taken care of the bounty for Ingmar.
+685 [P] I've taken care of the bounty for Kyle the Hook.
+686 [P] I've completed the bounty for Ryan Mitchell.
+687 [P] Actually, forget it.
+710 [N] Well, well, you're one fearless bounty hunter. So, you took down that scumbag Craig?
+711 [P] Absolutely. Craig won't be causing any more trouble. Here's the proof.
+740 [N] Hot damn! You did it! I never doubted you for a second. The bounty on Craig was well deserved. Here's your reward.
+741 [P] Thanks, Bob. It was a tough job, but I'm glad I was able to finish it.
+770 [N] Those raiders won't be terrorizing the settlements or pillaging the caravans anymore. The folks in Hoover owe you their gratitude.
+771 [P] Let me know if there are any other bounties you want me to take care of.
+800 [N] You betcha. I've got my eyes on a few more scumbags that need to be dealt with.
+801 [P] Let's hear it.
+802 [P] Perhaps at some other time. Goodbye.
+830 [N] Did you put an end to that maniac "El Diablo?"
+831 [P] Absolutely. "El Diablo" won't be terrorizing anyone anymore. Here's the proof.
+860 [N] Damn, you did it! I knew you had what it takes. Here's your well-earned reward.
+861 [P] Thanks, Bob. Bringing justice to someone like "El Diablo" is satisfying.
+890 [N] You've made Hoover a safer place, my friend. No more horror. The people here owe you their gratitude.
+891 [P] Let me know if there are any other bounties you want me to pursue.
+920 [N] You can count on it. There are always more low-life scum lurking around.
+921 [P] Anyone else to take care of?
+950 [N] Did you manage to bring in Nancy Haggard?
+951 [P] Of course. Nancy Haggard won't be causing any more trouble. Here's the proof.
+980 [N] Well, I'll be damned! You got her! I knew you had it in you. The bounty on her was a tricky one. Here's your well-deserved reward.
+981 [P] Thanks, Bob. It was a challenging mission, but I'm glad I could expose her true intentions.
+1010 [N] You've done Hoover a great service, my friend. Uncovering an undercover operative is no small feat. The folks here owe you their gratitude.
+1011 [P] I'm just glad I could help. Let me know if there are any other bounties you want me to handle.
+1040 [N] You can count on it. There are always some scum that needs to be dealt with.
+1041 [P] I'll take a little break from bounty hunting for now.
+1070 [N] Did you manage to track down and deal with that ghoul Ingmar?
+1071 [P] Yes! Ingmar won't be causing any more trouble. Here's the proof.
+1100 [N] You did it! Ingmar's reign of terror is over. I always knew you had what it takes. Here's your well-deserved payment.
+1101 [P] Thanks, Bob. Taking down Ingmar was necessary to ensure the safety of the caravans.
+1130 [N] You've done the Hoover caravans a huge favor, my friend. Ingmar was causing havoc and putting innocent lives at risk. The caravanners owe you their gratitude.
+1131 [P] Let me know if there are any other bounties you want me to handle.
+1160 [N] You betcha. I've got a few more scumbags in mind who need to face justice. I'll keep you updated on new bounties. Enjoy your reward, you've earned it.
+1161 [P] Any other bounties up for the taking?
+1162 [P] I'm good for now. Goodbye.
+1190 [N] Did you manage to bring down that scum Kyle the Hook?
+1191 [P] Absolutely. Kyle won't be causing any more trouble. Here's the proof.
+1220 [N] Hot damn! You did it! Kyle the Hook won't be terrorizing the caravans anymore. I never doubted you for a second. Here's your well-earned reward.
+1221 [P] Thanks, Bob. It was a tough job, but I'm glad I could bring justice to Kyle the Hook.
+1250 [N] You've made the caravans safer, my friend. The caravanners owe you their gratitude.
+1280 [N] You can count on it. There are always more scumbags out there.
+1281 [P] Let's hear what other bounties you have.
+1282 [P] I'll talk to you about that some other time. So long, Bob.
+1310 [N] Did you manage to track down that slippery guy, Ryan Mitchell?
+1311 [P] Finally. Ryan Mitchell won't be causing any more trouble. Here's the proof.
+1340 [N] You got him! I knew you had what it takes. Ryan Mitchell won't be preying on the innocents anymore. The bounty on him was a good one. Here's your well-deserved reward.
+1341 [P] Thanks, Bob. It was a tough one, but I'm glad I could bring Ryan Mitchell to justice.
+1370 [N] You've done the good people a great service, my friend. Ryan Mitchell's no more.
+1400 [N] You betcha. There's always someone out there causing trouble.
+1401 [P] What else do you have?
+1402 [P] Actually, I'm good for now.
+1430 [N] Thanks for your business.
+1431 [P] [END]
+1460 [N] I'm all out of bounties for now, my friend.
+1461 [P] Alright. I guess some scumbag will earn a mark sooner or later. Goodbye.
+1490 [N] I was a settler and running Hock-it to Bob long before Dodge and his entourage came. I used to run my shop out of a tent along the Rim. Now, I have a nice, sturdy place in Downtown to conduct business, and business has been decent, even because of the war.
+1491 [P] [CONTINUE]
+1520 [N] When other people get sick of their crap, or they need money to pay off one of Dusty's tabs, most folks at Hoover come to see me.
+1521 [P] I'm here for work.
+1522 [P] Let's trade.
+1523 [P] Bye, Bob.
+1550 [N] Excellent! Let me know once you've nailed the scumbag. Good luck.
+1551 [P] Sure.
+29001 [D] You collected Bob's bounty on Craig.
+29002 [D] You collected Bob's bounty on El Diablo.
+29003 [D] You collected Bob's bounty on Nancy Haggard.
+29004 [D] You collected Bob's bounty on Ingmar.
+29005 [D] You collected Bob's bounty on Kyle the Hook.
+29006 [D] You collected Bob's bounty on Ryan Mitchell.
+2000 [N] Huh. You are not the sharpest arrow in the quiver, are you, friend? That is fine. Here is a simple thing. You kill a bad man, a real bad one, you cut off his head and you bring it to old Bob. Old Bob gives you a big pile of shiny caps. Bad man head, shiny caps. You understand that? ...You got any heads on you right now?
+2001 [Pd] Me got head! Look! Look, Bob! Bad man head!
+2002 [Pd] Me buy shiny?
+2004 [N] Well, I will be damned! That is a *wanted* man, right off my list. (He pushes a fat stack of caps over to you.) There you go. All of it earned. You bring me more, you hear? Always more bad men in the world.
+2005 [N] No. No, that's nobody I got paper on. You hang onto that, or bury it, or... you know what, just put it away. Put it away *now*.
+2006 [Pd] Shiny! Ha ha! Me go hunt more bad men! Bye, Bob!
+2007 [N] A pleasure doing business. Old Bob has got all sorts. You come on back any time.
+29010 [N] Well now. A badge, come to do old Bob's kind of work? No skin off my nose. Caps spend the same whoever earns 'em. Most of what I post the law wants dead anyhow. Which of these bad men are you after?
+1600 [N] Let's see... here's who's on my board right now. Pick your scumbag.
+1601 [P] Craig, the Blackfoot raider.
+1602 [P] Miguel Vargas, "El Diablo."
+1603 [P] Nancy Haggard, the fake trog.
+1604 [P] Ingmar, Horatio's ghoul slaver.
+1605 [P] Kyle the Hook.
+1606 [P] Ryan Mitchell, the Jericho driver.
+1607 [P] Okay, thanks, that's enough for now.
+1610 [P] Craig's dead, but I didn't bring back his head.
+1611 [P] El Diablo's dead, but I didn't bring back his head.
+1612 [P] Nancy Haggard's dead, but I didn't bring back her head.
+1613 [P] Ingmar's dead, but I didn't bring back his head.
+1614 [P] Kyle the Hook is dead, but I didn't bring back his head.
+1615 [P] Ryan Mitchell's dead, but I didn't bring back his head.
+1620 [N] No head, huh? Yeah, I've heard the same. The scumbag's dead. I'll take your word for it. But no proof, no full purse. Half the bounty, and that's me being generous.
+1621 [P] Hm, who else is on the board?
+1622 [P] Well, half's better than nothing. Thanks.
+7100 [P] Half? You cheap bastard.
+7500 [Pd] Me kill bad man for Bob?
+7501 [N] Ha! Now you are talking. Old Bob has paper on these bad men. You pick one. You kill him, you bring old Bob the head.
+7502 [Pd] Me kill Craig. Raider boss.
+7503 [Pd] Me kill El Diablo.
+7504 [Pd] Me kill Nancy. Fake trog lady.
+7505 [Pd] Me kill Ingmar. Ghoul slaver.
+7506 [Pd] Me kill Kyle Hook.
+7507 [Pd] Me kill Ryan. Jericho driver.
+7508 [Pd] No. Me go back.
+7509 [N] Good. Old Bob writes your name down next to that one. Bad man head, shiny caps. Go on.
+7510 [Pd] Okay. Me go hunt!
+7511 [Pd] Me kill more bad men?
+9000 [?] Bounty hunter goes into Dogtown an' don't come back, that ain't a vacancy, pardner. That's a warnin'.

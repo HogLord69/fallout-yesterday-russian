@@ -1,0 +1,1 @@
+{100}{}{You see a massive figure seamlessly blending into its surroundings.}

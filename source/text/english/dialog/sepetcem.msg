@@ -1,0 +1,1 @@
+{100}{}{You come upon a cemetery of small graves. A sense of peace washes over you.}

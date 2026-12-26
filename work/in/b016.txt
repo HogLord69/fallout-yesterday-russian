@@ -1,0 +1,368 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Blackfoot Hunter=Охотник Черноногих; Blood=Кровь; Can=Банка; Chagas=Чагас; Child=Ребёнок; Clean=Чист; Cortijo=Кортихо; Craig=Крейг; Daughter of Hecate=Дочь Гекаты; Deal=Сдать; Dogs=Собаки; Don't=Не пасс; Done=Готово; Fair=Норм; Fast=Быстро; Friend=Друг; Good=Хорош; Green=Зелёное; Hecate=Геката; Hunter=Охотник; Kurisu=Курису; Leave=Выйти; Merrin=Меррин; More=Далее; Name=Название; Rain=Дождь; Road=Дорога; Sara Colton=Сара Колтон; Shaman=Шаман; Sister Thorn=Сестра Торн; Start=Старт; The=Автомобиль; Water=Вода; Well=Колодец; You=Вы
+### bhcaptx |  =  | пол по прототипу: м
+100 [D] You see a lean man in the torn remains of plain New Canaan homespun.
+101 [?] You see a worn woman who keeps looking east, toward the gate.
+102 [D] His ankle is chained raw, but he sits straight against the rack. His lips move silently.
+103 [?] There's a strip of faded cloth knotted around her wrist, child-sized, tied by small fingers. She touches it the way other people pray.
+110 [N] Brother Hyrum, of New Canaan. Taken on the missionary road, six days past. The congregation doesn't know if I'm alive. Sister Naomi, my actual blood sister, will be wearing out the Lord's ear with my name. Tell someone. Or better, get me out.
+111 [?] My name is Sara Colton and my girl is at Hoover Dam and she is EIGHT. There's no husband. There's no kin. There is me, in here, and her, out there, and you are the first person through this pen that the guards don't own. Get me back to her. Whatever it takes, whatever you want after, get me back to my girl.
+112 [N] The Lord sends who He sends. What's the plan?
+113 [?] Say when.
+120 [N] *The chain has barely clinked loose when the pen comes awake around you, a dozen pairs of eyes in the dark.* *A gaunt man at the next rack leans as far as his ankle-iron allows and whispers:* No. *No.* You don't pick *one* of us like a brahmin at market. Take us *all*, stranger, or I swear on my dead I'll start yelling, and we'll all watch you die.
+121 [N] *You stare the gaunt man down, one long, cold promise of a look, and keep working. The chain parts. The two of you go out through the dead storeroom and under the fence, one shadow, no sound... and behind you the pen watches you leave them, and nobody yells, and somehow that silence is worse.*
+122 [N] *The chain parts, and the gaunt man makes good on his word. The yell goes up, then the horn, then the dogs in the village. You're over the fence with your charge before the spears come, and the two of you run east into the dark with the Blackfoot nation howling behind you.*
+123 [N] *It takes an hour of whispered work, rack by rack, and then the pen rises at once and walks out under the guards' noses, silent as a congregation filing from a meeting. By the time the shift changes, the Save-Mart holds nothing but chains.*
+124 [N] *Half the racks are loose when a guard's lantern swings the wrong way, and there's no quiet after that. The pen BREAKS. Everyone runs at once and the alarm-horn screams. And it works. All of them scatter into the dark, but half the village saw who opened the racks.*
+140 [F] [A psalm, under the breath, over and over.]
+141 [?] *a child's name, whispered like a rope she's climbing*
+150 [F] GO! Run and don't look back!
+151 [F] No... please...
+300 [P] I've come to get you out.
+301 [P] [Say nothing and move on.]
+302 [P] [Start working the chain loose, just theirs.]
+303 [P] [Everyone goes. The whole pen.]
+304 [P] [Not yet. Hold on.]
+305 [P] [Stare him down and keep working. Just the one.]
+306 [P] [Continue]
+7500 [Pd] Me get you out.
+### bhcavein |  =  | пол по прототипу: ?
+100 [D] You see a cave entrance, shored with old mine timbers.
+101 [D] You see a collapsed cave mouth.
+102 [D] You see a cave mouth full of stores and people. One charge could bring it down.
+103 [D] Rubble fills the cave mouth. Whoever was inside isn't getting out.
+104 [D] Solid, seamed rock overhead. Pushing on it does nothing. It would take a well-placed charge.
+105 [D] You set the charge where the seams meet, walk off counting, and the mountain shrugs. When the dust settles the cave mouth is gone, and from somewhere deep behind the new rubble there is a sound you decide, carefully, not to identify.
+106 [D] The second cave mouth comes down, and before the dust settles you hear the horns. Two collapses means a saboteur, not rockfall. The canyon knows who arrived just before the caves started falling in. The tribe has decided it was you.
+### bhchagas | Chagas = Чагас | пол по прототипу: ?
+100 [D] You see a proud tribal warrior.
+101 [D] You see Chagas.
+102 [D] His skin is covered with tribal tattoos.
+200 [N] You aren't with the NCR, are you?
+201 [+/P] No, I'm not. Just a wanderer. Name's
+202 [+/P] . And you?
+203 [P] And what if I am?
+204 [Pd] Ensiar? Ummm...
+230 [N] Chagas. Brother of Ramon. You might have heard of him. Once a proud leader of the Blackfoots, before... everything went to hell.
+231 [P] I see you have a Pip-Boy. A Lil-Pip 3000 model no less. Interesting.
+232 [P] So what's this beef you have with the NCR?
+260 [N] Yes, a parting gift from Tibbets. Their robots have been on my tail. Couldn't get a moment's peace until I made it back home.
+261 [P] Listen, Chagas. If you return to Tibbets, those robots will stop hunting you. There's this nasty, unstoppable robot ARGOS, in case you didn't know. However, if you hand over that Pip-Boy, maybe, just maybe, you can find a way to avoid their and the NCR's wrath. The desert's vast, but not vast enough to hide forever from both.
+290 [N] Ramon always told me to fight, to never surrender. But what's the use if I'm always running?
+291 [P] There's honor in knowing when to fight and when to make a strategic move. Handing over the Pip-Boy could be that move. Live to fight another day, and maybe protect your tribe in the process.
+292 [P] I've had enough of this negotiating. I'll just take it by force!
+320 [N] My tribe... I can't put them in harm's way.
+321 [P] It's your choice, Chagas. Hand over the Pip-Boy, and save your tribe, free from the shadows of the NCR and Tibbets.
+350 [N] [He unstraps the Pip-Boy and hands it over.] Maybe you're right. I'll do what Ramon would want me to do. Put the tribe before myself.
+351 [P] Wise choice, Chagas. Ramon would be proud.
+352 [P] Thanks, Chagas.
+380 [N] Hello again.
+381 [P] Nothing, sorry to bother you.
+382 [Pd] Chaka Chaka!
+410 [N] I was captured by the NCR but managed to escape.
+411 [P] How did you manage to escape?
+440 [N] Escaping wasn't my doing. I was captured by some NCR guys during a raid on one of their caravans. While we were shooting at each other, the robots from Tibbets surrounded us. We didn't stand a chance. I lived but I wasn't unscathed; I got infected with something nasty. I think it was one of the caravan guys, he looked very ill. Been coughing all the time since then.
+441 [P] That can't be good.
+470 [N] That's right. But that won't stop me from fighting for our tribe.
+471 [P] Spoken like a true leader. Goodbye, Chagas.
+500 [P] You want more than this, don't you? More than just being back home.
+501 [P] About taking over the tribe...
+502 [P] Maybe you'd serve the tribe better as its gunsmith.
+510 [N] You see it, then. My brother Ramon led the Blackfoots before the NCR took me. A great man. Kurisu holds his chair now. An outsider, a slaver with no blood-claim to it. It's time I took it back. But I can't do it alone.
+511 [P] I'll help you take her, but only if you promise to return to Tibbets with me afterward.
+512 [P] You'd serve the tribe better as its gunsmith.
+513 [P] Not my fight.
+520 [N] Deal. My debt is my own, and I won't put the tribe in its shadow. When it's done, win or lose, I go with you to face ODYSSEUS. Now, how can you help me?
+521 [P] Here's what I can do.
+530 [N] Hm. What can you offer? Kurisu's no easy kill. She's the best of us. I'll need every edge you can give me.
+531 [P] Let me teach you to shoot straight.
+532 [P] I've got chems to sharpen your edge.
+533 [P] Let me teach you some tricks: tracking, sneaking, traps.
+534 [P] You're ready. Go and challenge Kurisu.
+535 [P] Later.
+540 [N] Good. Show me. [You spend hours at it, and he learns fast.] I feel it. My hands are surer now.
+541 [N] [He takes what you offer and tries it.] Hah. The whole world sharpens. I'll save the rest for the day I face her.
+542 [N] I only know the front of a fight. Teach me the rest. [He listens close, quick to learn.]
+550 [N] I did it. I beat her, fair, before the whole tribe. The Blackfoots are mine now, brother, and Ramon's honor with them. [He unstraps his Pip-Boy and holds it out to you.] A deal's a deal. Lead me to ODYSSEUS. I'll answer for what I am.
+553 [N] I did it. I beat her, fair, before the tribe. The Blackfoots are mine now, sister, and Ramon's honor with them. [He unstraps his Pip-Boy and holds it out to you.] A deal's a deal. Lead me to ODYSSEUS. I'll answer for what I am.
+551 [N] I lost. Challenged too soon, and now she's stronger than ever in their eyes. I was a fool. [He gives you his Pip-Boy anyway.] But I keep my word. Lead me to ODYSSEUS. I'm done here.
+552 [P] [Leave him to it.]
+560 [N] I had my heart set on Ramon's chair. But you speak true. The tribe has a leader, and no one to keep its guns from rusting to nothing. Alright. I'll be the gunsmith.
+561 [P] [Continue]
+570 [N] You aren't with the NCR, are y... No. The Republic doesn't field anything like *you*. So who does? Speak plain, big one.
+571 [N] You aren't with the NCR, are you? Hm. They wouldn't take your kind. Too proud, the Republic, an' too stupid with it. Which might make you an' me useful to each other. Talk.
+545 [N] No. This isn't in my hands the way you make it look. Sharpen your own eye, then show me again.
+503 [P] The tribe should sell its water.
+504 [P] Sell the surplus. The rain fills your barrels for free. That's found money.
+505 [P] Trade water instead of chains. Be the leader who ended the thing the wasteland hates you for.
+506 [P] The spirits emptied your pens, Chagas. The tribe reads signs even if you don't. Give them water to trade and call it appeasement.
+580 [N] Water for caps. In Tibbets they'd have traded a week's rations for one clean cup, so I know what it fetches. But Ramon's tribe doesn't part with what it drinks. Convince me the numbers work.
+581 [N] The wagons roll. Rain into barrels, barrels into caps, caps into steel and grain. Cortijo runs the route. Talk to him if you want work on it.
+582 [N] I gave my word and I'll keep it. But wagons on these roads need the dogs beside them, and the dogs follow their Packleader. Get his word, and the water moves.
+583 [N] Rain costs nothing. Barrels we have. Caps buy powder, steel, medicine we can't make... Done. The surplus sells. Get the Packleader's dogs on the wagons and tell Cortijo.
+584 [N] The numbers don't add up yet, not against what a coffle brings in one drive. Come back with a better case.
+585 [N] My brother sold people, and they made songs about hating us from here to the Dam. I sat in a cell for years for the raiding life. I'll sell rain. If the caps truly come, the chains go. My word on Ramon's name. Get the Packleader's word too.
+586 [N] You're asking me to unmake the trade that pays the Legion tribute and fills the stores... on a speech. I inherited a slaver tribe. I can't wish it into a water company because the words are pretty.
+587 [N] I don't believe in spirits. But my *tribe* does, and they're already whispering about the empty pens. Water it is. Get the Packleader's word.
+588 [N] Prison teaches a man what a con smells like. The pens are empty because somebody *opened* them, and the "spirits" are standing in front of me asking for a favor. No.
+507 [P] What does the tribe need most?
+589 [N] Guns. Not spears, not spirits. *Guns.* Twenty working pieces would re-arm our warriors. Garun keeps the armory. Whatever iron you find out there, bring it to his counter.
+508 [P] How did you make it back to the tribe, anyway?
+590 [N] Running. The prison sent a machine after me. A fast metal bug with legs like a scorpion, some dead voice in it chanting QUARANTINE the whole way. It ran me for two days.
+509 [P] The tribe owes me, Chagas. Name me a Friend of the Blackfoots.
+591 [N] It does owe you. I've counted what you've carried for us, and the count comes out in your favor. [He takes down the black paint.] My brother Ramon only ever gave two of these stripes. Fair warning. Out there, the stripe means something else. Slaver's friend, they'll say. Decide with that in the arithmetic.
+592 [N] [The stripe goes on, one clean line.] Done. Kin-price at any counter, a place at our fires, and my word behind yours. And the wasteland's opinion of you just got simpler. Welcome to the tribe's ledger, friend. The column that *gets* paid.
+593 [N] Sensible, maybe. The stripe costs more outside this canyon than it buys inside it. The debt stands either way. The tribe remembers its arithmetic.
+594 [P] Something on your mind, chief?
+595 [Pd] You want something?
+596 [N] Well... there is. A Blackfoot chief keeps a house. A mate who stands beside the chair. The elders keep asking whose name I'll take into mine, and they've got a few girls in mind. I don't want one they pick. I want the one who stood with me when nobody else would. Be my house-wife. The tribe will honor you the way they honor me.
+597 [P] Yes. I'll stand beside you.
+598 [Pd] Yes! Me be house-wife.
+599 [P] Uh, I can't, Chagas.
+600 [N] So be it. [That night, before the tribe, he paints a red line from your brow to your chin to match his own.] My house-wife. Ramon would have liked you. [When the fires burn low he takes you back to the chief's house.]
+601 [N] So be it. [That night, before the tribe, he paints a red line from your brow to your chin to match his own.] My house-wife. Ramon would have liked you.
+602 [N] I had to ask. You're still welcome at any fire in this canyon. I won't ask again.
+603 [P] How's the chief holding up?
+604 [N] Better for having you beside me. The elders stopped asking whose name I'd take. Now they ask you things they used to ask me. Ramon's chair has two people sitting in it, and the tribe's never been calmer.
+605 [P] Let's talk about something else.
+514 [P] [Accept the honor.]
+515 [P] [Decline it.]
+606 [P] Your people hang dog skins on poles and blame the spirits every time a pen comes up empty. You've seen the world outside. How do you stand living among savages?
+607 [N] I don't believe in spirits either. Prison cured me of that. But these savages kept my name alive all the years the NCR had me, and they took me back with nothing in my hands. Think what you like about them. Say it in this village again and I won't be the one who answers you. They will.
+608 [P] [Leave.]
+620 [N] You're back. Ten weeks and not a word. A tribe can't run on a name painted on a pole. The elders asked me to sit in your place until you came home, and after a while they stopped saying "until." It's mine now. That doesn't make you a stranger here.
+621 [P] I was gone too long. It's yours.
+622 [Pd] Okay. You chief now.
+9810 [N] [He looks you over, slow.] No. Nobody sent you. Nobody would. Alright. What do you need?
+9811 [Pd] Tribe need what?
+9812 [Pd] Me friend of tribe now?
+9813 [Pd] Bye.
+7500 [Pd] No. Me no can.
+7501 [Pd] Okay. Me talk more.
+7100 [P] You? You're just Ramon's little brother.
+7101 [N] Little brother sat years in an NCR cell and walked home. Say 'little' again, friend.
+7102 [P] All right. Tell me more.
+7103 [P] Forget it.
+7104 [P] Edges? You need a new pair of lungs.
+7105 [N] *Cough.* These lungs got me home from Tibbets with a machine on my heels. They'll get me to her chair. Help or step aside.
+7106 [P] Guns, for a tribe that can't count to twenty?
+7107 [P] Sell water? Your tribe drinks out of puddles, jailbird.
+7108 [N] Puddles fill barrels, and barrels fill purses. Make your case, or take your mouth somewhere else.
+7109 [P] Fine. Hear me out.
+7110 [P] I'm done here.
+7111 [P] Keep the chair. Choke on it.
+7300 [P] Huh. How did you get away?
+7301 [N] Then a Blackfoot raiding crew came off the flats and put all the zip-gun slugs they had into it. Two found the same soft spot.
+7302 [P] Where is it now?
+7303 [N] It's still out there where it sat down, far as I know. Full of parts and army iron. Mary Green-Eyes rode with that crew. She could tell you where. For a price. She's a Blackfoot.
+### bhchamp |  =  | пол по прототипу: ?
+100 [D] You see Bares-His-Teeth's champion dog.
+101 [D] You see a massive, scar-muzzled fighting dog that keeps its eyes on you.
+102 [D] The champion answers only to teeth.
+300 [D] Your dog was beaten. Bares-His-Teeth keeps the pack.
+302 [D] The pack forms a snarling ring. The two dogs circle, then hurl themselves together.
+301 [D] You took over the Hangdogs.
+### bhcoal |  =  | пол по прототипу: ?
+100 [D] You see a seam of coal dust and gravel.
+101 [D] You see a played-out coal seam.
+102 [D] You work loose a haul of coal dust and gravel, the other half of gunpowder, once it's milled with the guano nitrate.
+103 [D] The seam's played out. Nothing left but bare rock and the old black dust that won't come clean off your hands.
+104 [D] You work the last of it free. The seam's about spent now.
+105 [D] You've worked this out for today. Let the dust settle and come back.
+107 [D] Ground together with bat guano, coal makes gunpowder. You could mix it yourself at a workbench.
+106 [D] You work loose the first good haul of coal, and a thought lands with it. The ghouls of the Reservation burn coal, and pay for it. This mine could be a trade route, not just a powder source.
+110 [D] You see a worked-out coal seam. It's good for gunpowder, and the Reservation ghouls buy it.
+### bhcortijo |  =  | пол по прототипу: ?
+100 [D] You see a scruffy individual, likely a bit drunk.
+101 [D] You see Cortijo, the young trader. He's swaying on his feet as usual.
+102 [D] Cortijo's in ragged clothes, stumbling and reeking of alcohol. Young, but already pickled.
+110 [N] Howdy! Got somethin' to drink? Thi-hirsty as a desert cactus!
+111 [N] I'm Cortijo, the trader 'round these parts. They call me that on account of I'm always thi-hirsty. Ya buyin' or sellin', partner?
+120 [N] Thanks, thanks, thanks! GLO GLO GLO... whoo, that's the good stuff. Yer alright, partner. Cortijo's the name, tradin's the game. Now, what're ya after?
+130 [N] What'll it be?
+140 [N] Pleasure doin' business with ya.
+150 [N] Slaves? Hell, naw, that's Dominic's racket, not mine. I just point 'em his way. Ya want workers, he's at the far end o' town, turn left.
+160 [N] A water caravan? The tribe don't sell their water, no matter how thi-hirsty the wasteland gets. Ya talk 'em into it, Kurisu, or whoever's runnin' things, an' I'm the fella sets up the caravan.
+170 [N] Laborers for the mines? Silver, guano, coal powder, I can round up hands for any of it. But the tribe's gotta say yes to puttin' folks down a hole. Get 'em to agree an' come see ol' Cortijo.
+180 [F] I'm thi-hic-thirsty.
+181 [F] Could use somethin' to wet my whistle.
+182 [F] Got anythin' to drink there?
+183 [F] Thirsty, huh? Rum sounds damn fine right about now.
+200 [P] I've got booze!
+201 [P] Who are you?
+202 [P] Uh, sorry, don't have any.
+203 [P] [Leave]
+210 [P] [Continue]
+220 [P] Let's trade.
+221 [P] Where do I go about buying slaves?
+222 [P] Ever thought about running water caravans? Plenty of thirsty folk out there.
+223 [P] Can you get me laborers for the mines?
+224 [P] Here, have a drink on me.
+225 [P] That's all for now, thanks.
+226 [P] [Done trading]
+230 [N] Whoa. Either you're the biggest thing the spirits ever made, or I finally drank the *good* stuff. Either way, welcome, welcome! Got somethin' to drink on you, big friend? Thi-hirsty as a desert cactus...
+231 [N] Huh. You look how I *feel* of a morning, friend. No offense meant. C'mon, sit. The walkin' dead drink free at my post... if they brought the drink. You carryin' any?
+240 [P] You've been winking at me more than the sun explains, trader.
+241 [N] Can't a man admire the finest thing to walk into this village since... since... since *booze*! Say, you wouldn't happen to have any? Thi-hirsty...
+242 [P] [Leave him to his admiration.]
+400 [P] Yeah, I'll run a caravan for you.
+401 [N] Haw! Now yer talkin' bidness. Tribe makes more powder an' lead than a body knows what to do with, an' my drovers couldn't guard a damn rock. Where ya willin' to run a load?
+402 [+/P] Hoover Dam: powder an' lead. ~
+403 [+/P] New Canaan: arms. ~
+404 [+/P] Circle Junction: coal. ~
+405 [+/P] Fort Abandon: ammo. ~
+406 [+/P] caps,
+407 [+/P] days,
+408 [+/P] % risk.
+409 [P] Naw, not today. [Back.]
+410 [N] Whoo! Load's roped an' the brahmin's already sulkin'. Go on with 'em an' keep 'em breathin'. Caps'll be waitin' at my stall when ya haul back through. GLO GLO... fer luck!
+411 [P] [Head out with the caravan.]
+412 [N] Hnn. Somethin's crooked with that load, can't send ya on it right now. Pick another.
+413 [P] Hmm. Lemme look again.
+414 [N] Yer back awful damn quick. That load's still out there kickin' up dust somewhere. Come see ol' Cortijo when it's had time to make the run an' come home.
+415 [P] [Step back.]
+416 [N] HAW! All of it, right where it oughta be. Clean as a whistle. Here's yer cut, an' the tribe thinks a little kinder o' ya today. GLO GLO!
+417 [N] Ya made it, though ya left some powder an' maybe some blood on the trail. A load that comes home beats one that don't. Here's yer cut o' what got through.
+418 [N] Oof. Rough road, by the look o' what limped in. I pay on what arrives, an' that were thin pickins this trip. Have a drink on me. Yer gonna need it.
+419 [N] Aw, hell. That ain't a caravan, that's the ghost of one. Load's gone, hands too. No pay fer what never showed, jus' a drink fer the lost.
+420 [N] Don't ya even. Load come back light an' it weren't bandits skimmed it. Man robs the tribe's own powder don't run another cart fer Cortijo. Git.
+421 [P] I'll run another.
+370 [N] Yer leakin' red, partner! Here, drink first, *then* we find ya a bandage. Prob'ly.
+371 [N] Ya look green as swamp-water. Somethin' bite ya? Hell, drink kills most poisons. Prob'ly.
+372 [N] Yer *glowin'*, friend! Har! Been somewhere hot, eh? Drink up, it dulls the buzzin'.
+373 [N] Hah! Yer as shit-faced as I am! Now *that's* a customer. Sit, sit. Let's get worse together!
+9800 [Pd] Who is you, mister?
+9801 [Pd] Me got a drink! Here, you have it.
+9802 [Pd] You keep sayin' you is thirsty. Me can get you some water.
+9803 [Pd] [Go.]
+9850 [N] [Cortijo's been runnin' the thirsty bit since you walked up: the cactus, the drawl, the little stumble in *thi-hirsty*.] // [He said he's thirsty. You unhook the water skin on your hip and hold it out.] // "...Water," he says. // [For a second he looks a lot younger. Then the drawl comes back.] // "Naw. Naw, partner, I'm... I'm alright. That's real kindly, though. Cain't recall the last time somebody offered me the *plain* stuff." // "C'mon. Yer a good sort, and Cortijo don't forget a good sort. Let's you an' me do some tradin', an' I'll go easy on ya, on account of the water."
+9860 [N] I know you. Not *you* you. I know *of* you. Somebody drivin' through here had you in a story. Road people. We're the only ones who see it whole, you an' me. Drink?
+9861 [N] Well now. A *Caravan Master*, standin' in my post, an' me with the good stuff hid in the back. You don't say no. I been tradin' out of this tent since I was too short to see over it, an' I've met exactly two of you.
+29090 [N] Whoo! Fast an' clean, partner! Not a guard lost, not a brahmin, an' days early! They're gonna be talkin' 'bout this one. Here's yer pay, an' a fat bonus. GLO GLO!
+29078 [N] A lawman. Huh. We don't get many of your kind out on the Blackfoot trails, an' the ones we do don't usually come back. But I'm just a humble trader. No trouble here. What'll it be?
+161 [N] Water's the whole trade now, partner! Pens empty, barrels *full*, an' not one damn soul spittin' at a Blackfoot wagon on the road. Rain into caps, reg'lar as weather. An' me? Runnin' the cleanest caravan comp'ny in the wastes. Have a dri-hink with me sometime.
+162 [N] First wagons are *rollin'*! Rain-water, sweet as a promise, an' buyers already askin' after the next load. Told ya Cortijo's the man for it. Want a seat on a run? Pay's honest.
+163 [N] Halfway there. One boss's word is in, but wagons on these roads without the dogs beside 'em is just a gift you're haulin' to them bastard raiders. Get me the other word an' the water flows.
+164 [N] Boss says sell the surplus, the surplus gets *sold*. I'll have the first wagon loaded 'fore the barrels stop ringin'. Get the pack's dogs on the road an' we're in business.
+165 [N] Water instead of slaves. Boss's word. Y'know, for years I traded whatever came through them gates an' didn't ask. Be somethin', sellin' a thing that never screamed in the wagon. I'll see it done.
+166 [N] The Packleader's own word! Dogs on every wagon. Ain't a raider crew 'tween here an' the Dam dumb enough to try a load with them teeth walkin' beside it. Now if the tribe's boss says sell, we *roll*.
+250 [P] [Decree it: the tribe sells its surplus water.]
+251 [P] [Decree it: water instead of slaves. The pens close for good.]
+252 [P] [As Packleader: the pack's dogs walk the wagons.]
+430 [+/P] Circle Junction: *water*, sweet an' clean. ~
+7100 [P] Sober up, you sorry drunk.
+7101 [N] Sober? *Hic.* Now that's jus'... that's hurtful, partner. Real hurtful. ...Where was I? Oh! Ya got anythin' to drink?
+7102 [P] You stink of rotgut. I'm leaving.
+7103 [P] Far end of town? You're drunk. There *is* no far end.
+7104 [N] No far end? *Hic.* Huh. Then Dominic's... somewhere. I'm a *trader*, not a map. Now what was we jawin' about?
+7105 [P] Always thirsty. Always useless, more like.
+### bhcoyot |  =  | пол по прототипу: ?
+100 [D] You see a coyote.
+101 [D] You see a lean, wary coyote with its ribs showing under a dusty coat.
+110 [F] snarls and lunges
+111 [F] growls low, hackles rising
+112 [D] The last of the coyotes is dead. The Hangdogs will pay their bounty gladly, though the rats in the deep mine have just lost the only thing that kept them honest.
+### bhcraig |  =  | пол по прототипу: м
+100 [D] You see a Blackfoot checking over a pile of rope and spears.
+101 [D] You see Craig.
+102 [D] You see a scarred raider with a coil of rope, eyeing everyone like a butcher.
+110 [N] Well. A face I don't know, walkin' free in the village. Kurisu must've decided you're worth somethin'. Craig's the name. I run the raids that keep this tribe fed. What the hell do you want?
+111 [N] Back again. You want somethin', or you just like the smell of rope?
+112 [N] There's my crew-mate. Blood on your hands and coin in your pocket, eh? Good. What do you need?
+300 [N] Boss. You want somethin' run down, or a message sent the hard way, you point me at it. Say the word an' the crews ride. The tribe eats because you say so now.
+120 [N] I lead the slaving raids. When the herds thin an' the caches run dry, it's me an' my crew that ride out an' bring back what the tribe needs. Livestock, supplies, an' bodies for the pens. It ain't pretty work, but pretty work don't fill bellies.
+130 [N] Secret? Hell, it's guts, an' patience, an' knowin' when *not* to strike. You scout your mark, their guards, where they're soft. An' when it goes sideways, an' it always goes sideways, you don't freeze. You adapt, or you die out there.
+131 [N] Leadin' men? Now, first you bleed with 'em, so they know you won't spend their lives cheap. Then you learn to make the ugly call. A leader who can't choose who gets left behind ain't a leader. He's just an asshole with a loud voice.
+140 [N] You want to ride out with us? ...Y'know, you might just have the stomach for it. We leave when I say an' we hit hard. Bodies go to the pens, goods get shared. You in, or you just curious?
+141 [N] Ride with *us*? You're no Blackfoot, stranger. I don't put my crew's backs to anybody the tribe don't vouch for. Earn your place here first, then we'll talk about rope an' blood.
+142 [?] *Days later you ride back through the gate, a string of roped captives stumbling behind and the take heavy in the packs.* *That's* a hell of a raid, crew-mate. Bodies for the pens, goods for the tribe, an' your cut in your hand.
+143 [N] Another ride so soon? You've got the taste for it now. Same terms as ever. We hit hard, we split the take, the bodies go to the pens. Ready to ride?
+144 [N] *That* was a raid, crew-mate. The pens are full an' your cut's heavy. Ride with us again whenever the blood's up.
+145 [N] Piss-poor showin' out there. Half of 'em got away or got dead, an' dead ones don't fill a pen. Here's your cut, meager as it is. Do better next time, or don't ride at all!
+146 [N] You've already got a string of your own on the rope out there. See to 'em first. I don't ride with anybody who's got two hauls to answer for.
+147 [N] Then quit jawin' an' *mount up*. We ride now. Stay close, hit hard, an' bring 'em back breathin'.
+148 [N] You. You cut our take loose. Turned your blade on my goddamn *crew*. I brought you into *my* raid, an' you spat on it. No. No, you don't get to walk away from that, *traitor*. The pens'll have a body tonight after all. *Yours.*
+149 [N] Solid haul, crew-mate, an' your cut's heavy for it. Woulda been heavier if a few hadn't slipped the nets an' bolted for the hills. Ride again when the blood's up, an' next time run the fast ones down.
+150 [N] Now *that's* the kind of raid I like. Not many head in the pen off a caravan, their guards fight like cornered dogs. But the *goods*, crew-mate! Your cut of the plunder's worth more'n a month of tribal-snatchin'. Ride out again whenever you've the belly for it.
+200 [P] Who are you? What do you do here?
+201 [P] How do you run a successful raid?
+202 [P] Take me on a raid.
+203 [P] Goodbye.
+210 [P] Any advice for someone who wants to lead?
+211 [P] [Ride out on the raid.]
+212 [P] Not this time.
+220 [P] [Continue]
+221 [P] Let's talk about something else.
+310 [N] Well now. You'd carry a raid's whole haul on one shoulder an' soak a watchtower's worth of arrows doin' it. Kurisu must've seen the same. Craig's the name. I run the raids. Somethin' you need?
+311 [N] Walkin' dead, the extras whisper. Me, I see somebody the sun can't kill an' the rads can't touch. That's three problems off a raid roster right there. Craig's the name. Somethin' you need?
+9810 [N] Well now. Look at the reach on you. I've had clever men on a raid. Clever men argue. Clever men got damn *opinions* about the takin', halfway through the takin', with a knife in their hand. You won't do that. You'll swing where I point, and you'll come back with your arms full. You and me are gonna get on fine.
+9811 [P] Me come with you. Me strong.
+9812 [Pd] Yes. Me come. Me swing hard.
+9813 [P] Bye.
+160 [N] Easy, crew-mate. We rode not long ago. The men are patched up half-ass an' the mounts are blown. I don't lead a raid with a tired crew; that's how you come home with fewer than you left with. Give it some days.
+9814 [N] We raid soon. Not now. Crew hurt, need rest. You come back later.
+9820 [Pd] Me ask other thing.
+9821 [Pd] Not now. Later.
+162 [N] Ain't no ride. Boss's word. The tribe sells *rain* now. Twenty years I brought 'em back roped an' walkin', an' now I ride herd on damn water barrels an' dog-guards. Pay's more regular. Nobody bleeds. Man can learn to sit with that... give him a year or ten.
+9815 [N] No more raids. Boss say we sell water now. Me guard barrels. Barrels don't kick.
+164 [N] Ride with *us*? Word travels the road faster'n we do, an' the word on you is you've been cuttin' slaves loose. Anybody who frees the stock don't ride with the men who rope it. I got no need for damn traitors on my crew. Go on, before I decide you'd look better in the pens.
+9822 [N] No. You free slaves. You traitor. Me no ride with traitor. Go away!
+163 [D] You have earned the title of Blackfoot Hunter.
+320 [P] Someone was watching while I taught Fast-Hands' boy to shoot. Your men? Why?
+321 [N] Because he's *good*. Because you made him good, out in the open, where anybody could stand and watch. Boy's got maybe two years on him before he's big enough to carry a full load, and I've got a place with his name on it the day he is. Don't look at me like that. I didn't put the gun in his hands. You did.
+322 [N] He rode. Kept his head, kept his muzzle down 'til it mattered, and came home with everybody he went out with. His old man taught him none of that, and I taught him none of it either. That's your work walking around out there. Anything else you want to give this town, you go right the hell ahead.
+323 [P] We're done here.
+7100 [P] Run raids? You look like you run from them.
+7101 [N] Hah! Say that on a raid an' I leave you for the dogs. Say it here, an' I like you better already.
+7102 [P] Fine. Something else.
+7103 [P] Butcher's work. Don't dress it up.
+### bhcrobot |  =  | пол по прототипу: ?
+100 [D] You see an Army sentry unit tracking your movements.
+102 [D] You see an Army sentry robot with Tibbets markings. Its lens keeps finding your face.
+150 [+/F] CUSTODIAL IDENT MATCH. SUBJECT IS FEDERAL PROPERTY IN TRANSIT.
+151 [?] ESCAPE FLAG SET. RETURN SUBJECT TO CUSTODY. LETHAL FORCE AUTHORIZED.
+152 [?] STAND DOWN, PRISONER. YOU ARE OVERDUE.
+153 [F] NO NEGOTIATION PROTOCOL ON FILE. COMPLY.
+### bhcursed |  =  | пол по прототипу: ?
+100 [D] You see a worn-out Blackfoot woman who stays close to her child.
+102 [D] She hums the same three notes over and over, as if a song could hold the fever back.
+200 [F] Hush, little one. The Mother will forgive us.
+201 [F] Three springs, and none of my sisters has quickened.
+202 [F] I left an offering at the Shaman House. Two. The fever only climbs.
+203 [F] What did we do? Somebody tell me what we did.
+110 [D] You see a thin Blackfoot child, flushed with fever.
+112 [D] She's too thin and too warm. The Daughter's remedies haven't touched the fever in weeks.
+210 [F] *a thin, rattling cough*
+211 [F] Mama, I'm cold.
+212 [F] *shivers and says nothing*
+### bhdaught |  =  | пол по прототипу: ж
+100 [D] You see a Daughter of Hecate, newly come to the village. Her face is painted in the old way.
+101 [D] You see Sister Thorn, the new Daughter of Hecate.
+102 [D] You see a Daughter of Hecate in paint and braids, watching you like a hawk.
+110 [N] You are the wanderer who chased my sister Merrin from her post. The Mother thought you might. I am not Merrin. Sit, if you like. It changes nothing.
+111 [N] Back again? The tribe is ours. It was always going to be ours.
+260 [N] The walking dead come to Hecate's door. An ill omen... or a message. Speak, corpse, and I will decide which.
+261 [N] A giant, shaped by the old poisons. Hecate has seen stranger children born. What do you want here?
+200 [P] Who are you?
+120 [N] I am called Sister Thorn. Merrin was sent to guide these dogs, and she grew... comfortable. Soft. She let a wanderer shame her out of her own tent. I was sent because I am not soft. The Mother does not make the same mistake twice.
+210 [P] Tell me something else.
+201 [P] What have you done to the Blackfoots?
+121 [N] Done? I have given them back their goddess. Their fields will bear because I bless them. Their women will quicken because I allow it. And should they forget their gratitude, as they did when you played your games with Merrin, they will remember what a barren season feels like.
+211 [P] I see.
+202 [P] And how do I be rid of you, as I was of the last?
+130 [N] *Her eyes catch on something you carry, and the words die.* ...What is that you hold?
+220 [P] I have been inside your birthing tent, Sister. I have seen the roots that close a womb and the powders that fever a child. There is no curse here. There is only you. Shall I show the tribe what you keep?
+221 [P] [Say nothing. Reach for a weapon.]
+222 [P] Nothing. Never mind.
+131 [N] Drive me out? As you did Merrin? Child, the Mother has a hundred daughters, and a hundred more behind them. You can chase us from this mudhole one by one, and there will always be another sitting where I sit. There is only one way to be rid of us. You have not found it.
+132 [N] You went into the tent. They will not understand the roots and the tallies. They will understand only that their healers have poisoned them for years. And a tribe that *knows*... there is no standing before it. I am gone. But hear me. You have not beaten Hecate. You have only taught these dogs to bare their teeth at the next smiling woman who comes. And she will come. But she will not fool them. Not now.
+133 [N] You would raise steel against a Daughter of Hecate, in the heart of her own tribe? The goddess sees such blasphemy, wanderer. And even if you cut me down, another will take my place before my blood is cold.
+240 [P] [Attack.]
+134 [N] Then Hecate's wrath fall upon you, defiler!
+203 [P] I have nothing more to say to you.
+230 [P] [Leave.]
+9810 [N] You believe it all, don't you. Good. That is all Hecate asks of the likes of you. Go on now. Tell the others how the goddess loves them. Tell them what a good and holy woman I am. Go.
+9811 [P] Okay. You is the new god lady. Me go tell everybody.
+29003 [D] You drove the Daughter of Hecate out of the Blackfoot village.
+7100 [P] Soft or not, your sister still ran.
+7101 [N] Merrin smiled at insults. I do not. Mock us again, and I will tell the tribe whose fault their next barren season is.
+9000 [?] That is the Mother's yoke, said plainly. Merrin at least had the courtesy to lie about it.

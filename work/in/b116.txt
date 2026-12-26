@@ -1,0 +1,621 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Azkee=Азки; Back=Назад; Bad=Плох; Battery=Аккумулятор; Blackjack=Блэкджек; Brotherhood=Братство; Can=Банка; Child=Ребёнок; Children=Дети; Cipher=Шифр; Counter=Прилавок; Dead=Мёртв; Deal=Сдать; Denom=Деном; Don't=Не пасс; Done=Готово; Drake=Дрейк; Good=Хорош; Green=Зелёное; Hecate=Геката; Hope=Хоуп; Isaac=Айзек; Leave=Выйти; May=Май; Men=Мужчины; Modulo=Модуло; More=Далее; Nemonik=Немоник; Radian=Радиан; Start=Старт; Still=Самогонный аппарат; The=Автомобиль; Trig=Триг; Well=Колодец; You=Вы
+### mvazkee | Azkee = Азки | пол по прототипу: ?
+100 [D] You see a middle-aged Cipher with a shaved head.
+101 [D] You see Azkee, the Counter and the leader of the Ciphers.
+102 [D] He wears an old pocket calculator around his neck as some sort of a symbol.
+150 [D] You arranged to have food shipments sent from Hoover Dam. It should keep the Ciphers fed until they can replant their crops.
+151 [D] You discovered what Denom did to the crops.
+152 [D] You helped the Ciphers restore the crop fields with the Miracle Wheat.
+153 [D] The Brotherhood's food shipments will keep the Ciphers fed until they can replant their crops.
+200 [N] Speak, outsider. I am Azkee, Counter of this village. A new variable enters it; let us see what you sum to.
+201 [P] What do you do here?
+202 [P] Anything going on that I could help with?
+203 [Pd] What you do here?
+204 [Pd] Me help with something?
+230 [N] Hello again, my friend. What quantity may I resolve for you?
+231 [P] Didn't you mention something about Hounds harassing Mesa Verde?
+232 [Pd] You say dog people bugging village?
+233 [P] I've removed the dog people threat.
+234 [Pd] Bad dog people all gone.
+235 [P] What was that you said about the crops?
+236 [Pd] You say you not like crops?
+237 [P] The new fertilizer Denom used on the crops was radioactive, which is why the crops are so big. It's probably not a good idea to eat anything grown from those fields.
+238 [Pd] Fertilizer make crops all glowy and mutated. Not good to eat.
+239 [P] Is there anything that can help Mesa Verde's food supply?
+240 [Pd] What you do about food?
+241 [P] I arranged for a Hoover Dam caravan to bring you food.
+242 [Pd] Men with moo-cows bring you food now.
+243 [P] Tell me again about what happened to your people.
+244 [Pd] Where your people go, again?
+245 [P] I was able to rescue all of your people.
+246 [Pd] Me save all you people. Nobody die.
+247 [P] I managed to rescue your people, but not all of them survived the escape.
+248 [Pd] Me save people, but not all still alive.
+249 [P] I found your people, but none of them survived the escape.
+250 [Pd] Me find people, but they all die.
+251 [P] The fertilizer used on the crops was radioactive, which is why the crops are so big. It's probably not a good idea to eat anything grown from those fields.
+252 [P] I have this bag of "miracle wheat" seeds. They would be able to cleanse the irradiated soil. What could you give me in exchange for them?
+253 [Pd] Me have miracle seed. They make glowy dirt clean. You pay, me give.
+254 [P] I've met the steel men of the west, the Brotherhood. They've lost their scholars, and their machines are gathering dust. Your people's gift with numbers and wires could earn Mesa Verde a powerful ally. Would you welcome an alliance?
+255 [Pd] Metal men in big cave need help with machines. Your people real smart with beep-things. You want be friends with them?
+256 [P] The Brotherhood's food shipments, are they reaching your people?
+257 [Pd] Metal men bring food like promised?
+258 [P] Your sick are being poisoned by something they eat. I think it's the crops.
+259 [Pd] Sick people eat bad food. Crops bad.
+260 [N] I keep the sums that keep Mesa Verde whole. Every mouth, every harvest, every spear: all of it must balance.
+261 [P] What do you count?
+290 [N] I count, so the village stays whole. Please, subtract your hands from my belongings.
+291 [Pd] What you counting?
+320 [N] The Ciphers you see around you are not all of our number. Most are nomads, travelers in the wasteland. It falls to the Counter to balance the village's equation: to solve who may stay, and who must be subtracted from Mesa Verde.
+321 [P] What kind of variables?
+322 [Pd] Uh, okay. What that mean?
+350 [N] Population, for one. Mesa Verde balances against a fixed sum of mouths and grain; when the count climbs too high, the Counter must divide it back down. It is not cruelty. It is arithmetic.
+351 [P] I see. So, is there anything you could use some help with?
+352 [P] Banishing your own kin to starve in the sand... surely a man who wears the old world's calculator dreams of more for his people than bare survival.
+380 [N] It means I solve for who remains in our sum, and who must be carried out into the wasteland.
+381 [Pd] Oh. Me help you with something?
+382 [Pd] You send your people away to die. You want better for them, yes?
+410 [N] Yes. The Hounds of Hecate in the canyon disturb my village, but we are at an impasse: neither column can cancel the other. Perhaps an outsider like yourself, an unknown variable, can tip the balance in our favor.
+411 [P] I'll solve your Hound problem for you. Somehow.
+412 [Pd] Me go move dog peoples for you.
+413 [P] Those guys? I already took care of them.
+414 [Pd] Me already take care of dog peoples.
+415 [P] What's in it for me if I help you?
+416 [Pd] You gimme stuff for me help?
+440 [N] We hold a small surplus, bullets and chems, a remainder above our needs, and it is yours if you solve this for me.
+441 [P] All right. I'll go take care of the Hounds.
+442 [Pd] Me go move dog peoples now.
+443 [P] Well, hand them over. I already took care of the Hounds.
+444 [Pd] Gimme! Me already take care of dog peoples.
+470 [N] May your numbers hold, outsider.
+471 [P] [END]
+500 [N] Thank you, outsider. You did not ask for a reward, but an unbalanced ledger troubles me. Here, some items we set aside for trade. Let the sum between us come out even.
+501 [P] Is there anything else you need help with?
+502 [Pd] Me help you more?
+530 [N] Thank you, outsider. The account is settled. Here are the bullets and chems I reckoned to you.
+560 [N] The fields' numbers do not add up this season: the yield runs far above its proper sum. I would have you find the error in it for me.
+561 [P] All right. Who do I need to talk to?
+562 [Pd] Okay. Who me talk to?
+563 [P] What's the pay?
+564 [Pd] Me want money.
+590 [N] Solve what has happened to the crops, and this revolver is yours. Old, but its mechanism still counts true.
+591 [P] Deal. Who do I need to talk to?
+592 [P] No, sorry. Goodbye.
+593 [Pd] Nope. Bye.
+620 [N] See Denom, at the top of the mesa. The fields and the wind turbine are his to reckon.
+650 [N] This is a grim sum. Without the fields, the village rests on the hunt alone, and that column will not balance. I will be forced to subtract people from our number, and turn them out to the sand. Oh, and here is the revolver I reckoned to you.
+651 [P] What if you had more food brought to you?
+652 [Pd] You get food from other place, maybe?
+680 [N] A caravan from Hoover Dam would be the surest source of grain, but the price divides against us: the cost of the shipments runs higher than our stores can bear.
+681 [P] I'll cover the cost.
+682 [Pd] Me pay for everything.
+710 [N] A generous figure. It does not match the sum you drove for your other labors, but the Counter will not argue with a total in his village's favor. I gladly accept.
+711 [P] It's a loan, not a gift. I expect you to pay me back one of these days - with interest.
+712 [Pd] It loan. Me want money back someday.
+740 [+/N] I welcome your generosity,
+741 [+/N] . If you do this for us, you shall always find a place here at Mesa Verde.
+770 [N] Oh. Still, it is the best figure within our means, and I accept it gladly.
+800 [+/N] Thank you,
+801 [+/N] ! Your generosity has allowed many Ciphers too old or too young to travel to remain within the village.
+802 [P] Glad I can help. Anything else around here need doing?
+803 [Pd] Me happy to help. Me help more?
+804 [P] Right. Arranging for the shipments cost me a lot of caps. Any idea on when you can start paying me back?
+805 [Pd] Um, me pay lots of money. When you pay me?
+830 [N] Hmmm... perhaps in a year or two, if the numbers turn kind. No sooner.
+831 [P] I see. Any other jobs?
+832 [Pd] Gah. More jobs?
+860 [N] Not at present. The columns are balanced for now. Perhaps some of my people have a remainder you could resolve.
+890 [+/N] ! It is good that you have come. A number of my people have been taken.
+891 [P] Taken? Who took them, and where?
+892 [Pd] Who take people? Where they go?
+893 [P] What does that have to do with me?
+894 [Pd] That bad for you, not me.
+920 [N] Slavers came to Mesa Verde wearing the caravan's face, a false value we did not catch in time. A number of my people went out to greet them, and were subtracted from us. We need your help finding them.
+921 [Pd] Me help.
+922 [P] This has nothing to do with me.
+923 [Pd] Too bad. Not problem for me.
+950 [N] We are not your sum to carry, I know that. But you have walked many roads and counted many places. We are desperate for your help.
+951 [P] Oh, all right. I'll help you.
+952 [Pd] Okay, me help.
+953 [P] You still owe me for the food caravans. Until then, I'm not lifting a finger to help you.
+954 [Pd] Me not get paid yet for food. Me not help you.
+980 [+/N] Thank you. The slavers were spotted heading to the northeast of Mesa Verde. Good luck, and may the numbers come up in your favor
+1010 [N] Then I am afraid we must resolve the hunt alone. May your numbers hold, outsider.
+1040 [+/N] ! Your skill and cunning undoubtedly was responsible for saving all of our people.
+1070 [+/N] It is regrettable that a few of those taken will never see Mesa Verde again, but fortunately, your efforts have brought most of our people home. Thank you,
+1100 [+/N] We mourn those who were lost, but at least you managed to bring some of our people home. Thank you,
+1130 [+/N] This is a grim day for Mesa Verde. Your efforts are appreciated,
+1131 [+/N] . I must leave you now to mourn for my lost people.
+1160 [N] Do not disturb the harmony of my village, outsider, or I will subtract you from it.
+1161 [P] Nice to meet you, too. Who are you?
+1162 [Pd] Guh?
+1163 [P] Goodbye.
+1190 [N] Our surplus is spent down to zero. Little remains but our knowledge. Hmmm... You travel a long sequence of roads. We could teach you to skin a gecko, and add a few caps to your total that way.
+1191 [P] Deal!
+1192 [P] Not good enough. Goodbye.
+1193 [Pd] 'K!
+1194 [Pd] Nope.
+1220 [N] My thanks, outsider. Observe the steps carefully now, each in its proper order.
+1221 [P] [Learn the art of gecko skinning]
+1250 [N] What?! You bring such a vulgar figure before the Counter? Subtract yourself from my sight.
+1251 [Pd] [Start fiddling with your pockets] No, no. Me show you my seed.
+1252 [Pd] [Leave]
+1280 [N] Help! Pervert!
+1281 [Pd] [Display a bag containing "miracle wheat" seeds.] Seed!
+1310 [N] Oh.. *that* kind of seed! My apologies. I had solved for the wrong meaning. It is just that you... nevermind.
+1311 [Pd] Wut?
+1340 [N] Welcome it? The steel men keep to their cave as we keep to our mesa. But Trig speaks of their machines the way the hungry speak of bread. If they come to us with open hands, ours will not be closed. Speak to their war-chief.
+1341 [P] I'll bring you their answer.
+1342 [Pd] Okay. Me go talk to metal boss.
+1370 [N] They are. Steel men walk the canyon road with grain on their backs. The children eat, and the fields will have their season to heal. You counted true.
+1371 [P] Glad to hear it. Take care.
+1372 [Pd] Good good. Everybody eat now. Bye-bye.
+1400 [N] Every day. We count, we ration, we turn our own blood out to the sand, because we cling to the old tribe's ways while the treasures of the world-before rust in the canyons. I would have my people *learn* the machines. Use more of them, and more, until no Cipher child goes hungry for want of a working pump or a healed field. That is the sum I strive to reach.
+1401 [P] Bold. But leaning on outsiders, the Brotherhood, say, could remake your people into something they're not.
+1402 [Pd] Metal men might change your people. Maybe for the bad.
+1430 [N] Something they are not? We are already what we were not. Nomads who settled, hunters who now scratch at the soil. Change is the only constant my numbers show me. I would sooner gamble my people's tomorrow on the machines than watch them dwindle, starving, in the dust. Whatever the cost, if the Brotherhood will lift us, I will take their hand.
+1431 [P] That's either vision or recklessness. Time will tell which.
+1432 [Pd] You brave, calculator man. Bye.
+1440 [P] Your fighters are worn thin. If you'll allow it, I can mix stimulants and battle-draughts to give them an edge against the Hounds.
+1450 [N] You have a healer's hands? Our own medicine-workers are stretched to breaking. If you can steady my warriors and stretch our stimpaks further, then do it.
+1451 [P] Let me work. [Tend the warriors.]
+1452 [P] Let me gather what I need first.
+1460 [N] [You spend hours among the warriors, teaching them to dose stimulants in the thick of a fight.] They will hit harder now, and hold longer.
+1461 [P] Good. Now for the Hounds.
+1470 [N] [You do what you can, but your concoctions are as likely to sicken the warriors as steel them.] Azkee thanks you for the effort, but this is beyond your training.
+1471 [P] Understood. I'll find another way.
+1441 [P] You've still got warriors who can fight. Send your best with me, and we'll take the Hounds together.
+1480 [N] To send them out is to gamble the last of our strength. But cowering behind these walls has bought us only hunger. Convince me you can lead them to victory, and I will not hold them back.
+1481 [P] Give me your fiercest. Between my blade and theirs, the Hounds won't see morning.
+1482 [P] Hmm. Let me think on the plan first.
+1490 [N] Then take them. My best fighters will meet you at the Hound camp. Strike hard, and do not waste their lives.
+1491 [P] They won't die for nothing. Let's move.
+1500 [N] No. I hear bravado, not a plan. Come back when you can tell me how we win.
+1501 [P] Then I'll come back with one.
+1502 [P] I emptied their supply wagon. They're short on food and arrows. Strike now, while they're hungry.
+1503 [N] That is a plan. Hungry men fight short. Take my fiercest, and bring them home.
+1510 [P] I hear you've a box of glowing stones gathering dust in your storage cave. The Ciphers have no use for it, but I do. I'd buy it from you.
+1511 [Pd] Me want glowing rocks in cave. Me pay you.
+1512 [+/N] The old ones' relic? You are not the first to covet it, and it is not cheap.
+1513 [+/N] caps, and I'll have my people crate it for you.
+1514 [P] Done. Here are your caps.
+1515 [P] That's robbery. Forget it.
+1516 [N] [Two Ciphers haul out a set of lead-lined crates.] A pleasure doing business. The old ones say the glow is a slow poison. Whatever you want it for, I'd rather it were your problem than mine.
+1517 [P] Understood. Thank you.
+1518 [N] You come to buy and arrive with empty pockets? Come back when you can actually pay. The stones aren't going anywhere.
+1519 [P] Uh, I'll get the caps.
+1530 [P] Your people go hungry while game runs these canyons untaken. I know the land. Let me teach your hunters to read tracks and take more of it.
+1531 [Pd] Me good hunter. Me show your people how get more meat.
+1532 [N] More hunters, fewer empty bellies. That sum falls in our favor! Teach them what you know.
+1533 [P] Glad to help. There is more we should discuss.
+1534 [Pd] Okay. Me talk more.
+1540 [N] Speak, outsider. I am Azkee, Counter of this village. A large coefficient walks into it, mass enough to shift any sum it joins. Let us see what you sum to.
+1541 [N] Speak, outsider. I am Azkee, Counter of this village. The glow has already factored you once, reduced you, yet you did not fall to zero. A remainder that endures. Let us see what you sum to.
+29001 [D] You figured out what Denom did to the crops.
+29002 [D] You rescued the captured Ciphers.
+29003 [D] You dealt with the Hounds of Hecate.
+1600 [N] A child could tally the flaw in that plan, yet you set it before me as a proof? No. Do not insult my warriors' lives with arithmetic this poor.
+1601 [P] [Continue]
+900 [Pd] Me go now.
+9800 [Pd] Okay. Here caps.
+700 [P] [Battery stopped just short of the gate.] You know this one, Counter. He was born on this water.
+701 [N] I know him. I counted him. Ciphers on the mesa: one hundred and six. Ciphers under the stones: thirty-one. Ciphers gone from the mesa and not under the stones: four. He is one of the four. [To Battery:] I did not strike your name. I moved it. There is a column for the ones who walk away and it is the shortest column I keep, and I have never known what to do with it.
+702 [P] Then move it back. He didn't leave you. He went looking for machines, and there weren't any left here big enough to hold him. He's not lost. He's just not here.
+703 [N] That is a better accounting than mine. I built that column when I was young and angry and the mesa was smaller. I made it mean "lost." It should have meant "sent." We are one hundred and seven, then, and one of us is abroad. Go where the machines are, Battery. Come back when you have counted enough of them to tell me what the world is running on. That is a task, not a forgiveness. You never needed the second one.
+1542 [N] A value I had marked absent, come back now to the total. You were always a factor of this village, however far the waste divided your remainder. Be welcome back into the equation, one of our own.
+1650 [P] Ask about the caves under the canyon.
+1651 [Pd] Ask about caves under canyon.
+1652 [N] Once, the caves beneath the canyon held a whole colony of mole rats, our surest meat. Then the Hounds' serpents came, and the count fell. Dozens, then five, then three.
+1653 [P] I'll bring the colony back. Count on it.
+1654 [Pd] Me put digging meat-things back in caves.
+1655 [P] The village's arithmetic isn't my problem. Maybe later.
+1656 [N] Good. Remember the order of operations. The serpents must reach zero before any new mole rat can count for more than a meal. Catch-traps at the warren, and a trail of bait, or whatever clever lure your chemistry can manage. The caves will do the rest.
+1657 [P] Understood, thanks. Anything else?
+1658 [Pd] Okay. What else?
+1660 [P] The caves are stocked again. The mole rats are back.
+1661 [Pd] Digging meat-things back in caves now!
+1662 [N] Three had become the whole count, and now the warren multiplies again. Meat for the pots, hides for the tanners. The village adds your name to its ledger, on the side that gives.
+1663 [P] Glad to help. Anything else?
+1664 [Pd] Me like being on giving side. What else?
+1670 [P] Those rattlesnakes in the caves. Lend me a few hunters and we'll clear them out together.
+1671 [Pd] Give me spear people. We go poke big snakes.
+1672 [N] The serpents, yes. Twin-headed, and each one worth two of my hunters in the dark. I have subtracted enough Ciphers this season. Tell me why this sum works before I risk more of them underground.
+1673 [P] Because alone I might fail, and while the snakes hold those caves, your people lose meat they can't replace. Two hunters beside me turns a gamble into arithmetic.
+1674 [P] Never mind. I'll handle the snakes myself.
+1675 [N] The figures hold. Two of my best will meet you in the caves. They know the tunnels and how a serpent strikes. Bring them home whole, wanderer. They are numbered among us, and I feel the subtractions.
+1676 [P] Thank you. They'll come back. Anything else?
+1677 [N] No. The risk column outweighs the gain. My hunters stay on the mesa.
+1678 [P] Okay, fine. Anything else?
+1680 [P] I'm looking for a reckoner named Modulo.
+1681 [Pd] Where zero man?
+1682 [N] Ah, Modulo. He has subtracted himself from the village. He walks the canyons and the flats around the mesa, adding the same column in the dust until it wears thin.
+1442 [Pd] Me make fighter-juice. Make warriors strong.
+1443 [Pd] You give me fighters. We go kill Hounds.
+1453 [Pd] Me do it.
+1454 [Pd] Me get stuff first.
+1462 [Pd] Good. Now Hounds.
+1472 [Pd] Me try other thing.
+1483 [Pd] Me lead. Hounds die.
+1484 [Pd] Me think first.
+1492 [Pd] Okay. We go.
+1504 [Pd] Me empty Hound food wagon. They hungry now. Hit them now!
+1505 [Pd] Okay. Me go.
+7300 [P] Can the colony be brought back?
+7301 [Pd] How make meat-things come back?
+7302 [N] Clear the serpents from the tunnels, trap fresh stock from the wild, and seed the warren again. Restore that number, and the village eats.
+7303 [P] Why is he out there alone?
+7304 [Pd] Why zero man walk?
+7305 [N] He says the Final Sum is closed. I say no sum is closed while someone is still counting it. Go out there. He wants to be found. Just don't let him carry you.
+7100 [P] Big dreams for a man wearing a toy.
+7101 [N] This toy still counts true. Your manners do not. I will tally that, outsider, and carry it.
+7102 [P] Change? Your people will be shining Brotherhood boots inside a year.
+7103 [P] Convince you? I'll just take 'em, calculator.
+7104 [N] Take them? They are not caps on a counter. My warriors are names in my ledger. Earn them.
+7105 [P] Only an idiot loses a whole colony of rats to *snakes*.
+7106 [N] I counted them down to three. You count only insults. Will you help, or only heckle?
+7107 [P] Forget it. Your hunters would only slow me down.
+7108 [P] A slow poison, huh? Maybe I'll slip some in your soup.
+### mvblkbmb |  =  | пол по прототипу: ?
+100 [D] An activated explosive buried at this spot could destabilize the cave.
+101 [D] You didn't get any new ideas regarding this spot.
+102 [D] The explosive has been planted. Time to make a quick exit.
+103 [D] The explosion has destabilized the cave.
+### mvblkjck | Blackjack = Блэкджек | пол по прототипу: ?
+100 [D] You see a mighty super mutant nightkin.
+101 [D] You see Blackjack.
+102 [D] He is sitting behind a makeshift barricade, clutching a fake minigun made out of wooden sticks.
+103 [D] He looks sad.
+104 [D] He waits behind a barricade with a minigun trained on the entrance. Best not to test him.
+105 [D] He hunches over the card table, deck tiny in his huge hands, happier than a nightkin should be.
+150 [+/F] Alexandra! You demon!
+151 [D] You spend some time playing blackjack with Blackjack.
+152 [+/F] You tricked me, demon.
+200 [N] I'm Blackjack! And, uh, you should be careful. This damn *minigun* can blow you to bits! So, you know, keep your distance.
+201 [+/P] Hah! That's a rather creative weapon you have there.
+202 [+/P] Why are you holed up in this cave?
+230 [N] Alexandra... She's after me. Can't let her catch me. So, here I am, with my big, powerful weapon, waiting it out.
+231 [P] Why is she after you?
+260 [N] It's a long story. Let's just say... slavers. But she won't dare come in here. Not with me and my minigun.
+261 [P] I've seen many things in the wasteland, but this... this is something special. I'm not blind. What's it made of? Sticks and pipes?
+290 [N] Hey! Stop looking so closely! It's... It's a... prototype. Yeah! Very dangerous.
+291 [P] I'm sure. So, what now? Are you planning on staying in this cave forever?
+320 [N] I've got supplies to last me a while. And with my weapon, I feel... sort of safe. But, maybe... if Alexandra leaves... I might come out.
+321 [P] What if I can help? Maybe convince Alexandra to back off?
+322 [P] I've been looking for you, actually. ODYSSEUS sent robots to either bring us in dead or alive.
+323 [P] I need to retrieve the Pip-Boy you're using.
+324 [P] Prepare to die.
+325 [P] Listen, this bounty on your head... If Alexandra doesn't claim it, someone else will - someone far more ruthless than her. If you value your life, surrender now.
+350 [N] Would you? I mean, I can't pay you much, but I've got some stuff in this supply pack here. If you can get her to leave, it's yours.
+351 [P] OK, stay put, Blackjack. And don't shoot anyone with your, uh, "prototype".
+380 [N] Ah, Tibbets! That place wasn't too comfy, even for me. Anyways, I'm not going back.
+381 [P] Look, Blackjack, Tibbets might not be the best place, but roaming the wasteland with their tech will keep you in constant danger. Don't you want a chance at some peace? A place where you're not always on the run?
+382 [P] I'll just bring you in dead then.
+410 [N] As for the Pip-Boy... it plays a mean game of blackjack. Why would I part with it?
+411 [P] Without the Pip-Boy, they'll stop pursuing us. You'll have to give it to me, one way or the other.
+440 [N] Peace is a funny word in the wasteland. But you make a point. Still, it's not easy being a super mutant. Wherever we go, trouble tends to follow as you can see.
+441 [P] I get it. But by returning to Tibbets, you will be much safer than outside. Show them that not all super mutants are mindless beasts. And if you stay out here, well, others might not be as understanding as I am. But in that case I'll need your Pip-Boy.
+442 [P] I've had enough of this fruitless talk. Time to die, mutie.
+470 [N] It's been a long time since someone spoke to me without aiming a gun first. Maybe... maybe it's worth a shot. But the Pip-Boy, it's been useful, a reminder that there's more to life than just brute strength.
+471 [P] I understand its value to you. It's not often one sees a super mutant so engrossed in a game of cards. It helps you connect to the past and its games bring you joy, but you can't keep it anymore. ODYSSEUS will *never* stop pursuing you as long as you hold on to it. Never.
+472 [P] That's it! I'll just take it by force.
+500 [N] Ah, well, even us mutants need a bit of fun. You're a strange one, but I like you. Alright, I'll give it to you. But first, how about a game of blackjack? You did mention it's not often you see a super mutant engrossed in cards.
+501 [P] Deal me in, big guy. Let's play.
+530 [N] Is she gone?
+531 [P] Yes, she's gone. You are free to leave.
+532 [P] No, not yet. I'm working on it.
+533 [P] I don't have time for this nonsense. It's going to be much quicker to just loot your big, dead, blue body.
+534 [P] She's still there, but you have no chance against her - unlike you, her guns are real.
+560 [N] Hah, thanks you! Here are my supplies. See you at the nearest casino. Hoover Dam, here I come!
+561 [P] Perhaps. So long.
+590 [N] Tell her I'll never surrender.
+591 [P] You're worthless to her dead.
+592 [P] Uh, I will. Goodbye.
+620 [N] Worthless? Dead? You don't say! Alright then, time to stretch my legs again.
+621 [P] Wait!
+650 [N] You... you're right. It's time to stop running.
+651 [P] Smart move, big guy.
+700 [N] Hey, it's you! Sit down, sit down, and here, take a cut. I wouldn't be sittin' pretty in this fine establishment if you hadn't gotten that bounty hunter off my tail.
+701 [P] Deal me in.
+702 [P] Nah, maybe later.
+703 [P] Ha. That's enough for now.
+710 [N] Back for more? Pull up a chair. I'm on a hot streak!
+720 [N] Damn beginner's luck. Come back and give me a chance to win it back, huh?
+721 [N] Hahaha! Told ya, super mutants always win big. Better luck next hand!
+722 [N] Call it a wash. The cards will find you sooner or later.
+900 [Pd] Me go now.
+9800 [Pd] Me play cards! Me good at cards.
+730 [P] It's time we talked about Tibbets, Blackjack. Away from the table.
+731 [N] Just one more hand! I can't quit while I'm winning! You don't walk away from a streak like this. It's practically a law of nature. Sit down, play one with me, *then* we'll talk about whatever grim thing you're about to say.
+732 [N] One more hand! The streak's still warm, I can feel it in my knuckles. You wanna talk, the seat's right there.
+733 [P] [Sit down and play the hand with him.]
+734 [P] The table will still be here tomorrow, Blackjack. The people hunting you won't wait for the deck to cool. Cash out.
+735 [N] Okay. Okay! You're worse than a losing streak, you know that? Fine. Talk.
+736 [P] Good. Now, Tibbets. Tell me everything.
+737 [N] Huh. Maybe the streak was... hm. That was *my* streak you just sat on, friend.
+738 [N] See? *See?* A law of nature. One more!
+739 [P] You've had your hand. Now we talk.
+740 [N] Nice speech. Real stirring. The thing about hunters is they can't do shit while I'm holding eighteen. One. More. Hand.
+9801 [Pd] Big card man, we talk now.
+7100 [P] About time you paid up, mutie.
+7101 [N] Paid up? Hell, that was a gift, friend. Huh. Okay. I'll remember that next time I'm feeling generous.
+7102 [P] Forget it. Lose your shirt, then.
+7500 [Pd] Bounty lady gone. You free now.
+7501 [Pd] Okay. Bye, big guy.
+### mvbridge | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] The village is divided by a deep chasm, creating three distinct sections connected by rope suspension bridges that sway gently in the wind.
+### mvbridgn | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] An overgrown bridge emerges from the wilderness north of the village. The area appears abandoned, with no sign of anyone nearby.
+### mvcannon |  =  | пол по прототипу: ?
+100 [D] The laser cannon is not operational yet.
+101 [D] You install the first capacitator. One more is required.
+102 [D] You install the second capacitator. The laser cannon is now operational.
+103 [D] You fired the laser cannon at the Hounds of Hecate camp down below. The results were... impressive.
+104 [D] The laser cannon is missing a set of new capacitators.
+105 [D] You are not sure what needs to be done to make the laser cannon operational.
+106 [D] The laser cannon is now operational.
+107 [D] Properly installing a capacitator requires a skill-based approach.
+108 [D] You are not sure at what exactly would you fire the laser cannon at.
+109 [D] You fail to install the capacitator.
+### mvcapt |  =  | пол по прототипу: ?
+100 [D] You see a captive in a slave collar. Faded Cipher glyphs are painted across the skin.
+101 [D] You see a Cipher blinking in the open light. The collar has been struck off.
+102 [D] You see a Cipher the false caravan carried off. The body paint is cracked.
+103 [D] You see a thin, wary Cipher child, lips silently moving over numbers.
+200 [N] Um... hey? The Nemonik gave me a lucky number when I was born. He promised. So how'd the bad men subtract us right off the trail?
+201 [N] Don't... don't let them see you countin' me. We came down for the caravan's grain and it summed to a trap. Please... are you from the mesa? Has the Counter not written us off yet?
+202 [N] You again. Careful. The Legion tallies whispers. Say nothin' they can hold against the count.
+207 [N] What else? Quick, before they tally us.
+208 [N] Um... what else?
+203 [P] How did they take you?
+204 [P] Hang on. I'll get you out of here.
+205 [N] Uh, they wore the caravan's face. Grain on their backs, smiles on. We went down to divide the shipment and they closed on us like a sum snappin' shut. Children too. Now the Legion works us and calls it their arithmetic. Break them, stranger, or we're zeroes to the last.
+209 [N] I dunno how the sum went wrong. Everybody went down to share out the grain, and the wagon men were smilin'... then they grabbed us, even me, and I'm only a little number. Now they count us every night, and the count never goes home.
+206 [P] Stay strong. I'll be back.
+210 [N] The collars are off and not a drop of our blood spent. You unmade the whole Legion sum without a shot. All of us walk home to the mesa. The Ciphers will count you a friend to the end of our numbers.
+211 [N] Free... the standards are down. It cost us. Some of ours didn't make the count out of that fight. But the rest of us breathe, and that's owed to you. We'll carry our dead home and speak your name at the mesa.
+220 [N] We can go home? To Mesa Verde? Hahaha! I knew it. I *knew* my number was lucky. Wait'll I tell the Nemonik he figured me true!
+230 [P] [Leave.]
+900 [Pd] Me go now.
+9800 [Pd] You come with me now. Nobody keep you.
+7100 [P] Tallied, huh? Hope they get a good price for you.
+9000 [?] Those are my people. We get them all out.
+### mvcardtb |  =  | пол по прототипу: ?
+100 [D] You see a worn card table with scarred felt.
+101 [D] You see a gambling table, a deck and caps left out. There's room for one more.
+### mvcaves | Map Script = Скрипт карты | пол по прототипу: ?
+100 [?] You descend into a vast cavern, a maze of shadowy passages and ancient, stone chambers. In the distance, faint hissing echoes through the cold air.
+101 [F] Ouch!
+102 [?] Choosing to freefall, you land with a thud on the solid cave floor.
+110 [D] Two of Azkee's hunters drop down through the cave mouth behind you, spears ready for serpents.
+### mvcavhol |  =  | пол по прототипу: ?
+100 [D] You secure the rope to a sturdy log, creating a reliable anchor to help you climb down safely.
+101 [D] You need to secure a rope to climb down safely, but you believe you might survive the fall.
+### mvcfood |  =  | пол по прототипу: ?
+100 [D] You see the Ciphers' food: dried fruit and vegetables from the greenhouses, and a little meat.
+101 [D] You work the poison deep into the baskets, where no one will see it. Within a day the village will be much weaker. Drake will be pleased.
+102 [D] A Cipher rounds the corner just as you reach into the food, and sees what you're doing. The alarm goes up across the village.
+103 [D] This is the Ciphers' own food. There's no reason to foul the larder of the people sheltering you.
+104 [D] The food's already been poisoned. Best get away from it.
+### mvchickn |  =  | пол по прототипу: ?
+100 [F] *cluck*
+101 [F] *bawk*
+102 [F] *caw*
+103 [F] *buk-buk*
+104 [F] *squawk*
+105 [F] *chirp*
+106 [F] *cluckle*
+107 [F] *peck-peck*
+108 [F] *brrrrk*
+### mvchild | Child = Ребёнок | пол по прототипу: ?
+100 [D] You see one of Ciphers' children.
+101 [D] You see a dirty but happy kid.
+102 [?] You see one of Ciphers' young members.
+150 [F] The numbers don't protect me from you!
+151 [F] Your stink is unquantifiable!
+152 [F] Stay away! You're a negative value!
+153 [F] The equation has no solution - run!
+154 [F] You disturb the balance!
+155 [F] Your presence skews the mean!
+156 [F] Help! I'm a fraction!
+157 [F] You're breaking my symmetry!
+158 [F] This variable is escaping!
+159 [F] You're unsolvable!
+160 [F] My probability of survival is dropping!
+161 [F] Divisor of fun!
+162 [F] The sequence is broken - flee!
+163 [F] You're a chaotic constant!
+164 [F] Help! You're the root of terror!
+165 [F] Run before we're reduced to zero!
+166 [F] I don't want to be part of your equation!
+167 [F] Stay back, anomaly!
+168 [F] You're outside the bounds!
+170 [F] Your sum isn't complete yet.
+171 [F] Are you here to balance the equation?
+172 [F] Your value is unknown, like X.
+173 [F] Are you a constant?
+174 [F] The numbers don't warn us of you. Not yet.
+175 [F] You walk the line between symmetry and chaos.
+176 [F] Are you an integer?
+177 [F] You are neither zero nor infinity. Curious.
+178 [F] What are you calculating?
+179 [F] Your probabilities are strange.
+180 [F] We must stay within the bounds.
+181 [F] Every number has its place.
+182 [F] The formulas haven't decided your place in our lives.
+183 [F] You cast a shadow on the sequence.
+184 [F] We are still analyzing you.
+185 [F] Do you seek a solution?
+186 [F] Your data is incomplete.
+187 [F] The sum of your intent is unclear.
+188 [F] You're an undefined variable.
+189 [F] Don't imbalance the equation.
+190 [F] You're a positive addition!
+191 [F] Can I be a variable in your next adventure?
+192 [F] Your presence completes our equation!
+193 [F] Together, we make a perfect sum!
+194 [F] You're the constant we've been searching for!
+195 [F] Our paths converge harmoniously with you!
+196 [F] May I join your sequence of travels?
+197 [F] You amplify our joy exponentially!
+198 [F] Running with you solves all our problems!
+199 [F] You're a prime example of greatness!
+200 [F] Our probabilities of fun increase with you!
+201 [F] Let's calculate the world together!
+202 [F] You're the solution to our unknowns!
+203 [F] With you, every moment counts double!
+204 [F] Your friendship is like a golden ratio!
+205 [F] We resonate on the same frequency as you!
+206 [F] You're the key variable in our happiness!
+207 [F] Let's explore infinite possibilities!
+208 [F] Your stories multiply our fun!
+209 [F] You make our days factorially better!
+210 [F] Can we be factors in your next quest?
+211 [F] Your kindness is off the charts!
+212 [F] Following you around feels like reaching infinity!
+213 [F] You expand our horizons logarithmically!
+214 [F] You're the missing piece of our puzzle!
+215 [F] Our functions align perfectly with yours!
+216 [F] You inspire us to new dimensions!
+217 [F] Your courage is beyond measure!
+218 [F] Together, we can find the sum of all treasures!
+219 [F] With you, no problem is unsolvable!
+220 [F] You're the numerator to our denominator!
+221 [F] Our happiness integrates over time with you!
+222 [F] You're the derivative of all things good!
+223 [F] Let's calculate the stars together!
+### mvcipher |  =  | пол по прототипу: ?
+100 [D] You see a member of the Ciphers.
+150 [D] You see a Cipher dressed in leather armor. Although his equipment is cheap, primitive stuff, his morale is high. He will defend his home to the death.
+151 [D] You see a busy Cipher.
+152 [D] You see a Cipher dressed in leather armor. Although her equipment is cheap, primitive stuff, her morale is high. She will defend her home to the death.
+200 [+/F] Your numbers are flawed; you cannot hope to stand.
+201 [+/F] We subtract you from existence!
+202 [+/F] Only zero awaits those who oppose the equation.
+203 [+/F] One by one, they become zero.
+204 [+/F] You resist the formula - elimination is the only answer.
+205 [+/F] Your strength is miscalculated; you shall be divided.
+206 [+/F] We shall reduce you to nothingness.
+207 [+/F] Your fate is sealed in negative values.
+208 [+/F] Let them feel the weight of the absolute.
+209 [+/F] They are but fractions; we are the whole.
+210 [+/F] All that is false shall be subtracted.
+211 [+/F] To oppose us is to ignore the inevitable sum.
+212 [+/F] Your strength falters; Your balance sheet shows only loss.
+213 [+/F] We align; they fall as broken decimals.
+214 [+/F] You are irrational, destined to disappear.
+215 [+/F] The sequence demands your end.
+216 [+/F] Your numbers scatter like dust; we are indivisible.
+217 [+/F] You are the remainder - unwanted and out of place.
+218 [+/F] Add their defeat to the formula.
+219 [+/F] Your resistance is a rounding error.
+220 [+/F] You clash against constants; you will not survive.
+221 [+/F] Only zero awaits you in the grand equation.
+222 [+/F] In this battle, you are but a miscalculated variable.
+223 [+/F] Our ranks stand true; your fractions will be erased.
+224 [+/F] You defy the pattern; thus, you must be canceled.
+225 [+/F] Order demands that we eliminate such anomalies.
+226 [+/F] To resist is to face division without end.
+227 [+/F] Your presence skews the sequence; correction is nigh.
+228 [+/F] Your chaos is countered by our perfect calculation.
+229 [+/F] You shall be nullified, reduced to naught.
+230 [+/F] I take away your numbers.
+250 [F] To question the numbers is to deny the truth of the universe.
+251 [F] Radian wavers because his math is weak.
+252 [F] One cannot argue with the constants.
+253 [F] Doubt the numbers, and you invite error into your heart.
+254 [F] To miscalculate is to stray from the path of truth.
+255 [F] Silence follows those who fail to count correctly.
+256 [F] Every step is a sequence; every action, a calculation.
+257 [F] To misunderstand the numbers is to speak in tongues.
+258 [F] Numbers are eternal; we are but fleeting decimals.
+259 [F] In every equation lies a sliver of the divine.
+260 [F] The numbers have aligned - there is no other way.
+261 [F] Hecate resists the formula, but reality will correct her.
+262 [F] Truth lives in the sum; all else is an illusion.
+263 [F] Diverge from the pattern, and you become nothing.
+264 [F] Only fools doubt what the numbers have decreed.
+265 [F] Isaac speaks in fractions; the truth speaks in wholes.
+266 [F] To deny the sequence is to deny existence itself.
+267 [F] The numbers reveal all, to those who truly see.
+268 [F] Errors multiply when the truth is ignored.
+269 [F] The formula binds us; it is the shape of life.
+270 [F] Only the numbers are constant; only they are real.
+271 [F] Hecate's calculations are bent; she sees only the shadow of truth.
+272 [F] Numbers align; Radian does not. He walks in error.
+273 [F] Doubt creeps in where numbers cease to flow.
+274 [F] He who speaks without figures wields an empty cipher.
+275 [F] In the numbers, we find clarity; in their absence, only chaos.
+276 [F] The path to wisdom is paved in unbroken sequences.
+277 [F] Let not emotion distort the purity of the equation.
+278 [F] We tread lightly upon infinity, each step a calculated choice.
+279 [F] When reason falters, the numbers remain - eternal, unwavering.
+300 [+/F] Our factors have scattered; we retreat to restore unity.
+301 [+/F] Our calculations erred; we must subtract ourselves to survive.
+302 [+/F] The numbers demand a withdrawal - we are but decimals now.
+303 [+/F] To persist would be irrational.
+304 [+/F] We retreat, not in defeat, but to preserve the sequence.
+305 [+/F] The formula shifts; survival requires a change in variables.
+306 [+/F] Our total has diminished.
+307 [+/F] This result was unforeseen.
+308 [+/F] The equation does not favor us now.
+309 [+/F] We are out of sync; to stay would be to divide to zero.
+400 [?] Step away from the storehouse! Every gram in there is counted.
+401 [?] The rations are counted, stranger, and the count is full. Move along.
+402 [?] That door stays shut. Subtraction from the stores is theft.
+403 [?] Touch the village's food and I will recalculate your remainder.
+404 [?] I warned you once. Now we settle the account!
+405 [?] You were told. Thieves are subtracted from the village!
+500 [F] My stomach growls louder than the numbers in my head.
+501 [F] Rationing again... a half-portion is still a fraction.
+502 [F] If the Hounds don't starve us out, the empty larder will.
+503 [F] So hungry. When did we last eat our fill?
+504 [F] Subtract, subtract... always our food, never our troubles.
+505 [F] The children ask for more, and we have nothing to give them.
+510 [F] The caravans came through again. We eat tonight.
+511 [F] Good to have full sacks in the store for once.
+512 [F] Whoever opened that supply road, the Counter blesses them.
+513 [F] Fresh stores. The ledger finally balances in our favor.
+514 [F] A steady supply, one less variable to worry over.
+515 [F] We owe the outsider for keeping our bellies full.
+540 [F] The mole rat warrens are teeming again. Good hunting ahead.
+541 [F] Meat on the racks once more, thanks to the restocked caves.
+542 [F] The burrows are full of game again. We won't go hungry.
+543 [F] Fresh mole rat tonight. The caves provide.
+520 [F] Our fields are poison. Every harvest we bury, not eat.
+521 [F] The crops glow wrong. Denom's curse still salts our soil.
+522 [F] What good are numbers when the earth itself betrays us?
+523 [F] Nothing safe grows here anymore.
+524 [F] Tainted grain, tainted water... how long can we last?
+525 [F] We tally the ruined rows and the total only grows.
+550 [F] Meat, meat, always meat. What I'd give for a bowl of grain.
+551 [F] We hunt well now, but my teeth ache for something green.
+552 [F] Full bellies, yes, but oh, for bread instead of another haunch.
+553 [F] Blessed be the hunt... still, a body tires of nothing but flesh.
+560 [F] I wonder if Pa'tock still lives. He walked west to the iron roads and never came home.
+561 [F] Pa'tock always said the old machines called to him. I hope the rail-town has been kind to him.
+562 [F] They say a Cipher tends the great turntable out west now. Could it be Pa'tock, after all these years?
+530 [F] The garden-maker changed everything. We thrive!
+531 [F] Green shoots, clean water. The outsider's gift saved us all.
+532 [F] Abundance at last. The numbers finally add up to plenty.
+533 [F] Our children will grow fat and clever!
+534 [F] The G.E.C.K. is a miracle. The Counter counts only blessings now.
+535 [F] From nothing, a whole harvest. We owe the wanderer our lives.
+570 [F] The Bear Soldiers count their guns and call it strength. Numbers without understanding.
+571 [F] The Metal Soldiers hoard the old machines. They know the how, but never the why.
+572 [F] We cannot leave this place. The sum of all numbers is here; to move away is to wither and die.
+573 [F] We trust in the numbers, wanderer. The numbers do not lie.
+574 [F] His numbers are not sound. Do not follow where his figures lead.
+575 [F] Convincing Azkee that he is wrong is quantifying infinity. Best not to try.
+576 [F] The Bear Soldiers and the Metal Soldiers make war over a decimal point. We watch, and we count.
+900 [F] Thief! THIEF!
+901 [N] Shouts of "Thief!" ring across the village. In moments you are ringed by painted villagers, spears leveled, and Azkee shoulders through the crowd. "We opened our village to you, and you subtract from us in the dark. Turn out your hands. Whatever is ours stays here. Then take yourself down the ladder and out of Mesa Verde. Now."
+902 [P] All right. I'm going.
+903 [Pd] Okay. Me go now.
+904 [P] Try and make me, old man.
+905 [Pd] No! Me keep shiny!
+906 [N] "Walk. Every eye in the village will count your steps until you are gone." The villagers part, opening a path to the ladder.
+907 [N] "Then you have chosen to be subtracted." The circle of spears tightens.
+908 [P/Pd] [Leave.]
+909 [F] You were told to leave the village!
+910 [P] We'll see whose numbers hold.
+911 [Pd] Me smash!

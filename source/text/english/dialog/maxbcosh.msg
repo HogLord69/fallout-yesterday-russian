@@ -1,0 +1,1 @@
+{100}{}{Ruins of a small, eerily quiet village lie to the east.}

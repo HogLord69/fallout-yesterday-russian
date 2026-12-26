@@ -1,0 +1,548 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Aldo=Альдо; All=Все; Back=Назад; Bad=Плох; Bloomfield Space Center=Космический центр Блумфилд; Can=Банка; Debt Collector=Сборщик долгов; Dome=Купол; Don't=Не пасс; Draw=Замена; Eddie Galenski=Эдди Галенски; Eddie=Эдди; Friend=Друг; Glowing One=Светящийся; Goddard=Годдард; Good=Хорош; Hope=Хоуп; Jacob=Джейкоб; Leave=Выйти; Lil Joe=Малыш Джо; Long=Долгое; Milky=Милки; Page=Стр.; Raiders=Рейдеры; Rat=Крыса; Rock=Камень; Stealth Boy=Стелс-бой; Still=Самогонный аппарат; The=Автомобиль; Well=Колодец; You=Вы
+### secrarat | Cranium Rat = Черепная крыса | пол по прототипу: ж
+100 [?] Cranium Rat
+102 [D] This mutated rat stands before you, its cranium enlarged and pulsating with an unnatural energy.
+150 [+/F] *FEAR ME*
+151 [+/F] *FEAR MY COMING*
+152 [+/F] *WHAT OTHERS KNOW OF ME IS A MASK THAT HIDES MY TRUE MIGHT*
+153 [+/F] *THEY THINK I AM VERMIN, THOSE RATS WHOSE BRAINS PULSATE WITH BILIOUS LIGHT*
+154 [+/F] *THEY DO NOT KNOW I SEE THROUGH THE THOUSAND EYES OF MY BODY*
+155 [+/F] *MY BODY LIVES AMONG THEM, AND THEY DO NOT SEE ME*
+200 [N] [A swarm of rats with enlarged craniums surrounds you, and a chorus of voices fills your mind.] WE ARE THE EYES IN THE DARK PLACES. WE ARE THE MANY WHO THINK AS ONE. WE DO NOT ANSWER YOUR QUESTIONS. YOU WILL ANSWER OURS. WHAT ARE YOU DOING IN THIS PLACE, SO FAR FROM THE LIGHTED CORRIDORS OF BIPEDS? SPEAK YOUR MIND, AND REMEMBER THAT WE CAN HEAR YOUR LIES.
+201 [P] I apologize for intruding. I became lost and meant no harm. I'll leave peacefully.
+202 [P] Die mutants!
+203 [Pd] Me lost. Me no harm ratsy.
+204 [Pd] Die talky ratsy!
+230 [N] YOU DARE THREATEN US? BIPED, YOUR RECKLESSNESS SHALL BE YOUR UNDOING. PREPARE YOURSELF.
+231 [P] [END]
+260 [N] LEAVE NOW, OR SUFFER THE CONSEQUENCES.
+261 [P] Thank you, merciful beings. I will depart and never trouble you again.
+262 [P] In truth, the world would be better off without your mutated presence.
+263 [Pd] Thank, ratsy! Me go.
+264 [Pd] Me change mind. Me kill talky ratsy.
+265 [P] [Depart in silence.]
+### secvnmer |  =  | пол по прототипу: ?
+100 [D] You see a heavyset merchant backed against his cart with his hands raised.
+102 [D] You see a dusty caravan merchant. His guards and brahmin lie dead around the cart.
+150 [F] Help me! Please, somebody!
+151 [F] They killed my guards! They killed everyone!
+152 [F] Don't let them do this!
+200 [N] P-please... they've already killed my guards. Whatever they've told you, whatever they're paying you, I'll double it. Just don't let them put me in the ground next to my brahmin.
+201 [P] Okay, stay calm. Let me see what I can do.
+202 [Pd] Nice moo-moos. Sleeping?
+230 [N] Ha... hahaha... You... they're gone. They're actually gone. You just saved my life, and everything I've rebuilt three times over. Please, let me give you something. You're owed.
+231 [N] I'll be picking damn bone splinters out of my cart for a week, but I'm alive thanks to you. Safe roads, friend.
+232 [P] Well, I won't say no to that.
+233 [P] Glad you're all right. Safe travels.
+234 [P] Actually, the new arithmetic is everything the raiders wanted, plus whatever's in your boot. Hand it over.
+260 [N] Caps, and the good stimpaks, not the watered ones, don't look at me like that. And listen, two days east there's a rest stop with honest water, and the town past it buys salt at triple. Tell them Aldo sent you.
+261 [P] Thanks, Aldo. Keep your head down out there.
+262 [Pd] Bye bye, moo-moo man.
+290 [N] *He empties the strongbox into your hands.* So the wasteland just... reorders itself, does it. One set of jackals walks off and the next one smiles wider. Take it. Take it and know exactly what you are.
+291 [P] A practical economist. [Leave]
+500 [D] You gain 300 caps, 3 stimpaks, and Aldo's gratitude.
+501 [D] You shake down Aldo for 650 caps. The look on his face will outlast the money.
+7500 [Pd] Me want all caps. Give box!
+7501 [Pd] Me rich now. Bye.
+502 [D] You shake down Aldo for the 350 caps he has left. The look on his face will outlast the money.
+9800 [Pd] Ooh. Me take it!
+### secvnrdr |  =  | пол по прототипу: м
+100 [D] You see a raider with a gun trained on the cowering merchant.
+102 [D] You see a scarred wastelander in piecemeal armor, his gun gritty and rusting.
+150 [F] Fuck off, or else. This score's ours.
+153 [F] Ah, shit, this ain't worth it. Let's move.
+154 [F] [He spits in the dust and shoulders his gun.]
+155 [F] You got damn lucky today, fat man.
+156 [F] We're done here. Walk away.
+200 [N] The hell do you think you're looking at? This here's our score. The fat man pays us or he ends up like his guards. So either keep walking, or get planted next to the brahmin.
+201 [P] [Crack your knuckles slowly, letting your frame do the talking.] The only thing getting planted here is the three of you, in one hole, if you're still standing here in ten seconds.
+202 [P] [You glance at their weapons.] Grit in your action, rust on his slide, and that one's magazine is seated wrong. Between the three of you, you've got maybe one shot, and I promise I've got more than one.
+203 [P] Look at this haul with a trader's eye, friends: half-starved brahmin, a cart of pots and salt. The guards were the only thing here worth shooting, and they were free. You're about to die over lunch money.
+204 [P] Or else what? [Attack]
+205 [P] Not my business. Carry on.
+206 [Pd] [Crack knuckles. Very loud. Smile with all teeth.]
+230 [N] Yeah. Yeah, all right. Ain't nothing here worth dying over anyway. C'mon, boys, we're leaving. And you, fat man, you'd best pray we don't meet again on this road.
+231 [P] Smart choice. Now get.
+260 [N] You deaf? Walk. Away.
+261 [P] Fine, fine.
+500 [D] You talked the raiders out of a massacre.
+900 [Pd] Me go now.
+7500 [Pd] Huh? Me no hear you.
+### sedebtcl |  =  | пол по прототипу: м
+100 [D] You see a tidy man holding a knife entirely too close to a child.
+102 [D] You see a calm, tidy man with a ledger and a knife worn bright with use.
+150 [F] I told you what would happen if you couldn't pay. Either I cut off Lil Joe's arm, or you will.
+151 [F] Nope. Sorry. Them's the rules. I'll give you a second to talk to the kid.
+152 [F] Can it!
+159 [F] Our business here is concluded.
+200 [N] This is a private financial matter. Man borrowed. Man didn't pay. There's a schedule of consequences, he knew it when he signed, and we have arrived, regrettably, at the arm. Unless you're here to settle accounts, keep walking.
+201 [P] Whatever he owes, I'm settling his account. [Pay 500 caps]
+202 [P] Think it through. A man with one arm farms half as much. You're cutting up your own collateral. Walk away whole, let the debt ride, and the debtors in the territory hear that your ledger always gets paid one way or another. Fear's worth more than meat.
+203 [P] Rules are rules. He signed. Do it.
+204 [P] The only thing getting settled here is you. [Attack]
+205 [P] Not my business. [Leave]
+230 [N] Paid in full, plus inconvenience. A pleasure doing business with a serious person. You two, this kind soul just bought your arm back. Do try to budget better.
+231 [P] Get out of here before I change my mind about the other option.
+260 [N] Fear's worth more than meat. Debt rides at double interest, and I will be telling that story your way. You've a head for the business. If you ever want honest work, ask for me in any den of thieves.
+261 [P] I'll be sure to lose the address. Go.
+290 [N] Huh. Most people beg me to stop. I've collected for eleven years and I have never had an audience vote for the schedule. Say it again. Slowly. So we're both sure.
+291 [P] You heard me. Rules are rules. Do it.
+292 [P] Uh, forget it. Forget I said anything.
+320 [N] *It takes one motion. The arm comes away, and the boy is too small to lose that much blood. He's gone before his father reaches him.* Witnessed and collected, per contract. You're one cold bastard, stranger.
+321 [P] [Leave]
+500 [D] You gain 500 caps of debt... wait, no. You LOSE 500 caps, and a little boy keeps his arm.
+501 [D] You talked the Debt Collector out of the collection. The debt rides, but the boy stays whole.
+502 [D] The ledger's balanced. The farmer's boy is dead, and word of who said 'do it' will get around.
+900 [Pd] Me go now.
+7500 [Pd] [Pay 500 caps] Me pay. Let kid go.
+7501 [Pd] He no pay. Cut arm!
+7502 [Pd] Me said it. Cut arm. Do it.
+### sedebtkd |  =  | пол по прототипу: м
+100 [D] You see Lil Joe.
+102 [D] A small boy, maybe seven years old, doing his very best not to cry.
+150 [F] [He's shaking too hard to speak.]
+151 [F] I want my daddy...
+152 [F] Please, daddy! Take me away from this man, daddy!
+153 [F] [He won't let go of his father's leg.]
+### sedebtwl |  =  | пол по прототипу: м
+100 [D] You see a gaunt homesteader, shaking with fear.
+102 [D] You see a gaunt homesteader whose eyes keep darting between the knife, his son and you.
+150 [F] You don't have to do this! Please!
+151 [F] Don't! L-look, I'll do anything! I'll let you cut my own arm off! I'll...
+152 [F] Wait! You! Please! Come here!
+155 [F] Thank you! Thank you, oh god, thank you!
+156 [F] JOOOOEY! No no no no... NO!
+200 [N] Please... please, you have to help us. I borrowed against the harvest and the harvest burned, and now he... he says the schedule's come due, and it's my boy's *arm*, stranger. Pay him, kill him, talk to him, I don't care. I'll owe you forever, just do *something*!
+201 [P] Stay calm. I'll talk to him.
+202 [P] Sorry, I can't help you. [Leave]
+203 [Pd] Okay. Me fix knife man.
+230 [N] Whatever you did, however you did it, there's a farm two valleys over that will owe you til the sun burns out. Joey, say thank you. Say it twice.
+231 [N] *He does not look at you. He kneels in the dirt, holding what's left, and the sound he makes isn't words at all.*
+233 [P] [Leave]
+### sedottie |  =  | пол по прототипу: ж
+100 [D] You see a Glowing One in a paint-spattered smock.
+101 [D] You see Dottie, squinting at a sheet of paper.
+102 [D] Ink stains run up both arms to the elbows.
+149 [F] Psst! You! Over here!
+150 [F] Suit yourself.
+200 [N] Hold it, smoothskin. Not too close, I glow for a reason. You headed on into these ruins?
+201 [N] Well, look at you. Another old face. You headed on into these ruins, friend?
+202 [N] Lord, you're a big one. Stay right there. You headed on into these ruins?
+203 [P] That's the plan. Why?
+204 [P] Who wants to know?
+206 [Pd] Uh... yeah?
+207 [P] Out of my way, glow-thing.
+210 [N] Name's Dottie. I'm nobody important, just a girl who draws. Now listen, about those ruins.
+211 [P] I'm listening.
+220 [N] The ghouls up ahead don't like humans. They've got a wacko ghoul telling them all sorts of bad things 'bout your kind.
+221 [N] The ghouls up ahead will take you in, sure. Then they'll want you hating smoothskins right along with them.
+222 [N] The ghouls up ahead don't like anybody who isn't a ghoul. You, they'd shoot first.
+223 [P] What do they do to humans?
+224 [P] Why aren't you in there with them?
+225 [P] Thanks for the warning.
+226 [Pd] Mean ghouls. Got it.
+230 [N] Some will trade with you. Some will put you in chains and sell you down the line.
+232 [P] I'll keep my eyes open.
+240 [N] Too much preaching. Besides, I can't draw with folks looking over my shoulder.
+241 [P] Draw?
+242 [P] I have to go.
+250 [N] Don't mention it. Now go on, I'm behind on my pages.
+251 [P] What pages?
+252 [P] Take care.
+260 [N] That's right, hon. Mean ghouls. You go careful now.
+261 [Pd] What's on your back?
+262 [Pd] Bye, glowy lady.
+270 [N] My comic. I've been drawing it since before the war. Had a meeting with a publisher too.
+271 [P] What happened to the meeting?
+272 [P] Can I see it?
+273 [Pd] Funny pictures? Show me!
+274 [P] I don't have time for this.
+280 [N] The bombs fell the day before.
+282 [P] Good luck with that.
+290 [N] Here. Page one hundred twelve. That's Cosmo-Rita punching a bomb back up into the sky. Ink's hard to come by, so it's slow going.
+291 [P] That's really good.
+292 [P] Why does she glow?
+293 [P] Two hundred years for this?!
+294 [Pd] Pretty! She glow like you!
+295 [Pd] Me no like.
+300 [N] Well, aren't you sweet. Here, take these. You'll want them after standing near me this long.
+301 [N] Ha! You've got a good eye. Here, take these. Swallow them, don't chew.
+303 [P] When will it be finished?
+304 [P] Thanks. Good luck with it.
+305 [Pd] Thanks!
+310 [N] I drew her that way in seventy-five, two years before the bombs. Then I started glowing too.
+311 [P] I should go.
+320 [N] Near two hundred years I've waited for a critic, and I get you. Go on, get out of my light.
+321 [P] Whatever.
+330 [N] Page three hundred, if the ink holds out. Check back in a century or so.
+331 [P] I'll do that.
+340 [N] Still here? Those ghouls aren't getting any friendlier, you know.
+341 [N] Back again? Sorry, page one hundred twelve is going slow.
+342 [N] You again. Out of my light.
+343 [P] Tell me about that comic.
+344 [P] Just leaving.
+345 [Pd] Bye.
+### seeddie | Eddie = Эдди | пол по прототипу: ?
+100 [D] You see a trucker.
+101 [D] You see Eddie.
+102 [D] He smells of moonshine.
+200 [N] Ah, hell. Help me, friend. Broke down right here at the worst possible time. I ain't got the parts nor skills to fix it, and those damn vermin are sniffing around.
+209 [N] Well, I'll be damned. Partner! Of all the lonesome stretches to break down on, an' it's *you* walks up. The one got me and mine out from under Presper's boys. Truck's dead, an' them vermin are sniffin' around. Don't suppose you're any good with a wrench?
+201 [P] Vermin, huh? Well, lucky for you, I'm good with a wrench. I could take a look at your truck and see if I can patch it up.
+202 [P] What are you doing out there all by yourself?
+203 [P] Beat it, bum. The truck is mine.
+204 [P] Whatever. I have to go.
+205 [Pd] Me fix!
+206 [Pd] Ed alone?
+207 [Pd] Me take truk!
+208 [Pd] Me go.
+230 [N] You'd do that for ol' Eddie? Well, I'll be damned. You're a lifesaver, friend. Just be careful, those vermin are dangerous.
+231 [P] No worries, Eddie. I've dealt with worse.
+232 [Pd] Me do eeeeeet.
+260 [N] Did you fix the truck?
+261 [P] Alright, Eddie, she should run like a charm now.
+262 [P] No, not yet.
+263 [Pd] Nghn.
+290 [N] Damn, you're one hell of a partner! Now, let's get this truck rolling again.
+291 [P] No need for thanks, Eddie. Just doing what needs to be done. You take care now, and watch out for those vermin on the road.
+292 [P] No need for thanks, Eddie. Just doing what needs to be done. You take care now, and say hello to Helen and the kids. And watch out for those vermin on the road.
+293 [P] Sorry, I'm keeping the truck.
+294 [Pd] Thank Ed.
+295 [Pd] Thank Ed. Say hi to Hell and six.
+296 [Pd] Truk now for me.
+297 [P] How about you give me something in return?
+298 [Pd] Ed give shiny!
+320 [N] Hello there, friend. What can Eddie Galenski do for you?
+321 [P] Eddie, the truck's humming like a radroach with a new pair of legs. I got another proposition for you, though. You up for it?
+322 [P] Nothing, Eddie. just saying hi.
+323 [P] Give me the keys, Eddie! The truck is mine.
+324 [Pd] Truk fix. Me need Ed help.
+325 [Pd] Nghr.
+326 [Pd] Give key! Give truk!
+350 [N] Shoot, partner. I owe you big time, so if there's anything I can do to repay the favor, I'm all ears.
+351 [P] Well, you see, there's this little matter of some rocket fuel. Fort Damnation's got a stash, and Bloomfield Space Center needs it for, well, my space trip.
+352 [Pd] Bring fort fuel to rocket! Me go to space!
+380 [N] Rocket fuel? Space trip? Ain't that a bit out of our league?
+381 [P] Yeah, it might sound like pre-war space stuff, but it's no joke. I'm trying to launch the rocket, go up there, and I need that fuel. Problem is, I could use help.
+382 [Pd] Me fly to stars! Help, Ed!
+410 [N] Rocket fuel, huh? Hell, why not? I've done crazier things in my time. Count me in. What's the plan?
+411 [P] I figure, with your truck, we can haul the fuel. We just need to be quick about it.
+412 [Pd] Truk take fuel. We fast!
+440 [N] Heh, quick ain't exactly my specialty, but I'd like to see you fly into space. Hope you packed a space suit, I bet you'll need it! I can sell you the one I found, if you want. Alright partner, let's do it. When do we head out?
+441 [P] Soon as possible. The longer we wait, the more chances the whole thing fizzles out. I'll wait for you in the truck.
+442 [Pd] Let roll, Ed! Me wait in truk.
+470 [N] Well, partner, you see, I got this idea. With all the wilderness out here, folks need a way to navigate, find supplies, and maybe settle down. I figure mapping out the roads and gas stations could be a big help.
+471 [P] Good luck with that. So long, Eddie.
+472 [P] Sorry, but I can put that truck to better use.
+473 [P] So you need help fixing the truck?
+474 [Pd] Gud. Bye-bye.
+475 [Pd] Me drive better truk. You bad drive.
+476 [Pd] Me fix truk.
+500 [N] How about we trade, and I give you a nice discount?
+501 [P] Sure, show me what you have.
+502 [Pd] 'K.
+503 [P] Not interested.
+504 [Pd] Nah.
+530 [N] Thank you for your business, partner.
+531 [P] [END]
+532 [F] No time for tradin'. Not with the truck dead an' them vermin sniffin' around.
+### seedmap |  =  | пол по прототипу: ?
+100 [D] You have found an old gas station.
+101 [D] You have found an old gas station with rocket fuel depos.
+### seedtrk1 |  =  | пол по прототипу: ?
+100 [D] The truck has broken down. It isn't going anywhere, but it makes a good landmark.
+101 [D] You replaced the tires and suspension, making the truck ready for off-road trips. As a bonus, you reinforced the truck's plating, just in case.
+102 [D] You fail to repair the truck.
+103 [D] This truck wasn't designed for off-road trips. The tires and suspension have given out, rendering it immobile.
+106 [D] The truck is wrecked beyond repair.
+### seedtrk2 |  =  | пол по прототипу: ?
+150 [D] You successfully hauled the rocket fuel from Fort Damnation to Bloomfield Space Center.
+200 [N] [The truck stands ready to roll out.]
+201 [P] [Head out with Eddie. Transport the rocket fuel from Fort Damnation to Bloomfield Space Center with Eddie behind the wheel.]
+202 [P] [Use the key to start up the truck. Transport the rocket fuel from Fort Damnation to Bloomfield Space Center yourself.]
+203 [P] [Steal the truck. Hotwire it and transport the rocket fuel from Fort Damnation to Bloomfield Space Center yourself.]
+204 [P] [Leave the truck alone.]
+### seehelen |  =  | пол по прототипу: ?
+100 [D] You see a friendly woman beside an armored truck. Its cargo door is open for trade.
+102 [D] You see a road-worn Helen leaning on an old armored long-hauler with its cargo door open.
+103 [D] You see a road-worn woman leaning on an old armored long-hauler with its cargo door open.
+105 [D] Helen turns her back on you and busies herself with the truck. She's done talking.
+200 [N] Howdy, stranger. Name's Helen. You lookin' to trade? I could use any scrap or parts you've turned up out here.
+210 [N] Anything else you need?
+601 [P] Sure, let's barter. [Trade]
+602 [P] Nice truck. Where'd you get it?
+603 [P] Nice to meet you, Helen. What's your story?
+604 [P] What do you need the scrap for?
+605 [P] Any chance of a ride to Boulder Dome?
+610 [P] Okay, nothing else, thanks. Happy trails.
+599 [P] I had some questions.
+220 [N] Thanks kindly. Anything else you need?
+230 [N] This old girl? Found her broke down on the side of the road one lucky day. Best damn prize I ever hauled in.
+606 [P] That suspension's spotless, and that clean. This truck's never left the blacktop in its life. You don't scavenge off-road, Helen. You come from somewhere with a garage.
+240 [N] Not much to say, really. Wandered from place to place, done my share of scavvin', mostly tradin' these days. It's a livin'.
+607 [P] And what's your trade route?
+250 [N] Oh, here and there. No real solid route to speak of.
+608 [P] Really? Because someone down in Dogtown told me you come out of Boulder.
+260 [N] Tradin', mostly, and keepin' this old bitch runnin'. A truck like this don't come cheap to feed.
+270 [N] Alright, alright. I come from Boulder Dome. I trade with Dogtown and scavenge along the road between. What of it?
+280 [N] Sorry. I got nothin' against you personal, but the folks inside that Dome... they've got some issues with ghouls. Bad experiences, y'see. I take you there, you won't last the week.
+609 [P] I see. I had more questions.
+611 [P] Yeah, well, fuck you too, smoothskin!
+281 [N] Ha! First person I ever met who *wanted* a ride there. Trust me, the Dome ain't exactly sunshine and rainbows right now. You do not wanna get yourself involved in what's goin' on up there.
+612 [P] Helen, whatever trouble you've got up there, I'm fairly sure I can help. That's more or less what I do.
+613 [P] You couldn't use a spare set of hands to help fix the place up? I'm a bit of a handyman.
+614 [P] Suit yourself. I'll be on my way.
+615 [P] I don't give a shit about your problems. Take me to the fucking dome.
+290 [N] Well... hell. I suppose we could use a spare hand around the place, the state it's in. Just don't come cryin' to me when you decide you wanna pack up and go home, hear?
+616 [P] Let's go.
+291 [N] Climb on in, then, and mind the crates. Next stop: Boulder Dome. Buckle up; it's a rough ride.
+300 [N] Howdy, stranger. Name's Helen. You lookin' to trade? I could use any scrap or parts you've found.
+650 [Pd] Scraps! Scraps! Scrrrrrrraps!
+651 [P] Yur purdy.
+301 [N] Oh, you poor thing. Have you just been wanderin' around out here all by your lonesome? Hell... Goddard ain't gonna be happy about this. You want to come with me? I can take you someplace safe, where there's other kids to play with. You understand?
+652 [Pd] Yes! I wanna ride the truck!
+653 [Pd] No! Me no go!
+654 [Pd] Me ride truck!
+### seelnote |  =  | пол по прототипу: ?
+100 [D] You unfold the letter and read it, hardly believing a word and believing all of it. The full text has been saved to your Pip-Boy archives.
+101 [D] You've already read the letter. It's safe in your Pip-Boy archives.
+102 [D] A handwritten letter, folded with care. The penmanship is loopy and generous. It is signed with a flourish: "The King."
+### seelvis |  =  | пол по прототипу: м
+100 [D] You see a man in a sparkly white jumpsuit at a corner table, guitar on his knee.
+101 [D] You see the King, or so he calls himself.
+102 [D] He looks not a day past his prime, with a jet-black pompadour and easy smile. Rhinestones catch the neon.
+149 [F] Well now, a customer! Come on in. Grill's cold, but the music's warm.
+150 [?] Thank you. Thank you very much.
+151 [?] [He picks out a slow melody on the guitar.]
+152 [?] A man without a song is a man without a friend, ya dig?
+153 [?] [He polishes a rhinestone with his sleeve and hums to himself.]
+154 [?] Coffee's stale, but the acoustics in this place? Somethin' else.
+155 [?] Keep the music alive out there, friend.
+200 [N] Well, ain't this a sight for sore eyes. Another traveler in these parts. Folks used to call me the King. Come on in.
+201 [P] Huh. The King? King of what?
+202 [P] What are you doing out here?
+203 [P] Nice guitar. Mind if I sit and listen for a bit?
+204 [P] You must be some kind of mutant! Prepare to die!
+205 [P] Thanks, but I'll be going. Goodbye.
+206 [Pd] Shiny man! Me like shiny man!
+207 [Pd] Me go now. Bye bye, shiny man.
+230 [N] Rock and roll, friend, back before the bombs. Long story short, I was taken by some strange folks a long time ago. Aliens, if you can believe it. They kept me in some kind of stasis, but I got loose and ended up here, in this new world. Still gettin' my bearings.
+231 [P] So what are you doing here, of all places?
+232 [P] Well, that's quite a story. Mind if I sit and listen to you play?
+233 [P] Right. Sure. I'll... be going now.
+260 [N] This diner was one of my favorite spots back in the day. Figured if I was gonna start over, might as well do it in a place I know. Trying to bring a little music and hope back to the wasteland.
+261 [P] Back in the day? How are you even alive after all this time?
+262 [P] Music and hope, huh? Mind if I sit and listen for a bit?
+263 [P] Good luck with that. Goodbye.
+290 [N] Be my guest. Always room for one more at the table. Maybe we can share a tune or two. Helps to keep the spirits up, ya dig?
+291 [P] [Pull up a chair and listen.]
+292 [P] Actually... maybe another time.
+293 [Pd] [Sit. Listen. Clap.]
+320 [D] *He closes his eyes and begins to play. For one impossible moment the world has a King again, and he is singing only for you.*
+321 [N] That's the first real audience I've had in a hundred years, give or take. You've got a good ear, friend. And better timing.
+322 [P] That was... something else. Thank you.
+323 [Pd] Again! Again!
+350 [N] *He stands, unclasps the great white cape, and folds it over your arm.* Go on, take it. I got plenty of guns around here, ace. You don't need another one of those. But a cape... a cape belongs on somebody who's goin' places.
+351 [P] Thank you. I'll wear it proudly. Goodbye.
+352 [P] Thank you. Take care of yourself, King.
+353 [Pd] Ooooh. Shiny! Me sparkle now!
+380 [N] Good to see you again. Stage is always open, but a King only gives one private show, ya dig? After that you get the radio, same as everybody else.
+381 [P] Just passing through. Take care, King.
+382 [P] About that tune... is the offer still open?
+383 [N] Well, look who came back. Stage is still open, and so's the offer. Pull up a chair whenever you're ready.
+410 [?] Man... I really hoped the wasteland wouldn't follow me in here. All right, friend. Let's get this over with.
+500 [D] You gain the King's blessing. You feel ready to charm the wasteland.
+900 [Pd] Me go now.
+### seghostp |  =  | пол по прототипу: ?
+100 [D] You see a figure in power armor, shimmering like heat-haze.
+102 [D] You see a see-through paladin fighting a battle only he can see. He doesn't notice you.
+150 [+/F] Man down! MAN DOWN! Corpsman to the ridge!
+151 [?] Enemies incoming! East slope! Hold the line!
+152 [?] Fall back! Fall back to the rally point!
+153 [?] Where's my fire support?! Anyone... ANYONE, respond!
+154 [F] [The shot passes through the shimmer. He doesn't so much as flinch.]
+### segizmo | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You discover a fun and lively place in the middle of nowhere.
+### sehades | Map Script = Скрипт карты | пол по прототипу: ?
+100 [F] You reach the summit of Mesa Verde. Suddenly, a cry for help carries on the wind.
+105 [F] Your hope in humanity has been gently rekindled.
+210 [F] Who's out there?
+211 [F] Just me. Clark.
+212 [F] Clark? What are you doing up here at night?
+213 [F] Long story. You wouldn't believe it.
+214 [F] Sorry. I didn't mean to scare you.
+215 [F] No, it's all right. I didn't think anyone came up here.
+216 [F] Are you all right?
+217 [F] I'm sitting in a graveyard at midnight. You tell me.
+218 [F] I'm up here too.
+219 [F] Then what brings you?
+220 [F] Promise you won't laugh?
+221 [F] I don't laugh at much.
+222 [F] I come up here to talk to my folks.
+223 [F] [She nods at the one grave someone still tends.]
+224 [F] Talking to bones. You must think I'm cracked.
+225 [F] I don't. I really don't, Lana.
+226 [F] Do you remember them?
+227 [F] Raiders hit our caravan when I was three. That's all I know.
+228 [F] I'm sorry.
+229 [F] You didn't do it, Clark.
+230 [F] Come here. They should meet you.
+231 [F] [She takes his arm and leads him to the stones.]
+232 [F] Ma, Pa, this is Clark.
+233 [F] Say hello, Clark.
+234 [F] [He lifts a hand, awkwardly.] Hello.
+235 [F] [She smiles and turns back to the stones.]
+236 [F] He doesn't talk much.
+237 [F] Ma wants to know if you've been eating.
+238 [F] Mostly.
+239 [F] Pa wants to know if you can shoot.
+240 [F] Better than I let on.
+241 [F] Really, Clark. Why are you up here?
+242 [F] You ever feel like you were meant to be someone else?
+243 [F] [She nods, smiling sadly.]
+244 [F] I dream I'm back at the caravan, waiting for my aunt to come for me. She never comes.
+245 [F] Then my folks ride in, not dead, just late. And we all go home to Shady Sands.
+246 [F] Then I wake up, and for a second I'm happy. Then I remember.
+247 [F] [Clark steps closer to the stones.]
+248 [F] What's that, ma'am? ...I'll tell her.
+249 [F] Your ma says you're never alone. She keeps an eye on you.
+250 [F] What's that, sir?
+251 [F] He says you'd outshoot the boys in Shady Sands.
+252 [F] They really said all that?
+253 [F] Sure. They're chatty, once you get them going.
+### sejacob | Jacob = Джейкоб | пол по прототипу: ?
+100 [D] This young man appears injured and in need of assistance.
+101 [D] That's Jacob over there, putting on a tough act.
+102 [D] He seems a bit nervous.
+105 [+/F] I've already given you everything I have. Please, I beg you, don't hurt me.
+106 [+/F] Thanks for the help again, man. I'll be heading out soon!
+107 [+/F] Thanks for the help again, man. I mean, woman. I'll be heading out soon!
+108 [+/F] Please, just leave me alone.
+109 [D] You've figured out what really happened to Jacob.
+200 [N] Hey, who the hell are you? Don't even think about trying anything, or you'll end up like the last two fools who fucked with me!
+201 [N] Hey, I mean, who the hell are you? Don't even think about trying anything, or you'll end up like the last two fools who fucked with me!
+202 [P] What are you talking about? Who tried to fuck you?
+203 [P] Hand over all your belongings, and maybe I'll spare your life.
+204 [P] Hmm... do I smell fresh blood? How appetizing.
+205 [Pd] Me no fuk!
+206 [Pd] Give things!
+207 [Pd] Fresh meat! Me hungry!
+230 [N] Alright, alright! Just please, don't hurt me!
+231 [P] Good.
+232 [Pd] Gud.
+260 [N] What am I talking about? I'm talking about a few moments ago when a couple of idiots tried to rob me. But they picked the wrong guy and paid the price! They had knives, but I had my trusty weapon right here. I popped their heads off, but not without getting a few cuts and bruises. I walked it off, but now that the adrenaline has worn off, I realize I'm in worse shape than I thought. Hey, do you think you could help me out? Name's Jacob, by the way.
+261 [+/P] My name is
+262 [+/P] . Those cuts and bruises don't look too serious, but it's important to take care of them to avoid infection. I'll help you out.
+263 [+/P] I'm
+264 [+/P] . They really roughed you up, but luckily, it's nothing a stimpak can't fix. Here, let me help you with that.
+265 [P] I'm afraid I can't help you, Jacob. Goodbye.
+266 [+/P] , and you must be quite the magician if you managed to "pop their heads off" without even loading your gun. It's clearly empty.
+267 [+/Pd] Me
+268 [+/Pd] ! Me fix!
+269 [+/Pd] Huuuu!
+270 [+/Pd] have steampunk!
+271 [Pd] Me no help.
+272 [Pd] Jacob wizard? Gun empty!
+288 [N] Thanks, man. You're a lifesaver! I already feel much better. I wish I could give you some caps, but I seem to have misplaced them. I don't have much else on me, but thank you again!
+289 [N] Thanks, man. I mean, woman. You're a lifesaver! I already feel much better. I wish I could give you some caps, but I seem to have misplaced them. I don't have much else on me, but thank you again!
+290 [N] Thanks, man. You're a lifesaver! Here, take all the caps I have. I wish I could offer more, but I don't have much else on me. Thank you again!
+291 [N] Thanks, man. I mean, woman. You're a lifesaver! Here, take all the caps I have. I wish I could offer more, but I don't have much else on me. Thank you again!
+292 [P] Thanks for the caps, Jacob. Farewell.
+293 [P] No need for payment, Jacob. Take care!
+294 [Pd] Thank! Byeeee!
+295 [Pd] Me good.
+320 [N] Really? You truly are something special, man.
+321 [N] Really? You truly are something special, man. I mean, woman!
+322 [P] Heh, what can I say?
+323 [Pd] Heh, me like that.
+350 [N] You again? Think you could help me? I'm really in bad shape here.
+351 [P] What are you talking about?
+352 [Pd] What talk you?
+380 [N] Empty? What are you talking about? [He aims at a street lamp and pulls the trigger. Nothing happens.] Shit! I mean, of course it's empty! I just told you how I took those two idiots down a while ago! I just forgot to reload it, happens to everyone! [He tries to reload it with the wrong ammo.] Come on! You piece of... shit! Don't act up on me now! Ah, forget it, it's jammed! Hey, what are you looking at?
+381 [P] Hmm... Never mind that. Let's talk about your injuries.
+382 [P] You clearly have no idea how to operate that thing, Jacob. Tell me what really happened here - there were no robbers, were there?
+383 [Pd] Jacob hurt.
+384 [Pd] Jacob lie! Jacob no bad. Ass!
+410 [N] Yeah, like I said, I really need help. Those idiots didn't hold back.
+411 [P] Those cuts and bruises don't look too serious, but it's important to take care of them to avoid infection. I'll help you out.
+412 [P] They really did a number on you, but luckily, it's nothing a stimpak can't fix. Here, let me help you with that.
+413 [Pd] Me fix!
+414 [Pd] Steampunk!
+440 [N] YES! Fine! I've never shot a gun in my life! I found it, along with these useless bullets. I'm a scavenger, okay? See that building over there? It's the biggest one around, gotta have some good stuff inside! Unfortunately, the stairway has collapsed, so I tried to climb through the rubble on the other side and jump across. I slipped and fell onto the steel reinforcements. It hurt like a bitch! Those things cut through skin like paper, man! I managed to pull myself here moments before you arrived. Are you satisfied now?
+441 [N] YES! Fine! I've never shot a gun in my life! I found it, along with these useless bullets. I'm a scavenger, okay? See that building over there? It's the biggest one around, must have some good stuff inside! Unfortunately, the damn stairway has collapsed, so I tried to climb through the rubble on the other side and jump across. I slipped and fell onto the steel reinforcements. It hurt like a bitch! Those things cut through skin like paper, man! I mean, woman! I managed to pull myself here moments before you arrived. Are you satisfied now?
+442 [P] So you did that to yourself? That's pathetic! I'll leave you to your dumbassery. Goodbye!
+443 [P] You're quite the storyteller. Nonetheless, you clearly need help.
+444 [Pd] Moron!
+445 [Pd] Jacob talk much. Jacob need help.
+470 [N] Hey, thanks for nothing, asshole!
+471 [P] [Leave him to his misery.]
+472 [P] Now you're being rude?! Let me teach you a very special lesson.
+473 [P] Suffer with dignity, fool.
+474 [Pd] Me punch rude!
+475 [Pd] Suffer. Mor-on.
+500 [N] Yeah, that drop was like 20 feet, no, it must've been at least 25! 30!
+501 [P] [CONTINUE]
+### sekazuma | Kazuma = Кадзума | пол по прототипу: ?
+100 [D] You see a man with a distinctive white mohawk and dressed in a striking red and black jumpsuit.
+101 [D] You see Kazuma Spike.
+200 [N] Huh! This is nothing like the future I was promised. It's as bad as the company that manufactures these shelters.
+201 [P] Who are you?
+202 [P] You had it easy, kid. I had to escape a prison run by deranged robots.
+203 [P] Why does your dog appear to be a ghost?
+204 [P] If you say so. Goodbye.
+205 [Pd] Who you?
+206 [Pd] Me run from robo-prison!
+207 [Pd] Dogo ghost!
+208 [Pd] Oki doki. Bye!
+230 [N] Kazuma Spike, known as a thief to some and a hero to others. One of my recent memories involves stealing a G.E.C.K. unit from my employer, grabbing Milky, and making a swift escape to the nearest Pulowski. Right now, I feel like my late uncle Kitano. If it weren't for that G.E.C.K., I'd be dead like the rest.
+260 [N] So, you're a criminal as well?
+290 [N] Hah! Milky isn't actually a ghost. He's wearing a custom-made Stealth Boy collar. It's another item I borrowed, heh. Milky can turn fully invisible and is projecting himself by manipulating your brain waves. Pretty slick tech, right?
+### sekling | Captain Vesta = Капитан Веста | пол по прототипу: ?
+700 [N] The shooting stops, and a rusty ship pulls up beside you. A woman with a glass dome where her skull should be fills your radio screen. "Captain Vesta, of the *Redtail*. This is my sky, and there's a toll. Cut your engines."
+701 [P] I'm carrying eight nuclear warheads. You sure you want to keep shooting at me?
+702 [P] Uh, okay. How much is the toll?
+703 [P] I can't stop. This thing doesn't have any brakes.
+704 [N] Vesta turns to somebody off the screen. "Did you know about the warheads? ...Well, why the hell didn't you say so?" The *Redtail* is already backing away. "You go on ahead, friend. No charge!"
+705 [N] "Huh. Nobody ever asked before." She scratches her neck. "Half your water. And chocolate, if you've got any." You're still haggling over the chocolate when the Hermes climbs out of her reach.
+706 [N] "No brakes? Who the hell builds a ship with no brakes?" She looks up from the screen and starts yelling at her pilot. The *Redtail* swerves, and a piece of its wing goes tumbling past your window.
+707 [P] [Punch it.]
+708 [P] Who's flying that thing, a brahmin?
+709 [N] "My sister's boy. He told me he could fly." Something bangs behind her, and somebody swears. "Just go, will you? I've got enough trouble over here."
+710 [N] The shooting stops, and a woman with a glass dome where her skull should be squints out of your radio screen. "<DUDENAME>? Hold your fire, boys, I know this one! You still owe me forty caps from that card game. Go on, pay me on your way back down."
+711 [P] Sure. Forty caps. I'll bring them next time.
+720 [Pd] Me got big bombs! Go boom!
+721 [Pd] What toll? Me want toll too.
+722 [Pd] Who driving? Brahmin?
+7100 [P] Come over here and I'll shove that toll up your ass!
+7101 [N] Vesta laughs until she starts coughing. "Oh, I like you! It's a real shame about your rocket." Her guns swing back around.
+### seknowit |  =  | пол по прототипу: м
+100 [D] You see a beaming man in a patched suit jacket.
+101 [D] You see the Know-It-All.
+102 [D] You see a beaming middle-aged man, sure he has an answer for everything.
+149 [F] Ask me anything!
+151 [F] I know a lot!
+152 [F] I know all the secrets!
+153 [F] I have all the answers!
+154 [F] I know the meaning of life!
+200 [N] Ah! A seeker! I can always tell. You have *questions*, and it just so happens I am the single best-informed individual between here and the sea. Go on, ask me anything. Anything at all!
+201 [N] Back for more wisdom! Of course you are. The well is deep, friend. Ask away!
+202 [P] All right then. Tell me about...
+203 [P] You don't actually know anything about anything, do you?
+204 [P] Maybe some other time, thanks. Goodbye.
+205 [Pd] Shiny head man know things? Tell things!
+230 [N] Anything! History, science, romance, the secret movements of powerful men! Pick a subject, any subject, and prepare to be *astonished*.
+231 [P] What can you tell me about the wasteland?
+232 [P] I'd like to know about this casino.
+233 [P] Can you tell me about the Enclave?
+234 [P] Tell me about love.
+235 [P] Tell me about the meaning of life.
+236 [P] Tell me about yourself.
+237 [P] Actually, never mind.
+260 [N] Hmm. Hm hm hm. You know... I actually don't know anything about that. But maybe you could ask me something else?
+261 [P] Fine. Tell me about...
+262 [P] This was enlightening. Goodbye.
+290 [N] Friend, in eleven years, do you know how many people have asked enough questions to figure that out? You're the third. Everybody else just needs somebody who *sounds* sure. Now! Ask me anything!
+291 [P] Incredible. Goodbye.
+292 [P] You know what? Sure. Tell me about...
+500 [D] You've seen through the Know-It-All. Somehow, you feel wiser for it.
+900 [Pd] Me go now.

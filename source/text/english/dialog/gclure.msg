@@ -1,0 +1,14 @@
+{100}{}{You see a holodisk propped against the hull, much too clean to have lain here since the crash.}
+{101}{}{Someone who wasn't down here left this holodisk in your path. Who carried it across, and why?}
+{200}{}{[The message plays. A friendly, reasonable voice, unnamed, calling itself "a friend who came before":] "If you're hearing this, you made it further than most. Good. Then listen. The core is the whole game. Everything you came for is in it. The coordinates, the payoff. Bring the reactor up, jack in, pull the data, and get out of this canyon fast. Don't hang around, don't get sentimental about the place, don't trust the deep folk further than you have to. Get the data topside where it can do some good. Go get it. We're rooting for you."}
+{210}{}{...No. Nobody "came before" and left a clean holodisk propped at eye height. This was planted. For me.}
+{220}{}{I know this hand. It's the same silk that caravan snake Renner used on me at the rim. This is Battalion.}
+{230}{}{Marsh's people found the deep folk "rooting for them," too, right up until they died in the canyon. This isn't advice. It's bait.}
+{240}{}{Sound enough. The data's the prize. Power the core, take the coords, get out. Let's go.}
+{299}{}{[Leave it.]}
+{250}{}{[You strip the friendly voice away and read what's underneath it, plain as a boot-print.] They can't cross the Shine. They've tried, and it's killed the men they sent. Oh, they found a deep-one who'd carry a holodisk across the water for the right price. But a trog can leave a note on a rock; it can't power up a dead reactor and pull the coordinates out of its rotten brain. That takes hands, and a head, and a whole lot of training. // Get me to do the one thing they can't buy a body to do, carry the prize up out of the one place they can't follow, and walk it right into their guns at the mouth. "Get out fast, don't hang around", because they'll be waiting, and they don't want me rested or ready when I get there. // Fine. I'll get the core. I need it more than they do. But I'll come up that mouth knowing exactly who's standing in it... and this time the surprise is mine.}
+{260}{}{[A friend who came before, you decide. You pocket the advice: power the core, take the coordinates, get topside fast. You press on toward the wreck's heart.]}
+{270}{}{The planted holodisk. You know its real message now. Do the Battalion's digging, then die carrying the prize back to them.}
+{271}{}{The holodisk's friendly, reasonable voice, telling you again to get the data and get out fast. It sounds like good advice. That's the point of it.}
+{900}{}{[There is a note, folded neat and left where you could not miss it, built to steer the reader somewhere they should not go.] [It is a very good forgery.] [It is also, from where you are standing, a piece of paper with marks on it.] [You put it in your pocket and carry on.]}
+{901}{}{[You put the paper away and wander off.]}

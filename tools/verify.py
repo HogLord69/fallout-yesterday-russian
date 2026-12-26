@@ -1,6 +1,6 @@
 """Built files against English: same ids and audio, same tokens, no stray braces, valid UTF-8, no leftover English."""
 import glob,os,re,json,collections,fymsg
-P='F:/FalloutYesterdayRus/'; bad=collections.defaultdict(list); n=0
+P=__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__))).replace('\\','/')+'/'; bad=collections.defaultdict(list); n=0
 TK=re.compile(r'%[ds]|<[A-Z_]+>|~')
 for sub in('dialog','game'):
     for f in glob.glob(P+f'source/text/english/{sub}/*.msg'):

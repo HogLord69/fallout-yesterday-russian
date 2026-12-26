@@ -1,0 +1,261 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Battery=Аккумулятор; Black=Чёрное; Blood=Кровь; Bloomfield Space Center=Космический центр Блумфилд; Brotherhood=Братство; Bunker=Бункер; Camp Mars' Glory=Лагерь Славы Марса; Canyon=Каньон; Cipher=Шифр; City=Город; Crater=Кратер; Doctor=Доктор; Dome=Купол; Don't=Не пасс; Earth=Земля; Exit=Выход; General Coleridge=Генерал Колридж; General=Генерал; Good=Хорош; Leave=Выйти; Modulo=Модуло; Nemonik=Немоник; November=Ноябрь; Prisoner=Заключённый; Reactor=Реактор; Robot=Робот; Stand=Стойка; Tandi=Тэнди; The=Автомобиль; Victor=Виктор; Well=Колодец; West=Запад; Yard=Двор; You=Вы
+### b1prespr | Dr. Victor Presper = Доктор Виктор Преспер | пол по прототипу: ?
+100 [D] You see the Doctor.
+101 [D] You see Dr. Victor Presper.
+102 [D] You see a tall, elderly man. His face is gaunt, and his piercing blue eyes are focused intently on you.
+105 [+/F] You cannot comprehend my words. Take these mentats.
+106 [+/F] You cannot comprehend my words. Take the mentats I gave you.
+1730 [N] (Overhead, a flat machine voice counts down to the launch.) Prisoner 13. So you crawled all the way up here after all. A part of me hoped you would. It seemed such a waste otherwise, all that promise spent dying in a stairwell. // You've seen what I am by now. So let us not pretend there is anything left to plead. Ask what you like. The clock answers to no one, and neither, any longer, do I.
+1735 [N] (Overhead, a flat machine voice counts down to the launch.) Prisoner 13. So you crawled all the way up here after all. Do you know, I keep returning to a cell door in Tibbets. You sat down beside it once and listened to a lonely old man grieve a city dead two centuries, and you had not the faintest notion who he was. // I have wondered ever since whether it would have changed a single thing, if you had known you were being *kind* to the man who intended to end the world. Well. We are about to find out, you and I. Ask what you like. The clock answers to no one, and neither, any longer, do I.
+1731 [P] No more talk. This ends here.
+1732 [P] Limit 115. Tell me what you actually did.
+1733 [P] You started the war. You murdered Tandi and blamed the Brotherhood.
+1734 [P] You infected yourself. On purpose. Why?
+1736 [P] Did you start the war between the NCR and the Brotherhood?
+1737 [P] Are you carrying the plague yourself?
+1760 [+/N] From up here, you don't see borders, you don't see divisions. It underlines the irony of our current situation. We have the capability to reach for the stars, yet we struggle to maintain peace and harmony on our own planet. It's time to start again. Have you made a decision,
+1762 [P] Yes, I have. I'll help you. I believe what you are doing is right, Presper.
+1763 [P] Yes, I have. I'll stop you even if it's the last thing I do.
+1790 [+/N] I always knew your intelligence would shine through in the end. Come,
+1791 [+/N] . We have to get off this station.
+1792 [P] [Follow him.]
+1764 [P] Your cure is a failure, Doctor. You're still a vector, and so are all of your sleeping "chosen." Your new world is stillborn.
+1820 [+/N] No. I accounted for this. I *corrected* for it. I gave myself the cure with my own hand; I watched the viral titers fall to nothing. // But this... this isn't me. This is *them*. My sleepers. My chosen. If the vector still lives in them, then there is no clean world. I have built an ark with a hole in the hull. And you,
+1821 [+/N] ...you are the one who brought me the receipt. The lives I spent. The years. For a garden that was poisoned before I ever turned the first spade of earth. // And do you know the truly amusing part? It changes nothing. The missiles fly in minutes, and I could not recall them now if I fell to my knees and begged the machine. So let them fly. If nothing was ever going to grow, then let there be at least a clean and honest silence when it is finished.
+1823 [N] A flaw? In *my* cure? Please. I am the man who authored the disease. Do you seriously imagine some back-country wasteland medic has seen what I did not? Bring me proof, or spare me the theater.
+1824 [P] So what will it be, Doctor? Launch a genocide that's already failed, or admit, just this once, that you were wrong?
+1993 [P] [He cannot recall the birds, but he can stop pretending this was holy.] Then stop performing, Doctor. No New World. No chosen. No ark. Just a sick old man who murdered a continent for a garden that was salted before he was ever born. Say it. For once in your life, Victor, stop lying to yourself.
+1994 [+/N] ...Yes. All right. Yes. I was wrong,
+1995 [+/N] . I was wrong from the very first day, and far too brilliant to let myself see it. That is the only honest epitaph I have earned. I cannot call the missiles home. That much was true, and it damns me whichever way this ends. // But I can stop standing between you and the door. Go. There is a capsule that will carry one soul down to whatever remains. I will not stop anything, ever again.
+1996 [P] [Leave him there with his map. Go.]
+1997 [P] [He murdered a continent. He doesn't walk away from that.]
+1832 [P] [Ask him something else.]
+1830 [N] Ah. My masterwork. You want to understand it. Good. A man ought to understand the thing that ends him. Limit 115. I built it before the old world fell, in the laboratories beneath Boulder Dome, out of something as humble as the common cold. The generals wanted a weapon; I handed them one so elegant they never grasped what they were holding. // It travels on a breath, a handshake, a shared cup. It crosses any species that draws air. And in nine of every ten it touches, it does... nothing. No fever. No mark. They live out their whole lives and never know they were chosen. You cannot win a war against an enemy no one can see.
+1831 [P] Nine of ten. What about the tenth, and what does it do to the other nine?
+1860 [N] The tenth dies inside a week, sweating, bruising, drowning in their own lungs. Crude. Killing was never the point. The point is the other *nine*. Limit 115 does not stop them conceiving. It lets the child begin, lets the mother hope, and then, at a month, it turns the little thing's own cells against itself until there is simply nothing left where a life was starting. // The wasteland out there is already a corpse. It walks and breeds and does not yet know its bloodline ended years ago. My warheads are a kindness. They only make the ending swift. And when the last barren straggler has lain down, my chosen will wake from their clean sleep, and the human story will begin again, correctly, in tended soil. // *That* is what you flew all this way to prevent. I do hope you feel it was worth the climb.
+1890 [N] The Hall of Congress. Yes. A charge, a collapse, an unfortunate afternoon for the assembled great and good, Tandi among them, so I'm told. But you overstate my hand in it. The NCR and the Brotherhood had been sharpening their knives at each other for a decade. That war was coming whether I drew a breath or not. I merely... adjusted its timing. // If a single charge in a single hall was all it took to send them at one another's throats, then they were never a civilization, only a brawl that hadn't found its excuse yet. I simply understood the room better than the people standing in it.
+1920 [N] Why infect myself? Because a plague must be *carried*, and a carrier must go where the plague is needed. I needed to be inside Tibbets, inside ODYSSEUS' reach. And to whom does a quarantine prison fling open its doors more gladly than the sick? So I dosed myself, and Coleridge, and a handful of good men, and we let them lock us away in precisely the cell we wished to occupy. // You'll have noticed I do not sleep. There is too much yet to hold together, and the instant I close my eyes... no. No. There will be time enough for sleep when it is done. My chosen sleep for me. That is enough. That must be enough.
+1990 [P] You don't sleep because you can't bear the hours you aren't watching. You've modeled the factions on this continent to the decimal: the NCR, the Brotherhood, your own Battalion. But you have never been able to model a single person. That's the crack I walked in through, Doctor.
+1991 [+/N] A person. You believe an individual is a variable worth solving. How touchingly young. The person is noise,
+1992 [+/N] . The species is the signal. I do not trouble myself to predict which particular ant turns left. I predict the hill, and the hill has never surprised me. You imagine yourself the exception that unmakes the rule. So did the others before you. The rule is still here. They are not. Was there anything else?
+1950 [+/N] Then come. There is a pod waiting, and a whole clean world to build. Though we both know now, don't we,
+1951 [+/N] ...we know what you carry, and what my sleepers carry, and that the world we are about to inherit was salted long before either of us drew our first breath. But what else is there, at the end of everything? Better to reign a little while over ashes than to have flown all this way for nothing at all. Come. Let us go and rule a graveyard, you and I.
+1960 [D] You duck behind the airlock housing. Across the Command Center, Dr. Presper stands before the great cut-away map of the Earth, eight red targeting reticles glowing over the middle of the continent. He does not know you are here.
+1961 [D] Presper: "When those reticles turn to fire, the slate is wiped clean. No more caravan houses bleeding the Republic white. No more warlords, no more squalor festering in the ruins. Only the ones I have chosen, waiting out the storm in the Dome, ready to inherit the world."
+1962 [D] General Coleridge stands at his shoulder, nodding along, a soldier who believes he is saving his people. As the General turns away to the consoles, Presper's voice drops, and his face turns cold and calculating. The General isn't meant to see that.
+1963 [D] Presper (under his breath): "Every instrument has its purpose. And its expiration."
+1964 [D] Two of those missiles will fly no matter what any hand can do. You heard him say as much to his officers. But you have heard enough now to understand what Presper intends... and perhaps enough to turn his own people against him, if you choose your moment well.
+1970 [P] I was born in Tibbets. What does that make me to you, Doctor?
+1971 [N] (Overhead, the voice goes on counting.) You already know most of it. The robobrain in the treatment ward will have told you; I cast it from my own mind, and it does not lie. But you should hear it from the hand that did the work. // The other creatures dragging themselves across my wasteland are accidents. You are not. You came into the world too weak to hold it, and I do not waste good material. FEV. A measured dose that would have dissolved a lesser design. You did not die. You *thrived*. That body you wear was no gift of the wastes. It was mine. // I gave you life once from your mother's failing flesh, and a second time from the virus that should have ended you. Twice over, I made you. The one thing in all of this that I made on purpose.
+1972 [N] (Overhead, the voice goes on counting.) To you? ...You don't know. You have carried it your whole life and never once suspected. How perfect. Then take the truth as a parting gift, since neither of us leaves this station the way we came. // The other creatures dragging themselves across my wasteland are accidents. You are not. You were born in my hands, too weak to hold the world, and I do not waste good material. FEV. A measured dose that would have dissolved a lesser design. You did not die. You *thrived*. That body you have hated or borne, the wasteland did not give it to you. *I* did. // Once from your mother's failing flesh, and a second time from the virus that should have ended you. Twice over, I made you, and you never even felt the hand at your back.
+1973 [N] (Overhead, the voice goes on counting.) You already know most of it. The robobrain in the treatment ward will have told you; I cast it from my own mind, and it does not lie. But you should hear it from the hand that did the work. // The rotting things shambling across my wasteland are accidents of fallout and time. You are not. You came into the world too weak to hold it, and I do not waste good material. A flooding dose of hard radiation, wavelengths that should have cooked a lesser design to ash. You did not die. You *endured*. That deathless, ruined flesh you wear was mine. // I gave you life once from your mother's failing body, and a second time from the fire that should have ended you. Twice over, I made you. Of everything in all of this, you alone I made on purpose.
+1974 [N] (Overhead, the voice goes on counting.) To you? ...You don't know, do you. You have carried it your whole unkillable life and never suspected. How perfect. Then take the truth as a parting gift, since neither of us leaves this station as we came. // The rotting things shambling across my wasteland are accidents of fallout and time. You are not. You were born in my hands, too weak to hold the world, and I do not waste good material. A flooding dose of hard radiation, enough to cook a lesser design to ash. You did not die. You *endured*. That deathless flesh you have hated or borne, the wastes did not give it to you. *I* did. // Once from your mother's failing body, and a second time from the fire that should have ended you. Twice over, I made you, and you never even felt the hand at your back.
+1975 [P] ...Why are you telling me this now, at the end of everything?
+1976 [N] Because when I wipe this board clean, and the clock over your head says I will, I mean to keep what is worth keeping. Do you imagine I would sweep away my own finest result along with the refuse? The wretches in those cryo-pods are things I merely *selected*. You are the only thing I *made*. // Stand with me when the new world opens its eyes, not as a soldier, not as a servant. As proof. As my heir. For years I looked for a worthy one, Prisoner 13. And then I built the worthy thing myself, and here it stands in front of me. Come home.
+1977 [P] ...All right. I'll stand with you.
+1978 [P] You don't get to make me anything. A monster's hand at my birth doesn't make me yours. I'm my own.
+1979 [P] The world is about to end and you want an answer now. Give me a moment.
+1980 [N] There. There it is. Blood tells, even when the blood was mine to write. Come, then, my heir. There is a pod waiting and a clean world to raise, and no better hand to raise it than the one I shaped for the task. Let them all see, in the end, what a *made* thing can become.
+2027 [+/N] The Recruiter brought your name to me long before you ever stood in my war-room,
+2028 [+/N] . He does not spend his praise idly. So, here you are. The wanderer the ruined world learned to fear, come home at last to the one place ever built to hold you. There was always a seat here for you. Come. We have to get off this station, and the future has waited long enough for its master.
+2029 [N] My Recruiter spoke well of you, and he is a careful judge of souls, yet even his word did not prepare me for *this*. To find in the wasteland's most feared name not merely an ally, but an *heir*. // Blood tells. And so, it seems, does the dark. Come then, my heir. There is a pod waiting, and a world to remake in our image. Let them all see what a made thing can become.
+1981 [N] There it is. Blood tells. Come, then, my heir. Though neither of us can pretend now, can we... you know what I carry, and what my sleepers carry, and that the cure was rotten before I ever gave it. // So be it. You are the last of a line that ends the moment it begins, and I am the man who wrote you into a dead world. Come and reign over the ashes anyway. Better to rule childless in a clean silence than to die a wastelander for nothing at all.
+1982 [N] Ingratitude. From you. Of all my work, the piece I made on purpose, and it spits the gift back in my face. No. I understand. I mis-measured the material. A flaw in the sample I failed to catch, and now it catches me. // How fitting, to be undone by my own success. Very well, Prisoner 13. If my finest result insists on being wasteland trash after all, then I will grieve it as I grieve any failed experiment. Briefly. And then not at all.
+1983 [P] [Say nothing. Step back.]
+1984 [P] You made me. Now I'm going to unmake you.
+1998 [P] The Brotherhood of Steel holds your Boulder Dome now, Presper. ZAX, the laboratories, the Sleepers in their cold vaults, all of it under a banner of steel.
+1999 [N] So they reached it after all. The Sleepers... two hundred curated minds, laid down in the cold against the long years my work will need. A hedge against my own mortality. And I lose them to a fraternity of armored relic-worshippers who mistake a museum for a monastery. It stings. // But you have confused a hedge with a foundation, child. They were insurance. One proceeds without insurance. One simply proceeds with more care. Let the Brotherhood keep their trophy and their talking machine. What I leave here with, they cannot take from me.
+2000 [P] Two hundred living people, and you file them under "insurance."
+2001 [P] We'll see how much you can afford to lose.
+2002 [N] Two hundred variables, withdrawn from an equation that holds ten thousand more. You say it as though the arithmetic ought to shame me. It does not. Sentiment is the single luxury a man in my position cannot afford, and you will note that I remain, very much, in my position. Now. Was there anything of substance you wished to raise, or only this?
+2003 [P] [Return to the matter at hand.]
+2004 [P] That bored little wave of the hand is rehearsed, Doctor. You've told yourself "I only adjusted the timing" so many times you nearly believe it, but you flinched on Tandi's name. You didn't read a war that was already coming. You lit it, and counted the dead afterward like a man checking his sums.
+2005 [N] As you like. Yes. I chose the hall. The hour. The charge, and the length of its fuse. I watched Tandi's delegation file in beneath it and I did not look away. // "Adjusted the timing" is the phrase one offers children and congressmen. You appear to be neither. The war was mine, entire. I am no more ashamed of it than a surgeon is ashamed of the incision. Now, was there something else, or have you finished admiring the wound?
+2006 [P] "My chosen sleep." You've said that twice now, louder the second time. It isn't the work keeping you awake, Doctor. You're afraid, and not of dying. Of sleeping. Of what waits behind your own eyes the moment you stop watching.
+2007 [N] When I close my eyes I am in the cell at Tibbets, and the door is swinging shut, and the hand on the latch is not mine. Every night, for years. // A trivial tax on a considerable work, and I remit it gladly. But how like your kind, to mistake a man's exhaustion for a door, and go rummaging through it for a key. There is none. Ask me something that matters, or ask me nothing at all.
+2020 [P] [You despise everything born after the bombs. But I wasn't. I was alive before they fell, same as you.]
+2021 [N] You remember it. Not the postcards, the *thing*. Cut grass on a Sunday. A streetlight coming on at dusk. A telephone that rang, and a bored, living voice on the far end of it. Do you know what it is, to be the last man in the room who remembers the world? // These wasteland children mourn nothing, because they lost nothing. But you... you and I... we are men of yesterday. We buried the same world. You are one of two or three souls left on this poisoned rock who could weep with me if you chose. Tell me I am wrong to want it back.
+2022 [P] You slept clean in a freezer while it burned. I walked through the fire that made this world. It's written all over me. Don't you ever stand there and call us the same.
+2023 [P] We remember. That's exactly why I'll never let you build a world that forgets us again. It ends here, Doctor.
+2024 [P] [Let the old world have its silence. Say nothing, and let him look.]
+2025 [N] Ah. There it is. You imagine the difference between us is suffering. That because the fire touched you and passed me by, you have bought some purchase on the truth that I was never charged for. I did not sleep to spare myself. I slept to *remain*, to keep one mind intact through the long dark, so that someone on the far side would still know what a world is meant to look like. // You kept your yesterday in scarred flesh. I kept mine in ice. The vessel is nothing. ...Though I will grant you this, and no more. You paid for yours. Now. Was there something else, or shall we get on with the ending of the world?
+2026 [P] [Enough. Back to the end of the world.]
+2030 [N] (Overhead, a flat machine voice counts down to the launch.) Prisoner 13. Coleridge reached me before you did. He generally does. My Recruiter vouched for you. My General opened the Crater to you and called you one of his own. And you waited until you were inside the walls to open fire. I find it almost elegant. The one variable I could never model, walking in through the front gate with my own seal on its papers. // So let us not pretend this is a first meeting. You know what I am. I know precisely what you are.
+2031 [N] (Overhead, a flat machine voice counts down to the launch.) Prisoner 13. Coleridge reached me before you did, with what men he could pull out from under the mountain. You swore yourself to my Battalion, and within the hour you were at the reactor console, burying the soldiers who had just shared their water with you. I have done terrible things for a cleaner world, but I have never pretended to love the people I spent. // So let us not pretend this is a first meeting. You know what I am. I know precisely what you are.
+2032 [N] (Overhead, a flat machine voice counts down to the launch.) Prisoner 13. Coleridge reached me before you did. He tells me you stood among his soldiers and told them about my cure, the flaw at the heart of it, and watched their faith in me curdle where they stood. Not a shot fired, and my army broken. Words, from a convict we took into the fold. I underestimated you once; I will not do it twice. // So let us not pretend this is a first meeting. You know what I am. I know precisely what you are.
+2033 [P] Whatever I did at the Crater, I see it clearly now. I'll stand with you, Presper.
+2034 [N] No. You knelt to Coleridge, and an hour later you put a knife in his army's back. I do not take the same knife into my hand twice, Prisoner 13, not at the end of the world, and not when there is a pod with exactly one seat to spare. Whatever you climbed up here to do, it will not be at my side.
+2035 [P] Then I'll stop you.
+2036 [P] [Say nothing.]
+2037 [N] Because when I wipe this board clean, I meant to keep what was worth keeping, the one thing in this wasteland I ever *made*, rather than merely selected. I would have offered you a place beside me. Not a soldier, not a servant. An heir. // And then you broke my army at the Crater. Tell me, Prisoner 13, what does a maker do with a result that turns on him? He notes the flaw. He does not repeat the experiment.
+7100 [P] Do you ever shut up, old man?
+7101 [N] Rarely. It is the privilege of the last educated man alive. But you came all this way, Prisoner 13, and you are still listening.
+2038 [N] You remember it. Not the postcards, the *thing*. Cut grass on a Sunday. A streetlight coming on at dusk. A telephone that rang, and a bored, living voice on the far end of it. Do you know what it is, to be the last man in the room who remembers the world? // These wasteland children mourn nothing, because they lost nothing. But you... you and I... we are of yesterday. We buried the same world. You are one of two or three souls left on this poisoned rock who could weep with me if you chose. Tell me I am wrong to want it back.
+9000 [?] Elegant, he calls it. I have studied eighty years of what elegance like his leaves behind, wastelander. Allow me to be unimpressed.
+### b1pwrpip | Primary Power Pipe = Главная силовая труба | пол по прототипу: ?
+100 [D] You see: Primary Power Pipe.
+101 [D] This is the biggest pipe you have ever seen. It contains wires and cables that provide the reactor energy to the rest of the station.
+### b1rctwhl | Reactor Computer = Компьютер реактора | пол по прототипу: ?
+102 [D] This is the coolant pumping machine. There's a computer attached to it. It seems important. And dangerous!
+150 [D] This is a computer used to control critical reactor processes.
+151 [D] It's not broken so there's nothing to repair.
+152 [D] Trapping it would take too long.
+153 [D] You see a sound coolant pump, but the core's four power nodes are fragile. Wreck all four and the reactor goes critical.
+154 [D] Rigging this console would take too long. A charge on each of the core's four power nodes would do the same.
+200 [+/N] [This is a reactor computer with a big, red crank wheel. You have no idea how to operate it.]
+201 [P] [Leave.]
+202 [+/N] [What you do understand are the four power nodes at the corners of the room. Knock out all four and the core would come apart.]
+230 [N] What would you like to do with the reactor computer attached to the coolant pumping machine?
+231 [P] [Manipulate the inputs and the pump in order to overload the reactor core.]
+232 [P] [Leave the computer alone.]
+29001 [D] You sabotaged the station's reactor into a catastrophic overload.
+### b1rectv |  =  | пол по прототипу: ?
+100 [D] A projection television as wide as a bed. It gets nothing but static. Behind the glass sits a thick block of crystal that throws the picture.
+101 [D] The freeze gun needs a crushed optical crystal. This one would do, if you broke the screen.
+102 [D] The screen caves in and the static dies. Pieces of broken crystal spill out onto the deck.
+103 [D] The projection television has a hole in its screen. There is nothing left behind the glass.
+104 [D] The screen is already broken.
+### b1s1000b | S.O.R.-1000 Beta = С.О.Р.-1000 «Бета» | пол по прототипу: ?
+100 [D] This is a brainbot with two maintenance arms and two laser gun arms.
+110 [F] [180-degree turn.]
+111 [F] [Proceed forward.]
+112 [F] [Patrol.]
+### b1s1000d | S.O.R.-1000 Delta = С.О.Р.-1000 «Дельта» | пол по прототипу: ?
+100 [D] This is a brainbot with two maintenance arms and two laser gun arms.
+110 [F] [180-degree turn.]
+111 [F] [Proceed forward.]
+112 [F] [Patrol.]
+### b1secbot | Security Robot = Робот-охранник | пол по прототипу: ?
+100 [D] This is an ancient, pre-war, security robot model. It comes equipped with dual plasma guns for maximum damage.
+### b1silo |  =  | пол по прототипу: ?
+100 [D] You see a grimy terminal at the base of a red missile silo, with a launch readout and a maintenance port.
+101 [D] You could read the launch status here, but crippling the silo's launch system would take a real understanding of the control software.
+102 [D] You've already fed this silo's launch controller into a fatal loop. The missile inside will never leave its tube.
+103 [D] You feed the launch controller a cascade of poisoned instructions until its safeties seize solid. That warhead won't fly now, but you can feel the load climbing on the silos you haven't touched. Sabotage enough of them and the station will tear itself apart when the rest launch.
+104 [D] The launch-control software is a fortress of pre-war spaghetti code. You back out before you trip something. You're just not sharp enough for this.
+105 [D] Every silo you can reach is already locked out. There is nothing left here to sabotage.
+106 [?] This silo's missile is already locked out of the launch. There is nothing left here to sabotage.
+29001 [D] You sealed five of the station's missile blast doors.
+### b1spaces | Space = Космос | пол по прототипу: ?
+100 [D] You step out into hard vacuum with no sealed suit. In seconds your blood boils and your lungs rupture. The cold dark of space swallows you whole.
+### b1target | Targeting Computer = Компьютер наведения | пол по прототипу: ?
+150 [D] This console is locked.
+151 [?] Shady Sands
+152 [?] New Reno
+153 [?] Vault City
+154 [?] Lost Hills Bunker
+155 [?] Maxson Bunker
+200 [N] [Someone left the targeting computer console unlocked.] Welcome to B.O.M.B.-001 Total Commander v2.3! How are you doing, today?
+201 [P] [Read the v2.3 Changelog.]
+202 [P] [View the current status of Orbital Bombardment Protocol.]
+203 [P] [Exit]
+204 [N] Launch complete! Targets can no longer be edited. Thank you for using B.O.M.B.-001 Total Commander v2.3!
+230 [N] In the latest and greatest v2.3 version we have delivered the following changes: 1) Fixed a margin bug with incorrect target resolution. 2) Fixed a time delay bug with some time zones. 3) Updated the world map with the latest geopolitical changes as of November 2076. 4) Fixed a loop bug that caused power-draining issues across the station in some scenarios.
+231 [P] [Back]
+259 [+/N] A total of
+260 [+/N] nuclear missiles are armed and scheduled for launch.
+261 [+/P] [Edit Missile #1:
+262 [+/P] [Edit Missile #2:
+263 [+/P] [Edit Missile #3:
+264 [+/P] [Edit Missile #4:
+265 [+/P] [Edit Missile #5:
+266 [+/P] [Edit Missile #6:
+267 [+/P] [Edit Missile #7:
+268 [+/P] [Edit Missile #8:
+290 [N] Editing Missile #1... Available targets are Hoover Dam, Bloomfield Space Center, and Blackfoot.
+291 [P] [Set Missile #1's target to Bloomfield Space Center.]
+292 [P] [Set Missile #1's target to Blackfoot.]
+293 [P] [Set Missile #1's target to Hoover Dam.]
+320 [N] Editing Missile #2... Available targets are New Canaan, Burham Springs, and Jericho.
+321 [P] [Set Missile #2's target to New Canaan.]
+322 [P] [Set Missile #2's target to Burham Springs.]
+323 [P] [Set Missile #2's target to Jericho.]
+350 [N] Editing Missile #3... Available targets are Shady Sands, the Reservation, and Black Canyon.
+351 [P] [Set Missile #3's target to Shady Sands.]
+352 [P] [Set Missile #3's target to the Reservation.]
+353 [P] [Set Missile #3's target to Black Canyon.]
+380 [N] Editing Missile #4... Available targets are New Reno, Ouroboros, and the Hangdogs.
+381 [P] [Set Missile #4's target to New Reno.]
+382 [P] [Set Missile #4's target to Ouroboros.]
+383 [P] [Set Missile #4's target to the Hangdogs.]
+410 [N] Editing Missile #5... Available targets are Vault City, the Nursery, and Fort Abandon.
+411 [P] [Set Missile #5's target to Vault City.]
+412 [P] [Set Missile #5's target to the Nursery.]
+413 [P] [Set Missile #5's target to Fort Abandon.]
+440 [N] Editing Missile #6... Available targets are Dogtown, Boulder Dome, and Motherlode.
+441 [P] [Set Missile #6's target to Dogtown.]
+442 [P] [Set Missile #6's target to Boulder Dome.]
+443 [P] [Set Missile #6's target to Motherlode.]
+470 [N] Editing Missile #7... Available targets are Lost Hills Bunker, Mesa Verde, and Twin Mothers.
+471 [P] [Set Missile #7's target to Lost Hills Bunker.]
+472 [P] [Set Missile #7's target to Mesa Verde.]
+473 [P] [Set Missile #7's target to Twin Mothers.]
+500 [N] Editing Missile #8... Available targets are Maxson Bunker, Fort Damnation, and Circle Junction.
+501 [P] [Set Missile #8's target to Maxson Bunker.]
+502 [P] [Set Missile #8's target to Fort Damnation.]
+503 [P] [Set Missile #8's target to Circle Junction.]
+29001 [D] You reprogrammed the missiles' targeting solutions.
+385 [?] Camp Mars' Glory
+386 [N] Editing Missile #4... Available targets are New Reno, Ouroboros, and Camp Mars' Glory.
+387 [P] [Set Missile #4's target to Camp Mars' Glory.]
+600 [P] [View the target audit log.]
+601 [?] TARGET AUDIT LOG. Solution computed by ODYSSEUS (Tibbets Facility) on activation. Objective: eradicate Limit-115. Confidence: 99.7%.
+602 [?] Missile #
+604 [?] (infection
+606 [?] (no data)
+607 [?] . Unchanged.
+608 [?] . Struck by root user. New target:
+610 [+/N] Changes made by root user V. PRESPER. Revised confidence of eradicating Limit-115: not calculated. Thank you for choosing Total Commander!
+### b1tesla | Tesla Coil MKII = Катушка Теслы MKII | пол по прототипу: ?
+100 [D] You see a Tesla Coil.
+101 [D] You see a MK II Tesla Coil.
+102 [D] A sign on the coil warns that tampering with it will most likely result in a painful but quick death.
+29001 [D] You rigged the reactor core to blow.
+### b1wmap |  =  | пол по прототипу: ?
+100 [D] A large printed map of the world. Someone has pushed eight red thumbtacks into the American West.
+101 [D] Eight tacks, eight missiles. This is the target list.
+102 [D] The tacks are not scattered at random. Each one marks a single spot.
+### battesc |  =  | пол по прототипу: ж
+100 [D] You see a gaunt, paint-faded tribal muttering numbers.
+101 [D] You see Modulo, the Cipher reckoner, fixed on a sum only he can see.
+102 [D] A bony, paint-faded Cipher of Mesa Verde counting under his breath.
+200 [N] A Cipher's number walks at your side, outsider; I feel him in the tally. I am Modulo. I keep the remainder. I have finished the Final Sum, and it resolves, as all true sums resolve, to zero. The world is a fraction reducing to naught, and the reduction is nearly complete. Arithmetic does not frighten. It merely *is*.
+201 [N] Back at my sum with me, outsider? Good. Nothing else is worth the counting now.
+210 [P] Er, can you explain this "Final Sum"?
+211 [P] What is "the remainder"?
+212 [P] Battery here doesn't believe you. And he knows numbers.
+220 [P] His numbers are not sound.
+221 [P] Maybe it all resolves to zero.
+222 [P] Your sum is true, but it's a mirror, not a prophecy.
+223 [P] ...Right. I'll be going.
+224 [Pd] Everything go to zero? ...Okay. Zero.
+225 [Pd] Battery good with numbers. Battery, find the bad one.
+219 [P] [Ask something else.]
+249 [P] [Say nothing.]
+230 [N] Every thing that lives is a quantity, and every quantity added must one day be subtracted. War subtracts. Plague subtracts. The tribes that thin year upon year. Subtraction, all of it, and never an addition to balance the ledger. // I gathered all the terms the Nemonik ever kept, <WARYEARS> years of them, and I summed them true. The line trends to zero. Not maybe. Proven. The only variable the numbers leave open is what remains at the last, and who holds it.
+231 [N] When a sum resolves to zero, something is always left over. A small, indivisible remainder that the reduction cannot touch. *That* is what we make of ourselves.
+232 [N] [to Battery] Ah. The one who ran. You had the truest hand of any of us, little brother. You could hear a wrong number the way another man hears a wrong note. And now you want me to be wrong so badly your own count is shaking. // But wanting is not disproving. If my sum holds an error, you above all men can find it. Look, and tell me I am not sound. I would be glad past telling to be wrong. It is the one term I never could solve for.
+240 [N] [The proof is set out term by term. Close to its root lies a constant the reckoners never proved.] There. I built generations of certainty upon a value I never checked. The sum does not resolve to zero. The sum does not resolve at *all*. It stands open. I have been afraid of a rounding error. God of numbers... I have made a religion of a mistake, and preached it to my people. I must un-preach it. That will be the harder sum.
+241 [N] Then you see it too. Most cannot bear to look. Go and be your own remainder. Make of yourself something small and hard and indivisible, a thing the naught cannot reduce. We will keep counting, down here, we the faithful. And when the last term falls we will still be standing, the one that comes after the zero.
+242 [N] A... a mirror? Speak it plainly, outsider; I have forgotten how to hear anything that is not a number. // ...You say my sum is *correct*. That the world does subtract, does trend toward the naught. But that I have mistaken a *measurement* for a *prophecy*, that I counted a dying and named it a doom. // ...The line trends to zero. It does not prove it *arrives* there. A falling number can be caught. I summed a sickness and called it fate, when a sickness is only a wound, and a wound can be dressed. // <WARYEARS> years I have read the end in the arithmetic, and never asked whether the arithmetic was a map or a mirror. You have handed me back the one variable I buried. That it is not yet solved. That we might yet be the ones who solve it.
+250 [N] Modulo sits with his broken proof, neither counting nor grieving.
+251 [N] Modulo counts down toward his zero, unafraid, learning to be the remainder.
+252 [N] Modulo is re-summing everything, muttering, for the first time since the war unsure of the answer, and lighter for it.
+202 [N] A stranger. Most subtract themselves at the first sight of my paint. I am Modulo. I keep the remainder. I sent word for one of my own, the one who ran from the tally to tinker with pumps and wires. He has not come. You are a different term entirely. But a proof does not care who hears it. I have finished the Final Sum, and it resolves, as all true sums resolve, to zero. The world is a fraction reducing to naught. A sum is not cruel. It only balances.
+7300 [P] Make yourselves into what?
+7301 [N] Not the doomed numerator that dwindles to nothing, but the remainder that endures past the naught, to be the first term of whatever sum comes after.
+7302 [P] Hm, and you're not afraid of the end?
+7303 [N] The faithful do not fear the Zeroing. We are learning to *be* the one, when all the rest is zero.
+7100 [P] Zero, zero, zero. Do you do birthday parties too?
+7101 [N] Arithmetic spares no one, outsider. Stop your ears if you like. The sum resolves to zero whether you listen or not.
+7102 [P] Count yourself to zero, then. I'm leaving.
+### bcbout |  =  | пол по прототипу: ?
+100 [F] Stay out of it. This is mine.
+101 [F] [He keeps his eyes on the other one.] Not now.
+110 [F] This isn't your business.
+111 [F] [She says nothing.]
+120 [F] You want a piece of this too?
+200 [D] You see one half of a quarrel the Yard is about to settle.
+201 [D] This is crowbar justice. Two people go in the cage, and the winner was right.
+130 [F] It's yours, then. Don't lose it for me.
+131 [F] Fine. You first, then.

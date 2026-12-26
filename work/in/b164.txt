@@ -1,0 +1,324 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Beam=Балка; Can=Банка; Carmichael=Кармайкл; Cook=Повар; Don't=Не пасс; Good=Хорош; Labs=Лаборатории; Leave=Выйти; Lifegiver=Дарующий жизнь; Long=Долгое; Martin=Мартин; Medical Treatment Area=Медицинская зона; More=Далее; None=Нет; Officer=Офицер; People=Люди; Prisoner=Заключённый; Rain=Дождь; Rest=Отдых; Roll=Бросок; Seb=Себ; Sheriff Carmichael=Шериф Кармайкл; Sol=Сол; Stand=Стойка; Stuff=Всячина; Supercell=Суперселл; The=Автомобиль; Warden=Начальник тюрьмы; Well=Колодец; You=Вы
+### tbsat | SAT = SAT | пол по прототипу: ?
+100 [D] The console is locked.
+200 [N] Welcome to CWC SAT - Creativity Writing Class StarCon Aptitude Test. To proceed please login and use the touch screen to select the answers you think are correct.
+201 [P] [Login as Prisoner 72]
+202 [P] [Override the login as Prisoner 13]
+203 [P] Do I really have to do this?
+204 [Pd] Me no want test.
+230 [N] 1) Gronko is commanding a Nova Class scoutship when he finds himself face to face with three Horak battle cruisers. He should:
+231 [P] A) Surrender in the face of impossible odds.
+232 [P] B) Pretend they aren't there.
+233 [P] C) Activate his ship's self-destruct sequence.
+234 [P] D) Beam over a 'Pick-U-Up' bouquet.
+235 [P] E) Reboot.
+260 [N] 2) When encountering an alien ship for the first time you should immediately:
+261 [P] A) Open fire with every weapon at your disposal.
+262 [P] B) Broadcast Wagner's "Ride of the Valkyries" over the com-link.
+263 [P] C) Beam your entire crew over to their ship as a gesture of goodwill.
+264 [P] D) B then A.
+265 [P] E) None of the above.
+290 [N] 3) Before beaming down to an unexplored planet for the first time you should be sure to check:
+291 [P] A) To see that your seat belt is fastened and tray tables are locked securely in the upright position.
+292 [P] B) Your fly.
+293 [P] C) Your life insurance coverage.
+294 [P] D) The fetzer valve in your oxygen mask.
+295 [P] E) The planet's atmospheric readings.
+320 [N] 4) You're marooned on an alien planet with no weapons and a killer android out for your blood. You should:
+321 [P] A) Gather basic ingredients to make gun powder and fashion a cannon from vines and sticks.
+322 [P] B) Stuff a banana in its exhaust pipe.
+323 [P] C) Drop a big rock on the robot and shout "Special delivery!"
+324 [P] D) Roll in the mud to camouflage yourself.
+325 [P] E) Climb a tree, flap your arms wildly, and scream "Tweet-tweet" at the top of your lungs in order to mimic the mating behavior of the Ruby-throated Arcturan Swinefalcon as a diversionary tactic.
+350 [N] 5) You're on an EVA with a partner and you notice his face is turning blue and he is clutching wildly at his throat. This is a sign that:
+351 [P] A) You will soon need a new partner.
+352 [P] B) In a burst of creative insight, he has created new dance moves.
+353 [P] C) He is suffering from a vitamin deficiency and needs to eat more leafy green vegetables.
+354 [P] D) He fell for the old "golf ball in the air hose" trick.
+355 [P] E) A and D.
+380 [N] 6) To ensure that your crew's microwave meals are heated adequately and evenly on board your ship you should:
+381 [P] A) Wrap everything in aluminum foil.
+382 [P] B) Cook each meal at the maximum power setting for 45 minutes.
+383 [P] C) Put a live space varmint in with each meal so you can more easily determine when it is done.
+384 [P] D) Huck the thing and settle for roasting wieners on the maneuvering jets.
+385 [P] E) Inject a radioactive isotope into each piece of food: When it glows, it's ready.
+410 [N] 7) If Greeb leaves the Crab Nebula at 32:00 GST (Galactic Standard Time) and travels at 9.75 million ZPM, how long will it take him to reach planet Davicon 5 if he has the solar wind at his back?
+411 [P] A) 49.3 Hours.
+412 [P] B) He will never reach Davicon 5: The solar wind is highly unstable and will blow him off course.
+413 [P] C) 3.75 Standard Days.
+414 [P] D) 49:30 GST.
+415 [P] E) Never: The neutron star at the center of the Crab Nebula is so massive that Greeb's ship can never reach escape velocity.
+440 [N] 8) How fast does light travel through a vacuum?
+441 [P] A) 186,000 MPS.
+442 [P] B) Very, very, very, very, very, very, very, very, very, very, very, very, very, very, very, very, very, very, fast.
+443 [P] C) 669,600,000 MPH.
+444 [P] D) Depends on whether it's an upright or canister vacuum.
+470 [N] 9) What is an example of a "fuzzy boundary?"
+471 [P] A) The area in space between two planetary bodies where a smaller third object is not clearly under the gravitational influence of either.
+472 [P] B) The event horizon of a super-massive black hole.
+473 [P] C) The place where a receding hairline gives way to bare scalp.
+474 [P] D) The point at which the marginal utility of trying to squeeze the last bit of toothpaste from the tube is offset by the opportunity cost of going to the store for a new one.
+500 [N] 10) To successfully accomplish a manual molecular reintegration bypass on a standard transporter unit you should:
+501 [P] A) Reverse the phase polarity of the interface grid.
+502 [P] B) Jiggle the handle.
+503 [P] C) Pray fervently to whatever deity you happen to believe in.
+504 [P] D) C then B.
+505 [P] E) Cancel the contract with your STU provider and find a better one.
+530 [N] End of SAT. Thank you for attending another Creativity Writing Class test. Have a nice day!
+531 [P] That was too hard!
+532 [Pd] Hard!
+533 [P] Easy-peasy!
+534 [Pd] EZ-PZ!
+535 [P] [Logout]
+9810 [Pd] Me push buttons.
+9811 [Pd] [You poke one of the shapes. The machine makes a noise and shows you some different shapes.]
+### tbsbtap |  =  | пол по прототипу: ?
+100 [D] Sonny Black's field recorder. He uses it to log evidence out in the cell blocks.
+101 [D] Sonny Black's field recorder. One solid hit with something heavy and it won't log another word - and he won't find out until he's a week into the field with nothing to show for it.
+102 [D] You bring the hammer down on the recorder's guts, hard, then set it back exactly where it sat. It looks untouched. It won't record anything again.
+103 [D] You've already seen to the recorder. Leave it be.
+104 [D] No reason to wreck a man's tools.
+### tbscell | Supercell = Суперъячейка | пол по прототипу: ?
+100 [D] You see a gaunt man with intense, wild eyes.
+101 [D] You see Supercell, the enigmatic leader of the Rainmaker cult.
+102 [D] His robes are a patchwork of multiple jumpsuits, sewn together with meticulous care.
+200 [N] Join us in our prayers and embrace the blessing of rain! Let the downpour wash away our suffering, Troposphere!
+201 [P] Who are you?
+202 [P] What is Troposphere?
+203 [P] Let it rain!
+204 [P] You're quite eccentric, aren't you?
+205 [Pd] Who you?
+206 [Pd] Tropo?
+207 [Pd] Rain!
+208 [Pd] You mad?
+230 [N] I am Supercell, the founder of the Rainmakers. It was I who first discovered the existence of Troposphere, our divine savior.
+231 [P] Tell me more about it.
+232 [Pd] Ummm...
+260 [N] Long ago, I was known as Gaf Maricky. I found myself lost in the barren wasteland, desperate for water. After days of digging, a miraculous cloud showered me with glowing raindrops. It revitalized me, bringing me back to life. In that moment, Gaf perished, and Supercell emerged. Now, I lead others into the wasteland to bestow upon them the blessings of Troposphere.
+261 [P] We are actually confined in a prison run by robots. We can't go anywhere.
+262 [Pd] We in prison, stupid.
+290 [N] Believe in Troposphere's guidance! Let us pray with utmost devotion!
+291 [P] [Join the prayer]
+292 [P] [Leave]
+320 [N] Troposphere is our Savior and Lifegiver! Through ancient texts like the Weather Channel TV Guide, we have come to understand that Troposphere is the source of all clouds, rain, and life itself. Let it rain!
+321 [P] That's interesting, but I must be on my way.
+322 [Pd] Good. Me go.
+350 [N] Join the Rainmakers and find happiness, dear friend. Embrace the rain and let it wash away your worries.
+351 [P] I'm fine as I am. Just passing the time with conversation.
+352 [P] Yes! I want to find happiness and embrace the rain!
+353 [Pd] Oki. Me no join, me just bored.
+354 [Pd] Me happy. Me pretty.
+380 [N] Then let us delve into the wonders of Troposphere together! As the first to receive its enlightenment, we shall embark on a "tour" of Troposphere, where you will witness its marvels and discover the true essence of Tropospheric wisdom!
+381 [P] I've only been here for a short while, so I haven't learned much yet.
+382 [Pd] Me know little.
+410 [N] Absolutely! Once you become a Rainmaker, you can explore and learn all there is to know! But for now, let us focus on understanding Troposphere.
+411 [P] I'm ready!
+412 [P] I'm not ready.
+413 [Pd] Me ready.
+414 [Pd] Me no ready.
+440 [N] From the holy book of Weather Channel TV Guide Special Summer 2076 Edition - A Complete Guide to the Troposphere...
+441 [P] That doesn't sound like a holy book.
+442 [Pd] That no holy book.
+470 [N] Let's begin with a quick quiz!
+471 [P] Huh?
+500 [N] Question number one! How many people reside within a square mile of Troposphere?
+501 [P] I have no idea.
+502 [P] Dunno.
+503 [P] Maybe just one? There don't seem to be many people around.
+504 [Pd] One? Maybe?
+530 [N] Question number twelve! If you were to pilot a multi-engine jet from Troposphere to outer space, stratosphere, how long would the journey take?
+531 [P] You skipped eleven questions!
+532 [P] It depends on various factors such as the type of jet, engine specifications, and prevailing weather conditions.
+533 [Pd] You skip. Me know numbers.
+534 [Pd] Jet? Engine? Weather? What about?
+560 [N] Question number thirteen! True or false: People inhabit Troposphere's stratosphere?
+561 [P] True.
+562 [P] False.
+563 [P] Who cares?
+564 [Pd] Yes.
+565 [Pd] No.
+566 [Pd] Me no care.
+590 [N] Question number fourteen! True or false: The jet stream, which transports warm air from the tropics to mid-latitudes, reaches its maximum latitude at Troposphere's pole.
+591 [P] Fuck, these questions are tough!
+592 [Pd] Fuck! This hard!
+620 [N] Blasphemer!
+621 [P] [END]
+650 [N] I am old and weary, my friend. Give me some respite. Besides, as the first prophet of Troposphere, I have the liberty to do as I please. Rest is necessary for me now.
+651 [P] What about the quiz?
+652 [P] Fine, I'll seek enlightenment elsewhere.
+653 [Pd] More quiz?
+654 [Pd] Me find another cult.
+680 [N] *Sigh* You have failed the quiz, my friend. You are not yet worthy of joining the Rainmakers. Let Troposphere decide your fate. Farewell.
+681 [P] Can I have another chance to answer that one?
+682 [P] Forget it. I'll start my own little cult.
+683 [Pd] Can me try again?
+684 [Pd] Me make my own cult.
+710 [N] You're good, my friend. I was only testing your patience. Patience is a virtue in the realm of rain and Troposphere. It will come to you in due time, and then you shall understand.
+711 [P] Did I pass?
+712 [Pd] Me join?
+740 [N] Yes, my brother. Welcome to the Rainmakers! Come, embrace me. Don't worry, I took a bath last week.
+741 [N] Yes, my sister. Welcome to the Rainmakers! Come, embrace me. Don't worry, I took a bath last week.
+742 [P] Thank you! I appreciate it.
+743 [Pd] Uuhh. Thank!
+770 [N] Now, go forth and spread the word. We shall discuss our future endeavors at a later time.
+771 [P] I understand. Goodbye for now.
+772 [P] I seek your guidance, holy one.
+800 [N] Your innocent mind is like a raindrop - pure and untainted. You are a chosen one. Now, go forth and spread the word. We shall discuss our future endeavors at a later time.
+801 [Pd] Yes, rain man. Bye-bye.
+802 [Pd] Me need advice.
+830 [N] I don't have advice, but I have composed a poem. It's called "Suicide Ant." Would you like to hear it?
+831 [P] Sure, I have nothing better to do.
+832 [P] I'm not really into poetry. I prefer firearms.
+833 [Pd] Oki.
+834 [Pd] Me go.
+860 [N] Ahem... Suicide ant.
+861 [P] [CONTINUE]
+890 [N] Six-two, three times two, feet, wings, a shiny pair.
+920 [N] Be like the Vitruvian man, suicide ant.
+950 [N] Your head kissed the ground, underwater's not a flight plan.
+980 [N] Float like a dead man, twitch like a fighting man.
+1010 [N] A grave mistake, my friend, suicide ant.
+1040 [N] Fear not, in a hop you're out, now dry you must.
+1070 [N] Break a leg, twist a wing, do the yoga, indulge in lust.
+1100 [N] Conquer the skies of Sunday, everyday, everyday.
+1130 [N] So, what are your thoughts, brother?
+1131 [N] So, what are your thoughts, sister?
+1132 [P] I am at a loss for words.
+1133 [P] That's the biggest pile of crap I've ever heard.
+1134 [P] You are a true genius!
+1135 [Pd] Me say no words.
+1136 [Pd] Shit.
+1137 [Pd] Geni-us!
+1160 [N] That is good. You may leave now, brother.
+1161 [N] That is good. You may leave now, sister.
+1190 [N] You have uttered blasphemous words, brother! For that, I must expel you from the Rainmakers. Begone!
+1191 [N] You have uttered blasphemous words, sister! For that, I must expel you from the Rainmakers. Begone!
+1192 [P] Hooray!
+1193 [P] Wait! Those words slipped out unintentionally. I suffer from a rare disorder... umm... yes, a rare disorder.
+1194 [Pd] Nooo!
+1200 [N] You feel it too, don't you? Down here, away from their walls and their laws, the sky is calling us home. The rain is coming, friend. It always comes for those who believe. Have you come to walk into it with us?
+1201 [P] Supercell, the rain isn't a blessing. It's radiation. It's poison. The rain you love is killing the people who follow you.
+1202 [P] Supercell, listen to me. No one has to be hurt. Davide's worried sick. Come home, and bring your people with you.
+1203 [P] The sky isn't coming for anyone. Stand down, prophet, or I put you down.
+1204 [P] [Say nothing. Leave.]
+1210 [N] Poison... No. No, I felt it heal me, I... The old sickness in my bones, the burns... I called them blessings. I called them gifts. What have I been leading them into?
+1211 [P] The truth. And you can still lead them out of it. Take them home, Supercell. That's the only blessing left to give them.
+1212 [P] [Say nothing. Leave him to it.]
+1220 [N] Home. I had almost forgotten there was such a place. You don't strike me as a liar... and I am so very tired of running toward a sky that never quite arrives.
+1221 [P] Then let's go. All of you. I'll walk you back myself.
+1230 [N] You would raise a hand against the rain itself? Come then, unbeliever. Let the sky judge you.
+1231 [P] [Attack.]
+1232 [P] [Back away. This isn't the way.]
+1240 [N] [Supercell turns to his flock, the mania gone.] Friends... we've been chasing a mercy that was never ours to catch. Come. Let's go back, while there's still something left of us to bring home. [The rainmakers begin to follow him.]
+1241 [P] [Lead them back.]
+900 [Pd] Okay. Bye.
+9500 [P] I've only just met the Rainmakers, so I haven't learned much yet.
+### tbseb | Seb = Себ | пол по прототипу: ?
+100 [D] You see a young officer with a troubled expression.
+101 [D] You see Officer Seb.
+102 [D] You see a mid-twenties officer who seems worried about something, unable to hide her emotions well.
+150 [N] Ah, a fresh face, eh? Don't sweat it, you'll fit right in. Just remember, avoid touching any shiny objects, alright?
+151 [Pd] [Drool and walk away.]
+200 [N] Hey there, bud! Ya are new around these parts, ain't ya?
+201 [P] Yes, I just arrived.
+202 [P] No, I was born in Tibbets.
+230 [N] Welcome, friend! I'm Chief Security Officer Seb. I report to Sheriff Carmichael on a monthly basis. What brings ya to our neck of the woods? Are ya a new patient or a keener?
+231 [+/P] , that's me. I'm a prisoner. I stumbled upon this place by chance and it's full of surprises!
+232 [P] Well, I'm neither a patient nor keener. I'm just exploring Tibbets.
+233 [P] Sheriff Carmichael's officer? That sounds brave! What do you do here? Ensure the safety of the bread?
+260 [N] Oops, sorry about that, pal! I haven't seen ya around. Ya got me there, eh?
+261 [P] Well, you asked a stupid question and got a stupid answer. I'm a new prisoner exploring Tibbets and getting to know my new home.
+262 [P] No, seriously, I was born here! I work as a lab tech in the Labs.
+290 [N] Ah, right! I heard about a fella doin' that. Okay, intros done. What can I do for ya, eh?
+291 [N] Ah, right! I heard about a gal doin' that. Okay, intros done. What can I do for ya, eh?
+292 [P] Can you give me an overview of what's happening here?
+293 [P] Is there anywhere I can find weapons in this place?
+294 [P] Well, nothing really, thanks. I better get going.
+320 [N] Oh, sorry, bud! I forget that not everyone is familiar with northern lingo. A keener is a new prisoner who's usually a bit too keen about being here. Anyway, how can I help ya out?
+321 [P] Can you teach me some more northern slang?
+350 [N] Hey, the Sheriff's crew sees more action than robots. We're here to stop folks like ya from hurting others and themselves, eh?
+351 [P] Woah, take a chill pill! I was just kidding around.
+352 [P] Seems like you didn't do a good job this time, did you?
+353 [P] Really? Officers get attacked frequently?
+380 [N] Alright then. Give a shout if ya need anything, eh?
+410 [N] That's a bit odd. Normally, I'm good with faces. Anyway, I'm Chief Security Officer Seb, appointed by Sheriff Carmichael. And ya are..?
+411 [P] Just messing with you! I'm actually a new prisoner exploring Tibbets.
+412 [+/P] . If you ever visit the Labs, look me up, and we can grab a drink at the Atom or something.
+413 [P] Clearly, smarter than you. [Under breath.] Moron.
+440 [N] Whatever, bud. I know lab techs. Who the hell are ya really?
+441 [+/P] I'm
+442 [+/P] , a new prisoner. Sorry, I love tricking people.
+470 [N] Things have been real busy of late. We recently had a group of cultists called the Rainmakers brought in by the bots. Though they're harmless, our hospital is packed to the rafters, so we can't take in anyone else. Tibbets is crammed with folks in need of our help.
+471 [P] Do prisoners often lose their minds here?
+472 [P] Sounds like a fun time for you. What about non-security matters?
+500 [N] Well, this is a prison filled with criminals, and we don't just hand out firearms like candy, eh? If ya are genuinely interested in getting one, I suggest heading over to the Sheriff's cell block, number 30. They might consider offering ya a job as a security officer.
+501 [P] Alright then, another question...
+502 [P] Well, that sucks cock. I'm out of here.
+530 [N] Well, that's about all I know, eh? I picked it up from my late grandpa, a true Canadian. If ya want to experience the best of northern lingo, go watch some old Dominion of Canada movies in the prison.
+531 [P] Okay! I'll see if there are any available.
+560 [+/F/N] Get the hell out of here, eh.
+561 [P] [END]
+590 [N] Oh sure, it happens all the time, eh? Most folks aren't used to being cooped up with a bunch of wrong 'uns, no hope of seeing the sky again. It's kind of ironic how ya gotta lose your marbles first to get here and only then can ya catch a glimpse of the sky. Lately, things have been getting a bit rough, maybe 'cause of a flu bug the docs have been wrestling with. We've been squawking about it to the Warden, but we need some concrete proof before we can do anything, ya know?
+620 [N] Alright then! Catch ya later.
+650 [N] Well, not much really. Guys will be guys, and gals will be gals. *Sigh*
+651 [P] Uh-oh. That *sigh* tells me you're having some boy trouble.
+680 [N] Sure, go ahead and ask, eh?
+710 [N] Yeah. *Sigh* Why are bad boys so damn irresistible?
+711 [P] Open up to me! I know men; I'm one of them!
+712 [P] So, what's going on? I'm all ears.
+713 [P] Oof, that sounds tough. But I have another question...
+740 [N] Well, what would ya do if there was this gal ya really fancied, but ya were scared that asking her out would send her running?
+741 [N] Well, what would ya do if there was this fella ya really fancied, but ya were scared that asking him out would send him running?
+742 [P] Ask her out. If she's worth having, she'll say yes.
+743 [P] Ask him out. If he's worth having, he'll say yes.
+744 [P] Hmm, it seems like you encounter that problem often.
+745 [P] Get my best friend to ask them out for me!
+770 [N] But what if he doesn't? I reckon I'd be crushed if... uh, he turned me down.
+771 [P] Well, you could get someone else to ask him out for you.
+800 [N] What?!
+801 [P] Nothing.
+802 [P] Your appearance might be a turn-off for men. Have you considered dating women?
+830 [N] Yeah, I don't really want my mates to know that I'm scared to ask him out, ya know?
+831 [P] Well, I can help. Your secret's safe with me!
+860 [N] Would ya?
+861 [P] Sure. It'd be my pleasure to help out.
+862 [P] I'm a bit busy at the moment, but I'll get back to you.
+863 [P] Maybe later. Hey, there's something else I'd like to know...
+890 [N] Awesome! Thanks a ton! His name is Martin, and he's a prisoner. He keeps to his room off the Medical Treatment Area. Just mention Seb Tremblay, and he'll know who I am. Thanks again, eh?
+891 [P] Hey, I'm here to help.
+920 [N] Hi again! What can I do for ya, bud?
+950 [N] Hi again! What can I do for ya? Wait, did ya ask him out yet, eh?
+951 [P] Not yet. I need to ask you something first...
+952 [P] Uh, I asked him for you. He wasn't interested, Seb. Not even a little.
+953 [P] He's gone, Seb. Cleared out of his room. Nobody's seen him since.
+954 [Pd] Him no like you.
+955 [Pd] Him gone.
+956 [N] Oh. Yeah. Figured, eh? Guys like that never look twice at the girl in the uniform. ...Thanks for asking him, bud. Takes guts. More than I had.
+957 [N] Gone? Just like that? Didn't even say bye to anyone, eh? ...Huh. Guess that tells me everything I needed to know about him. Thanks for checking, bud.
+958 [P] Sorry, Seb.
+959 [Pd] [Pat her shoulder.]
+900 [Pd] Okay. Bye.
+960 [N] Nora sent ya? Ah, the radscorpions in the hospital wing, eh? Yeah, I've had a few fellas grumblin' about the clickin' at night. Alright, bud, I'll come with ya. Can't ask my officers to crawl into a nest I wouldn't crawl into myself, ya know? Just stick close and try not to shoot me, eh?
+961 [P] Okay, let's go. Lead the way.
+962 [F] That's the last of 'em, eh! I'll head back to my post. Go tell the doc, bud.
+963 [F] Chat later, eh? Got a nest to clear first.
+964 [P] Uh, not yet. Let me get ready first.
+965 [Pd] Okay. Me follow you, big soldier.
+1000 [N] Oh, thank goodness, ya made it through the riot. Bad news, bud. Doc Davide's dead, and two of his patients slipped the wing in the ruckus and took off into the deep levels. Losing inmates is my mess to clean up, eh? Will ya help me bring 'em in?
+1001 [P] Who got out?
+1002 [N] Sol and Supercell. Sol's the one who killed those guards. She's past saving, so do what ya have to. Supercell's harmless, a dreamer who prays for rain, and his flock'll follow him home if he comes back in one piece. Last I heard, they went down past the wing, toward the old service levels.
+1003 [P] I'll bring them in.
+1004 [P] Sorry, bud. Not my problem.
+1005 [N] Thanks a bunch, bud! Follow the alarms down past the wing. Come back up when they're dealt with. Somebody's gotta sign off on it now the Doc's gone.
+1006 [P] Sure thing. I'm on it.
+1007 [Pd] Me help.
+1010 [N] Ya brought 'em in! Sol and Supercell, both accounted for. With both docs gone it's on me to close the file, eh? Here's five hundred from the security fund. Doc Davide would've wanted ya to have it.
+1011 [P] Thanks.
+9500 [N] Born here, eh? Well, knock me over! Sorry about that, bud, no offence meant. I know every face on the asylum wing, but Tibbets is a big old place, and I don't get down to the lower cell blocks much. Which one's yours, then?
+9501 [P] Cell block 13. Born and raised.
+9502 [P] Does it matter? I'm just looking around.
+9503 [P] Actually, I work as a lab tech up in the Labs.
+9504 [N] Block 13, eh? That's a long walk up from there. Well, welcome to the asylum wing, friend! I'm Chief Security Officer Seb. I report to Sheriff Carmichael on a monthly basis. What brings ya up to our neck of the woods? Are ya a new patient or a keener?
+9505 [+/P] , that's me. A prisoner from cell block 13, never been up this way before, and it's full of surprises!
+9506 [P] Just messing with you! I'm really from cell block 13, taking a look around.
+9507 [+/P] , from cell block 13. Sorry, I love tricking people.

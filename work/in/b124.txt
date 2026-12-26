@@ -1,0 +1,274 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Ambrose Harvie=Амброз Харви; Back=Назад; Belle=Белль; Book=Книга; Born Ghoul=Рождённый гуль; Children=Дети; Citizen=Горожанин; Dead=Мёртв; Doctor=Доктор; Don't=Не пасс; Earth=Земля; Fortuna=Фортуна; Good=Хорош; Green=Зелёное; Hope=Хоуп; Leave=Выйти; Nell=Нелл; Nuclear Nellie=Атомная Нелли; Pass=Пасс; People=Люди; Rest=Отдых; The=Автомобиль; Traps=Ловушки; Well=Колодец; You=Вы
+### prvcit |  =  | пол по прототипу: ?
+100 [D] You see a Fortuna settler.
+101 [D] You see a well-fed settler whose easy smile stops short of the eyes.
+102 [D] You see a round face and careful eyes. Whatever this town feeds its people, they stopped asking the price.
+110 [+/F] Come to finish what you started?
+111 [+/F] Get away from me or I'll scream the yard down.
+112 [+/F] You've got a nerve showing that face inside these walls.
+113 [+/F] I've got nothing to say to your kind.
+114 [+/F] Keep your distance, killer.
+115 [+/F] We heard what you are. Move along.
+116 [+/F] God, it's true what they say about you...
+117 [+/F] Don't come near the little ones. Please.
+130 [F] Two meals a day. Every day. You know what that means to somebody from Dry Wells?
+131 [F] The Provider looks after us. That's all a body needs to know.
+132 [F] Don't go near the gate. The wardens don't like it.
+133 [F] My page in the Ledger? It's getting there. Slow, but it's getting there.
+134 [F] Folks who leave don't come back. Nobody says why, and nobody asks.
+135 [F] Mind your manners around the Provider. He remembers a kindness. He remembers the other thing, too.
+136 [F] Full belly, warm bed, a roof that doesn't leak. Who'd walk out of that?
+137 [F] Strangers always look at the walls first. We stopped seeing them a long time ago.
+140 [F] Huh. I heard my own name read out of that book. I never knew the number was that big.
+141 [F] He went out the back like a thief. After all those sermons.
+142 [F] Free, they keep telling me. Free to do what? Nobody's said yet.
+143 [F] Half the yard wants to break open the pantry. Nobody wants to be the new Provider.
+150 [F] Hope took her little ones to the fort. Folks say there's a real teacher out there.
+151 [F] Every morning there's another empty bunk. The Provider just stands at his window.
+152 [F] I'm packing. Don't tell the wardens. ...Not that they'd stop me now.
+153 [F] He fed us, I'll give him that. He just never let us forget it.
+160 [F] Well, the Provider says you're a friend of Fortuna. That's good enough for me.
+161 [F] The Provider's doubling the wardens on the gate. For our safety, he says.
+162 [F] All that talk about another way died down quick. The plates are full. What else is there?
+163 [F] I put my mark in the book again yesterday. It's easier the second time.
+170 [F] Er, they're stripping the stores. I got a sack of meal before it was gone. Don't look at me like that.
+171 [F] He's dead and the gate's open. So why isn't anybody walking through it?
+172 [F] He was a hard man, but he kept the pot full. Who keeps it full now?
+173 [F] Folks say it was you. I don't know whether to thank you or run.
+180 [+/F] We all saw it. You killed her in broad daylight.
+181 [+/F] Get away from me! I saw what you did to her.
+182 [+/F] The warden saw you. You'll answer for her.
+183 [+/F] She never did anything to you. Nothing!
+184 [F] Uh, somebody killed her, right here in the yard, and nobody saw a thing.
+185 [F] Bar your door tonight. Whoever killed her is still around.
+186 [F] The warden's asking everybody where they were. Where were you?
+187 [F] I keep thinking about her. Who'd do that, here of all places?
+### prvharvie |  =  | пол по прототипу: м
+100 [D] You see Ambrose Harvie, the Provider.
+101 [D] He's soft-handed and silver-templed, in a clean coat. He smiles easily, but his eyes keep counting.
+120 [N] Back again! Good, good. I do like a visitor who takes the time to understand a place before judging it. Sit. Ask me anything. A man with nothing to hide builds walls only to keep the cold out.
+121 [P] Um, can you tell me again what Fortuna is?
+122 [P] I'd like to know about this Ledger of yours.
+123 [P] What happens if one of your people wants to leave?
+124 [P] My friend is building a school. Is there an arrangement to be had?
+125 [P] We need to talk about what you've really built here.
+129 [P] Okay, I've heard enough for now. Thanks for your time.
+130 [N] Welcome to Fortuna, friend. You came expecting Dry Wells, I'd wager. That sad little scatter of tents dying of thirst and bad luck. I gave them a wall. I gave them water and bread, a bed that's theirs, a day's work that means something. No one goes hungry here. No one goes afraid. Look at their faces and tell me I've done wrong.
+131 [P] A full belly isn't the same as a life. People need to choose their own road.
+132 [P] Generous. And what does all this generosity cost them?
+133 [P] And if one of them wants to walk out that gate tomorrow?
+134 [P] ...I'll look around first.
+140 [N] Choose their own road! My friend, I have watched what people choose when you leave them free to choose it. They choose the raider's protection and call it a bargain. They let the weak ones die quietly so the food goes further. Freedom is a luxury for people who are already safe. I give them the safety *first*.
+141 [P] And you keep a Ledger of it all, I hear.
+142 [P] You're describing a cage with a nice coat of paint.
+150 [N] The Ledger! Yes. Every soul in Fortuna has a page. What they've taken, food, shelter, medicine, and what they've given back in labor. It's fair. Everyone contributes, and in return, everyone is provided for, always. Where is the cruelty in a promise that no one will ever be turned out?
+151 [P] And does anyone's page ever come clean? Does the debt ever end?
+152 [P] A debt that never clears isn't a wage. It's a chain you painted gold.
+160 [N] Leave? Why would anyone leave paradise? The gate's shut at night, yes. The wasteland doesn't sleep, and neither do its teeth. As for the ones who've... insisted, once or twice... well. I found them a better place. You needn't worry about them. I never do.
+161 [P] "A better place." I'll bet you did.
+281 [P] Don't. I've heard a hundred kind men say "a better place" with exactly that much warmth. There's no place. There's a hole in the ground, you dug it, and you sleep just fine.
+282 [N] You've a grim imagination. I said what I said. Believe the ugliest telling of it, if that comforts you. I can't stop you. But now I'll be watching you the way you're watching me. Only fair.
+283 [P] [Hold his gaze, then let it go.]
+180 [N] They're leaving. Drifting off to that woman's open door, one and two at a time, to sit in the dirt and learn their letters like it's worth something. I gave them everything. She gave them a choice and a hard road. I never understood people. I only ever managed them.
+181 [N] You're a sensible sort. You saw a working town and you let it keep working. The wasteland will thank you, even if the idealists never will. Fortuna provides.
+189 [P] [Leave.]
+200 [N] Now, let me be candid. Your medic friend and her little school. It's a lovely idea. Doomed, but lovely. Here's my offer. I'll fund it. Real caps, real supplies, more than she'll scrape together in ten years of good intentions. She keeps her school... so long as it's run sensibly. A wall. A gate. A list of who comes in. Order. What do you say?
+201 [P] She'd rather burn it down herself than run it like a pen. So would I.
+202 [P] [Take his coin. The school gets built either way.]
+203 [P] Hm. Let me think on it.
+210 [N] (He counts out the caps himself.) Wise. You'll see. Walls make good neighbors, and good schools. Tell her it's a gift. People are so much more grateful for gifts than for freedom.
+211 [N] No matter. The offer keeps. So do I. Come back when the hard road's worn her down a little.
+220 [N] So we come to it. I could see it on you the moment you walked in. You're one of hers. Well. Say your piece. I've heard the sermons the kind-hearted have to give. I'm still here. That should tell you something.
+221 [P] Let's let your "provided-for" read their own pages in that Ledger. Out loud. In the square.
+222 [P] You don't have to lose anyone. They just have to have a real choice. And now, across the valley, they do.
+223 [P] ...Maybe you're right, and a wall and a full plate is the best these people will ever get.
+224 [P] This ends today. One way, or the other.
+225 [P] Your gate bars from the inside, Harvie. Nobody walks out of Fortuna without your say. Not one.
+230 [N] (You read it out where they can all hear: the debts that never shrink, the names of the ones who "went to a better place." At first they don't believe you. Then a woman finds her own page, and the number on it, and the year she started, and she does the arithmetic he never let her do.) // You... you can't just... (For the first time, Ambrose Harvie has nothing to sell. He gathers his coat and slips out the emptying gate. No one moves to stop him, and no one follows.)
+231 [N] (You don't raise a hand to him. You just point across the valley, to the open door and the sound of children being taught their letters for free, and you let his people look at it. Over the days that follow, they go. He watches them leave, and for once in his life, the Provider has nothing to say.)
+232 [N] Thank you. Truly. You've spared these people a great deal of pointless suffering. Go tell your friend it was a beautiful dream. Dreams should be beautiful. That's what they're *for*.
+233 [N] I had hoped you were reasonable. But some people simply can't abide a damn thing that works, if it wasn't their idea.
+234 [P] [Attack.]
+235 [N] From the inside. Yes, you noticed. Most do, sooner or later. A gate that opened at a push would be a door the wolves could use, wouldn't it? I don't keep anyone in. I keep the wolves out. And if a frightened man forgets which side of the bar he's standing on... well. I let him forget. Is that the whole sermon, or is there more?
+240 [Pd] You bad man. Book say people never get free.
+241 [N] Oh, bless you. Somebody's been filling your head with worries, haven't they, friend? Here in Fortuna nobody's cold and nobody's hungry. Someone like you doesn't need to fret about books and pages. That's what I'm for. Now, what can I do for you?
+242 [Pd] Me show book to everybody! Loud!
+243 [Pd] Ashley school better. People go there now.
+244 [Pd] Okay. You keep town.
+245 [Pd] Me smash you!
+246 [N] (You haul the Ledger out into the square and hold it over your head, bellowing, until people stop to look. A woman takes it out of your hands and reads the pages out loud: the debts that never shrink, the names of the ones who went to a better place. She doesn't stop. Nobody tells her to.) You... of all the people to... (Ambrose Harvie gathers his coat and slips out the emptying gate. No one moves to stop him, and no one follows.)
+900 [Pd] Me go now.
+7500 [Pd] People go out gate? Any time?
+7100 [P] Fortuna? Smells like Dry Wells with a coat of paint.
+7101 [P] Big talk from a man with soft hands.
+7102 [N] They are soft, aren't they? Soft hands keep people fed. Hard ones mostly bury them. Was there a question in there, or only the sneer?
+### prvhope |  =  | пол по прототипу: ж
+100 [D] You see a weary woman watching two small children play.
+101 [D] She's thin like someone who only just stopped starving. The children are round-cheeked and drowsy.
+110 [N] You've got that look, staring at the walls like they're bars. Let me save you the sermon. Last winter in Dry Wells I watched my little girl's ribs come up through her skin. I gave her dirty water and prayed. There was nothing else to give. // Then Harvie came, and now she sleeps warm, and she eats twice a day, *every* day, and she's forgotten what hungry even feels like. You call this a cage. I call it the first night in three years I didn't lie awake listening to my children not-quite-crying because they were too weak to. Judge him if you like. You weren't there.
+111 [P] You shouldn't have to choose between your children eating and your children being free. There's a way to be free *and* fed. I can show you.
+112 [P] ...I understand. Truly. I'm sorry the choice was ever put to you.
+113 [Pd] Ashley school good. Kids eat there, *and* be free.
+120 [N] You again. Come to tell me the walls are wicked? I've heard it. My girl's still got her color, so forgive me if I don't much give a damn where the bread comes from.
+121 [P] Just hear me out. There's a real alternative now. Not a promise. A place.
+129 [P] Rest easy. Mind those little ones.
+130 [N] We're going. To the fort, to the school. Free *and* fed, you said, and by God you actually *meant* it. There's a bed and a teacher and no Ledger, no page with my name getting longer while I sleep. I keep waiting for the catch. There isn't one, is there? My kids are going to grow up knowing how to *read*. Thank you. Whatever it cost you... thank you.
+140 [N] (She listens, and she lets herself really look at her page in that Ledger: the number on it, and how it's grown, not shrunk. Then you tell her about the fort in the valley. A bed that's hers. A doctor who heals for free. A woman teaching the little ones their letters, no wall, no debt.) // You're not lying. I can always tell. Then we're gone by nightfall. All three of us. Tell that woman we're coming, and tell her... tell her thank you for building a door I could actually walk through.
+150 [N] Free. Sure. I remember free. Free is a word for people who already ate today. I believe you *mean* it. I do. But I can't feed 'meaning it' to my kids. You come back when your "other way" is a place my girl can actually sleep in tonight, with food on the table, a *real* one, and maybe then we'll talk. Till then, these walls are ugly, but they're standing, and so are my children.
+160 [N] The Ledger's ash and the Provider's gone out the back like a kicked dog. Half the yard is cheering. The other half is asking who fills the pot tomorrow, and I'm in that half. I'm not sorry my name's off his page. But my girl asked me this morning where breakfast comes from now, and I didn't have an answer for her.
+161 [N] You killed him. I know what he was, and I know what that book was. But he kept the stores, and now the stores are walking off with whoever's quickest. The gate's wide open and there's nobody feeding us through it. You broke the cage. I hope you know what to do with the birds.
+162 [N] You were the one going on about another way. Then you shook his hand and left. I don't hold it against you. I told you how it would go. The plates are full, the gate's shut, and my page in his book gets longer every night. Some nights I almost forget to mind.
+163 [N] You're the stranger who had words with the Provider. Whatever you said to him, it didn't change much. The plates are full and the gate's shut, and my page in his book gets a little longer every night. I try not to look at it.
+900 [Pd] Me go now.
+7100 [P] Dead kid, dry well. Everybody's got one, lady.
+7101 [N] Everybody. Must be nice, having a life with nothing in it worth crying over. Go on. Get away from my children.
+7102 [P] Fine. I'm going.
+### prvnell |  =  | пол по прототипу: ж
+100 [D] You see a thin young woman pressed into the wall's shadow.
+101 [D] You see a girl of maybe twenty who flinches at the smallest sound, a child's wooden toy in her belt.
+110 [N] You're not one of his. I can tell. You still look *around* you. Listen fast, before a warden comes. It's not what he says it is. The Ledger... I signed it to feed my boy one winter, and I've worked it three years since, and my number's *higher* now than the day I made my mark. It never comes down. It's a leash. // And Corwin... my friend Corwin, he figured it too, and he said he was leaving, and Harvie smiled and said he'd "found him a better place," and nobody has seen Corwin since. Nobody ever sees them again. Please. You have to...
+111 [P] Come with me. I'll get you and your boy out. I mean it.
+112 [P] I believe you. But I need to know more before I move on him.
+120 [N] You came back. I didn't think anyone would. My boy... he doesn't even remember what a road looks like. Please. Tell me you can get us out.
+121 [P] I can. When it's clear, run for the fort in the valley and find a woman named Ashley. She's building something. You'll be safe there.
+122 [P] [Tell Harvie exactly where she's hiding.]
+129 [P] Stay down. Stay hidden. I'll come back for you... I promise.
+130 [N] The fort. A school. A... a real one? I taught, you know. Before. Little ones, their letters and their numbers, back when there were schools. You tell that woman she's got herself a teacher. You tell her Nell's coming, and Nell can *work*. We'll both of us get out, and my boy is going to learn to read like it's nothing. Thank you.
+131 [P] Go. Ashley will be watching the road for you.
+125 [P] I'll get you out. There's nowhere I can send you, not any more, so take your boy and run. Far. Don't stop.
+135 [N] Nowhere's fine. Nowhere's better than here. I've been doing sums against this wall for three years, and the only one that ever came out was the door. I'll carry him if I have to. Thank you. Whoever you are, thank you.
+136 [P] Go. Before a warden comes.
+140 [N] (You call for a warden. She understands a second before it happens. She doesn't scream. She just looks at you, and at her boy's little wooden toy in the dirt where it fell, and then the wardens have her arms and she's gone through a door that only opens one way. Harvie pays you. You have "found her a better place.")
+141 [P] [Pocket the caps.]
+900 [Pd] Me go now.
+9800 [Pd] Me will help you. Come with me, me take you out.
+9801 [Pd] Okay.
+132 [N] Out? Out *where*? There's nothing past that wall but what he saved us from. Where would we even go?
+7500 [Pd] Fort! Ashley lady there. She make school. You safe.
+### prvward |  =  | пол по прототипу: м
+100 [D] You see the gate warden.
+101 [D] You see a slab-shouldered man with a heavy bar-key on his belt. He nods, friendly enough.
+110 [N] Evenin'. Keep to the paths and mind the Provider's rules and you'll have no trouble from me. This here's the safest ground in a hundred mile. I ought to know. I'm the one keeps it that way.
+111 [P] Why's this gate shut so tight?
+112 [P] Uh, what happens if somebody wants to just... walk out?
+113 [P] Lift the bar for me. I'm heading out.
+129 [P] Me? Just passing through. Evening.
+120 [N] Wolves, friend. Two-legged an' four. Out there they'll have the shirt off your back an' the meat off your bones, and they don't care which of you is a child. In here? Nobody's cold, nobody's hungry. I shut that gate every sundown myself and I sleep like a babe knowin' it. Wouldn't you?
+121 [N] Walk out? Well, nobody goes out the gate without the Provider says so. That's the rule. It's for their own good, see. A body gets a notion in the night, wants to go wanderin' off to get themselves killed. The Provider knows who's ready to go and who ain't. I just work the bar.
+125 [N] Course. The Provider's guests come an' go as they please. It's the folk who belong here I mind. Keep to the road, now.
+130 [N] I don't... they're just *leavin'*. Out the gate. And nothin's eatin' 'em. What the hell's a man like me even *for*, if the gate's meant to be open? Reckon I got some thinkin' to do. First in a long while.
+900 [Pd] Me go now.
+901 [Pd] Me go out. Open door?
+7100 [P] Safe? Looks like a sheep pen to me.
+7101 [N] Sheep? Now that ain't kind. Sheep get a fence 'cause the wolves is real. Figured somebody walkin' the wastes would know that better'n me.
+### pulowski | Pulowski Special Encounter = Особая встреча с Пуловски | пол по прототипу: ?
+100 [D] You spot three preserved, coin-operated, personal fallout shelters.
+### pvthandy | Pvt. Handy = Рядовой Хэнди | пол по прототипу: ?
+105 [D] This is an ancient, pre-war, security robot model. It comes equipped with dual plasma guns for maximum damage.
+150 [+/F] *click* Leave this area immediately *click*
+151 [+/F] *click* Depart from this location at once *click*
+152 [+/F] *click* Intruder detected! *click*
+153 [+/F] *click* Halt! You are trespassing on Enclave property *click*
+154 [+/F] *click* Insufficient solar input - Restarting system *click*
+155 [+/F] *click* Thief! *click*
+200 [N] *click* This area is under Enclave control now. You are trespassing. Leave immediately. *click*
+201 [P] The Enclave?
+202 [P] Did you cause the plane crash?
+203 [P] Who the hell are you?
+204 [P] I'll be back.
+205 [P] You can have it. Goodbye.
+206 [P] Don't you recognize me?
+207 [Pd] Encl! Avavava.
+230 [N] *click* You are uninformed. Initiating SpeedyQuiz. Identify yourself: Citizen, Communist, Vault Dweller, or none of the above. *click*
+231 [P] I'm a Citizen.
+232 [P] I've always supported communism.
+233 [P] I'm a Vault Dweller.
+234 [P] I don't fit into any of those categories.
+235 [P] I refuse to answer.
+236 [P] I'm a free man! [Raise your hands] Freedom for the people, death to the oppressor!
+237 [P] I'm a free woman! [Raise your hands] Freedom for the people, death to the oppressor!
+260 [N] *click* A fellow citizen! Take this Enclave holodisk and letter. They will provide guidance. Farewell. *click*
+261 [P] [END]
+290 [N] *click* Take this, you red scum! *click*
+291 [N] *click* Take this, you red bitch! *click*
+292 [P] [Defend yourself]
+320 [N] *click* Congratulations, survivor of World War III. Your Vault will be seized. This holodisk and letter will help you come to terms with it. Farewell. *click*
+350 [N] *click* In that case, take this Enclave holodisk and letter. They will guide you properly. *click*
+380 [N] *click* So, you admit to being a communist! *click*
+381 [P] Wait, you're mistaken!
+382 [P] Was it *that* obvious?
+410 [N] *click* Please rephrase your response. *click*
+440 [N] *click* I did not cause the plane crash. I performed an emergency landing after the pilot, Mr. Alain, suffered a heart attack. I am currently awaiting the rescue team and guarding the cargo. *click*
+441 [P] Cargo, you say? Let's investigate.
+442 [P] I'll leave before the rescue team arrives.
+470 [N] *click* I am Private Handy, a combat-enhanced Mr. Handy unit. I belong to NORTHCOM and serve the Enclave with pride. *click*
+471 [P] NORTHCOM?
+500 [N] *click* You are not authorized to know anything about that. Farewell. *click*
+530 [F/N] *click* I look forward to our next encounter, sir. *click*
+531 [F/N] *click* I look forward to our next encounter, madam. *click*
+560 [N] *click* No, sir. *click*
+561 [N] *click* No, madam. *click*
+900 [Pd] Me go now.
+### radsnest | Radscorpion Nest = Гнездо радскорпионов | пол по прототипу: ?
+100 [D] Seems no one's home.
+101 [D] You stir the nest and a radscorpion emerges!
+102 [D] You stir the nest but nothing happens.
+103 [D] You bury the radscorpion nest.
+104 [D] Disturbing this nest would probably draw the attention of its inhabitants.
+105 [D] Burying the nest is possible using  the shovel or a well-placed explosive.
+106 [D] You manage to bury the radscorpion nest.
+107 [D] You couldn't find a way to sabotage the nest entrance using Traps.
+### rebelle |  =  | пол по прототипу: ?
+100 [D] You see a striking young woman, a ghoul, but a beautiful one.
+101 [D] You see Belle.
+102 [D] You see a lovely young woman, but her lesions and exposed bone are almost too neat. A Born Ghoul.
+300 [N] Well now. Where did *you* come from? I'm Belle, honey. The pretty ones bore me to tears, all cheekbones and no character. But you... you've got a face with some *life* in it. Some wear. I like that. So what's a rugged thing like you doing wandering around my Reservation?
+301 [N] Hello, stranger. You're new. I'm Belle. I get to wander where I like around here. Perks of being... special. Ask me anything. It gets dull down here, and you're the most interesting thing that's happened all week.
+302 [N] There you are. I've felt... I don't know. Different, since our night. Warm. Like something turned over inside me. Listen to me. Come here, talk to me a while?
+310 [P] [Flirt back.] You're awfully forward for a woman I just met.
+311 [P] What *are* you, exactly?
+312 [P] Who looks after you down here?
+313 [P] Uh, sorry, I should go. [Leave]
+321 [P] Fascinating. What else?
+331 [P] Let's change the subject.
+320 [N] Hmm. Born, not made a ghoul by the rads like the old ones. Conceived and birthed, right here, the way people used to do it. There've only ever been a handful of us, and I'm the last that took.
+330 [N] Doctor Sebastian. He... made me, I suppose you'd say. He watches me like a hawk watches a field mouse, always measuring, always wanting to know how I *feel*, if you follow me. He's very proud of me.
+340 [N] Forward? Honey, life's too short and too ugly to be shy about the good parts. Here's my thinking. It's cold and it's grim in this hole, and you and I are the two most interesting things in it. There's a quiet little room down on the first level. The sleepers there will give it up for me happy as anything. What do you say we go get warm?
+341 [P] Lead the way.
+342 [P] Hmm. Maybe another time.
+350 [N] [Later, in the borrowed dark, she props herself on one elbow.] Where have you *been* all my little life? Hahaha! I mean it. I've had my share of the ghoul boys and it was never... never like... I want to tell you something. Something I'm not supposed to. Lean in.
+351 [P] [Lean in.]
+352 [P] [Hold her a while, then go.]
+355 [N] [Later, in the borrowed dark, she curls against you.] Mm. That was nice. Real nice. *yawn* Stay till I fall asleep, would you? It's been a long time since anyone stayed. Come find me again, when you're back this way...
+360 [N] [Barely a whisper against your ear.] The third level, where I sleep, where the doctor works, it isn't what they tell the ones topside. There's a gun down there they treat like a shrine. Nuclear Nellie. Willem means to throw it at a human town one day, to start his war. And Sebastian... the people he brings in, the ones who scream, it's all to make more of me. That's what I'm *for*, honey. If there's anyone out there with the spine to stop it, Green, they say, the soldier, you tell him what I told you. Just... don't tell them it came from me.
+361 [P] I won't. You're safe with me. [Leave]
+362 [N] Oh... oh, honey. Hold still and let me look at you. I know those eyes. I've worn them myself. When it gets too quiet and something underneath starts doing your thinking for you. You're a born one, aren't you? Same as me.
+363 [P] How do you live with it?
+364 [P] Is there anything that helps?
+365 [N] Oh, I don't beat it. I wake up every morning and I choose to stay Belle. And on the black days, you find someone who loves you and you let them hold on until you come back. That's the truest medicine I know, that, and what Sebastian gives me.
+366 [N] Well, Sebastian made me, honey. He's a cold man, and his hands have done cold things down on the third level. But nobody alive understands what we are, down in the blood, the way he does. Go to him. Tell him Belle sent you. He'll want to see it. He'll want to see *you*, that's just his way. But he can hold it back. He's the only one who can.
+367 [P] Thank you, Belle.
+370 [N] Oh, sugar. No. You're a *child* yet, smooth cheeks and all. Come find Belle in a few years, if the wastes don't eat you first. Off you go.
+371 [P] Oh. Okay. Bye, Belle.
+900 [N] [You tell her, at some length, about a dog you saw near the gate.] A dog. Yes. All right. Tell me about the dog.
+901 [Pd] Bye, nice lady!
+9800 [Pd] How old is you?
+9801 [N] [The dog story has run out. She is still standing there.] // Two. // [She says it lightly.] // [You think about it. Two is a number you know. Two is very small. Two is smaller than most of the dogs you have met.] // [Then you ask her whether that means she is a baby.] // Ha-ha... ha. // ...We grow fast. A month, from birth to this. Doctor Sebastian says it's the radiation in the blood doing it. So I'm two, and I'm also... [she gestures at herself]... this. Everybody sorts that out for themselves in about a second and a half and then they get on with what they were going to do. // [She stops.] // No. That's not true. What happens is they look at me, and they decide what I am off the looking, and then when I say two they just... put it down somewhere. It's a fact that doesn't stick to me. I've watched it not stick to about four hundred people. // Sebastian writes my measurements in a book every eight days. There are men in this town who go quiet in a way I don't like when I walk past, and there was a fella with a Pip-Boy through here last spring who... // [She stops that one entirely.] // I have been alive for two years and I have never once been in a room where somebody heard the number and it stayed heard. // You're not going to be any use to me at all, are you? You can't even be warned. // Right. Come here. You want to know what's under this town? Nobody watches who I talk to, because nobody thinks I'm talking.
+9802 [Pd] Yes. Tell me what is under the town.
+9803 [Pd] Okay. Two is small. You should get more sleeps.
+7300 [P] The last that took?
+7301 [N] Let's see... two years back now. They've been trying and trying since, and... nothing. I grew up in a month, did you know that? One month, cradle to grown woman.
+7302 [P] And what does that make you here?
+7303 [N] But here I am, the doctor's little miracle. That's what he calls me. "The Children of the Wasteland shall inherit the Promised Earth." Willem's words. Sebastian says them over me like a prayer.
+7304 [P] Inherit the Promised Earth?
+7305 [N] Huh. Funny thing to inherit the world and still not be allowed up the stairs to see the sky.
+7306 [P] Measuring you for what?
+7307 [N] Hm, he wants more like me. What he does downstairs to make that happen, with the ones he brings in... I try not to think about it. Ha. Let's talk about something nicer.
+9804 [Pd] Okay. Me not tell.
+7100 [P] Easy. I'm not that desperate.
+7101 [N] Desperate. Well. Somebody's mama never taught them manners. Run along, honey.
+7102 [P] Suit yourself.
+7103 [P] Pass. I don't do small talk with the walking dead.
+7104 [P] Born a ghoul? So your mom *chose* this.
+7105 [N] Chose. Sebastian says it nicer, but not by much. Funny. I had you down as different.
+7106 [P] Okay. Forget I said it.

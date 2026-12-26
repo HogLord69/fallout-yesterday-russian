@@ -1,0 +1,436 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Alice Coty=Элис Коти; All=Все; Bad=Плох; Bibi Coty=Биби Коти; Boot=Ботинок; Brie Barlow=Бри Барлоу; Can=Банка; Dan Coty=Дэн Коти; Deke Thayer=Дик Тейер; Doctor=Доктор; Don't=Не пасс; Elsy Logan=Элси Логан; Ephra Barlow=Эфра Барлоу; Even=Чёт; Gabriel Logan=Габриэль Логан; Gabriel=Габриэль; Good=Хорош; Hugo Fortesc=Хьюго Фортеск; Ice=Лёд; Leave=Выйти; Mine=Шахта; Raiders=Рейдеры; Randy=Рэнди; Rock=Камень; Stand=Стойка; Still=Самогонный аппарат; The=Автомобиль; Watch=Часы; Well=Колодец; West=Запад; You=Вы
+### byalice | Alice Coty = Элис Коти | пол по прототипу: ж
+100 [D] You see a small girl playing a game with no toys.
+101 [D] You see a little Coty girl making a pebble float in circles above her palm.
+102 [D] You see Alice Coty giggling as a loose button rises off the floor, loops, and drops.
+110 [?] Watch! Watch what I can do!
+111 [?] Mama says don't show the grown-ups. But you're not a grown-up, you're a *shiny* one.
+200 [N] [Three small stones lift off the ground and orbit her head.] See? *See?* I don't even have to touch 'em! Lance fixes hurts an' I make things *fly*. We're the best at games 'cause nobody else can do it. Are you gonna tell? Mama gets scared when people find out. I don't get why. It's just games.
+201 [P] Huh. How do you make them fly?
+202 [P] Your secret's safe with me. [Leave.]
+210 [N] I just... *want* them to. An' they do. Doesn't everybody's wanting work like that? ...No? Just me an' Lance an' Mama got the special wanting? Well, *more* for us then! Watch this one!
+203 [P] [Smile, and leave her to her games.]
+900 [N] Watch. [The spoon on the table stands up on its end and turns around, slowly, twice.] [You gasp, and laugh and clap.] ...I can do two.
+901 [Pd] AGAIN! Do it again!
+### bybed |  =  | пол по прототипу: ?
+100 [D] You see a hide bed laid out like an invitation.
+101 [D] Someone keeps this clean hide bed ready for a guest, right by the hole to the deep.
+110 [D] You lie down among your own and rest a while, undisturbed.
+120 [D] [A bowl of warm broth, and soft hides.] Your eyes grow heavy... and you don't remember closing them.
+### bybibi | Bibi Coty = Биби Коти | пол по прототипу: ж
+100 [D] You see a young nurse with ink-stained fingers.
+101 [D] You see a slight trog woman in a healer's apron, a ledger in hand.
+102 [D] You see Bibi Coty, the nurse who keeps the kin's medical records.
+110 [+/F] Hmm. So many records. So many sad little entries.
+111 [?] Somebody ought to *do* something about those poor babies.
+200 [N] Sun-walker. If you ain't bleedin', I've little time. I keep the records for the kin, an' the ink never dries. Was there somethin'?
+201 [P] Oh, you keep the medical records? For everyone?
+202 [P] Those Fortesc children, the sick ones. What's wrong with them?
+203 [P] Nothing, thanks. [Leave.]
+210 [N] Oh, births, deaths, ailments, back to the foundin'. The records are the one place the kin can't lie to themselves about what the deep dark's doin' to our blood. Though there's entries even I ain't supposed to read aloud.
+204 [P] The Fortesc children. What's wrong with them? [Ask.]
+205 [P] Interesting. Thanks for your time. [Leave.]
+220 [N] Little Stevie. Lorraine. Jack. Failin' to thrive, all three, an' gettin' worse. Zoe an' 'Cesca love 'em fierce, but love ain't medicine.
+206 [P] Can I see their records? And their mothers'. I might help. [Ask for the records.]
+207 [P] "How close"? What are you not saying?
+208 [P] [Leave it for now.]
+230 [N] I've said too much already. The records will say what I can't, if you've the right to read 'em an' the wit to understand 'em. Ask me for 'em plain, or don't.
+209 [P] Then let me read them. [Ask for the records.]
+240 [N] You've the healer's right, or near enough, an' God knows someone ought to look. Here. The three children, an' Zoe's an' 'Cesca's own records beside 'em. Read careful. An' whatever you find, it wasn't me that showed you. [You read. All three children share a single father, and the markers of that father run kin-close to Zoe and Francesca themselves, closer than any husband should be.]
+241 [P] This says the father is a near blood-relative of the mothers. [Note it.]
+250 [N] No. The records ain't for any wanderer who asks. Bring me a healer's trainin', or a kin's oath, or the tongue to talk me past my duty. I'm sorry.
+251 [P] [Leave.]
+260 [N] [With the records in hand and a healer's full training, you run the markers down yourself: cross the father's blood against every adult male of the Fortesc line. Only one man matches that close. The father of Zoe's child, and of Francesca's children, is Zoe and Francesca's *own* father: Hugo Fortesc.]
+261 [N] [With the records and a healer's training, you run the markers down. The father of all three children is the patriarch of the Fortesc line, who has kept the kin's blood "pure" by forcing it back on itself: Hugo Fortesc.]
+262 [P] [God. Confront Hugo with this.]
+270 [N] You've read what I couldn't say. Do right by those children, sun-walker. Please.
+263 [P] Let me run these samples down myself, against the Fortesc line.
+280 [N] A changed surfacer. Huh. I keep the records for the kin, births, changes, passings, an' I've no column for you. Changed, but not born here. The ledger doesn't like you. *I* haven't decided. What do you need?
+281 [N] Well. The ledger has columns for kin, for surfacers, an' for beasts, an' you're stretchin' all three. Changed bigger than anything the canyon ever made. State your business while I invent a page for you.
+900 [Pd] Okay. Bye.
+7300 [P] Do you know what's causing it?
+7301 [N] Between us, sun-walker? I've *seen* births like these before, in the old records. They come when the blood runs too close. Far too close. But I daren't say whose blood, nor how close. Not out loud.
+7100 [P] A whole kin's gossip in one book. Cozy.
+7101 [N] Gossip? Hell, it's births an' buryin's, sun-walker. If that's your notion of cozy, I pity whoever raised you.
+7102 [P] Whatever. I'm going.
+7103 [P] Keep your damn ledger, then.
+### bybrie | Brie Barlow = Бри Барлоу | пол по прототипу: ж
+100 [D] You see a young guard standing very straight at her post.
+101 [D] You see a slight girl in a too-big guard's harness who grips her spear tight.
+102 [D] You see Brie Barlow, no more than seventeen, watching the dark like it's the most important job alive.
+110 [?] Halt! ...Oh. It's just you. As you were, um. Sun-walker.
+111 [?] Nothing gets past Brie Barlow. Nothing.
+112 [?] Ephra says I'm the youngest ever to pull gate-watch. The *youngest*.
+200 [N] Post's secure, sun-walker! Not that... not that anything ever happens on the deep watch, but if it *did*, I'd handle it. Ephra Barlow himself gave me this post. Youngest guard ever to hold it! I don't mean to let the kin down.
+201 [P] Hey, you're doing fine. Can you tell me about the watch?
+202 [P] Keep sharp. [Leave.]
+210 [N] Deep watch is the important one, see. The gate to the low places. Only sworn kin go past, and only on kin business. I'd never let anybody through that oughtn't be. Not even... not even someone I liked. Duty's duty. But you're kin, so *you're* fine.
+211 [N] Deep watch is the important one, see. The gate to the low places. Only sworn kin go past, and only on kin business. I'd never let anybody through that oughtn't be. Not even... not even someone I liked. Duty's duty. So don't go gettin' ideas, sun-walker.
+203 [P] Stay safe. [Leave.]
+900 [Pd] Okay. Bye.
+7100 [P] Youngest, huh? That explains a lot.
+### bycaves | MAP Deep Caverns = КАРТА Глубокие пещеры | пол по прототипу: ?
+100 [?] You descend far below the worked seams the kin call home. Here the passage splits three ways. The air off the middle fork is colder and wetter and tastes of still black water. Boot-prints in the grit lead into the middle. Your motion sensor reads nothing living ahead.
+110 [?] The middle passage opens onto a black lake. The ground at its edge looks like solid stone, but here and there it glistens wrong, and there the rock is not rock at all. A digger's pick juts from one wet patch, sunk to the head. It took five of the six. Step where it's dry, and cross fast.
+120 [?] The rock gives like wet dough. Something under it pulls.
+121 [?] The ground has you to the knee. You tear loose and leave skin in it.
+122 [?] Your boot goes in and the stone closes on it.
+### bychapel | MAP Belly Chapel = КАРТА Часовня Брюха | пол по прототипу: ?
+100 [D] The Fortesc chapel. Guttering candles, a whole wall of scratched scripture no up-there folk could read, and the smell of old smoke.
+101 [D] The Fortesc chapel. The candles have burned down to stubs, and no new ones have been lit. The space before the scratched scripture is empty.
+### bychest | Ice Chest = Ледник | пол по прототипу: ?
+100 [D] You see a heavy chest, cold to the touch, and locked.
+101 [D] It's a pre-War cooler kept cold by the mountain's chill, with a sturdy lock.
+102 [D] This is Gabriel Logan's ice chest. He says it's gecko meat, but he keeps it locked.
+110 [D] The lock is a good one, and you can't work it. You'd need a defter hand with locks, or Gabriel's own key.
+120 [D] The lock gives. Cold rolls out, then the smell. Inside, stacked with loving care, are cuts of meat that never came off any gecko. A hand. Part of a face. Gabriel Logan has been carrying home the dead of the wasteland... and eating them.
+121 [D] The lock gives. Cold rolls out. Inside, hoarded with loving care, are grave-goods and gnawed relics prised from the dead. Finger-bones strung on wire, a jaw, trinkets stripped from a hundred corpses. Gabriel Logan has been robbing and defiling the dead of the wasteland.
+130 [D] The ice chest stands open. You've already seen what Gabriel keeps in the cold.
+### bydan | Dan Coty = Дэн Коти | пол по прототипу: м
+100 [D] You see a tired physician sorting through a case of grim-looking instruments.
+101 [D] You see a lean trog in a healer's apron, cataloguing bones and blades.
+102 [D] You see Dan Coty, the physician, a human thighbone on his bench among the tools.
+110 [+/F] The body's just a machine, if you're not squeamish.
+111 [?] Patch handles the cutting. I handle the knowing *why*.
+200 [N] Sun-walker. If you ain't bleedin', I've little to offer you. I'm the study side of the Coty craft, the anatomy an' the why-things-fail. The mendin's Patch an' the nurses. Was there somethin', or you just tourin' the damn horrors?
+201 [P] Uh, is that a *human* bone on your bench?
+202 [P/Pd] You study anatomy? Down here?
+203 [P] Nothing. [Leave.]
+210 [N] Aye. That bone? A teachin' bone. A thighbone, dry these thirty years, off a kin who willed his bones to the craft. More'n most surfacers do with theirs! You can't teach a young healer where the arteries run without a real skeleton to show 'em. I know how it looks to an outsider. It looks like exactly what you're thinkin'. It ain't!
+204 [P] It looks like a corpse-eater's leavings. I'm naming you. [Accuse him.]
+205 [P] A teaching specimen. That makes sense. Thanks. [Leave.]
+206 [P] Oh. My mistake, sorry. Carry on. [Leave.]
+220 [N] I... *what?* A teachin' specimen, you... do you accuse a surgeon of murder for ownin' a scalpel? I have never in my *life*... ask Patch! Ask any kin who willed me their bones! Whatever rot you've smelled in this mountain, sun-walker, it ain't in *my* infirmary. Go find your monster somewhere it actually *lives*!
+221 [P] [Maybe he protests too much. Or maybe you've got the wrong man. Leave.]
+300 [N] Sun-walker. What is it this time?
+301 [P] [Leave.]
+310 [N] A changed surfacer. The light did that to you, an' you kept walking in it. The kins take three generations to change what you changed in one life. Sit. Talk. Bleed a little, if you're willing, for the craft.
+311 [N] Now what in the deep dark made *you*? Not the canyon. Your change runs bigger an' cleaner than ours. If you ain't bleedin' I've little to offer... but if you'd let me listen to that heart of yours a minute, I'd owe you a favor. For the craft.
+900 [Pd] Okay. Bye.
+370 [N] A living wound. Do you know how rarely I get to close one before it's a post-mortem note? Sit.
+371 [N] Poison. Hold still and let me watch it a moment. Then I'll stop it. Both, if you'll permit me.
+372 [N] You've taken a dose. Down here that's an old story with a known ending. Sit; we'll shorten it.
+373 [N] You've been drinking. I've enough guesswork in this case already. Come back when your blood tells the truth.
+380 [P] Doctor, the canyon has started to change me. My own flesh. Can you undo what it's doing?
+381 [N] Sit. Hold still... there. The deep sinks its hooks in past the skin, but I've worked one loose. There's more of it in you yet, though. I can feel it under my fingers.
+382 [P] Ease another.
+383 [N] There. That's the last of the canyon's handiwork I can find in you. Be careful how deep you go from here. The deep gives these freely, and next time I may not get it all back out.
+9860 [Pd] That eater bone. Me say it you. [Accuse him.]
+### bydeclan | Deke Thayer = Дик Тейер | пол по прототипу: м
+100 [D] You see a gaunt trog gray with rock-dust.
+101 [D] You see a wiry trog who looks at you like you're a draft from an open door.
+102 [D] You see Deke Thayer, head of the digging kin. He stares at you with cold hate.
+110 [+/F] Down. The only clean direction is down.
+111 [?] Sun-filth in my damn tunnels. Wonderful.
+112 [?] Deeper. Away from the light. Away from what we did to earn it.
+113 [?] I hear them knockin' some nights. The deeper we go, the fainter it gets.
+200 [N] I know what you are. I can smell the burnin' on you. Thayer kin got no love for the up-there, an' I got less'n any of 'em. What the hell do you want, sun-walker?
+901 [N] The sun-folk up top got no love for you. Good! The Belly's always been kinder to what the light throws out. Speak, sun-walker. I'm listenin'.
+902 [N] I smell it on you. The up-there's love. Their darling, come crawlin' into *my* dark! You reek of everything I hate. Say it an' take your shine back into the light.
+201 [P] Why do you hate the surface so much?
+202 [P] Why do you hate the up-there so much?
+203 [P] I'm looking for work. Something to earn the kin's trust.
+204 [P] Charming. I'll go. [Leave.]
+210 [N] The up-there is where the sin lives, sun-walker. All of it. The burnin', the leavin'-behind. The Logans dream of climbin' back into that light like it'll wash 'em clean. Fools! There ain't no clean up there. There's only *down*: deeper into the mountain, further from what the light remembers, till the dark's thick enough to bury it all. That's why I dig.
+211 [P] Bury WHAT? What does the light remember?
+212 [P] You sound like a man running from something.
+213 [P] Is there work I could do? [Ask about the quest.]
+220 [N] The light remembers what the first fathers did to earn this dark. That's kin business, deep kin business. Not for sun-walker ears. Sworn kin who've stood in the deep places might earn the tellin'. You ain't sworn, an' you ain't stood there. Work, or go?
+222 [P] One day I'll earn that telling. [Leave.]
+230 [N] Runnin' from somethin'. Aye. So's half this mountain, sun-walker, whether they know it or not. The Logans run *up*. I run down. At least I know which way the graves are. Now, you want work, or just to prod at a digger's soul?
+231 [P] Work. What do you need? [Ask about the quest.]
+232 [P] Just prodding. [Leave.]
+240 [N] [He nods at a pre-War excavator down the tunnel.] There. The digger. Kin dug half the Belly with it, back when it still had teeth. Its brain-chip burned out two winters gone, an' we've clawed the deep works by hand ever since. Slow. Deadly.
+241 [P] I'll find you an excavator chip. [Accept.]
+242 [P] Where would I find one?
+243 [P] Dig your own hole. [Leave.]
+250 [N] Wherever the Old World left its machines to die. Ruins. Work-sites. Deep places the scavengers fear. That's your trouble. Mine is this tunnel. Bring the chip or don't.
+251 [P] I'll look. [Accept.]
+252 [P] [Leave.]
+260 [N] Then go. An' sun-walker, if you bring it, I'll not thank you pretty. But the kin'll know a digger's debt was paid.
+270 [N] No chip in your hands, no words worth my breath. Bring the excavator chip, sun-walker, or leave me to my rock.
+280 [N] [You hand over the chip. He turns it to the torchlight.] ...It's whole. It's *whole*! The kin'll dig true again. Hear it once, sun-walker, an' never again. You did a good turn down here. Now let me see it seated.
+281 [P] Need a hand seating it? I know machines.
+282 [P] Glad it's whole. [Leave.]
+290 [N] [You open the digger's housing and set the calibration the kin never knew about. The old machine starts up with a deeper, cleaner growl.] Huh. Never ran like *that*. Not in my father's time. You bought the Thayer kin a year of diggin' with an afternoon's cleverness. I still don't trust the sun in you. But I trust your hands.
+291 [P] Happy to help. [Leave.]
+295 [N] [You offer to tune it, but the machine's Old World brain is beyond your grasp. He seats the chip himself.] Leave the calibratin' to them as knows it. The chip's enough.
+300 [N] The digger runs. State your business, sun-walker.
+302 [P] Let me tune that machine of yours.
+303 [P] The digger's been dead two winters now. I could find it a new brain-chip, if you want one.
+304 [P] About that excavator chip, I'm still looking.
+460 [N] The deep dark's spoken to you. I can see it. State your business, kin.
+420 [P] I stood in the grave hollow. I saw the up-there names and no kin among them. What happened there?
+400 [N] Aye. You've earned it, an' there's no unseein' the hollow anyhow. So hear it, kin. When the sky burned, the mountain could only take so many down into the deep. The first fathers, the ones whose blood we are, they chose. Kin below. An' the rest of the town, the neighbors an' the in-laws an' the ones too sick to dig... they stayed up top. Henerd preaches they *chose* to stay in the light. The graves say different. The graves say the first fathers shut the gate on 'em an' held it shut. Our own blood, hammerin' on the rock while the fire came down, an' the fathers held the bar. *That's* the sin, kin. That's what the light remembers an' we don't speak.
+401 [P] God. And you want to bury it deeper.
+402 [P] Why keep digging away from it? Why not face it?
+403 [P] [Say nothing. Let him finish.]
+404 [N] Bury it. Every foot of rock I put between the kin an' that gate is a foot between us an' what we did. Down's the only mercy. Down till the memory's under a mile of stone an' no kin ever hears the knockin' again. An' there's a thing you could do, now you know. A thing only a sworn kin who's seen the hollow could be trusted with.
+405 [P] What thing?
+406 [P] I've heard enough for now. [Leave.]
+410 [N] The first Barlow, the gatekeeper, the one who worked the bar with his own hands... he kept a tally, they say. A ledger of names. Who came down, who was turned away.
+411 [P] I'll find the gatekeeper's Tally. [Leave.]
+412 [P] You'd send me to dig up your people's darkest secret for a set of maps?
+413 [N] I'd send you to dig up the truth so I can bury it deeper. The maps are how. The names are just what they're written beside. Fetch it, kin.
+421 [P] Tell me again about the first gatekeeper's Tally.
+422 [P] I found it. The gatekeeper's Tally. I've read the names.
+430 [N] You read it. Course you read it. Then you know it ain't no legend. It's a *list*. Real names, in the first gatekeeper's own hand, an' beside each one whether the bar was lifted for 'em or held against 'em. My own blood's name is in there, kin, on the wrong side of it. Give me the maps. Let me bury this under the deep dark with all the rest. Please.
+431 [P] Here. Take your maps. The names stay buried.
+432 [P] No. The kin deserve the truth. I'm making these names known.
+433 [P] Hmm. I haven't decided yet. [Leave.]
+440 [N] [He takes the Tally, slides the deep-claim maps free, and wraps the ledger of names in hide.] It goes back into the dark. Where *we* go. You carried the worst thing the kin owns, an' you're handin' it back to the dark instead of the light. Some'd call that mercy. I call it kin. The debt's mine now. Go.
+441 [P] [Leave him with it.]
+450 [N] You'd take it up to the square. Read the names out loud. Let the kin hear how the mountain "chose" us. They'll never sleep easy again. Some of 'em will break on it, like Henerd's like to. But you ain't wrong that it's theirs to bear. Do it, then, if your conscience is louder than my grief. The Belly'll never be the same mountain after. Neither will I.
+451 [P] [Take the names to the kin.]
+470 [N] Kin. What is it?
+478 [P] Is anything troubling your kin?
+479 [P] About the deep caverns, the expedition.
+480 [N] A week gone, I sent six of my best down the deep throat of the mountain, new seams, I thought, past the low works. Not one's come back. Not a sound, not a body. The kin won't go after 'em; they're too scared.
+481 [P] I'll find them. [Take the motion sensor.]
+482 [P] What's down there that took six diggers?
+483 [P] Not now.
+485 [N] Now, the deep throat splits three ways past the last worked seam. My party took the middle. Middle's always the one that looks safest an' ain't.
+486 [P] I'll go. [Take the motion sensor.]
+487 [N] Then go with the mountain's leave, an' come back with my kin. The sensor's yours to carry. Don't lose it, an' don't lose yourself down there.
+488 [N] You've been down the deep throat. Did you find 'em? My six? Tell me you found even one.
+489 [P] Still searching. I'll go back. [Leave.]
+490 [N] You found somethin'. An' it ain't good, I can see that. Tell me all of it, kin. Tell me true.
+491 [P] [Tell him the truth about the young digger and the hungry ground.]
+495 [N] ...I believe you. I do. It's exactly the death my father warned of, an' no liar would tell it that way. Randy an' the rest belong to the hungry ground now. You went where the kin wouldn't an' came back with the truth, ugly as it is. Keep the sensor, kin. You've earned it, an' the deep places, an' my word, which I don't give twice.
+496 [P] [Leave him to his grief.]
+497 [N] Vanished? Alive one moment, gone without a body the next, an' no proof but a sun-walker's word? My kin are *dead* down there, an' you bring me a ghost story! It's true, or you're a morbid liar dressin' up your failure. I can't tell, an' with a Thayer that's the same as not believin'. Give back the sensor! You'll not carry Thayer property on a tale I can't trust.
+498 [P] [Return the sensor and go.]
+500 [P] Where do you stand on the kin's future?
+510 [N] *Down*, kin. Where else? The only clean road left is straight down, deeper than the light can remember, till we seal the hole behind us an' let the cursed story rot in the dark.
+511 [P] I'll champion the deep. Away from the light, away from the sin.
+512 [P] This is the kin's fight, not mine.
+515 [N] Then there's iron in you after all, sun-walker. I'll set the diggers to the deep works an' the sealing-charges. You work the square, the frightened ones, the ones who *know* the light is where the death is. When they're ready to choose the dark, come back an' we'll call it together.
+520 [N] The diggers are with me. The old an' the frightened too. It comes to the square now, kin. Can somebody put it strong enough that a hundred souls choose the safe dark over the killin' light? Make the case, if your tongue's equal to sealin' a people underground forever.
+521 [P] I'm ready. Let me make the case to seal us in the deep.
+522 [P] Not yet.
+525 [N] [You stand in the square over the glowing Shine and make the case for the dark. And the square, exhausted by months of fear, chooses: down. The kin descend past the last worked seam, and behind the last of them the sealing-charges bring a mountain's weight of rock down across the only way back. The Belly buries itself, and is never heard from again.]
+526 [P] [It's decided. The kin go down.]
+527 [N] [You make the case, but the words aren't enough to make them pull the mountain shut. Not yet. Turn more of them to the dark, or find a surer tongue, and call the vote again.]
+528 [P] [Leave the square.]
+530 [N] I know what you are. I can smell the burnin' on you, only it ain't the sun's burnin', is it? The light chewed you an' kept chewin'. Speak your business, changed one. You get that much courtesy. Then go.
+531 [N] Whatever burned you, it burned deep an' built you bigger for it. You're no sun-walker like the others. Still surface, though. Speak your business, an' then take it back up into the light.
+900 [Pd] Okay. Bye.
+7500 [Pd] Me want work. Me help.
+7501 [Pd] Me find chip for digger.
+7502 [Pd] Me help with digger?
+7503 [Pd] Kin got trouble? Me help.
+7504 [Pd] Me find digger man. Bad news.
+7505 [Pd] Me find your diggers.
+7506 [Pd] Me see grave hole. What happen there?
+7507 [Pd] Tell again. Old book thing.
+7508 [Pd] Me find old book. Me look in it.
+7509 [Pd] Okay. Me get old book.
+7510 [Pd] Here. You take old book.
+7511 [Pd] No. Me tell all kin the names.
+7512 [Pd] Me not know yet. Bye.
+7300 [P] What would get it digging again?
+7301 [Pd] Me help how?
+7302 [N] You want to be of use, sun-walker? Find me an excavator chip. The Old World made thousands of 'em. Bring one, an' even I'll grant a creature of the light did the Thayer kin a good turn.
+7303 [P] Where is it now?
+7304 [P] Why would you want that?
+7305 [Pd] Where book now?
+7306 [Pd] Why you want book?
+7307 [N] Ephra's blood guards the thing. The Barlows kept their gatekeeper's shame buried in the hollow six generations. But a sworn kin could go down an' fetch it.
+7308 [N] Bound in with it, the old mining company's deep-claim maps. Seams the kin ain't never reached. Bring me the Tally. Let the damn names rot in it; I want the *maps*.
+7309 [P] What do you want from me?
+7310 [Pd] What you want me do?
+7311 [N] You... you've walked worse than any digger, sun-walker. I got a pre-War motion sensor. It'll read what moves in the black before it reaches you. Find my people! Bring me even *one* of 'em back breathin'.
+7312 [P] Uh, what's wrong with the middle?
+7313 [N] Beyond it there's *water*, kin. A black lake in the deep dark, an' the ground round it... my father's tales called it the hungry ground.
+7314 [P] Hungry ground?
+7315 [N] Looks solid. Ain't. It takes a body down between one step an' the next, an' the lake keeps what the ground gives it. If my people took the middle... God. Bring your wits. Bring 'em home.
+7316 [P] And the ones who want the surface?
+7317 [P] Where do I come into it?
+7318 [N] Elsy's Logans dream of climbin' back into the light that watched the first fathers hold the gate. Madness! The square's been at each other's throats over it for months.
+7319 [N] You're sworn, an' the kin heed you. Stand with the deep. Help me pull the mountain shut over our heads for good.
+7100 [P] You don't smell so sweet yourself.
+7101 [N] Rock-dust an' honest sweat. That's what a digger smells of, sun-walker. Mind your tongue in my works, or take it back up the hole.
+7102 [P] The light *remembers*? Man, you need to get out more.
+7103 [P] Six diggers gone? Smells like they finally ran off.
+7104 [N] Ran? Not Thayers. Not from their own works. I'd not have asked a sun-walker if the kin had the stomach for it. Thayers remember who turned away.
+7105 [P] Fetch your own dirty secrets.
+7106 [P] Bury yourselves alive? That's madness.
+7107 [N] Madness is climbin' back to the light that watched us burn. Rock don't lie to you, kin. Stand with the deep or stand aside!
+### bydrill |  =  | пол по прототипу: ?
+110 [D] You drop a stone down the hole and count. You give up counting before you hear it land.
+111 [D] It's still a very deep hole.
+120 [D] You let out the whole rope. The end swings free in the dark. This isn't the way down.
+### byelsa | Elsy Logan = Элси Логан | пол по прототипу: ж
+100 [D] You see a broad trog woman with flour-pale hands.
+101 [D] You see an older, strong-armed trog woman watching you with more curiosity than fear.
+102 [D] You see Elsy Logan, head of the kin that feeds the Belly. She meets your eyes.
+110 [+/F] Oh, sun-walker. You et today? There's always a bowl.
+111 [?] Don't mind the others' hard looks. Fear's just hunger of a different sort.
+112 [?] My Spencer walked up top once. Came back changed. Then didn't come back at all.
+200 [N] Well! A face that's seen the sky. Been a long while since one of those stood in my kitchen without a blade drawn on it. I'm Elsy, head of the Logan kin. We feed the Belly. Sit, if you like. The others'll hiss an' clutch their charms, but I'm too old to be scared of a hungry traveler.
+921 [N] Well now, word's come down even to my kitchen, and it's kind word. It's been a long while since the Belly took a shine to a sky-face. Sit, sit. You'll eat before you talk. What is it, dear?
+922 [N] I've heard what's said of you, up the tunnels an' down, an' none of it good. I'll not turn you hungry from my fire... but talk gentle, an' talk true.
+201 [P] Huh. You're not afraid of me. Why not?
+202 [P] Is there work I could do for your kin?
+203 [P] I'd like to know about your kin.
+204 [P] Nothing, thanks. [Leave.]
+210 [N] Fear the sun? I buried my fear of it with my husband. Spencer... he believed what I believe. That the kin can't hide in this hole forever, that there's a life for us up there in the light if we're brave enough to climb to it. He went up to prove it. Seven years back. He didn't come home. But I still believe he was *right*, even if the wastes killed him for it. The up-there's where my hope is buried.
+211 [P] You want the kin to leave this place?
+212 [P] I'm sorry about Spencer.
+213 [P] Is there work I could do? [Ask about the quest.]
+220 [N] Well, some of the kin want up. The Logans, mostly. We look at these children raised in the dark, green-eyed an' blind in the sun, an' we think, is this all there is? A hole an' a grave?
+221 [P] Um, what do you mean, "Walk"?
+230 [N] Oh, that. The match of rights. When the square can't agree, the two that disagree hardest walk out onto the Shine, the glowin' water on the canyon floor, an' the first to turn back from the burnin' loses. The mountain's own judgment, we say. The kin don't hardly ever come to it. But the way the shoutin's been in the square lately... I fear it's comin'.
+232 [P] [Leave.]
+240 [N] Work? Aye, there's a thing you could do, an' it'd win you more goodwill than a season of chores. We feed the kin on cave-fish an' silver gecko, mostly. But there's tell of *golden* geckos out in the canyon. Bigger, hides worth tradin', meat worth twice the silver. My foragers can't find the lair. You range the wastes. Mebbe you've seen it? Find the golden gecko lair an' bring me word where it dens. The kin'd eat well for a year!
+241 [P] I think I already know where golden geckos den.
+242 [P] I'll keep my eyes open for it. [Accept.]
+243 [P] Not my kind of errand. [Leave.]
+250 [N] Then keep those sky-eyes open out there. Bring me the lair, and the Logan kin won't forget it. Nor will I.
+260 [N] That's *it*! That's a true lair, not a forager's tall tale. Bless you, sun-walker. We'll send a huntin' party at the next dark-tide. The kin'll eat gold this winter. You've done a Logan a kindness, an' we remember kindness down here.
+261 [P] Glad to help. [Leave.]
+245 [P] [Point her to the deathclaw cave.] Actually... they den in a cave out west. Send your foragers there.
+270 [N] West, you say? We've never ranged that far. The foragers'll go at dark-tide. Bless you, sun-walker.
+271 [P] [Say nothing. Leave.]
+280 [N] Any word on the golden gecko lair, sun-walker?
+281 [P] Not yet. [Leave.]
+282 [P] I know where it dens now. [Tell her.]
+300 [N] The kin eat well because of you. There's always a bowl for you at a Logan hearth, sun-walker.
+320 [P] Where do you stand on the kin's future?
+330 [N] Where I've always stood, kin: *up*. The square's been tearin' at itself for months over it. My Logans want the light, Deke's Thayers want to dig us into the mountain an' pull the hole in after us. It can't hold.
+331 [P] I'll champion the surface. The kin belong in the light.
+332 [P] This is the kin's fight, not mine. I'll stay out of it.
+335 [N] Then we've a chance! I'll rally the hearths an' the hunters; you work the square, the doubters. When the mood's ripe, come back an' we'll call the vote together. Bless you, kin. Spencer would've walked beside you for this.
+340 [N] The hearths are with us. The hunters too. Even some of the frightened middle are turnin' their faces up. It comes down to the square now, kin. Can someone make it clear enough that a hundred scared cave-folk choose the sun over the dark? That someone's you, if your tongue's equal to it. Ready to make the case for the light?
+341 [P] I'm ready. Let me make the case to the square.
+342 [P] Hmm. Not yet. Soon.
+345 [N] [You stand in the main square over the glowing Shine and make the case: for *children* who deserve a sky, for a people done hiding from a sin that was never theirs. The square turns, face by face, toward the way up. The Belly has chosen the sun. No blood, no force.]
+346 [P] [It's decided. The kin go up.]
+347 [N] [You make the case, but the words don't carry. Not yet. Sway more of them one by one, or find a surer tongue, and call the vote again.]
+348 [P] [Leave the square.]
+350 [N] Well now! Changed, like us, an' walked the burnin' sky to get here. You must be half starved. Sit. Whatever you came for, it keeps till after soup.
+351 [N] Well. A big one. Changed different than the kins, but changed sure enough. You'd eat three men's portions, I'd wager, an' lift six men's sacks. We might come to an arrangement, you an' me. What brings you to my kitchen?
+352 [N] Well. A face that's seen the sky, an' a woman's sense behind it, I'd wager. The men'll talk your ear off about gates an' spears; sit in *my* kitchen an' you'll learn how the Belly actually runs. What brings you?
+360 [N] Four went west at dark-tide, sun-walker. Four of my hunters, to the cave you named. The deathclaws sent back one of Tobin's boots, so we'd know not to go looking. You knew. I can see it on you. You knew what denned in that cave. There's no bowl at a Logan hearth for you. Not now, not ever. Get out of my kitchen.
+362 [P] I didn't know about the deathclaws. I swear it.
+363 [N] Don't. You were so *sure* of that cave. The rock, the trail, which way it faced. A body don't learn a place that well an' miss what sleeps in it. Go. Before the Logans hear you're in my kitchen.
+365 [N] [Elsy Logan turns her back on you. She has nothing more to say.]
+900 [Pd] Okay. Bye.
+920 [Pd] [You hold up your hands so she can see them. They are big hands and they have carried a lot of things.] Me work? Me strong. Me carry.
+923 [Pd] Me find shiny gold lizard house! Me show where!
+7500 [Pd] Okay. Me look for gold lizards.
+7300 [P] And the ones who don't want up?
+7301 [N] Deke Thayer an' his lot want to dig us *deeper*, away from the sinful light. But down's just a longer way to the same grave. One day the square'll have to choose. An' when it does... somebody'll have to Walk for it.
+7302 [P] And if it doesn't hold?
+7303 [N] I reckon one day soon the square decides, or it comes to the match of rights an' blood.
+7304 [P] What do you want from me?
+7305 [N] You're sworn now, an' the kin respect you. If you stood with the light... your voice might be the one that tips it. Will you champion the surface with me?
+7100 [P] Keep your soup. I've seen what you eat.
+7101 [N] Cave-fish an' gecko, same as kept my children alive. Suit yourself, sky-face. Plenty down here'll thank me for a bowl.
+7102 [P] Forget I said it.
+7103 [P] Up, down, who cares? You all look the same in the dark.
+### byentr | MAP Belly Entrance = КАРТА Вход в Брюхо | пол по прототипу: ?
+100 [D] Shafts pock the desert floor around the stump of an old derrick. All but one drop away into the deep-down dark, and the kin know which.
+### byephra | Ephra Barlow = Эфра Барлоу | пол по прототипу: м
+100 [D] You see a broad, scarred trog with a shotgun across his knees.
+101 [D] You see a heavyset older trog with a guard's hard eyes and a worn shotgun.
+102 [D] You see Ephra Barlow, head of the kin that keeps the Belly safe. He watches you closely.
+110 [+/F] Keep your hands slow, waste-walker.
+111 [?] Barlow's watchin'. Barlow's always watchin'.
+112 [?] The dark's ours. Don't forget it.
+200 [N] So. The girl weren't singin' nonsense. A surfacer, walkin' my caverns, breathin' my air. You'll tell me why you're down here, an' you'll tell me true, or the guards'll walk you back to the light the short way.
+901 [N] Word's come down even here. The up-there don't want you. Can't say that counts against you in my caverns. Go on. I'll hear it.
+902 [N] I hear the surface loves you, sun-walker. Their golden one, come sniffin' round my dark. That buys you nothin' down here but a closer watch. Talk quick, an' don't you wander.
+201 [P] I'm just passing through. I mean no harm.
+202 [P] I want to know about this place.
+203 [P] Who are you?
+204 [P] Try it, old man, and see who walks away.
+210 [N] Nobody just passes through the Belly. There's no through. But you don't stink of the raiders nor the metal-hats. Mebbe you're just fool enough to be honest. What do you want, then?
+211 [P] Who leads here?
+212 [P] Is there work a surfacer could do? Something to earn a little trust?
+213 [P] Nothing. I'll move on. [Leave.]
+220 [N] I'm Ephra. My kin's the Barlows. We keep the Belly safe, back to the great burnin' an' before. Fortesc prays, Logan feeds, Thayer digs, Coty mends, an' Barlow makes sure there's a Belly left for 'em to do it in. State your business or don't.
+221 [P] Is there work I could do to earn some trust?
+222 [P] I'll move on. [Leave.]
+230 [N] Trust ain't given down here, sun-walker. It's carried in. You want the kin to look at you an' not reach for a blade? Then look at this. Single-barrel. Break-action. Older than my father.
+231 [P] Three combat shotguns. I can do that.
+232 [P] Uh, where would I even find combat shotguns?
+233 [P] And if I don't feel like arming a pack of trogs?
+234 [P] Not right now. [Leave.]
+240 [N] Then you've a reason to come back down out of the light. Three. Real ones. Combat shotguns, not the break-action toys. Bring 'em, an' Ephra Barlow owes you a good word. That's worth more in the Belly than caps.
+241 [P] I'll be back. [Leave.]
+250 [N] The wastes are full of dead men who used to own guns. Raiders carry 'em. Traders sell 'em. That's your worry, not mine. I just want three in my kin's hands.
+251 [P] All right. Three combat shotguns. [Accept.]
+252 [P] Hmm. I'll think on it. [Leave.]
+260 [?] Then walk on, an' don't let the girl catch you smilin'. We've had our fill of smilin' surfacers. But if you change your mind, the guns still need carryin'.
+261 [?] [Leave.]
+270 [N] You come back light? Three combat shotguns, sun-walker. Not one, not two. Bring three, an' we'll talk about what trust's worth.
+271 [P] Soon. [Leave.]
+280 [N] Three. Real ones! Well, I'll be damned in the light. [He takes the shotguns.] You carried somethin' in, surfacer. You ain't one of us, not yet, but you ain't just an up-there stranger no more, either. You're a candidate. The heads'll know your name now.
+281 [P] What does "candidate" mean?
+282 [P] Glad to help. [Leave.]
+290 [N] It means the kin'll teach you the dark instead of fearin' it. Prove yourself to three of the heads an' you can be sworn, a true kin, with the right to the match, an' the right to walk where only kin walk. Keep carryin' things in, sun-walker. You're closer than any up-there fool's ever come.
+291 [P] Okay, I'll do that. Thanks. [Leave.]
+300 [N] The guns hold true. The kin sleep easier. What is it, candidate?
+301 [P] Just checking in. [Leave.]
+302 [P] What can you tell me about the Belly's history?
+310 [N] Look, history's for Fortesc an' the diggin' folk. I keep what *is*, not what was. That's history enough for a guard. Want the old sad songs? Ask Deke Thayer. He loves 'em too well.
+320 [N] Word travels in the deep-down dark, candidate. Three heads stood up in the square, an' every one had somethin' good to say of the sun-walker who keeps carryin' things in. That don't happen. The kin talked it over in the square, an' they came round to a thing I never thought I'd live to hear. They'd have you sworn. A true kin. If you'll take the oath.
+321 [P] I'll take it. Swear me to the kin.
+322 [P] What does being sworn actually mean?
+323 [P] First, you mentioned wanting the Barlows armed.
+324 [P] Not yet. I'm not ready. [Leave.]
+325 [N] Nobody speaks for you now, candidate. Whatever good word you had down here, it's gone. You want the oath, you need three heads standin' up for you in the square.
+326 [N] One head's spoke up for you so far, candidate. It takes three before the square'll hear an oath. Keep carryin'.
+327 [N] Two heads speak for you now, candidate. Get one more, an' the square'll hear your oath. Never thought I'd say that to a surfacer.
+328 [P] You mentioned wanting the Barlows armed.
+329 [P] Which heads should I talk to?
+330 [N] It means you're *kin*. Not a guest, not a sun-walker we put up with.
+331 [P] I understand. Swear me in.
+332 [P] I'll think on it. [Leave.]
+333 [N] Five kins, five heads. Barlow, Logan, Thayer, Coty, Fortesc. Every one of 'em's short of somethin', an' any three'll do. Ask what they need, an' carry it in.
+334 [P] I'll ask around. [Leave.]
+340 [N] Then hear the oath, an' answer it true. You come to us out of the burning light, an' the mountain did not send you back. You carried for the kin, an' the kin carried you. From this dark forward you are Belly, an' Belly is you. Our meat is your meat, our grave hollow your grave hollow, our secrets your secrets to keep an' die on. Kin is kin. Say it back to me, sun-walker. Say "kin is kin," an' mean it, an' be one of us.
+341 [P] "Kin is kin." [Take the oath.]
+342 [P] [Say nothing. Step back.] (Leave.)
+345 [N] You're kin now, an' the Belly knows it by the time you next draw breath. Walk where you like. Ask what you like. The heads'll open doors to you they'd have barred to a stranger. An' if ever the square turns against you, you can Walk out onto the Shine an' settle it the mountain's way, same as any of us. Welcome to the Belly, kin!
+346 [P] Thank you. [Leave.]
+350 [N] The dark keeps you, kin. What is it?
+351 [P] Nothing. [Leave.]
+352 [P] I need to know about the Belly.
+360 [P] I've stood in the grave hollow. A thousand up-there names, and no kin among them. That's Barlow ground, isn't it.
+361 [N] The hollow's kin business. Old business. Sad business. The dead are the dead, kin, ours now, whatever they were once. Leave 'em lie. That's all a Barlow's got to say on it.
+362 [P] I read your ancestor's Tally. "E. Barlow, first of that name." He held the bar.
+363 [P] ...All right. I'll leave them lie. [Leave.]
+365 [N] ...Aye. The first Ephra. My blood, my name, six generations back. The Barlows have kept the gate an' the gate's shame ever since. It's why we guard, why we carry things in, why we never turn a soul away. Penance, kin, dressed up as duty. I hoped to my bones you'd never read it. But you're sworn, an' sworn gets the whole of it. Now you know what a Barlow really guards. It ain't the Belly. It's the one door we can never open again.
+366 [P] Why keep it from the kin? They have a right to know.
+367 [P] [Leave him with it.]
+370 [N] Because Henerd's faith would shatter like dropped slate. Because the Logans would use it to drag us all up into the killin' light. Because Deke'd bury us so deep we'd never see the kin again. That lie is the one beam holdin' five kins under one mountain, kin. Pull it, an' the Belly comes down. Mebbe it should. But I never wanted to be the hand that pulled it. Mebbe that hand's yours.
+400 [F] GUARDS! The surfacer's got teeth after all!
+410 [N] The girl weren't singin' nonsense. A surfacer... but changed. Rot-changed, like the light chewed you an' spat you back. Maybe the up-there ain't all smooth-skins an' knives after all. You'll still tell me why you're down here, an' you'll tell me true.
+411 [N] Big as a cave bear an' twice as changed. You ain't no smooth-skin surfacer, that's sure. But changed ain't kin, stranger. You'll tell me why you're down in my caverns, an' you'll tell me true.
+900 [Pd] Okay. Bye.
+903 [N] Hnh. I know what you are, surfacer. Not by your face. By your count. You've put more in the ground than the rockfall ever did, an' a thing like that don't walk *my* canyon without me watchin' every step. Talk. Hands where the scattergun can see 'em!
+9860 [Pd] You try, old man. We see who walk away.
+7500 [Pd] Me want work. Me strong.
+7501 [Pd] Okay. Me bring three big guns.
+7502 [Pd] Okay. Me be kin.
+7503 [Pd] You want guns? Me help.
+7504 [Pd] Kin is kin. Me mean it.
+7505 [Pd] Who me help next?
+7300 [P] What do you need from me?
+7301 [Pd] What you want me bring?
+7302 [P] What's wrong with that gun?
+7303 [Pd] Gun old. So?
+7304 [N] We took *one* proper combat shotgun off a surfacer we had to kill. Bring me three, an' the kin'll know you carried somethin' in.
+7305 [N] We've shells enough to drown a gecko, but a Barlow with a real fightin' gun is a Barlow the raiders think twice on.
+7306 [P] What rights does a kin have?
+7307 [P] Where can kin go that I can't?
+7308 [N] You get the right to the match of rights. When the square can't settle a thing, you can stand an' Walk for your side like any born kin.
+7309 [N] You get the deep places. The parts of the Belly we don't show outsiders, the old works, the low dark. Sworn means trusted with the mountain's secrets, candidate. We don't give it small.
+7100 [P] Five families in one hole? Must get crowded at bath time.
+7101 [N] Crowded enough you're still breathin' in it, sun-walker. That's Barlow mercy. Don't spend it all at once.
+7102 [P] Find your own damn guns, then.
+7103 [P] You want me sworn to a hole full of trogs?
+7104 [N] Three heads spoke for you in the square. Took you one damn breath to make fools of 'em. Mebbe the kin was wrong.
+7105 [P] I spoke too fast. Ask me again.

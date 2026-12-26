@@ -1,0 +1,367 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Axle=Аксель; Back=Назад; Bad=Плох; Book=Книга; Brotherhood=Братство; Caesar=Цезарь; Can=Банка; Canyon=Каньон; Centurion=Центурион; Child=Ребёнок; Children=Дети; Colonel Green=Полковник Грин; Doctor=Доктор; Dog=Пёс; Dogs=Собаки; Don't=Не пасс; Drake=Дрейк; Draw=Замена; Earth=Земля; Even=Чёт; Fire=Огонь; Good=Хорош; Grand Canyon=Гранд-Каньон; Green=Зелёное; Hank=Хэнк; Jillian McKinley=Джиллиан Маккинли; Jillian=Джиллиан; Joshua=Джошуа; Junk=Хлам; Leave=Выйти; Long=Долгое; Machine=Машина; Measles=Мизлс; Name=Название; Nuclear Nellie=Атомная Нелли; Page=Стр.; People=Люди; Rest=Отдых; Sprue=Спру; Still=Самогонный аппарат; The Reservation=Резервация; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### rewcomp |  =  | пол по прототипу: ?
+100 [D] You see a working Old-World terminal scrolling green text.
+103 [D] Dr. Willem Clark's personal terminal. The screen still glows with an open session.
+400 [N] The Founder's own machine, still logged in under his hand. He never dreamed a stranger would stand in this room reading over his shoulder.
+410 [P] [Take the Hermes-XIII launch codes]
+411 [P] [Read his private journal]
+419 [P] [Log off]
+420 [N] There's no encryption. No passphrase. Why would there be? No one Willem distrusted, which was everyone, could ever have reached this chair. The Hermes-XIII launch codes are simply here, and now they're yours.
+421 [P] [Continue]
+430 [N] His journal is a long argument with a god who turns out to be himself. The Children, the Promised Earth, the smooth-skins who must be swept aside for the next age of man. Page after page of it.
+500 [P] [Back]
+29001 [D] You obtained the Hermes-XIII launch codes.
+900 [N] [The screen is full of green squiggles, and in the corner, a little picture of a mouth.] [Somewhere in the squiggles is the thing the Reservation is built to hide, and it is not hidden from you at all. It is just squiggles.] [You cannot read.] [You press a button. The box beeps, so you press it again.]
+901 [Pd] Me pressed all the buttons! Bye, mouth box.
+902 [Pd] [Next to the mouth there's a little picture of a rocket.] Me press rocket.
+903 [N] [You press the rocket. The box doesn't ask who you are. It hums and pushes out a strip of paper, all squiggles, with a rocket at the top. You fold it up small and put it in your pocket.]
+904 [Pd] Me keep rocket paper. Bye, mouth box.
+### rewengn |  =  | пол по прототипу: ?
+100 [D] You see the Deacon's prayer-engine, silent on its stand.
+101 [D] A dead engine on a stand under the shrine canopy. Seized rotor, green crust on the contacts.
+110 [D] You see the Deacon's prayer-engine, running on its stand.
+111 [D] The prayer-engine you woke keeps turning over, with fresh ribbons tied to its frame.
+### rewguard |  =  | пол по прототипу: м
+100 [D] You see a Reaver outrider with a rifle slung and ready.
+101 [D] You see a Reaver outrider.
+102 [D] You see a tribal outrider in road-leathers and salvaged plate, walking the camp's perimeter.
+9 [?] Should've stayed on your side of the fire, westerner!
+10 [N] Slaver-brand. Far enough! One step toward the Deacon's fire and they'll be scraping you off my boots. Turn around.
+11 [N] The Deacon's given you his ear, so you're not my problem today. Keep it that way. Mind the trucks and mind your hands.
+12 [N] Halt! Who rides? Camp's the Deacon's to open, not mine. Take your business to Cardan. I just watch the dark.
+13 [N] Kin! You walk safe in this camp and the camps east of here. There's not a Reaver on the road wouldn't stand a watch for you. Ride easy.
+400 [+/F] [The outrider scans the horizon.]
+401 [?] Dogs move at dusk. Stay sharp!
+402 [?] Long road watched is a road kept.
+403 [?] [They shift their grip on the rifle.]
+404 [?] Iron Rivers. Huh. We remember Long Walk.
+405 [?] West's gone soft. Look at it.
+406 [?] Keep the Hum. Keep the watch.
+399 [P] [Step back]
+500 [+/F] A giant of flesh, unaugmented. Crude. Still, it endures. The Hum notes it.
+501 [?] *studies the super mutant like a broken engine*
+502 [?] Much mass. No circuitry. A waste, the elders would say.
+505 [+/F] The glow reforged you and still you run. The machine-spirit respects endurance.
+506 [?] Irradiated and functional. You would grasp our doctrine, corpse-that-walks.
+507 [?] *inclines their head to the ghoul, one survivor to another*
+510 [+/F] You command a giant. Even raw muscle has its uses in the field.
+511 [?] Keep the big one clear of the relics! Flesh breaks delicate things.
+512 [?] *keeps the giant at range, always*
+513 [+/F] You walk with the sacred metal! Are you a keeper of the old ways?
+514 [?] *bows their head to the machine, not to you*
+515 [+/F] A beast that answers commands. Loyalty is a kind of good wiring.
+516 [?] The dog hears the Hum too, I think. Animals often do.
+520 [+/F] Young metal, unworn. Much service left in you, given the right doctrine.
+521 [?] A youngling on the rails? The Reavers take the young and make them useful.
+522 [+/F] Long-running and still turning over. The elders would hear your maintenance log.
+523 [?] Old, and unbroken. That is the highest praise the Hum affords.
+530 [+/F] You move with purpose. The machine-spirit favors the deliberate, whatever the frame.
+531 [?] *a curt nod, all business*
+532 [+/F] Another pair of hands the rails could use. Do you know one end of a wrench?
+533 [?] *measures your gear before your face*
+540 [+/F] The Hum brought strange news. The old world's arsenal woke, and was mostly put back to sleep.
+541 [?] Machine-spirits of the sky-station, quieted by a living hand. The elders are still arguing what it *means*.
+542 [?] Fire fell on distant rails. We ride out next season to see what's left to mend. There is always mending.
+345 [+/F] We heard about you two camps back. Bad news travels faster than trucks. Watch yourself here.
+346 [+/F] Your name comes up *clean* on the wire. The elders noticed. Trade well.
+347 [+/F] The delegation's ledger has you in red ink. Deep red. Tread lightly.
+348 [+/F] A friend of the kin passes free. The Hum says so, and the Hum is never wrong.
+370 [F] Your chassis is breached, pilgrim. The Hum grows faint in the leaking.
+371 [F] Contaminant in your lines. Purge it, or the Hum corrodes to silence.
+372 [F] You resonate hot. The old reactors sing in your marrow. The Hum approves. Still, stand back.
+373 [F] Your governor slips. A machine that runs untrue tears itself apart.
+374 [F] An actuator has failed in you. Even flesh can be re-forged. See the smith.
+375 [F] A unit in your convoy runs damaged. The Hum does not abide the unrepaired.
+545 [?] The Hum's been saying your name, westerner. Saying it ugly.
+546 [?] The Hum brings good word about you. Rare enough that I looked twice.
+547 [?] You're not welcome here, and you know it. Don't make me say it louder!
+548 [?] The Hum's fond of you. Go on through.
+560 [+/F] Mind the rifle, westerner!
+561 [?] Watch your elbows around the rigs.
+7100 [P] Big talk for a glorified fence-post.
+7101 [N] Say it again. No one at this fire would ask me why.
+### rewhum |  =  | пол по прототипу: ?
+100 [D] You see the Hum, the Reavers' running generator.
+101 [D] You see a generator on the lead truck, wrapped in copper prayer-wire and tin charms.
+### rewillem |  =  | пол по прототипу: ?
+100 [D] A dark screen set into the wall. As you approach, it blinks on.
+101 [D] The screen bearing the mouth of Dr. Willem Clark.
+102 [D] You see a screen showing only a mouth: old, scarred ghoul lips moving slowly and deliberately.
+300 [N] [The screen glows, and a pair of ruined lips fills it.] "Repudiate the downtrodden, the oppressed, and the persecuted... but know well that the Children of the Wasteland shall inherit the Promised Earth." So Willem Clark spoke it, two centuries gone, and so it comes to pass. A new voice from the barren lands. Have you come to seek wisdom, wanderer, or shelter beneath the radiant grace of the holy ghoul, Willem Clark?
+301 [N] You return to the light, child. Speak. Willem Clark is listening.
+29006 [N] My children speak your name as a blessing, and their voices are my eyes in this world. The faithful have opened their hearts to you, and so have I. Speak. Willem Clark listens gladly.
+29007 [N] My children whisper against you, and I hear all that my children hear. Tread with care in this place. ...Speak, then, and be brief.
+310 [P] I've come to understand. Can you tell me about ghouls, and this place?
+311 [P] Aren't ghouls just humans wrecked by radiation? Isn't it a disease, not evolution?
+312 [P] What about the prejudice? The way humans treat ghouls?
+313 [P] The Reservation, is it a sanctuary, or a fortress?
+314 [P] You mean to fight the smooth skins, don't you?
+315 [P] I'll carry your word to the human towns. Let me be your ambassador.
+316 [P] I need the Hermes XIII launch codes, Clark.
+317 [P] I found your lift cable.
+318 [P] Is there anything you need done?
+319 [P] I'll leave you to your Promised Earth. Goodbye.
+320 [P] This place itself: the old facility, the weapons. I'd like to know its history.
+339 [P] Let us speak of other things.
+330 [N] Then you shall be enlightened. The ghoul form is not an ending. It is the next step in the long climb of man. We are the Children of the Wastes, forged in the nuclear fires of humanity's own hubris. Willem Clark saw it first. Willem Clark named it. And Willem Clark will lead his children home to the Promised Earth.
+340 [N] That is the ignorance of the smooth skins speaking through you. Forgive it. You were raised in their fear. Disease is a lessening, a road to the grave. But we? We ghouls have only expanded, in our years, in our very endurance. This is not disease, child. This is adaptation. This is grace.
+350 [N] The smooth skins are afraid. Afraid of us, for we are what comes after them. Their cruelty is only their fear, wearing a crueler mask. In time they will come to accept us... or they will pass from the earth, as the beasts before them passed.
+360 [N] Sanctuary? Fortress? The Reservation is our Holy Land, the cradle of our ascension. Here we labor, and here we make ready for the day we shall walk the surface world as its lords, and not its lepers.
+370 [N] If it comes to that, yes. The holy ghoul seeks a gentle dawn. He would have the smooth skins simply... step aside. But Willem Clark will not stand idle while his children are spat upon and burned. So he prepares.
+400 [N] The doctor is pleased. Yes, go out among the frightened little men and spread the true word, that the ghouls of the Reservation offer trade and friendship. And you shall not go alone. Willem Clark gives you one of his own, Measles, who knows our ways, and whose hand is as sure in a fight as it is at the bench. Seek him out. He has long wished to see the world beyond these walls.
+401 [P] Yeah, I could use the help. I'll find Measles.
+402 [P] I prefer to work alone, but I'll remember the offer.
+600 [P] Doctor, there is a traitor among your faithful. Colonel Green means to unseat you.
+601 [N] The soldier fancies the tide a thing that may be turned aside. You have done the Children of the Wasteland a service, and Willem Clark does not forget his friends. Trouble yourself no further with the colonel. His part in the Promised Earth is ended. Go in the doctor's grace.
+602 [P] Then it's over.
+420 [N] The gun-smith's little smooth-skin pet. Measles has spoken of you, and of this... errand of mercy. Willem Clark does not scatter his property to the passing winds. Tell him. Why should the holy ghoul open his hand to you?
+421 [P] Because I serve your cause, Clark. Let her go, and I'll owe you.
+422 [P] Uh, never mind. Forget I asked.
+423 [N] So be it. A faithful servant is worth more than one broken slave. She is yours, child, a gift, from the light to the loyal. Tell my people at the post that the doctor wills it. Go. And do not make Willem Clark regret his mercy.
+424 [P] Thank you, Clark. You won't.
+425 [N] No. The girl stays. You have given Willem Clark no reason to trust the hand you hold out. Come to him with faith proven, and perhaps his answer changes. Until then, she is his.
+426 [P] We'll see about that.
+440 [N] The keys to the old world's fire. What is a wanderer, that Willem Clark should place the age of ghouls in his hand? Give the doctor one reason to believe you, and not the fear that you would turn his own thunder against him.
+441 [P] Burn times, staging, a launch window that closes in hours, not days. The numbers are elementary, and I've run them. I know exactly what Hermes XIII is, and exactly what it isn't. I'm not your enemy, Clark. I'm the only one here who can fly her.
+442 [P] The NCR is massing at Fort Abandon, a real threat, and close. Let me take Measles and bring you visual proof.
+443 [P] Never mind. Let's speak of other things.
+444 [N] You reason as the doctor once reasoned, in his smooth-skin days. Few living can say as much. Very well. The keys are yours, child. Use them as the light demands, and remember whose hand gave them to you.
+445 [P] Understood, Clark. Thank you.
+446 [N] Prudence. Yes. Bring Willem Clark his eyes upon Fort Abandon, let him see the NCR's spears for himself, and the keys shall follow. Go, and take Measles. His word the doctor trusts.
+447 [P] I'll bring you your proof.
+448 [P] You've no one else who can even read those codes, let alone get that rocket off the ground. Withhold them and Hermes XIII is a very large, very useless ornament. Hand them over, and the thing flies. It's simple arithmetic, doctor, and you were always good at arithmetic.
+450 [N] Measles has spoken to the doctor of what he saw. The Republic's soldiers upon the old fort, thick as beetles in carrion, under their two-headed flag. You dealt with Willem Clark in truth, and truth is repaid in kind. The keys to the Hermes fire are yours. See that the age they open is the right one.
+451 [P] The codes. Thank you, doctor.
+453 [N] Measles has spoken to the doctor of what he saw. A fort of the Republic's, standing in the east where no fort of theirs belongs. And whoever squats in it today, the smooth skins built it for war, and they will come back to it. You dealt with Willem Clark in truth, and truth is repaid in kind. The keys to the Hermes fire are yours. See that the age they open is the right one.
+454 [N] Measles tells the doctor what you have shown him of the old fort. Nothing. Willem Clark does not reward prophecy that fails to arrive. Take him to the walls, child, and bring the doctor reason, not rumor.
+322 [P] Doctor, the NCR has an army at Fort Abandon. Close, and growing.
+482 [N] The Republic. At the doctor's own door. This is not a matter for a screen, where any child may listen. Come down to the third level. The field on Willem Clark's door will fall for you. He will hear it.
+483 [P] I'll come down.
+905 [D] The screen is dark. Nothing answers.
+460 [N] There is a small thing. The great lift to the deep levels has failed. Its heavy cable has parted at last after <WARYEARS> years. My children cannot source another in these ruins.
+461 [P] I'll find your cable, Clark.
+462 [P] Sorry. That's not a job for me.
+463 [N] The light goes with you, child. Return when it is in hand.
+464 [P] [Back]
+465 [N] Unfortunate. The doctor's patience is long. Should you reconsider, the need remains.
+470 [N] The cable! You truly brought it. Willem Clark does not forget a service rendered. The deep lift will run again, and you have earned the doctor's trust.
+471 [P] Glad to help, Clark.
+480 [N] You wish to know what Willem Clark inherited? Then look, child. The record is open to the faithful. Los Alamos, the smooth skins called this place, when they built the fire that fell from their own satellites upon their own heads. They are ash now. Their machine is ours. Understand what sleeps on the third level, waiting for the hour.
+500 [N] [The screen glows.] A Child of the Wasteland, come home at last. "Repudiate the downtrodden... but know well that the Children shall inherit the Promised Earth." Look at you, pilgrim. The glow remade you and the world cast you out. Now here you stand at the threshold of the only nation built *for* you. Welcome, brother. Ask, and Willem Clark shall answer.
+501 [N] [The screen glows.] Now here is a rare guest! Not born of the glow, no. The vats made you, cousin, but the atom and the vat are branches of one tree, and the old world despises us both alike. Be welcome, and be curious. Ask, and Willem Clark shall answer.
+502 [N] [The screen glows.] A Daughter of the Wasteland. "The Children shall inherit the Promised Earth". So it is written. But children require mothers, pilgrim, and the glow has been... sparing with daughters. You are more precious to this nation than you know. Be welcome, and be honored. Ask, and Willem Clark shall answer.
+510 [N] The old world reached for its own throat a second time, and a single hand stayed it. Yours. Willem Clark preached that the fire would come again for the smooth world, and it very nearly did without his permission. You have complicated my sermons wonderfully, pilgrim. Ask, and be answered.
+29001 [D] You obtained the Hermes-XIII launch codes.
+29002 [D] You gained entrance into the Reservation.
+29003 [D] You acquired Jillian McKinley from Hank.
+29004 [D] You found the heavy lift cable for Willem's elevator.
+29005 [D] You sold the Ciphers' enriched uranium to the Reservation.
+520 [P] I'm carrying the Ciphers' enriched uranium, refined, and a great deal of it. Would the Reservation have a use for such things?
+521 [N] Enriched... Willem Clark's poor trader Measles is gone, struck down somewhere in your wake, they tell him, and the doctor mourns him. But the Promised Earth does not wait upon one ghoul's life. You bring the fire that will wake Nuclear Nellie from her long sleep! Lay it before Willem Clark, and his children will see you rewarded as a friend of the faithful. Will you give it over?
+522 [P] It's yours. [Hand over the enriched uranium.]
+523 [P] No. I've changed my mind.
+524 [N] The doctor is pleased. [His children come to bear the crates away.] You have hastened the dawn, pilgrim, and Willem Clark forgets no kindness. Take what his people press upon you. When the bright word falls and the age of ghouls begins, you will know your own hands helped strike the match. Go with the ankh.
+525 [P] [Leave.]
+900 [N] [The screen fills a wall, and all it shows is a mouth.] Child. You stand before the Promised Earth. I will not show you my face. You could not bear it, and I am merciful. Kneel, and I shall speak the Testament to you... [You are not kneeling.] [You are looking at the mouth. It is the most interesting thing you have seen all week. You tell him so.] ...Ah. The Testament is given to all who come. Take it. [A disc slides from a slot in the wall.] It will do you no good at all. Go.
+901 [N] You again. Take what you like from the racks and do not touch the terminals. It is restful, I confess, to be looked at by something that wants nothing from me.
+902 [Pd] Bye, big mouth!
+906 [Pd] You need stuff done, big mouth?
+907 [N] Even a specimen can carry. Listen. There is a lift. It goes down. It hangs on a rope of steel, and the rope broke. Find me a new rope, a big one, in the ruins of Denver. Bring it here, to the mouth.
+908 [Pd] Big rope. Okay!
+909 [Pd] Nah. Too heavy.
+910 [N] Good. Go. Do not trade it for anything shiny.
+911 [N] Then go and look at something else. The rope will still be broken when you change your mind.
+912 [Pd] Got your big rope! Here.
+913 [N] [A hatch opens beneath the screen and takes it.] It is the right rope. You carried it all that way without knowing why. My children could learn from you. They will not, but they could.
+903 [Pd] Okay. Bye.
+750 [N] The cast-out stands before the screen. Willem Clark spoke once. Walk, and do not look back. There is no second word. The screens of the Promised Earth are dark to you, now and always. Go, before the doctor's mercy is spent.
+530 [P] Measles says he's seen what he came out to see. He wants to make his report.
+531 [N] So. Speak then, my eyes. [Measles talks for a long while.] ...The Republic squatting upon the great dam, fat with soldiers and with water. The Book-People in their white canyon, few and orderly and fed. You carried the doctor's eyes across the whole world, and set them down gently in the places worth the seeing. Willem Clark does not forget a kindness. Nor a map.
+536 [N] Speak then, my eyes. [Measles talks for a long while.] ...The Republic squatting upon the great dam, fat with soldiers and with water, and growing fatter each season. One power weighed, and the heaviest of them. Willem Clark does not forget a kindness. Nor a map.
+537 [N] Speak then, my eyes. [Measles talks for a long while.] ...The Book-People in their white canyon. Few, and orderly, and fed, and their word reaches a great deal further than their number. One power weighed, child. Willem Clark does not forget a kindness. Nor a map.
+532 [P] He went down into the Grand Canyon as well. The old uranium workings.
+534 [N] The yellow stone. Still lying where the old world dropped it, still waiting on hands to lift it up. You have given the doctor more than you know this night, child. Go and rest. The age of ghouls stands nearer than it did this morning.
+538 [P] And what does Willem Clark do with a map?
+539 [N] He keeps it, child. As he keeps all things. The names, the numbers, the doors that do not lock. Since the war the doctor has kept his children breathing by knowing what stands where, and who. Ask your other questions.
+533 [P] Right. I'll leave you to your work.
+535 [P] ...I'll be going.
+29008 [P] [Lower your voice.] There is more of the yellow stone than you will ever pull from these hills. I have walked the Grand Canyon. The old uranium workings run deep down there, and the world left them barely touched.
+29009 [N] A whole canyon of it! The doctor will lay a road to it. Rails, and ore-cars, and strong backs that do not sicken in the glow. His children have all three, and all the years they need. You have given Willem Clark the last thing he wanted, and you gave it freely, with your own mouth. Go and rest. The age of ghouls stands a great deal nearer than it did this morning.
+29010 [P] ...I'll leave you to it.
+904 [D] A disc slides from a slot beneath the screen.
+7300 [P] Prepares how?
+7301 [N] He has gathered the old world's fire. Nuclear Nellie, the smooth skins called her, sleeps in her silo. The launch keys of Hermes XIII rest in his keeping. You would do well to remember which side of the light you stand upon.
+7302 [P] Prepares for what?
+7303 [N] When the hour turns, one bright and cleansing word will teach the settlements of men that the age of ghouls has come. This is not cruelty, child. It is deliverance.
+7304 [P] Hm, where would I find one?
+7305 [N] But a traveler... a traveler ranges far. Denver, perhaps. The old dam at Hoover.
+7306 [P] What's in it for me?
+7307 [N] Bring Willem Clark a heavy-duty lift cable, and the deep places of the Reservation open to you. It will be no light burden, mind that.
+7100 [P] Nice lips. Got the rest of you in there, or just the mouth?
+7101 [N] Mock, child. The children hear you mock. They listen at the doors. Willem Clark forgives you. His children are slower to forgive.
+7102 [P] Fine. Let's talk.
+7103 [P] Next step of man? You look like the step *after* the grave.
+7104 [P] Grace? You're a rotting face on a TV, Clark.
+7105 [P] Afraid? Nah. You just smell.
+7106 [P] Lords of the surface? You won't even leave your room.
+7107 [N] Willem Clark kept his children alive in the dark since the bombs. He will step into the light when it is his. Pray you are elsewhere.
+7108 [P] Sure. What else?
+7109 [P] You're out of your damn mind, old man.
+7110 [N] Perhaps. The sane smooth skins built the bombs, and the mad ghoul outlived them. Ask yourself which of us the earth favors.
+7111 [P] A cable? What, did your god forget to pray for one?
+7112 [P] She's not your property, you pompous ass.
+7113 [N] All beneath this sky is the doctor's property, child, given time. You among it. Come back when you have learned to ask on your knees.
+7114 [P] Fine. Let me ask again.
+7115 [P] Forget it.
+9950 [Pd] Me got glowy rocks. You want, big mouth?
+### rewsprue |  =  | пол по прототипу: м
+100 [D] You see a wiry tribal on a strongbox among crates of oiled iron.
+101 [D] You see Sprue, the Reaver quartermaster.
+102 [D] You see a little man among spotless gears and blades. He watches your hands.
+9 [?] Rob a Reaver's stores? The outriders will strip you for parts and bless the salvage. Try it.
+10 [N] Slaver-road, aren't you? Well. Caps are caps, and the Hum don't judge coin. But I'll be counting the cutlery after. Keep your fingers where the firelight shows 'em. What do you want?
+11 [N] Welcome to the honest end of the camp, westerner. Cardan preaches, Axle drives, and I keep the outfit in iron and ammunition. You look like a spender. What'll it be?
+20 [N] Slaver rates. Fifteen over the board. Pay it or walk, and my eye's on the strongbox. Look, don't touch what you're not buying.
+21 [N] Standard rates, no haggling faces. Reaver iron. Forged east, mended twice, and worth every cap. Look it over.
+22 [N] Kin rates for you. Your people and mine are one blood now, and a Reaver doesn't gouge his own. Take your pick, cousin.
+23 [N] You squared things with the Deacon, so you're a friend of the outfit. Friends trade at friend's rates. I've marked everything down for you. Don't tell Cardan. He thinks I've no heart at all.
+30 [N] What *don't* we make? Blades that hold an edge past reason, ammunition rebuilt grain by grain, gears cut truer than the ancients' own.
+50 [N] Shinies. Yes. You give caps, I give shiny. That's how it works. Try not to knock anything over, big fella.
+400 [+/F] [He polishes a blade.]
+401 [?] Everything's worth something. Everything.
+402 [?] Reaver iron. Best west of Newton. Only iron west of Newton, come to that.
+403 [?] [He counts a row of shells.]
+404 [?] Touch it, you've bought it. That's the rule.
+420 [+/F] No coin, no talk.
+421 [?] Off you go.
+422 [?] [He shifts to sit on the strongbox lid.]
+423 [?] Stores are closed to you.
+200 [P] Can I see your wares?
+201 [P] What do the Reavers make?
+210 [Pd] Me buy shiny.
+398 [P] Keep your stores, then. I'll not pay a slaver's tax to a Reaver. [Leave, coldly]
+399 [P/Pd] [Leave]
+430 [N] Now *there's* a chassis! You could haul our forge and not blow a joint. I keep the outfit in iron and ammunition, and your caps spend same as any. What'll it be?
+431 [N] Glow-touched. Your kind's outlasted everything else the old world made. I keep the outfit in iron and ammunition. You buying, selling, or just warming your bones at the Hum?
+440 [N] The Hum shows me a light-fingered one the moment they cross my line. Look all you like. My stock is counted twice a day. An' the Reavers take a hand for a taken bolt.
+60 [N] A controller for a big engine's motors? Yes. I have one. It's not on the shelf, and it's not for caps. It's the oldest thing in my stores. The Hum still sings in it.
+61 [N] Price? Ha. Westerner, you could stack caps to the roof of this tent and I'd still be sat on that box at the end of it. That one's worth more than you've got.
+62 [N] A god in a box is just a box. You're right, curse you! Let the Hum run through her and roar. [He shoves the controller into your hands.] Bring it back if it breaks. I'll mend it twice.
+202 [P] You wouldn't have any old drive gear? A traction controller, something that could run a big engine's motors?
+203 [P] A relic sitting in a locked box is a dead god, Sprue. There's an old rail grinder in Circle Junction that's waited a hundred years to run. Let the Hum sing through something that *moves*.
+204 [P] Name your price.
+205 [P] Never mind.
+7100 [P] Bet it's all overpriced junk.
+7101 [N] Junk? This blade'll shave the hair off your arm. Look before you talk, westerner.
+7102 [P] Then sit on your precious box, miser.
+7300 [P] Huh. I took the Reavers for a church.
+7301 [N] A church? Ha. The faith's not just kneeling and chanting, whatever the Iron Rivers think. It's the forge and the drop-hammer. Break a thing and we make two from the pieces. That's why we've iron to sell and they've got prayers.
+### rhcahdog |  =  | пол по прототипу: ?
+200 [F] The Legion caged the First Dog. Today the Hangdogs bite back.
+201 [F] [The war-hound strains toward the Legion line, teeth bared.]
+### rhcamv |  =  | пол по прототипу: ?
+200 [F] Drake said you gave us our lives back. We came to spend them well.
+### rhcancr |  =  | пол по прототипу: ?
+200 [F] The Republic and the Brotherhood agree today that the Legion stops here.
+### rhcaslv |  =  | пол по прототипу: ?
+200 [F] I wore Hecate's chains. I'll be damned if I wear Caesar's.
+### rhcatm |  =  | пол по прототипу: ?
+200 [F] The Mothers sent us. We do not go home while one Legion banner stands.
+### rhcbannr |  =  | пол по прототипу: ?
+101 [D] A Legion eagle standard is driven into the ash. It is daubed in tribal script: "the last of the Twisted Hair."
+### rhccaesar |  =  | пол по прототипу: м
+100 [D] You see Caesar.
+102 [D] You see an ageless man in a legate's crimson, watching the battle like a mason watches a wall rise.
+200 [N] So. The last root of the Twisted Hair. My Legion pulled your tribe up by the stem two generations gone; I am told a single seed blew away on the wind, and grew into a madwoman who played at godhood, and then into... this. A tidy little experiment in freedom. It ends the way all such experiments end. I came myself, because some weeds a man pulls with his own hand. Say your piece, savage. History is listening.
+205 [N] And you brought me my Malpais Legate. Joshua. I forged you into the most feared edge in this broken world, and when even you began to doubt, I put you to the fire and cast you into the canyon. // Yet here you stand, at a savage's heel, playing at shields. I am not disappointed. One is not disappointed by a tool that breaks, only instructed. The last of the Twisted Hair and the last of my mistakes, come to be corrected together. Speak, if you still have something to say.
+201 [P] You murdered my people. Your words are one more reason. You die here.
+202 [P] Look at your host, Caesar. Broken on my walls. You have already lost. Withdraw and live to lie about it.
+203 [P] [Say nothing.]
+210 [N] A fair reckoning. A commander who spends his last cohorts on a wall he cannot take is no commander. He is a zealot, and I have burned enough zealots to know the difference. Keep your ruin, savage. The Eagle has a long reach, and a longer memory. We will speak again, on ground of my choosing. [He turns his back on you and walks into the smoke.]
+211 [P] [Let him go.]
+220 [N] Good. I had hoped the seed still had a thorn. Then bleed, savage, and let history record that the last of the Twisted Hair died as the first of them lived, with a blade in hand and Caesar's boot on their throat.
+221 [P] [Draw.]
+900 [Pd] [The savage stares at Caesar in silence.]
+7500 [Pd] You kill my people. Now me kill you.
+7100 [P] You talk a lot for a dead man.
+7101 [N] And you jest like a slave at the block. I have heard that note ten thousand times. It never once stayed the axe.
+### rhccent |  =  | пол по прототипу: м
+102 [D] You see one of Caesar's commanders. Cut him down before his men reach the walls.
+113 [D] You see a Centurion, the siege-master who'll crack the city open.
+123 [F] Come then. I have broken stronger walls than your flesh, and I will break this too.
+### rhchound |  =  | пол по прототипу: м
+102 [D] You see one of Caesar's commanders. Cut him down before his men reach the walls.
+114 [D] You see the Houndmaster, who looses the Legion's war-mongrels.
+124 [F] [He barks a command to the pack.] Let us see if you bleed as loud as you bark.
+### rhcintel |  =  | пол по прототипу: ?
+101 [D] You see a Legion courier's case, holding the shape of Caesar's plan.
+102 [D] You see a Legion courier's case. Taking it would show you Caesar's whole plan.
+200 [F] You have Caesar's dispatch, with his march-orders, cohort strengths and whole assault plan. The war-council will know exactly where to stand.
+210 [F] Already done. No sense striking the same blow twice.
+250 [F] The Legion hasn't marched yet, so there is nothing to strike until Caesar comes.
+251 [F] Too late for this. The horde is already at the walls. The time for cutting their road is past.
+### rhclegat |  =  | пол по прототипу: м
+102 [D] You see one of Caesar's commanders. Cut him down before his men reach the walls.
+112 [D] You see a Legate, Caesar's own hand on this assault.
+122 [F] You stand in Caesar's road. I am the last mercy you will be offered, and I am not merciful.
+### rhclieut |  =  | пол по прототипу: м
+100 [?] A Legion officer.
+102 [D] You see one of Caesar's commanders. Cut him down before his men reach the walls.
+111 [D] You see a Frumentarius, the Legion's spy who maps a town before it burns.
+121 [F] So the little tribe sends its chief. I have already counted your walls, savage... and your graves.
+### rhcrally |  =  | пол по прототипу: ?
+100 [D] You see the muster banner, where the city's allies rally.
+102 [D] A standard driven into the stone, the rally point for the city's allies.
+220 [D] War horns blare along the wall. Caesar did not wait for your word. The Legion is at the gates.
+200 [D] The Hangdogs answer. War-hounds and their handlers lope to the line.
+201 [D] A column of NCR Rangers and Brotherhood Paladins forms up.
+202 [D] The Twin Mothers' levy fans out along the wall, spears and rifles ready.
+203 [D] Mesa Verde's freed Hounds take their place, Drake's people, come to pay a debt.
+204 [D] The freed slaves rise, snatching up whatever will serve as a weapon.
+210 [F] Your allies answer the muster and take their place on the walls!
+### rhcsabot |  =  | пол по прототипу: ?
+101 [D] You see a narrow pass under an overhang. One charge would make it a grave.
+102 [D] The Legion's column must pass under this overhang. One good charge would bury it.
+200 [F] The overhang comes down in a roar of dust and stone, and the pass with it. The Legion's column must go the long way around now. Days of it.
+210 [F] Already done. No sense striking the same blow twice.
+250 [F] The Legion hasn't marched yet, so there is nothing to strike until Caesar comes.
+251 [F] Too late for this. The horde is already at the walls. The time for cutting their road is past.
+### rhcslav |  =  | пол по прототипу: ?
+101 [D] You see a chained slave column that would sooner turn on its masters.
+102 [D] These chained slaves carry the Legion's baggage, and would rather turn on their masters.
+200 [F] The chains come off, and the slave-column melts into the hills, some to run, some to double back and cut a Legion throat on the way.
+210 [F] Already done. No sense striking the same blow twice.
+250 [F] The Legion hasn't marched yet, so there is nothing to strike until Caesar comes.
+251 [F] Too late for this. The horde is already at the walls. The time for cutting their road is past.
+### rhcsuply |  =  | пол по прототипу: ?
+101 [D] You see the Legion's water and stores, guarded but not watched. Ripe for doctoring.
+102 [D] The Legion's water casks and stores are guarded, but nobody's watching them closely.
+200 [F] You work your poison into the Legion's water and stores. They will march sick and slow, and the days they lose are days Ouroboros gains.
+210 [F] Already done. No sense striking the same blow twice.
+250 [F] The Legion hasn't marched yet, so there is nothing to strike until Caesar comes.
+251 [F] Too late for this. The horde is already at the walls. The time for cutting their road is past.
+### rhcsurv |  =  | пол по прототипу: ?
+200 [N] [A woman lies among the dead with a spear wound in her side, still breathing.] No... no water. No time. They came at dawn, red and iron, in a line like a wall. Not raiders. Soldiers. They killed everyone who could hold a spear and took the rest in chains. Their leader planted that thing in the ash and laughed, and said his master follows with the whole host. To Ouroboros. To finish the Twisted Hair. You're from the free city? Warn them. Please.
+201 [P] I'll warn them. Rest now.
+202 [Pd] Me tell city.
+210 [F] [She closes her eyes. After a moment, her breathing stops.]
+### rndtoxic | Map Script = Скрипт карты | пол по прототипу: ?
+100 [?] You receive a dose of radiation.
+### ruincach |  =  | пол по прототипу: ?
+100 [D] You see a crumbling brick wall with cold ash heaped at its foot.
+101 [D] Just loose brick and cold ash now. Whatever was here, you've already got it.
+102 [D] One brick slides free when you work at it. Behind it, someone hid two stimpaks and a fold of caps wrapped in oilcloth against the damp. They didn't come back for it.
+103 [D] One brick sits proud, its mortar picked out and patted back. Something's hidden in this wall.
+### ruinnest |  =  | пол по прототипу: ?
+100 [D] You see a squat closet with its door hanging off one hinge.
+101 [D] The nest boils over. Shapes pour out of the dark, all teeth, and they come straight for you.
+102 [D] You see a closet packed with gnawed bedding. It reeks of animal. Something still lives here.
+103 [D] The emptied nest still holds what's left of the last scavenger who opened this closet.
+### ruinnote |  =  | пол по прототипу: ?
+100 [D] You see a water-stained journal. Its cover has been brushed clean of dust.
+101 [D] You see a tinkerer's logbook someone read recently. Tracks in the grime lead deeper in.
+110 [N] The early pages are a fever. LUCK IS A MACHINE, one entry insists, underlined three times. The house upstairs takes its cut off every roll because it *owns* the odds, so I will build the odds a body of my own. Pages of wheels and counters and probability tables follow. He calls the thing his "fortune engine." He is certain it will make him the luckiest man who ever walked.
+111 [N] The middle of the book turns bad. The engine won't hold true. His test animals... he was feeding the machine's "failures" to the vermin in the back closet, and the vermin got wrong. Bigger, meaner, breeding. He stopped sleeping. He rigged the door to the inner room against the thieves he was sure were coming, then rigged the floor of it, so no clever berk could tiptoe the edges. The handwriting is a lurch by now.
+112 [N] The last entry is short. "It's finished. Tonight I go in and collect my winnings: everything the house ever took from me, all at once." Then, in a neater hand at the bottom of the page: "My luck has to hold just once more." The tracks in the dust show he went in. Nothing shows he came out.
+200 [P] [Read on.]
+209 [P] [Close the journal.]

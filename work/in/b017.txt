@@ -1,0 +1,388 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Age=Возраст; All=Все; Back=Назад; Caesar=Цезарь; Can=Банка; Centurion=Центурион; Cortijo=Кортихо; Craig=Крейг; Daughter of Hecate=Дочь Гекаты; Dead=Мёртв; Deal=Сдать; Devil Dog=Дьявольский пёс; Dog=Пёс; Dominic=Доминик; Don't=Не пасс; Done=Готово; Emancipator=Освободитель; Even=Чёт; Fast=Быстро; Garun the Spearsharpener=Гарун Точильщик Копий; Good=Хорош; Guard=Охранник; Hecate=Геката; Junk=Хлам; Kurisu=Курису; Men=Мужчины; Merrin=Меррин; More=Далее; Still=Самогонный аппарат; Stone=Камень; The=Автомобиль; Train=Поезд; Well=Колодец; West=Запад; You=Вы
+### bhdevdog |  =  | пол по прототипу: ?
+100 [D] You see a big, blunt-headed hound, heavy with muscle and old scars. Its hackles are raised.
+101 [D] You see the Devil Dog.
+102 [D] You see a huge, scarred hound with cold yellow eyes. The Hangdogs won't go near it.
+110 [F] The hound bares its teeth and growls.
+111 [F] The hound sniffs warily, then snatches the food and wolfs it down.
+112 [F] The hound sniffs the food but turns away. It isn't hungry again yet.
+113 [F] The hound eats from your hand, then lifts its head and meets your eyes. Something has changed between you.
+114 [F] The hound staggers and drops, beaten. It still watches you warily.
+115 [F] Three times now you've laid it low. The hound rises slow, and this time it does not snarl. It has taken your measure.
+116 [F] The Devil Dog rises, shakes itself, and pads to your side. It's yours now, and the wasteland just got a good deal more dangerous for your enemies.
+117 [F] The Devil Dog woofs and gives its scarred tail a single wag.
+118 [F] The Devil Dog gives a wet, rattling cough and shakes its head.
+119 [F] The Devil Dog wheezes and pays you no mind. Its yellow eyes have gone dull.
+120 [F] The Devil Dog's legs give out beneath it. It looks up at you once, then goes still. The sickness has taken it.
+121 [F] The Devil Dog whines low, shudders, and stays where it is, too sick to heed you.
+140 [?] Devil Dog
+29001 [D] You tamed the Devil Dog.
+130 [F] [The Devil Dog's ears prick toward Kurisu. It gives a low whuff and falls into step at her flank, as if at an old command.]
+131 [F] [The war-dog circles Kurisu once, sniffs, then sits at attention, recognizing a Blackfoot hand from long ago.]
+132 [F] [A deep, contented rumble from the Devil Dog as Kurisu passes; old blood knows old blood.]
+133 [?] *The Devil Dog stops, hackles up, nose swung to the north, and lets out a long low whine.*
+134 [?] *The Devil Dog keeps drifting off the path, always north, toward the yapping hills, and looks back to see if you're following.*
+135 [?] *A scent crosses the wind and the Devil Dog goes rigid. A growl builds deep in its chest, part rage, part grief.*
+150 [?] *The Devil Dog paces easy at your side. The old wariness has gone out of its gait.*
+151 [?] *The Devil Dog leans its scarred weight against your leg and lets out a long contented sigh.*
+152 [?] *The Devil Dog lifts its head, meets your eyes, and gives its tail a slow wag.*
+160 [F] The huge hound melts back into the rocks before you can get within twenty paces. You'll have to track it to its ground first.
+161 [F] The dog's head snaps up. The reek of oiled metal and leather reaches it before you do, and it backs off, hackles rising. Come at it bare.
+162 [F] It catches the man-smell on you and shies away. You'll need to drown your own scent before it lets you close.
+127 [D] You get close enough to see it's wasting, with a dull coat and a tremor, but it won't hold still for a stranger.
+128 [D] It takes most of an hour and it costs you some blood, but you get the treatment into it. The tremor stills, the eyes clear. And then it simply leaves, out of the cave mouth and up the ridge, with no backward look. Somewhere out in the wastes there is now a very healthy, very dangerous dog that owes you exactly nothing.
+700 [N] It watches you. Its ears are pricked. It waits for the word.
+701 [P] Stay. Guard this spot.
+702 [P] Go on to the fort. Wait for me there.
+703 [P] [Scratch its ears and go.]
+704 [N] It drops onto its haunches, gives the ground one thump of its tail, and settles in to hold the spot. It will not move until you come for it.
+705 [N] The instant it sees you it is up and circling, whole body wagging. It thought you were never coming back.
+706 [P] Come on, then. With me.
+707 [N] It falls in at your heel and matches your stride. Its nose is already working the wind.
+708 [N] It wheels toward the fort road at an easy lope, throwing one look back over its shoulder to be sure you meant it. Then it is gone down the trail.
+709 [N] The great dog is stretched out in the shade of the fort wall. It lifts its head, thumps its tail on the packed earth, and pads over to lean its weight against your leg.
+710 [P] Come with me again.
+711 [N] It shakes itself head to tail and takes its place at your side, ready for whatever road comes next.
+712 [F] The great dog's hackles rise and it turns a low, warning growl on you, then, catching your scent, lets it die in its throat.
+713 [F] It sidesteps your shove with an offended snort, and gives you a look a dog has no business being able to give.
+714 [F] A short, sharp bark of complaint: *watch where you're shoving*, it plainly means.
+1700 [F] [The big hound looks past you at the crowd already at your heels, and does not come. It will not run at the back of a pack that big.]
+1701 [N] It gets up, looks past you at the crowd already at your heels, and lies back down. It will hold this spot until there is room at your side.
+1702 [N] It lifts its head and looks past you at the crowd at your heels. Then it lays its head back down on its paws. There is no room at your side for it.
+1710 [F/N] It sniffs at your hand, flattens its ears, and backs away. Whatever it smells on you, it wants no part of it.
+720 [Pd] Doggy stay. Guard.
+721 [Pd] Doggy go fort. Wait.
+722 [Pd] Doggy come! We go.
+### bhdominic |  =  | пол по прототипу: ?
+100 [D] You see a quiet man watching over the slaves.
+101 [D] You see Dominic, the slavemaster.
+102 [D] You see a brisk man barking orders at the slaves like a drill sergeant.
+110 [N] You need something? Make it quick. I've work to watch.
+111 [N] Back. What is it?
+29091 [N] The tribe's got a good word for you, and the tribe don't waste those. All right, you've earned a moment of my time. What is it?
+29092 [N] The tribe doesn't trust you, so neither do I. Whatever you're after, make it quick and don't get comfortable.
+29093 [N] I know your name. Everyone in the trade knows it. The devil the collar-men themselves step wide of. Say the word, and there's work here for a soul with no bottom to it. What do you want?
+29094 [N] Word travels the slave-roads, and yours travels ugly. Good. Soft hands don't move coffles. Talk.
+9843 [N] One of the bleeding hearts. Freein' what ain't yours, preachin' down at your betters. You're bad for the trade and worse for the tribe. Keep clear of my damn pens, and make it quick.
+300 [N] Boss. The pen's stocked an' the Legion's tribute goes out on time. You want the operation run different, you say how. Otherwise I keep it tight.
+120 [N] Serious buyers only. Stock's in the pen, the old Save-Mart, up the row. Caps or trade goods, and you don't mark the merchandise before it's yours. Look them over, then come see me.
+121 [N] We don't sell to damn sightseers. Get yourself a name in this business first, or take it up with the boss. Until then, keep clear of my pen.
+122 [N] Pen's dry just now. Craig's crews haven't hauled any back worth selling. Ride out with them if you want to speed it along.
+123 [N] Pen's full up. Craig's crews have been busy. Take your pick. Caps or trade goods, and you don't mark the merchandise before it's yours.
+130 [N] You bring me stock, alive, bound, and unspoiled, I pay fair for it. Come back when you've taken some. I don't buy bullshit stories.
+132 [N] The pen's holding a fair head of stock. Craig's crews keep it filled, and the raids you ride add to it. Bring more the same way. Alive, bound, unspoiled. Dead ones and runners earn nothing.
+133 [N] Let them go? A third of every haul through this pen goes north in a Legion coffle. Caesar's tithe, paid in flesh. Men, women, little ones, marched off to Dogtown's collars and never seen again. That's the boss's arrangement with Caesar, not mine to unmake. Take it up with Kurisu... if you've the throat for it.
+131 [N] I know what you are. The Emancipator. There's no trade here for your kind. Get the hell out of my sight, while walkin' out is still a choice you have.
+140 [N] I keep them fed and in line. Discipline, not cruelty. A dead slave earns nothing, and a beaten one works slow.
+150 [N] Not my call, and not yours. I keep them alive and working; where they go after is between the boss and the Legion. Caesar's men take their share off the top. The rest we sell or keep. You want that changed, go bend Kurisu's ear. Not mine.
+200 [P] I want to buy slaves.
+201 [P] I've got slaves to sell.
+202 [P] What's your work here?
+203 [P] These are people. Ever think of letting them go?
+204 [P] Nothing. I'll go.
+210 [P] [Continue]
+310 [N] The science-men up north. A whole coffle, standing order, delivered quiet. I'd heard stories about what Boulder wants bodies *for*, and I don't give a shit. One thousand caps covers the stock, the chains, and the drive north. They'll be alive and walking when they get there. After that, they're the geeks' arithmetic.
+311 [P] Here's a thousand. Alive and unhurt, those are the terms. They go to the east garage, at night.
+312 [N] (He counts your caps and calls a number down the pen line. Behind the wire, people stand up.) Done. They walk with the next drive north, three days, maybe four. Alive, unhurt, delivered quiet, like the contract says. Pleasure doing business with a serious buyer.
+313 [N] Contract's a thousand, flat. Stock, chains, and the drive north. Come back heavy or don't come back wasting my morning.
+320 [N] Ha. Ha. Habit. No collar made would hold you, an' no buyer'd bid. More's the pity, you'd outwork a whole coffle. You need something? Make it quick.
+321 [N] A ghoul. No market value. Buyers want years of labor, an' who knows how many you've got left in that hide. Relax; it means you're safe here. You need something? Make it quick.
+324 [N] I know that name. Quality work, if the stories are half true. Professional to professional, the pen's stock, prices, an' routes are open to you. What do you need?
+325 [N] I know you. The bleeding-heart son of a bitch from the stories. You'll find the locks here new an' the guards awake, emancipator. State your business an' keep your hands off my stock.
+29001 [D] You delivered the slaves to Boulder.
+500 [P] Actually... I want one for myself. To keep.
+510 [N] You've got all the stock one hand can drive. Work what you've got before you buy more mouths.
+511 [N] You're already dragging a full line behind you. Sell one, bury one, free one, I don't give a damn, but come back with a hand free.
+512 [N] Seven hundred caps a head, walking. That's the price for one you keep. Come back heavy or keep looking.
+513 [N] Seven hundred, then. Man or woman, your pick. I'll cut one out of the line.
+514 [P] A man.
+515 [P] A woman.
+516 [P] Never mind.
+520 [N] *He counts your caps and calls a number down the wire. One of them comes to stand at your shoulder.* Done. The collar's your problem now. Get it the hell out of my pen and don't bring it back complaining.
+521 [N] Nothing worth cutting loose for you right now. Come back when the crews have hauled more in.
+525 [P] Actually... I've got one of my own to sell back to you.
+526 [N] *He pays you.* Three-fifty. Back in the line it goes. You'll note I don't pay what I charge.
+527 [N] You're not leading anything I'd take back. Quit wasting my goddamn morning.
+29010 [N] I know your trade before you speak it. Anyone who's run flesh shows it in the shoulders. Rare, meeting one who worked the collars an' walked off free instead of into one. You've a welcome at this pen, so long as your coin's good an' your business stays quiet. What do you need?
+9810 [N] No. Listen to me. Don't stand about down here. Don't let anyone buy you a drink, don't carry anything for anyone, and don't be sleeping in this quarter after dark. Somebody will put a rope on you inside a week and I'll be expected to price you. I buy stock. I've never *made* any. That's all I've got left, and I'm not spending it on you. Go on. Go.
+9811 [P] Okay. Me go.
+9812 [Pd] Me go now.
+9820 [P] I'll walk a coffle out to the Legion.
+9821 [N] The Legion at Mars's Glory takes its tribute in flesh, and the tribe pays it. That keeps their Centurion off our backs. I need a driver who won't lose nerve or stock on the road. Deliver the coffle, come back, get paid. Which drive?
+9822 [+/P] Mars's Glory: a coffle for the Legion. ~
+9826 [+/P] caps,
+9827 [+/P] days,
+9828 [+/P] % risk.
+9829 [P] Not this time. [Back.]
+9830 [N] Good. They're chained and counted. The count is yours now, and the Legion counts again at the gate. Every head that walks in is caps in your hand. Lose one and it comes out of your pay. Move them!
+9831 [P] [Head out with the coffle.]
+9832 [N] That string's not fit to drive. Half of them wouldn't make the first damn ridge. Pick another.
+9833 [P] Let me look again.
+9834 [N] Back already? That coffle's still out. Come find me when it's had time to reach Mars's Glory and you've turned for home.
+9835 [P] [Step back.]
+9836 [N] Every head delivered, counted clean at the gate. The Centurion's satisfied and so am I. Your pay, driver.
+9837 [N] Short. Lost a few on the way, died on their feet or bolted into the dark, and the Legion pays on what arrives. So do I. Here's your cut of the count that made it.
+9838 [N] Hell of a bad drive. Most of that string never reached the gate, and the Centurion doesn't thank me for an empty coffle. I pay on delivered heads, and there were few. Thin pay for thin work.
+9839 [N] Nothing reached the Legion. Not one head. Do you know what the hell that costs the tribe, what the Centurion does when the tribute doesn't come? There's no pay for a coffle that vanished on the road.
+9840 [N] Don't insult me. That coffle came up short and no raider did it. You sold them off the string and pocketed it, or worse, you cut them loose. Either way you robbed the tribe and made me a liar to the Legion. You'll not drive for me again. Go.
+9841 [P] I'll take another drive.
+9842 [P] Okay, that's all.
+9844 [N] Pen's too thin to make a coffle. Eight head or no drive; I'll not march half a string down the road. Come back when Craig's crews have hauled more in.
+330 [N] You've the name for it, and the stomach, or you wouldn't be standing in my pen. I can use another set of hands in the trade. Your name gets made out in the waste. Take them alive, keep them breathing. The paying work's the coffle drive, walking stock north to Caesar when the Legion's buying. Want in?
+331 [P] I'd like you to take me on.
+332 [P] Hm, not the work for me.
+333 [N] You're one of the trade now. Names are made in the waste. Take them alive out there. The coin's in the coffle drive north, when Caesar's buying. What is it?
+334 [?] [Put in a shift at the pen.]
+335 [?] [Haggle the day's cut first.]
+336 [P] Who's worth taking?
+337 [N] Then you're in. Bring them in breathing and you'll do well enough. Cross me, and you'll learn I keep my own kind in line the same as the rest.
+338 [P] Understood.
+339 [?] You've earned a pen of your own, then. It'll turn a profit whether you're standing over it or not. Discipline doesn't take days off. Come collect your take when it suits you.
+340 [?] Shut it down, then. The stock gets sold off with the next drive.
+341 [N] Slaves, peasants, tribals, anything that walks and works. Take them alive out there; that's your name in the trade. A corpse fetches nothing from me. And mind, the trade costs you something the caps won't buy back.
+342 [P] I don't just want to buy. I want to work the trade.
+343 [?] [A clean day: a full block sold, a coffle moved out on time. Dominic pays you your cut and nods. Work like that travels.]
+344 [?] [A solid shift at the pen. He pays your cut and marks the tally.]
+345 [?] [A slow day: stock balky, buyers thin. He pays out little.]
+346 [?] [It goes wrong: a head slips the wire, a buyer walks sour. A bad day at the pen costs you more than caps; a slaver with a loose reputation gets no stock.]
+347 [?] The day's work's done. Stock's fed, the drives are out. Come back tomorrow.
+348 [?] [Keep at it.]
+349 [?] You drive a hard bargain. Talked the day's cut up
+350 [?] percent. Now go earn it.
+351 [?] Talk terms when you've a name in the trade, not before. Put in the work first.
+29090 [N] Fast, nothing lost, an' days ahead of the count. That's what I pay extra for. Your pay. And the bonus.
+152 [N] Closed. Leader's word. The tribe trades water now. I priced people for twenty years because somebody had to be good at it. Turns out barrels stack easier, and none of them look at you. Water's at the trading post. See Cortijo.
+153 [N] Double drives, double tribute, pens built out. Leader's orders. I used to know the heads in here by face. Now it's arithmetic. You need something? Be quick. The count doesn't keep itself.
+7100 [P] I don't take orders from a flesh-peddler.
+7101 [N] You'll take them from a collar, you keep that tone. Good back on you. You'd fetch a fair price. What is it?
+7102 [P] Business, then.
+7103 [P] Nothing. Just came to see what scum looks like.
+7104 [P] Discipline? Bet you whip 'em just to feel big.
+7105 [N] A whip's a tool. So's a tongue. Use yours on me again and I'll price you by the pound.
+7106 [P] Coward. You hide behind Kurisu and Caesar both.
+### bhfgate |  =  | пол по прототипу: ?
+100 [D] You see a Blackfoot warrior standing guard at the cave mouth.
+101 [D] You see a tribal with a spear, posted at the mouth of the cave. His gaze tracks everyone who comes near.
+110 [F] Hey! Wait! I want to ask you something!
+111 [F] You're a tribe friend!
+112 [?] Sorry, you're not allowed in the cave.
+113 [?] This cave is off-limits to you.
+114 [?] No wastelanders allowed in the cave.
+115 [F] Thanks again for your help.
+116 [F] I've said all I'm gonna say to you.
+### bhfhands |  =  | пол по прототипу: ?
+100 [D] You see a Blackfoot hunter lying on his back, one leg splinted and useless.
+101 [D] You see Fast-Hands.
+102 [D] You see a wiry Blackfoot hunter with knife-callused hands, pinned down by a broken leg.
+110 [N] Hello. I'm Fast-Hands, one of the Blackfoot hunters.
+111 [N] Hello again.
+112 [N] Packleader! I'm Fast-Hands, one of the Blackfoot hunters.
+113 [N] Hello again, packleader!
+120 [N] I broke it in a fall.
+121 [N] I was climbing while on a hunt, and I fell and broke it.
+122 [N] The Daughter won't fix it. She says I don't respect the goddess. I'm afraid I won't be able to walk when the bone heals.
+123 [N] The Daughter of Hecate won't help me because she says I haven't shown proper respect for Hecate and the spirits. I'm really afraid that the bone's not going to heal right and I won't be able to walk.
+124 [N] Normally I'd say no to an idiot who wanted to fix a broken leg, but I'm desperate. Go ahead, you fix.
+125 [N] Uh ... okay, packleader, if you think you can help ... go ahead, you fix.
+126 [N] If you can help, go ahead.
+127 [N] Arrrgh, that hurt like hell! But the pain does seem to be going away. Thanks, I hope you fixed it.
+128 [F] My leg is healed! I found these plants for you. I think the Daughter uses them for healing. Thank you for your help.
+129 [N] Hello! I wanted to give you these plants for your help with my broken leg. It is fully healed! I don't know what the plants do, but I think the Daughter uses them for healing.
+141 [N] You set my leg, an' I'll not forget it. I can walk, at least. But it knit crooked... I'll never run down a deer again. Still. Better a limping man than a bedridden one. My thanks, healer, such as they're worth.
+130 [N] And what did she say?
+131 [N] What? I knew it! That bitch!
+132 [N] Whatever works to get my leg healed is fine with me. Thanks.
+133 [N] I won't apologize to her! She is supposed to take care of us, not let us turn into damn cripples!
+134 [N] You wouldn't hit me! I can't fight back like this! You ... fine, I'll apologize in the morning. Now go away.
+135 [N] Wha ... but packleader, you can't ... uh ... fine, I'll apologize in the morning. Now go away.
+136 [N] You're right. I'll apologize to her tomorrow. Now, how can I say this without losing face in front of the rest of the tribe....
+200 [Pd] What wrong with you leg?
+201 [P] What's wrong with your leg?
+202 [Pd] Me know about you and Daughter.
+203 [P] I know what's going on with you and the Daughter of Hecate.
+204 [Pd] Let me fix leg! Me good doctor!
+205 [P] Let me fix your leg for you. I'm good at tending breaks.
+206 [P/Pd] Goodbye.
+207 [Pd] Why no fix leg? Leg looks bad.
+208 [P] Why hasn't your tribe's healer fixed it yet? It looks pretty bad.
+209 [Pd] Me go talk to Daughter for you.
+210 [P] I'm going to talk to the Daughter and see if I can clear this up.
+211 [Pd] No move. Will hurt.
+212 [P] Hold still. This will hurt....
+213 [Pd] Me not ready. Me come back later.
+214 [P] I'm not ready to fix your leg yet. I'll come back later.
+215 [Pd] Xander root and broc flower! Thanks! Welcome! Goodbye!
+216 [P] Xander root and broc flower, yes, I can use these. Thanks, Fast-Hands. I'm glad I could help. Goodbye.
+217 [Pd] She told me you and she do sex. Then you stop sex with her. She upset.
+218 [P] She told me about your affair. This isn't about offending the goddess, this is about you being an asshole and her feelings are hurt.
+219 [Pd] Me play trick on her, she promise to help you in the morning.
+220 [P] Let's just say that I found a way to convince her to help you. She'll be here in the morning.
+221 [Pd] She say she fix leg if you say sorry.
+222 [P] She said she'd fix your leg if you apologized.
+223 [Pd] You say you sorry or me hit you in face.
+224 [P] You apologize to her or I'll beat the shit out of you, asshole. Just apologize to Hecate in front of everyone, the daughter will accept that as an apology to her.
+225 [Pd] You no be stupid. She want to help. You say sorry, everything okay. No sorry, you never walk.
+226 [P] Don't be stupid. She's willing to help you. Just apologize and you'll be able to hunt when your leg heals right. If you don't, you probably won't walk again.
+230 [P/Pd] [Continue]
+29001 [D] You set Fast-Hands' broken leg.
+29002 [D] You agreed to train Fast-Hands' son.
+240 [N] Listen to you. Standin' over a man on his back, tellin' him to crawl to the woman who put him here. I got one thing left, an' it ain't my leg. Say that word to me again an' I'll drag myself out to the Ravines an' die with it whole.
+300 [N] You see this leg? Useless as hell to me on a hunt now. But the game's still out there. If you've the legs I don't, I'll teach you what I know: how to drop a beast clean and take its skin whole, how to work a hide soft into leather. Then come work my lines and I'll pay you the day. Want to learn the trade?
+301 [P] Can you teach me the trade?
+302 [P] Maybe later.
+306 [N] You've the trade in your hands now. Drop your game, tan your hides. That's your name growing, out where nobody pays you for it. And there's always a day's work on my lines if it's caps you're after. What is it?
+307 [P] Okay. What's worth hunting?
+308 [N] [He walks you through it: where to cut, how to pull a hide without tearing it.] There. Now any beast you put down out there, its skin is yours, and the leather you make builds your name. Come work my lines when you want caps.
+309 [P] Right.
+314 [N] Let's see... brahmin for the leather, radscorpion if your hands are steady enough for the tail, gecko for the good pelts. Take the hide off every one you drop, and tan what you can. A careful hand skins cleaner. The more you know the country, the better the pelt.
+315 [P] That leg's got you grounded. Could you teach me to work the country in your place?
+316 [P] Run your lines for the day.
+317 [N] [A banner day on the lines: the sets full, the hides prime.] Hah! I couldn't have worked it better on two good legs. Take the extra; you earned it.
+318 [N] Good day's work. The hides are clean and the caps are yours.
+319 [N] Lean day. The country was quiet. Still, you kept your hand in. A little something for the trouble.
+320 [N] A bad day out there: a sprung set, a catch lost to the scavengers. Yeah, it happens. Word gets around when it does; shake it off and work it back.
+321 [N] You've worked my lines out for today. Let them rest, come back tomorrow.
+322 [P] Haggle the day's rate first.
+323 [+/N] Sharp. Fine:
+324 [+/N] % more on the day's catch, and not a cap over.
+325 [N] Slow down. A day on the lines is a day's pay. Earn a name first, then we'll talk terms.
+326 [P] [Set a big-game hunt.]
+327 [N] [Days later you drag it back, its pelt worth a season's caps.] That, stranger, is a Master Trapper's kill. They'll speak of it round the fires.
+328 [N] Good hunt. The big game came to the set, and you brought it down. Caps and a name well made.
+329 [N] A lean hunt: the beast was wary and the outfit's mostly spent. You keep a little of it back.
+330 [N] The damn snare sprang the wrong way, then. A wounded beast is worse than none. Lucky you walked back. Costs you the outfit and a little standing.
+331 [N] A hunt like that wants outfitting: bait, traps, hands to carry. Come back when you can cover it.
+332 [N] You've set your hunt for today. A beast that size doesn't come twice in a day; rest and go again tomorrow.
+340 [Pd] You got kid? Me teach him hit things.
+341 [P] You've been staring at that boy by the fence post for an hour. Say it.
+342 [Pd] Boy good now. Me teach him.
+343 [P] I think your son can handle himself now. We should talk about that.
+344 [N] You put my leg back together, so I'll not go dancin' round it. I can't stand up. A man who can't stand up can't teach his boy to fight, and that boy is *ten*, and this valley eats boys who can't fight. Merrin won't. Garun's a smith. Craig would take him gladly and I'd sooner drown him myself. Train my son how to fight your way, stranger. Whatever your way is.
+345 [N] That's my boy on the fence post. He's been at it *wrong* since first light, and I can't get up to show him. Merrin won't teach him. Garun's a smith. Craig would take him tomorrow and give him back a raider. You walk like somebody who's come out the far side of a few things. Train my son how to fight your way, stranger. I'm not in a position to ask nicely.
+346 [Pd] Me teach him good.
+347 [P] Well, all right. I'll teach him.
+348 [P] Find someone else.
+349 [N] Fence post. West side. He's called after my father, but the camp just calls him the boy. One thing. Teach him *your* way, not mine, not what you think a Blackfoot ought to be. He'll copy whatever you actually are, for the rest of his life. Go on.
+350 [P] I'll be back.
+351 [N] I heard it. Every day. Bang, and a pause, and bang, and the boy laughin'. You'll notice I'm not sayin' thank you. I asked for your way and you gave him your way, and I've no right to be sour about it. He can feed himself with it. He can keep himself alive with it. That's what I keep tellin' myself, and one of these days I'll believe it. Take these. Take the caps too. We're square.
+352 [N] I heard it happen. Lyin' here in the shade where I couldn't see a damn thing, listenin' to my son learn the old way from a stranger. Thirty years I put into these hands, and a boy picks it all off you in three days. *He works a knife out from under the blanket and holds it out, handle first.* This was my father's. // It should've gone to the boy from me. It goes to the boy from *you*, one day, and that's near enough. Take the caps. And come back through. He'll want to show you.
+353 [P/Pd] I will.
+7500 [Pd] You leg bad. Me hunt for you?
+7501 [Pd] No. Me no teach boy.
+7502 [Pd] Okay. Me go teach boy.
+7503 [Pd] Me learn hunt. Show me.
+7504 [Pd] Me go work traps today.
+7100 [P] I'm not taking hunting lessons from a man flat on his back.
+7101 [N] I skin with my hands, not my legs, an' my hands work fine. Yours look soft. Your loss.
+7102 [P] Fine. Tell me about the trade.
+7103 [P] Your caps aren't worth the mud on my boots.
+### bhgarun |  =  | пол по прототипу: ?
+100 [D] You see an older Blackfoot working at a cluttered weapons-bench.
+101 [D] You see Garun the Spearsharpener.
+102 [D] He's a stooped old craftsman at a bench buried in blades and rusted guns.
+110 [N] You've come to the right forge, traveler. Garun's the name. I make spears, knives an' bows, an' I'll mend damn near anything short of a broken heart. What do you need?
+111 [N] Back again? The bench never empties, so make it quick. What do you need?
+112 [N] Ah, my teacher returns. The tribe's turnin' those out now, slow but sure, an' it's your doin'. What'll it be?
+300 [N] Boss. Never thought I'd take orders from an outsider, but the tribe chose *strong*, an' that's the only law this place ever kept. My forge is yours. What do you need armed?
+120 [N] Blades, bows, an' honest repairs. Coin talks loudest 'round here. You buyin'?
+121 [N] For a friend o' the tribe, I'll not gouge ya. Have a look at what's on the bench.
+122 [N] Dull spear? Hand it here. ...There. Sharp enough to shave a Brahmin. Nothin' fancy, but it'll bite.
+123 [N] This was a carpenter's shop once. My father's hands built most of the tents in this village. Now I keep the tribe in spearheads an' arrows, an' patch up whatever the raiding drags home. Honest work, mostly. More than most here can say.
+130 [N] Guns? I know wood an' bowstring an' a good edge, not firing pins an' powder. The tribe near forgot the trick of 'em; our old rifles rusted to junk years back, an' nobody left knew how to bring 'em round.
+131 [N] You'd teach *me*? Ha! I'm an old dog, but I never yet turned down a new trick. Zip guns, bullets, you show me how, an' slow as I am, I'll arm this tribe in time.
+132 [N] You know guns, do ya? ...Naw. I can see plain you don't know a firing pin from a tent peg. Come back when you know your way round a gun, an' we'll talk.
+133 [N] Well, I'll be damned. It works. It actually *works*. Don't ask me for anything fancy, but I can make these now. An' bullets besides. The Blackfoots won't be huntin' with spears much longer.
+134 [?] This is the bench. Warriors drop their broke guns in that box, an' I get to 'em between jobs. Never empties, but a man's got to eat. What do you need? A gun made, some bullets loaded, or... somethin' that needs proper tools?
+135 [?] A gun, aye. A crude zip gun I can knock together from scrap an' spit. Fires, mostly, if you keep her clean. A *real* pistol, now... that I'd need proper tools for. What'll it be?
+136 [?] There, one zip gun, built off the scrap Craig's crews dragged home. Cheap, since the tribe's parts did a lot of the work. Keep her clean or she'll jam.
+137 [?] No scrap worth the name on hand. Had to buy the parts in. Costs you more, but here she is. One zip gun. Mind you keep her clean.
+138 [?] You're short. Come back when your purse is heavier. I don't work for promises.
+139 [?] Bullets I can do, now you've shown me how. Ten-mil, armor-piercin', two dozen to a box. Fifty caps the box. How many you want?
+160 [?] Two dozen ten-mil. Don't spend 'em all in one fight, eh?
+161 [?] Now *that* I can do proper, with the tools you brought me. Hand me a busted zip gun an' a hundred caps, an' I'll strip her for parts an' build you a real ten-mil pistol off the bones. You got one to spare?
+162 [?] There. A proper ten-mil, near enough, dragged out of that junk. *That's* what real tools'll do.
+163 [N] You see what I'm workin' with? Junk mendin' junk. If you ever turn up a real multi-tool out there in the ruins, bring it to me. With that in my hands I could do *real* work. Arm this tribe with more than zip guns.
+164 [N] Is that a *multi-tool*? A real one? By the bones, traveler. Give it here, give it here before I start beggin'.
+165 [N] This. *This* is what I've been missin' for twenty years. No more zip guns an' prayers. Real pistols. Real rifles, given time. You've re-armed a whole tribe today! I'll not forget it. Nor will they.
+166 [?] One ten-mil pistol, built off the tribe's own scrap. A real gun, not a zip-gun prayer. She won't let you down.
+167 [?] No scrap to spare, so you're payin' for every part, but she's worth it. One proper ten-mil pistol. Real tools, real gun.
+140 [N] Well, after a day at this bench, nothin' cuts the ache in these hands like a stiff drink. An' it's damned hard to come by out here. You ever turn up a bottle you don't need... I'd not forget the kindness.
+141 [N] Now *that* is a sight for sore eyes. You're alright. I'll knock a bit off my prices for ya, an' gladly.
+150 [N] Look at this pile. The warriors in the tribe all want their blade mended yesterday, an' I've but the two hands. If you know your way round a repair, I'd not turn away help.
+151 [N] By the bones. We got to the bottom of it. I've not seen bare wood on this bench in a month. My thanks. Take a discount for the sweat.
+152 [N] No offense meant, but you'd only slow me down an' cut yourself on somethin'. Best leave the fiddly work to hands that know it.
+200 [P] Who are you? What is this place?
+201 [P] Let's see your wares.
+202 [P] You should be making guns for the tribe.
+203 [P] You look like a man who could use a hand.
+204 [P] Goodbye.
+210 [P] Sharpen my spear.
+211 [P] [Look over his wares.]
+220 [P] Well, what if I showed you how?
+223 [P] [Spend the day teaching him gunsmithing.]
+221 [?] Make me a gun.
+222 [P] Maybe later.
+225 [?] I need bullets.
+226 [?] Can you rebuild a busted gun into a real one?
+227 [P] What can you tell me about those tools you're missing?
+228 [?] A crude zip gun.
+229 [?] A proper 10mm pistol.
+233 [?] [Buy a box of 10mm AP. 50 caps.]
+234 [?] [Hand him a zip gun to rebuild. 100 caps.]
+235 [P/Pd] [Give him the multi-tool.]
+230 [P] Here, have a drink, on me.
+231 [P] Let me help you catch up on the work.
+232 [P] Hm, anything else you're short of?
+153 [N] Good to see you. We make our own guns now, trade honest steel for what we need. Even the scrap Craig's crews drag back, I melt into something *useful* instead of chains. Give it time and we won't *need* to raid. That's the dream, anyway.
+154 [N] You. ...I taught them the gun, and I'll tell you true. I lie awake wondering if I damned us. Craig's raids swell, the pens fill, and my rifles just make his raiders deadlier. We're not becoming traders, friend. We're becoming a better breed of wolf.
+240 [P] [Continue]
+241 [P] Let's talk about something else.
+310 [N] By the fires. You know how long I've wanted to build for a frame like yours? A spear for you'd be a *lance* for anyone else. Garun's the name. I make spears, knives an' bows, an' for you, friend, I'll make 'em *big*. What'll it be?
+311 [N] Burn-scarred worse'n mine, an' still working. I can tell by the calluses. You an' me both know tools, then. Garun's the name. I make spears, knives an' bows, an' I'll mend damn near anything short of a broken heart. What d'you need?
+29001 [D] You taught Garun to make guns for the tribe.
+9810 [N] Aye. Working hands. Nowt wrong with folk who do their talking with those. The clever mouths in this village could not true a shaft to save their skins. Sit if you like, or tell me what you need.
+9811 [P] Me look at things you make.
+9812 [Pd] Me want see things.
+9813 [P] Make my stick sharp.
+9814 [P] Here. You have my drink.
+9815 [P] You thirsty? Me got drink.
+9816 [P] Bye.
+9820 [Pd] Me ask other thing.
+168 [N] You've the trick of it yourself now, zip guns an' ten-mil rounds. Set up at the bench there, or your own kit, an' build what you need. Ready-made iron I keep in stock besides, if you'd sooner buy than build. An' when you turn up that proper multi-tool, we'll do *real* work.
+169 [N] You know the trade, an' now the bench can back it. Real ten-mil pistols, not just zip-gun prayers. Build what you need, traveler; strip a busted zipper down to its bones for a proper gun if you've one to spare. Or take ready-made from my stock.
+29040 [P] Could use a hand at your bench, if you've work going.
+29041 [N] A trained pair of gun-hands? Bless the spirits. The bench never empties an' my back ain't what it was. Pull up a stool. Do honest work, take honest coin, an' I keep a little for the parts an' the roof. Deal?
+29042 [N] You know guns? Truly know 'em, not just how to point 'em? I've more broke iron than one old man can mend in a season. Sit, work a shift, an' I'll pay you fair for what you turn out. Ruin a piece an' it comes off your cut, mind.
+29043 [P] [Sit down and work a shift.]
+29044 [P] Let's settle my pay first.
+29045 [P] Ah, never mind.
+29046 [N] Now *that's* a job. Tight an' true. Folk'll ask who mended this an' I'll send 'em lookin' for you. Here's your share, an' gladly.
+29047 [N] *He pays you.* Good mendin'. That piece'll shoot straighter'n it did new. Come back when the bench calls.
+29048 [N] *Something snaps under your hands.* Ahh, hell... that was a warrior's piece, that. Now I've got to tell him, an' it's my forge's name that wears it, not just yours. Slower, traveler.
+29049 [N] That's the paying work done for the day. The rest is just makin' filings, an' a tired hand spoils good steel. Go on. The broke iron'll keep till mornin'.
+29050 [N] Quiet shift. Did a little mendin', a little filin', made some coin. Most of the trade's days like this.
+29051 [N] Ha! Haggle? Make a name first, pup. Then you can name your price. For now you take what I offer an' you're glad of the stool.
+29052 [+/N] Aye, fair. I'll add
+29053 [+/N] percent to your cut this shift. A smith who can talk's worth a touch more'n one who only files. Now to it.
+170 [N] Look at that an' weep. The warriors in this tribe want iron, an' what've they got? Spears an' hand-me-down zip guns older'n me. Twenty working pieces. Beg 'em, buy 'em, pry 'em off dead raiders. Bring 'em to *this* counter an' the tribe won't forget it.
+171 [+/N] That's
+175 [+/N] toward the twenty. Keep 'em coming.
+172 [N] Twenty. *Twenty*, an' they all fire. The warriors drew lots for 'em this morning like it was a festival. The tribe don't forget, stranger. Here's the purse they voted you, an' my hand with it.
+173 [N] Junk, broke, or too damn fancy to feed. Bring me somethin' a warrior can *load*.
+205 [P] [Hand him a gun from your pack.]
+206 [P] Could the tribe use more guns?
+207 [P] Okay, that's all for now.
+174 [N] Another one? One good tool on this bench was a gift. *Two* is a trade. Hand it over.
+176 [N] This here's the best thing on my bench. But a smith works with two hands, an' one tool means half of everything twice. Find me its twin an' I'll make this tribe *real* guns. Not zip guns. Guns.
+177 [N] Sixty years I made do with a bent spike an' a rock. It's a start. A good start. Bring me *one* more an' I'll stop makin' do. I'll start makin' *guns*.
+9817 [P] Tribe need guns?
+9818 [Pd] Me got gun. For tribe.
+7500 [Pd] Me got tool. For you.
+7100 [P] Less talk, more sharpening.
+7101 [N] Ha! Talk's free. Sharpenin' costs. Keep that tongue waggin' at my bench an' it'll cost you extra.
+7102 [P] Honest? You make the spears that drag kids off in chains.
+7103 [N] A spear don't ask whose hand it's in, an' neither do I. You came to my bench to preach, or to buy?
+7104 [P] I've seen better junk in a ditch.
+7105 [P] No guns? Grandpa, it's not the Stone Age anymore.
+7106 [N] Stone Age, aye. This old stone kept the tribe in spearheads while the rifles rotted. Mind your tongue near the sharp end, pup.
+7107 [P] Two hands? Grow a third. Or get a better job.

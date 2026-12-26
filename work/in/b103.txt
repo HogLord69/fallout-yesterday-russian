@@ -1,0 +1,443 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Anson=Энсон; Back=Назад; Black=Чёрное; Book=Книга; Box=Коробка; Brother Amasa Lund=Брат Амаса Лунд; CONTROL=УПРАВЛЕНИЕ; COPY=КОПИЯ; Caulwell=Колвелл; Cinch=Чинч; Doc Lane=Док Лейн; Don't=Не пасс; Even=Чёт; Fire=Огонь; Good=Хорош; Ivan=Иван; Jeremiah Rigdon=Иеремия Ригдон; Jude=Юд; Leave=Выйти; Long=Долгое; Marianne=Марианна; Men=Мужчины; More=Далее; Mormon=Мормон; Murder=Убийство; Rest=Отдых; Ruth=Рут; Ryan=Райан; Stand=Стойка; Start=Старт; Tank=Бак; The=Автомобиль; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### jrlanhng |  =  | пол по прототипу: ?
+100 [D] You see a hanged man on the gallows.
+101 [D] You see Doc Lane hanging from the gallows, the price of the lie you told Anson.
+102 [D] Doc Lane's body sways in the wind. He never stole from Anson. You made sure the town believed he did.
+103 [D] The rope creaks. Leave him be.
+### jrleak |  =  | пол по прототипу: ?
+101 [D] You see a patched, watertight section of the plant. No more drips.
+103 [D] This one's already been patched.
+104 [D] The patch won't hold. Water keeps finding a way through. You'll have to try again.
+110 [D] You cut out the corroded section, fit a new length of pipe, and seal the joints. The pipe holds.
+111 [?] You strip and reseat the shutoff valve. It bites down clean now. Not a drop escapes when it's closed.
+112 [?] You grind out the hairline cracks and weld them shut. The vat wall is sound again.
+120 [D] You see a length of old, corroded pipe. Water sprays from a split seam.
+121 [?] You see the filling-station shutoff valve. Even closed, water dribbles into the dirt.
+122 [?] You see the great storage vat. Fine cracks web its side, weeping water.
+130 [D] This pipe is more rust than steel. A patch and a new section would stop the leak.
+131 [?] The shutoff valve never fully seats. Worn packing, most likely. Strip it and reseat it and it'll hold. Mechanic's work.
+132 [?] The storage vat is structurally fine but crazed with hairline cracks that weep away the town's water. Grind and weld. Mechanic's work.
+140 [D] The fitting's sheared off inside the line. What's left in there is past patching by hand. That section would have to come out whole.
+141 [?] The valve stem's snapped off inside the body. No hand repair will close this one now.
+142 [?] The weld's torn the crack wide open along the seam. That wall is past grinding and patching now. It would take a whole new plate.
+### jrleech |  =  | пол по прототипу: ?
+100 [D] You see a radioactive leech.
+101 [D] You see two feet of slick muscle with a drill-bit mouth, glowing faintly where it has fed.
+### jrleewat |  =  | пол по прототипу: ?
+100 [D] You see black, still water. You'd rather keep your boots dry.
+101 [D] Wet concrete and a tidemark of scum where the water used to stand.
+102 [D] Black water. You know what's in it now.
+103 [D] The waist-deep water is the color of weak tea. It hasn't moved in years, but something in it does.
+110 [D] Fat, banded leeches the length of your forearm drift just under the black water. You'll want to pick your footing carefully down here.
+111 [D] You're three steps in before something clamps on. You tear it loose, and the arm goes numb where it held you. Your Pip-Boy's counter ticks up a little.
+112 [D] The leeches are on you all at once, latching through your clothes. You wade clear and pull them off one by one. Your Pip-Boy's counter climbs, and keeps climbing after they're gone.
+113 [D] You take the long way around the deep water.
+### jrmarcl |  =  | пол по прототипу: ?
+110 [D] You see a badly beaten woman lying on Doc Lane's cot.
+111 [D] You see Marianne. One eye is swollen shut and her lip is split. Anson made an example of her.
+700 [N] You. Of course it's you. He knew the moment you walked out my door. Came in still smilin', said a girl's gotta learn what she costs. Doc Lane can't set a bone, but he's got laudanum. So there's that.
+701 [N] You promised. You looked me in the eye in that little room and you *promised*. I told you the truth because I thought... never mind what I thought. Get the hell out.
+702 [P] I'm sorry, Marianne.
+703 [P] You brought this on yourself.
+704 [P] Will you be all right?
+705 [N] Sorry's a cap short and a day late, sugar. But... yeah. I'll mend. Go on.
+706 [N] Then we're done. Go on, get!
+707 [N] Hm, Doc says the ribs'll knit. The rest of it... I've had worse from better men. I'm not going anywhere now, though. Anson, the bastard, made sure of that.
+910 [Pd] You hurt. Me sorry.
+210 [P] Goodbye.
+### jrmarian | Marianne = Марианна | пол по прототипу: ?
+100 [D] You see one of Anson's prostitutes.
+101 [D] You see Marianne.
+102 [D] You see a cute young woman down on her luck.
+105 [D] You frisk Marianne and turn up a twist of paper. Anson's product, skimmed from his stash. That's the proof you needed.
+106 [D] You come up empty this time.
+107 [F] [Marianne sees you and bolts for her room, locking it behind her. Not tonight.]
+108 [F] [Marianne is rifling through Anson's stash. Sneak in close and confront her.]
+110 [D] You see a badly beaten woman lying on Doc Lane's cot.
+111 [D] You see Marianne. One eye is swollen shut and her lip is split. Anson made an example of her.
+700 [N] You. Of course it's you. He knew the moment you walked out my door. Came in still smilin', said a girl's gotta learn what she costs. Doc Lane can't set a bone, but he's got laudanum. So there's that.
+701 [N] You promised. You looked me in the eye in that little room and you *promised*. I told you the truth because I thought... never mind what I thought. Get the hell out.
+702 [P] I'm sorry, Marianne.
+703 [P] You brought this on yourself.
+704 [P] Will you be all right?
+705 [N] Sorry's a cap short and a day late, sugar. But... yeah. I'll mend. Go on.
+706 [N] Then we're done talkin'. Go on, get!
+707 [N] Well, Doc says the ribs'll knit. The rest of it... I've had worse from better men. I'm not going anywhere now, though. Anson, the bastard, made sure of that.
+910 [Pd] You hurt. Me sorry.
+200 [N] Hey there, handsome. I'm Marianne. Looking for a good time?
+201 [N] Hey, sister. I'm Marianne. You stuck in this hole, too?
+202 [P] I'm *always* looking for a good time.
+203 [Pd] Me like good time! Gimme!
+204 [P] No, just passing through. Why do you ask?
+205 [Pd] Me not stuck in hole!
+206 [P] I found some of Anson's drugs in your room.
+207 [Pd] Me find drugs in your room.
+208 [P] I'm helping Anson track down the thief who's been robbing him. You know anything about that?
+209 [Pd] Me look for person who steal from Anson. You know stuff?
+210 [P] Goodbye.
+230 [N] Hey again. You need my services?
+231 [N] Hey again. You're *still* here? If I were in your place, I'd be long gone from this damn place.
+232 [P] Yes, I do.
+233 [Pd] Me need sex.
+234 [Pd] Nope. Why?
+260 [N] 25 caps for a Jericho Special, 50 for a Round the Wasteland.
+261 [P] The Jericho Special sounds good.
+262 [Pd] Me want Jericho Special.
+263 [P] Round the Wasteland, baby.
+264 [Pd] Me want to go Round Wasteland.
+290 [N] You're lucky. Me, I made one gamble too many and got myself in debt to some real bastards. They ended up selling me to Anson.
+291 [P] Oh. You're a slave?
+320 [N] Uh... okay. What I meant is that you're free, and can leave when you want. I'm not.
+321 [Pd] You be slave?
+350 [N] Indentured servant, actually. Well, I'm pretty much a slave, but if I pay off my debt to Anson, I'm a a free girl.
+351 [P] Maybe I could pay off your debt.
+352 [Pd] Maybe me pay your debt?
+380 [N] Ha! I wish it was that easy. No, Anson says it's *my* debt, and he says I have to work it off lying on my back like an "honest" woman.
+381 [P] How much for your "services"?
+382 [Pd] Me want sex.
+383 [P] Life's a bitch. Good luck.
+384 [Pd] Life hard. Me go now.
+410 [N] What the hell are you doing searching my room? And, uh, besides, I have no idea how those got in there.
+411 [P] Maybe I'll just tell Anson where I found these and let him decide who's telling the truth.
+412 [Pd] Me tell Anson, then. He know you be liar.
+413 [P] Oh, sorry, my mistake. Goodbye.
+414 [Pd] Oh, okay. Goodbye.
+440 [N] No, wait! I admit I stole the drugs, but it was only so I could raise money faster so I can buy my freedom from Anson. I don't want to be a whore anymore! Please - don't tell him.
+441 [P] All right, I won't tell Anson it was you.
+442 [Pd] Me not tell Anson it you.
+443 [P] What will you give me to keep quiet?
+444 [Pd] You gimme something and me be quiet.
+445 [P] Too bad. I'm telling him anyway.
+446 [Pd] Me tell him anyway.
+470 [N] Oh, thank you, thank you, thank you! I promise I won't steal from him anymore!
+471 [P] Sure. So long.
+472 [Pd] Be good. Bye.
+500 [N] Nooooooo!
+501 [P] [END]
+530 [N] I don't have much... except my savings. Please, I need that money to buy my freedom!
+531 [P] Forget it. I won't tell Anson anything.
+532 [Pd] Me change mind. Me not tell Anson.
+533 [P] Hand over all the money or I'm telling Anson everything.
+534 [Pd] Gimme money or me tell on you.
+535 [P] Well, I won't take your savings, but I'm still going to tell Anson about you.
+536 [Pd] Okay, me not take money, but me still tell on you.
+560 [N] *sniff* Fine. But you'd better keep your promise not to turn me in!
+561 [P] Thank you, Marianne.
+562 [Pd] Tank, Marianne.
+590 [N] Nope, not a thing. Look, I've got customers waiting.
+281 [P] You went stiff the second I said "thief," and your hand drifted to that lockbox without you even noticing. It's you, Marianne. Anson's missing goods are somewhere in this room.
+282 [N] That so? Awful big words for somebody standing there with empty hands. You "feel" I'm lying, huh? Go on, then. Take that feeling to Anson and see how far a feeling gets you in this goddamn town. Come back when you've got something I actually have to answer for. Till then... customers. Waiting.
+283 [P] [She's right, and you both know it. Leave, for now.] We'll settle up, Marianne. Count on it.
+591 [P] I see.
+620 [N] All right, come with me.
+621 [P] Lead the way.
+622 [Pd] Me follow.
+650 [N] Wha... Shit! This isn't what it looks like!
+651 [P] So you're the thief!
+652 [Pd] Thief!
+680 [N] *sob* *sob* Leave me alone.
+681 [N] [Some time later.] There now. You got your caps' worth, sugar. Marianne always delivers. Point your caravan friends my way, would you? A girl's savin' up to leave this dust behind.
+682 [N] Whoa, sugar! You're comin' up short, and I don't run a damn charity. Anson counts every cap. Come back when you can cover the rate.
+683 [P] Until next time.
+684 [Pd] Me go now.
+685 [N] I owe you nothing, and Anson less. The preacher, the kind one who came to the camp, he says the savior sees what was done to me, and forgives what I did to survive it, and that I'll be walking out of this pit soon to a better place. I don't need your bargains or your threats anymore. So no. I've nothing to confess to you.
+686 [P] [She's beyond reach while the preacher has her ear. Break his hold on the flock and she may talk. Leave for now.]
+9800 [Pd] [Sit down next to her and say nothing.]
+9801 [N] (She goes straight into it, because there is only one thing this ever is.) You want the room, sugar, it's thirty, and Anson takes his half off the top, so don't... // (You are not reaching for a purse. You are not reaching for anything. You are just sitting there.) // (A pause.) ...Thirty for the room. Twenty-five for the Special. Ten if you only want to talk, that's a real price, men pay it. (Another pause, longer.) You haven't got ten. (She looks at you properly for the first time, the way you look at a sum that will not come out.) You're not buyin' anything. (She laughs once, and it does not sound like the laugh she uses.) I have been in this bar four years, and every single soul who ever sat down on that stool wanted something off me and knew exactly what it cost. Anson costs. The caravans cost. Even the preacher wanted somethin', he just called it my soul. (Quietly.) I don't know what to do with you. I genuinely don't. (She stays sitting, though. She doesn't get up.) ...Well. Sit there, then. It's slow tonight anyway.
+9802 [Pd] Okay. Me sit.
+7500 [Pd] You go stiff when me say thief. Hand go to box. You thief!
+### jrmchest |  =  | пол по прототипу: ?
+100 [D] You see a small footlocker with a heavy padlock.
+101 [D] You see Marianne's footlocker. The padlock hangs open.
+102 [D] A battered pre-war footlocker is tucked behind the bed. The padlock is worth more than the box.
+110 [D] The padlock is cheap but stubborn. It wants picking.
+111 [D] The lock clicks and swings open.
+112 [D] The lock chews up your picks and gives nothing back.
+113 [D] Inside: a bundle wrapped in a spare dress, a few chems, a thin roll of caps. Somebody in this house is saving hard.
+114 [D] Inside are Mentats, Buffout and Afterburner gum. Each wrapper carries Anson's blue wax seal. It's his missing stock. Marianne is the thief.
+115 [D] Marianne's stash. You already know what it means.
+116 [D] Prying at it gets you nowhere. The padlock wants picking.
+### jrmormon |  =  | пол по прототипу: ?
+100 [D] You see a thin refugee in modest, patched clothes eyeing you fearfully.
+101 [D] You see one of the Mormons of the camp.
+102 [D] You see a Mormon refugee from the camp by the ruined church, a knife worn at the hip.
+110 [N] Please... please, leave us in peace. We want no trouble, stranger. We have nothing worth taking.
+111 [N] You're still here. What is it you want of us?
+120 [P] Who are you people?
+121 [P] I need to go down that elevator in the church.
+122 [P] Okay, as you wish. Sorry to bother you. I'll leave you be.
+130 [N] We are the flock of Jeremiah Rigdon, the Living Prophet. What's left of it. Lost souls he took in and led to God when the world had nothing else for us.
+131 [P] I see.
+140 [N] The elevator? No. No, that leads down to our sanctum, the holiest place we have left. We cannot let an armed outsider walk into it. Please. Do not ask this of us.
+141 [P] I mean you no harm. I only need a word with whoever leads you. Let me down.
+142 [P] Stand aside, or I'll move you myself.
+143 [P] ...All right. I won't press it.
+150 [N] Very well. God sees the heart, and perhaps yours is not so black as it seems. The controls are freed. Go down. But tread respectfully. He is watching you, always.
+151 [N] No. No! We cannot... please, just go. Just go and leave us to our prayers.
+400 [N] No. No, I have heard that voice before. Men came to New Canaan's gate talking soft and reasonable, just like you, and they were still smiling when they broke it down. You'll not go down there. God forgive me, I would sooner you killed me where I stand.
+155 [P] Thank you. I'll be respectful.
+156 [P] Fine. I'll not push it.
+160 [N] Then God forgive you, and forgive us. You'll not pass to our sanctum but through us!
+161 [P] [Attack.]
+170 [N] Have you heard? The Prophet has made peace! We are to have a place within Jericho's own walls! No more hiding in the dust. God has answered us at last, and I believe He sent you to bring His word. Bless you, stranger!
+171 [N] The Prophet has returned to us, his Apostles Matthew and Jude, and the Hands of God with them! We are safe now. Praise be to God, and to Jeremiah His voice.
+172 [P] Peace be with you.
+180 [+/F] God watches over us.
+181 [?] I miss New Canaan.
+182 [?] Our suffering is part of God's plan for us.
+183 [?] My faith is strong.
+184 [?] Jeremiah will protect us from our enemies.
+185 [?] The people of Jericho are sinners.
+190 [+/F] Jeremiah is a great leader.
+191 [?] Jeremiah is a living prophet.
+192 [?] Have you found God?
+193 [?] Are you allowed to drink Nuka-Cola?
+194 [F] The soft-spoken stranger is gone. The Prophet would not suffer him among us.
+123 [P] I studied your still. I can show you how to build more of them.
+200 [N] You... you would teach us this? Water enough for the whole camp, and no longer to beg it from Jericho! God has sent you to us. We will not forget this kindness.
+201 [P] Build them well. Goodbye.
+202 [N] You... you would teach us this? Water enough for the whole camp, and no more begging it from Jericho. God has sent you to us. And the elevator... we freed the controls. Go down if you must.
+300 [+/F] The Lord made many shapes of man. Even one so vast as you. Peace to you.
+301 [?] *a mother draws her children close, whispering a prayer*
+302 [?] We fear no creature that walks upright before God. But we watch, all the same.
+305 [+/F] Even the changed are God's children. Come in peace.
+306 [?] The glow took your flesh, not your soul. I will not turn from you.
+307 [?] *bows their head as you pass, reciting scripture*
+310 [+/F] You travel with a giant. Even Goliath had his purpose in the Book.
+311 [?] That great one at your side, does it know mercy? We pray it does.
+312 [?] *the elders confer quietly, their eyes on the big one*
+313 [+/F] A machine of the old world walks with you. Man's works outlast man.
+314 [?] *eyes the walking machine uneasily*
+315 [+/F] Even the beasts find shelter with the righteous. A good dog, that.
+316 [?] The Lord gave us dogs for company in hard lands. Yours is a fine one.
+320 [+/F] So young, and already so hardened. God keep you.
+321 [?] A child alone in the wilderness. We were all children once, before the fall.
+322 [+/F] Gray hairs are a crown of glory, says the Book. You have earned yours.
+323 [?] You have seen much, elder. Sit with us. There is bread to share.
+330 [+/F] A woman traveling alone. Ruth walked a hard road too, and was blessed for it.
+331 [?] *a woman nods to you, sisterly, and returns to her work*
+332 [+/F] Oh. Another wanderer with a hard look. We have learned to fear men with guns.
+333 [?] *watches your hands, and your weapon, and says a small prayer*
+340 [+/F] Fire fell from heaven, they say... and was stayed. The Lord's hand was on someone up there.
+341 [?] We prayed the night the sky glowed. Someone answered better than we prayed.
+342 [?] The destroyer is cast down. We grieve the places the fire found, and give thanks for every one it spared.
+345 [F] [Draws the children inside and bars the door, praying low.]
+346 [F] The Lord walks with some people plain as daylight. Peace to you.
+347 [F] Even our forgiveness has edges, stranger. You've found them.
+348 [F] Bless you. We eat because of you, and we say so nightly.
+29001 [D] You taught the Mormon camp to build water stills.
+210 [N] The traveling preacher counsels us against such things. The savior provides for His own, he says, and to labor at stills and cisterns is to doubt Him. We will not learn worldly tricks now. If you would have us listen to sense again, it is the traveling preacher whose hold you must break.
+370 [F] You are wounded. The Lord tests the flesh. Let us tend it.
+371 [F] Poison in your blood. Sit; we have clean water and prayer both.
+372 [F] The invisible fire has touched you. Rest here, and be cleansed.
+373 [F] Drink has hold of you. No judgment, only water, when you're ready for it.
+374 [F] You are broken in body. Lean on us; that is what we are here for.
+375 [F] One who walks with you is hurt. Bring them in from the road.
+900 [Pd] Me go now.
+29002 [F] ...Lord keep me. That's the one the dead follow. Please, don't look at me, don't...
+9800 [Pd] Me know how make water-maker. Me show you.
+7300 [P] Where is your Prophet now?
+7301 [N] Er, he and the strong ones are away, doing the Lord's work. His Apostles too, Matthew and Jude. Until they return, we... we keep to ourselves, and we pray.
+### jrmtheft |  =  | пол по прототипу: ?
+100 [D] You catch Marianne in Anson's stash. She bolts for her room, locking it behind her. Not tonight.
+### jrmule |  =  | пол по прототипу: м
+100 [D] You see a heavyset man leaning in a doorway.
+102 [D] A heavyset man is watching everyone pass from a doorway. He might be waiting for you.
+200 [N] Keep walking, friend. I'm waiting on somebody, and it ain't you.
+201 [P] Sorry.
+202 [Pd] [Leave.]
+210 [N] There it is. Cinch send you? Course he did. You've got that stink of Motherlode on you. That the case? Hand it over.
+211 [P] Here. It's sealed, just like he said.
+212 [P] Changed my mind.
+220 [N] You're Cinch's runner, but your hands are empty. Where's my product? No case, no pay. Don't come back without it.
+221 [P] I'll find it.
+230 [N] Heavy, sealed, all here. Good. Here's your cut. Caps, and a little something off the top to keep you loyal. Tell Cinch the line's open. Same deal next time.
+231 [P] Pleasure doing business.
+232 [N] Right on time, and never light. You're the best mule Cinch's ever sent me. Here, and a bonus, 'cause I like reliable. Keep 'em coming.
+240 [N] Hold on. This seal's been cut, and the case is light. You skimmed Cinch's product and still walked it in here? No pay. And Cinch'll hear about it. You're done running for him.
+241 [P] Whatever.
+901 [Pd] Here box. Me no peek.
+902 [Pd] Box gone. Me look.
+903 [Pd] Yay caps!
+904 [Pd] Oops.
+7100 [P] Wasn't talking to you, tubby.
+7101 [P] You don't smell so sweet yourself.
+7102 [N] I smell like caps. You smell like a mule. Now hand over the case before I get offended.
+### jrnest |  =  | пол по прототипу: ?
+100 [D] You see a huge, seething mud-wasp nest built into the station wall.
+101 [D] You see a brahmin-sized mud-wasp nest, buzzing. Fire or a heavy hand would bring it down.
+110 [D] You put the nest to the torch. It goes up with a papery roar, and the brood inside burns with it. The wasps still out on the wing have no nest to come back to. That's the worst of Jericho's vermin dealt with.
+111 [D] The nest is already a burnt-out husk.
+112 [D] You tear into the nest. The mud shell splits and caves in on the brood inside. The wasps still out on the wing have no nest to come back to. That's the worst of Jericho's vermin dealt with.
+### jrovsr |  =  | пол по прототипу: м
+100 [D] You see a plainly dressed man with a ledger under his arm.
+101 [D] You see Brother Amasa Lund.
+102 [D] He's a sunburned man in New Canaan homespun, with a ledger and an unlit lantern.
+170 [+/F] Hold! That's New Canaan's water you're meddling with!
+171 [?] Thief at the pumps! Thief!
+172 [?] In the Lord's name, step away from that!
+200 [N] Peace to you, traveler. This is New Canaan's plant, and I'm Brother Amasa Lund, who keeps it for the Prophet. If you've business, state it. If you've liquor, it stays outside the fence.
+201 [N] Peace. What do you need?
+202 [N] A ghoul. ...Peace to you, all the same. Keep clear of the water lines, if you would. Folk up the line drink from them. What's your business?
+203 [N] Lord preserve us. ...Peace. Peace to you. Whatever your business is, you'll find no quarrel here.
+210 [P] Who are you?
+211 [P] Who works the plant?
+212 [P] Um, what shape is the plant in?
+213 [P] What happens here after dark?
+214 [P] Goodbye.
+215 [P] Okay, thanks for the information. Let me ask about something else.
+220 [N] The council sent me down from New Canaan four years past to keep the books and keep the peace.
+230 [N] Hired hands, mostly, from the camp outside New Canaan's wall. Refugees from the war in the west. The city can't take them all in, so the Prophet gives them work out here, for water and flour. Some are honest men and some aren't. I watch both kinds the same, and I pay both kinds the same.
+240 [N] It runs at half its old strength, and New Canaan rations for it. A leak down here is a garden row gone dry up the line. If you've a gift with machines, speak to Mister Caulwell. The Prophet would want to hear of it, too.
+241 [N] Full flow. I've counted it three times over and I still don't quite believe it. The rationing's ended up the line, and the camp gets water every morning now. God bless your hands, friend!
+242 [N] The Prophet sent you? Then God be thanked. Mister Caulwell's at the pumps. He'll tell you what's broken, which is most of it.
+250 [N] The plant stops at eight. After that I send the hands to their bunks and walk the floor myself, lantern and all. Things go missing at night. Parts, mostly. Once a whole barrel. So if you're here after dark, friend, be here where I can see you.
+300 [F] Nothing leaves this plant but water.
+301 [F] The Lord's water, measured honest.
+302 [F] Mind the hot pipes.
+303 [F] Another leak. Another row of beans gone dry up the line.
+304 [F] Peace be with you.
+305 [F] Hands where I can see them near the valves, if you please.
+9800 [N] Peace, friend. This is New Canaan's water plant. No drink, no trouble. Do you need something?
+9801 [Pd] Who you?
+9802 [N] Brother Lund. I watch the plant for New Canaan. You be careful by the hot pipes, all right?
+9803 [Pd] Bye.
+7300 [P] What does that involve?
+7301 [N] I count the barrels that go up the line, I pay the hands, and I see that the Lord's rules are kept on His water.
+7302 [P] Who runs the machines, then?
+7303 [N] Oh, Mister Caulwell runs the machines. He's not of the faith, but God made him handy.
+7100 [P] I've no business with a bean-counter.
+7101 [P] Paying refugees in flour? Slavers at least feed you meat.
+7102 [N] Flour they can eat and water they can drink. More than the road paid them. Hire them yourself, if your purse is so tender.
+### jrplantc |  =  | пол по прототипу: ?
+100 [N] The pump-control terminal comes on and scrolls decades-old diagnostics. In the archives is a complete schematic for an automated intake pump, and you actually understand it.
+101 [D] You see the plant's old pump-control computer. Its screen still glows faintly.
+102 [D] It's a grimy pre-war pump computer. It still runs. A mechanic might find something useful in its archives.
+103 [P] [Copy the pump schematic into your Pip-Boy.]
+104 [P] [Leave the schematic where it is.]
+110 [N] PUMP-CONTROL TERMINAL. Automated-pump schematic: DOWNLOADED. Nothing further of use here.
+111 [P] [Step away.]
+120 [N] The terminal scrolls schematics past your eyes. Pump curves, motor windings. It may as well be written in Chinese. You'd need a real engineer's head, or a fine mechanic's hand, to make sense of it.
+130 [N] You copy the automated-pump schematic into your Pip-Boy. Now you'll need a set of pump parts and a way to power the thing. Caulwell will want to hear about this.
+140 [N] The terminal scrolls the automated-pump schematic past your eyes. Most of it is over your head, but not the load tables. They're written against a supply this plant has no business having, and you know exactly where that supply comes in. You traced it at the junction box downstairs. Start from that, and the rest of the drawing follows.
+141 [P] [Work it through from the Hoover Dam feed.]
+150 [N] You work the schematic backwards from the power it assumes, piece by piece, until you've got it all copied into your Pip-Boy. Now you'll need a set of pump parts, and Caulwell will want to hear how the top floor is going to be fed.
+160 [Pd] [Push the button that says COPY.]
+161 [Pd] [Follow the wire from downstairs on the screen. Push COPY.]
+170 [N] The terminal still holds the pump schematic, but the man who was going to build it is dead, and nobody else on this floor will lift a wrench without being told. The parts are in your pack, though, and you know how to render salicornia into fuel. You could put it in yourself, if your hands are good enough.
+171 [P] [Install the pump and the generator yourself.]
+172 [Pd] [Make pump and fire box go.]
+173 [N] The terminal still holds the pump schematic, and with Caulwell dead the install is yours to do. But a pump is no good without power, and you don't yet know how to build a generator that runs on anything that grows out here.
+174 [N] It takes most of a day, and two of the plant workers end up helping without being asked. When the new pump catches and the generator settles into an even drone, the floor goes quiet to listen. Jericho's water plant is finally running the way it was built to.
+175 [N] You get the housing open and stare at the windings for an hour. You'd need far surer hands with machinery to put this together.
+### jrpoison |  =  | пол по прототипу: ?
+100 [D] You see rows of sealed water barrels waiting to be loaded onto the caravans.
+101 [D] You see the water barrels, and you know what's dissolved in them now.
+102 [D] These barrels carry Jericho's water out. A few drops of poison would reach a dozen towns.
+103 [D] You've already dosed these. Walk away before someone wonders why you're loitering.
+104 [D] It's just the town's water, ready to ship. You've no cause to foul it, and no one's paying you to.
+105 [D] You'd need something to put in the water. Brewing a poison takes a real grasp of chemistry.
+110 [D] You mix a colorless brew from what you're carrying, and while no one's looking you tip it barrel by barrel into the shipment. It won't fail on Jericho's tongue. It'll fail on their customers', a long way from here. Jericho's name is as good as ruined.
+111 [D] A caravaner glances your way and you pull your hand back from the barrel. Too close. Wait for a better moment.
+112 [D] You can't just smash it in. This has to be done unseen, a pinch at a time.
+### jrpower |  =  | пол по прототипу: ?
+100 [D] You see a warm, buzzing junction box with thick cables running into the dark.
+101 [D] The junction box, the one carrying Hoover Dam's power into the plant's lower level.
+102 [D] This junction carries far more current than a desert town could make.
+110 [D] You trace the feeders back. The lower level, and half the plant with it, runs on current piped in from the Hoover Dam generators. Automate the pumps up top and Hoover Dam's engineers will feel the extra draw.
+111 [D] This much current can only come from somewhere big. It's the Hoover Dam generators, most likely. If the plant's draw ever spiked, they'd notice at the source.
+112 [D] It's a junction box carrying more power than you'd expect. You can't make much more of it than that.
+113 [D] You poke at the wiring, but the routing is beyond you.
+114 [D] Tracing this wiring is a job for someone who knows their circuits.
+130 [D] You already know the lower level runs on Hoover Dam's power.
+### jrpros |  =  | пол по прототипу: ?
+100 [D] You see one of Anson's girls.
+102 [D] She has the trade's practiced smile and flat eyes, half her attention on the door.
+150 [F] Business goes through Anson, honey. House rules.
+151 [F] Talk to Anson first. Nothing happens in here he doesn't tally.
+152 [F] I'm working. Anson's at the bar. Start there.
+200 [F] Long night ahead.
+201 [F] Caravan's in. That means work.
+202 [F] Anson counts everything. Everything.
+203 [F] Marianne says there's better towns out there. I stopped believing in better towns.
+204 [F] You buy your own drinks here.
+205 [F] Quietest saloon in the wasteland. Nobody in this town likes to hear themselves talk.
+### jrroach |  =  | пол по прототипу: ?
+100 [D] You see a giant cockroach.
+101 [D] You see a boot-sized cockroach. Harmless to you, ruinous to crops, and revolting either way.
+### jrryan |  =  | пол по прототипу: м
+100 [D] You see a wiry caravan driver smoking a cigarette.
+101 [D] You see Rick, one of the Jericho water-caravan drivers.
+102 [D] He's wiry and jumpy. His face matches a bounty poster in Bob's shack at Hoover Dam.
+103 [D] You see Ryan Mitchell, driving water for Jericho under a false name.
+200 [N] Help you? Water's not for sale on the trail. Jericho contract. You want a drink, you follow us to a station.
+201 [P] Relax. Just passing the same stretch of dirt. Who are you people?
+202 [P] Huh. You look familiar. Have we met?
+203 [P] Ryan Mitchell. You've got a price on your head big enough to buy a small town. Driving for Jericho. Clever. Not clever enough.
+204 [Pd] Me know you face! You the poster-man from Bob's wall!
+205 [P] Nothing, thanks. Safe roads.
+210 [N] Jericho water run. Purest cargo in the wasteland an' the most boring, thank god. Name's Rick. Rick Thompson. Just drive the truck.
+211 [P] You smoke like a man with a guilty conscience, "Rick."
+212 [P] Yeah, safe roads then, Rick.
+220 [N] Whoa, whoa, hold up. You got the wrong guy, pal. Name's Rick. Rick Thompson. I just drive the truck. Ain't no Ryan Mitchell here!
+221 [P] [Hold up the crumpled bounty poster.] This is you. Murder, rape, theft, assault. You're wanted in three territories, Ryan.
+222 [P] Oh, my mistake. Forget it.
+230 [+/N] [You hear rifles shift behind you.] Look, I don't know what you're talkin' about, but you're messin' with the wrong crew, friend. Jericho don't take kindly to strangers causin' trouble on a water run.
+231 [+/N] [A broad caravaner steps up, rifle level.] Back off, bounty hunter! Rick's one of ours. You ain't takin' him anywhere.
+232 [P] You really wanna die for this piece of trash? He's a murderer. He'll sell you all out the first chance he gets. Walk away. *Now*.
+233 [P] [Hands open, easy.] I don't want anyone hurt. He's wanted for murder in three territories. You think Jericho wants that heat on its water contract? Hand him over and I'll make sure your bosses hear you did the right thing.
+234 [P] Have it your way. [Attack!]
+235 [P] Not worth it. [Back off.]
+240 [+/N] [The lead guard steps back.] You better be worth it, Mitchell... an' you ain't. Trail justice, then. We didn't see nothin'.
+241 [+/N] [The guards withdraw to the wagons, leaving Ryan alone.]
+250 [+/N] [The lead guard works it through.] Jericho don't like loose ends... an' Mitchell's been skittish since Hoover. Fine. He's yours. But if Jericho comes askin', this was your call, not ours.
+251 [+/N] [The other guard smirks at Ryan.] Guess you should've been a better driver, Mitchell.
+260 [N] [The lead guard doesn't blink.] Nice speech. Don't care. He's our driver, the run's short-handed, an' you're one stranger with a piece of paper. Touch him an' we bury you under the water barrels. Move along.
+261 [P] This isn't over. [Leave.]
+262 [P] Then we do it the hard way. [Attack!]
+270 [N] Wait! Wait. You can't... okay. *Okay.* Listen. I got caps, a stash, everything from the old days, buried an' yours. An' I know things, man! Things Jericho doesn't want anyone to know! You let me walk east an' disappear, an' it's *all* yours. Nobody even has to know you found me.
+271 [P] Talk first. If it's good, maybe you walk.
+272 [P] Save it, Ryan. The bounty says dead. [Attack!]
+273 [Pd] What things you know? Talk fast, poster-man.
+274 [N] Wait! Wait. You can't... okay. *Okay.* Listen. I got caps, a stash, everything from the old days, buried an' yours. You let me walk east an' disappear, an' it's *all* yours. Nobody even has to know you found me.
+275 [P] Where's the stash? If it's real, maybe you walk.
+276 [Pd] Where caps? Tell fast, poster-man.
+280 [N] The runaway everybody's huntin', Ivan, the water-plant worker? It was *me*, man! I rolled him out the gate in an empty barrel, week an' a half back.
+281 [P] We're square. Run far, Ryan. If I see you again, I collect.
+282 [P] Very informative. But the bounty still says dead. [Attack!]
+283 [N] [He scratches coordinates in the dirt.] There. Three hundred caps, prewar, buried right where I marked it. That's everything I got, man. We square?
+290 [N] [He's over the tailgate and gone east, and the caravan looks the other way. The stash is where he said: 300 caps. The bounty poster in your pack is worth nothing now.]
+291 [P] [Watch him go.]
+300 [?] Shoulda kept drivin' east. Come on then, bounty hunter! One of us is cargo.
+301 [?] One of us is. [Attack!]
+310 [?] It ain't me you want!
+311 [?] Cover me, damn it! I'm one of *yours*!
+312 [?] This ain't over... you hear me? This ain't over!
+320 [+/F] [He watches the horizon.]
+321 [?] Long way to Hoover. Longer back.
+322 [?] [He lights a new cigarette off the old one.]
+900 [Pd] Me go now.
+7300 [P] Where'd you drop him?
+7301 [N] Dropped him at the Fort Abandon junction. Last I heard, he's holed up with the squatters there. That's worth somethin' to *somebody* in Jericho, sellin' or savin', your pick.
+7302 [P] And the stash?
+7303 [N] [He scratches coordinates in the dirt.] An' the stash is right there. Three hundred caps, prewar. We square?
+7304 [Pd] Where you put Ivan?
+7500 [Pd] Okay, poster-man. Me take caps. You run.
+### jrsabot |  =  | пол по прототипу: ?
+100 [D] You see key plant machinery, its pipes and valves within easy reach.
+101 [D] You see plant machinery that looks fine. You know better.
+102 [D] This is a key piece of the water plant. Loosen a fitting or two, and it fails days later, untraceably.
+103 [D] You've already loosened this one. Best get moving.
+104 [D] It's the town's lifeblood. You've no reason to wreck it, and no one's paying you to.
+110 [D] Working slowly, you back off a bolt here and score a seal there. It holds now, but it won't for long, and nothing points back to you. The plant will fail.
+111 [D] Your hand slips and metal shrieks against metal. If anyone's watching the plant tonight, that was close. Better try again, carefully.
+112 [D] Brute force would just make it fail on the spot and bring the deputies running. This needs a thief's touch. Work it loose slowly, by hand.
+### jrsdoor |  =  | пол по прототипу: ?
+100 [D] You see a heavy door jammed in its warped frame. Something's stored behind it.
+101 [D] You see the forced door hanging open. The parts room is picked over.
+102 [D] You see a steel door seized in its frame. Real muscle or explosives would shift it.
+110 [D] You heave, and the door grinds open. Inside is pre-war salvage, and a crate of pump parts the plant could use. You pocket the parts.
+111 [D] The door doesn't give an inch. You'll need to be stronger, or blow it.
+112 [D] The door is already forced open.
+113 [D] You lever your blade in the door's seam until the seized bolt shears and it grinds open. Inside is pre-war salvage, and a crate of pump parts the plant could use. You pocket the parts.
+114 [D] You lever at the seam, but your blade skids out. Reset your footing and try again.

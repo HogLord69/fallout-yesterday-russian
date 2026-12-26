@@ -1,0 +1,1 @@
+{100}{}{An overgrown bridge emerges from the wilderness north of the village. The area appears abandoned, with no sign of anyone nearby.}

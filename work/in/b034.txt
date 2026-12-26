@@ -1,0 +1,259 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Agatha=Агата; All=Все; Back=Назад; Beer=Пиво; Big Circle=Большой Круг; Can=Банка; Canyon=Каньон; Corvega=Корвега; Dead=Мёртв; Don't=Не пасс; Fire=Огонь; Forking Road=Развилка; Ghost=Призрак; Glass=Стекло; Good=Хорош; James=Джеймс; Kelvo=Кельво; King Scorpion=Царь скорпионов; Leave=Выйти; More=Далее; Road=Дорога; Scorpion=Скорпион; Spear=Копьё; Start=Старт; Stimp=Стимп; Stranger=Незнакомец; Strength=Сила; The Trough=Корыто; The=Автомобиль; Well=Колодец; Wheels=Колёса; You=Вы
+### cjforking |  =  | пол по прототипу: м
+100 [D] You see a heavily tattooed Iron Rivers warrior.
+101 [D] You see Forking Road, a muscular Iron Rivers warrior with wild eyes.
+102 [D] He grips his spear tight, watching the racks of rusted iron as if spirits might rise from them.
+10 [N] The Great Wheels were born here. They shall be born again.
+11 [N] You again. Have you come to honor the temple, or to mock it, like Stimp?
+12 [N] The one who opened my eyes! Thanks to you, I no longer wait for the Wheels. I *train* our braves in the way of the sacred iron. The tribe grows strong!
+13 [N] Look around! The Wheels rest upon their sacred axles. The strong shapes of the ancients, awaiting the breath of the gods to move once more!
+14 [N] Yes! The iron bones of the great ones! Their spirits were made strong here, and from this place they rolled forth onto the tracks of the world.
+15 [N] Not just alive, *gods*! Great beings of metal and fire! Their breath is steam, their blood is oil! And their journey never ends.
+16 [N] Stimp the Stranger mocks what he cannot understand! He says this is a place of *training*, not birth! But his arm is weak, his voice wavers. Why should I listen to him?
+17 [N] Prove it, then, outsider. Stimp could not. Show me these 'weights' are no more than dead iron.
+18 [N] ...You *wield* the sacred iron! Then... then it is as Stimp said. This is a place for the *strong*. I have been blind! I will gather our braves and train them here, in the old way!
+19 [N] ...Huh. When you put it *that* way... the wheels do not turn, the iron does not breathe... I have been a bit of a fool, haven't I. Ha-ha! Well! Better a laughing fool than a proud one.
+20 [N] Then your words are as weak as Stimp's arm. Leave the temple to the faithful, outsider.
+21 [N] Then you are wiser than Stimp! The gods shaped these irons for *both* the birth of the Wheels *and* the making of strong bodies! Yes, *yes*! I shall honor them by growing strong beneath them!
+22 [N] Ask, traveller. The temple keeps no secrets from the respectful.
+23 [N] To keep the temple whole, See-The-Sky provides incense for the rituals. But the plants for it are rare... and he demands strong drink in return.
+24 [N] Cyrie Ghost-Glass once made the drink, but she is gone. Without her still, I must find bottles wherever I can.
+25 [N] You... you can teach me? The secrets of fire-water?
+26 [N] This... this will work. The temple will be whole again. You have my gratitude, traveller.
+27 [N] The great wheels turn. Yours will stop here!
+28 [N] You again, friend. The temple's true purpose is clear to me now, and I owe that clarity to you.
+200 [?] Yes... this is the place of birth.
+201 [?] The wheels of the Great Ones wait here... they will return.
+202 [?] Iron must be shaped, just as the soul must be tested.
+203 [?] The gods whisper in the echoes of this place.
+204 [?] To stand in the gym is to stand in the cradle of steel.
+205 [?] Strength is not just the body. It is the spirit.
+206 [?] The ancients left their marks... we must honor them.
+207 [?] Stimp sees, but does not *understand*.
+208 [?] I train my body so that I may train my faith.
+209 [?] The vision must be protected, no matter the cost.
+210 [?] You blaspheme against the iron gods!
+211 [?] Strength will decide who is right!
+212 [?] If you dishonor the temple, you fight me!
+213 [?] The spirits demand sacrifice!
+214 [?] I will *not* be swayed by the words of the weak!
+300 [P] Great Wheels? What are you talking about?
+301 [P] This is a gym, not some kind of holy place.
+302 [P] Can I ask you something else?
+303 [P] About this "temple" of yours...
+304 [P] How do you keep the temple stocked with incense?
+305 [P] You mean... the dumbbells and barbells?
+306 [P] That's ridiculous. These are weights for exercise.
+307 [P] And you believe trains are... alive?
+308 [P] Stimp is right. This is a gym for building strength.
+309 [P] Maybe there is truth in both your views?
+310 [P] [Take up the heaviest bar and press it overhead.]
+311 [P] Let me explain, in words even Stimp couldn't manage.
+312 [P] They're just weights. I've nothing to prove to you.
+313 [P] [Continue]
+314 [P] Where do you get booze?
+315 [P] I could help you find a new supply.
+316 [P] I can show you how to make it properly.
+317 [P] Glad to help.
+399 [P/Pd] [Leave]
+29001 [D] Forking Road has made his peace with the hotel gym.
+9800 [Pd] Is gym. Stimp say so.
+9801 [Pd] Me not lift. Me go.
+9802 [Pd] You talk to the heavy sticks?
+9803 [Pd] Big iron make train-gods. Big iron make people strong too. Both good.
+7300 [P] Who painted all these signs?
+7301 [N] Rising Stone Eagle herself painted these walls in the old signs for me, the finest hand in the tribe. I'll not say what I had to filch from See-The-Sky's stores to keep her brushes happy... but a temple must be beautiful, no?
+420 [+/F] Push! Like the great engine pushes the wheels!
+421 [?] Again! The body is a temple. Build it strong.
+422 [?] Breathe out on the lift. Like steam from the stack.
+423 [?] Up, down. Up, down. That's the rhythm of the rails.
+424 [?] Twin Gor's warriors did forty. You'll do forty-one.
+425 [?] Don't drop it! The wheels are still holy, remember.
+29 [N] In the old store by the rails, the one with the red sign. Big Circle hates the smell, so she worked out there.
+30 [N] My head is still full of pipes, traveler. Do you have it drawn?
+31 [N] The incense runs low. Have you found me any drink?
+32 [N] Fire, pot, pipe... no. Pipe, pot... I've lost the fire! If I could see it, I could do it. Corvega has hides. Could you draw it on one?
+33 [N] You said 'boil it' three times, and the middle part was 'somehow'. Have you ever done this?
+34 [N] Beer in the pot. Fire under it. The strong part climbs the pipe, and down here it drips... I see it! I can do this!
+35 [N] No beer? Then what do I boil?
+36 [N] And the first cup? Cyrie always poured it on the ground. She said it was for the spirits.
+37 [N] The strongest for the shaman. Yes! He'll give me double incense for that. Thank you, traveler!
+38 [N] Five! See-The-Sky will be happy, and the Wheels will have their smoke. Thank you, traveler.
+39 [N] I boiled a whole crate of beer! See-The-Sky is happy. Big Circle smells it on me and shakes his head. When you pass the old store, look under the tap. I leave you a bottle.
+40 [N] It bubbles! The fruit smells bad, but See-The-Sky isn't picky. He gets the first cup.
+41 [N] Kills? But you said... On the ground with it, then, all of it! Now show me the right way.
+42 [N] See-The-Sky is dead. Three others with him. They all drank what I made, and I made it just like you said.
+43 [N] The fire... maybe I let it burn too hot. I don't know. I don't know! I'll never light it again.
+44 [N] No. I did each thing you told me, and I said it back to you. You knew!
+45 [N] Go. Please. I want to sit with the Wheels.
+46 [N] Then the Wheels will grind you, poisoner!
+47 [N] Five bottles would do for a good while. Strong ones. See-The-Sky spits out beer.
+48 [N] What's this part? You drew it twice, and here the fire is on top.
+49 [N] It runs well. But See-The-Sky is dead, and nobody else knows the plants. The temple smells of beer now.
+318 [P] Where's her still now?
+319 [P] I've got five bottles on me. Take them.
+320 [P] Here. I'll draw it on this hide.
+321 [P] Why buy booze when you can just make it?
+322 [P] About Cyrie's still...
+323 [P] Let me read up on it.
+324 [P] Rotten fruit. Stems, pits, all of it. Throw in some wood chips too.
+325 [P] That's the strongest cup. Give it to See-The-Sky.
+326 [P] She was right. Use beer, and pour out the first cup.
+327 [P] How's the still running?
+328 [P] Throw it out. I taught you wrong. That stuff kills.
+329 [P] You must have done something wrong.
+330 [P] That was the idea.
+332 [P] How much do you need?
+333 [P] Start with the beer.
+334 [P] I'll see what I can do.
+335 [P] On second thought, stick to beer.
+336 [P] Good. Keep it bubbling.
+9810 [Pd] Where you get booze?
+9811 [Pd] Me got five bottle. You take.
+9812 [Pd] You still need strong drink?
+9813 [Pd] Smoke man dead? Me sorry.
+9814 [Pd] How many bottle?
+9815 [Pd] Smell nice. What you burn?
+29002 [D] Forking Road can run Cyrie's still now.
+29003 [D] Forking Road has enough drink to trade for incense.
+29004 [D] Forking Road will run the still the way you taught him.
+### cjfrontdr |  =  | пол по прототипу: ?
+100 [D] The door won't move. It's barred from the inside.
+101 [D] You heave the bar off its brackets, and the door swings open.
+102 [D] There's no lock to pick. The door is barred from the inside.
+103 [D] The hotel's front door, barred shut since the Legion came.
+### cjhotcomp |  =  | пол по прототипу: ?
+100 [D] You see a working pre-War mainframe with its lights still on.
+101 [D] You see a dead, dark mainframe.
+102 [D] You see the computer bank that runs Agatha's projector. One data port near the base is badly corroded.
+11 [D/N] You slip past the login, trace the concierge subroutine, and end it. The buzz dies away.
+12 [+/D/N] An old security lockout throws you out before you can reach anything useful.
+21 [D/N] You scrape the corrosion from the port, jack your Lil-Pip in, and pour two centuries of history into the mainframe. Go and speak to Agatha. She should understand now.
+22 [D/N] The port is too badly corroded; the connection won't hold.
+10 [N] [A login prompt blinks on the cracked screen. Beneath it, the concierge subroutine is still running.]
+23 [N] You pack the charge into the mainframe's housing and touch it off. The machine dies in a gout of sparks and smoke, and, somewhere behind you, so does she.
+30 [N] Dark. Dead. Nothing answers.
+200 [P] [Find the concierge process and shut it down.]
+201 [P] [Unclog the data port, jack in the Lil-Pip, and upload post-war history.]
+202 [P] [Rig the mainframe to blow.]
+299 [P] [Step away.]
+29001 [D] You confronted the ghost on the hotel's top floor.
+203 [Pd] Me blow up talky-box. Boom!
+### cjirband |  =  | пол по прототипу: ?
+100 [D] You see an Iron River hunter, painted for a fight that got here first.
+102 [D] You see an Iron River hunter who's been run like game for three days.
+200 [F] Hecate's dogs! They are running us down!
+201 [F] Stranger! Spear or bow, stand with us!
+202 [F] They want the Iron Rivers dead before we can talk. Do not let them!
+210 [F] They're hunting mine. Pick a side quickly. I already have.
+### cjjames |  =  | пол по прототипу: м
+100 [D] You see a battered but dignified pre-War robot.
+101 [D] You see Mr. James, a Tesla-model robot.
+102 [D] You see a scorched Tesla automaton with a frayed control cable trailing from its back.
+9 [?] I should very much prefer not to. But I am obliged to defend this chassis. En garde, I suppose.
+10 [N] Ah, my liberator! What a pleasure. My own thoughts, my own course, for the first time in longer than I care to compute. How may I be of service?
+11 [N] Good day to you. You'll forgive my appalling manners in not rising. I am, as you see, somewhat indisposed. James is the name. And whom do I have the pleasure of addressing?
+12 [N] You've returned. Splendid. I confess the company is welcome. One grows weary of one's own circuitry for conversation. What may I do for you?
+20 [N] I am a Tesla-model automaton, a gentleman's gentleman, once, before the world declined to remain gentlemanly.
+21 [N] I was *at* the controls, yes. I was not *in* control. There is a very great difference. My hands moved. Another's will moved them. I watched myself plow through those poor Legionaries and derail upon this ruin. I was screaming inside a body that would not heed me. It was, frankly, the worst afternoon of a very long life.
+22 [N] ARGOS. The great iron hound that ODYSSEUS looses from Tibbets. ODYSSEUS is the thinking-engine that squats beneath that prison, and ARGOS is its reach.
+23 [N] Free of ARGOS? I had not dared to hope a passer-by might offer. Its leash is buried deep in my workings. If you've the technical hand for it, you might cut it out.
+24 [N] [You trace the ARGOS receiver through his chassis and cut it free.] ...Oh. *Oh*. The silence. The blessed silence where its voice used to be. I am... I am my *own*, sir. Madam. Whatever you are, you are my dearest friend in all the world.
+25 [N] [You probe the wrong junction and the robot spasms.] Ah... *Ah*... perhaps a lighter touch, or a surer plan? I should hate for us both to regret the attempt.
+26 [N] Permitted to refuse. Such a small idea. Such an enormous one. Then I refuse. I refuse ARGOS, root and branch. Let it shout down its dead wire. I shan't be listening. Thank you, my friend. You have given me back myself.
+27 [N] A pretty philosophy, but its commands do not *feel* optional when they arrive, I assure you. You'll have to make a better case than that, or else find a wrench.
+28 [N] And I am not a robot who forgets a kindness. Here, access codes, for a level of the old works that ARGOS would very much rather no-one saw. Consider them a small down-payment on a very large debt. Mind yourself out west.
+400 [+/F] The silence, where its voice used to be. Bliss.
+401 [?] One does one's best to keep up appearances.
+402 [?] That was *not* my doing. I shall never tire of saying so.
+403 [?] Mind what lives in the machines out west.
+404 [?] A gentleman, even in reduced circumstances.
+405 [?] <WARYEARS> years, and no-one ever said I might refuse.
+200 [P] Who, or what, are you?
+201 [P] Were you on the train that wrecked the turntable?
+202 [P] What can you tell me about this 'ARGOS'?
+203 [P] Would you like to be free of it?
+204 [P] Whose will, then, moved your hands?
+205 [P] Hold still. I'll cut the receiver out of you.
+206 [P] You're a free agent, James. ARGOS only rules you because you let it.
+207 [P] [More]
+399 [P] Good day, Mr. James. [Leave]
+420 [N] No. No, that is... facile, and we both know it. You would have me cast off the one certainty I possess on the strength of a slogan. I think not. Kindly do not toy with a machine's hopes again.
+9899 [Pd] Bye, Mr. James.
+7100 [P] I don't chat with appliances.
+7101 [P] Wasn't me. Every killer says that.
+7102 [N] Every killer, perhaps. I was the gun, not the hand. You will forgive me if I find the distinction rather important.
+7300 [P] How did it control you?
+7301 [N] It came down a wire and into my mind, and drove me like a hired mule. It derailed me, and turned me loose upon that prison besides. It calls it 'necessity'. I call it a violation.
+7302 [P] Um, should I be wary of it?
+7303 [N] If ever you have dealings out west, do be careful of what lives in the machines there.
+7304 [P] Uh, and if I haven't the hand for it?
+7305 [N] Then perhaps you might simply... convince me that I am permitted to refuse it. I have obeyed so long that I had forgotten I might not.
+7500 [P] And these days?
+7501 [N] Of late I was pressed into service as an engine-driver, hauling that unhappy train you may have noticed wrapped around the turntable yonder. Not, I hasten to add, by my own choosing.
+### cjkelvo |  =  | пол по прототипу: м
+100 [D] You see a terrified man gripping a trade-pack in a dark corner.
+101 [D] You see Kelvo, the Iron Rivers' trader.
+102 [D] You see a wiry, hollow-cheeked man holding a battered trade-pack to his chest like a shield.
+9 [?] No... no, please, I'm no fighter!
+10 [N] Bless you again, friend. I'm keeping close to the tribe now, where it's safe. If you ever need to trade, my stall's yours.
+11 [N] [A wiry man lies propped against the wall, one leg black and swollen from a sting.] You're... not one of them. Not a slaver, and you're not shining. Canyon said someone might come. I'm Kelvo.
+12 [N] Kelvo. The tribe's trader. I fetch Le Cheete her medicines, or I did. The shining things caught me on the way to The Trough. The sting's in my blood and the glow's in my bones, and I can't walk. Canyon won't leave me.
+13 [F] The shining things are dead and the slavers are gone? Then we go home. Canyon! Up we go!
+14 [N] Le Cheete gets first pick of the medicines, always. But for the one who walked me out of there, there's always a little something left in the pack.
+400 [+/F] Uh... is someone there? Please be a person. Please.
+401 [?] So dark. So long down here.
+402 [?] Don't let them find me. Don't let them find me.
+403 [?] Le Cheete... does anyone even know I'm alive?
+404 [?] Quiet, Kelvo. Stay quiet. Stay small.
+405 [?] Canyon? Canyon, are you still there?
+200 [P] Kelvo? Then you're the one I've been hearing about.
+201 [P] Easy. Who are you, and what happened to you?
+202 [?] The way's clear enough. Stay behind me and move.
+399 [P] [Leave]
+20 [N] A cache out west, and a Circle Junction man who knows the spot? You have been walking the Hanged Man's oldest con. There is no cache.
+210 [P] I'm looking for a man who knows where a cache is buried out west. Word says that's you.
+211 [P] The Hanged Man and I are going to have a very pointed talk. Thank you, Kelvo.
+212 [P] Interesting. Thanks for the tip. [Leave]
+214 [P] Let's see what's in that trade-pack, Kelvo.
+9800 [Pd] You got stuff? Me buy.
+9899 [Pd] Me go now.
+7100 [P] Quit sniveling. You're embarrassing yourself.
+7101 [N] S-sniveling? You try it, friend. Alone, in the dark, with the shining things scratching. Then tell me how brave you'd be.
+7102 [P] Fine. Why are you down here?
+7103 [P] Hey, Kelvo. Leg still black? Gross.
+7300 [P] Cut off how?
+7301 [N] Uh... I was too slow reaching The Trough. The shining things caught me in the dark, and Canyon carried me back here. He hasn't left my side since.
+7302 [P] What con?
+7303 [N] Scarred throat, rope burns, lies the way other men breathe? Word is, that *story* is how he lightened three caravan outfits before anyone thought to compare notes.
+7304 [P] Oh. No treasure at all, then?
+7305 [N] Though, since you are a friend of the tribe, there *is* one treasure tale the rail traders tell true. The slavers who held Fort Abandon banked their take somewhere inside those walls.
+7306 [P] Why hasn't anyone dug it up?
+7307 [N] Far as I know, the Twin Mothers killed everyone who knew the spot. Nobody has ever dug it up. We do not go near that place. Your rope-necked friend might.
+15 [N] Uh, something for the rads. Rad-Away, if you can find it; Le Cheete keeps some, when she has any. And something for the sting. See-The-Sky brews an anti-poison.
+16 [F/N] [He drinks the Rad-Away.] Spirits, that's foul. But I can feel the burn going out of my bones.
+17 [F/N] [He swallows the antidote.] The swelling's going down already. Thank you.
+18 [N] I can stand. I can *stand*. But I'm not going up those stairs while the shining things crawl down here and the slavers sit on our turntable. When they're gone, Canyon and I go home.
+19 [N] [You draw out the venom and flush the burns.] It's easing. You've a healer's hands. I can feel my leg again.
+21 [N] Ah! No... no, it's no good. It wants Rad-Away and the anti-poison. Nothing else will do.
+22 [N] Back again, friend? I'm on my feet, thanks to you. When the shining things and the slavers are gone, Canyon and I go home.
+23 [N] You came back. Have you got something for the burn, or the sting?
+203 [P] What do you need?
+204 [P] [Give him the Rad-Away.]
+205 [P] [Give him the antidote.]
+206 [P] [Treat his wounds yourself.]
+207 [Pd] Kelvo hurt? Wot you need?
+208 [P] [More]
+7104 [P] Ha! Stung on a grocery run?
+7105 [N] Laugh, then. I've had worse company down here. The shining things, mostly.
+7106 [P] All right. What do you need?
+7107 [P] No cache? Then you owe me for the walk, peddler. Pay up.
+7108 [N] Owe you? I'm telling you true, and that's free. Save that tongue for the Hanged Man. He's earned it.
+### cjkingsc |  =  | пол по прототипу: ?
+100 [D] You see King Scorpion, a brahmin-sized glowscorpion crawling with green light.
+101 [D] You see the biggest glowscorpion you've met. It drips venom in a haze of radiation.
+29001 [D] You slew King Scorpion.
+200 [D] King Scorpion rattles its tail, and the glowscorpions around it turn toward you.
+201 [D] King Scorpion's carapace flares a sick green.
+202 [D] The poison light washes over you.
+203 [D] King Scorpion drinks the green light. Its wounds close.

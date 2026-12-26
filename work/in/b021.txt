@@ -1,0 +1,432 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Caesar=Цезарь; Can=Банка; Chagas=Чагас; Children=Дети; Daughter of Hecate=Дочь Гекаты; Dead=Мёртв; Dominic=Доминик; Don't=Не пасс; Emancipator=Освободитель; Even=Чёт; Fast=Быстро; Good=Хорош; Green=Зелёное; Hecate=Геката; Kurisu=Курису; Leave=Выйти; Legionary=Легионер; Lift Operator=Лифтёр; Machine=Машина; Marie=Мари; Mark=Марк; May=Май; Merrin=Меррин; Mine=Шахта; More=Далее; Puppy Orphanmaker=Осиротитель щенков; Scars For Hands=Руки-в-Шрамах; Stand=Стойка; Start=Старт; Still=Самогонный аппарат; The=Автомобиль; Well=Колодец; You=Вы
+### bhkwit |  =  | пол по прототипу: ?
+100 [D] You see an Iron Rivers tribal, wary of strangers.
+102 [D] You see an Iron Rivers tribal who remembers the faces that pass through.
+200 [N] A big Blackfoot man? Aye, I recall him. Came through maybe a season back, asking after a woman. A slave-woman, taken young. Kurisu, he called her. Freed two souls off a coffle while he was here and wouldn't take a thing for it, then walked on west, still asking. You know the woman he's after?
+201 [P] [He never stopped looking for her. Kurisu needs to hear this.]
+### bhledger |  =  | пол по прототипу: ?
+100 [D] You see a thick hand-bound ledger.
+101 [D] You see the ledger. You know what is in it.
+102 [D] You see the tribe's ledger lying open among Kurisu's trophies. They didn't think to hide it.
+103 [D] The tribe's ledger lists brahmin, water and raid tallies. There's one column you wish you hadn't read.
+104 [D] The tribe's ledger, with seven names you've already answered for, one way or another.
+120 [D] Marks on paper. Lots and lots of marks. You turn it the other way up. It does not help.
+121 [D] You know what it says. It has not left your head since.
+122 [D] Most of it is dull: brahmin counts, water stores, what the caravans took. Then the raid tallies, kept as carefully as the water, and beside each raid, a second column giving where each one came from.
+123 [D] Not goods. Children. Seven taken in the sickness years are still alive in this village, grown now, and beside each one is the name of the settlement they were taken from.
+124 [D] The dates make it worse. The oldest was taken at four; she would be nineteen now, a Blackfoot for fifteen of those years. Whatever she was before, she was not it for long.
+125 [D] That does nothing to a book.
+29001 [D] Quest updated: The Stolen Children.
+### bhlift |  =  | пол по прототипу: ?
+100 [D] You see the old chairlift engine house.
+102 [D] It's an old chairlift engine house. The engine's seized, but skill and parts could fix it.
+103 [D] The engine house is half rebuilt. One more good working session should finish it.
+104 [D] The lift runs, hauling nothing but the odd Blackfoot kid. The village loves it.
+106 [D] The engine house is half rebuilt. The clutch, tension gear and governor still need work.
+105 [D] The re-rigged lift hauls salvage down from the mines for the smelter and gun bench.
+110 [N] *The engine house smells of cold grease and pack-rat nests. The drive wheel stands seized, the cable slack but unbroken. The gauges read nothing. But... the bones are sound. This could run.*
+111 [N] *You know exactly what it needs, and you're not carrying it. Scrap parts, the kind you break down out of junk at a workbench, and a fistful of them.*
+112 [N] *Your earlier work holds. The drive wheel turns free under your hand now, waiting on the rest of the job. The clutch, the tension gear, the governor.*
+113 [N] *Hours of knuckle-skinning work, and then... the drive wheel turns free. The first of it done. The clutch and the governor still want rebuilding before this thing pulls cable.*
+114 [N] *The lift runs. It hauls no ore and feeds no one. It just carries empty chairs up a mountain because you decided a dead thing should live. A Blackfoot kid rides past at head height and solemnly salutes you.*
+115 [N] *You stand off the clutch, ease the governor open... and the cable moves. Chair after chair swings out into the sunlight and up the slope, and behind you the village goes quiet one voice at a time as heads turn to watch an Old World machine run again.*
+116 [N] *The winch line runs, buckets riding the cable down from the mine mouths. The hopper by the engine house holds whatever the hillside gave up since you last cranked a haul through.*
+117 [N] *The mechanism defeats you today. A frozen bolt, a sheared key, a part that isn't quite the part. Nothing lost but the afternoon.*
+118 [N] *Half the re-rig done. The uphill cable now runs out toward the mine mouths instead of the summit, and the first bucket frames are bolted where chair-arms hung. One more session to tension it and time the trips.*
+119 [N] *The last bucket clamps home, the tensioner sings, and the iron river flows. Mine scrap riding down the mountain on a pre-War cable, straight into the tribe's hopper. Scars' furnace and Garun's bench will never go hungry the same way again.*
+120 [D] You have earned the title of Lift Operator.
+122 [N] *Another long session bent over the gearbox. The clutch bites now, and the tension gear takes up the slack in the cable with a groan you feel in your teeth. One piece left, the governor. Rebuild that and the old thing should pull.*
+123 [N] *The drive wheel turns and the clutch bites. The cable sits tight on the tension gear. All that's left is the governor. It lies open on the bench where you left it.*
+121 [N] *You throw the engaged lever and the buckets walk down the mountain, one after another, and dump their freight ringing into the hopper. Pipe, plate, cable-ends, a crushed pre-War toolbox. The tribe's scrap stores grow.*
+200 [P] [Work on the engine. It'll take about three good parts a stage.]
+201 [P] [The machine is beyond your skill. Leave it to rust.]
+202 [P] [Re-rig the engine as a hillside winch line. It'll take four more parts.]
+204 [P] [Run a haul down from the hillside.]
+205 [P] [Step away.]
+206 [Pd] [Fix machine. Use three parts.]
+207 [Pd] [Machine too hard. Leave it.]
+208 [Pd] [Make machine pull rocks. Use four parts.]
+209 [P] [Re-rigging the engine as a winch line is beyond your skill with machines.]
+210 [Pd] [Too hard to change machine. Leave it.]
+### bhmary |  =  | пол по прототипу: ж
+100 [D] You see a raider woman with startling green eyes.
+101 [D] You see Mary Green-Eyes.
+102 [D] She's a Blackfoot raider sharpening her spear. Her eyes are the green of old glass.
+110 [N] Huh. You're new, and you're armed, and you walked up to *me* instead of the traders. So you want somethin' that ain't for sale at the post. Talk.
+111 [N] Back again. Talk.
+112 [N] Follow the draws like I told ya. North an' west, keep the red rocks on your spear side. It ain't goin' anywhere. Dead things don't.
+113 [N] Heard ya cracked the scorpion open. Took six of us an' every bullet we had to put that sonuvabitch *down*, an' you strolled out an' gutted it like a gecko. I'll remember that about ya.
+120 [N] Mary. The eyes came from my mother, the spear came from the tribe, an' the name came from both. I ride with Craig's crews when there's ridin', an' I sharpen when there ain't. Mostly there ain't.
+121 [N] Huh. We was comin' back off the flats when Chagas come *runnin'*, an' behind him this... thing. Metal scorpion, big as a brahmin, some dead-voice in it sayin' QUARANTINE, QUARANTINE. Should've killed us all.
+122 [N] An' I'm the only body that knows it. Hundred caps an' I'll draw ya the draws, the rocks an' turns, close enough to smell the ozone.
+123 [N] For you? The words alone'll do, an' either the tribe vouches for ya or them tracker's eyes of yours will. *she draws three lines, a fork, a circle* North an' west. Keep the red rocks on your spear side. When the ground goes glassy-black, you're standin' in its skid mark. Follow it.
+124 [N] Ha! Fifty. Robbed in goddamn daylight by a stranger, an' me holdin' the spear. *she smooths the dust flat and draws three lines, a fork, a circle* North an' west, red rocks on your spear side. The glassy-black ground is its skid mark. Follow it in.
+125 [N] A hundred, or ya walk the flats blind an' the flats keep what they find. No hurry. Dead things wait real good.
+126 [N] *The caps disappear into her leathers.* Bought an' paid. *she draws in the dust, three lines, a fork, a circle* North an' west, keep the red rocks on your spear side. When the ground turns glassy-black, that's its skid mark. Machine's at the end of it. Mind the sparks.
+200 [P] Who are you?
+201 [P] Seen anything strange out on the flats lately?
+202 [P] Mark the way for me.
+203 [P] [Pay 100 caps.]
+204 [P] [Leave.]
+205 [P] Fifty. It's a dead machine, not a treasure map.
+210 [P] [Continue]
+7500 [Pd] Who you?
+7501 [Pd] You see strange thing out there?
+7502 [Pd] Show me where. Me go.
+7100 [P] Sharpen *my* stick sometime, Mary.
+7101 [N] *She tests the edge on her thumb.* Try it, an' see what gets sharpened. Ask somethin' worth answerin'.
+7102 [P] Fine. Something else.
+7103 [P] A hundred caps for dirt doodles? Forget it.
+7300 [P] How did you stop it?
+7301 [Pd] How you stop it?
+7302 [N] Two-Rivers put a zip-gun slug up under its jaw plate, an' I put mine in the same hole, an' it just... sat down. Sparkin'.
+7303 [P] Where is it now?
+7304 [Pd] Where it now?
+7305 [N] Still out there, far as I know. Machine like that's got parts in it worth more'n this damn village, if a body knew the way.
+### bhmerrin |  =  | пол по прототипу: ?
+100 [D] You see a robed woman marked with the sigils of Hecate.
+101 [D] You see Merrin, the Daughter of Hecate.
+102 [D] You see a shaman with Hecate's sigil, holding a scented cloth to her nose. Her eyes are watering.
+110 [N] You come before Hecate's servant. Speak, and be brief. This village tests my patience daily.
+111 [N] You again. What is it?
+29004 [N] Ah. The village whispers against you. Good. Those this rabble scorns are so often the ones worth knowing. Speak freely.
+29005 [N] The village fawns over you. How tedious. I have little use for those who win the affection of sheep. Speak, and let me return to my work.
+29006 [N] Hecate has sent me a rare guest indeed. The dark sits upon you like a crown. Speak. Whatever you ask, the Daughters will hear it gladly.
+29007 [N] There is shadow in you, and it is growing. Hecate loves those who feed it. Speak freely. You are kin to the dark, here.
+29008 [N] Ugh. The light clings to you like cheap perfume. A do-gooder, come to shine in my dark. Say what you must and take your brightness elsewhere. Hecate's servant has no use for saints.
+112 [F/N] I am leaving this place, as you well know. What more do you want of me?
+113 [N] Must you bring that *haired* beast into my presence? Ah-CHOO! ...State your business and take it away from me.
+120 [N] I am Merrin, a Daughter of Hecate. I tend the spirits of this tribe, and their fertility. I am also shepherd to their leader, Kurisu. A stubborn charge.
+121 [N] Kurisu? She fights any hand that tries to guide her. But Hecate is patient, and so am I. She will be brought to heel, in time.
+122 [N] My one weakness. Hecate, in her humor, cursed her servant with a body that revolts at dog hair, then set me among the Hangdogs, who breed the creatures like vermin.
+130 [N] Fast-Hands. He has offended Hecate. Until he shows proper remorse, his crooked leg is his own affair.
+131 [N] ...You are perceptive. Very well. There was no 'offense to the goddess.' There was Fast-Hands, and there was me, and a thing between us that he ended, carelessly, cruelly. So I have let his bone knit crooked. Pettiness ill becomes a Daughter, I know. But I am also a woman.
+132 [N] I will not go to him with open hands after what he did. Let him come to *me*. Let him beg Hecate's forgiveness before the whole tribe, on his knees. Do that, and I will heal him. His pride for his leg.
+133 [N] You argue well. For the good of the tribe, then, not for *him*. I will go to him in the morning and set the bone. Let it not be said a Daughter held her grudge above her duty.
+134 [N] I have said my terms. Bring me his apology, before the tribe, to the goddess, and I will bring him his leg. Not before.
+135 [N] Fast-Hands knelt, and Hecate, and I, forgave him. His leg will mend true now. ...Perhaps some wounds heal both ways.
+136 [N] You reach for wounds that are not yours to probe. His offense is between him, me, and the goddess. Leave it there.
+137 [N] I set his bone with my own hands, for the tribe and not for him. He did not thank me. I did not ask him to. Duty was never meant to be pleasant.
+140 [N] The child Marie. A quick mind, wasted on hounds. Such potential belongs with the Daughters, where it might be shaped into something of worth. I would have her, if it can be managed without... upsetting the tribe.
+141 [N] Will you help me bring her to us? Speak with the girl. Make her *see* what we offer. Knowledge, medicine, a place in something far greater than a mud-village. If she comes willingly, none can object.
+142 [N] She has agreed? Then it is settled. I will take her to our headquarters myself. The tribe will grieve, her father most of all, but she will thrive among us. You have Hecate's thanks, and mine. Take this, with our blessing.
+143 [N] You brought her against her will. ...Not how I would have chosen. But it is done, and she will be cared for. Your service is noted, if not admired.
+144 [N] The girl is Teacher's now, I hear, grubbing after dogs like her father. A waste. But the matter is closed to me.
+145 [N] You would have me bless a girl forsaking her proper place to play with hounds? ...The tribe heeds me on such things. Give me a reason that serves Hecate, not sentiment, and I might look the other way.
+146 [N] I have given my word already. The girl may take up with Teacher's hounds. See that it does not shame the Mother's name.
+147 [N] A daughter who masters the war-hounds. The Mother favors strength in all its forms, and there is strength in this. Very well. Tell Grins the Daughter of Hecate has no objection.
+148 [N] Sentiment dressed as reason. My answer is the hearth, where it has always been. Come back when you bring me something the Mother would heed.
+252 [P] A girl who masters the war-hounds strengthens the tribe. Even Hecate honors strength.
+150 [N] You think the Blackfoots would be better *without* me? Careless words. Hecate makes their fields bear and their women quicken. Take that away, and see how long their 'freedom' fills a belly.
+151 [N] Other tribes do need the Daughters more than these ungrateful dog-breeders. Perhaps I have given the Blackfoots enough of my years. I will request reassignment. Do not mistake this for a victory. Another Daughter will come in my place. But I will go.
+152 [N] What have you... I cannot... I cannot *breathe* in this cursed place! Hecate has turned her face from it! I must go... *now!*
+153 [N] The Blackfoots need me, whether they love me or no. I'll not be talked out of my duty by a wanderer. We are done.
+154 [N] You would raise *steel* against a Daughter of Hecate, in the heart of her own tribe? The goddess sees such blasphemy. And these dogs would never lift a hand to help you against her servant... would they?
+155 [N] *The warriors gather at your back.* The mud-village bares its teeth at last. I'll not die for ingrates. Hecate's blessing goes with me. May they starve without it. I am *gone* from this place.
+156 [N] Then Hecate's wrath fall upon you, defiler! The goddess will drink your blood for this sacrilege!
+157 [N] *You have the chemistry of it. Concentrate the dander that plagues her and seal it in her shaman-house. But you need the reagent, dog hair, and plenty of it. You'll want a hound of your own to harvest from before you can brew this.*
+158 [N] You would have me name Bares-His-Teeth unfit? The strutting little man *is* a poor vessel for the goddess's strength, all bark, and no teeth of his own. And the pack fears Hecate far more than they love *him*. Very well. I shall declare it before them. Hecate withdraws her favor from Bares. What you do with that is your affair.
+159 [N] Hecate's word already stands against Bares, and the pack has heard it. The rest is yours to seize, if you have the spine for it.
+200 [P] Who are you? What do you do here?
+201 [P] About Fast-Hands and his broken leg.
+202 [P] Is there anything you want from this tribe?
+203 [P] The Blackfoots would be better off without you.
+205 [P] Declare Bares-His-Teeth unfit to lead the Hangdogs.
+204 [P] Goodbye.
+210 [P] How goes it with Kurisu?
+211 [P] Uh, your eyes are streaming. Are you unwell?
+212 [P] I see.
+220 [P] This isn't about the goddess at all, is it? It's personal.
+221 [P] Set your pride aside and heal him. The tribe needs him whole.
+222 [P] Fine. I'll get him to apologize, before the tribe.
+223 [P] That's cold, even for a shaman.
+230 [P] Marie should be free to train dogs, not pressed into your order.
+231 [P] Okay, I'll help you recruit her.
+232 [P] Marie's agreed to join you.
+233 [P] I won't help you take a child from her home.
+240 [P] Maybe you'd be happier serving a tribe that appreciates you.
+241 [P] [Brew the dog-allergen concoction and deploy it in her shaman-house.]
+242 [P] Never mind.
+243 [P] Then leave by choice, or by force.
+244 [P] The tribe's warriors follow me now. Go, or they'll make you.
+245 [P] [Reach for a weapon.]
+250 [P] [Continue]
+251 [P] Let's talk about something else.
+260 [N] The walking dead, at *my* fire. The village runs from you; I do not. Hecate teaches that death which walks is a message wearing skin. So. Speak, messenger, and be brief.
+261 [N] A giant out of the old war, come before Hecate's servant. The mistress speaks of your kind, vessels the old world overfilled. Whatever poured you full, it left room for little else, so use what's left wisely. Speak, and be brief.
+29001 [D] You reconciled Fast-Hands and the Daughter of Hecate.
+29002 [D] You recruited Marie for the Daughters of Hecate.
+29003 [D] You drove the Daughter of Hecate out of the Blackfoot village.
+160 [P] This is no curse, Merrin. It's in your own stores. A root that closes a womb. A powder that fevers a child. A tally of which family got which, and when. Hecate never laid a finger on these people. You did. Shall I show them what you keep in that tent?
+161 [N] ...You went into the tent. They will not understand what they see. They will understand only that their healer poisoned them, and there is no standing before a tribe that knows. I am already gone. But hear me, wanderer. You have not saved them. You have taught them to fear the next of us who comes smiling. And she will come.
+330 [N] I have spent my life learning what people want, and offering them only the look of it. Whatever you reach for here... no. My answer is the hearth.
+9810 [N] You believe me. All of it. And you would believe the opposite just as hard if I said it next, and say all of it to the first Hangdog who asks you a question. Go and be blessed, child. Go far. You are no use to me and a great deal of danger.
+9811 [P] Okay. You is the god lady. Me go.
+162 [N] You have a hound to draw the dander from, and the wit to distill it. Brew the Dander Concentrate at a workbench first, then loose it on her.
+163 [F] I cannot... BREATHE... Hecate has turned her face from this cursed place! I am GONE!
+164 [N] Hecate's favor is not a coin I toss to wanderers with ambitions. Win the pack the way the pack respects, or leave Bares to his strutting.
+165 [P] It's you. The sickness came with you, and it lives in your tent.
+166 [N] *She does not lower her voice. She raises it, so the Blackfoot within earshot turn to look.* Hear this! A wanderer who has never buried a child of this tribe says your healer is your poisoner! On what proof, stranger? An old man's grudge? A feeling in your belly? *Murmurs. Hard looks, and none of them for her.* Come back when you can show them something. Until then, mind your tongue in Hecate's house.
+480 [F] I apologize to Hecate for my offenses.
+481 [F] Daughter of Hecate, please accept my apology to the goddess.
+482 [F] I and the goddess accept your apology, Fast-Hands.
+483 [F] ...It holds. It truly holds.
+484 [F] Hecate's blessing goes with me. May they starve without it.
+485 [F] [Eyes streaming, cloth pressed to her face, she flees for the gate.]
+486 [F] Do not look at me so. All of you ate from my hand.
+7100 [P] Hecate can find someone else to bore.
+7101 [P] Fertility, huh? So you're the matchmaker. Got anyone for me?
+7102 [N] For you? Hecate has a sense of humor, but not that much of one. Now. What else?
+9000 [?] Brought to heel? Mi stand right here, witch. Come put di bit in mi mouth yuhself.
+9001 [?] That is how it began for me. A quick mind, a tribe that must not be upset, and a Daughter who meant to have me.
+### bhpool |  =  | пол по прототипу: ?
+101 [D] You see a cave pool, fed drop by drop from the ceiling.
+103 [D] The poisoned water looks no different. Nobody will notice.
+104 [D] You see the tribe's deep water reserve in the storage cave. Nobody thought to guard it.
+105 [D] To foul this properly you'd need real venom, a radscorpion's tail would do, and the chemistry to refine it into something that keeps in water. And a reason. You'd need one of those.
+106 [D] You work the refined venom into the water a little at a time. It has no color or smell and leaves no ripple. Nobody sees. The water looks like water.
+107 [D] The venom's in, and so is a witness. A woman fetching water rounds the corner mid-pour. She sees you with the vial over the barrel, and her scream raises the quarter. Whatever you were to this tribe, now you're the poisoner.
+108 [D] The last dose goes in. All the tribe's barrels and pools carry slow venom now. In a few days the coughing starts, in a week the weakness. Warriors and children drink it. So do slaves and dogs.
+109 [D] The village is hunting you. There's no time for careful chemistry now.
+110 [D] The tribe's water is already fouled. Another dose would only waste the venom.
+### bhpump |  =  | пол по прототипу: ?
+100 [D] You see a battered air pump bolted over a metal panel.
+101 [D] You see an air pump, thumping away.
+102 [D] You see the furnace cave's air pump, choked with soot and its belt slipped. It's fixable.
+103 [D] The air pump thumps along, pushing clean air into the furnace cave.
+104 [D] The pump is running fine.
+105 [D] You poke at the pump for a while, but you can't work out how to get it going again.
+106 [D] [You bang on the box. It does nothing. Bad box.]
+107 [D] You scrape the soot out of the intake, seat the drive belt back on its wheel and throw the lever. The pump sputters, then settles into an even thump, and clean air starts pushing down into the cave.
+108 [D] [You scrape out the black stuff, push the belt back on the wheel and pull the lever. Thump. Thump. Thump. Good air now!]
+### bhpup |  =  | пол по прототипу: ?
+110 [F] A wary growl comes from the back of the lair.
+111 [F] The pup yelps, and shaggy heads come up all across the lair.
+112 [F] You gather the pup up against your chest. It whimpers once, but it does not cry out.
+113 [F] You already carry one pup off from this place. Pushing your luck for a second would bring the pack down on you.
+114 [F] The pup shrinks back warily, baring its milk-teeth. That skill does nothing here.
+115 [F] With the crowd already trailing at your heels, there's no carrying one more out of this lair, not past the pack.
+117 [F] The pup is yours now. It gives a small woof and butts its head against your leg.
+130 [D] You have earned the title of Puppy Orphanmaker.
+### bhraidr |  =  | пол по прототипу: ?
+100 [+/D] You see a Blackfoot raider, spear in hand and rope on his belt.
+300 [?] Quit killin' 'em! A corpse ain't worth a bent cap!
+301 [?] Bodies don't fetch a damn price, fool. Take 'em *alive*!
+302 [?] The pens want 'em breathin'. Stop with the killin'.
+305 [?] Round 'em up! Don't let 'em scatter!
+306 [?] Get the rope on that one!
+307 [?] Keep 'em movin' toward the middle!
+310 [?] Hah! Now *that's* a raid! Kurisu'll be pleased.
+311 [?] Full pens tonight, brother! Good huntin'!
+312 [?] This is why we ride! Look at 'em all!
+320 [?] Hell, this raid's a shambles. We'll limp home empty-handed.
+321 [?] Goddamn sloppy. We're losin' more than we take.
+322 [?] Shit, Craig'll have our hides for this one.
+101 [?] You see a hired slaver, iron on his hip and a coil of rope on his belt.
+102 [?] You see a leathery ghoul raider with a rope looped over one shoulder.
+103 [?] You see a grim Legionary with a length of cord ready at his belt.
+400 [?] Quit killin' 'em! A corpse pays nothin'!
+401 [?] Dead stock's dead money. Take 'em *alive*!
+402 [?] The block wants 'em breathin'. Ease off the trigger!
+405 [?] Round 'em up! Don't let 'em bolt!
+406 [?] Get a rope on that one, quick!
+407 [?] Drive 'em to the middle!
+410 [?] Hah! We'll fill the pens tonight! Fat cut!
+411 [?] Now *this* is a hell of a haul. Boss'll be pleased.
+412 [?] Look at 'em all, coin on the hoof!
+420 [?] This raid's a shambles. We'll go home light.
+421 [?] Sloppy. We're losin' more'n we take.
+422 [?] The boss'll dock the lot of us for this crap.
+500 [?] Quit killin' 'em, smoothskin. A corpse won't walk to the pens.
+501 [?] Dead ones don't sell. Take 'em breathin'.
+502 [?] I was bindin' stock before your grandsire drew breath. *Alive.*
+505 [?] Herd 'em up. Don't let 'em scatter.
+506 [?] Rope that one. Go slow.
+507 [?] Ease 'em toward the middle. No rush.
+510 [?] A fine haul! The old bones still know the work.
+511 [?] Pens'll be full tonight. Not bad for a dead man.
+512 [?] Look at 'em run. Some things don't change in two hundred years.
+520 [?] A damn shambles. We'll limp home with nothin'.
+521 [?] Sloppy work. Losin' more'n we bind.
+522 [?] Bah. I've seen worse raids. Not many, mind.
+600 [?] Hold! Caesar wants them whole, not slain!
+601 [?] A corpse serves no one. Take them *alive*!
+602 [?] Discipline! The living are the tribute.
+605 [?] Form up! Let none escape!
+606 [?] Bind that one. Move!
+607 [?] Drive them to the center!
+610 [?] For Caesar! A worthy taking!
+611 [?] The Legion feeds tonight. Well fought.
+612 [?] See how they break before us. As it should be.
+620 [?] A disgrace. We return near empty-handed.
+621 [?] Sloppy. Caesar does not forgive waste.
+622 [?] This failure will be reported. Steel yourselves.
+### bhrat |  =  | пол по прототипу: ?
+100 [D] You see a rat.
+101 [D] You see a mangy rat, grown fat in the dark of the old coal mine.
+112 [D] The warrens are cleared to the last whisker. The Blackfoots and Hangdogs both owe you for this.
+### bhscars |  =  | пол по прототипу: ж
+100 [D] You see a soot-streaked Blackfoot woman working the smelter.
+101 [D] You see Scars For Hands.
+102 [D] Old burn scars cover her arms. She eyes you like an interruption to her furnace work.
+110 [N] What do you want? I'm busy!
+111 [N] I'm Scars For Hands, in charge of our smelting. Now what do you want?
+112 [N] What do you want?
+300 [N] Boss. The smelter runs hot an' the tribe's iron flows because I *make* it flow. Keep the strong in charge an' I'll keep it flowin'. What do you need?
+130 [N] You. Can't talk long. Craig's crews dragged back a mountain of scrap off the last raids, caravan iron an' all, and it won't smelt itself. So talk while I work.
+120 [N] What? Hell, no! That thing is a bitch to get burning again!
+121 [N] What? Hell, no! That thing is a bitch to get burning again! And you sound like an idiot, you'll probably just kill yourself.
+122 [N] Like how I shut it down before, asshole? And you didn't do a damn thing on it for two days? Scram, you're wasting my time.
+123 [N] What? Damn it ... well, you did get it working better than before. I'll do it. Maybe I can find myself a pretty boy in town while I'm waiting....
+124 [N] All right, I'll start it up. Why don't you get out of here, this'll take a while.
+125 [N] All right, but if you break our smelter, I'll beat the crap out of you, and so will all of my workers.
+126 [N] All right, asshole, you get one more shot at this. Don't screw it up.
+127 [N] Forget it. Scram! Get out of here, you're bothering me.
+128 [N] Nah, I don't think so. I've got work to do. Ask me again some other time and I might change my mind. Now, scram!
+129 [F/N] You little shit! Scram! Get out of my sight! You can come back here when you can talk to me with respect!
+140 [N] Really? I hadn't noticed that I cough all day and my workers are always getting sick.
+141 [N] Then get to it, 'cause I'm damn sick of coughing up black snot at the end of the day.
+142 [N] Huh! The air does seem to be better. Well, I gotta get back to work, so scram!
+160 [N] *The smelter-workers crowd round you, and an old woman gives you a hunter's charm.* The air's clean, Packleader. The young ones ain't takin' sick down here no more. ...The tribe knows who did that. *We* know.
+161 [N] *Chagas comes down himself to clasp your arm.* Scars tells me you drove the death out of her cave. My people breathe easy now. Take this, with the tribe's thanks.
+162 [N] *A runner brings you caps from Kurisu.* 'Good. Healthy hands mine more, smelt more, earn more,' she says. She says you did well. ...From Kurisu, that's near a parade.
+163 [N] Buyin' or sellin'? I deal in what comes off my furnace: knives, tools, iron ingots, an' I'll take scrap metal off your hands for the melt besides. Let's see what you got.
+164 [N] There's your cut. Keep the metal comin' an' I'll keep turnin' it to caps. That's what a proper furnace is *for*.
+200 [+/Pd] Me
+201 [+/Pd] . Who you?
+202 [+/P] I'm
+203 [+/P] . Who are you?
+204 [P/Pd] Goodbye.
+205 [P] The air's clean now. Think your leader would call that worth something?
+209 [Pd] Air good now. Boss give me thing?
+206 [P] Let's trade. Show me what comes off your furnace.
+207 [P] Smelt some of the tribe's scrap surplus for a cut?
+210 [Pd] Me need you turn off melter. Me make it work better.
+211 [P] I'd like you to shut down the smelter for a couple of days. I think I can make it burn hotter and with less fuel.
+212 [Pd] Me fix for two days. Melter work better for you. You take time off, you like.
+213 [P] Just let me work on it for a couple of days, it'll make your job easier in the long run. And I'm sure you could use a break.
+214 [Pd] Me sorry. Me forget. Me try again? Me fix for two days, make it better.
+215 [P] Look, I'm sorry about that, I screwed up. Give me another chance. It'll be done in a couple of days.
+216 [Pd] Hey! You are big jerk. Me try to fix this for you! You want me to fix or not?
+217 [P] Hey, asshole, I'm trying to help you out, here. Now are you going to shut it down, or not?
+218 [Pd] Me need you turn off melter! Me need to fix!
+219 [P] I need you to shut down the smelter so I can get that work done.
+220 [Pd] Me fix melter. You turn it on again.
+221 [P] I've made some improvements to the smelter. Start it up any time you're ready.
+222 [Pd] Me fix melter more. You turn off again.
+223 [P] I need you to shut down the smelter again, there are a few more improvements I'd like to make.
+230 [Pd] This cave has bad air. Makes me cough.
+231 [P] You know, the air is pretty bad in here.
+232 [Pd] Maybe me make air pump work at front of cave. Pump give good air.
+233 [P] I think I can get an air pump working at the front of the cave. It'll pump good air into here.
+234 [Pd] Me fix pump at front of cave. Air better now.
+235 [P] I got the air pump at the front of the cave working. It should be easier to breathe in here now.
+240 [Pd] Me talk about other thing.
+241 [P] Let's talk about something else.
+242 [P/Pd] Great, thanks.
+243 [P/Pd] Thanks. Goodbye.
+260 [Pd] You make big fire-metal? I got broke train-circle. You fix-make new one?
+261 [P] You run this furnace. I need replacement parts forged for Circle Junction's turntable. I've got the cut scrap. Can you cast them?
+252 [P] Yeah, run more scrap through.
+170 [N] Rail-iron, huh? ...Now *this* is proper work, not knives for slavers. Turntable ring-parts, cast true to the old measure. Give me a day, an' these'll drop into that ring like they grew there. Take 'em to your engineer, and tell him a Blackfoot forged them, so he minds his manners.
+171 [N] I can melt it and pour it, sure, but cast to *what*? Guess the measure on a turntable ring and it'll bind or shear first time it turns. I need the true blueprints, that rail-book they call 'Trackonometry,' or a head sharp enough to work the numbers off the wreck itself. I don't forge to a shrug.
+165 [N] Damn good metal. This'll melt down into knives, tools, or Garun's little guns. Beats bleedin' for it on a raid, don't it?
+208 [P] I've got scrap and spare parts to spare. Feed them to the furnace for the tribe.
+310 [N] What do you want? I'm bu... Huh. Never poured for hands your size. You could work the big bellows solo, y'know that? Two men's job. ...What do you want?
+311 [N] What do you want? I'm busy! Forge finally found somebody it can't burn. Stand as close to the melt as you like. Now, what do you want?
+29001 [D] You improved the Blackfoot smelting furnace.
+29002 [D] You built an air pump for the furnace cave.
+320 [N] Twenty years I've fed this furnace. Twenty years, an' I've buried people who talked to it the way you just talked to me. You don't touch my fire. You don't tell me when it burns. Now get the hell out of my cave before I decide you'd smelt down nice.
+9810 [P] Me trade with you.
+9811 [P] Me got metal bits. You want?
+9812 [P] More. Put more in.
+9820 [Pd] Me ask other thing.
+9821 [P] You want me bring metal? Me bring.
+166 [N] Nobody up top's payin' for this, so the crew is. *Scars hands you a fistful of caps.* It's what we've got. Don't make a speech about it.
+7100 [P] Your prices stink worse than this cave.
+### bhsentry |  =  | пол по прототипу: ?
+100 [D] You see a rough-looking sentry.
+101 [D] You see the gate sentry.
+102 [D] You see a Hangdog by the bus-gate, black-painted feet, dogs slinking around him.
+110 [N] Hold it. Who the fuck are you?
+111 [N] You again? What the fuck do you want?
+322 [N] Oh. It's you. Tribe's got no quarrel with you, so I won't neither. What d'you want?
+323 [N] You. The tribe's soured on you, and so have I. Make it short and get gone.
+324 [N] The tribe speaks well of you. Go on through.
+325 [N] You're let in, so I won't stop you. But the tribe's turned cold on you, and I've got my eye on your back. Move along.
+112 [N] Fuck off, retard.
+113 [N] I've heard of you. Come on in, you must have some business with us.
+114 [+/N] , huh? Never heard of you. What the fuck you want?
+145 [N] You've got business inside. Go on, then.
+120 [N] Are you kidding me!? We're the Hangdogs. We sell workers.
+121 [N] Yes, numbnuts, sla...wait a minute, how did you get here?
+122 [N] Ha! Sounds like this dude was trying to get you put in chains.
+123 [N] If you knew the first thing about us, you'd know we don't hire. Get lost.
+124 [N] No. I figure if you made it all the way here, you've got some balls. We don't like that in slaves. You can come in and trade for supplies. Cortijo's is just down the road, past the gardens. Just don't bother any of our real clients.
+125 [N] Don't intend to. You look like you're more trouble than you're worth. You can come in and trade for supplies, Cortijo's is just down the road, past the gardens. Just don't mouth off anymore, unless you want a knife in the kidney.
+126 [N] Oh yeah? Which one?
+127 [N] Yeah, we deal with them alright. Come on in, head all the way to the other end of town and turn left. Talk to Dominic, he'll handle everything.
+128 [N] You ran into a Legionaire and had a nice chat? I'm tired of your bullshit. Get out of my face.
+129 [N] John? Guess that sounds familiar. Hell, not like I know every client. Come on in. Head to the other side of the village and turn left. You'll find Dominic. He'll hook you up.
+130 [N] Never heard of him. Take your bullshit elsewhere.
+131 [N] Ha! Sounds like they were trying to get you put in chains.
+132 [N] Bullshit. Get the fuck out of my face.
+133 [N] Get the fuck out of here. Now.
+134 [N] Why the fuck should I let you in?
+135 [N] Well, come on in. Just don't cause any trouble. Dominic is on the other end of town, just turn left. He'll hook you up.
+136 [N] What? You some kinda fucking tourist? Want a souvenir? We don't sell to just anyone.
+137 [N] No. Get the fuck out of here.
+138 [N] Get the fuck out of my face.
+139 [N] You came to the wrong neighborhood.
+140 [N] Answer the fucking question! WHO THE FUCK ARE YOU!?
+141 [N] You're not leaving until you answer my question. Who the fuck are you?
+142 [N] For fuck's sake...get lost, retard.
+143 [N] Sigh. Come in. Go up the road. UP. THE. ROAD. Turn left. LEFT. LEFT. At the gardens. GAR-DENS. Go see COR-TI-JO. Give him shinies.
+144 [N] You do that.
+146 [N] I *know* that face. You're the Emancipator, the one been cuttin' slaves loose all over these hills. An' you walk right up to the *slavers'* gate? Damn stupid.
+200 [+/P] The name's
+202 [P] You can call me the Emancipator.
+203 [P] Who the fuck am I? Who the fuck are you?
+204 [P] I think I'll just be on my way now...
+205 [Pd] Hoo da fuk are you?
+206 [Pd] Uh...?
+207 [Pd] Bye!
+210 [P] Who are you guys?
+211 [P] I see. Can I come in?
+212 [P] Interesting. I'll just be going now.
+213 [P] Uh, you mean slaves?
+214 [P] Word gets around, you know? Heard from some guy in a bar that you guys were hiring.
+215 [P] I'm hoping to get into the slave-trading business. I heard from one of your clients about your location and here I am.
+216 [P] I ran into some of your raiders. They told me how to get here.
+217 [P] Uh...
+218 [P] Am I going to be?
+219 [P] Try it and I'll castrate you.
+220 [P] I heard from a Legionaire I ran into.
+221 [P] A merchant named John. Works up in the Northeast.
+222 [P] Um, can I come in?
+223 [P] Nothing, I'll just be on my way.
+224 [P] I'm hoping to get into the slave-trading business.
+225 [P] I ran into some of your raiders. They said you'd let me in.
+226 [P] I want to buy some slaves.
+227 [P] Uh...good question.
+228 [P] Actually, I'm hoping to get into the slave-trading business.
+229 [P] Come on, let me in!
+230 [P] Alright, I'll just be on my way.
+231 [P] I'm going to leave now. Bye!
+232 [Pd] I hungry.
+233 [Pd] I gonna tell an adult!
+234 [Pd] NO! ME NO GO!
+235 [P] [Leave]
+236 [P] [Attack]
+300 [N] Boss! Didn't... uh... go right on in, chief, 'course. Gate's yours, whole village is yours. Anythin' you need watched, watched harder, or made to disappear, you just say the word.
+301 [N] Walkin' dead. A corpse that forgot to lie down. You don't come in here, spirit. Turn around an' go back to your grave!
+302 [N] A demon. A demon wearin' a man's shape. Back. *Back*, before I put this spear through whatever you got for a heart.
+303 [P] I am no spirit and no demon. I mean your people no harm. Hear me out.
+304 [P] [Offer a tribute of caps for the tribe's goodwill.]
+305 [N] The chief'll have my hide if you're what the old tales say. But you talk like the livin', an' the tribe can use most anythin'. Suffered... for now. Mind your manners inside, an' keep well clear of the young ones.
+306 [N] No. There's no words your kind can say that get it past me. Go back where you crawled from!
+307 [N] You think a handful of caps buys off what you *are*? Come back when you can make it worth the tribe's fear, or don't come back at all.
+308 [P] [Leave.]
+309 [P] Well, I'll take it. Here is my business, then.
+320 [N] Ha. You're lying, and badly. I've heard them all at this gate. That ain't even a good one. Piss off before I get bored.
+321 [N] You *dare* talk like the livin' at me? Back. *Back* from the gate, abomination.

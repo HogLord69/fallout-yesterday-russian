@@ -1,0 +1,606 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): April=Апрель; Back=Назад; Brotherhood=Братство; Can=Банка; Central Core=Центральное ядро; Citizen=Горожанин; Command Center=Командный центр; Danika=Даника; Doctor=Доктор; Don't=Не пасс; Excellent=Отл; Fat Talbot=Толстый Тэлбот; Generator=Генератор; Good=Хорош; James=Джеймс; Junktown=Джанктаун; Leave=Выйти; Library=Библиотека; Living Quarters=Жилые помещения; Mark=Марк; Medical Treatment Area=Медицинская зона; More=Далее; People=Люди; Prisoner=Заключённый; Red=Красное; Robot=Робот; Security Hub=Центр безопасности; Taz=Таз; The=Автомобиль; Thunderball=Шаровая молния; Wall=Стена; Warden=Начальник тюрьмы; Water=Вода; Well=Колодец; You=Вы
+### tbsyd | Syd the Kid = Малыш Сид | пол по прототипу: ?
+100 [D] You see a lively young child.
+101 [D] A bright smile adorns the child's face.
+102 [D] The child seems eager to make friends.
+105 [+/F] Duck and cover!
+106 [+/F] Here, take this key. Now you can see the big yellow thingy too!
+107 [+/F] Mr. Director said he won't give me any more keys. I'm sorry.
+200 [N] Hey there! I'm Syd! What's your name?
+201 [N] Hey there, ma'am. I'm Syd! What's your name?
+202 [+/P] Hi Syd, I'm
+203 [+/P] . Why aren't you playing with the other kids?
+204 [P] My name is Regan. So, do you know anything about getting through that door over there?
+205 [P] Beat it, kid. Unless you want a slap.
+206 [P] Where are your parents?
+207 [+/Pd] Me
+208 [+/Pd] , hello Sydie! Lil' friends?
+209 [P] [Make an angry face]
+210 [P] Why is your jumpsuit torn? You're walking around in rags.
+211 [P] See ya, kid.
+212 [Pd] Bye, Sydie!
+230 [N] They're kinda boring - Tom always wants to play Cops 'n' Robbers! I like watching the robots better; they're way more fun!
+231 [P] More fun?
+232 [P] I've been talking to you for 5 seconds, and I'm already bored to death. See ya.
+233 [Pd] Robo-fun?
+234 [Pd] Mommy? Daddy?
+235 [Pd] I'm going now.
+260 [N] Yeah! Sometimes Mr. Director lets me go through that door. There's a super duper big yellow thingy inside. Mr. Director is silly; he always lifts his arms up high and shouts BOOM, and then I shout back, "Duck and cover!"
+261 [P] A big yellow thingy? Can I see it?
+262 [P] BOOM!
+263 [Pd] Me see big thingy!
+290 [N] Okie dokie, but first, I gotta ask Mr. Director for the key.
+291 [P] Great, Syd. I'll wait for you here.
+292 [P] Don't worry about it. I'll get the key myself.
+293 [Pd] Me wait.
+294 [Pd] Me get key.
+320 [N] You're a big meanie! I'm gonna tell on you!
+321 [P] Ooooh, look at me shake.
+322 [P] You deserve a good beating, kid.
+323 [P] [Shrug]
+324 [Pd] Me slap!
+350 [N] My mom says my dad was a really, really naughty man, and red demons stuck him on a tree. Now my mom is trying to find a new dad. She's got a bunch of boyfriends.
+351 [P] Is your mom a prostitute or she's just a slut?
+352 [P] Red demons?
+353 [P] Your mom seems to be quite popular around here. Anyway, where are your friends?
+354 [+/P] Well, tell your mom that
+355 [+/P] says hi. Bye.
+356 [P] See you later, Syd.
+357 [Pd] Mommy-whore or mommy-slut?
+358 [Pd] Deeeeee-mons?
+359 [Pd] Bye, Sydie. Bye.
+380 [N] I dunno. What's a slut?
+381 [P] Well, a slut is... forget it. So, do you know what's behind that door?
+382 [P] You're too young to understand anyway. See ya, kid.
+383 [Pd] Slut kiss many frogs for free.
+384 [Pd] Me no tell. Sydie small. Bye.
+410 [N] I dunno. You gotta ask my mom. But she's with one of her boyfriends right now.
+411 [P] Why aren't you with your friends?
+412 [P] Maybe some other time. Bye.
+413 [Pd] Where friends?
+414 [Pd] No time. Me go.
+440 [N] Hiya again!
+441 [N] Hello again, ma'am.
+442 [P] Why aren't you playing with the other kids?
+443 [P] Do you know anything about getting through that door over there?
+444 [Pd] Hello Sydie! Lil' friends?
+445 [P] Where's your jumpsuit? And why are you wearing those rags?
+470 [N] Yuuuuuuuuuck!
+471 [Pd] Hehehe. Me go. Say hi to mommy.
+472 [Pd] Door?
+### tbtalbo | Fat Talbot = Толстый Талбот | пол по прототипу: ?
+100 [D] You see a man wearing a worn-out jumpsuit.
+101 [D] You see Fat Talbot.
+102 [D] You see a man wearing a worn-out jumpsuit. His skin is unusually pale.
+150 [D] You made friends with Fat Talbot and then proceeded to ruin your friendship.
+200 [F] Spare a cap?
+201 [F] Cap for the hungry?
+202 [F] My stomach's rumbling.
+203 [F] I've got a wife and two kids to feed.
+204 [F] Do you know where I can find a job?
+230 [+/F] Don't try anything funny.
+231 [+/F] I've got my eye on you.
+260 [+/F] I can afford to feed my family again. Thank you!
+290 [N] Hey, you wouldn't happen to spare some caps for a man down on his luck, would you? The name's Fat Talbot, by the way.
+291 [P] Who are you?
+292 [P] Sure, here's a cap. [Give him a single cap.]
+293 [P] Sure, here you go. Buy yourself a drink down at the bar. [Give him 5 caps.]
+294 [P] No, get away from me, beggar!
+296 [+/Pd] give you money. [Give him a single cap.]
+297 [+/Pd] We see. You tell
+298 [+/Pd] funny story and maybe me give you money.
+299 [Pd] Me no like poor. Me leave.
+320 [N] Hey, it's you again.
+321 [P] Hey Talbot, here's a cap. [Give him a single cap.]
+322 [P] How did you end up here?
+323 [P] I've got to go. See you later, Fat.
+324 [+/Pd] You tell
+325 [+/Pd] funny story - maybe me give you money.
+326 [Pd] Me no like poor people. Me leave.
+350 [N] I'm Fat Talbot. I need money to feed my family. Do you have something to spare? Something like money?
+351 [P] I've been having trouble getting by myself lately. I should probably ask you for money.
+352 [P] Of course, here you go. [Give him 5 caps.]
+353 [P] Nope, well, gotta go.
+380 [N] Thanks, friend. If you ever feel like being generous again, come see me. I'll probably still be here.
+381 [P] Speaking of which, how did you end up here anyway?
+382 [P] I might do that. See you around.
+410 [N] Euhh... Thank you, I guess. If you ever feel like being generous again, just come see me.
+411 [Pd] I like give money. [Give him another cap.]
+412 [+/Pd] Me give you money. Now you tell
+413 [+/Pd] funny story.
+414 [Pd] Okay - goodbye friend. [Wave at Fat Talbot for a while.]
+440 [+/N] Thanks. You're a good person,
+442 [Pd] Me good. Me give more caps. [Throw another 5 caps at Fat Talbot.]
+443 [Pd] You got caps. You tell funny story.
+444 [+/Pd] Yes,
+445 [+/Pd] good. Me go now.
+446 [Pd] Me no good. Me big and no nice. Me go. You alone and sad.
+470 [+/N] Yes, thank you
+471 [+/N] . Euhhm... you don't have to give me any more caps. What will others say?
+472 [+/Pd] Me give more!
+473 [+/Pd] good. [Throw 10 caps at Fat Talbot.]
+474 [Pd] You rich - you tell funny now.
+475 [Pd] Me go find more caps.
+500 [N] Really, you can stop giving me caps. I don't think everybody understands. [Other prisoners in the cell block are staring.]
+501 [Pd] Me have even more. You have. [Throw another 5 caps at him.]
+502 [Pd] Tell funny now.
+503 [Pd] Me go now. Me find more shiny caps.
+530 [N] Enough already! Just go, you retarded moron. I don't want your money. I just want you to leave me alone...
+531 [Pd] You no nice. Me find new friends.
+532 [Pd] 'K.
+560 [N] I was "transferred" here almost ten years ago. I was just a young man and got into some trouble back home. They jailed me, but I managed to get my request for a relocation approved. I traveled by caravan from Hoover Dam to Fort Aradesh in search of a simpler life than you find in the big city. After I serve my sentence, y'know? But the damn robots ambushed us. I don't even know how!
+561 [P] You seem to have succeeded. Sort of.
+562 [P] That's nice. I'm a traveler too.
+590 [N] Yeah, I know what that's like. When I came here almost ten years ago, I was just a young man and got into some trouble back home. They jailed me, but I managed to get my request for a relocation approved. I traveled by caravan from Hoover Dam to Fort Aradesh in search of a simpler life than you find in the big city. After I serve my sentence, y'know? But the damn robots ambushed us. I don't even know how!
+591 [P] You certainly found that. In a way.
+620 [N] A funny story? I don't know if it's a funny story, but... People call me Fat Talbot, not because I'm fat but because I'm skinny and never have two caps to rub together. They were teasing me, and it stuck.
+621 [Pd] Hahahaha!
+622 [Pd] Me go find new friend with funnier story. Bye-bye.
+650 [N] Well, that's life. My life anyway. Of course, this wasn't what I had in mind. As probably none of us did. And I even used to work in the factories here, you know?
+651 [P] You did?
+652 [Pd] Uh-huh.
+680 [N] In our spare time, me and the boys from work would usually go hang out at the bar and play cards. It was there that I met my beautiful Cathy. It was love at first sight.
+681 [P] Go on.
+682 [P] Listen, I'm not interested in your love life. Goodbye.
+683 [Pd] What happen?
+684 [Pd] Boooooring! Me go.
+710 [N] It was less than a year before we got married. Six months after that, my son Mark was born. Life was beautiful, even though we were trapped in here. Then my wife got pregnant again, this time with a baby girl. We called her April, as the best hauls usually come in around then.
+711 [P] Then what happened?
+712 [P] Hey, it sounds like you don't have such a bad life at all. Later.
+713 [Pd] Maybe me have family one day. What happen next?
+714 [Pd] Me go now - maybe talk later.
+740 [N] With an extra mouth to feed, our cells became too small. I couldn't watch my family suffer, so I paid one smart girl to hack the database and reassign my wife's cell to my cell block so we could be closer to each other. When the robots found out about it, they crammed all four of us into one cell! I lost my job a week later after I got drunk and showed up late for work. Several lousy months later, and here I am. Broke, penniless, and with a family to take care of.
+741 [P] That's a pretty sad tale. I hope things work out for you, though. See you around.
+742 [P] That's what you get for moonlighting and slacking, I guess. Goodbye.
+743 [Pd] That sad. Me hope it all get better - bye bye.
+744 [Pd] Sound to me like you deserve what happen. Me go.
+9500 [P] Oh, that's nice. I was born in here, never been farther than my own cell block.
+### tbtaz | Taz = Таз | пол по прототипу: ?
+100 [D] You see a formidable figure with a red stripe across his eyes and heavy chains binding him.
+101 [D] You see Taz.
+102 [D] Taz looks dangerous. You wouldn't want to underestimate him.
+200 [N] Go away.
+230 [N] Hey, stranger! Name's Taz. What can I do for ya?
+231 [P] Pleased to make your acquaintance, Taz. What role do you play around here?
+232 [P] Tell me your story, Taz. I'm interested.
+233 [Pd] Hi! What red stuff all on you?
+234 [P] Fuck off.
+235 [P] I have other matters to attend to. Goodbye.
+260 [N] Hello again. How are things going?
+270 [N] Hmph. Out there, they fear you, same as they fear me. Good. The ones folks here smile on are worth shit. You, I will talk to. What do you want.
+271 [N] You are one of theirs. One of the ones they smile at. I have nothing to say to the town's pet. Go away!
+261 [P] Hi, Taz. Do you have a moment to answer a few questions?
+262 [Pd] Hi. Me back. You still hurt moo-moos?
+263 [P] Greetings, Taz. I was just passing through and thought I'd drop by. Take care.
+290 [N] Well, you've changed your tune. What brought about this change of heart?
+291 [P] I apologize, Taz. You didn't deserve that treatment.
+292 [P] Yeah, well, did anyone tell you that you're a boring asshole?
+320 [N] Damn right I didn't. Maybe you should come back another time.
+321 [P] I'll leave you be then. Take care.
+350 [N] Look, it's really not safe for you to be here, alright? You have to leave.
+351 [P] [Leave.]
+380 [N] You know, using that kind of language won't get you far in life, boy.
+381 [N] You know, using that kind of language won't get you far in life, miss.
+382 [P] Apologies, Taz. I'm just having a rough day. Could you tell me more about what you do here?
+383 [P] When I want your damn opinion, I'll ask for it. Got it?
+384 [P] Well, it's worked for me so far. Goodbye.
+410 [N] Give me one damn good reason why I should help you.
+411 [P] How about I offer you two caps for your troubles?
+412 [P] Forget it. I'm leaving.
+440 [N] Hell, I'll take your money.
+441 [P] So, what's your story?
+470 [N] You don't even have two caps! Get the hell out of here and stop wasting my time!
+500 [N] Just get the hell out of my ranch and don't bother me again.
+530 [N] Oh, hell, son, this here's blood.
+531 [N] Oh, hell, miss, this here's blood.
+532 [Pd] Are you hurt?
+560 [N] No... I'm a butcher. A but-cher.
+561 [Pd] You hurt butts?!
+590 [N] Maybe this ain't a safe place for you. Run along, okay?
+591 [Pd] I'll leave, but you better stop hurting the moo-moos!
+620 [N] I handle the butchery work around here and also tan some of the skins we send out. The doctors claim that I made up this story after running through a forcefield and frying my brain cells. They're telling me all sorts of nonsense, like how I'm not in my beloved Porto but in some place called Tibbets. Can you believe that? What's wrong with them?
+621 [P] Butchery work? What kind of animals do you slaughter?
+622 [P] What do you do with the skins?
+623 [P] I see. Well, I should be moving on.
+650 [N] I'm the ranch's butcher and tanner.
+651 [P] What kind of animals do you butcher?
+652 [P] Is tanning about leather and hides?
+680 [N] Yup.
+681 [P] Which hides do you work on?
+710 [N] You see those brahmin in the pens outside?
+711 [P] Ummm, yes, I do.
+712 [P] No, all I see are other patients.
+740 [N] Well, they don't turn themselves into jerky, you know. Someone has to... [He gestures across his throat.]
+741 [P] You must produce a lot of meat. What do you do with it?
+742 [P] Can I ask you about something else?
+743 [P] Alright, take care.
+770 [N] You must be new around here if you haven't noticed. We're one of the largest brahma farms in the wasteland.
+771 [P] I see. So somebody has to handle the slaughtering.
+800 [N] We keep the skins of the brahmin we slaughter and tan them. Then, we sell them to various buyers.
+801 [P] Where do you sell the skins?
+830 [N] Mostly, we sell them to the Hub. There's a tanner there who takes the skins and makes various products out of them.
+831 [P] Wait, didn't you say you were a tanner yourself?
+832 [P] I see. Can I ask you something else?
+860 [N] I only tan the skins to preserve them for their journey to other places. The tanner in Hub has the skills to transform the leather into different products. Besides, I don't have the time or expertise for that.
+861 [P] That makes sense. Can I ask you about something else?
+890 [N] There's always a demand for food in the wasteland, and we produce it in large quantities. We sell to various major groups and cities nearby.
+891 [P] Which places, in particular, do you sell to?
+893 [P] Alright, take care for now.
+920 [N] Let's see... we sell to Boneyard, Hub, Fort Damnation, and Hoover Dam.
+921 [P] What can you tell me about Boneyard?
+922 [P] What can you tell me about Hub?
+923 [P] What can you tell me about Fort Damnation?
+924 [P] What about Hoover Dam?
+925 [P] I see. I have another question for you.
+950 [N] Boneyard? It's a large settlement built upon the ruins of a pre-war metropolis. It's teeming with people, which means a lot of hungry mouths to feed.
+951 [P] Can you tell me how to get there?
+952 [P] What can you tell me about Hoover Dam?
+980 [N] No, I've never been there myself. As far as I know, it's southwest of Hoover Dam. Your best bet would be to ask the merchants who travel there for directions.
+981 [P] I see. Can I ask you about something else?
+982 [P] Alright, I'll leave you be. Take care.
+1010 [N] They say the Hub's there 'cause it sits on the biggest supply of the most precious stuff in the wasteland.
+1011 [P] What's that?
+1012 [P] Water?
+1040 [N] Water, my friend. Abundant, clean drinking water.
+1041 [P] What does Hub produce that it can trade with you?
+1070 [N] That's correct. No flies on you! Fresh, clean drinking water.
+1100 [N] That very same precious water. We have enough here to feed the cattle, but it's not of high enough quality for people, especially with the growth of some western towns.
+1101 [P] Can you tell me how to get to Hub?
+1130 [N] Nope, don't know the way. It's dangerous out there, with everybody after the water. And I hear weird stuff goes on there.
+1131 [P] Could you at least give me a rough idea of its location?
+1160 [N] Sure, it's located west of Hoover Dam, I believe. If you really need directions, ask the caravan workers who travel there.
+1190 [N] Damn terrible place, that Fort Damnation. Word is, there's a fortune in pre-war tech lying around there, but the pollution from the oil refinery is so intense that no one survives there for long.
+1220 [N] I can. From all the stories I've heard, I know the place all too well. But I won't. I've lost too many friends to that damn place, and I don't want the responsibility of your death.
+1221 [P] And if I cross your palm with five caps?
+1222 [P] Don't make me hurt you, Taz. Tell me.
+1223 [P] Taz, I've got plenty of medical supplies. I've dealt with "hot" places before. You can tell me.
+1250 [N] No! I'm not trying to squeeze every last cap out of you! Seriously, just steer clear of that place if you've got any sense.
+1280 [N] Alright, alright! Take it easy. Here, let me show you something. [He draws a crude map on the wall in chalk.] See this? Hoover Dam is here, and Fort Damnation is here. Got it? Don't say I didn't warn you when you get there.
+1281 [P] That wasn't too difficult, was it? Now, what else can I help you with?
+1282 [P] Good. Take care, Taz. Stay out of trouble.
+1310 [N] Who do you think you're fooling? HAHAHA! Now get the hell lost before I whip you with my belt.
+1340 [N] Well, as long as you're aware of what you're getting yourself into.
+1341 [P] Trust me. I'm prepared.
+1370 [N] Take a look at this, then. [He draws a crude map on the barn wall in chalk.] This here is Fort Damnation. Got it?
+1371 [P] Yes, got it. What can you tell me about Boneyard?
+1372 [P] Yes, thank you. What can you tell me about Hub?
+1373 [P] Understood. What can you tell me about Hoover Dam?
+1374 [P] Alright, got it. Can I ask you about something else?
+1400 [N] No, I need more than just your word to believe that you know what you're doing.
+1430 [N] Ahh, Hoover Dam. The Old World Wall. That's what they call it, too.
+1431 [P] I see. What can you tell me about it?
+1460 [N] It's a massive NCR settlement, northeast of Boneyard. And as you might expect, it's situated near a body of water.
+1461 [P] What's the place like?
+1490 [N] I've heard there's some folks there who've developed a peculiar attitude towards the NCR and the Brotherhood of Steel.
+1491 [P] The NCR? The Brotherhood of Steel? What do you mean?
+1520 [N] There seems to be some conflict or tension between them, from what I understand.
+1521 [P] That's unfortunate. What does Hoover Dam produce that it trades with other places?
+1522 [P] I'll keep that in mind if I ever visit. Can I ask you another question?
+1550 [N] Well, they produce rebars, stone, hardened wood, and steel beams. They've really salvaged a lot from the structure. But it's a nice change from relying on sandstone for building materials.
+1551 [P] Can you provide directions on how to get there?
+1580 [N] Nope, never been there either. I ain't much for the NCR, y'know? But the caravan folks who pass through here might know.
+1610 [N] How did I end up here? Well, it's been about ten years since I made the decision to settle down in this place.
+1611 [P] So you weren't born here?
+1612 [P] What made you choose to settle here?
+1640 [N] Born here? Hah! That's a good one! When I was born, this place was nothing but an abandoned ruin. That's how it had been since the war, I reckon.
+1641 [P] Umm... I see. So, how old is Tibbets?
+1642 [P] What did you do before you settled here?
+1670 [N] Tibbets? No, we're in Porto right now. Porto is only fifteen years old. I settled here five years after its founding.
+1671 [P] If you say so. Why did you choose to settle here?
+1700 [N] I used to work as a caravan guard. It was a dangerous life, not suitable for an older man like me now.
+1701 [P] Which caravan route did you work on?
+1702 [P] So, how did you end up in Tibbets?
+1730 [N] The route I used to run went from Boneyard to Hub and Junktown.
+1760 [N] Back in the day, when I was still working as a caravan guard, we used to visit Porto quite frequently. We were here so often that I became friendly with everyone.
+1761 [P] [CONTINUE]
+1762 [P] Wait, which caravan route did you work on?
+1790 [N] I told my caravan bosses I was done with that route, and they said Porto needed a butcher, the way it's growin'.
+1791 [P] Why were you the best person for the job?
+1792 [P] Which caravan route did you run?
+1793 [P] Let me ask you something else.
+1820 [N] The ranch was growing quickly, but it was still relatively small. They were short on labor, so they hired anyone willing to work. The farmers taught me the basics, and I honed my skills over the years.
+1850 [N] We no longer breed brahma here. The brahmin you see come from other settlements. Porto's land is a big holding pen where they wait to be butchered or moved on to our customers as livestock.
+1851 [P] Which places does Tibbets, umm... "Porto", sell its produce to?
+1852 [P] Why do the cattle traders bring their brahmin here instead of taking them directly to their customers?
+1880 [N] Well, folks came around to the Freeroaming Brahmin Traders' idea.
+1881 [P] Who are they?
+1910 [N] They're run by Hofferman and are based here. They handle the consolidation of nearly all the brahmin raised in this area for the market in Porto. Selling them wholesale brings in more profit.
+1911 [P] I see the logic in that. Can I ask you another question?
+1912 [P] Understood. I have to be going now, Taz. Take care.
+1940 [N] Well, folks came around to the Freeroaming Brahmin Traders' ideas. [He seems uncomfortable talking about this.]
+1941 [P] You seem uneasy when talking about the Freeroaming Brahmin Traders. What's their story?
+1970 [N] I don't know what the hell you're talking about. They are responsible for organizing the consolidation of all the brahma raised and traded in this area for the market in Porto. That's all there is to it.
+1971 [P] You're obviously uncomfortable talking about them. Why is that?
+1972 [P] I see. Can I ask you a question about something else?
+2000 [N] Why don't you "ask me about something else?"
+2001 [P] Come on, Taz. Here's five caps. Tell me what you know. I promise not to tell a soul.
+2002 [P] If you insist.
+2030 [N] [He takes your money.] Alright, but you better keep this to yourself.
+2031 [P] You have my word.
+2032 [P] Sure, whatever you say.
+2060 [N] Keep your money. There isn't anything else to know.
+2061 [P] Look, ten caps and not a cap more.
+2062 [P] If you say so. Let me ask you about something else instead.
+2090 [N] You're offering me money you don't even have!
+2091 [P] Maybe I'll talk to you about that again when I've got more money. Can I ask you about something completely different?
+2092 [P] How embarrassing for me. I'd better leave you to it.
+2120 [N] The Freeroaming Brahmin Traders are a completely legitimate organization... nowadays.
+2121 [P] Go on.
+2150 [N] They started differently, though. You see, they had to convince all the brahmin traders in this area to stockpile their cattle in Porto and join the Freeroaming Brahmin Traders syndicate.
+2151 [P] What was the purpose of that?
+2152 [P] What's wrong with that?
+2180 [N] If you have lots of brahmin in one convenient place, you can drive them in one big run to your customers instead of small quantities. It reduces costs and increases profits.
+2181 [P] And why is that seen as a bad thing?
+2182 [P] I see. Let me ask you about something else instead.
+2210 [N] Well, this is where it gets tricky. Not all the farmers and traders in this area wanted to join the Freeroaming Brahmin Traders. Hofferman wasn't one to take no for an answer, and things turned ugly a few times.
+2211 [P] Ugly? How so?
+2240 [N] There were rumors at the time that Hofferman resorted to intimidation and brahmin rustling, with the help of Porto's gangs. Those who refused to join had their brahmin stolen from them.
+2241 [P] That's a serious accusation!
+2242 [P] Why was Hofferman so determined to compel the other traders to join his group?
+2270 [N] Damn right it is! And you never heard it from me. Like I said, those were just rumors.
+2271 [P] So, why was Hofferman so eager to force the other traders into his organization?
+2272 [P] Let's change the subject. Do you have time for another question?
+2273 [P] I'd better leave you to it, Taz. Take care.
+2300 [N] What do you want to know?
+2301 [P] What livestock do you butcher?
+2302 [P] What do you do with all the meat you produce?
+2303 [P] Which places does Porto trade with?
+2304 [P] How did you end up here?
+2305 [P] Does Porto breed all its own livestock?
+2306 [P] Actually, I can't think of anything else to ask. Goodbye for now.
+2400 [N] Well, well. Come to see the big man one more time? Whole damn block's tearin' itself apart, and here's ol' Taz, still standin', still the toughest thing in it. You lookin' to change that? 'Cause I'd surely enjoy the try.
+2401 [P] You're not crazy, Taz. You're just mean. But the doctors can fix even that. Hold still.
+2402 [P] [Not worth it. Leave.]
+2410 [N] [The reversal takes, and the meanness of him unwinds. He blinks, slack-jawed, harmless.] Duh. Hi.
+2411 [P] [Lead him out.]
+2450 [N] Look, you're laying it on thick, and thick is how I know I'm being played. I've heard all the angles in this place. That one doesn't work on me.
+2451 [P] [Continue]
+900 [Pd] Okay. Bye.
+901 [Pd] Me go now.
+2500 [P] Someone beat Pretty-Natty half to death. What do you know about that?
+3000 [N] The girl? My girl. Who the hell's been running their mouth? I never laid a hand on Natty that she didn't earn. She stands there talking about running off to some picture-show that don't exist, leaving ME, after all I done for her. A man's got a right to be heard in his own house.
+3001 [P] Earned it? You put her in the ward, Taz.
+3002 [P] [Say nothing. Leave.]
+3003 [Pd] You hurt Natty. Me know it.
+3004 [Pd] Me go.
+3010 [N] You go on and think whatever you like. But you come at me with more than words over that girl, and I'll show you what these hands do to a side of beef. She's MINE. She just forgets it sometimes, and I remind her. Now git, before I forget my manners.
+3011 [P] [Back off. Leave.]
+3012 [Pd] Me go. You scary.
+264 [P] Taz... I'd like to start over, if you'll hear me out.
+265 [Pd] Me sorry, Taz. Me say bad thing.
+9500 [P] Hm, peculiar how? I know the NCR and the Brotherhood of Steel by reputation. Are they at odds?
+### tbthball |  =  | пол по прототипу: ?
+100 [D] A squat orange security robot stands guard here.
+101 [D] The Thunderball crouches at its post, chest lens turning.
+102 [D] A round orange hull on bent legs, one long arm ending in a heavy cudgel. The lens in its chest never stops moving.
+105 [+/F] Target identified. Engage and neutralize.
+106 [D] A pre-war riot-control robot. Heavy armour, no gun mounts. It is built to close in and hit.
+107 [D] There's nothing to strip off this one. No gun mounts, and the armour plates are welded shut.
+200 [N] Halt! Identification required. Who is the entity in motion?
+201 [P] It's the Warden. I've arrived to inspect this cell block.
+202 [P] It's me, Prisoner 13! Just taking a walk to stretch my legs.
+203 [P] Does it matter who I am? I'm a new inmate heading to the kitchen. Starving as usual.
+204 [P] You'll never capture me alive!
+205 [Pd] Ghhuugh.
+206 [Pd] Gish. Gish. Giiiiiiiiiiiiish.
+207 [Pd] Me Boss! That me!
+230 [N] Does your spatial orientation module malfunction, Prisoner 13?
+231 [P] Not really.
+232 [P] Aren't we all?
+233 [Pd] Gurbu. Gaaaaaaaaah.
+234 [P] Yes, I am. I need to speak to the Warden.
+260 [N] Are there additional requests I can process for your assistance?
+261 [P] How can I reach the kitchen?
+262 [P] How can I communicate with the Warden?
+263 [P] I'm good. That's all, officer.
+264 [P] Freeedom! Death to robots!
+265 [P] You're not much of a talker, are you?
+290 [N] [The lens in the robot's chest fires a blinding white flash. Your vision deteriorates; you should seek medical attention.]
+291 [P] What the...
+292 [P] Motherfucker... you'll pay for this!
+293 [Pd] Uggggggh!
+294 [Pd] Nooooooooooooooooooo!
+320 [N] Your information has been logged into my data repository for future analytical processing.
+321 [P] [CONTINUE]
+350 [N] To initiate communication protocol with entity designated as "Warden", navigate to location: Courtroom. Ascend via the transport unit identified as "Elevator" to the Security Hub situated on the superior level. From this location, engage the southwestern elevator to reach your target destination. Please comply.
+351 [P] Tell me something else.
+352 [P] Thank you! I'll let you carry on with your duties now.
+353 [P] Understood. It's time to uncover what's happening.
+380 [N] Your designated living quarter, referred to as "Cell Block", is equipped with an exercise facility. You may utilize this at any time according to your desire.
+381 [P] Tell me something else, officer.
+382 [P] Certainly. I'm leaving now.
+410 [N] Ascend via the transport unit identified as "Elevator" to the Security Hub situated on the superior level. From this location, engage the southeastern elevator to reach your target destination. Please comply.
+411 [P] Excellent! Let's see what culinary delights await in the prison menu today.
+440 [N] My communication interface operates on a basic level. My superior protocols are tailored for tactical assault operations.
+900 [Pd] Me go now.
+9500 [P] Does it matter who I am? Just another inmate heading to the kitchen. Starving as usual.
+9501 [P] What's the quickest way to the kitchen from here?
+902 [Pd] Yes, officer. Me good.
+### tbtobi | Dr. Tobillo = Доктор Тобилло | пол по прототипу: м
+100 [D] You see a young man tossing a bottlecap.
+101 [D] You see Dr. Tobillo, the Wandering Doctor.
+102 [D] He has an unusually bushy beard for a man of his age.
+200 [+/N] Hey there,
+201 [+/N] ! I've been expecting our paths to cross. Your name has been popping up in our database lately. Are you feeling alright? You seem fine. Hmm, it might be a glitch in the old system. Anyways, I'm Dr. Tobillo, also known as the Wandering Doctor.
+202 [P] What are you doing with that bottlecap?
+203 [P] Why do they call you the Wandering Doctor?
+204 [P] I'd like to trade, Doc.
+205 [Pd] Me barter, Tobi.
+206 [P] Bye.
+230 [N] I'm playing a game with bottlecaps.
+231 [P] How do you play that?
+232 [P] Can I join in?
+233 [P] I'll leave you to it.
+260 [N] It's a simple game. You throw your bottlecap, and whoever gets closest to the wall wins all the bottlecaps.
+261 [P] Sounds like fun. Can I play?
+290 [N] Sure, you just need a bottlecap. We all throw at the wall, and the one who gets closest wins.
+291 [P] Count me in.
+292 [P] I changed my mind. I have to be somewhere else.
+320 [N] Sure thing. But aren't you supposed to be somewhere?
+321 [P] I've got time. Let's do this.
+322 [P] You're right. I'll leave you to it.
+350 [+/N] Unlucky,
+351 [+/N] . It looks like I win this time.
+352 [P] Let's play again.
+353 [P] I've had enough. Goodbye.
+380 [+/N] Take care,
+382 [P] [END]
+410 [N] Nice damn shot! You win this round.
+440 [+/N] Back for more,
+443 [P] Just passing through.
+470 [N] Well met! What can I do for you?
+471 [P] Nothing right now. Goodbye.
+500 [N] Back for another round?
+501 [P] Your money's mine, Doctor!
+530 [N] Because I'm always on the move. Unlike you, I wasn't born here. The robots took me off a caravan, and years on the road never taught me to sit still. My patients appreciate me meeting them in their own cells. It's less stressful for them. Luckily, you caught me before I depart.
+531 [P] Can we trade?
+532 [P] Can you show me these places on my Pip-Boy map? Maybe one day I'll get a chance to visit them.
+533 [P] Interesting. Thanks for sharing your story. Goodbye.
+560 [N] Well, let's hope you never need a doctor! If you do, see Dr. Danika in the Medical Treatment Area, two levels up.
+561 [P] Thanks. Goodbye.
+590 [N] No problem. Let me bring up the coordinates on my Pip-Boy... There you go, all set!
+591 [P] Thank you, Doctor. Goodbye.
+900 [Pd] Okay. Bye.
+3000 [N] Because I'm always on the move. Like you, I wasn't born here. The robots brought me in, same as they brought you. I can always tell the new faces. That first morning is written all over them. Years on the caravan roads never taught me to sit still. My patients appreciate me meeting them in their own cells. It's less stressful for them. Luckily, you caught me before I depart.
+3001 [P] Can you mark those places on my Pip-Boy map? If I ever get back out there, I'd like to know the caravan roads.
+### tbturb | Turbine = Турбина | пол по прототипу: ?
+100 [D] This computer is locked down. Maybe a more specialized approach would yield more information.
+101 [F] Compu off!
+102 [F] The computer is offline.
+103 [D] This computer is connected to the big turbomachine which uses a custom Teller-Ulam design to provide power to a number of levels. Everything looks in order but you don't see a generator anywhere near.
+104 [D] The computer output states that turbine is working at 100%. You don't see any ways of disabling it directly.
+105 [D] A well-placed charge next to this computer might cause damage to the turbine.
+### tbv1apu | Air Processing Unit = Установка очистки воздуха | пол по прототипу: ?
+100 [D] The APU is up and running.
+101 [D] The APU is activated somewhere else.
+102 [D] You fail to figure out how to activate the APU.
+103 [D] The APU seems to be shut down amid power outage.
+104 [D] The APU uses a combination of 3-layered filters and separators to remove harmful particles from the air.
+### tbv1comm | Command Center = Командный центр | пол по прототипу: ?
+100 [D] You have entered the Command Center.
+### tbv1comp | Outer Door Computer = Компьютер внешней двери | пол по прототипу: ?
+100 [+/F] Please, don't do that.
+101 [D] You see the Vault 1 outer door entry computer.
+102 [D] A speaker crackles to life.
+### tbv1core | Central Core = Центральное ядро | пол по прототипу: ?
+100 [D] This is the Central Core. This is the heart of the computer system.
+### tbv1cpi | Inner Door Computer = Компьютер внутренней двери | пол по прототипу: ?
+100 [+/F] Citizen, you have to use your access code.
+101 [D] You see the Vault 1 inner door entry computer.
+102 [D] A speaker crackles to life.
+### tbv1door | Vault 1 Outer Door = Внешняя дверь Убежища 1 | пол по прототипу: ?
+100 [D] This door is too large to open manually. Use the entry terminal.
+### tbv1dri | Vault 1 Inner Door = Внутренняя дверь Убежища 1 | пол по прототипу: ?
+100 [D] This door is too large to open manually. Use the entry terminal.
+### tbv1dric | Vault 1 Inner Door = Внутренняя дверь Убежища 1 | пол по прототипу: ?
+100 [D] The inner Vault door closes behind you. You are not sure you will see the outside world again.
+### tbv1eml | Emergency Medical Lab = Аварийная медлаборатория | пол по прототипу: ?
+100 [D] This is the Vault Emergency Medical Lab, EML. It is here so that all serious injuries and ailments might be treated. There should be a medic or even a doctor on duty 24 hours a day.
+### tbv1gen | T6 Fusion Generator = Термоядерный генератор T6 | пол по прототипу: ?
+100 [D] You see: T6 Fusion Generator.
+101 [D] This appears to be a sixth generation Trident class fusion generator from Poseidon Energy. It is relatively large and inefficient, mostly used for the powering of vaults and other small, isolated settlements.
+102 [D] You not only successfully repair the malfunctioning generator but also optimize its performance.
+103 [D] You successfully repair the malfunctioning generator.
+104 [D] You critically fail to repair the generator and suffer an electrical injury.
+105 [D] You fail to repair the generator.
+### tbv1lib | Library = Библиотека | пол по прототипу: ?
+100 [D] This is Vault's library. It is filled with records from the pre-war world.
+### tbv1life | Multi-Monitor Computer = Многомониторный компьютер | пол по прототипу: ?
+100 [D] You see: Multi-Monitor Computer.
+101 [D] These multi-monitor computer stations are useful for running diagnostics and surveillance camera feed while the user is working on something else.
+102 [D] It indicates that the Vault generator is not producing enough power.
+103 [D] The power is back on but the Vault's life support system is deactivated.
+104 [D] The Vault's life support system is activated.
+105 [D] You successfully activate the Vault's life support system.
+106 [D] You fail to activate the Vault's life support system.
+107 [D] The computer does not have enough power to activate the Vault's life support system.
+### tbv1liv | Living Quarters = Жилые помещения | пол по прототипу: ?
+100 [D] You have entered the Living Quarters.
+### tbv1meet | Meeting room = Переговорная | пол по прототипу: ?
+100 [D] This is the Vault meeting room. This is a good gathering place for the citizens. It looks emptier than you remember it.
+### tbv1mstr | Dr. Moreau = Доктор Моро | пол по прототипу: ?
+100 [D] You see a young doctor.
+101 [D] You see Doctor Moreau.
+102 [D] He appears distant and preoccupied.
+105 [+/F] I'm currently occupied.
+106 [+/F] I'm resting at the moment. Please return tomorrow morning.
+200 [N] Welcome, citizen. I am Doctor Moreau. How may I assist you?
+201 [P] Commies attacked me outside! I'm not feeling well.
+202 [P] Can you provide me with some... happy pills?
+203 [P] Um, are you the only one here?
+204 [P] Why is the power running low?
+205 [P] Not interested. Farewell.
+206 [Pd] Red hurt!
+207 [Pd] Me eat drugs for dinner.
+208 [Pd] Why dark?
+209 [Pd] Heheeeee... Me go zoom-zoom.
+230 [N] You're aware that's against the law, right?
+231 [P] Well, yes, but...
+232 [P] Ummmm...
+233 [Pd] Hah! *drool*
+234 [P] Let's change the subject.
+235 [Pd] Me ask.
+236 [P] Yeah, I better go now.
+237 [Pd] Me go.
+260 [N] What do you need? How much do you require?
+261 [P] I want relief from pain.
+262 [P] I wish for strength and speed.
+263 [P] I wish for lucid thinking and self-love.
+264 [P] A-ha! I'll report you to the Overseer!
+265 [P] Actually, I need something else...
+266 [P] Why are you involved in this?
+267 [P] Nothing important, thanks. I must leave.
+268 [Pd] Drugz! *chuckle*
+290 [N] Currently, yes. My assistant, Doctor Grey, and the nurses are expected to arrive shortly. Until then, the medical bot, Mister James, keeps me company.
+291 [P] Good to know. Thanks. Can you tell me something else?
+292 [P] I have to leave now. Thanks for your time. See you later.
+320 [N] Commies, you say? As long as there are differences, we will continue tearing ourselves apart.
+321 [P] We should be safe here, especially with two blast doors!
+322 [P] I have another question.
+323 [P] Hmm. We'll see. Goodbye for now.
+324 [Pd] Poop-khuu.
+350 [N] Excuse me, but I don't have to answer to you. Do you want the pills or not?
+351 [P] Yes, show me your selection.
+352 [P] Come on, Doc. Tell me!
+353 [P] No, I changed my mind. Goodbye.
+380 [N] My patience is wearing thin. Yes? No?
+381 [P] Yes.
+382 [P] No.
+383 [P] Maybe.
+410 [N] You must be joking.
+411 [P] I'm not jo-
+440 [N] Er, there are some technical difficulties below. I'm sure they'll resolve them quickly.
+441 [P] I wanted to ask something else...
+442 [P] Oh, I see. I better go and see if I can help. Goodbye.
+443 [Pd] Darky dark!
+470 [N] How can I assist you, citizen?
+471 [P] I don't feel well! A Commie injured me here.
+472 [P] I have to go now. Goodbye, Doctor.
+500 [N] I don't have a medication like that. Here's what I have available.
+501 [P] [CONTINUE]
+530 [N] Do you really think those doors would protect us if we were directly hit?
+531 [P] Something else interests me, Doctor.
+532 [P] Not sure, better move quickly to the lower levels then, heh.
+560 [N] Citizen.
+561 [P] Doctor.
+562 [Pd] Doc.
+590 [N] Thank you for your patronage.
+591 [P] [END]
+620 [N] You're fine. Why are you lying and wasting my time?
+621 [P] Oops! I can't help it.
+622 [P] That was no lie!
+623 [Pd] Hehe.
+624 [Pd] Me no lie!
+650 [N] We'll have an Auto-Doc examine your head first thing tomorrow morning.
+651 [P] I'm also a sex addict. It's my cross to bear. It's a real disease with doctors and medicine and everything!
+652 [P] Whatever.
+653 [Pd] Me also run naked!
+654 [Pd] [Shamble off]
+680 [N] I found absolutely nothing wrong with you. Get out of my office.
+681 [P] Sheesh. Fine.
+700 [N] Medical supplies? You're a registered citizen and I'm the attending physician. That's authorization enough. There, the requisition is logged. Talk to Mister James in the bay. He'll issue whatever you're cleared for.
+701 [P] Appreciated, Doctor. One more thing...
+702 [P] Thank you. I'll go see the bot.
+703 [Pd] Robot give Red medicine now? Yeee!
+710 [P] I need to requisition some medical supplies. Can you authorize it?
+711 [Pd] Red need medicine from robot. You say okay?

@@ -1,0 +1,364 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bear=Медведь; Caesar=Цезарь; Cat=Кот; Chagas=Чагас; Clean=Чист; Dead=Мёртв; Den=Дыра; Dome=Купол; Don't=Не пасс; Done=Готово; Friend=Друг; Good=Хорош; Hope=Хоуп; Kurisu=Курису; Leave=Выйти; Long=Долгое; Marcus=Маркус; Men=Мужчины; More=Далее; Name=Название; People=Люди; Rest=Отдых; Road=Дорога; Spear=Копьё; Still=Самогонный аппарат; Stone=Камень; Straight=Число; Sulik=Сулик; The=Автомобиль; Watch=Часы; You=Вы
+### bhkurisu |  =  | пол по прототипу: ?
+13226 [?] Alexandra? We never sit easy. She count caps at di fire while people tryin' fi eat. Good shot, though. Mi miss di shootin', nuh di countin'.
+13227 [?] Mi miss Alexandra? No. But her bein' gone trouble me more than mi expect. Di camp too quiet, nobody fi argue wid. Wherever she is, mi hope she shootin' straight an' eatin' proper. Mi still nuh miss her.
+13233 [?] Bear? Him gone, eh. Big quiet beast. One night him eat a whole brahmin leg, then say tank yuh fi it, proper, like a chief at feast. Dat all mi know. Mi nuh ask more.
+13234 [?] Aye, mi think on Bear. One fight mi drop mi knife, an' him pick it up an' hand it back, handle first, middle o' di shootin', like it nuttin'. Mi miss him at di fire.
+13235 [?] Miss him? Aye. One night him set a book down beside me, poetry, mercy talk, an' say nothin'. Mi wanted fi throw it in the fire. Mi didn't. If yuh road find him, tell him mi still got him book. Him will know.
+29320 [P] Stay at the fort. Keep the menagerie for me.
+29321 [N] Yuh. Mi know caged things. Mi wore a collar once, remember. Mi keep dem, an' mi decide which ones stay caged an' which run free. Go do yuh work. Mi be here.
+29322 [N] Talk. The pens don' mind.
+29323 [P] What have the pens earned?
+29324 [P] The menagerie could use work.
+29325 [P] Walk with me again, Kurisu.
+29326 [P] Keep them well. I'll return.
+29327 [N] Nothin' worth yuh hand yet. Fighters an' breeders don' pay in a day. Come back.
+29328 [N] The kept beasts earn dem keep. Here.
+29329 [P] ...There's something else, isn't there.
+29330 [N] More coin sunk in, more dem earn. What yuh want done?
+29331 [P] Reinforced Pens -- 800 caps.
+29332 [P] Exotic Stock -- 1500 caps.
+29333 [P] Hm. Nothing now.
+29334 [N] Done. The pens the better for it.
+29335 [N] Yuh haven' the caps for that. Come back when yuh do.
+29336 [N] The pens can wait. Mi ride with yuh.
+29340 [N] A man come from the fight-pits. Him want the big cat, the one with the torn ear, to bleed in him ring for the crowd. Him pay hard caps. Mi tell him mi ask yuh first.
+29341 [P] Sell it. Caps are caps.
+29342 [P] No beast of mine dies for sport. Loose it.
+29343 [N] [She hands it over and watches the cart roll off.] The pits know yuh name now. Dat's a kind of name.
+29344 [N] [She cuts the tether. The cat is gone into the waste.] Better free than bled for a crowd. Mi think the same, once, about miself.
+29345 [N] The horned one sickens, won' eat, shakes in the cold. Mi can send for medicine, but it cost. Or mi cull it now an' we sell the hide an' horn. Yuh say.
+29346 [P] Cure it, whatever it costs.
+29347 [P] Cull it. Sell the hide and horn.
+29348 [N] [She nurses it through three nights herself. On the fourth it stands.] It lives. Word travels of a keeper who saves the hard ones. Dat's worth more than a hide.
+29349 [N] [It is quick, at least.] The hide an' horn fetch good caps. Not every beast can be saved.
+29350 [N] One of the pack turned on a handler, took him arm near off. Him live. The beast crouch in the corner now, waitin'. Mi put it down, or...
+29351 [P] Put it down. It can't be trusted.
+29352 [P] It was afraid, not cruel. Spare it.
+29353 [N] [She does it clean, out of sight of the others.] A firm hand keep the pens. The rest settle, seein' it done.
+29354 [N] [She sits with the beast an hour until its hackles drop, then feeds it from her palm.] It was cornered, is all. Mi know that feelin'. It heed yuh now. Watch.
+224 [N] Yuh want to be *useful*? Mi people carry sticks. Everybody else carry rifles. Spears against guns is a dead tribe walkin'. It just don't know the day yet. Garun keeps the armory. Bring him iron that *fires*. Twenty pieces would arm every warrior mi got. The tribe pays its debts, fren.
+235 [P] What does the tribe need most?
+225 [N] Mi teacher. Come. Watch what yuh made.
+226 [N] Then him was weak enough to be *chained*, an' soft enough to go lookin' for the dead. Mi have no brother, fren. The collar ate him. Same as it ate the girl him lookin' for. If him come here... mi sell him north wid the rest.
+227 [N] Say more.
+228 [N] Mi built dis tribe from a collar up. Nobody *gave* mi nothin'. So why mi apologize for takin'? Why, fren?
+229 [N] Sometimes mi still hear the chain. Mi own chain. Yuh sayin' the way to never hear it again... is to be the one *holdin'* it. Say it one more time. Say it like it true.
+240 [N] Hm. Come back, fren. Mi like how yuh talk.
+241 [N] Yuh preach a hard gospel for somebody wid soft hands. Away wid yuh. Mi have a tribe to feed.
+242 [N] Yes. *Yes*. The weak *deserve* the chain. It the only lesson the wasteland ever teach for free, an' mi been fightin' it mi whole life like a fool. No more. Double the drives. Double Caesar's cut. Him pay in protection an' him *get* protection. Build out the pens. Yuh freed mi, fren. Not from the collar. From the *shame* of holdin' one.
+236 [P] You clawed your way to that seat. The weak deserve the chain. You've known it your whole life. Say it.
+237 [P] Your brother Sulik is alive, you know. He never stopped looking for you.
+238 [P] [Press the poison deeper.]
+239 [P] [Leave it.]
+247 [N] [She takes down a pot of black paint from the trophy shelf.] The tribe name its friends *rare*, fren. Not for caps, not for smiles, for hard work. One stripe, cross the foot, same as the warriors wear. Take it an' the fires in this village are yours... an' the enemies the Blackfoots have learn yuh name. Choose.
+248 [N] [The stripe is quick, and the watching warriors stamp twice.] Done. Yuh drink when we drink, yuh trade at kin-price, an' any hand raised on yuh answers to *mi*. An' when the wasteland spit at yuh for it, an' it will, fren, yuh remember. The ones who spit never fed yuh.
+249 [N] Hm. Some do the work an' won't wear the mark. That's a kind of clean mi can respect. The offer don't come twice, fren, but the fires stay warm for yuh all the same.
+253 [N] Yuh sharpened the knife an' then watched him swing it at *mi*. [she drags her thumb through the black stripe on your foot until it smears to nothing] The stripe is for *friends*. Get out. Mi don't kill honest fools, an' that's all yuh honesty bought.
+244 [P] The tribe owes me. Name me a Friend of the Blackfoots.
+245 [P] [Accept the honor.]
+246 [P] [Decline it.]
+252 [P] There's something you should know about Chagas' challenge. I trained him for it. All of it.
+254 [P] Come on. Your tribe's finally happy. Have a drink with me and let them be.
+287 [N] Aright. *One*. Mi still think a drunk tribe is a dead tribe. But maybe... maybe one night off the whip won't kill us. The still stands, fren. Don't make mi regret it.
+288 [N] A leader keeps *one* clear head in a village full of fools, an' today that's mine. That contraption's got a maul in its future, fren. Enjoy it while it drips.
+289 [F] Yuh raise steel on *mi people*?! Then yuh nuh walk wid mi another step!
+530 [N] Yuh stood in the ring wid mi an' yuh broke on it. More than most ever do, fren. The tribe talk about it still, an' they talk *kind*. Rest yuh bones. Then come stand again, if yuh brave enough.
+531 [P] Not in blood. Let the tribe judge it, the old way. The three trials.
+532 [N] The *trials*. [she calls across the yard, and the village comes.] Yuh know our way, then. Stone, then run, then hands. One after the next, no restin' between, 'cause a leader don't get to rest between troubles either. Mi been carryin' this tribe on a bad back for six years, fren. Come see what's left in it.
+534 [P] I'm rested. Let's do it again, all three.
+535 [P] [Step up for the trial of strength.]
+536 [P] [Dose yourself before you step up.]
+537 [P] [Foul the contest ground while they set it.]
+538 [P] [Get inside her head before the stone.]
+539 [N] [The chem hits. Your hands feel like somebody else's, somebody stronger. Nobody sees you take it.]
+540 [N] [While the young ones drag the lifting-stone into the ring, you work a flat rock loose right where a heel plants on the lift. Nobody watching the stone watches the ground.]
+541 [N] [A Blackfoot boy sees you digging. By the time you straighten, the ring is muttering, and Kurisu is watching you.]
+542 [N] [Before the stone you tell her quietly that she has been carrying a collar in her head for twenty years, and everybody in this ring can see the marks. Her shoulders slip, and she does not get them back.]
+553 [N] [Before the stone you tell her quietly that six years is a long time to carry a tribe on a bad back, and everybody in this ring is watching to see if today is the day it gives. Her shoulders slip, and she does not get them back.]
+543 [N] Hahaha! Fren, mi been called worse by better. Lift the stone.
+544 [N] [She lifts the stone first, clean, to her shoulder. You go second, and it comes up, ugly and shaking, but it comes *up*.] [Something in your back does not feel right afterward.]
+545 [P] [Straight into the trial of speed, no rest, no water.]
+546 [N] [The stone comes up to your hip, and then not at all. She takes it off you one-handed.] Hm. Yuh got the will, fren. Come back when yuh got the back for it.
+547 [N] [The run: the pole line, the bungalo roofs, the wash and back through the fence gap. You come in a half-step ahead of her.] [Your legs are shaking now, on top of your back. She is breathing hard too.]
+548 [P] [No rest. Straight to hands.]
+549 [N] [By the time you make the wash she is standing at the finish.] Speed is knowin' where yuh feet go *before* yuh get there. Come back when yuh learn this ground.
+550 [N] [Hands, in a ring of the whole tribe, no blades, no guns. She is fresher and better, but you have hurt her twice today already, and the fourth time she comes in you are simply not where she expects.] [When it ends she is down on one knee in the dust, and she does not get up.] The tribe follow strength. Today, that is not mi. It yuh, fren. Lead them well, or mi come find yuh.
+551 [P] [Take her hand and help her up.]
+552 [N] [Hands, in a ring of the tribe. Everything the stone and the run took out of you comes due at once, and she puts you down and holds you there until you stop trying.] Three trials in a row is the whole *point*, fren. Yuh spent yuhself on the stone. Rest. Come again. Mi be here.
+560 [P] I read your ledger. Seven of your young were lifted out of other people's houses.
+561 [N] Yes. Seven. Yuh expect mi fi lie 'bout it, or tell yuh it was before mi time. It nuh before mi time. Two o' dem mi carry in mi own self.
+562 [P] They have families out there who never stopped looking. Send them home.
+563 [P] Tell them the truth. All of it. Then let each one decide for themselves.
+564 [P] Nothing. They're settled. Leave the book shut.
+565 [P] I need to think about this.
+566 [P] [You could argue it, but not like this. Ordering a tribe to hand over seven of its own children takes either its leadership or a far better tongue than you have right now.]
+567 [N] Then it done. Mi have dem told tonight an' walked out at first light, an' mi do it mi own self, 'cause mi nuh make somebody else's mother do it. Understand what yuh bought. Two o' dem thank yuh in ten year. // The rest spend dem ten year in a house full o' strangers who cry when dem look at dem, wonderin' what dem do wrong. An' this village remember an outsider read we book an' empty we houses. Yuh was right. Dat's di part mi can't forgive.
+568 [N] Tell dem. Yes. Dat one mi could never reach on mi own, 'cause mi fraid o' what dem would say. Fine. Dem old enough. Dem get told what was done to dem, by mi, in front o' di whole village, an' then nobody hold di door either way. // *and then, later, when it is over* Two went. The girl who was four went, an' nuh stay gone a month. The rest look at di road an' look at di fire an' stay. It the only honest answer there was, an' it make almost nobody happy. Welcome to leadin' people.
+569 [N] Shut, then. *she takes the ledger and puts it away somewhere you do not see* Yuh tell yuhself dat was mercy. Some days it even is. Somewhere out there, seven households settin' a place fi somebody who never comin', an' dem keep settin' it, an' dem die still settin' it. We nuh speak o' this again.
+570 [P] [Leave.]
+571 [P] I think that's all anyone could do.
+573 [P] Maybe I do.
+574 [Pd] Me strong. Me be husband?
+575 [N] Hm. Maybe yuh do. Mi house got room for one more, if him worth the roof. Hear the terms, an' hear them once. Yuh come when mi call, yuh carry mi name in the tribe, an' yuh never, *never*, raise a hand or a voice to mi in front of them. In return, the tribe from here to the river know yuh as Kurisu's man. That kind of respect don't come cheap, an' it don't come twice. So?
+576 [P] Your terms. I accept.
+577 [P] I'll pass.
+578 [N] Ha. Yuh? Mi husbands lead raids, break horses, an' win fights in front of the tribe. What yuh bring, fren... a smile? Come back when the Blackfoots speak yuh name without spittin'. Then maybe mi look twice.
+579 [N] Good. [Before the house she cuts a lock of your hair, binds it with one of her own, and hangs it among her trophies.] Him mine now. Treat him so. [That night she takes you to her quarters, and by morning the whole village knows it.] Yuh a house-husband of the Blackfoots, mi man. Wear it proud, an' don't make mi regret it.
+580 [N] Good. [Before the house she cuts a lock of your hair, binds it with one of her own, and hangs it among her trophies.] Him mine now. Treat him so. [By morning the whole village knows it.] Yuh a house-husband of the Blackfoots, mi man. Wear it proud, an' don't make mi regret it.
+581 [N] Hm. Then yuh waste mi time askin' after mi house, outsider. Don't do it twice.
+583 [Pd] Okay. Me your husband.
+584 [N] Mi husbands? Yuh one of them now, so yuh know. Mi choose them, mi keep them, an' every one worth the keepin'. Yuh hair hang with mi trophies, mi man. See it stay there.
+29001 [D] You sent the stolen children home.
+29002 [D] You told the stolen children the truth and let them choose.
+29003 [D] You left the stolen children where they were.
+29355 [?] Wait for me here.
+29356 [?] Mi hold this ground. A hunter know how fi be still, stiller than di thing she wait fa. Go. Mi be here when yuh come back, an' mi miss nothin'.
+29357 [P] Go to the fort and rest. Leave the pens be.
+29358 [?] Yuh come back. Good. Standin' watch over an empty road sharpen a body, but it a lonely blade. Where we walk?
+29360 [?] The pack move. Mi move wid it. Lead.
+29361 [N] Mi keep to yuh walls, den, but mi nah open di pens, nor take di keeper key. Mi rest. Call mi to di work when yuh want it done, fren.
+29362 [N] Mi here, an' di pens closed. Mi keep nothin' caged today, not even mi-self, much. Say di word an' mi take up di keeper key again.
+29363 [P] Keep the menagerie after all.
+29364 [P] Leave the pens. Just hold at the fort.
+29370 [N] Better. Mi thank yuh, fren.
+29371 [N] Yuh patch mi good. Mi owe yuh one.
+29372 [N] Whole again. Now, where dem enemy at?
+29373 [N] A scratch. Mi bleed worse pickin' thorns.
+29374 [N] Nah waste di good medicine on dis. Mi fine.
+29375 [N] Dat nothin', fren. Keep movin'.
+29376 [N] Dat one cut deep. Mi bleedin' now, fren.
+29377 [N] Mi hurt bad. Could use yuh hand here.
+29378 [N] Mi still stand, but it cost mi. Fix mi up?
+29379 [N] Dat do nothin', fren. Try again, an' mean it.
+29380 [N] Mi still bleedin'. Yuh call dat healin'?
+29381 [N] No better. Who teach yuh dis? Go ask fi yuh caps back.
+29382 [N] Mi hold dis ground. A hunter know how fi be still.
+29383 [N] Awright. Mi wait, watch di horizon. Nah be long.
+29384 [N] Go on, fren. Mi be here when yuh come back.
+29385 [N] Mi keep still. Waitin' is half of huntin' anyhow.
+29386 [N] Mi put it up. A warrior know when nah fi draw.
+29387 [N] Weapon away. Long as nothin' come at us first.
+29388 [N] Done. Say di word an' it come back out quick.
+29390 [N] Close. Mi walk in yuh shadow.
+29391 [N] Awright. Mi keep yuh pace.
+29392 [N] Mi range wide. Dat where mi see best. Mind yuh own line o' fire.
+29393 [N] How near yuh want mi, fren?
+29394 [N] Yuh call. Mi walk close or far, same to mi.
+29395 [N] Name di distance. Mi hunt at all of dem.
+29396 [N] Somet'ing 'bout mi kit?
+29397 [N] Look. Mi keep it sharp an' ready.
+29398 [N] Go on, den. Nothin' here mi shame of.
+29400 [N] Off it come. Mi move quiet without it anyhow.
+29401 [N] Yuh strippin' mi plate? Hope yuh got reason, fren.
+29402 [N] Armor off. Mi trust di wind fi warn mi now.
+29403 [N] Spear, blade, gun... put any in mi hand an' mi make it sing.
+29404 [N] Mi fight wid what yuh give mi. Sharp is all mi ask.
+29405 [N] Point mi at it. If it kill clean, mi carry it.
+29406 [N] Back on di trail wid yuh. Lead, fren.
+29407 [N] Good. Mi been still too long. Where we go?
+29408 [N] Yuh got a full band already, fren. No room fi Kurisu. Mi make mi own way a while.
+29410 [F] Watch it, fren. Yuh shove a warrior, yuh lose more dan yuh footin'.
+29411 [F] Easy. Push di enemy, nah push mi.
+29412 [F] Mind yuh elbow. We walk di same trail here.
+22065 [?] Dat was right, an' it cost yuh. Good. Mi carry yuh pack one hill. One, fren.
+22066 [?] Mercy over easy, an' not a word o' braggin' after. Ha! Mi like dat, fren. Mi seen yuh do the same fi me, too.
+22067 [?] Yuh talk likkle an' do plenty. Mi see dem face when yuh turn fi go, fren. Dem nuh know what fi say, an' mi neither. Mi nod. Tek di nod, it a good one.
+22070 [?] Dat was cruelty. Nuh smile at me, fren. Turn back while it still cheap.
+22071 [?] No lecture, fren. Yuh know what yuh do, an' so do everybody who see it. Dem talk quiet now when yuh walk by. Yuh hear it? Watch yuh footin'.
+22072 [?] Stop. Look at me. Mi had a whip in mi hand twenty years, an' yuh the one who walk me off dat, back to mi brother. Mi nuh stand here an' watch yuh pick one up. Choose again, fren.
+22075 [?] Clean fight. Dem come, we answer. No shame, no glory, just the livin' an' the dead. Bind yuh cuts, fren. Yuh drippin' on di supper.
+22076 [?] Good fight, fren. No overreachin', no live one left at yuh back. Mi only had fi shout at yuh twice. Last time was four.
+22077 [?] Yuh hold the line an' nuh waste a life. Not theirs past need, not ours at all. Yuh keep yuh head, fren. Keep it. Mi want yuh around fi get old an' fat.
+22081 [?] Mi still nuh decide yuh all the way, fren. Yuh keep yuh word so far, an' dat count. But a good hand can hide a rotten one. Show me di rest.
+22082 [?] Yuh nuh waste fighters, an' yuh nuh lie to mi face. Yuh snore, but mi can live wid dat, fren. Keep earnin' it.
+22083 [?] Mi trust nobody twenty years, fren. Yuh change dat. Yuh choose di hard right over di easy wrong, an' yuh bring me to Sulik when mi nerve was gone. Nuh make me regret it, hear?
+22113 [?] No. Some things stay mine, fren. Di old quarrel settle now, but it still nuh fi yuh ears. Ask 'bout somethin' else.
+22114 [?] Slave pickney, then raider, then boss wid di whip. Mi sell coffles north an' mi nuh pretty dat up. But di hate mi hold fi Sulik? Gone. Mi lighter now, fren. Still decidin' what dat mek me.
+22115 [?] What mi carry? Used to be di hate fi Sulik, twenty years heavy. Now mi carry him different. Him found, fren. Mi brother stand next to me an' mi nuh hate nobody fi it. Yuh did dat. Mi nuh good wid thanks, so tek dis.
+22129 [?] What next? Yuh want mi gun, yuh got it. Point it, fren. Just pick before di sun go down.
+22130 [?] If mi choose? We go where the coffles walk. Mi know where dem stop fi water, an' where di guards go fi piss. We open a cage or two. Nuh call it penance, fren. Call it mi choice.
+22131 [?] What next? Mi go where yuh go, fren. Maybe we cut a few leashes on the way. Not fi glory. Mi just like di look on a slaver face when di cage come open.
+22208 [?] Mi fine, fren. Dis mostly other people blood. Ha! ...But mi see yuh askin'. Thanks.
+22209 [?] Few marks. Nothin' dat stop mi hand. Nuh fuss, fren. ...Ha. Fine. Fuss a likkle. Nobody here fi see.
+22210 [?] Worse than mi let dem see, fren. Old habit. Find us ground an' an hour quiet, an' mi mend. Mi always mend. Sit close an' talk 'bout anyting but di blood.
+22211 [?] Enough. Mi know. The leg goin', an' a fighter who can't fight is danger to everybody. We stop, mi set it, done. ...Stay close while mi do it, fren.
+22225 [?] Travelin'? Mi nuh come fi comfort an' mi nuh get much. Mi get sand, mostly. Dat suit me fine.
+22226 [?] Road life honest. Nobody bow, nobody beg, an' everybody wash dem own pot. Out here mi just one more gun in the crew. Ha! Mi like it more than mi shoulda.
+22227 [?] How mi find it? Better than mi expect, fren. Mi walk away from a seat an' a tribe 'cause one truth crack me open, an' it give me back mi brother. Dis crew let me carry a share an' never ask me fi be softer. Mi still hard. But mi got somewhere fi belong now dat nuh need a whip. Ha! Who woulda think.
+22241 [?] Den ask, an' mi talk plain. Mi never had patience fi any other way, fren.
+22248 [?] Which one, fren?
+22259 [?] Who yuh thinkin' of, fren?
+22321 [?] Men dead today. Mi nuh cheer it. Mi kill plenty in mi time, an' it nuh get lighter. Needed, this time. Dat's all.
+22322 [?] Dead men. Dem chose it. Still mi count each one, fren. Den mi count di bullets. We low on bullets.
+22323 [?] Yuh feel it, killin' men. Mi see it on yuh. Good. Nuh yuh stop feelin' it, fren.
+22326 [?] Mutants. Thrown away by the world, hunted fi dem face. When it need doin', it done. But no joy in it, fren. Not from me.
+22327 [?] Super mutants, ghouls. Outcasts. Mi tink most only want a patch nobody else claim. Kill the ones who go fi slaughter, leave the rest dem dust. It bad dust anyway, fren.
+22328 [?] Mi kill dem clean, fren, no contempt, no victory talk. Yuh always give me a moment by the grave, an' yuh nuh hurry me. Mi nuh forget dat.
+22336 [?] Beast. No malice, just hunger. Mi nuh grudge it fi bein' what it is. It would kill us, we kill it. Honest, fren. Mi like honest these days.
+22337 [?] Deathclaw, stinger. Honest hunters. No scheme, no sell, just teeth. Plenty teeth. Mi count mi fingers after, every time. Good fight, fren.
+22338 [?] Big beasts come straight. Dem want fi eat an' nuh pretend otherwise. Yuh fight it wid yuh head, fren. Respect the beast.
+22341 [?] Vermin. Check fi bites, fren. Small things carry rot. Mi nuh lose yuh to a rat after all dat.
+22342 [?] Small fry. Nuisance. Mind the bites, fren. Mi see a raider drop from a gecko nip him laugh off. Ha! Mi still tell dat one. Nuh yuh be the next.
+22343 [?] Rats an' dem cousins. Hardly worth a look. Burn the bites clean, fren. What crawl out here kill slow an' sure. An' nuh sleep wid food in yuh bedroll.
+22425 [?] Di bounty woman always sit where she can see di door. Mi nuh judge her. Mi just sit where mi can see her, fren.
+22426 [?] Alexandra skilled, cold, sure she doin' what must be done. Mi nuh hate her. Keep her if she useful. Nuh let her price dis camp, fren. She already price mi spear.
+22427 [?] Alexandra talk 'bout a mark like a tally. Mi make peace wid a lot, fren, but not dat. Mi fight beside her, respect her nerve. But she drag a livin' soul to di block in front o' me, she answer to me. Warn her.
+22433 [?] Di mutant walk like a chief who earn di seat. Calm, slow, terrible when roused. Mi know di real thing, fren. Bear di real thing. Mi glad him walk wid we.
+22434 [?] Bear an' mi nuh need many words. Him read him books. Mi keep mi word. Him di one mi trust past mi own judgment. Mi nuh say dat light, fren.
+22435 [?] Bear built fi be a monster an' make himself a man, by will, every day. Him di best of we, an' di last to say so.
+22489 [?] Di war-dog an' mi understand one another. It growl, mi growl back, an' we both go eat. Keep it fed an' it die fi yuh, fren.
+22490 [?] Dem call yuh Walks-with-the-Devil, an' dat dog tek to me quick. It drop half a rat in mi lap an' wait fi mi to eat it. Best manners in di whole camp. Mi nuh part wid it.
+22491 [?] Di dog nuh care what mi was. Never did. Men weigh me by the whip. This beast only ask if mi stand between it an' harm. Mi stand. Dat promise mi keep clean, fren.
+22801 [?] Free people, an' dem share di pot wid strangers. Foolish. Walk gentle here, fren. Mi watchin', an' nobody touch a hair on dem while mi do.
+22802 [?] A tribe whole an' unbroke. Like Umbra, like Granny Spider's fire. Let dem keep it.
+22803 [?] Yuh see it, fren? No chains, no hungry season. Old ones fat, pickney loud. Whatever we do out here, we nuh touch dese people. On dat mi nuh bend.
+22809 [?] Hm. Unfinished, but di bones honest. Feed di people, give dem a reason fi stay, fren. An' fix di roof. Nobody loyal wid rain in dem soup.
+22810 [?] Dis fort could be a home, fren. Walls, water, people who choose fi stay. An' one door dat squeal all night. Mi lend mi spear to raise it. Yuh bring di grease.
+22811 [?] Dis place could feed a people widout chains. Mi hands good at breakin' things, fren. Mi want fi build somethin' fi a change. Build it true. Let me help raise it.
+23041 [?] Yuh marry Xian. Cold, clever woman. Mi nuh know her well, but mi hope she love yuh straight, no scheme behind it. Yuh deserve dat, fren.
+23042 [?] Xian yuh wife. Good match. She spend her life cleanin' up poison other people loose, an' nuh complain. Mi respect dat.
+23043 [?] Yuh an' Xian. Mi know what mi see in her. She decide she nuh deserve soft things an' guard the door against dem. She let yuh through, out loud, an' dat tek more nerve than any raid.
+23161 [?] Yuh wed Klik, the Reservation queen. She lay down her crown fi yuh, an' she nuh sorry.
+23162 [?] Klik yuh wife now. Good. A queen o' hard people who rule through bad winters. She keep her people alive, then spend her crown on yuh. Good trade, fren. Fi yuh, anyway.
+23163 [?] Yuh an' Klik. Mi tell yuh why dis move me. She rule hard people, an' she lay the crown down fi love, clear-eyed, knowin' what she give. Yuh wake up every mornin' an' remember dat, fren. If yuh forget, mi remind yuh. Loud.
+23225 [?] Alexandra? Mi nuh miss her. She hunt men fi caps an' call it business. Fine. Let her do business far from mi blanket. Ha!
+23226 [?] Alexandra? We never sit easy. Every talk wid her come back to caps, an' mi get tired. Mi nuh hate her. Mi just eat better when she nuh at di fire. Her road.
+23227 [?] Mi miss Alexandra? No. But mi think on her. She the woman mi still be if mi never stand face to face wid Sulik. Wherever she is, mi hope somebody come lookin' fi her too, the way mi brother look fi me.
+23233 [?] Bear. Decent beast. We nuh talk much, him wid him poetry, mi wid mi silence. But mi trust him word, fren, an' mi trust few. Hope tings go gentle wid him. Him earn gentle. Ha! Listen to me. Gentle.
+23234 [?] Aye, mi think on Bear. Him built fi slaughter an' choose mercy. Mi miss him big quiet at the fire.
+23235 [?] Miss him? Aye, fren. One night him set a book by mi blanket, poetry, mercy, an' say nothin'. Mi no read soft things. Mi read it. Mi still got it. If yuh road find him, tell him the book work. Him will laugh, slow, like him do.
+23409 [?] Big mutie, fren. Old one. Him say likkle an' him listen plenty. Mi like him fi dat. Him handshake nearly tek mi arm, though.
+23410 [?] Marcus trackin' muties dat walk into the crater an' never come out. Mi used to be the ting people walk into an' never come out of. Now mi want fi help him look. Sulik would laugh at dat. Him laugh at everyting now.
+23411 [?] Him town dry up, an' him start walkin' fi build another. At him age, fren! Most old men sit down an' complain. Him complain walkin'.
+23417 [?] Sulik? Mi brother, fren. Mi find him, an' mi nuh hate him no more. Dat's all yuh get in company. Ha! Ask me later, maybe mi tell yuh more.
+23418 [?] Yuh talk wid Sulik? Good. Him mi brother, an' now mi can say dat wid no poison in mi mouth. Twenty years mi hate a man who was walkin' the wasteland fi find me. Him forgive me before mi even ask.
+23419 [?] Sulik mi brother, an' him found again, thanks to yuh. Mi hold hate fi him twenty years, an' him hold nothin' fi me but a promise fi find me. When mi see him face, all dat hate just... fall off, like a rotten collar. Mi nuh good wid soft words, fren. But yuh bring me home to mi blood. Mi owe yuh dat, an' mi pay mi debts.
+23609 [?] We chase a thing wid power an' no honor, spendin' lives like dem cheap. Fine. Mi nuh need di whole story, fren. Show me which door, an' stand out di way.
+23610 [?] Mi figure somebody out there decide who live an' who get sold to di dark, an' call it necessity. Mi want fi meet dis somebody. Mi got a short talk ready, fren, an' a long knife.
+23611 [?] Mi find mi brother, fren. Mi could go back now, sit di seat, count di husbands. But dis thing out there still hold a whip over di world, an' mi know whips. Mi hold di chains. Mi cyaan undo dat. Mi can stand against a bigger one. Dis road will do.
+23617 [?] A plague. Mi cyaan shoot it, mi cyaan stab it. Mi hate it already. But yuh nuh choose dis sickness. Stay close, we bear it.
+23618 [?] Plague, an' yuh carry it wid no guilt. Somebody brew dis an' sleep fine after. Mi want fi wake him up. Point the way, fren.
+23619 [?] Yuh carry dis through no fault, fren, so nuh walk like yuh guilty. Somebody up high decide who live an' who rot, an' him think nobody stubborn enough fi climb up there. Mi stubborn. We reach the source, we end it, we clean yuh. Come.
+23625 [?] The roof o' the world. A man below spendin' any life fi keep him power. Mi nuh run. Point me at him, fren, an' let we finish dis. Mi stomach hate up here.
+23626 [?] So dis the end. Biggest boss o' dem all, cornered above the sky. Mi watch plenty likkle bosses think dem forever. Dem all fall. Dis one just got further fi go. Tell me where fi strike.
+23627 [?] Top o' the world. Mi look out di window once, fren, an' mi nuh do dat again. We stop dis man, we stop him clock, an' we go *down* together. Mi got a brother fi go home to, an' a fren fi drink wid after. Now let we end it.
+23633 [?] Done. People say the spirits smile on yuh. Mi say the spirits late. Same ting.
+23634 [?] Sulik want mi fi come plant tings wid him. Mi? Plant? Ha! Maybe one season. If yuh promise nuh fi laugh.
+23635 [?] Mi had a throne an' a whip. Now mi got a brother an' a fren. Good trade, fren.
+23821 [?] Empty land. Nothin' fi hold, nothin' fi guard. We go on.
+23822 [?] Bare country. Mi watch di ridgelines anyway, fren. Only ting movin' out here is yuh jaw.
+23823 [?] Nothin' here worth di namin'. Still, mi like di calm now, an' di company worth keepin'. Ha! Listen to me. Where we turn next, fren?
+23997 [?] No. Not yet, fren. Mi learnin' fi trust again, but slow. Show me, then ask.
+23999 [?] Ha! Mi got no words fi dat one, fren. Ask me somethin' else.
+590 [P] Your house, Kurisu. Us.
+591 [N] Mi man. Yuh hair still hang with mi trophies, so talk. Mi listen.
+592 [N] Us? Yuh carry mi name, mi keep yuh roof. The tribe nod when yuh pass, an' all of them know whose yuh are. That the bargain, an' it holdin'. Yuh want somethin' more from it, tell mi straight.
+593 [P] You know I've married other women besides you.
+594 [P] I'm done being one of your husbands. I'm leaving your house.
+595 [P] Nothing. I just wanted to hear it.
+596 [?] Other women? Mi keep a house full o' men, an' yuh think mi jealous? Mi not jealous, mi *proud*. When a Blackfoot chief take a husband, him carry *her* name. Them other women got yuh for a season. Mi got yuh hair on mi wall. But hear mi. Yuh bring one o' them through mi gate, an' she sleep with the slaves.
+597 [?] The big Scaven woman in the horned helmet, Klik? Mi hear she keep mates the way mi keep husbands. Hm. Smart woman. Big as a brahmin, but smart.
+598 [?] An' the Dome woman, the one who count everything. Xian. Mi know her kind. Clever hands, cold bed. Let her count this. One.
+599 [?] An' the little trog girl with the baby, Mary-Jo. ...Mi nah have nothin' bad to say about a girl that soft. Treat her kind, or mi hear of it.
+600 [P] Understood, chief.
+601 [N] Leave mi house? Nobody leave Kurisu's house, fren. Them get thrown out of it. Say it again, an' mi do the throwin'.
+602 [P] I said it. I'm out.
+603 [P] Forget I said anything.
+604 [N] [She pulls the lock of your hair down from among her trophies and drops it in the fire.] Done. Yuh nobody's man now. Walk out through the village, an' let the tribe see yuh go. Them will remember it longer than yuh will.
+606 [N] Mi husbands? Yuh was one, once. Yuh hair gone from mi wall. Ask about somethin' else.
+607 [N] Yuh beat mi in front o' mi own people, then yuh come lookin' for a wife? The chair an' the bed go together, fren. Yuh took the one, so the other gone with it. Mi nah keep a husband who sit above mi.
+608 [N] Mi gave yuh the chair, an' mi house go with it. A woman with no tribe have no house to keep a husband in. Nah look so. It was a good roof while it stood.
+609 [N] Chagas sit the seat, an' mi house fall with mi. Mi husbands scatter like dogs when the meat gone. Yuh too, nah? ...Go on, then. Mi nah beg. Mi never beg.
+610 [+/N] An' yuh, mi man. A woman on the road have no house, so she have no house-husband. Mi walk beside yuh as fren walk. That all mi got left to give.
+611 [N] Nobody sit the seat now. Mi left it, an' nobody pick it up. Yuh did that too, fren. The tribe know it.
+616 [N] Yuh came back. Mi said find me when yuh ready, an' here yuh stand. So, fren, we go on, or yuh just passin' through?
+617 [P] I'm ready to go on. Walk with me again.
+618 [Pd] You come walk with me again?
+619 [N] Good. Mi never unpacked. Lead on, fren.
+612 [P] Me leave your house. Me not your husband no more.
+613 [D] Kurisu's husbands leave the village before nightfall. Not all of them, you suspect, are gone for good.
+614 [P] Your people hang dead dogs on poles and pray to the wind. Don't tell me you can't see what a pack of savages they are.
+615 [N] Savages. Mi hear that word before, from the men who put the collar on mi. ...Mi see them clearer than yuh ever will, fren. Mi know the ugly things them do, 'cause mi do it too now. But them *mine*. Yuh spit on them in front o' mi, yuh spit on mi chair. Call mi people savage in mi village again, an' mi let them show yuh how savage.
+620 [N] So. The chief come home. Ten weeks the tribe wait fi yuh, an' then they stop waitin'. Somebody have fi feed the pens an' answer the Legion when it come knockin'. Mi do it. Mi always do it. The chair mine again, fren, an' it stay mine.
+621 [P] I was gone too long. It's yours.
+622 [Pd] Chair yours now. Okay.
+623 [N] Challenge? Yuh had the chair, fren, an' yuh walk off an' leave it cold. A chief who leave don't get to come back an' ask fi it. Not by stone, not by blood. Mi nah fight yuh fi what yuh throw away.
+624 [P] [Let it go.]
+1700 [N] Yuh band full up, fren. No room fi Kurisu in that crowd. Mi wait here at the fort till yuh thin it out.
+1710 [N] Nah, fren. Mi look at yuh an' mi gut say no, an' mi gut keep mi alive this long. Mi only walk wid people mi trust at mi back. Yuh not one of dem. Not yet.
+1600 [F] Dat man talk 'bout coffles like other men talk 'bout weather. Mi used to talk so, fren. Mi hear miself in him mouth an' it turn mi stomach.
+1601 [F] Mama used to frighten we wid a story 'bout a devil-man who walk di border buyin' children. Mi think on it every time him laugh. Probably nothin'. Probably.
+1602 [F] Him an' mi both sold people. Difference is, mi stop. Him never even start feel it.
+1610 [N] Yuh walk wid di hanged one. Mi know him trade, fren. Mi used to sell to men like him, before mi learn better. Keep him outside mi fence. Mi people nah forget.
+1611 [P] He's with me. He'll keep his hands to himself.
+1612 [P] I don't answer for him. We just travel together.
+1613 [Pd] Him friend. Him good.
+9850 [Pd] Kurisu go fort. Rest.
+9880 [Pd] Kurisu go fort. Watch beasts.
+9881 [Pd] Gimme caps.
+9882 [Pd] Make it better. Here caps.
+9883 [Pd] Stop work. Just rest.
+9884 [Pd] Go work again.
+9885 [Pd] What else happen?
+9886 [Pd] Sell big cat. Me want caps.
+9887 [Pd] No. Cat stay. No fight pit.
+9888 [Pd] Buy medicine. Make horn beast better.
+9889 [Pd] Kill it. Sell skin and horn.
+9890 [Pd] Kill bad beast.
+9891 [Pd] Beast scared. Let it live.
+9892 [N] Nothin' fi buy right now.
+7500 [Pd] Okay. Me come back.
+7501 [Pd] Okay. What else?
+7502 [Pd] He look for you. All time.
+7503 [Pd] We follow free people. Find him.
+7504 [Pd] We go fast. We catch him.
+7505 [Pd] This his thing. It him!
+7506 [Pd] Me friend of tribe now?
+7507 [Pd] You got husbands?
+7508 [Pd] Me do tribe tests. Me be boss.
+7509 [Pd] Me lift big rock.
+7510 [Pd] Me run now.
+7511 [Pd] Me fight now. No weapon.
+7512 [Pd] No. Not today.
+7513 [Pd] No. Me no want.
+7100 [P] Sob story. Every slaver has one.
+7101 [N] Sob? Mi nah cry since the coffle, fren. Mi tell it plain 'cause it true. Call it sob again an' see who cry next.
+7102 [P] All right. Something else.
+7103 [P] You said it, monster. I'll use the gate.
+7104 [P] A whole herd of husbands? Your bed must look like a brahmin pen.
+7105 [N] Brahmin pen? Them walk in on them own two feet, fren, an' them eat better than yuh. Jealous sit ugly on a face.
+7106 [P] Fine. Keep your herd of pretty mules.
+7107 [P] Weed your own garden, slaver.
+7108 [P] Arm your own raiders. I'm no gunrunner.
+7109 [P] Six years? You look closer to sixty.
+7110 [N] Ha! Then sixty years o' bone gonna put yuh in the dirt. Step up, big mouth. The tribe watchin'.
+7111 [P] Thief. You grabbed my chair the second I left.
+7112 [N] Ten weeks cold, fren. A chair nobody sit is firewood. Mi pick it up. Yuh want it back, come tek it the old way.
+7113 [P] Nothing. You're finished, Kurisu.
+7114 [P] Don't flatter yourself. You're just another slaver.
+7115 [N] Just another? Ha. Just another slaver woulda had yuh in a collar by now, fren. Remember who let yuh walk in.
+7116 [P] Noted. Let's talk.
+7117 [P] Rich, coming from a slaver.
+7118 [N] Rich, aye. Mi know the stink 'cause mi wear it. Him stay outside mi fence, or him hang twice.
+7119 [P] Pens earned? Hand it over, zookeeper.
+7300 [P] Who did they raid?
+7301 [N] Raided one ranch too hard, mi hear, an' di ranchers say, stop, an' we pay yuh to leave us be. So dem did. Di caps got spent on di ranchers' grain an' liquor, an' bit by bit di two become one people.
+7302 [P] And then?
+7303 [N] Den di wanderin' tribes come, di folk who walk off di reservations when di gov'ment die, an' dem join too. Dem know di land, we know di gun.
+7304 [P] How did you end up in these hills?
+7305 [N] Story go, a great fire burn di old camp, so we come here, to di ski-folk's dead town in di hills. An' di guns rust an' break, an' nobody lef' who know fi fix dem. So we become a tribe like any other.
+7306 [P] So what did you do?
+7307 [N] So we did what we had to. We raid di other tribes an' take dem children, dem near-grown, fi make dem *our* own. Adoptees.
+7308 [P] Adoptees became slaves?
+7309 [N] But once yuh takin' people... it get easy. Take dem fi labor, nah just fi family. Den take dem fi *sell*.
+7310 [P] Who buys them?
+7311 [N] Now Caesar pay good caps fi strong backs, an' here we stand, slave-raiders wid a fixed door, hated by everybody dat live near us. Yuh want di story pretty? Dere nah pretty in it.
+7312 [P] What are they to the tribe now?
+7313 [N] All o' dem seven got a mother in this village who feed dem through the coughin' winter. Dem all got a name we give dem, an' answer to it.
+7314 [P] How young were they?
+7315 [N] The oldest was four year old. *Four*. She nuh remember di other place. Nothin' in her fi send back.
+7316 [P] Why is this so hard for you?
+7317 [N] Mi was taken too. Yuh know dat? Mi was Granny Spider's daughter, back in Umbra, an' dem tek mi same way. This tribe make mi.
+7318 [P] So what is the right answer?
+7319 [N] Nuh come at mi like di answer easy, 'cause mi had fifteen year fi find it an' mi nuh find it yet.

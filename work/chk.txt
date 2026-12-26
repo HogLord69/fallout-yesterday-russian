@@ -1,0 +1,249 @@
+000 OK
+001 OK
+002 OK
+003 1 замечаний
+   ('b1target', 610) английский текст? Изменения внесены пользователем root В. ПРЕСПЕР. Пересчитанная уверенность в иск
+004 OK
+005 OK
+006 OK
+007 OK
+008 OK
+009 OK
+010 OK
+011 OK
+012 OK
+013 1 замечаний
+   ('bdxian', 12322) английский текст? Mors certa, hora incerta. Смерть верна, час её неведом. Сегодня час для них назн
+014 OK
+015 OK
+016 OK
+017 OK
+018 OK
+019 OK
+020 OK
+021 OK
+022 OK
+023 OK
+024 OK
+025 OK
+026 OK
+027 OK
+028 OK
+029 OK
+030 OK
+031 OK
+032 OK
+033 OK
+034 OK
+035 2 замечаний
+   ('cjlacey', 1266) английский текст? Я немного говорю по-китайски. Ni hao! Wo jiao <DUDENAME>, hen gaoxing renshi ni!
+   ('cjlacey', 1302) английский текст? Самую малость. Ni hao! Wo jiao <DUDENAME>, hen gaoxing renshi ni! Ni jintian hao
+036 OK
+037 1 замечаний
+   ('cjsobran', 393) подозрительная длина: Just kidding! Of course I'm going to give the casi -> Шучу! Конечно, фишки твои.
+038 OK
+039 OK
+040 4 замечаний
+   ('democomp', 106) английский текст? dir
+   ('democomp', 107) английский текст? exit
+   ('democomp', 109) английский текст? cd fallout
+   ('democomp', 113) английский текст? fallout.exe
+041 OK
+042 OK
+043 OK
+044 OK
+045 1 замечаний
+   ('dthocus', 2454) подозрительная длина: Is it more dangerous to do your exploring in areas -> А искать подальше от Догтауна опаснее?
+046 OK
+047 OK
+048 OK
+049 OK
+050 OK
+051 OK
+052 OK
+053 OK
+054 OK
+055 11 замечаний
+   ('eccrazy', 202) английский текст? Envía más aventureros.
+   ('eccrazy', 204) английский текст? Haz que el dolor pare.
+   ('eccrazy', 205) английский текст? ¡Cerebros!
+   ('eccrazy', 206) английский текст? ¡Hambri-ento!
+   ('eccrazy', 207) английский текст? ¡Odio las pieles rosadas!
+   ('eccrazy', 208) английский текст? ¡Morir, normie!
+   ('eccrazy', 209) английский текст? ¡Ataque!
+   ('eccrazy', 210) английский текст? ¿Crees que eres mejor que yo?
+   ('eccrazy', 211) английский текст? Los necrófagos son el siguiente paso en la cadena evolutiva.
+   ('eccrazy', 213) английский текст? No te metas conmigo.
+   ('eckrimsn', 207) английский текст? Все спотыкаются на Graey. Это Grey и Gray сразу, вот так и произносите. Тупицы.
+056 OK
+057 OK
+058 OK
+059 OK
+060 OK
+061 OK
+062 OK
+063 OK
+064 OK
+065 1 замечаний
+   ('fdkiru', 9000) английский текст? Регулятор магнитосферы! Mein Gott, это же труд всей жизни Отто, freund. Спроси О
+066 OK
+067 OK
+068 OK
+069 OK
+070 OK
+071 OK
+072 OK
+073 OK
+074 OK
+075 OK
+076 OK
+077 OK
+078 OK
+079 OK
+080 OK
+081 OK
+082 OK
+083 1 замечаний
+   ('hdfrieda', 179) английский текст? Вот это, дружок, Vindicator. Немецкий. Rheinmetal AG, лучше не было и нет. Амери
+084 1 замечаний
+   ('hdgencmp', 105) английский текст? .
+085 1 замечаний
+   ('hdklaus', 210) английский текст? *Отто хватает вас за руку.* Отто знает эту походку. Mein Gott! Двадцать лет на о
+086 OK
+087 1 замечаний
+   ('hdmark', 205) английский текст? Это старая ложь, Аркад. Canis caninam non est.
+088 OK
+089 OK
+090 OK
+091 OK
+092 9 замечаний
+   ('hdotto', 104) английский текст? Wie geht es dir? Как дела? Чем Отто может помочь, herr?
+   ('hdotto', 191) английский текст? Ich weiss nicht, freund, это же ты бродишь по всей пустоши.
+   ('hdotto', 222) английский текст? Ja. Mein bruder Клаус уехал из Германии ещё раньше Отто. Сказал, что пойдёт в ар
+   ('hdotto', 225) английский текст? Hallo, mann! Wie geht es dir?
+   ('hdotto', 5063) английский текст? Ja, freund?
+   ('hdotto', 5361) английский текст? Nein. Nein! Отто изгоняли из компаний и получше этой, verstehen?
+   ('hdotto', 5372) английский текст? Mein bruder, этот schwein, украл у Отто чертежи. Когда-нибудь Отто их вернёт. Ко
+   ('hdotto', 621) английский текст? Ушёл. Ничего не продали. Старый Отто был когда-то пацифистом, verstehen? Теперь 
+   ('hdotto', 12072) английский текст? Freund, Отто чинит сломанное ещё со времён до бомб и знает, какой звук издаёт ве
+093 13 замечаний
+   ('hdotto', 29020) английский текст? Nein, ещё нет, mein freund. Лавка — это когда ружья всего города проходят через 
+   ('hdotto', 29041) английский текст? *Присвистывает* Ха! *Вот это* работа, herr. О ней услышит вся Дамба. И деньги, *
+   ('hdotto', 29043) английский текст? *Что-то ТРЕСКАЕТСЯ у вас под руками.* Ach... nein, nein, ствольная коробка... Эт
+   ('hdotto', 7301) английский текст? Отто знает эту походку, freund. Это Клаус. Mein bruder! Schwein, который украл ч
+   ('hdpablo', 200) английский текст? В этом городе либо приспосабливаешься, либо te quedas atras. А я просто стараюсь
+   ('hdpablo', 203) английский текст? «Тройка» не хочет иметь со мной дела: parece que soy el chico malo del barrio.
+   ('hdpablo', 204) английский текст? Эта война — всё равно что песчаная буря: todo el mundo afectado, а видимость поч
+   ('hdpablo', 320) английский текст? Ах, amigo, это una triste история. Мой поставщик уже несколько semanas ничего не
+   ('hdpablo', 620) английский текст? А, дела идут в гору, gracias тебе. С тех пор как «Тройка» снова возит товар, hem
+   ('hdpablo', 709) английский текст? «Багровый» в наших краях, похоже, свернулся навсегда. И estoy bien con eso. «Тро
+   ('hdpablo', 710) английский текст? «Багровый», похоже, держится подальше, и estoy bien con eso. «Тройка» меня не об
+   ('hdpablo', 1120) английский текст? Эта война, amigo, она как песчаная буря... ай. Нет. Это не для тебя, amigo, не в
+   ('hdpablo', 392) английский текст? Ха-ха-ха! Madre de Dios, вся кантина ела у тебя с рук, а пила вдвое быстрее! Так
+094 OK
+095 OK
+096 OK
+097 OK
+098 OK
+099 OK
+100 OK
+101 OK
+102 OK
+103 OK
+104 OK
+105 OK
+106 OK
+107 OK
+108 2 замечаний
+   ('mbdavis', 803) подозрительная длина: I have a question about something else that I'd li -> У меня есть вопрос о другом.
+   ('mbdavis', 4340) английский текст? Вам понадобится всего один код: FunkyDiscoManiac.
+109 OK
+110 OK
+111 OK
+112 OK
+113 OK
+114 OK
+115 OK
+116 OK
+117 OK
+118 OK
+119 OK
+120 OK
+121 OK
+122 OK
+123 OK
+124 OK
+125 OK
+126 OK
+127 12 замечаний
+   ('reghoul', 200) английский текст? Vete.
+   ('reghoul', 201) английский текст? ¿Qué quieres?
+   ('reghoul', 202) английский текст? Déjame solo.
+   ('reghoul', 204) английский текст? No te metas en mis cosas.
+   ('reghoul', 205) английский текст? Hola.
+   ('reghoul', 206) английский текст? ¿Crees que eres mejor que yo?
+   ('reghoul', 207) английский текст? Los necrófagos son el siguiente paso en la cadena evolutiva.
+   ('reghoul', 208) английский текст? No te metas conmigo.
+   ('reghoul', 330) английский текст? La puerta está cerrada. Vuelve al amanecer.
+   ('reghoul', 331) английский текст? De noche no entra nadie.
+   ('reghoul', 332) английский текст? Cerrado. Duerme en la tierra.
+   ('reghoul', 333) английский текст? ¿Estás sordo? Es de noche.
+128 OK
+129 OK
+130 OK
+131 OK
+132 3 замечаний
+   ('remeasle', 321) английский текст? ¿Qué te pasa?
+   ('remeasle', 620) английский текст? Cuidado, zurramato. Не стоит и дальше давить на Мизлса. Comprende?
+   ('remeasle', 621) английский текст? Cuidado, panocha. Не стоит и дальше давить на Мизлса. Comprende?
+133 OK
+134 OK
+135 OK
+136 OK
+137 OK
+138 OK
+139 OK
+140 OK
+141 OK
+142 OK
+143 OK
+144 OK
+145 OK
+146 OK
+147 OK
+148 1 замечаний
+   ('tbbarb', 202) английский текст? Sacre bleu!
+149 OK
+150 OK
+151 OK
+152 3 замечаний
+   ('tbfollo2', 216) английский текст? Kyrie eleison.
+   ('tbfollow', 200) английский текст? De profundis clamavi ad te, Domine!
+   ('tbfollow', 205) английский текст? Domine, exaudi vocem meam!
+153 OK
+154 OK
+155 OK
+156 OK
+157 1 замечаний
+   ('tbmovbot', 205) английский текст? Tenga un buen dia!
+158 OK
+159 OK
+160 OK
+161 OK
+162 OK
+163 OK
+164 OK
+165 OK
+166 OK
+167 OK
+168 OK
+169 OK
+170 OK
+171 OK
+172 OK
+173 OK
+174 OK
+175 OK
+176 OK
+177 OK
+178 OK

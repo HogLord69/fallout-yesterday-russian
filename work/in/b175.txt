@@ -1,0 +1,327 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Alaya=Алая; All=Все; Bad=Плох; Burk=Бёрк; Camera=Камера; DONE=ГОТОВО; Diana=Диана; Even=Чёт; Fire=Огонь; Forbidden Lands=Запретные земли; Good=Хорош; Healer=Целитель; Hecate=Геката; Helea=Хелеа; High=Высокий; Hunter=Охотник; Interior=внутри; Jinae=Джинэй; Kyrna=Кирна; Leave=Выйти; Long=Долгое; Machine=Машина; May=Май; Play=Играть; Raiders=Рейдеры; Red=Красное; Rest=Отдых; Shaman=Шаман; Sharon=Шэрон; Still=Самогонный аппарат; The=Автомобиль; Trisha=Триша; Watch=Часы; Well=Колодец; Wood=Дрова; You=Вы
+### tmhelea |  =  | пол по прототипу: ?
+100 [D] You see the tribal shaman.
+102 [D] A serene woman in a healer's robe. There is a small, gleaming fiber-optic port embedded in her left temple, catching the light with an otherworldly glow.
+200 [N] Welcome, traveler. I'm Helea, shaman of the Twin Mothers. And you are... diseased... Are you aware that you carry some sort of plague? Anyway, no matter. Come over here and let me take a blood sample. Goddess willing, I'll have you fixed in no time.
+201 [P] Uh... How could you possibly know that just by looking at me in a cursory examination?
+210 [N] When I was a young girl, our shaman was nearing the end of her life. The tribe was anxious, unsure of who could replace her wisdom and guidance. One quiet morning, as I passed the shrine of the Goddess, something extraordinary happened. // A soft, radiant glow emanated from the shrine, and before me, she appeared, majestic and serene. "Helea," she said, her voice soft as wind in the leaves, "The shaman's journey on this plane is ending, and her spirit shall soon join the paradise beyond. I have chosen you to take her place. Will you accept this sacred duty and join me in paradise for your training?" // She extended her hand toward me and, though I was trembling, I reached out and took it. In an instant, the world around me dissolved. I awoke in a place unlike any I had ever known, a verdant field stretched endlessly under a brilliant azure sky, adorned with soft, billowing clouds. // The air was sweet and pure, and the gentle warmth of the sun bathed me in peace. A cool mist brushed against my face, like the touch of a blessing. By my side stood the Goddess herself, radiant and calm. In her hand, she held a... cable, its gleaming surface pulsing with an otherworldly energy. One end was connected to her temple, the other to mine. // As it joined us, a surge of light and knowledge poured into my mind, illuminating every corner of my being. My thoughts expanded, filled with the ancient wisdom of the shamans, binding to the very core of my soul. // From that moment forward, I was transformed. The mysteries of healing became as natural to me as breathing. With a single glance, I could see the afflictions that plagued others and know, as if whispered by the Goddess herself, the herbs and remedies that would restore them. // I had become what the tribe needed, a shaman, a healer, a bridge between the mortal and the divine. See, I still carry her mark upon me, and I wear it with pride. // [With a graceful motion, she turns her head to the side, sweeping her hair away to reveal her left temple. There, unmistakably, is a small, gleaming fiber optic port embedded in her skin.]
+211 [P] Holy shit. That's some amazing tech you have there... You say the goddess did this? Looks like the work of a very highly skilled cyber-surgeon to me.
+220 [N] Apologies, your words are strange to me. I don't understand... but no matter. Let us proceed with the blood sample. [She places a small device against your forearm. It beeps, and she connects it by a thin cable to the port on her temple.] // Interesting. Your ailment is not natural, it bears the signature of an artificial construct, a virus of foreign design. It will take me some time to construct a suitable remedy. Sit here and wait. [She mixes herbs, powders and vials in another device, then offers you the resulting concoction in a cup.] Drink up!
+221 [P] [You look into Helea's eyes. She returns your gaze with a smile. She exudes confidence. You hesitate as you look at the liquid in the cup. Finally, you shrug and down the contents in a single gulp.] Hey, that's not bad. Hmm. I thought medicine was supposed to taste terrible.
+230 [N] The Goddess provides. She would be sorrowed if her potion left a bitter taste in your mouth.
+231 [P] Helea, I thank you and I respect you... but all this talk of goddesses... She's just a woman with advanced tech, nothing supernatural or divine about her.
+281 [P] You flinched at "cyber-surgery", just now, before you smoothed it into a prayer. You understood the word. You understand all of them. The blank look is the costume.
+282 [N] You see keenly, for an outsider. Yes. I know the words. I know the port in my temple, and what "the Goddess" is made of, down to her bones. The prayers are for my people. They heal better when the medicine wears a face they love. Do not take that from them. It is the only true thing I lie about.
+283 [P] [Let it rest.]
+240 [N] [You feel a faint tug at the edge of your mind, and hear a voice echo in your head.] Diana blesses you, <DUDENAME>. And because you seek the knowledge to save others, here is a vial of the potion. Take it, analyze it, and learn what truths you may.
+241 [P] Wait... What the hell was that... I thought I heard someone... [Helea simply smiles at you.] Never mind, how do you know my name? And how do you know I need a sample for analysis? Did this... concoction actually cure the plague? I need answers, Helea.
+250 [N] Yes, you seek answers, but they are not mine to give. You are being called elsewhere. Follow that path, and there you may... or may not, find the truth you desire. That will depend entirely on your actions. Farewell, for now.
+251 [P] [You leave, carrying more questions than answers.]
+260 [N] You've been hurt. Here, let me cure you of what ails you. In the name of the Goddess, be well! There is nothing more that I can do for you. Move along.
+261 [N] You appear to be in good health. There is nothing that I can do for you. Move along.
+340 [P] The traders come to Twin Mothers now. May I leave something for the tribe?
+341 [N] Since the pass opened to the traders' wagons, my people have learned what the outsiders' little metal discs are worth. We never needed them, when the goddess provided all. But the road brings new sickness too, and coin buys medicines we cannot grow, and blankets for the winters. // If you would give, I will lay it where it does the most good: the sick, the elders, the children. Though I wonder, some nights... was the day we first counted caps the day we began to end?
+342 [N] You have done the tribe more good than it knows how to thank. We are learning greed for the first time, and I will not teach us more of it than we must. Keep your caps. Let the goddess find you a use for them, as she found us one for you.
+343 [P] [A little for the tribe. -- 100 caps]
+344 [P] [For the sick and the children. -- 500 caps]
+345 [P] [All the tribe could need. -- 2,000 caps]
+346 [P] (Not now.)
+347 [N] The goddess sees it, and so do I. The children who grow strong on medicine your coin bought will never know your name, but they will live. Walk in her sight, wanderer.
+348 [N] [She takes the caps.] I have healed enough bodies to feel a soul through the skin, and yours is scarred where no medicine of mine will reach. The tribe's sick will not care whose hand paid for their cure. Neither will the goddess; her mercy is wider than her judgment. But do not mistake her mercy for yours to spend. That you must earn, the long way.
+349 [N] Your hands do not hold what your heart offers. Give what is real.
+350 [P] [Reconsider.]
+351 [P] [Give again.]
+352 [P] (That is all, healer.)
+29317 [N] The spirits stir warmly at your coming, traveler, as does all of the Twin Mothers. You have earned a place at our fire few outsiders ever know. You seem hale enough. Is there anything you need of me?
+29318 [N] The spirits are uneasy around you, and my people more so. I will never deny you healing. That is not our way. But I cannot give you the welcome your deeds have spent. You are unhurt. Move along.
+262 [P] I feel wonderful. Thank you and farewell.
+9800 [Pd] Me drank it. Am me better now?
+9802 [Pd] How you know that? You look at me funny.
+9803 [Pd] That in your head? That real?
+9804 [Pd] Me feel good now. Thank you, nice lady.
+9805 [Pd] Something touched me inside my head. It was warm. Me not scared.
+300 [N] You have the look of one who hears the spirits, even if you don't yet know their names. The road is open to any who will walk it: Initiate, then Hunter, then Shaman, and at the last, Elder. You tend the sick and gather what the land offers, and the spirits raise you as you earn it. Will you walk the road?
+301 [P] Teach me the road.
+302 [P] Well, thank you. Another time.
+303 [N] You walk the road now. There are always sick who need tending, and the land is always giving to those who know how to ask. What would you do?
+304 [P] Let me tend the sick.
+308 [P] What is the road, truly?
+309 [N] Then you are an Initiate of the road. Walk it honestly. The spirits know a false step before you do.
+310 [P] I understand.
+318 [P] Another.
+327 [N] Four stations mark the road. The Initiate learns to listen. The Hunter learns the land: its herbs and its beasts. The Shaman learns to mend what is torn, in flesh and in spirit. And the Elder... the Elder simply is, and the tribe gathers around that. You've a long walk to the last. Begin at the first.
+328 [P] Shaman, would you teach me the spirit-road?
+330 [P] Uh, there's a fort to the west, Fort Abandon. Word is your tribe sacked it.
+331 [N] So it was you. Word came down the trade-paths that someone stood before the dog-tribes and named the ones who truly burned that fort. We had begun to wait on a war we never sought. You gave us back our name, wanderer. Diana sees such things. So do we.
+333 [N] You have heard it too, then? That the Twin Mothers fell on that fort like wolves. Look at us. We plant. We heal. We have not the numbers to raid a henhouse, let alone a walled fort, and we would not if we could. Someone wore our name like a stolen cloak, and now the dog-tribes sharpen their spears for us. If you love the truth at all, wanderer, find it, and speak it where it will matter.
+334 [P] Okay, I believe you. Who would want you blamed for this?
+335 [N] I cannot give you a face. But ask who profits when tribe turns on tribe. The men of the Eagle, Caesar's Legion, have always hated the peaceable ones. A people who will not fight cannot be conscripted, only erased. I have no proof. You walk further than I do. Perhaps you will find the hand inside the glove.
+9806 [Pd] Okay.
+29300 [N] *The tending goes better than any could hope: fevers break, deep wounds close, and word of your hands travels from tent to tent.* The spirits walked with you today.
+29301 [N] *You move among the sick, and where your hands pass the shadow lifts a little from them.* A good day's healing. You are learning.
+29302 [N] *A long, thin day. You ease what you can, but the suffering outnumber your hands.* Little to show but the doing. Still, it was done.
+29303 [N] *A rite turns wrong in your hands and a patient worsens before they mend.* The tribe marks it, and your name dims a little. Even a healer has bad days.
+29304 [N] The sick are tended for today, and your strength is spent. Rest now, and come back when they need you again.
+29305 [N] *The rate for the day's medicine is agreed.* The tribe will give fairly for hands like yours.
+29306 [N] You've not yet earned the standing to set your own price. Walk the road further, and the asking will come.
+29307 [N] *A banner walk.* You come back laden with armfuls of medicine, enough to sell the surplus and stock the healers against the plague besides. The land opened itself to you.
+29308 [N] *A good walk.* The land gives well; you come back with medicine, and a little over to trade.
+29309 [N] *A thin walk.* A few sprigs, no more. The country was miserly with you today.
+29310 [N] *A lost walk.* You lose the trail, turn an ankle on the scree, and come back empty and late. The tribe expected more of an Elder.
+29311 [N] You've walked the spirit-road once today already. The land needs a night to forget your tread before it will give again.
+29315 [P] Before I begin, what's a day's medicine worth to the tribe?
+29316 [P] I'll walk the spirit-road and bring back what the land gives.
+29319 [N] I have laid these hands on the dying and the newborn, on the friend and the stranger, on men who did me harm. That is the mercy the Mothers keep, given freely. But there is a wound I will not close, for closing yours only sends it back out among the little ones. I know what you are. Go, and bleed where the Mothers cannot see you.
+29320 [P] [Leave.]
+7100 [P] Nobody's taking my blood, lady.
+7101 [N] Then keep it, and what swims in it. I will be here when it grows heavier.
+7102 [P] Wait. How do you know I'm sick?
+7103 [P] I'll take my chances.
+7104 [P] Keep your hands off me, witch doctor. I know where they've been.
+7105 [N] Then I will keep them for someone who wants them. The goddess blesses the ungrateful too, traveler.
+7106 [P] Right. One more thing.
+7107 [P] Whatever. I'm going.
+7108 [P] Pacifists can lie too, you know.
+7109 [N] They can. But a liar needs a reason, and a burned fort gives farmers nothing. Look for whoever it feeds.
+7110 [P] The Legion did it? Convenient. Blame the guys who aren't here.
+9000 [?] Gloves and hands. Shamans do love a riddle, don't they, honey? Wake me when it gets to the part with men in it.
+### tmholo |  =  | пол по прототипу: ?
+100 [D] You see a holo-projector.
+102 [D] You see a dark holo-projector on a slim mast. Its power cable has been cleanly severed.
+103 [D] You see a holo-projector glowing and buzzing on its mast. Its power cable has been spliced.
+110 [F] You are in a forbidden place, child. Return to your people.
+### tmjinae |  =  | пол по прототипу: ?
+100 [D] You see a nervous young healer.
+102 [D] She studies your face, then relaxes, as if she'd feared to find something there.
+200 [N] [She glances at your left cheek and relaxes.] Hello. I'm Jinae. Healer in training. Who might you be?
+201 [P] My name is <DUDENAME> and I'm just a travelling problem solver.
+210 [N] Really? Then your arrival here is the blessing of the Goddess.
+211 [P] Why do you say that, Jinae?
+220 [N] I'll keep this brief. I don't want to cause any trouble... I used to be a member of a cult called the Daughters of Hecate. We served as alchemists, midwives, and healers. Hecate, a wicked woman who masquerades as a goddess, sends us into local tribes to infiltrate them. Once we've embedded ourselves within the tribe, we establish ourselves as essential healers and midwives. And that's where the real problem starts...
+221 [P] And what exactly is this problem, Jinae?
+230 [N] When a child is born, it's our duty to examine them for any weakness or illness. If we find any, we present the child to the parents, and everything proceeds as usual. But if the child is healthy and strong, we send word to Hecate. She then prepares a weak or ill child to send to us, and the strong child is taken to Ouroboros, Hecate's domain, to be raised. // We then present the sickly child in place of the original. Over time, the tribes grow weaker, gradually losing their strength, while Hecate nurtures the stolen strong child. When the time comes, she invades and conquers the tribe with ease.
+231 [P] That's terrible... Why are you telling me this?
+240 [N] I... don't know. Somebody had to hear it. I did terrible things for Hecate, and I came here to do one more. Anyway, I've renounced her. I belong to this tribe now, and to the goddess Diana. I'm trying to make it right, however I can.
+241 [P] Have you told the tribal leader about this?
+250 [N] Yes, I laid my soul bare before her, pleading for forgiveness. I warned her that we must prepare for the arrival of Hecate and her army. She only smiled, calm and certain, and said, 'The goddess will provide.' Then she sent me on my way.
+251 [P] Listen, Jinae. You've done right by your actions. You've warned the tribe, renounced Hecate, and you're offering valuable service here. It's time to accept that you've done all you can. If you truly have faith in Diana, then trust her to handle what lies ahead. Farewell.
+260 [N] Forgive me but I'm rather distraught right now and I need alone time to clear my head. Let's talk another time.
+270 [P] The Daughters of Hecate. I know them. I crossed their Hounds out at Mesa Verde.
+271 [N] You stood against them, and you're still standing? Then you know what they are better than I could ever tell you. You've done more to hurt them than I ever dared! Perhaps the Goddess truly did send you to us.
+272 [N] Then they are still out there, still taking children. You know I am not raving. Please, hear the rest of it.
+273 [P] I need to know what they are doing here, among the Twin Mothers.
+261 [P] No problem, Jinae. Farewell for now.
+280 [P] [Kyrna has gone very still beside you.] Kyrna? You know this.
+281 [N] [Kyrna answers before Jinae can.] I know it. I was the hand at the cradle, more than once. The strong one under the cloak, the weak one in the blanket, and a mother told that the goddess had spoken. I never once asked where the weak ones came from. I did not want to know.
+282 [N] [Jinae stares at her.] You were one of us. ...And you are here, walking with a stranger, saying it. Then maybe it can be undone after all.
+283 [P] [Continue]
+900 [Pd] Me go now.
+9800 [Pd] Hello. You look like you been crying.
+9801 [N] [She glances at your face, just by the left eye, like checking a thing off a list. Whatever she looked for isn't there, and she relaxes.] // I'm Jinae. Healer in training. ...I'll keep this brief, or I'll lose my nerve. // I was one of the Daughters of Hecate. We go into tribes as healers and midwives, and we wait for the babies. When a child is born it's the midwife who examines it. If it's strong, we send word, Hecate sends us a weak one, and the mother is handed back a baby that isn't hers. // The tribe grows soft. Hecate raises the strong ones. Then she comes, and it's not even a battle. // I've renounced her. I told the chieftain all of it, on my knees. She smiled and said the goddess will provide, and sent me away.
+9802 [Pd] How many babies?
+9803 [N] [Jinae stops.] // What? // [How many babies were there?] // [Her ready answer is about her guilt. It doesn't fit the question.] // ...Nine. I remember all of them. Nobody asks me to be specific. Three at the Blackfoot camps. Four at a river tribe whose name I won't say out loud, in case somebody goes there. Two here. // [Two here.] // Yes. Two here. There's a woman forty feet from you who thinks the boy asleep in her hut is the one she bore. He isn't. Hers is somewhere east being taught to march. // [She is crying now.] Alaya said the goddess will provide. The traveller before you told me I'd done everything I could, and I felt *lighter*. I've hated myself for that ever since. // Everybody makes it about my soul. It was never my soul. It was nine children, and I know where four of them went. // [She wipes her face.] Ask me again. // [How many babies?] // Nine. ...Say it back to Alaya. She won't hear it from me. She hears a woman asking to be forgiven, and she gives her that, and I go away quiet. // Make her count them.
+9804 [Pd] Okay. Me will go and say nine.
+7100 [P] Nobody you need to know.
+7101 [N] Oh. I... yes, of course. I'm sorry. I ask everyone. I have to.
+7102 [P] Relax. I'm <DUDENAME>. I fix problems.
+7103 [P] Goddess this, goddess that. Does she pay rent?
+7104 [N] I... sorry. I'm sorry. It's only a way of speaking. Please, I need someone to hear this.
+7105 [P] Fine. Make it quick.
+7106 [P] Whatever's eating you, keep it to yourself.
+### tmlift |  =  | пол по прототипу: ?
+100 [D] You see a lever.
+101 [D] The lift has been raised and locked from above. High on the cliff, a figure watches you.
+102 [D] You see a heavy iron lever. It works the lift, the only way up the cliff.
+103 [D] Then the figure raises a hand. A woman's voice calls down the cliff: "You wear no war-paint, stranger, and the goddess has not turned you back. Come up. We will speak." The lift rattles and begins to descend.
+### tmmassre |  =  | пол по прототипу: ?
+100 [F] Deep under the boulders, the buried cable the raiders cut sparks and is whole again.
+101 [F] The air above the camp thickens into the shape of a woman crowned in golden light. The goddess has her voice back.
+102 [F] YOU WERE WARNED FROM THESE STONES. YOU CAME ANYWAY.
+103 [F] CHILDREN OF THE CANYON, THESE ARE NOT MINE.
+104 [F] [Three shapes unfold from the rock at the camp's edge. The vault's wardens, awake at last.]
+105 [F] [The Scorpion's Bite dies where it stands.]
+106 [F] [It is a harvest, and it does not take long.]
+107 [F] IT IS DONE. THE LANDS ARE CLEAN AGAIN.
+108 [F] [The light flickers and goes out. The wardens walk back into the mountain.]
+### tmplchas | Chasm = Расселина | пол по прототипу: ?
+200 [N] [You have gathered enough wood planks to build a support over the chasm.]
+201 [P] [Build the support]
+202 [P] [END]
+300 [D] You create a stable wooden support over the chasm. You probably desecrated the temple by doing so but there's no one around to complain.
+### tmplrope | Rope = Верёвка | пол по прототипу: ?
+100 [?] You detach the rope.
+101 [D] You climb back up the rope.
+### tmplwood | Wood Planks = Доски | пол по прототипу: ?
+100 [D] You could attach a rope to this wooden board and descend.
+101 [D] This old wood has been previously hardened with some kind of a substance, allowing it to support heavy loads.
+### tmraider |  =  | пол по прототипу: м
+100 [D] You see a Scorpion's Bite raider.
+102 [D] You see a raider who keeps one hand near a weapon.
+103 [D] You see a dead Scorpion's Bite raider.
+104 [D] One of the Scorpion's Bite, dead a day or two. Something with wide jaws has been feeding on the legs.
+### tmsecur |  =  | пол по прототипу: ?
+100 [D] You see a security terminal beside the mainframe. Its screen is still lit.
+102 [D] You see a squat console cycling an index. Above it is the vault's second holo-projector emitter.
+150 [D] The screen comes on at your touch. ACCESS DENIED -- SECURITY LOCKOUT. The vault does not consider you cleared for this yet.
+200 [N] The terminal starts up. SECURITY ARCHIVE -- VAULT 29. PERIMETER: FORBIDDEN ZONE. The index scrolls: hundreds of entries, each one a date, a camera number and a one-word disposition. Nearly all of them read CLOSED. The most recent sits at the top, still flagged for a supervisor's review: INCIDENT LOG 114.
+201 [N] SECURITY ARCHIVE -- VAULT 29. The index is waiting where you left it. INCIDENT LOG 114.
+202 [P] [Play incident log 114.]
+203 [P] What is this terminal for?
+204 [P] [Step away from the terminal.]
+205 [N] You key the query. FUNCTION: PERIMETER INTEGRITY. THE FORBIDDEN ZONE IS MONITORED BY THREE HOLO-PROJECTOR UNITS AND SIXTEEN CAMERAS. UPON DETECTION OF A SUBJECT ORIGINATING FROM THE MANAGED POPULATION, DETERRENCE IS DEPLOYED. IF DETERRENCE FAILS, THE SUBJECT IS ADMITTED, PROCESSED, AND RETURNED. // Admitted. Processed. Returned. Three words for something that needed only one.
+206 [P] [Go back to the index.]
+210 [N] The ceiling emitter throws four camera feeds up life-size in front of you, sixty years late. // INCIDENT LOG 114. SUBJECT: FEMALE, TRIBAL, ESTIMATED AGE NINETEEN. DESIGNATION: UNLOGGED. // The vault never gave them names. // Camera three. A girl comes up the canyon in the early light with a gathering basket on her hip. She stops at the boundary stones and stands there a while, looking up at the pipe.
+211 [P] [Watch.]
+220 [N] She sets the basket down in the dirt. // Above the stream, mist blows from a nozzle buried in the rocks, and the goddess Diana appears in it, golden, twelve feet tall. // THESE LANDS ARE FORBIDDEN. // A caption crawls under the feed: DETERRENCE PHRASE 4 OF 11. AUTOMATED. // The girl kneels in the mud of the streambank and puts her forehead to the ground.
+230 [N] She stays down long enough for the log to timestamp it twice. // Then she lifts her head and asks the goddess something: SUBJECT VOCALIZATION -- UNINTELLIGIBLE. She waits, hands open. // THESE LANDS ARE FORBIDDEN. // The same words, at the same pitch, like a bell. // You watch her understand that it is a bell. // She picks up her basket and walks on past the boundary stones. The log flags her in red: DETERRENCE FAILED. SUBJECT PERSISTING.
+240 [N] Camera six. The mouth of the pipe, and the door at the end of it, the one you walked through. // She comes down the pipe, one hand on the wall. The door, built to answer persistence rather than a person, opens for her. // She stands in it for four full seconds. // Then she steps inside. // DOOR SEAL: 1.4 SECONDS. She does not turn around at the sound.
+250 [N] Interior cameras now: the corridor behind you, with sixty years less dust. // The second projector wakes. The goddess appears again at human height now. Her hands are held out. Her voice is gentle. // YOU HAVE COME FAR, CHILD. YOU HAVE BEEN CHOSEN. COME FORWARD. // The girl starts to cry. She is nodding and saying yes. She follows the goddess down the hall at a half-run, past the console you are standing at.
+260 [N] She arrives in this room. // It is the camera above your head right now. The only difference in sixty years is the dust. // The goddess tells her to stand on the mark on the floor. She stands on it, still smiling, looking up into the light. // Then she asks her second question, and the pickup in this room gets it in full. // "Will I remember?"
+270 [N] CODE DEVICE: ENGAGED. // She goes down mid-word. // In the margin, the archive notes: SUBJECT UNCONSCIOUS. SHORT-TERM MEMORY PURGE INITIATED. RETENTION WINDOW: 41 HOURS.
+271 [P] She asked it a question and it answered her with a switch.
+9871 [Pd] She asked. It did not say nothing back. It hurt her instead.
+280 [N] A maintenance robot comes in on its treads and lifts her. // It carries her out through the pipe and lays her in the grass at the edge of the Forbidden Lands, in the shade. // Then it straightens her shawl. // Then it fetches the basket she set down at the boundary stones nearly two days ago and puts it beside her hand, as if she had sat down to rest.
+290 [N] Dusk. Camera three: the girl wakes up in the grass. // She sits up. Her basket is empty, and she does not remember emptying it. She looks at the sky. The light is a day and a half wrong, and she has nothing to put in the gap. // After a while she stops trying. She picks up the basket and walks home. // SUBJECT RETURNED TO POPULATION. RETENTION: NIL. INCIDENT CLOSED.
+291 [P] [Let the log run to the end.]
+300 [N] The playback ends and the index comes back up. Now you know what one entry means. // PRIOR INCIDENTS: 114. PERIOD: 61 YEARS. REPEAT SUBJECTS: 9. // One designation appears four times across eleven years, the same person, walking up that canyon again and again with no idea she had done it before. // They all woke up outside the boundary stones. The wipe only took the last forty-one hours, so the goddess at the boundary was always the part they got to keep. // That is the tribe's whole history of this place. Generations of stories about explorers turned back by a goddess at the stones. All of them true. All of them a fragment of something much longer.
+301 [P] Play it again.
+302 [P] Enough. [Close the archive.]
+9901 [Pd] Play the sad picture again. Me want to see the girl again.
+9902 [Pd] Me not want to look no more.
+9803 [Pd] What this box for?
+### tmsentry |  =  | пол по прототипу: ?
+100 [D] You see a dormant security robot.
+101 [D] You see an active security robot.
+102 [D] This pre-war security robot is painted in tribal sigils, its optics dark.
+103 [D] You see a pre-war security robot painted in tribal sigils. Its amber optics follow you as you pass.
+### tmsharon |  =  | пол по прототипу: ?
+100 [D] You see a heavyset, sour-faced raider woman.
+102 [D] She's big and sour, with mean little eyes and a permanent sneer.
+200 [N] Whatever it is that you want, I don't have it to give. Go the fuck away.
+201 [P] How about information. Do you have that to give?
+210 [N] Maybe I do. But you got to do me a favor first, shithead.
+211 [P] Sigh. How about if I do you the favor of shoving a bar of soap down your throat until it comes out your ass to clean that dirty mouth of yours? No? Then what kind of favor?
+220 [N] You see that skinny ass piece of trash over there? That's Trisha. She's on her back with her legs spread so much you could use her pussy for a flower vase. Right now, she's banging Burk and I don't like that. I want her to have an... accident.
+221 [P] I'm not your assassin, bitch. If you want her to have an accident, do it yourself.
+230 [N] I can't do it because Burk knows I can't stand the whore. If she ends up dead, he'll blame me... Look. Talk all pretty to her and lure her off to the crawler cave, out past the fields where the canyon opens, then south-east along the rocks. Kill her and drop her body in the cave. The critters in there will make sure that, if she's found, she got fucked by them and not by you... or me.
+231 [P] And what do I get out of this.
+240 [+/N] I keep an eye on Burk. I've seen him stashing things down the canyon. Guns, ammo, shit like that. I'll tell you where it all is.
+244 [+/N] Do the job and come find me. Name's Sharon.
+241 [P] Like I said, I'm not an assassin. Find some else.
+242 [P] Hmm. Tempting. I'll think about it, Sharon.
+243 [P] What the hell. I might enjoy watching her squirm as I choke the life out of her.
+250 [N] Hey you. Thought about strangling that bitch for me?
+251 [P] No. I've got other things on my mind.
+252 [P] Sure. Why not? It might be fun.
+253 [P] She's one dead bitch, Sharon. Now, about my reward.
+254 [N] The whore's still breathing, isn't she? Come find me when that changes.
+255 [N] You had your chance. Get out of my face.
+256 [N] We're square. Now forget we ever talked.
+257 [P] Trisha's gone. She slipped off when Burk went down, and she won't be back. Now, about my reward.
+260 [N] Good! Now your reward. Further in, the canyon turns into a swamp. In the middle you'll find a big rock surrounded by water. You'll find Burks stash there.
+261 [P] Thanks. Farewell.
+900 [Pd] Me go now.
+9800 [Pd] You angry. Me help?
+9801 [N] Help. Huh. Name's Sharon. See that skinny bitch over there? Trisha. She's got her legs round Burk every night, and eight months ago that was *my* spot. I want her to have an "accident." // You tell her... I don't care what, tell her Burk sent you. She's greedy and she's stupid and she'll come. You walk her past the fields and out the canyon mouth, south-east along the rocks, to the crawler cave. Do it in there and leave her for the critters. // It can't be me, because Burk knows I hate her. That's the job. There's a reward. You in?
+9802 [Pd] Okay. So me go tell Trisha you want her dead, and then take her to the cave?
+9803 [N] What? // [You say it again, helpfully. Go to Trisha. Tell her Sharon wants her dead. Then the cave.] // No... no, you don't *tell* her, you... You'd walk straight over there and say it. // [Yes. That's where Trisha is.] // Shit. Any fool with a rock can do the doing. The job is the *lying*, and you haven't got a scrap of it. // ...You didn't even look over at her, did you? When I said skinny. Everybody looks over. They look at her, then at me, and I watch them do the sum. // Forget it. Offer's dead. And don't say a word about this... not that there's any point me asking, is there?
+9804 [Pd] Bye, angry lady.
+9251 [Pd] No. Me got no time for that.
+9252 [Pd] Okay. Me make the skinny lady dead.
+9253 [Pd] Skinny lady dead now. Me get the stuff?
+9257 [Pd] Skinny lady run away. She no come back. Me get the stuff?
+300 [F] You spineless son of a bitch, Burk! After everything I...
+29001 [D] You settled Sharon's plot against Trisha.
+7100 [P] Your breath could strip paint.
+7101 [N] And your face could scare a brahmin off its feed. We done trading compliments? Good. Piss off.
+7102 [P] Gladly.
+### tmslug |  =  | пол по прототипу: ?
+100 [D] You see a giant slug.
+102 [D] You see a bloated slug the size of a gecko. It trails caustic slime.
+### tmstash |  =  | пол по прототипу: ?
+100 [D] You see a stash tucked under a rock.
+101 [D] Hidden under the big rock: Burk's private cache.
+102 [D] You see a weathered stash wedged under the big rock in the middle of the swamp.
+### tmtorch |  =  | пол по прототипу: ?
+100 [D] You see an electric torch.
+102 [D] It burns after dark and goes out by day.
+### tmtrack |  =  | пол по прототипу: ?
+100 [?] You see churned ground at the edge of the animal pen.
+101 [?] The dirt by the pen fence is torn up in a wide drag, not hoof prints. Something heavy came through here on its belly, more than once, and the fence rail above it is scored.
+102 [?] Two kinds of visitor, and neither of them walks. // The wide drag is a big slug, and the scoring on the rail is where it hauled itself over. The other is worse. A segmented ripple, a body's width across, that comes to the pen and goes away heavier than it arrived. // Both trails run down through the fields to the canyon mouth, and out. Beyond it they bend south-east, toward a dark seam in the rocks outside the canyon wall.
+110 [?] You see boot prints pressed deep into the soil.
+111 [?] Heavy, hard-edged soles, through the crop rows, past the well, along the fence line. Whoever wears them does not care what they step on.
+112 [?] Wasteland boots, and the wearers were in no hurry. // They strolled the rows, stopping and standing about. Several sets, the same pattern of wear. Cigarette ends are ground into the dirt at two of the stopping places. // They come in from up the canyon and go back the same way, and nothing in this field ever chased them off.
+120 [?] You see the soft prints of woven sandals.
+121 [?] Light, flat-soled prints, dozens of them, overlapping among the crops and around the animal pen. Most are small. The same feet have walked here every day for a very long time.
+122 [?] Woven sandals, and a whole population wearing them. // The working day is in the dirt. Long lines up and down the rows, and a scuffed circle by the well where someone waited for a bucket. // Then, at some point today, the tracks in the field turn and run toward the cliff and the lift. Not scattering. Fleeing, together, along a route they have clearly used before.
+130 [?] You see two parallel tread-marks pressed into the earth.
+131 [?] Two shallow parallel grooves, dead straight, running across the field and out of it. Whatever left them is heavy, and the line clips the corner of a crop row rather than going around.
+132 [?] Machine treads on a patrol route. // The same line, laid down over and over until it has pressed a shallow road into the soil, and the crops have been replanted around it. Whatever walks it has walked it for years. // The tracks begin and end beneath the security robots standing in this field, so those things do move. The route runs up-canyon, toward the ground the tribe will not go near, and comes back. Something up there is worth a regular visit.
+140 [?] You see tread-marks running to the mouth of the pipe.
+141 [?] The parallel grooves come up the canyon, through the wet ground at the stream's edge, and end at the great pipe.
+142 [?] This is the end of the patrol route, and it ends at a door. // The treads arrive, stop square-on to the pipe mouth, and go back the way they came. No turning circle. The machine paused a moment and was let in. // In the softer mud further in, the pattern doubles, outbound treads laid over inbound ones, months of them. // The robots that stand dead in the tribe's fields have been coming here on a schedule the whole time. There is something inside that hill, and it has a door that opens.
+### tmtribe |  =  | пол по прототипу: ?
+100 [D] You see a Twin Mothers tribesperson.
+102 [D] You see a gentle-faced tribesperson in soft woven cloth meeting your eyes with easy warmth.
+110 [F] Hello, traveler.
+111 [F] Welcome, stranger. Be at peace here.
+112 [F] Come, dine with us.
+113 [F] Come and worship with us.
+114 [F] The goddess smiles on you.
+115 [F] Blessings of the Bright Moon upon you.
+200 [N] Welcome, friend! It gladdens us to have a guest. If you've need or question, our chieftain Alaya is at the heart of the village. She'll see you well cared for.
+201 [P] Thank you. Peace to you.
+202 [Pd] [Leave.]
+210 [N] Forgive me. Strangers mean trouble, of late. Speak with Alaya in the village. I... I must tend the fields.
+211 [P] Peace to you, then.
+220 [N] You're a thief. I don't talk to thieves.
+230 [F] This our place. Find slaves not here.
+231 [F] You sure you slaver?
+232 [F] Unh?
+233 [F] Go in peace.
+234 [F] Make peace.
+235 [F] Bad person leave me alone.
+300 [F] A giant of the old wars. Even you are welcome at the Mothers' fire, if you come in peace.
+301 [F] [A child points at the big one; a mother gently lowers the small hand.]
+302 [F] So large. The world made strange children in the burning years.
+305 [F] The glow-touched are still the Mothers' children. Be at peace here.
+306 [F] [Walks right up and offers you water.]
+307 [F] Your flesh is changed, but life still walks in you. That is enough for us.
+310 [F] You bring a giant to our village. We greet even giants, if their hands are gentle.
+311 [F] [Watches the big one with curiosity, not fear.]
+312 [F] Keep your great friend calm among the little ones, traveler.
+313 [F] Oh, the walking-metal thinks? The Mothers say all that lives deserves kindness. Does it live?
+314 [F] [Regards the machine with open wonder.]
+315 [F] Your hunting-friend has kind eyes. The Mothers love a faithful beast.
+316 [F] A good beast walks with a good heart, the old saying goes.
+320 [F] So young, and so far from your mother's fire. Rest here, child. You are safe.
+321 [F] A young one alone. Our Mothers would gladly take you in.
+322 [F] Grey-hair, you have seen many turns of the world. Sit, and share what you know.
+323 [F] The old are treasured here. Your years are welcome at our fire.
+330 [F] A woman traveling alone and unafraid. The Mothers would call you sister.
+331 [F] [A woman smiles warmly and touches her heart in greeting.]
+332 [F] A man who walks gently is always welcome among the Mothers.
+333 [F] [Nods a peaceful greeting as you pass.]
+340 [F] The Mothers say the sky opened, far away, and closed again. We pray for the places under it.
+341 [F] Travelers speak of a great evil ended, up above the clouds. The Mothers light candles for whoever ended it.
+342 [F] Fire fell on other villages, they say. We would take in any who walk away from it. Any at all.
+345 [F] We have nothing worth hurting us for. Please.
+346 [F] The Mothers teach that some souls carry light. Yours is easy to see.
+347 [F] The village asked you kindly once to change your ways. We can only ask.
+348 [F] Our guest of guests! The Mothers set a place for you at every meal.
+370 [F] Red runs from you, outsider. The Mothers say blood calls the dark things.
+371 [F] Bad-spirit in your blood. The healer has leaves. Go, before it takes root.
+372 [F] You shine with the ghost-light. I think you have walked in a cursed place.
+373 [F] The sacred-drink walks in you. Sit at the fire; do not wander.
+374 [F] Your body is broken-branch. Yet you still stand. That is good.
+375 [F] One of your kin bleeds. Tend them, or the Mothers will weep.
+380 [F] You were mothered by the land, same as us. It shows in your hands. Sit, and eat something that grew.
+381 [F] A crowded table raised you. I can tell. You reach for the bowl like there were always hands quicker than yours.
+382 [F] You ate your growing years alone, I think. Well. Nobody eats alone in this valley. Take the bench by the fire, and do not argue with me about it.
+383 [F] Raiders took your people. They come for ours too, most winters, and we bury what they leave. Then you know it does not stop hurting. It only stops being the first thing you think of.
+390 [F] You are of the Twin Mothers, born at this fire. The village knows your face, child. You were never gone, only walking.
+391 [F] You did not grow beneath our roof, but the wild raised you as it raised us. A tribe-child knows a tribe-child. Sit; you are welcome at the table.
+7100 [P] Scared of your own shadow, huh?
+7101 [N] We have reason to be. You have just given me one more. Please, go to Alaya.
+7102 [P] Fine, I'm going.

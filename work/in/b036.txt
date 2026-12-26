@@ -1,0 +1,566 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Big Circle=Большой Круг; Bones=Кости; Caesar=Цезарь; Can=Банка; Clean=Чист; Courier=Курьер; Dead=Мёртв; Don't=Не пасс; Done=Готово; Even=Чёт; Express Rider=Конный гонец; Fair=Норм; Fast=Быстро; Fire=Огонь; General=Генерал; Good=Хорош; Hecate=Геката; Kelvo=Кельво; Lacey=Лейси; Leave=Выйти; Legionary=Легионер; Little Circle=Малый Круг; Long=Долгое; May=Май; More=Далее; None=Нет; Optio Denter=Опцион Дентер; Postmaster=Почтмейстер; Quartermaster=Квартирмейстер; Red=Красное; Rest=Отдых; Road=Дорога; Runner=Скороход; Still=Самогонный аппарат; Tank=Бак; The Trough=Корыто; The=Автомобиль; Twin Gor=Твин Гор; Watch=Часы; Water=Вода; Well=Колодец; West=Запад; You=Вы
+### cjlegwater |  =  | пол по прототипу: ?
+100 [D] You see the Legion column's water barrels.
+101 [D] You see the Legion's water barrels. The water has an oily, wrong sheen.
+102 [D] These lidded barrels hold the Legion detachment's drinking water. The army drinks from them.
+200 [D] The barrels are sealed and the water looks clean. To foul it, you'd need something to put in it, a poison the soldiers wouldn't taste.
+201 [D] You work See-The-Sky's poison into the barrels, a little in each, and reseal the lids. Within a day the detachment will be too sick to lift a spear. The turntable will be theirs no longer.
+202 [D] The water's already been fouled. Nothing more to do here.
+29001 [D] You dealt with the Legion slavers at the Circle Junction turntable.
+### cjlgirl |  =  | пол по прототипу: ?
+100 [D] You see a ghoul woman in a torn slip.
+101 [D] A ghoul woman in a torn slip and smeared rouge. Her eyes do not follow you.
+200 [+/F] *a low, rattling hum*
+201 [?] *bedsprings creak*
+202 [?] *nails drag across a door*
+210 [F] *a hiss, and she lunges*
+### cjlilcir |  =  | пол по прототипу: м
+100 [D] You see a young, fierce-eyed tribal warrior.
+101 [D] You see Little Circle, the chief's son.
+102 [D] A restless young warrior with fresh tribal tattoos. He keeps looking at the horizon.
+9 [?] You raise a hand to the chief's son? So be it!
+10 [N] Legion colors. Give me one reason, slaver, just one, and I'll take my people's grief out of your hide.
+11 [N] You're a strange one, but your eyes are honest. My father's people could use even a strange friend right now. Speak.
+12 [N] The one who cleansed The Trough and gave me back my father. Whatever you need of Little Circle, you have only to ask it.
+13 [N] Hold. You came up through The Trough? Then you've seen the shining evils that split us apart. Tell me true. Does my father yet live? Does the other half of the tribe still breathe?
+14 [N] Back again. Any word from the hotel? From my father?
+9900 [N] It's you. The camp's been talking of what you've done for us. My father may hide behind walls. But I see it. You're our way out of this ruin. Whatever you need, ask it.
+9901 [N] I've heard what the camp says of you, and I don't much care to stand this close. My people have enemies enough. Tell me what you need and move along.
+20 [N] Little Circle. Big Circle's son, and one day, spirits willing, chief after him. It was my spear-hand your kin's mark stayed, the day you first walked among us.
+21 [N] My father would have us burrow into this dead place like ticks into a dog. But we are the Iron Rivers. We were *made* to move.
+22 [N] Alive. Trapped, but alive. It's the shining evils in The Trough. They broke through and cut us apart as we fled. Cleanse that tunnel and you make us whole again.
+23 [N] You've done it, haven't you... I can feel it. It's gone quiet down there at last. Come, let's go up and greet my father together.
+24 [N] The Trough is the tunnel we fled through. It runs from the hotel basement to the west edge of town, and from there we came round to these warehouses. The shining scorpions swarm it now, thick as flies.
+25 [N] Kelvo? Aye, I heard you dragged him out of the basement alive. Le Cheete will weep for joy. That old trader's worth ten warriors to us.
+26 [N] Kelvo, our trader? No, I'd hoped he was with my father's half. If he's not here and not there... then he's lost somewhere in the basement, spirits keep him.
+27 [N] Long Walk found them past Dogtown's bones. A hard iron people, they say, who call themselves Reavers. My father believes they're our lost kin, and I believe him. How can we bury ourselves here, knowing that?
+28 [N] Do now? We *leave*. The slavers taught us this place is a cage with the door painted to look like a home. My father's tired, and tired men mistake stillness for safety. But the tribe would follow your word where they'd only argue with mine. So, will you speak for leaving?
+29 [N] *East*. Yes! To our kin, to the other half of our own blood! I'll take the word to the tribe myself. And your name goes with it, for as long as the Iron Rivers walk the rails. Thank you.
+30 [N] Then we walk. Not toward anything, just... on, the way we always have. It's not what I dreamed of. But it's something, and that's more than these dead walls could ever be. The tribe will move by the next moon. My thanks.
+60 [N] They... they *said* yes? Cardan pledged us land? A place, held for us, among our own blood? Then it's a *homecoming*. // We go to a fire already lit for us. To a people who'll teach us the deep secrets of the machines our grandfathers only knelt before. I'll take the word myself. Your name will be sung on the eastern rails for as long as the Iron Rivers turn a wheel. Thank you.
+31 [N] He's my father, and he's no fool, I'll grant him that much. Weigh it, then. But weigh it fast. Every day we sit still, a little more of the tribe's fire goes out of it.
+400 [+/F] Hold on, father. Hold on.
+401 [?] Half of us, trapped behind a wall of shining death.
+402 [?] We should never have stopped in this cursed place.
+403 [?] If the tunnel doesn't clear soon, I'm going back in for them myself.
+404 [?] Count them again. How many made it out? How many?
+405 [?] The east is calling, and I can't even reach my own father.
+406 [?] Patience, my father says. Patience buried my friends.
+410 [+/F] Whole again, so now let's *move*.
+411 [?] This crossroads is a grave with good weather.
+412 [?] Our kin are east. Everything I want is east.
+413 [?] My father and I will settle this. One way or another.
+414 [?] The rails run east. Why does no-one else hear them?
+420 [+/F] Go, then.
+421 [?] I've a tribe to worry over. Leave me to it.
+422 [?] Waste someone else's time.
+423 [?] Away with you.
+424 [?] You'll not make a friend of me like this.
+425 [?] Enough talk.
+200 [P] Easy. The colors are a ruse. I'm no slaver. Who are you?
+201 [P] Try it, boy. [Leave]
+202 [P] Big Circle lives. But his half of the tribe is trapped in the hotel.
+203 [P] First, who are you?
+204 [Pd] Hoo you?
+205 [Pd] Me help you tribe?
+206 [P] Who are you?
+207 [P] How can I help your people?
+208 [P] Does your tribe have kin anywhere beyond this place?
+209 [P] Have you seen a trader named Kelvo?
+210 [P] The tribe's safe and whole now. What should it do?
+211 [P] Huh. You don't seem to share your father's caution.
+212 [P] Go east. Find the Reavers. Make your people whole in a way this place never could.
+213 [P] Take up the wandering life again. This crossroads isn't your home.
+214 [P] Hmm. Your father makes a strong case for staying. Let me weigh it.
+399 [P] Later. [Leave]
+9899 [Pd] Me go now.
+9890 [Pd] Tribe go now? Where go?
+9891 [Pd] Go find iron-kin! Go east!
+9892 [Pd] Walk walk, like before!
+9893 [Pd] Me think.
+9898 [Pd] Me not scared. You try, spear-boy. [Leave]
+7100 [P] You? Chief? You're barely weaned, boy.
+7101 [N] Barely weaned, and still the one holding a spear while my father hides behind walls. Call me boy again, outsider.
+7102 [P] Your father hides, you say?
+7300 [P] How do I clear them out?
+7301 [N] Kill your way through if you must, but they only come back. See-The-Sky and Long Walk both say something down there calls them. Find it and end it.
+7302 [Pd] How me kill shiny bugs?
+7500 [P] Move where?
+7501 [N] Our kin are out there in the east, waiting for us. I would rather die walking toward them than grow old hiding in a ruin.
+7502 [P] Why does he matter?
+7503 [N] Well, Le Cheete leans on him for her medicines. If you're going down into that dark, keep an eye out for him.
+61 [N] Holy ground, by his own word! Even my father can't argue with the spirits. We walk by the next moon, and leave the glowing ones their sky-beast. My thanks.
+215 [P] Your father's own word made that ground holy. Your people can't make a home beside the spirits' guardians.
+40 [N] Forgive him, he did not see the colors and signs of the tribe of 13 upon you.
+41 [N] Seen them? They *saved* us! Their iron beast broke the Caesar-men's camp apart and ran north-west, with half the slavers chasing it on foot. The riders wore your colors, the same 13 on their backs.
+42 [N] Then you won't leave empty-handed, friend of the 13. Take food and water for the road, and a good spear. Your kin went west on the great roads.
+43 [N] Prisoners? ...Then the spirits chose strange hands to break the Caesar-men. Prison or no prison, they bled for us. And you told me true when a lie would have come cheaper. My warriors will hear of that.
+44 [N] Now, tell me true. Does my father yet live? Does the other half of the tribe still breathe?
+47 [N] Little Circle. Big Circle's son, and one day, spirits willing, chief after him.
+48 [N] Little Circle. Big Circle's son, and one day, spirits willing, chief after him. It was my hand that stayed a spear from a truthful prisoner, the day you first walked among us.
+230 [P] You've seen others dressed like me? Do tell.
+231 [Pd] Others look like me? Where?
+232 [P] Then I guess I'd best catch up with them.
+233 [P] That's no tribe. It's a prison jumpsuit. They were convicts out of Tibbets, same as me.
+234 [Pd] Me go find them. Me tribe.
+235 [Pd] No tribe. Is prison clothes. Me prisoner.
+236 [P] My thanks.
+237 [Pd] Tank you.
+238 [Pd] Big man live. In big house.
+430 [F] You shame us! How dare you raise your spear against those who have shed blood for us!
+9000 [?] Lost kin past Dogtown's bones... Long Walk's stories always did end somewhere I wanted to go.
+### cjlongwlk |  =  | пол по прототипу: м
+100 [D] You see a weathered tribal with a walking-staff.
+101 [D] You see Long Walk, the Iron Rivers' scout.
+102 [D] You see a sun-cured old tribal hung with trinkets from a hundred roads.
+9 [?] A walker learns to bite back. Come on, then!
+10 [N] The colors of the Caesar-men? I've naught to say to a slaver about my tribe's business.
+11 [N] Ho there, friend. You've a simple, open face. I like that in a traveller. Rest your feet a while.
+12 [N] Back again. The rails always bring the interesting ones back around. What is it you need?
+13 [N] Ho, friend! Word travels the rails faster than feet, and the word on you is good. Sit, sit. What can old Long Walk do for you?
+14 [N] The rails bring all sorts to us. And you? You've the look of a walker yourself. Long Walk, they call me. Sit a while.
+20 [N] Long Walk, they call me. I've walked the iron rails farther than any of my people. I bring home what I learn, and what I can carry.
+21 [N] Trouble? Aye, two great ones. Caesar's slavers still squat on our turntable. And our basement crawls with glowing evils. They cut half our people off, in the tunnel we call The Trough.
+22 [N] A handful of Caesar-men, leaderless since the iron beast crushed their captain and their whole camp. Seems like one called Denter gives the orders now.
+23 [N] Ha! There's more than one way to skin that gecko.
+24 [N] Word is, Denter's a superstitious man under all that armor. Tell him the spirit sent the iron beasts to punish him, and that more are coming. He'll believe you... because a part of him already does.
+25 [N] The glowing evils! Scorpions that shine. They boiled up out of The Trough when the Legion came. Split our exodus clean in two.
+26 [N] We've culled them a hundred times, and still they come. The elders say the basement's cursed. But me, I've walked too far to believe in curses. I figure something down there calls them back.
+27 [N] You found it, didn't you? The ancients' food-machine, still churning out its stinking swill after all these years. *That's* what draws them. Silence it, and the curse dies with it.
+28 [+/N] Four iron rivers run out from our turntable.
+29 [+/N] On my longest ramble east, past Dogtown's bones, I came to a place called Newton. And such a hard people there! They name themselves Reavers. Big Circle's certain they're our lost kin.
+30 [N] I'll not lie to you. I outstayed my welcome there and had to run for it. They mislike that I brought word of their home back west.
+31 [N] The shining ones? They crawl from a wound in the earth, off to the southeast. One of the ancients' sky-beasts fell there, they say, and cracked open, spilling its poison light.
+32 [N] Show you? I've never been fool enough to walk close, but I know the way of it. Here, let me mark it on that little glowing map you carry.
+33 [N] You've seen it now, haven't you? Looked upon the great train spirit. There's more than one man in this town who'd bend a knee if you spoke in its name.
+34 [N] The great train spirit? It's the god that rides within the iron beasts on the rails. See-The-Sky knows it far better than I ever could. Walk the herb-road with him.
+35 [N] Ha! You want the raconteur's own tale. Fair trade, that. I took my walking-name young, on my Great Ramble. And I loved wandering so well I never truly stopped. Every few moons I wander home with trade goods and stories. Then I head out again.
+36 [N] One waits for me: Le Cheete, our healer. The long partings only ever made us fonder. We're neither of us young now... a man starts to think on such things.
+37 [N] Dangerous, aye. Up north I fought the chainwalkers, dead men in rusted irons that won't lie down. I took my wounds there, and a new respect for Le Cheete's craft. // Once I had a rival, Jumping Piston, who'd have named me soft for saying so. The slavers took him in the end, and I'll not pretend to you that I wept.
+445 [N] Le Cheete's my wife now! Can you credit it? All those years rambling back to her door, and it took a stranger to put the words in my fool mouth. A man could walk to the world's end and not repay it.
+60 [+/N] So you found them. Then you've seen the cold I left behind me. That wound is mine. I took their welcome, repaid it with a wagging tongue, and ran. Will you try to mend it? I'd give near anything to see our peoples clasp hands before I'm too old to walk to them.
+62 [+/N] Their outriders ride well west of Newton, too. Last I heard, they keep a truck-camp east of Dogtown now, a waystation, with a Deacon watching the road. Closer than Newton, by a long walk.
+61 [N] [He works a Reaver gear-token loose from a cord at his neck, given him in friendship at Newton, and gives it to you.] Give them this. They'll know it. // And tell Cardan... it *is* Cardan still, at their fire? Tell him Long Walk names his own flight a shame, and asks nothing back but that his tribe not pay for his folly. That's the truest thing I own.
+400 [+/F] Hm, the east road's been calling me again.
+401 [?] So many of us lost. So many.
+402 [?] Half the tribe, a wall of stone away, and we can't reach them.
+403 [?] Le Cheete frets when I'm gone too long.
+404 [?] I've a story for that. Have you the time?
+405 [?] Feel that? That's the urge to wander.
+406 [?] Big Circle wants to stay. His son wants to run. Both love the tribe.
+407 [?] A man could walk these rails forever and never see it all!
+420 [+/F] Walk on, slaver.
+421 [?] I've no more words for you.
+422 [?] The rails run both ways. Use them.
+423 [?] Go bother someone else.
+424 [?] You've soured my mood, and that takes doing.
+425 [?] Begone.
+426 [?] I said my piece.
+429 [P] The rails run everywhere. Do you send runners down them?
+430 [N] Ha! When a pouch needs legs and the legs are willing. The Dam keeps its Quartermaster; the Junction keeps me. // Take one and your name goes on the rails. Carry it to the far end and put it in the right hands, and you are paid there. Fast and clean pays best.
+431 [N] You are already carrying a pouch. One at a time. That is the rule of the rails, and it is older than me. Walk that one to its end before I hand you another.
+432 [N] That pouch of yours is past its day. Every sunrise it sits in your pack it is worth a little less at the far end.
+433 [P] I'm dropping this run.
+434 [P] Give me a run.
+435 [N] Two roads out from the Junction are worth a runner's feet. North and long, to Jericho. Or the shorter walk to New Canaan. Which one calls you?
+436 [P] Jericho: the long haul, thirty days.
+437 [?] New Canaan: twenty-six days.
+438 [P] How does this dispatch of yours work?
+439 [P] On second thought...
+440 [N] [He hands you a sealed pouch.] Then the rails are yours to walk. Take it to its end and put it in the right hands. That is when the coin comes, not before. Do not open it, and do not dawdle.
+441 [N] That road runs farther than your feet have learned. I have sung laments for runners who tried a haul beyond them. Walk the near country first.
+442 [N] Clear what you are already carrying first. One pouch, one runner.
+443 [N] [He draws the pouch back and tucks it away.] Struck from the tally, then. You carry nothing and are owed nothing. The rails will keep.
+444 [N] Four grades a runner climbs. Runner, then Courier, then Express Rider, and at the top the Postmaster. Beat your dates and you rise. Simple as walking, and about as hard.
+200 [P] I'm no slaver. These colors are a disguise. Who are you?
+201 [P] Watch your tongue, tribal. [Leave]
+202 [Pd] Hoo you?
+203 [Pd] Me help? Wot rong here?
+204 [Pd] Big iron snakes go from spinny-thing! Where they go?
+205 [P] Who are you?
+206 [P] This place is in trouble. How can I help?
+207 [P] Tell me again about the slavers on the turntable.
+208 [P] Tell me again about the trouble in the basement.
+209 [P] What can you tell me about the four railroads?
+210 [P] Have your travels taken you east? Who lives out there?
+211 [P] Where do the glowing evils come from?
+212 [P] Tell me about the great train spirit.
+213 [P] Tell me about yourself.
+214 [P] I need to know about the slavers.
+215 [P] Tell me about the basement.
+216 [P] Doesn't the tribe mind you always leaving?
+217 [P] Huh. That sounds dangerous.
+230 [P] Then give me something to carry back to them, a token of your regret.
+231 [P] I'll carry your words another time. [back]
+399 [P] Well, I should get going. [Leave]
+9899 [Pd] Me go now.
+38 [N] You walked the herb-road, aye, and See-The-Sky came back from it grim as a burial. Whatever he saw in you, he's told Big Circle and nobody else. Me, I'd keep the great train spirit's name out of my mouth, if I were you. It's not a friend to you.
+39 [N] Word's gone round the fires! You killed the king of the shining ones. The wound he laired beside still bleeds its light, mind. That's where the rest of them crawl from.
+40 [N] You buried the wound itself? Ha! Then the shining ones are finished, and I'll be telling that tale at fires from here to the Reavers.
+450 [P] The ghouls on the top floor are dead. See-The-Sky isn't here to hear it.
+451 [N] All of them? The gamblers who rot up there? It should be See-The-Sky blessing you for this, and he's gone where no telling reaches. So I'll say it for him, plainer than he would have. The tribe owes you. The Iron Rivers count you a friend.
+452 [Pd] Bad dead men up top? Me kill all.
+453 [P] There's more I'd ask.
+454 [Pd] Iron people mad at you? Me carry sorry-thing!
+455 [Pd] Me see iron people! Big trucks!
+9898 [Pd] You shut mouth, tribe-man. [Leave]
+7100 [P] Enough campfire stories, old man.
+7101 [P] Slavers *and* glowing bugs? That's your problem.
+7102 [N] Ours, aye. You're standing in the middle of it, though. Slavers don't ask whose problem you are before the chains go on.
+7103 [P] Not my fight. [Leave]
+7104 [P] So you wander off and let the women do all the work, you lazy bum?
+7105 [N] Let them? Ha! Ask the women who does the work here, and duck. I come home with full packs. Keep that tongue sheathed in my tribe's house.
+7106 [P] Keep your stories.
+7107 [P] Carry your mail? Do I look like a brahmin?
+7108 [P] You ran like a coward. Fix it yourself.
+7109 [N] Coward, aye. I've called myself worse on the long walk home. It mends nothing, from my mouth or yours.
+7300 [P] How would I drive him off?
+7301 [P] Could his own men be turned?
+7302 [N] Steal the proof he leads without right, and I figure his own men will turn on him.
+7303 [P] Could I talk him out of it?
+7304 [N] Break his will with hard words 'til he crawls back to his masters in the north.
+7305 [P] What if I just kill them all?
+7306 [N] Then put them all in the dirt! Twin Gor and his fighters would gladly join you in that.
+7307 [P] Hm, is there a quieter way?
+7308 [N] Foul their water, so they sicken and flee.
+7309 [P] Is Denter afraid of anything?
+7310 [P] Where does the north one run?
+7311 [+/N] North, the way the beast fled, toward the mountains and the dead men's country.
+7312 [P] And the south?
+7313 [+/N] South, to the burned lands and the coal-town that still smokes.
+7314 [P] And the east?
+7315 [+/N] East! My own favorite road. To Dogtown's ruins, to Boulder, to strangers.
+7316 [P] And the west?
+7317 [+/N] West, the longest of them all, toward the great salt and the setting sun.
+7320 [P] How did Newton take to you?
+7321 [N] If our two tribes are ever to clasp hands, someone with a smoother tongue than mine will have to mend what I tore. Alkaya listened close to my tales. She could point the way, if you free her from that crane.
+7322 [P] Could it be mended?
+7324 [P] Where would I find these Reavers?
+7500 [P] What's this Denter like?
+7501 [N] Denter? Clever, and cornered. A bad mix in a man. Drive him off and my people can breathe again.
+7502 [P] Split in two?
+7503 [N] Aye, in two. Big Circle's half is trapped up here with me. Little Circle's half made it out to the warehouses. Clear the tunnel, and we're whole again.
+7504 [P] How do I clear them out?
+7505 [P] What's waiting out there?
+7506 [N] I've seen the biggest of them squatting there. A scorpion the size of a brahmin! King of them all.
+7507 [P] Can you show me the way?
+### cjlucky17 |  =  | пол по прототипу: ?
+100 [D] You see a dead rail grinder.
+101 [D] You see Lucky 17 with her diesel idling, ready to ride.
+102 [D] It's Aldo's pride: a rail grinder with a big 17 on the cab. Dead, but she could go far.
+200 [D] You climb up into Lucky 17's cab. The diesel coughs and rumbles to life, and the old girl rolls out onto the rails.
+201 [D] You bolt the traction controller into Lucky 17's cabinet and wire it to her motors. The diesel coughs, then rumbles on. Lucky 17 lives.
+202 [D] Lucky 17 is dead. Her traction controller, the box that feeds power to her motors, is burnt to slag. You'd need another one, and a dead engine in some old rail yard might still have a good one. Or you could rebuild hers from scrap... but that'd take a genius with a wrench.
+203 [D] You've no controller, so you rebuild Lucky 17's burnt-out one by hand, with rewound coils and contacts scrounged from Sig's shack. The diesel coughs, then rumbles evenly. Lucky 17 lives.
+204 [D] The shed is empty. Lucky 17 is somewhere else on the line. A radio can call her in.
+205 [D] The shed is empty. Lucky 17 is out on a freight run, and she won't be back until it's done.
+206 [D] Lucky 17's tank is bone dry. She won't go anywhere without diesel, and nobody has refined any since the war... unless the old refinery at Fort Damnation still runs.
+207 [D] Her tank is bone dry, though. She won't go anywhere without diesel, and nobody has refined any since the war... unless the old refinery at Fort Damnation still runs.
+208 [D] Lucky 17's tank is full. There's no room for more.
+210 [D] Fuel won't help her yet. Lucky 17 needs a working traction controller first.
+### cjnumbers |  =  | пол по прототипу: ?
+100 [D] You see the numbers-station receiver.
+101 [D] You see a jury-rigged receiver wired into the surveillance suite. Its red light pulses.
+102 [D] You thumb the dial and the set crackles awake. A woman's flat voice is reading numbers, in Chinese. Lacey will want to hear of this.
+103 [D] The receiver drones its endless numbers into the dead air, patient as the grave.
+### cjopen |  =  | пол по прототипу: ?
+100 [F] Circle Junction was once a rail town where the lines crossed.
+101 [F] Two days gone, Caesar's Legion came in on foot and drove the Iron Rivers tribe off in chains.
+102 [F] Then a train they could not hold, the General, tore through the slaver camp. It swung about on the great turntable and ran away to the northwest. The Legion ran after it on foot.
+103 [F] [An hour behind it, a second train, El Loco, plowed into the wreckage and split open along its spine.]
+104 [F] [Something of steel and many legs climbed out and went west along the rails. The slavers left were too afraid to follow.]
+105 [F] [Now a handful of wounded hold the ring, and wait. You have walked in on the aftermath.]
+### cjprocul |  =  | пол по прототипу: м
+100 [D] You see a wiry Legionary surrounded by supply crates.
+101 [D] You see Proculeius, the Legion quartermaster.
+102 [D] You see a grease-marked Legionary who moves among the crates like a lifelong mechanic.
+9 [?] Should've known a wanderer'd be trouble. Fine. I've fought worse than you and I'm still standing!
+10 [N] Fuck off, ghoul. The minute the Optio gives the order, you're dead, just like all good corpses should be.
+11 [N] I'm the Quartermaster round here. That means I take care of the unit's gear - some of which will be put through your head if you get any funny ideas.
+12 [N] Oh, we got a proper wise-guy. Listen, sludge-face, it's only my orders that stop me from putting you out of your misery. I repeat, fuck off.
+13 [N] Rot's got into the brain-case, huh? Let me help you out. Fuck off is that way.
+14 [N] Ave. What's your business?
+15 [N] I'm quartermaster with this expedition. Optio Denter has the command - I don't have the authority to speak to outsiders about our mission.
+16 [N] You're either stupid or naive to flap your mouth at a Legion soldier. Keep that up and let the Optio hear you do it. See how long you last.
+17 [N] For every half-assed attempt at comedy, I'm going to imagine the nails being driven in during your crucifixion. You just go right ahead.
+18 [N] Oh shit, a retard. Where did you wander in from? You're not one of the tribals.
+19 [N] Prisoners? That's our business. Look, I don't know what you mean, but go look somewhere else. We're busy with our own shit.
+20 [N] The fuck?! A super mutant? You lost or something?
+21 [N] I'm the Quartermaster around here. That means I take care of the unit's gear - some of which will be put through your head if you get any funny ideas.
+22 [N] Trust me, the Legion has put down enough of your kind in its time.
+23 [N] We're in the business of making prisoners and those we make don't get lost.
+24 [N] You with the tribals? NCR? Or just too dumb to be scared?
+25 [N] Just go be a big, dumb, green lump somewhere else, before you get yourself killed. By us.
+40 [N] What, you got something else?
+41 [N] Ave, stranger. You've impressed the Optio, and trust me, that's not easy. What can I do for you?
+42 [N] You want to point that ugly mug somewhere else?
+43 [N] If the Optio can stomach doing business with you, so can I. What do you want?
+44 [N] How about you just try?
+45 [N] And waste more time? No. Get lost.
+46 [N] I might have something I can spare, even for the likes of you. Don't expect fucking charity, though.
+47 [N] Now is there any chance you'll get out of my face?
+48 [N] Sure, I'll trade some of our spare gear. I'll even give you a reasonable price. A friend of the Legion, and all that.
+49 [N] Anything else?
+50 [F/N] You are pushing your luck, mutant. Back the fuck off.
+51 [N] What could a drooling half-wit like you have to offer? There must be a tribal around here who'll sell you some beads or something.
+52 [N] Water. And no, I'm not about to trade that to you. Legion use only.
+60 [+/N] The Optio's fee.
+61 [+/N] caps for pointing at a hole in the ground. Nice work if you can get it. Now beat it.
+62 [?] Fee's paid. Don't come asking twice.
+70 [N] Wasn't born to it. I was a raider. Red Lake Snappers. The Legion crushed us, and I talked my way off the killing-line by fixing their fucking wagons.
+71 [N] They called me Oily Rag and kept me in chains a good while for the privilege. Laugh and I'll rearrange your teeth.
+72 [N] The Ash Fork Bastards killed my father, back when I was still Grint. Years on, the Legion wiped them out with me standing in the line. They never even knew my face. The Legion handed me that. After that, chains or no chains, this was my tribe.
+73 [N] Zealot? Fuck no. I've seen Flagstaff. Clean water, full bellies, no-one dragging you to a cross for looking sideways. That's what all this marching's for. Serve long enough, stay alive, retire soft. Tell the true believers I said so and I'll tell them you're a liar.
+74 [N] Heard that one before. Mostly from men I outlived. It's Proculeius.
+30 [N] The tribals we took in the raid? You want a coffle walked north to the science-men in that dome. Standing order. Stock's stock. Make me an offer worth the paperwork.
+31 [N] Done. They march out with the next patrol. What the dome wants them for, I don't ask, and you'd do well not to tell me.
+32 [N] Caps first. The Legion doesn't run credit, and I don't run charity.
+400 [+/F] Everything counted, everything logged. That's the job.
+401 [?] One day. Flagstaff. Clean sheets. One day.
+402 [?] Oily Rag. Heard it. Don't care. Much.
+403 [?] These wagons wouldn't run a mile without me.
+404 [?] Stay alive, stay useful. That's all there is to it.
+405 [?] Denter's wound tight as a spring lately. Can't blame him.
+410 [+/F] One slip. Just one. I'll make it look like an accident.
+411 [?] You're filth, but not my problem.
+412 [?] I'd gut you if orders let me.
+413 [?] Keep talking. See how far that gets you.
+414 [?] Another word and I see if I've got a muzzle in stock.
+415 [?] You're not Legion. You're tolerated. Barely.
+416 [?] Touch anything, and I'll count it as sabotage.
+200 [P] I mean no harm, I just want to know what you do here.
+201 [P] Funny, you strike me as someone who could use a nice, long dirt-nap himself.
+202 [Pd] Me used to be man. Now... uh... me forget.
+203 [Pd] Me used to be woman. Now... uh... me forget.
+204 [P] Does that mean you'll trade with me?
+205 [P] Do you want to rethink those words, little man?
+206 [P] I can take a hint. [Leave]
+207 [P] I see your fuck off and raise you a fuck you.
+208 [P] Fine. [Leave]
+209 [Pd] GRAGH!
+210 [Pd] Gragh. [Leave]
+211 [P] Hi, I'm <DUDENAME>. I was about to ask you the same thing.
+212 [P] Minding my own business, that's what.
+213 [Pd] Bitness?
+214 [P] Does that mean you have stuff to trade?
+215 [P] What's in the tank?
+216 [P] I leave you to it. [Leave]
+217 [P] So if I carry on out of earshot of your precious Optio, what are you going to do?
+218 [P] Whatever. Like you, it wasn't important. [Leave]
+219 [P] Try imagining anything with your brains splattered over the ground.
+220 [P] You're not worth the effort. [Leave]
+221 [Pd] Me look for priz-ners.
+222 [Pd] Me not ree-tard! Me smash nasty man!
+223 [Pd] Okay. [Leave]
+224 [P] I get that a lot. May I ask who you are?
+225 [P] Not at all, although I'm looking for some lost prisoners.
+226 [P] Don't gawp too much or your eyes will fall out, little man.
+227 [Pd] Not lost, so sumthin'.
+228 [Pd] Yah, lost.
+229 [P] Does that mean you can trade with me?
+234 [P] I doubt you've got the walk to back up that talk.
+235 [P] Nothing like a friendly welcome. See you around. [Leave]
+236 [P] Time for some payback, in that case.
+237 [P] I'm not listening to this bigotry. [Leave]
+238 [P] May I ask who you are?
+239 [P] I'm with me. That's all I need to take care of the likes of you.
+240 [P] I haven't got time for this shit. [Leave]
+241 [Pd] You no do kill on me! Me kill you!
+242 [Pd] Aww. [Leave]
+243 [P] Can we trade?
+244 [Pd] Trade?
+245 [P] Never mind. [Leave]
+246 [Pd] Mung. [Leave]
+247 [P] Will you trade with me?
+248 [Pd] Hmm. [Leave]
+249 [Pd] Ouch. [Leave]
+250 [P] Forget it. [Leave]
+251 [Pd] Not talk with nasty man. [Leave]
+252 [P] The word 'try' implies a challenge, which you aren't.
+253 [P] I was just joking. Can we talk about something else?
+254 [P] The only thing getting wasted is you, soldier boy.
+255 [P/Pd] [Trade]
+256 [P] That'll do for now. [Leave]
+257 [Pd] Blegh. [Leave]
+258 [P] How about instead of trading for your stuff, I just take it?
+259 [P] Suit yourself. [Leave]
+260 [Pd] Whuh. [Leave]
+261 [Pd] Eat this!
+262 [Pd] Ugh. [Leave]
+263 [P] Can we trade for something else?
+264 [P] How about I just take it?
+270 [P] Optio Denter says you owe me a fee for the Trough.
+271 [P] How does a man like you end up quartermaster for the Legion?
+272 [P] What did the Legion do with you?
+273 [P] What made you stay with the people who chained you?
+274 [P] You don't sound like the usual Legion zealot.
+275 [P] Oily Rag. Suits you.
+276 [P] Let me ask you something else.
+230 [P] Your outfit took slaves from this place. I know men up north who'd buy a coffle.
+231 [P] A coffle, then. Fresh stock for the dome. [Pay 1000 caps]
+232 [P] [You don't have the caps.] Another time.
+233 [P] On second thought, not today.
+9899 [Pd] Me go now.
+399 [P] [Leave]
+277 [Pd] Wot in big tank?
+### cjraider |  =  | пол по прототипу: ?
+200 [F] For the Iron Rivers! Leave none standing!
+201 [F] No more chains!
+202 [F] For the tribe!
+203 [F] Slaver scum!
+204 [F] The turntable belongs to the Iron Rivers again.
+### cjrecord |  =  | пол по прототипу: ?
+101 [D] You have already played the flight recorder into your Pip-Boy.
+102 [D] You plug the flight recorder into your Pip-Boy and play back the last minutes of the Athena Dawn.
+### cjseesky |  =  | пол по прототипу: м
+100 [D] You see a still, watchful tribal.
+101 [D] You see See-The-Sky, the Iron Rivers' shaman.
+102 [D] He's a wiry tribal among drying herbs and clay pots, his gaze level and dry.
+9 [?] Foolish one! Even a healer knows where the arteries run.
+10 [N] You again. The herb-road showed me your shadow once. Did you think I'd forget the shape of it?
+11 [N] There's killing about you, and the wrong colors. What do you want? Speak plainly, and briefly.
+12 [N] Peace, traveller. Your thoughts are few and clear, like a child's. There's a kind of wisdom in that. Don't let anyone tell you different.
+13 [N] Ah! The one who walked the herb-road returns. The sky sits wider in your eyes now. What is it you need?
+14 [N] Welcome, traveller! The tribe speaks well of you. Sit. I'm See-The-Sky, and I've always time for a good soul.
+15 [N] I'm See-The-Sky, the one who tends the tribe's spirit. And when the bones break, rather less well than Le Cheete tends the body. What do you seek?
+29316 [N] Hm. The tribe's spirit is troubled by you. Whatever shadow you bring, do not spill it in my lodge! Speak, and be brief.
+20 [N] Who am I? My parents named me Ahanu. As a boy I stole the forbidden herbs. The visions came, some beautiful, some full of fire and chains. Old Bones-of-Iron, the shaman before me, saw the gift in that where others saw only the crime.
+21 [N] One day he took me to where two rails cross, and we rode the herb-road together one last time. He told me he would not be coming back from it. // As the northern lights spread over us, his last words were, "do you see the sky?" I buried him at dawn and took my name from them.
+22 [N] I've no magic for it, whatever the young ones believe. But bring me a broc flower and a xander root. I'll grind you a healing powder that works well enough.
+23 [N] [He grinds the flower and the root together with a little water.] There. Eat it when the pain gets bad. Bring me more when you find it, and I'll do the same for you.
+24 [N] Again? You've already walked it. A soul rides that road but once with me. Keep what you saw. Let it change you slow.
+25 [N] No. I walked it beside you once, and I did not care for the company I found there. That road is closed to you now.
+26 [N] The herb shows a soul its own true shape. Not every soul cares for the looking. Are you willing? Then sit. Breathe when I tell you to breathe.
+27 [N] [He presses a bitter paste to your tongue.] Breathe, he says. Breathe, and let the herb-road open under you. ...Slowly, the old hotel walls begin to breathe along with you.
+28 [N] Well, traveller? What did you see out there?
+29 [N] Yes. You saw truly, and you spoke it truly. The great train spirit walked a little way beside you today. A soul that's felt that on its skin can make other souls feel it too. Remember that, when hard men need moving off a hard course.
+30 [N] Light. Good. The spirit is kind to you, then. Take its blessing with you. Speak in its name, and men will stop and listen.
+31 [N] No. I rode that road right beside you. I saw what coils in you, where the light ought to be. I'll speak to Big Circle before the sun sets. He will hear of it. Now get out of my sight!
+700 [F] Slow, turning colors appear before your eyes.
+701 [F] Shapes move at the edge of your sight. Time folds over on itself.
+702 [F] Fire and chains rise up out of the deep...
+703 [F] ...and behind them something vast, and unafraid.
+704 [F] A train of cold light runs out past the end of the world. For a while it keeps pace beside you, watching.
+705 [F] By degrees the world settles back into its ordinary skin. See-The-Sky sits there, watching you closely, waiting.
+32 [N] Sicken them? The herbs are for opening minds, not closing throats. But the Caesar-men would put us all in chains... Take this. A pinch in their water-barrels, and they'll be too sick to hold a spear, let alone a slave.
+33 [N] Poison? I don't know you near well enough to put death in your hand. Earn a little more of my trust first. Walk the herb-road with me, perhaps.
+34 [N] See that you do. And See-The-Sky was never here.
+35 [N] Dangerous? It can be. I must take it with every warrior who comes of age. Each time, the walk back to the ordinary world is a little harder. There's but one antidote.
+36 [N] I did. Behind all the fire and the chains, the cosmos is still somehow smiling. We must be cruel to ourselves, sometimes, to learn what true compassion really is.
+37 [N] Exactly.
+50 [N] The top floor. The frightened ones say evil spirits walk up there. Spirits? No. Worse. The night the sky burned, a whole hall of ancients were gambling up there. The poison light made rotted, mindless things of them.
+400 [+/F] Hmm. What does the smoke say? Nothing good about the days ahead.
+401 [?] Breathe. Just breathe.
+402 [?] The young ones think wisdom comes only with grey hair. Ha!
+403 [?] The souls I walk beside, I carry a little of forever.
+404 [?] The sky is always there, behind the roof of the world.
+405 [?] Le Cheete mends bone. I mend the thing inside the bone.
+406 [?] The herb grows scarce. I must ration the coming-of-age walks.
+407 [?] Do you see it? No. Not yet. But you might.
+420 [+/F] We're done, you and I.
+421 [?] Go and trouble the sky elsewhere.
+422 [?] I've nothing left for you.
+423 [?] Leave a healer his peace.
+424 [?] No.
+425 [?] Walk away.
+200 [Pd] Hoo you?
+201 [Pd] Me hurt. You fix?
+202 [Pd] Me try funny plant wid you?
+203 [P] Who are you?
+204 [P] Can you heal me?
+205 [P] Would your herbs show me anything, if I tried them?
+206 [P] Could your herbs sicken the slavers who foul this town?
+207 [P] Is the herb you use dangerous?
+208 [P] Did you ever see anything good in your visions?
+209 [P] How did you come to be called 'See-The-Sky'?
+210 [P] I have both a broc flower and a xander root right here.
+211 [P] I've more herbs. Make me another.
+212 [P] Yeah, I'm ready. Let's walk the herb-road.
+213 [P] First, is it dangerous?
+214 [P] [More]
+215 [P] I saw that behind all the horror, the cosmos is still somehow... smiling. [Tell the truth.]
+216 [P] I saw darkness, but I looked through it, and I wasn't afraid. [Tell the truth.]
+217 [P] I saw the tribe made whole and glorious. Nothing but light.
+218 [P] I'll use it well, shaman.
+219 [P] Hm, cruel to others, you mean? Or to ourselves?
+220 [P] Is there anything in this hotel your people fear?
+221 [P] I'll clear the top floor for you.
+227 [P] What are those rotted things on the hotel's top floor?
+399 [P] Walk in peace. [Leave]
+29001 [D] You walked the spirit journey with See-The-Sky.
+500 [N] A lie! And a clumsy one, offered to a man who tends lies for his living. You would paint 'nothing but light' over what I saw coiled in you? And you reckon me too dull to tell the brush from the truth. That was the worst thing you could have done, wanderer.
+501 [P] [Continue]
+432 [P] Hecate's plagues, barren wombs, fevered young, fall on tribe after tribe. Why never on the Iron Rivers?
+430 [N] Why? Because we never opened the door to her. The tribes Hecate "blesses" take in her Daughters. Then it leaves them alone with the birthing and the cook-fire. The two hearths a people cannot live without.
+431 [N] Then you have already seen it done. A goddess? No. It is a trade she offers tribe after tribe. A healer for a leash. // She gives them a Daughter to catch their children and salve their sick. Through that same hand she metes out the barren years and the fevers, and names it Heaven's judgment. We looked at that bargain and shut the door. The tribes that opened it are dying by inches, and thanking her for the knife.
+9899 [Pd] Me walk now.
+9800 [Pd] Everything go bendy. Big loud metal thing come past. Me not scared of it. It look tired.
+9801 [Pd] Me ready. Me breathe when you say.
+51 [N] You've done it, then! The frightened ones can climb again. And the ancients' rest is a mercy. The tribe will remember your name. The Iron Rivers count you a friend.
+52 [P] Well, there's more I'd ask of you.
+222 [P] The top floor is clear. I put the ghouls down, all of them.
+60 [P] You tend more sick than one man has hands for. Could you use another healer's hands here?
+61 [N] More come to me sick than I can mend in a day. Tend them beside me, and I'll see the tribe pays you fair. No spirit-talk needed. Just careful hands.
+62 [P] Let me tend your sick.
+63 [P] Not now.
+64 [P] Another.
+29300 [N] *The tending goes better than any could hope. Fevers break, and word of your hands travels from tent to tent.* The spirits walked with you today.
+29301 [N] *You move among the sick, and where your hands pass the shadow lifts a little from them.* A good day's healing. Your skill grows.
+29302 [N] *A long, thin day. You ease what you can, but the suffering outnumber your hands.* Little to show but the doing. Still, it was done.
+29303 [N] *A rite turns wrong in your hands and a patient worsens before they mend.* The tribe marks it, and your name dims a little. Even a healer has bad days.
+29304 [N] The sick are tended for today, and your strength is spent. Rest now, and come back when they need you again.
+29305 [N] The tribe will give fairly for hands like yours.
+29306 [N] You've not yet earned the standing to set your own price. Keep at it, and the asking will come.
+29315 [P] Before I begin, what's a day's medicine worth to the tribe?
+38 [N] No. I rode the herb-road beside you, and I saw what is in you. I will not put death in those hands, whatever colors the Caesar-men wear. Find your own poison.
+7100 [P] You're just a junkie with a title.
+7101 [N] A junkie? A junkie keeps the herb for himself. I share mine, and I bury the ones it breaks. Now ask, or go.
+7102 [P] Fine. I'll ask.
+7103 [P] Sorry. I'll go.
+7104 [P] Yeah, yeah. Herbs, visions, hot rails. Wake me when you're done.
+7105 [P] Free drugs? Hell yes. Light me up, old man.
+7106 [N] Free? Nothing the herb gives is free. It shows a soul its shape. Yours, so far, is mostly mouth.
+7107 [P] Forget it. [Leave]
+7108 [P] Kill your own zombies, shaman. Smoke 'em out.
+7109 [N] Smoke them? I would rather spend a stranger than another of our young. Now you know your price to me.
+7110 [P] Then find someone else.
+7111 [P] The cosmos is smiling? Then the cosmos is high too.
+7300 [P] What did he do with you?
+7301 [N] He took me on as his Smoketender. He set me the old trials, too.
+7302 [P] What trials?
+7303 [N] The Trackwalk, blindfolded along a living rail. The Fetch, sent alone into the waste to bring back a thing I'd only ever seen in a vision. And the Iron Communion.
+7304 [P] The Iron Communion?
+7305 [N] Gripping a length of rail the sun had baked near to glowing. Holding on until it cooled in my hands. See? My palms still bear the marks of that last one.
+7306 [Pd] Old man do what with you?
+7307 [Pd] Trials? Like fights?
+7308 [Pd] Iron... what that?
+7310 [P] What antidote?
+7311 [N] Hard drink. It slams a man back down into his own skin. They tell of a boy whose trip went bad. He refused the bottle. He wanders the wastes to this day, gibbering at the sky.
+7320 [P] What do you want done about them?
+7321 [N] They'll tear apart any of ours who climbs too high. Put them down! The tribe will bless your name for it.
+7322 [P] Anything worth taking up there?
+7323 [N] Worth taking? The ancients up there had gold and trinkets aplenty, if picking over a corpse doesn't trouble you.
+7330 [P] And your own two hearths?
+7331 [N] Ours? We keep our own birth-keepers. Old women who answer to the tribe and to no goddess. No painted stranger has ever laid a hand on an Iron River mother, nor salted an Iron River pot. That is all our "immunity" is.
+223 [P] Kelvo's been stung by the glowing scorpions. Can you brew him an anti-poison?
+224 [Pd] Kelvo got stinged. You make anti-poison?
+39 [N] The shining ones. Their sting runs hot and slow. [He gives you a stoppered vial.] Already brewed. Have him drink all of it, and he'll walk again. The glow in his bones is Le Cheete's to mend, not mine.
+40 [N] Stinged. Yes. [He gives you a small vial.] Kelvo drinks it. All of it, yes? Then he walks again.
+225 [Pd] Me got flower. Me got root. Here.
+226 [Pd] Me got more. Make more?
+710 [+/F] Your arms are rails of iron. You lift the great crane, and it weighs nothing.
+711 [?] An eye opens in the sky. It sees everything you see, and further.
+712 [?] You walk for days through a storm of red dust. You never tire.
+713 [?] A sea of faces turns toward you. They are all waiting for you to speak.
+714 [?] The stars join up into wires and numbers. For one moment you understand all of it.
+715 [?] You run beside a train at full speed, and keep pace with it.
+716 [?] Three shells turn on a table. Whichever one you pick, the pea is under it.
+720 [F] ...and all of the chains run back to your own hands.
+721 [F] ...and small shadows stand at the edge of the fire. Not one of them will look at you.
+722 [F] A train of cold light runs on out past the end of the world. It thunders past you, and it does not slow.
+230 [P] I saw chains. They all ran back to my own hands. [Tell the truth.]
+231 [P] I saw small shadows by the fire. None of them would look at me. [Tell the truth.]
+232 [P] I saw a train of light. It went right past me. [Tell the truth.]
+9802 [Pd] Everything go bendy. Big loud metal thing go past. It no stop for me.
+53 [N] He is, and it's better than what the traders bring. A cup of it brings me back from the herb-road with a level head. Big Circle thinks I take two.
+228 [P] Is Forking Road keeping you in drink?

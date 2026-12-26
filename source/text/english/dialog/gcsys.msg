@@ -1,0 +1,1 @@
+{100}{}{The reactor you woke in the wreck is still climbing, and the canyon has come alive with it. Rock groans overhead. Something huge shifts in the dark below, then another. The deep is emptying itself upward, toward you. There's no quiet way out of here anymore.}

@@ -1,0 +1,631 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Brotherhood=Братство; Can=Банка; Clean=Чист; Courier=Курьер; Dave=Дэйв; Doctor=Доктор; Don't=Не пасс; Downtown=Центр города; Earth=Земля; Fast=Быстро; Frieda Van Graff=Фрида Ван Графф; Frieda=Фрида; Good=Хорош; Mallet=Киянка; Mikey=Майки; Milko=Милко; Otto=Отто; Postmaster=Почтмейстер; Prisoner=Заключённый; Quartermaster=Квартирмейстер; Rim=Колёсный диск; Runner=Скороход; Sign=Указатель; Star=Звезда; Still=Самогонный аппарат; The=Автомобиль; Well=Колодец; You=Вы
+### hdprosti | Prostitute = Проститутка | пол по прототипу: ?
+100 [D] You see a prostitute.
+150 [D] You see a... lady of the evening. Her tattered clothes are draped seductively around her body.
+151 [D] You see a prostitute. She winks at you.
+152 [D] You see a prostitute. Her eyes are like blown fuses.
+153 [D] You see a prostitute. She smells like flowers.
+154 [D] You see a prostitute. She smells like mother.
+155 [D] You see a prostitute. It is a mystery to you how her tattered rags manage to hold her breasts in.
+156 [D] You see a prostitute. She looks as if she kills her mates and eats them.
+157 [D] You see a prostitute. She is appraising you like a jeweler.
+158 [D] You see a prostitute. Her tattered clothes are draped seductively around her body.
+175 [?] Oh my... it's him.
+176 [?] You are the biggest stud in the world.
+177 [?] ::Swoons::
+178 [?] Yeah,
+179 [?] ::Claps::
+180 [?] ::Cheers::
+181 [?] Oh my... it's her.
+182 [?] You go, girl!
+183 [?] ::Gives you the thumbs up sign::
+190 [F] You couldn't pay me enough caps to get it on with you in THAT.
+195 [?] Over here,
+196 [?] Look! It's him!
+197 [?] Hey,
+198 [?] Hey, sweetie? Any openings I could fill?
+199 [?] When is your next movie coming out?
+200 [?] Mmmm-mmmm. Work it, baby.
+201 [?] What do you need ME for, Boogie Man?
+202 [?] Ooops. I dropped something in your pants. Let me get it.
+203 [?] I loved you in Great Balls for Hire.
+204 [?] I loved you in Good Will Humping.
+205 [?] I loved you in Vault Sexteen.
+206 [?] You were great in Pokeahotass.
+207 [?] Mmmmm-mmmm. How do you keep so fit?
+208 [?] Can I have your autograph? On my chest?
+209 [?] Could I act in your next movie?
+210 [?] I would never fake it for YOU,
+211 [?] Getting... weak. Can't... hold out... much longer. Must... have... sex... with you...
+212 [?] She's no star, she's just jail trash...
+213 [?] I didn't realize they allowed porn stars to get THAT fat...
+214 [?] She's fugly.
+215 [?] She has all the sex appeal of a wet paper bag...
+216 [?] Ugly as sin...
+217 [?] The way she acts, you'd think she was a hero model instead of a porn star.
+218 [?] She tries anything, I'll scar her...
+219 [?] I don't know what the Corsican Brothers SEE in her...
+220 [?] She's as talented as a rock and twice as ugly.
+221 [?] That's right, you KEEP on walking.
+222 [?] Makes me nauseous just looking at her...
+223 [?] Look at her, strutting around like that...
+224 [?] She's got a face only a brahmin could love.
+225 [?] Well, if it isn't grand Queen Turd.
+226 [?] If it ain't little miss bitchy...
+227 [?] If it ain't little-miss-porn-star...
+228 [?] Uglier than a brahmin's ass.
+229 [?] Push off! This is our area, bitch!
+230 [?] Haul your fat ass outta my sight.
+231 [?] You're as talented as my shoe.
+232 [?] Stay on this street, and we'll cut you.
+233 [?] Bitch.
+234 [?] Stuck-up whore...
+235 [?] Trash...
+236 [?] Hmphh!
+237 [?] Get outta here, yer spoiling the biz.
+238 [?] Scrawny whore.
+239 [?] Don't talk to me, bitch.
+240 [?] Go back to making your money the slow way, whore.
+241 [?] What part of 'piss off' don't you understand?
+242 [?] Speak to me again, I'll cut out your tongue.
+243 [?] Gutterslut.
+244 [?] ::Ignores you.::
+245 [?] ::Makes an obscene gesture::
+246 [?] Get outta here, "Miss Movie Star."
+247 [?] Beat it, whore.
+248 [?] You try anything, I'll scar you...
+249 [?] I don't know what the Corsican Brothers SEE in you...
+250 [?] You're as talented as a rock and twice as ugly.
+251 [?] I don't talk to TRASH like you.
+252 [?] Look at those muscles! Makes me weak...
+253 [?] Daaaamn!
+254 [?] ::Whistles::
+255 [?] He's built like a tank. Check out that barrel.
+256 [?] Check out the barrel on that tank...
+257 [?] He's all mine...
+258 [?] ::Sigh::
+259 [?] What a badass.
+260 [?] That boy makes me weak.
+261 [?] If it ain't the King of Sting...
+262 [?] He has lead in his pencil, that's for damn sure.
+263 [?] Look! It's
+265 [?] Now THERE'S some trouble I want to get into.
+266 [?] Want to jump in the ring with me, champ?
+267 [?] Wanna box, champ?
+268 [?] How's it hanging,
+269 [?] Looking for me?
+270 [?] Why don't you come around more often?
+271 [?] I got an opening you can fill.
+272 [?] Need some company,
+273 [?] You are SUCH a badass.
+274 [?] You make me weak, you know that?
+275 [?] Nice unit you got there.
+276 [?] Need someone to take care of that for you, champ?
+277 [?] Hey... watch out for Mallet. He's a real jerk. He tried to bite my ear off once.
+281 [?] She is SUCH a badass. I wish I could kick guy's asses like she does.
+282 [?] There goes one tough woman.
+283 [?] She looks so...(shivers)...dangerous.
+284 [?] She's pretty sexy.
+286 [?] He looks so...(shivers)...dangerous.
+292 [?] Hellooooo,
+296 [?] She is such a badass.
+297 [?] There goes one tough bitch.
+300 [?] My name's Easy, slaver. What's yours?
+301 [?] Hey, slaver, need some company?
+302 [?] Let me teach you some things only a woman can teach.
+303 [?] Need someone to share your bedroll, slaver?
+304 [?] Got some hot-rocks there, slaver.
+305 [?] Nasty little crotch cobra there.
+306 [?] Lookin' for some action?
+307 [?] Slaver, you ain't never had love 'til you had Downtown love.
+308 [?] Looking for a date?
+309 [?] Heard there was some trouble on the Rim...
+310 [?] Looking for some company?
+311 [?] Wanna dance?
+313 [?] Sure, I'll be one of your 'companions' for a few caps.
+314 [?] New stranger in town, looks like...
+315 [?] Wanna fly, slaver?
+316 [?] Wanna play slaver and servant?
+317 [?] Nice dill.
+318 [?] Let me cheer you up, sad clown.
+319 [?] Lose your way, slaver?
+320 [?] Got a gun you need to unload, slaver?
+321 [?] That man could melt metal.
+322 [?] Otto? I wouldn't touch him for a million caps. Make it two million.
+323 [?] Looking for a good time, slaver?
+324 [?] I like the look of your gecko, slaver.
+325 [?] That a gecko in your pocket?
+326 [?] Hey there, slaver.
+327 [?] Need a date, slaver?
+328 [?] Where's the fire, slaver?
+329 [?] Childe, let me make you a man.
+331 [?] Wanna pretend we're deathclaws in mating season?
+332 [?] Need to pop a clip, slaver?
+333 [?] Want to help a virgin lose her virginity?
+334 [?] That slaver makes my Geiger counter tick.
+335 [?] If you want me to be nice, that'll be extra.
+336 [?] [Sings.] "Let's play - master and servant. Let's play - master and servant."
+337 [?] Take a gamble on me, slaver.
+338 [?] I finally installed that padded headboard.
+339 [?] Taste of paradise'll cost you ten caps.
+340 [?] Wanna play master and servant, slaver?
+341 [?] Otto: All wax. No wick.
+342 [?] Otto's a real twister...
+343 [?] B n' D, whatever.
+344 [?] What does he expect me to do, bend down for him?
+345 [?] Need someone to yank your leash, slaver?
+346 [?] Otto still keeps coming around...
+347 [?] That Mary-Jo girl is a bed-bunny.
+348 [?] She ain't no drug reliant, she's a BONE reliant.
+349 [?] Action at Dusty's Desires is heating up...
+350 [?] Had a marathon session running away from Otto last night...
+351 [?] Looking for some TLC, slaver?
+352 [?] Been walking around the block since yesterday...
+353 [?] Like anything you see, slaver?
+354 [?] You looking for love, slaver?
+355 [?] Hey there, slaver! Come chat with me.
+356 [?] ::Whistles at you::
+357 [?] Going to be in Downtown long?
+358 [?] I hate teabags.
+359 [?] Why don't you take me back to your cage, slaver?
+360 [?] Only takes a few caps gets my attention.
+361 [?] Pure Downtown love, right here.
+362 [?] I'll give you some play.
+363 [?] I'm Filthy Slut.
+364 [?] I'm Homely Slut.
+365 [?] I'm Slutty Slut.
+366 [?] I'm Old Slut.
+367 [?] I'm Syphilis... er, Slutty Slut.
+368 [?] I'm Dirty Slut.
+369 [?] Wranglers in the dust, that's what I want.
+370 [?] I've got a friend if you want a double-header, slaver.
+371 [?] Wish Otto was gay.
+372 [?] New blood in town...
+373 [?] Still don't know why they call it Downtown...
+374 [?] Can you hammer a six-inch spike through a board with your penis?
+375 [?] I wish he'd wear a paper bag sometimes...
+376 [?] Buy a girl a drink, slaver?
+377 [?] Take a lonely lady on the town, slaver?
+378 [?] Need a friend for tonight, slaver?
+379 [?] Looking for some new merchandise, slaver?
+380 [?] Come over here, slaver, the show's about to begin...
+381 [?] I heard some of the girls killed their pimp.
+382 [?] Most beautiful woman in the wastes, right here...
+383 [?] That Otto better leave me alone.
+384 [?] Still got that bruise from the headboard...
+385 [?] Been worn out ever since that last convention...
+386 [?] I wish that trapper convention took place in some other town.
+387 [?] I felt the Earth move, but it was just the chili.
+388 [?] Make me melt.
+389 [?] He keeps it up, he's gonna bust his ticker...
+390 [?] I'll take care of you, slaver.
+391 [?] I'm a virgin. I'm just not very good at it.
+392 [?] Otto keeps trying...
+393 [?] Hey, slaver! Need a guide?
+394 [?] Otto keeps wanting freebies.
+395 [?] Need your cage rattled, slaver?
+396 [?] I hear the caravan companies are getting tense again.
+397 [?] Things are pretty slow. I wish that caravan would show.
+398 [?] So he dresses up in this deathclaw costume, then...
+399 [?] I need help getting out of this dress.
+400 [?] Zip me up? Then down again?
+401 [?] Mmm-mmm. Looks like mating season.
+402 [?] Need a friend?
+403 [?] I kicked Otto in his remaining family jewel last week.
+404 [?] Looking to go down-town, slaver?
+405 [?] They don't call me Lady Lucky for nothing.
+406 [?] Love those brahmin-flavored condoms.
+407 [?] Show a lady a good time, slaver?
+408 [?] Otto keeps pestering me. At least his MONEY'S good.
+409 [?] All you ever need is right here.
+410 [?] Looking for Eden? Right here.
+411 [?] You got the money, slaver, I got the time.
+412 [?] Can you help me? I'm looking for my lost virginity.
+413 [?] I'm a virgin, but I need the money.
+414 [?] Be gentle, it's my first time. Today.
+415 [?] Me so horny.
+416 [?] You got the craving, I got the saving.
+417 [?] Let me awaken your inner child.
+418 [?] Wanna dance, sweetheart?
+419 [?] Lookin' to stake a claim?
+420 [?] Wanna make me moan?
+421 [?] ::Purrrrr::
+422 [?] ::Rrrrrowrrr::
+423 [?] ::Blows you a kiss::
+424 [?] Wanna get together?
+425 [?] I'm not cheap, but I am on special.
+426 [?] Tying you up costs extra.
+427 [?] Where did I leave my whip?
+428 [?] Ready like a freddie.
+429 [?] I had to dress up like First Citizen Lynette last night, fer Chrissakes.
+430 [?] I was with Otto last night. For about five seconds.
+431 [?] Wish they'd come out with some drug-smelling body oils...
+432 [?] My ass is going to fall off, Otto keeps it up.
+433 [?] Damn Followers of the Apocalypse came around again...
+435 [?] I guarantee I'm better than any Pip-Boy attachment you've been using.
+436 [?] Want me to tighten your screws, slaver?
+437 [?] I'd rather be with Ralph.
+438 [?] I wish Dave was here. We could talk for hours!
+439 [?] Dave is a really nice guy. We have great conversations.
+440 [?] Mitch is sooo dreamy.
+441 [?] Well, well. Look who just rolled into town...
+442 [?] You look like someone with some time to burn.
+443 [?] Oh, boy! A tourist!
+444 [?] Biting is extra.
+445 [?] My name's Easy, slaver-girl. What's yours?
+446 [?] Hey, slaver-girl. Looking for the other woman?
+447 [?] Looking for a taste of the other side, sweetheart?
+448 [?] Need a "slave" for the evening, slaver-girl?
+449 [?] Need someone to warm your tent, slaver-girl?
+450 [?] Need someone to share your bedroll, slaver-girl?
+451 [?] Wanna dance, slaver-girl?
+452 [?] Slaver-girl, you ain't never had love 'til you had Downtown love.
+453 [?] Wanna fly, slaver-girl?
+454 [?] Lose your way, slaver-girl?
+455 [?] Looking for a good time, slaver-girl?
+456 [?] Didn't realize the slaver guild had women now...
+457 [?] Where's the fire, slaver-girl?
+458 [?] That slaver girl's pretty foxy.
+459 [?] That slaver-girl makes my Geiger counter tick.
+460 [F] I guarantee I'm better in the sack than that robot following you around.
+461 [F] Is that robot FULLY functional?
+462 [F] Is that some kind of slot machine that's following you around?
+463 [F] Is that a robo-slot machine?
+464 [F] Does your robot do tricks? Uh... magic tricks, I mean.
+465 [F] Tell me that ain't a mutant.
+466 [F] That mutant'll be extra. LOTS extra.
+467 [F] Uh-oh. Mutants. Must mean trouble.
+468 [F] That mutant is one big mutha.
+469 [F] That mutant looks like he could crush me in one hand. Hmmmnnn.
+470 [F] I wouldn't even know what to charge for a mutant.
+471 [F] Hey, Otto!
+472 [F] Otto! Honey! When are you going to come back and see lil' ol me?
+473 [F] Oooo-tto. Ooooooooo-tto.
+474 [F] Otto, who's your cute friend?
+475 [F] Otto, honey! Otto! You looking for some action?
+476 [F] Yoo-hoo! Otto!
+477 [F] I been missing you, Otto!
+478 [F] Otto, you are sooooo dreamy. Well, sort of.
+479 [F] Otto, when are you gonna see me again?
+480 [F] Can you fix my plumbing, Otto?
+481 [F] When are you gonna set me up with some of your friends, Otto?
+482 [F] Can you help me fly, Otto?
+483 [?] My name's Easy. What's yours?
+484 [?] Need a little company?
+486 [?] Need someone to warm your tent?
+487 [?] Need someone to share your bedroll?
+488 [?] Got some hot-rocks there, pal.
+491 [?] You ain't never had love 'til you had Downtown love.
+495 [?] Only sports going on in Downtown nowdays in tonsil hockey...
+497 [?] Forget the slot machines. My payoff's MUCH better.
+498 [?] I can't believe how many strippers were at the bachelor's party.
+501 [?] Wanna fly?
+502 [?] Haven't seen any caravans from Shady Sands in a while.
+505 [?] Lose your way, cowboy?
+506 [?] Got a gun you need to unload, soldier?
+508 [?] Too many streetwalkers in this town, not enough caps to go around.
+509 [?] I've been walking this street since last night...
+510 [?] Need a friend for the evening? Or just ten minutes?
+511 [?] Looking for a good time?
+512 [?] Looking to go down-town?
+513 [?] I like the look of your gecko.
+515 [?] You need a guide around town, sugah?
+516 [?] Where's the fire?
+518 [?] Sometimes the way women in this town are designed offends me.
+520 [?] That man makes my Geiger counter tick.
+521 [?] If I have to talk to you afterwards, that's extra.
+522 [?] Anything I can help you with, stranger?
+524 [?] Your friend with the bone in his nose... great gimmick.
+525 [?] Does your friend with the bone do tricks with his nose or sumthin'?
+526 [?] Maybe I should put a bone in my nose. Might attract more female customers.
+527 [?] That fella's got a bone in his nose the size of my arm. Keeee-rist.
+528 [?] I don't even want to know how that boy got that bone in his nose.
+529 [?] Is your friend with the bone in his nose in the business?
+530 [?] How much does your friend with the bone in his nose charge?
+531 [?] For thirty caps, I can make that bone in your friend's nose larger.
+532 [?] Your friend with the bone in his nose over-compensating for something?
+534 [?] Taste of paradise? Ten caps.
+536 [?] Otto's a real twister.
+539 [?] Keep thinking that saloon sign's gonna fall down...
+542 [?] I heard the Brotherhood is really not into sex.
+543 [?] Felt like I was in a marathon last night...
+544 [?] Looking for love, honey?
+545 [?] Wish Otto would move away. Far away.
+546 [?] I can do ANYTHING you want... for the right price.
+547 [?] I'm ready to go, honey. How about you?
+550 [?] Take a gamble on me, honey.
+561 [?] I've got a girlfriend if you want a double-header.
+566 [?] Buy a girl a drink?
+567 [?] Take a lonely lady on the town?
+569 [?] Come over here, honey, the show's about to begin...
+570 [?] I heard some of the girls uptown killed their pimp.
+571 [?] Hellooooo, stranger.
+575 [?] I wish those tribals would go to some other town.
+579 [?] The buzzing of the neon keeps driving me crazy...
+581 [?] To think I came from Shady Sands for this...
+582 [?] Hey, stranger! Need a guide?
+590 [?] Wanna waste some time?
+594 [?] Show a lady a good time?
+595 [?] Wish they would invent a sexual placebo for Otto.
+596 [?] Need a date?
+597 [?] Want to powwow?
+598 [?] Want to do the rain dance in my bedroom?
+599 [?] All you need is one night with me.
+600 [?] Looking for the peace treaty? Come to my bedroom.
+601 [?] You got the caps, I got the time.
+614 [?] Been up since last night...
+621 [?] Looking to pop a clip?
+629 [?] Want me to tighten your screws?
+634 [?] Well, well. Look who just rolled into town.
+637 [?] My name's Easy, girl. What's yours?
+638 [?] Hey, cutie. Looking for the other woman?
+641 [?] Girl, let me teach you some things only a WOMAN can teach.
+642 [?] Need someone to warm your tent, girl?
+643 [?] Need someone to share your bedroll, girl?
+644 [?] Wanna dance, girl?
+645 [?] Forget the slot machines, girl. My payoff's MUCH better.
+646 [?] Girl, you ain't never had love 'til you had Downtown love.
+647 [?] Wanna fly, girl?
+648 [?] Lose your way, cowgirl?
+649 [?] Got a gun you need to unload?
+650 [?] Looking for a good time, girl?
+651 [?] Looking to go down-town, girlie?
+653 [?] Where's the fire, girl?
+654 [?] That woman makes my Geiger counter tick.
+674 [?] Haven't seen any caravans from Shady Sands in a while...
+681 [?] Been walking this street since last night...
+687 [?] Need a guide around town, sugah?
+690 [?] Mmmmm-mmmmm.
+693 [?] If I have to talk to you aftewards, that's extra.
+734 [?] Helloooo, stranger.
+738 [?] Wish tribals would stop coming through here.
+742 [?] Buzzing of the neon is driving me crazy...
+818 [F] The Battalion? The Doctor? Tell me the whole story.
+819 [F] My ex-husband had soft, gentle hands.
+820 [F] They were trying to nuke us?! Good thing you wasted those bastards.
+821 [F] You are a total badass. I mean, you start from a simple prisoner\n- no offense - and go on to save the whole world. You kick ass. End of story.
+822 [F] Do you ever wonder how your life story would go if you were born a different person? Or even a whole other race?
+823 [F] Tell me everything about your fight with the Battalion...
+824 [F] Hey, if you want a freebie after saving the world, I'm sure you can talk me into it...
+825 [F] I don't know how you survived those Battalion bastards, but you are the bravest person I've\never known.
+826 [F] Pierre? Yes, he's one of my regulars.
+827 [F] Kiss me, you Battalion-busting animal.
+828 [F] I hear the triplet brothers are looking for you. They want to do a film based on your adventure.
+829 [F] We miss Major. He used to cook wonderful bread. Then he would spank us like small children.
+830 [F] Dusty's running the show the way she likes it. Dusty's Desires. Get it?
+831 [F] Good thing you're not a pervert.
+832 [F] Downtown is where the sexual gods live.
+833 [F] Some dudes get that frowny-look on their face when they hear how much I can talk.\nThey're such a sour-puss.
+834 [F] You say that Pierce served with the Battalion? And I gave that bastard for free!
+835 [?] Some woman must have broken your heart terribly for you to have retreated inside that armored suit. Let me help.
+836 [?] Look, Tin Man, if you want me to dress up, that's extra.
+837 [?] Look, pal, if you want to do it, you'll have to get outta there; the metal hurts and leaves scars.
+838 [?] Is there a trapdoor, or do you have to get out of that thing to get a handjob?
+839 [?] If you get an erection in that thing, do you bruise?
+840 [?] Looks like you brought your own condom.
+841 [?] Is that some new body condom?
+842 [?] You must really be afraid of STDs to be in that thing.
+843 [?] If you want me to have sex with you in that thing, that's extra.
+844 [?] If you want to get it on, you'll have to step outta there.
+845 [?] Will my moisture make you rust?
+846 [?] Well... okay. But no way in HELL are you going to be on top.
+847 [?] How the hell do you go to the bathroom with that thing on?
+848 [?] Am I going to need the Jaws of Life to get you outta there?
+849 [?] Is that some new kind of vibrator?
+850 [?] I think I saw this same situation in a pre-war video once.
+851 [?] Are you sure you aren't looking for a car wash?
+852 [?] Look, honey, you'll have to get outta there; the metal hurts and leaves scars.
+853 [?] Is that some new birth control device you're wearing?
+854 [?] Want to jump in the ring with me, honey? I can last at least 12 rounds.
+855 [?] Wanna box,
+856 [?] Girl, you are such a badass.
+857 [?] Wow, look at your muscles. You're tougher than a lot of men I know. And I know a LOT of men.
+858 [?] How's it going,
+862 [?] Nice rack you got there.
+863 [?] Hey... watch out for the Mallet. He's a real jerk. He tried to bite my ear off once.
+864 [?] You're pretty sexy, girl, y'know that?
+866 [?] If you're looking for a little company later...
+868 [?] Hello,
+869 [?] Put in a good word with the boss for me?
+870 [?] Well, if it isn't the devilish
+871 [?] I can do ANYTHING you want... it's all for the asking.
+874 [?] Um, if you're looking for a little company later, ma'am...
+879 [?] You're a frisky slaver, aren't you?
+880 [?] Did you bring your own towelette?
+881 [?] Yes, they ARE real, and NO, you can't check.
+882 [?] Wanna wrangle, cowboy?
+883 [?] Wanna sink me with your pink torpedo?
+885 [?] Need someone to warm your tent, slaver?
+888 [?] Nasty little crotch cobra you got there, slaver.
+892 [?] Look, no free samples.
+896 [?] Wanna dance, slaver?
+899 [?] My job? I turn boys into MEN.
+901 [?] I've been in this town too long...
+902 [?] Need a friend for the evening, slaver? Or just ten minutes?
+915 [?] Oh, hello, Mr. Going... down?
+918 [?] This one guy, Milko, he wanted to know if there were any "big girls" available. Weird.
+921 [?] If you want me to stay awake afterwards, that's extra.
+922 [?] Wanna go to Where the Wild Things Are?
+925 [?] I'll fit you like a flesh tuxedo.
+926 [?] Talk about mudflaps, baby, I got 'em.
+930 [?] When in doubt, whip it out.
+941 [?] No kissing. It's the rule.
+943 [?] I can do ANYTHING you want, slaver... for the right price.
+957 [?] Say... I've got a girlfriend if you want a double-header.
+960 [?] I wish he'd wear a paper bag sometimes.
+961 [?] Buy me a drink, slaver?
+963 [?] Uh, of course I'm a woman. Just ignore the Adam's apple.
+968 [?] Been worn out ever since that last trapper convention.
+969 [?] I wish trapper convention took place in some other town.
+970 [?] You could melt metal, you know that?
+974 [?] Need a guide around town, slaver?
+975 [?] Whoa. THAT'LL cost extra.
+982 [?] Sorry, what were you saying? I was too busy staring at your ass.
+988 [?] Of COURSE I love those brahmin-flavored condoms. Yum.
+992 [?] Slaver, all you need is one night with me.
+994 [?] You got the caps, slaver, I got the time.
+1001 [?] I'm just doing this to pay for college.
+1002 [?] Look, for the last time, I don't want to dress up as the "Vault Dweller."
+1007 [?] Stop tickling me.
+1021 [?] You make my Geiger counter tick.
+1030 [?] I need fifty dollars to make you holler.
+1032 [?] Need someone to yank your leash, slaver-girl?
+1033 [?] Why don't you take me back to your cage, slaver-girl?
+1034 [?] Hey, slaver. Looking for the other woman?
+1036 [?] Need your cage rattled, slaver-girl?
+1037 [?] Feeling experimental, slaver-girl? Prove it.
+1038 [?] Wanna take a walk on the wild side, slaver-girl?
+1039 [?] Need someone to share your tent, slaver-girl?
+1041 [?] Got some nice curves there, slaver-girl.
+1044 [?] My job? I turn boys into *men.* I don't really know what I turn women into, but I'd like to find out.
+1047 [?] Need a date, slaver-girl?
+1049 [?] You make my Geiger counter tick, slaver-girl.
+1051 [?] A little frisky, eh?
+1053 [?] Yes, they ARE real.
+1055 [?] Piss off, ass-for-brains.
+1087 [?] You got the money, I got the time.
+1136 [?] Buy me a drink?
+1149 [?] Need a guide around town?
+1150 [?] *Whoa.* That'll cost extra.
+1161 [?] Of *course* I love those brahmin-flavored condoms. Yum.
+1177 [?] Look, for the last time, I'm not going to dress up as the "Vault Dweller."
+1211 [?] Need someone to warm your tent, honey?
+1212 [?] Need someone to share your bedroll, honey?
+1217 [?] Hey there.
+1219 [?] Looking to go down-town, girl?
+1222 [?] You got the caps, girl, I got the time.
+1238 [?] Look, I don't give free samples.
+1239 [?] Heard there's been trouble on the Rim...
+1265 [?] If you want me to stay awake after sex, that's extra.
+1269 [?] Hey there, honey.
+1270 [?] Wanna wrastle?
+1295 [?] Looking for a good time, baby?
+1297 [?] Lovin' like silver, right here.
+1313 [?] Best love in all the wastes, right here.
+1323 [?] WHOA. That'll cost extra.
+1330 [?] Sorry, what were you saying? I was too busy staring at your taut body.
+1332 [?] I kicked Otto in his family jewels last week.
+1336 [?] Nothing wrong with Otto a bullet won't cure.
+1340 [?] All you need is a night with me.
+1341 [?] Looking for Eden? Right here, honey.
+1356 [?] Getting tired of being in Downtown...
+1366 [?] Want to help me lose your virginity?
+1390 [?] Hey there?
+1393 [?] Looking for some action, sugah?
+1394 [?] Where's the fire, honey?
+1395 [?] You got the money, girl, I got the time.
+3100 [?] You see one of the Dusty's Desires girls.
+3151 [?] You see one of the Dusty's Desires girls. She winks at you.
+3152 [?] You see one of the Dusty's Desires girls. Her eyes are like blown fuses.
+3153 [?] You see one of the Dusty's Desires girls. She smells like flowers.
+3154 [?] You see one of the Dusty's Desires girls. She smells like mother.
+3155 [?] You see one of the Dusty's Desires girls. It is a mystery to you how her tattered rags manage to hold her breasts in.
+3156 [?] You see one of the Dusty's Desires girls. She looks as if she kills her mates and eats them.
+3157 [?] You see one of the Dusty's Desires girls. She is appraising you like a jeweler.
+3158 [?] You see one of the Dusty's Desires girls. Her tattered clothes are draped seductively around her body.
+3200 [F] Oh, Gawd! Oh Gawd! OhGawdohGawdohGawd... ooooooh Gaaaawd.
+3201 [F] Yes! Yes! Yeeeeeeeees YesYesYesYes YES YES YESSSSS! Now go pay the\ncashier.
+3202 [F] Hurry up. Meter's running.
+3203 [F] Need a moist towelette?
+3204 [F] Give it to me, Fr... Ni... Sco... uh, sorry what was your name again?
+3205 [F] Oh Gawd, oh Gawd, oh Gawd! NOW are we finished?
+3206 [F] Whoa. THAT'S gonna cost extra.
+3207 [F] Yes! You are Columbus, I am America!
+3208 [F] Oh, God, that was the beeest. Now get the hell offa me and pay the\ncashier.
+3209 [F] Is it in yet?
+3210 [F] Yes, you ARE the Vault Dweller. Yes, YOU found the water chip and beat\nthe MASTER. You are a HERO.
+3211 [F] You're so rugged, you're like hardened power armor.
+3212 [F] *Huff*
+3213 [F] *Puff*
+3214 [F] No, I'm NOT going to wear the Mikey Mouse ears.
+3215 [F] Yes, yes, you have "monstah balls."
+3216 [F] Yes, you ARE the Prisoner! Yes, YOU broke out of Tibbets and walked the wasteland. You are a HERO!
+2175 [?] . The one who kicked the Battalion's ass.
+2178 [?] ! Way to kick the Battalion's ass!
+2197 [?] ! Can you get me a job in the studio?
+2263 [?] ! You go, stud!
+2264 [?] kicks so much ass, you'd think he was a boot in another life.
+2278 [?] ! You go, girl!
+2280 [?] kicks so much ass, you'd think she was a boot in another life.
+2294 [?] ... over heeere, sweetie...
+2865 [?] , you big hunk o' man... what have you been up to?
+2867 [?] ! How are you?
+2868 [?] . Can I help you with...*anything?*
+2873 [?] , you little temptress... what have you been up to?
+### hdprzftr |  =  | пол по прототипу: ?
+100 [+/D] You see
+150 [D] He looks pretty run-of-the-mill.
+151 [D] Doesn't look all that tough.
+152 [D] Bet he got beat up a lot as a kid.
+200 [+/D] He looks so weak you could knock him out with a slice of pizza.
+201 [?] His jaw gleams like glass.
+202 [?] He looks as if he wouldn't last seven seconds in the ring.
+203 [?] He looks like you could knock him out with a slice of pizza.
+210 [+/D] You see a squat man with a thick square jaw. His ear looks like it has been horribly savaged.
+211 [?] His ear look like it has been horribly savaged.
+220 [D] His arms look like tree trunks.
+221 [D] Each arm looks like it could double as a tank barrel.
+222 [D] When he moves, it's like watching an ocean of muscle.
+223 [D] He's looking at your ear hungrily.
+224 [D] His face looks like a raw slab of meat.
+### hdpurif |  =  | пол по прототипу: ?
+100 [D] You see Otto's purifier. It cleans dam water enough for the fields, but not for drinking.
+101 [D] Otto's purifier runs hard under its lamps. With the new filters, its water is drinkable.
+### hdqhatch |  =  | пол по прототипу: ?
+100 [D] You see a blast hatch scraped bare by mandibles. Its lock is smashed and it's open.
+101 [D] You see a blast hatch scraped bare by mandibles. Its electronic lock glows red.
+102 [D] The hatch won't budge. The lock panel blinks red and waits for a code you don't have.
+103 [D] There's no keyway. The lock is all electronics, and a bent probe won't talk to it. An electronic lock pick might.
+104 [D] The electronic lock pick chirps through its codes against the panel. The light flicks green, and the lid grinds back into its housing.
+105 [D] The electronic lock pick runs through its codes until it's hot to the touch. The panel stays red.
+106 [D] The blast hatch shrugs it off. It was built to take a lot worse.
+### hdquartr | Quartermaster = Квартирмейстер | пол по прототипу: ?
+100 [D] This person is responsible for administering barracks and looking after supplies.
+101 [D] You see the Quartermaster.
+102 [D] She seems busy.
+105 [D] You delivered Frieda's message to the Quartermaster.
+200 [N] Not now, I'm swamped. One Quartermaster, a whole army asking for stuff.
+201 [P] Excuse me, Frieda Van Graff wants you to know that your shipment has arrived.
+202 [Pd] Ummm... Frida tells ship is here.
+203 [P] [Let her get back to work.]
+230 [N] About time! Thanks. Can't pay you for the trouble, but here, take this old trinket. Might be worth something.
+231 [P] Umm, thank you.
+232 [Pd] Hyugh!
+240 [N] Not now, I'm swamped... Huh. Size triple-X in everything, and we don't stock it. Nothing here fits you. One Quartermaster, a whole army asking for stuff.
+241 [N] Not now, I'm swamped. A ghoul? Fine. Your caps spend like anybody's. But it's one Quartermaster, a whole army asking for stuff.
+300 [N] Dispatch is short of legs. Simple work. You take a sealed pouch, you walk it where I say, and you don't open it. Hand it to my contact at the far end and you get paid on the spot. Fast and clean pays best. Slow or jumped pays less. Want on the rolls?
+301 [P] Sign me on as a runner.
+302 [P] No, not my line of work.
+303 [N] You've already got one of my pouches. One run at a time. Go deliver it.
+304 [P] Sorry, I'm dropping this run.
+305 [P] How does dispatch work, exactly?
+306 [N] Rack's full and the roads are open. Pick your run.
+307 [P] I need a run.
+308 [P] I have the rank for it. I'd like a sealed run, the quiet kind.
+309 [?] Close my depot down.
+310 [N] Runner. That's you now, and that's what the book says. Don't make me scratch it out.
+311 [P] Understood.
+312 [N] Three pouches, three roads, and they've all got a due date. Beat it and dispatch pays extra. Miss it and the pay drops every day it sits in your pack. Which road?
+313 [P] Jericho. The long haul, thirty days.
+314 [?] New Canaan. Twenty-six days.
+315 [P] Circle Junction. Twenty-four days, the short one.
+316 [N] [A sealed pouch slides across, and the ledger gets a mark.] Into my contact's hand. That's when you get paid, not before. And don't open it.
+317 [N] You don't know the roads well enough for that haul yet. I've buried runners who didn't either. Learn the country first.
+318 [N] Can't give you that one now. Clear what you're carrying first.
+319 [N] Struck off. You carry nothing, you're owed nothing. Don't make a habit of it.
+320 [?] Then the Dam gives you a depot of your own. Other runners work out of it, and every pouch through it leaves you a cut, whether you're standing there or halfway to Jericho. Come collect whenever.
+321 [?] Shut down. The pouches go around you now.
+322 [P] Any work for a runner?
+323 [N] Four grades in the book. A Runner walks what he's handed. A Courier gets the important stuff. An Express Rider takes the long roads nobody else wants. A Postmaster carries the sealed runs, past eyes that'd stop 'em. Everybody starts at the bottom.
+326 [N] [A heavy pouch slides across.] ... [Later:] Clean as glass! Nobody laid a hand on it, and the buyer paid full price. You've got a gift for the quiet roads.
+327 [N] [The sealed pouch changes hands.] ... [Later:] Through and clear, nobody the wiser. Want another?
+328 [N] [The sealed pouch changes hands.] ... [Later:] Closer than I like. You talked your way past, but the buyer heard about the scare and cut his end. Still, delivered's delivered.
+329 [N] [The sealed pouch changes hands.] ... [Later:] They had you at the line. You're damn lucky you're standing here. The bond's gone, and word of a courier who got pinched travels faster than any pouch. Do better.
+330 [N] Sealed runs need a bond up front. Caps that say you're good for it if it goes wrong. Come back when your purse is heavier.
+331 [N] One sealed run a day. That's how you stay alive in this line. Come back tomorrow.
+332 [N] Sealed work's for Postmasters, not runners. Stick to the open roads till the book says different.
+324 [N] You're *overdue*. I don't give a damn what held you up. That pouch loses value every day it sits in your pack. Walk faster.
+325 [N] That pouch is due today. Still time, if you quit standing here talking to me.
+7100 [P] Errand runner? Do I look like a mule?
+7101 [N] You look like legs, and legs are what dispatch is short of. Yes or no?
+7102 [P] Weeks of walking for that pay? Forget it.

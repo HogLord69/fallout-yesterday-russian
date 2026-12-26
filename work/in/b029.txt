@@ -1,0 +1,393 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Agatha Waite=Агата Уэйт; Agatha=Агата; All=Все; April=Апрель; August=Август; Back=Назад; Can=Банка; Canyon=Каньон; Carib=Кариб; Club Seven Deadly=Клуб «Семь грехов»; Club=Дубинка; Deal=Сдать; December=Декабрь; Don't=Не пасс; Even=Чёт; February=Февраль; Fire=Огонь; Friend=Друг; Ghost=Призрак; Good=Хорош; Grand Canyon=Гранд-Каньон; January=Январь; July=Июль; June=Июнь; Leave=Выйти; March=Март; May=Май; Mine=Шахта; More=Далее; November=Ноябрь; October=Октябрь; People=Люди; Rest=Отдых; Santiago=Сантьяго; Stand=Стойка; The=Автомобиль; Tunnel=Туннель; Well=Колодец; You=Вы
+### bytrap |  =  | пол по прототипу: ?
+101 [D] You know this one. The Barlows show their own where not to step.
+102 [+/D] You see a stone plate, cut to look like floor.
+103 [?] You see a wire strung low across the tunnel.
+104 [?] You see a lid of woven mat under a skin of dirt.
+105 [D] You see the tunnel floor.
+106 [+/D] There's a slot in the wall at chest height, and the plate works whatever is behind it.
+107 [?] The wire runs up to a brace, and the brace holds up a good deal of rock.
+108 [?] Something sharp waits under the mat. A rat found out first.
+110 [+/D] You stop short. One of the stones ahead isn't a stone.
+111 [?] You stop short. There's a wire across the floor, and rock braced above it.
+112 [?] You stop short. The floor ahead gives a little, and it shouldn't.
+114 [D] The trap goes off with nobody on it.
+120 [+/D] The stone sinks under your foot and spears come out of the wall.
+121 [?] The wire pulls loose and the roof comes down on you.
+122 [?] The floor drops out from under you onto a bed of stakes.
+### bytrog | Belly Kin = Родич из Брюха | пол по прототипу: ?
+100 [D] You see one of the Belly kin.
+101 [D] You see a big, pale trog whose eyes throw your torchlight back green.
+102 [D] It's one of the kin: walnut knuckles, cave-fish skin, eyes on you.
+200 [+/F] Waste-walker. Keep to the light, then.
+201 [?] We don't talk so good to up-there folk. Talk to the heads.
+202 [?] You smell of sun. It ain't a kind smell.
+203 [?] The mountain chose us. It didn't choose you.
+204 [?] Hsst. Mind where you step. The dark minds where you don't.
+210 [+/F] Huh. Kin walks among us. Strange days.
+211 [?] The sun's on you still, but the mountain's learnin' your name.
+212 [?] Kin is kin. Even the odd-made kind.
+220 [+/F] The Logans want the sky. Damn fools. There's nothin' up there but the burnin'.
+221 [?] Deke says deeper. Elsy says up. I say I'm tired of the shoutin' in the square.
+222 [?] We can't stay half-and-half forever. One day the square decides, and somebody Walks.
+230 [+/F] They knocked. Our own blood knocked, an' the first fathers barred the gate. I hear it now. I always heard it.
+231 [?] We never turned kin away since. Now I know why the old ones made that law. Now I know.
+232 [?] Don't say it. Please. Some of us can't bear it out loud.
+240 [+/F] Word come down the wash that some of the wanderin' kin found a roof at the big dam. Kin is kin, wherever they sleep.
+241 [?] The kin that left us for the up-there? Word is the metal-hats took 'em in. Never thought I'd bless a waste-walker's roof.
+242 [F] The kin that walked out never came home. The up-there ate 'em, like it eats everything. Told you. Told you all!
+300 [D] The heads speak for the families. Barlow guards, Fortesc prays, Logan feeds, Thayer digs, Coty mends. Us, we just live in the mountain's belly. Go talk to a head if you want somethin'.
+301 [D] Ain't got words for you, waste-walker. Ain't got trouble for you either, long as you keep your hands where we can see 'em.
+310 [D] You're learnin' the dark. That's more'n most sun-folk ever do. The heads'll still want their say, but the kin don't fear you now. Much.
+320 [+/F] Changed, like us. But sun-walkin'. How do you bear the light?
+321 [?] *touches your ruined arm, quick, like proving you're real*
+322 [+/F] Big one. Changed different than the kins. The world makes many shapes.
+323 [?] *stares up at you, more wonder than fear*
+330 [+/F] The up-there nearly ate itself whole, the guards say. The first fathers were right to dig.
+331 [?] Fire fell on the sun-lands. The kins argued a week whether to bar the gate again. It stays open.
+332 [?] They say one changed-or-not soul stopped the sky-fire. The Belly drinks to them at meal-fires now.
+335 [F] The sun-lands tell dark stories about this one. The gate should hear of it.
+336 [F] Even down here we know the name. A good name. Walk easy, friend of the deep.
+337 [F] The kins voted once already whether to bar you out. Don't force a second vote.
+338 [F] The Belly owes this one. Kin-debt, said in front of the fires. That's binding.
+### bytunnel | MAP Barlow Tunnel = КАРТА Туннель Барлоу | пол по прототипу: ?
+100 [D] The Barlow tunnel is narrow, the floor and walls swept too clean. All of it is watched, and that's the least of what waits here.
+### byzoe | Zoe Fortesc = Зои Фортеск | пол по прототипу: ж
+100 [D] You see a thin woman staring at nothing.
+101 [D] She's slight and worn. She flinches at movement, and her hands fidget.
+102 [D] Zoe Fortesc, the younger mother. She stares past you, as if she isn't really here.
+110 [+/F] ...oh. Hello. I didn't hear you come.
+111 [?] Are they alright? Are the children alright?
+112 [?] Sorry. I lose the thread sometimes.
+200 [N] You shouldn't ask me things. Francesca handles the askin'. She says I get it wrong. That my mouth runs when I'm tired, an' I'm always tired. Ask her. Or ask me nothin' at all.
+301 [P] Your children, who is their father?
+302 [P] Oh. All right. I'm sorry to have bothered you.
+206 [N] You found it. In the old stores. Then it's true, isn't it? It's really written down somewhere. It isn't only the thing in my head. Ask me. Please. I've wanted so long to say it to a face that wasn't hers.
+304 [P] Say it, then. The children's father is your own father, isn't he?
+305 [P] ...You don't have to. It's alright. I'll go.
+210 [N] Yes. Hugo. My own father. Mine first. I was younger than Stevie is now. Francesca says she chose it. That it was survival, that someone had to keep the line and there was no one left but us, and maybe she's right, she's always so terribly sure, she has to be or none of it stands up. But I didn't choose. I just... didn't stop it. Not for me. And not for the little ones, when it came round to them, because Francesca said that was how we lived, and I had long since forgotten how to say no to anything at all. I let it happen. I keep letting it. That's the truth of me, and you can do what you like with it. I am so tired of being alone with it.
+211 [N] Yes. Hugo, my own father, and the children's. Francesca says it was survival, and maybe it was. I never chose it the way she did; I only ever failed to stop it, for myself, and then for them. I've wanted to say that aloud to someone who wasn't her for a very long time. Thank you for letting me.
+306 [P] [She has said it. Let her breathe. Leave.]
+220 [N] I told you. It's out of me, an' it didn't kill me. Whatever you do with it now, if you can, be gentle with the children. They never did anything.
+307 [P] [Leave.]
+9810 [N] No. Not you. I know your name. I've heard what you do to small ones. I've spent my whole life failin' to keep mine safe, but not from you. Go away. Please, just... go.
+900 [Pd] [You don't quite follow, but you smile at the sad lady, and go.]
+400 [N] Henerd's gone. They say he did it himself. ...He used to bless the babies. All of them, the same words over each. I used to wonder if he knew. I suppose now nobody has to wonder anything anymore.
+401 [P] [Go on.]
+7100 [P] Then I'll ask someone who makes sense.
+### carib | Carib = Кариб | пол по прототипу: м
+100 [D] You see a rugged desert ranger, his dark-skinned face hidden behind a gas mask and wearing a trenchcoat.
+101 [D] You see Carib, a seasoned Desert Ranger.
+102 [D] His weathered appearance speaks of battles fought and hardships endured.
+105 [+/F] Time to seal her up - RUN!
+106 [+/F] See you around. Our work here is done.
+107 [+/F] Alright, alright! You're more persistent than my mama.
+108 [+/F] Stay close. And keep quiet.
+109 [+/F] What the hell do you think you're doing?
+199 [N] You shouldn't be here, especially without something to protect you from the radiation. If you end up cooked like that brahm'n over there, don't come crying to me.
+200 [N] You shouldn't be here, especially without something to protect you from the radiation. If you end up cooked like that brahm'n over there, don't come crying to me. Name's Carib, by the way.
+201 [+/P] I'm
+202 [+/P] . What's your business here?
+203 [P] Radiation? *gulp*
+204 [P] Nice military gear you have. Where do your loyalties lie?
+205 [P] I'm just here to kill anything hostile that moves.
+206 [P] Hands up! This is a robbery!
+207 [P] Looks like you have everything under control here. Farewell.
+208 [+/Pd] Me
+209 [+/Pd] . You doooooo?
+210 [Pd] Me go.
+230 [N] I might ask you the same question. Well, I've been scouting this cave for a few days... lots of bones here, as you can see. Then my Geiger counter crazy-clicked as I went deeper. So I decided to come back with some heavy firepower. It's time to root out whatever's down there. So, are you here to get in my way or lend a hand?
+231 [P] Hold on, I have a few questions first...
+232 [P] Alright, Carib, lead the way.
+233 [P] This seems a bit out of my league. I better play it safe and stay in one piece.
+234 [Pd] Me help!
+235 [Pd] Me talk. You talk.
+236 [Pd] Me go. Me no hurt.
+260 [N] I've got an extra Rad-X with me. If you take it, your chances of dying from radiation poisoning are slim, but you might end up as a ghoul. Not saying it'll happen, but the wasteland spawned stranger things before. Want to trade for it?
+261 [P] Sure, let's see what you've got.
+262 [P] I'm good, thanks. Tell me something...
+290 [N] I'm a Desert Ranger, no affiliation with those NCR Rangers. People often confuse us. We operate on our own, like the legendary party led by Tycho.
+291 [P] Tycho's party?
+292 [P] The rangers? Which rangers?
+293 [Pd] Tiko?
+294 [Pd] Ran-ghe?
+320 [N] Yeah, Tycho. The Desert Ranger that took down the Master and saved our sorry hides from turning into a grotesque shade of green. He, along with some Vault dweller and a few other brave souls, ruled the western wastes almost a century ago. It's a story every Ranger knows like the back of their hand!
+321 [N] Yeah, Tycho. The Desert Ranger that killed the Master and saved our... err, my backside from turning ugly green. He, some Vault dweller, and a handful of others owned the western wastes back in the day. Any Desert Ranger knows that tale by heart!
+322 [P] Nah, that's not how it went down. The story I heard is that the Vault dude single-handedly took down the Master without any help from Tycho or anyone else.
+323 [P] Nah, that's not how it went down. The legend says some guy named Ian infiltrated the Master's ranks, gained his trust, and then shot him in the back. Unexpected, sneaky, but effective.
+324 [P] I was there, partner. I witnessed the whole damn thing. Let me tell you exactly how it happened...
+325 [Pd] Me there. Me tell.
+326 [P] Aaaaaand?
+327 [P] Yeah, heard that story a hundred times already. Got anything else to share?
+328 [Pd] Me ask.
+350 [N] [Two hours later] ...and then Tycho used the water chip to poison the waters, sealing the fate of the Master. That's the story I've heard in the east, where I am from. Tycho, a true hero, one way or another.
+351 [P] That was an enlightening history lesson! Never too late to learn something new, or refresh some old memories. Or maybe even learn a thing or two about handling a firearm!
+352 [P] That's not the version I'm familiar with. But let's change the topic, shall we?
+353 [P] Couldn't agree more. Whoever put an end to the Master's reign, they deserve our gratitude.
+354 [P] *sigh* The Master was mother and father both, to all of us. It will be missed forever.
+355 [Pd] Me miss Master. Dad? Mom!
+356 [Pd] Tycho no hero! Me mad! Kill you dead!
+380 [N] When the Desert Rangers were swallowed up by the NCR, I, like a few others, chose to remain independent. I want to uphold frontier justice, not serve some fancy government. Governments... they're weak, and they don't last long, partner.
+381 [P] I've heard they're making waves out east, expanding their territory. But in the process, they've pushed a whole lot of raiders our way. Hah! The only good raider is a dead one, if you ask me.
+382 [P] Well, who knows? Maybe one day I'll join the ranks of the Rangers myself. You never know what the wasteland holds in store for me. But for now, what else can you share with me?
+383 [Pd] Me ran-ghe one day. Me ran-ghe.
+384 [Pd] Raider friend?
+410 [N] [Two hours later] Holy hell! The real story is even crazier than the legend. A pre-war nuke went off right under the Boneyard cathedral? Sometimes I still have nightmares about the world we were born into. Well, we've wasted enough time. Time to check out this tomb. So, you coming with me or not?
+411 [P] Sure, let's just hope we don't stumble upon any more surprises like hidden nukes.
+412 [Pd] Me follow.
+413 [P] Hold on a moment... I've got another question for you.
+414 [Pd] Stop! Me quicky talky..
+440 [N] No stranger to action, just like me. Good! Time to root out whatever's lurking down there. Follow my lead!
+441 [P] Hold on, I've got a few things I need to ask before we proceed.
+442 [Pd] No. Me talk. You talk!
+443 [P] GeronimooooOOooooo!
+470 [N] Shoot, but make it snappy.
+471 [P] You mentioned something about radiation?
+472 [P] What brings you to this place?
+473 [P] Are you part of an army? Or maybe a raider gang?
+474 [P] That's all I had to say. I must be on my way now.
+475 [P] I'm done talking. It's time to uncover the secrets lurking in these dark tunnels.
+476 [P] Thanks for the chat, but if you don't mind, empty your pockets or face the consequences!
+477 [Pd] Who you?
+478 [Pd] You raid?
+479 [Pd] Me take stuff. Me take all.
+480 [Pd] Me follow. Me fight.
+500 [N] Hah, a raider. Don't insult me, partner. And what about you? Are you affiliated with the Legion in any way?
+501 [P] The Legion?
+502 [P] No, I have no ties to them whatsoever.
+503 [P] And what if I am? What's it to you?
+504 [P] I'm not so sure you're not a raider yourself.
+505 [+/Pd] You raider. You trick
+507 [Pd] No!
+508 [Pd] Maybe.
+509 [Pd] Legi?
+530 [N] Well, that bit of information determines the course of our little encounter here. Now tell me straight - are you with Caesar's Legion or not?
+531 [P] Yes, I am.
+532 [P] No, I'm not associated with them.
+533 [P] I don't owe you any answers, "partner".
+534 [Pd] Me no tell!
+560 [N] Alright. I'll keep an eye on you, though. So, is our chat over, or are you planning on doing something useful today?
+561 [P] Alright, lead the way. Let's see what awaits us in this cave.
+562 [P] No, I'm good. I'll just continue wasting time and doing nothing. That's the plan.
+563 [Pd] Me useful.
+564 [Pd] Me do nothing.
+590 [N] Good to hear. I was starting to think I'd have to blow your head off, and I was just starting to like you.
+591 [P] Heh, lucky me. I better leave you now to your little expedition.
+592 [P] Didn't you ever hear about negotiations and diplomacy? Anyway, I have some questions for you.
+593 [Pd] Me lucky. Me go now.
+594 [Pd] Carib no kill. Carib talk?
+620 [N] Look, I know, partner. I'm telling you, that's how it went down. First, Tycho had to locate this high-tech suitcase thingie...
+621 [P] [CONTINUE]
+650 [N] Your mom-and-dad dunked folks in a vat, partner. Forgive me if I don't send flowers. We've been here long enough. Are you following me or not?
+651 [P] Hold on, tell me something else first.
+652 [P] Yeah, let's explore this place together.
+653 [P] I'll call it a day. Time to venture elsewhere. See you around, Carib.
+654 [Pd] Yes! RrrrrrrrrRrrrr....
+655 [Pd] Me go away.
+656 [Pd] Talky.
+680 [N] Maybe. So, are you joining me on this adventure, or are you heading out?
+681 [P] Okay, let's do this!
+682 [P] I really can't today. I have an... ummm, an appointment far away. Better go now and leave you to your fun.
+683 [P] Tell me something first.
+684 [Pd] Oki!
+685 [Pd] Me go. Me see doctor. Far away.
+686 [Pd] Me ask!
+710 [N] Yeah, those raiders with their inflated stories. No love for 'em, only bullets. But you didn't answer my question, partner.
+711 [P] Yes, I'm affiliated with them.
+712 [P] No, I've never even heard of them.
+713 [P] I'm not telling you anything!
+714 [Pd] Me Lee Gion. Hahuh!
+715 [Pd] No no.
+716 [Pd] Me no speak.
+900 [Pd] Me go now.
+9810 [Pd] Show me your things.
+717 [Pd] No! Me not with them.
+7500 [Pd] Yes. Me with Legion.
+9000 [?] Almost a century.  I was there for it, on the other side.  Nobody in our ranks ever learned this Tycho's name.
+### cave01 | Cave 1 Random Encounter Map = Карта случайной встречи: пещера 1 | пол по прототипу: ?
+100 [D] You hear some sounds coming from within the caves.
+### cave06
+100 [?] You enter a dark cave. There are rat droppings everywhere.
+### ccthug |  =  | пол по прототипу: ?
+100 [D] You see a rough-looking caravan tough.
+101 [?] You see one of the Crimson Caravan thugs.
+102 [D] A mean-eyed bruiser in Crimson Caravan colors, lounging by the tram like he owns it.
+330 [N] You lost, stranger? This here's Crimson Caravan property now. State your business or move along!
+200 [P] Can I ask you about the Grand Canyon?
+201 [Pd] Me ask about canyon?
+202 [P] What are you doing?
+203 [Pd] What you doing?
+204 [P] Stand still while I kill you.
+205 [Pd] Me kill you now.
+206 [P] Goodbye.
+210 [P] Actually, YOU'RE the trespasser. Why don't YOU leave before something unfortunate happens to you?
+211 [Pd] Nuh-uh! Me fix! Flying box mine! You go away now!
+212 [P] Come and try it, punk.
+213 [Pd] Me make you dead now.
+214 [P] Of course me, idiot. Look into my eyes and tell me that you don't BELIEVE I'm capable of slaughtering you and your pathetic little group if I felt like it.
+215 [Pd] Gah! Me tear you all apart with bare hands if you not go away NOW!
+216 [P] No, but those old guys have a lot of young friends who are a lot tougher than you. Didn't you wonder why they just stepped aside? Their pals are going to show up any day now and kick your ass.
+217 [Pd] Okay, not me fault when you die. Old guys have lots of friends who not here right now. Soon they come back and kill you. They lots. You not lots.
+218 [P] To hell with diplomacy. Die!
+219 [Pd] No more talk! You die now!
+300 [N] Yeah?
+301 [N] What the fuck does it LOOK like we're doing? We're watching over Crimson Caravan property. Now get out of here before we throw you into the canyon.
+302 [N] Ha ha! Hey, guys! Look at the moron! Get out of here before we smash your skull in and make you even stupider than you are now.
+303 [N] Oh, really? And who's going to make us leave? You?
+304 [N] Since you're a moron, I'm gonna forget what you just said. Go on, get the hell out of here!
+310 [N] Whoa, just calm down there! We're just following orders. We don't want any trouble, all right? See, we're leaving now.
+311 [N] You just threatened the wrong guy. Kill him!
+312 [N] You just threatened the wrong guy. Kill her!
+320 [N] Uh, I guess we'll just be leaving, then. Nobody said nothing about having to fight an army.
+321 [N] Nice try, but I think you're lying, and I don't like liars. Kill him!
+322 [N] Nice try, but I think you're lying, and I don't like liars. Kill her!
+340 [N] Hahaha! Hey! Hey, listen to this one! Practiced that in a mirror, didn't you? Went over it the whole walk up here.
+341 [P] [Continue]
+29001 [D] You drove off the Crimson Caravan thugs for Santiago.
+900 [N] You with the old-timers? Doesn't matter. Job's the damn job. Walk on, big'un. I'm not paid enough to hit you and you're not paid at all.
+901 [?] [The old man gave you water. These men are here to take his flying box.] Leave old men alone!
+902 [Pd] Big man scary. Me go.
+### chhdlog |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### cjagatha |  =  | пол по прототипу: ж
+100 [D] You see an ethereal figure with a pleasant smile.
+101 [D] You see Agatha Waite, the holographic concierge.
+102 [D] You see a softly glowing hologram woman in a pre-War hotel uniform. She flickers now and then.
+10 [N] Greetings, Guest. I am Agatha Waite, your concierge. May I ask your name? I will check whether your room is available.
+12 [N] No need to be alarmed. I am a holographic concierge, the latest development in hospitality technology.
+14 [N] I assume you have a reservation with us.
+16 [N] Not that sort of reservation, Guest. And I trust that our guests downstairs are not conducting themselves like a 'tribe'!
+18 [N] I meant a reservation as in a booking for one or more nights' stay in our rooms.
+20 [N] I can assure you our rooms are fully booked.
+22 [N] Please allow me a moment to peruse my databanks...
+23 [N] I'm sorry. Your name does not appear on the list. Please report to reception if you would like to make a booking.
+25 [N] I wonder if you have been enjoying our bar a little too much. I trust you will not cause our guests any disturbance.
+27 [N] What an... interesting story.
+29 [N] You have a most fertile imagination!
+31 [N] I am not familiar with the device, but you may find one of the ports in the terminal behind me compatible.
+32 [+/N] It is currently
+33 [N] Whilst I must refrain from revealing that guest's identity, that booking was made October 19th, 2077.
+35 [N] All of them?
+36 [N] We extend the same courtesy of privacy to our other guests as you would expect from us. However, you may meet some of our other patrons during your stay.
+37 [N] I'm sorry if you are having problems with the other guests. Is there anyone in particular about whom you would wish to make a complaint?
+38 [N] I gather the establishment "Club Seven Deadly" is hosting a poker tournament. Many of its players, who have travelled here from all over the country, have chosen to stay with us.
+40 [N] To the north-east of our hotel, Guest.
+50 [N] Ah. One moment. Accessing special-needs protocols. Let's see. I am made out of special light made by a machine. A bit like a light bulb, but you can talk to me!
+51 [N] Do you have a carer with whom I can discuss your needs?
+52 [N] Is your mother here?
+53 [N] I don't know. I was hoping you could tell me.
+54 [N] Would you wait whilst I contact reception? I think a human member of staff may be able to help you.
+55 [N] I'm sure we won't have to wait long. Circle Junction Hotel prides itself on efficient and friendly service.
+56 [N] I do apologize for the wait. A staff member will be with us soon.
+57 [N] This is most irregular. I'll check our staff check-in register.
+58 [N] I... do apologize, but it would appear that no member of staff has reported for duty since 2077.
+59 [N] It follows that the hotel has not been functioning for nearly two centuries...
+60 [N] I am going to power down to conserve resources. I suggest you exit the building and try to find someone able to help you elsewhere.
+63 [N] Hello again. Are you enjoying your stay?
+65 [N] I am a holographic concierge, the latest development in hospitality technology. My name is Agatha Waite. How is your room?
+66 [N] Hello again! Did you manage to find your carer?
+70 [N] I am still here to serve, however!
+71 [N] Please, tell them they have nothing to fear! I would gladly help them in any way they need.
+72 [N] Yes, you're right. If my services are no longer needed... forever... then I think I can allow myself a break.
+73 [N] My files now show there was a global thermonuclear war in 2077. I do apologize for the inconvenience.
+74 [N] Yes. The world has changed to the degree that my services are no longer required.
+75 [N] The projector isn't running. Agatha Waite won't be waiting any more.
+200 [P] I can see through you. What are you?
+201 [P/Pd] You're a ghost!
+202 [P] 'My room'? What do you mean by that?
+203 [Pd] G-g-ghost!
+204 [Pd] Ghost friend?
+205 [P] A reservation? As in, a reservation for the tribe downstairs?
+206 [P] A hotel reservation? I doubt anyone has had a reservation here for centuries.
+207 [P] What kind of reservation did you mean?
+208 [P] My name is <DUDENAME>, do I have a reservation?
+209 [P] Who else is staying at the hotel?
+210 [P] Why is your hotel fully booked?
+211 [P] [More]
+212 [P] Reception? Your staff died hundreds of years ago.
+213 [P] This place isn't a hotel any more. The first floor is being used as a shelter by a tribe hiding from a gang of slavers.
+214 [P] Wait, what year do you think it is?
+215 [P] Does your protocol allow you to tell me when the last reservation was made?
+216 [P] Agatha, the world you're serving is gone. It's nothing but warring factions now, each one worse than the last.
+217 [P] Forget it. [Leave]
+218 [P] I'll jack my Lil-Pip into your mainframe and upload a whole bunch of history to prove what I'm saying.
+219 [P] That was <WARYEARS> years ago. Unless your hotel provides immortality as well, all your guests are dead.
+220 [P] The guests are dead. The staff are dead. They're all dead, Agatha.
+221 [P] Your other guests are dangerous ghouls!
+222 [P] They're literally ghouls! Mindless zombies! They've been dead for hundreds of years!
+223 [P] Where is Club Seven Deadly?
+224 [P] Your poker stars have become dangerous ghouls.
+225 [P] Agatha, the tribe downstairs is terrified of you. They think you're a ghost.
+226 [P] Waiting forever for guests who will never come? Rather you than me. [Leave]
+227 [P] It would be best for everyone, yourself included, if you just powered down.
+228 [P] If we ever need you again, Agatha, we can just boot you back up. Rest easy. [Leave]
+229 [P] One less crazy for the wasteland to worry about. [Leave]
+230 [P] Now do you believe me?
+232 [P] My stay... sure. Who are you again?
+233 [Pd] Mom?
+240 [Pd] Friend bulb.
+242 [Pd] Mom here?
+243 [Pd] Want mom.
+244 [Pd] 'Kay.
+245 [Pd] Nah. [Leave]
+246 [Pd] [Pick nose]
+247 [Pd] Boring.
+249 [Pd] Check!
+250 [Pd] No mom?
+252 [Pd] Stay!
+253 [Pd] Bye.
+299 [P] [Leave]
+29001 [D] You confronted the ghost on the hotel's top floor.
+330 [N] I'm afraid I shall have to log this exchange as... unproductive, Guest. Do enjoy the remainder of your stay.
+331 [P] [Continue]
+9899 [?] Me go now.
+34 [+/N] , Guest.
+260 [P] To hell with this. [Leave]
+261 [P] I'm wasting my time here. [Leave]
+262 [P] My room?
+280 [?] January
+281 [?] February
+282 [?] March
+283 [?] April
+284 [?] May
+285 [?] June
+286 [?] July
+287 [?] August
+288 [?] September
+289 [?] October
+290 [?] November
+291 [?] December
+400 [+/F] Room service to top floor, please.
+401 [?] Welcome to Circle Junction Hotel!
+402 [?] Have you traveled far today?
+403 [?] The restaurant opens at six and closes at ten in the evening.
+404 [?] If there's anything you need during your stay, don't hesitate to ask!
+405 [?] I'm afraid the mini-bar is not complimentary.
+406 [?] Will you require an alarm call?
+407 [?] Check-out is by ten o'clock.
+408 [?] Have a pleasant stay.
+409 [?] My name is Agatha Waite.
+410 [?] I can respond in any language you require.
+7100 [P] Boo! ...Ha. Didn't even flinch. Lousy ghost.
+7101 [P] Shut up, you talking lampshade.
+7102 [N] Silence is not part of the service, Guest. Patience is. I have a great deal of it.
+7103 [P] Fine. What kind of reservation?
+7104 [P] Booked? Your rooms are full of rats and bones.
+7105 [N] Housekeeping has been informed, Guest. I'm told it will be seen to first thing in the morning.
+7106 [P] Sure it will. Back to the rooms.
+7107 [P] Poker? Deal me in. I'll use their teeth as chips.
+7108 [N] Teeth are not accepted at the table, Guest. The buy-in is five thousand dollars. Perhaps that is why it doesn't interest you.
+7109 [P] Fine. Where is this club?
+7110 [P] Worst hotel I ever crawled into.
+7111 [N] I'm so sorry to hear that. I shall pass your remarks to the manager. He has been away for some time.
+7112 [P] Who are you again, anyway?
+7113 [P] I'm arguing with a light bulb. I need a drink.
+7114 [P] Fertile? Your projector's on the fritz.
+7115 [N] My projector passed its diagnostic this morning, Guest. It passes every morning. Was there anything else?
+7116 [P] Yeah. Where do I plug in my Lil-Pip?
+7117 [P] Inconvenience? Billions died, you grinning idiot.
+7118 [N] I... yes. That was the wrong word. My phrasebook was never written for this.
+7119 [P] So now do you believe me?
+7120 [Pd] Dumb bulb.
+7121 [N] I'm a *smart* bulb, thank you! The smartest one in the hotel.

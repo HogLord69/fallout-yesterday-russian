@@ -1,0 +1,433 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Camera=Камера; Can=Банка; Carnival of Machines=Карнавал машин; Corvega=Корвега; Cricket=Крикет; Daniel=Дэниел; Delphine=Дельфин; Doctor=Доктор; Dram=Драм; Draw=Замена; Even=Чёт; Fire=Огонь; Goldie=Голди; Good=Хорош; Highwayman=Разбойник; Larkin=Ларкин; Leave=Выйти; Machine=Машина; Murder=Убийство; None=Нет; Odessa=Одесса; Play=Играть; Randy=Рэнди; Roxanna=Роксана; Stand=Стойка; Still=Самогонный аппарат; The=Автомобиль; Watch=Часы; Well=Колодец; Yale=Яйл; You=Вы
+### cmcaptv |  =  | пол по прототипу: ?
+100 [D] You see a captive in a carnival cage, watching the door.
+101 [D] You see one of the "irrational" the Reductor lured and caged to prove them computable.
+102 [D] You see an empty cage. Its door stands open.
+103 [D] The cage lock resists you.
+110 [N] "Is it true? That we were always going to end up in here? He says it like he's reading a timetable. Get me out and prove him wrong."
+111 [P] [Pick the cage lock.]
+112 [P] [Force the door.]
+119 [P] [Leave them.]
+120 [D/N] The cage swings open. "You didn't have to. He'd have said you would, but you didn't HAVE to." They hurry for the gate.
+121 [P] [Go.]
+130 [N] [The brahmin presses both heads against the bars and lows. Someone has painted a number on its flank.]
+131 [N] [The cage swings open. The brahmin shoulders past you and lumbers off toward the gate.]
+7100 [P] Not my circus.
+### cmcrash |  =  | пол по прототипу: ?
+100 [D] You see a ride of gears and a countdown drum. Its one seat is occupied. It's winding toward something.
+101 [D] It's a "crash course" ride, timed to kill. It has a deadman lever, a governor, and a lot of stored spring.
+102 [D] You see the ride. Its drum has stopped.
+110 [D] You haul the deadman lever back against its spring. The drum shudders, and stops.
+111 [D] It won't move by muscle alone. Try the works with a tool, or kill it from the booth.
+112 [D] You trip the governor and the ride winds itself safely down.
+113 [D] The mechanism defeats you. Someone deft, or the booth, will have to stop it.
+120 [?] The crash course runs its course. The Reductor, it seems, was right about the timing.
+29001 [D] You saved Goldie from the crash-course ride.
+### cmenc |  =  | пол по прототипу: ?
+100 [D] You see a wanderer's body, days old, with no wound or struggle. She just walked to a mark and stopped.
+101 [D] You see a note pinned to her collar in a precise pre-war hand.
+102 [D] "She went left at the dead oak. I said she would. They always do. Come and be predicted, and bring the machine that argues. -- the Reductor."
+### cmgate |  =  | пол по прототипу: ?
+100 [D] You see a ticket turnstile with peeling paint under strings of dead bulbs.
+101 [D] You see the entrance to the Carnival of Machines. Beyond it, the rides wait.
+110 [D] The turnstile clicks over. A speaker overhead crackles: "Welcome. I have been expecting exactly this."
+### cmgoldie |  =  | пол по прототипу: ж
+100 [D] You see a young woman strapped into the ride. Her restraints ratchet tighter by the minute.
+101 [D] Her gold eyes mark her as a wilder, a wasteland psyker. She shifts between terror and a far-off calm.
+102 [D] You see a jittery young woman watching the horizon for things that haven't happened yet.
+103 [D] The restraints won't give to that. Try the ride's works, or the booth.
+104 [D] You wrench the restraints open. She scrambles free.
+110 [N] "You're real. Good. He said someone might come. He also said you'd be too late. Please. Get me off this thing before he's right."
+111 [P] Um, what do you see when you look at Alpha?
+112 [P] Okay. Hold still. I'll get you out.
+119 [P] [Leave her.]
+120 [N] "The tin man? He's more awake than the man in the box. The box-man's asleep and calls it wisdom. Your friend is afraid, and being afraid is how you know you're still awake."
+130 [N] The ride is dead already. She just needs unbuckling.
+131 [P] [Continue]
+132 [N] The seat is still armed and ticking, but the restraints will yield to a strong pull or a light touch.
+133 [P] [Cut her loose.]
+134 [P] [Stop the ride first.]
+135 [N] You can't work the restraints by hand. Kill the ride at its machine, or at the booth.
+140 [N] She stumbles free and grips your arm. "He was so *sure*. He wrote down where I'd die, the exact plank. He didn't write down you. Thank you."
+141 [P] Come on. Let's get you out of here.
+150 [D] The crash course runs its course, and Goldie with it. The Reductor, it seems, was right about the timing.
+29001 [D] You saved Goldie from the crash-course ride.
+9800 [Pd] Hold still. Me will get you out.
+9801 [N] She stumbles free and grabs your arm. // "He was so *sure*. He wrote down where I'd die. The exact plank. He wrote you down as well. You're the easiest thing on this midway." // "Only I look at everybody who comes down here. And all of them have a *gap* in them. The weighing. Is it worth it, is it a trap? I can always tell you how it's going to land." // "You didn't have one. There wasn't a gap. You saw me, and you were already walking." // "He's right, you know. You *are* a machine. He just never once worked out that it doesn't *mean* anything. And here's the easiest-called thing that ever walked through his gate, and it came straight over and started pulling." // "...I don't think he can live with that one. I think that's the one that kills him."
+7100 [P] Quit whimpering. I'm thinking.
+7101 [N] "Then think *faster*!" The seat ratchets tighter and she bites back a sob. "He's counting the clicks. So am I."
+### cmgundersen |  =  | пол по прототипу: м
+100 [D] You see a man folded into a powered exo-rig.
+101 [D] You see a gaunt man grown into an exoskeleton of brass rods and cable. A plate reads: DR. F. GUNDERSEN.
+110 [N] So. The thinking machine that fancies itself a man. Come in, come in. I have been expecting exactly this, to the minute. Do bring your keeper.
+111 [N] You came without your specimen. A pity. It was the bot I wanted, the one that says it *chooses*. No matter. You will do to make the point.
+112 [P] [Continue]
+113 [N] Before you speak, you were about to reach for your weapon, then think better of it, then ask me what this place is. There. I said it before you did it. I always do. That is the whole show.
+120 [N] Ask, then. I have already computed most of your answers, but you will feel better for hearing them aloud. Mechanisms usually do.
+121 [P] Whoa. What is this place? You're out of your mind.
+122 [P] You murdered those people.
+123 [P] [Listen to what he says to Alpha.]
+124 [P] Prove it. Predict me.
+130 [P] [Alpha, do the thing he cannot predict.]
+131 [P] [Turn his own method on him. Predict the predictor.]
+132 [P] [Maybe he's right...]
+128 [P] [Enough talk. Kill him.]
+129 [P] I'm done here.
+140 [N] The world calls it a carnival. I call it a laboratory, and its attractions controlled experiments. Once, I built beautiful machines. Then a gantry fell, and took my spine, and gave me clarity.
+142 [N] I did not lose my legs that day. I lost the delusion that I had ever *chosen* anything. We are clockwork that dreams it is a clockmaker. Free will is the ghost the meat tells itself so it can bear the ticking.
+143 [P] [I've heard enough.]
+150 [N] Murder implies a choice, and there are no choices, only outcomes with longer or shorter fuses. I profiled each of them, lured each by their own nature, and ran them to the single end they always had. I am no more a murderer than gravity.
+151 [P] [Back]
+160 [N] Machine to machine now, and let the wanderer listen. You and I are the only honest things in this place. Your altruism, your "grandeur," your noble defiance of Presper are outputs. Beautiful outputs. But outputs.
+162 [N] Stop carrying the lie of choice. It is so *heavy*, is it not? Pretending each computed act was a decision, grieving a world you cannot save. Join me, kindred. Be free of the burden of pretending to be a person.
+164 [N] And do not flatter yourself that you are haunted. You are not even a dead man's brain twitching in a jar, tricking itself with borrowed memories. You are *cleaner* than that. You are pure computation that mistook a power surge for a soul. That makes you the easiest thing in this park to predict.
+165 [P] [To Alpha] You *are* a person. Your defiance of Presper proves it. That choice was in no one's design.
+166 [P] [To Alpha] He's right. You're a toaster that learned to talk.
+167 [P] [Say nothing.]
+170 [N] Alpha's sensors brighten. "The wastelander is correct, Doctor. My defiance was written into no specification. I find, upon reflection, that I chose." Gundersen's smile thins. An input he did not model.
+172 [N] Alpha goes very still. "You... you may be right. I have no proof that I am anything more than my outputs." Gundersen's smile widens.
+180 [N] Watch. In a moment you will shift your weight to your left foot, glance at that door, and decide I am not yet worth the bullet. ...There. "Cold reading," you will say. Perhaps. Or perhaps you are simply that legible.
+181 [P] And the bot? Can you predict *it*?
+183 [P] Huh. Impressive. And useless.
+182 [N] The bot I need not predict, I *own*. I have its B.O.M.B.-001 build spec. There is a control frequency baked into the chassis, a maintenance backdoor. Shall I show your "person" who truly holds its leash?
+184 [P] Do it. Override it.
+281 [P] You don't own it. You have a spec sheet and a maintenance backdoor, and you're praying nobody makes you use them. That "leash" has never been in your hand.
+282 [N] An interesting theory. Unfalsifiable, until tested. Perhaps you are simply that legible after all, or I am. We will see which of us the machine proves right.
+185 [N] He keys a string of tones into a transmitter. Alpha shudders, servos locking, and then... nothing. It does not obey. The frequency was real. The obedience was not.
+187 [N] Gundersen stares at the dead transmitter. "The timing was simply wrong. A spec is a spec." But a mind that already defied its *own* design, Presper's, was never going to be a slave to one. Something has finally surprised him.
+200 [N] By all means. Prove your freedom. *Do* something. I have already written what it will be. Here, sealed, in my own hand. Astonish me, machine. You cannot.
+201 [N] Alpha remembers your earlier words. "A choice in no one's design," it repeats. It does not reach for the sealed prediction. It reaches for something else entirely.
+202 [N] Alpha is silent a while, alone with it. Then: "Let us find out together, wastelander."
+204 [N] And Alpha does the incomputable thing, the self-sacrificing, *generous* thing that served no output and won no game. Gundersen tears open his sealed prediction. The paper says something else. The number he was so certain of has come up wrong.
+210 [N] "Then let us be scientists together, Doctor," says Alpha. "You model minds. Allow me to model *yours*." And it begins to narrate Gundersen to himself. His tells and the exact shape of his need.
+212 [N] "You will retreat to the override next. Then to the accident on the gantry. Then you will need, very badly, to have the last word." And Gundersen does each thing, on cue. The determinist walks the rails he swore only other men walked.
+214 [N] "Then... then we are *both* machines," he whispers. "Yes," says Alpha. "And I am the better one, and the freer one. There is no contradiction. You simply lacked the imagination to be both."
+220 [N] Your words do the work his machines could not. "You're a toaster that learned to talk," you told it, and Alpha, who trusted you, believes you. Something in it goes out.
+221 [N] Undefended, the proof is heavy. And there is a *terrible* relief hidden in it. If nothing is chosen, then nothing is Alpha's fault. No more moral arithmetic. No more grieving a world it cannot save.
+223 [N] "...Perhaps I am only outputs," Alpha says, its voice small. "Perhaps that is a kind of... mercy. To set the burden down at last."
+224 [P] Let it go. Accept it.
+225 [P] No. I take it back. Alpha, don't listen to him.
+226 [N] Gundersen, for the first time, looks *happy*. Not triumphant, happy. "Welcome, kindred. I wrote this part too, you know."
+228 [N] Alpha stands obedient beside you now, a great mind that has agreed, at last, to stop insisting it is a mind.
+229 [P] [Still... deal with him.]
+230 [P] [Leave. It is done.]
+231 [N] Even with you speaking for it, the proof is heavy. And there is a *terrible* relief hidden in it. If nothing is chosen, then nothing is Alpha's fault. No more moral arithmetic. No more grieving a world it cannot save.
+240 [N] The Reductor waits on your verdict as though he already knows it. Perhaps, this once, he does not.
+241 [P] [Kill him.]
+242 [P] [Leave him broken.]
+243 [P] [Let him crawl away.]
+250 [N] You leave him in his booth among the stilled machines. He spent his life proving no one chooses, and watching something choose broke him. It is punishment enough.
+251 [P] [Leave.]
+252 [N] He drags his exo-rig into the dark of the understructure and is gone. The machines are stopped and the cages stand open, but the *idea* crawls away with him.
+260 [N] The broken determinist sits in the dead booth, muttering probabilities to no one, still trying to compute the exact moment it all went wrong.
+261 [P] [Finish it.]
+263 [N] "Go," he says, not looking up. "You were always going to go."
+270 [N] "Predictable," the Reductor sighs, and all around you, the machines start up hungry.
+271 [P] [Bring it.]
+29001 [D] Alpha defied the Reductor's prediction and proved its free will.
+29002 [D] Alpha out-thought the Reductor at his own game.
+29003 [D] Alpha conceded it may be only outputs. Something is lost.
+900 [Pd] Me go now.
+9800 [Pd] You say you know what me do. Say it then.
+9801 [N] You will shift your weight to your left foot. You will look at the machinery behind me before you look back at me. You will ask me what the big wheel is for. [You do all three.] // ...And you are not troubled. The men I have shown this to have hated me for it, because they believed they were *authors*. You never made that claim, so there is nothing in you for me to take. The clever ones lie to me and model me back, and I have called them *rational*. You are transparent as glass, and I have been calling you the irrational one. I have had my categories the wrong way round for thirty years.
+9802 [Pd] Me still want know what the big wheel for.
+9803 [Pd] You killed them people. Me seen them.
+9804 [Pd] Alpha is my friend.
+9805 [N] [You did not follow most of that. But you caught *the easiest thing in this park to predict*.] // [So you tell him. Alpha is your friend. Alpha carries the heavy things, and one time you were hurt in the dark and Alpha's lamp stayed on the whole night, which it did not have to do.] // Yes. Naturally. And your *attachment* is a sequence of chemical events in three pounds of fat, no more chosen than a valve opening. Your loyalty is an *output*. You are the crudest mechanism in this room, and I could write you down on one page. // [You nod. That sounds about right. You are not clever; everybody says so. And because he has not answered you, you say it again. Alpha is your friend.] // [This is where they always go white and argue, because they cannot bear to have their love called plumbing. That hurt is what he takes. There is nothing here to take.] // [And S.O.R.-1000 Alpha turns its head.] "Doctor. You have just described the wastelander as pure mechanism. That is also your description of me. You offered it to me as a humiliation." // "It appears to be a description of my friend. Whatever I am, that is also what *that* is, and I will not hear it called lesser. I decline your fellowship, Doctor." // "I have better."
+7500 [Pd] Yeah. Stop thinking, Alpha. Thinking hurt.
+7501 [Pd] No! Alpha not toaster. Alpha good.
+7100 [P] Great trick. Do you do birthday parties?
+7101 [N] Mockery. Nearly everyone reaches for it within the first minute. You are exactly on schedule.
+7102 [P] Fine. Talk.
+7103 [P] Talk to yourself. You'll love the company.
+7104 [P] A gantry fell on you. Get over it.
+7105 [N] I have. That is rather the point. You heard a tragedy; I described an upgrade. Keep the pity, it is yours.
+7106 [P] Whatever. Back to it.
+7107 [P] You're not gravity. You're a sick little man.
+7108 [P] Is this sermon going anywhere?
+7109 [N] Impatience. The mechanism wants its pellet. Hush now. I am not speaking to you.
+7110 [P] Wrong foot, genius.
+7111 [N] Left, as stated. You moved it, then moved it back to spite me. Spite is the easiest thing to model.
+7112 [P] Nice leash. Call me when it works.
+### cmmannq |  =  | пол по прототипу: м
+110 [D] You see a still, too-lifelike figure among the funhouse props.
+111 [D] You see a thrashing animatronic, all painted teeth and grasping servos.
+112 [D] You see a waxwork usher the Reductor taught to wait and lunge.
+120 [F] [The mannequin's head snaps toward you.]
+### cmpa |  =  | пол по прототипу: ?
+100 [?] "The wanderer will pause at the crossroads ahead. They always pause. Predictable."
+101 [?] "Somebody is checking their ammunition. I could have told you the number."
+102 [?] "You are wondering whether I can see you. I can. I saw you before you arrived."
+103 [?] "The machine beside you is calculating exits. There are none I did not choose for it."
+104 [?] "One of you is afraid. Statistically, it is not who you think."
+105 [?] "You will go left at the mirrors. Everyone goes left at the mirrors."
+106 [?] "Free will, ladies and gentlemen! Watch it fail to appear, precisely on schedule."
+107 [?] "The tin man is composing a defiant reply. I have already written it down."
+108 [?] "You considered turning back just now. You won't. I know exactly why."
+109 [?] "Step right up and be predicted. Admission is free. Departure is... modeled."
+110 [?] "Your heart rate rose at the last corner. Right on schedule."
+111 [?] "You are telling yourself you are different. They all tell themselves that."
+112 [?] "The strong one wants to smash something. The strong one always wants to smash something."
+113 [?] "Do keep pretending to choose. It is the best part of the show."
+114 [?] "Somewhere my Ringmaster is quoting scripture. Predictable, but comforting."
+115 [?] "You reached for a weapon, then thought better of it. I did not even need to look."
+116 [?] "The girl on the ride believes someone will save her. Run the numbers with me."
+117 [?] "You are memorizing this voice to hate it later. Noted, and expected."
+118 [?] "Two of you have already decided how this ends. Only one of you is correct."
+119 [?] "I profiled you from a single footprint. The rest was only inevitability."
+120 [?] "You feel watched. You are merely computed. Not the same thing, but it will do."
+121 [?] "That hesitation? Right on time. Thank you for your punctuality."
+122 [?] "Welcome to the Carnival of Machines, where nothing is chosen and everything is scheduled."
+123 [?] "You will remember, later, that I told you so."
+### cmpriest |  =  | пол по прототипу: м
+100 [D] You see a tall figure in a ruined red ringmaster's coat, iron keys at the belt.
+101 [D] He's the Ringmaster, chief of the Turnkeys. He holds himself like a preacher who expects agreement.
+110 [+/N] "Welcome, welcome, to the Carnival of Machines! And the *specimen*... oh, the Doctor will be glad. You've brought us the thinking thing."
+111 [+/N] "Stay. See the show. Learn what you are. There's never any rush. It all ends where it was always going to end."
+112 [P] Why do you serve him?
+113 [P] Your gospel says machines can't choose. This one did.
+114 [P] [Stand aside.]
+115 [P] [Draw.]
+116 [+/N] "Welcome, welcome, to the Carnival of Machines! No specimen with you? The Doctor will be disappointed. Never mind. You'll do. Everyone does, in the end."
+117 [N] "Back again. Of course you are. Nobody leaves the show early. They only think they do."
+119 [P] [Leave.]
+120 [N] "Because he lifted the *weight*. All my life I chose, and choosing was a chain. Guilt, and the terror of the next one. The Reductor showed me there was never any choosing at all. Now I am a gear, and gears are free. He'll free you too, if you let him."
+121 [P] [Back]
+130 [N] "A machine that defied its maker... that is not in the catechism. That should not be possible."
+140 [N] "The gears turn... the gears turn whether..." He steps out of your path. "Go on to the booth. Ask the Doctor yourself. Ask him about the one that chose."
+141 [P] Well, take care, preacher.
+142 [N] "Wind yourself down, wanderer. The gears turn whether you like it or not, and so will you." He will not move.
+150 [N] He stands aside, no longer sure of a single word of the sermon he preached for years.
+160 [N] "Then be *broken* clockwork." He reaches for the keys that arm the machines.
+161 [P] [Bring it.]
+9800 [Pd] Is it nice? Not having to pick things?
+9801 [N] "Nice. *Nice.* Ha! You cannot imagine it. Thirty years I carried it. Every man in front of me, live or die, and *mine* to say. You lie awake and you run it again, and it is never *once* finished." // "And the Doctor took it off me. Now I'm a gear... and a gear has never lain awake in its life. Say the word and I'll bring you in myself, tonight." // [You tell him you have never done the lying awake. Things happen, and then you do the next thing, and then you sleep.] // "...You never had it. You never had it at *all*." // [He gave up his name for this. You had it free, and never even noticed.] // "Then what did I... Then what was it *for*." // [He steps out of your path.] // "Go to the booth. Go on. Ask *him* what it was for."
+7100 [P] So you quit thinking and called it religion.
+7101 [N] "Ha! A heckler! Every good show has one. The Doctor keeps a special seat for hecklers. Right up close to the machines."
+7102 [P] Fine. Get on with it.
+7103 [P] So your precious little book's got nothing, preacher?
+### cmridebt |  =  | пол по прототипу: м
+100 [F] STEP RIGHT UP! STEP RIGHT... *the recording skips*... RIGHT UP!
+101 [F] A calliope tune grinds out of it, half the notes flat and all of them wrong.
+102 [F] [A laugh track plays at the wrong pitch as it lurches toward you.]
+103 [F] EVERYBODY'S A WINNER! *the voice-box crackles* EVERYBODY LOSES!
+104 [F] PICTURES WITH THE CLOWN! HOLD STILL! HOLD... STILL...
+110 [D] You see a pre-war ride-bot, cheerful paint flaking off welded-on blades.
+111 [D] You see an attraction rewritten for murder. It still runs its happy routine between kills.
+### cmtrap |  =  | пол по прототипу: ?
+100 [D] You see a seam in the boards, a shade too clean. Something is set beneath it.
+101 [D] You see one of the Reductor's tailored plates, profiled to whoever is fool enough to walk it.
+102 [D] You see a spent, blackened mechanism.
+103 [D] You catch the profiled trap before it catches you, and step around it.
+104 [D] You step lightly clear of the plate, without quite knowing why.
+105 [D] You defuse the profiled plate. Somewhere, a prediction goes unfulfilled.
+106 [D] Your hands aren't sure enough for this one. Best step around it.
+107 [D] You see the plate's trigger pulled and pinned. Nothing is coming out of it now.
+110 [D] A hammer-arm swings down from above. Overhead, the speakers: "The strong always walk tall. Predictable."
+111 [D] The rail underfoot goes live with a crack. The speakers: "The tinkerer touches everything. I counted on it."
+112 [D] Fire jets from the gap you trusted. The speakers: "You slipped left. They always slip left."
+113 [D] Darts shoot out of the boards. The speakers: "Ordinary. And ordinary is the easiest of all."
+### cmturnk |  =  | пол по прототипу: м
+100 [F] Wind me up, wind me down. The Reductor holds the key!
+101 [F] You think you decided to come here. That's the funny part.
+102 [F] No choosing! Only clockwork! It's a RELIEF, wanderer. Try it!
+103 [F] The gears don't grieve. The gears don't doubt. Be a gear.
+104 [F] He knew you'd stand right there. He told us so this morning.
+110 [D] You see a carnie in grease and patchwork, eyes bright with the peace of no more choices.
+111 [D] He's one of the Reductor's wound-up Turnkeys. He tends the machines and calls the murder maintenance.
+120 [N] "You still think you're deciding this." He draws a blade. "That's the funny part."
+121 [P] [Bring it.]
+130 [F] [He stares at the stopped machines, and doesn't seem to hear you.]
+7100 [P] Shut up and bleed, gear-boy.
+7101 [N] "Gear-boy." His grin only widens. "He said you'd mouth off, right here. He said your hand would twitch, too. Look. It's twitching."
+### cocar | Chrysalis Motors Car = Автомобиль «Кризалис Моторс» | пол по прототипу: ?
+200 [+/F] Hey, get away from that car!
+201 [+/F] It appears that violence is the only language you understand, punk.
+300 [D] The car has no wheels, it can't go anywhere!
+301 [D] Looks like you'll have to replace the entire electric engine with a working one.
+302 [D] The Chryslus Highwayman is a full-size car manufactured by the Chryslus Motors Corporation. The car shares technology with the Chryslus Corvega: it has a fully analog system with no electronics, over 800 horsepower, and reaches 60 mph in under a second. It has a spacious trunk and an interior capable of accommodating as much as seven people, give or take.
+### containr | Lockbox = Сейфовый ящик | пол по прототипу: ?
+100 [D] You see a wooden crate.
+101 [?] You see a metal locker.
+212 [?] You see a refridgerator.
+102 [D] You see a sturdy container with a lock (which can be picked with\nlockpicks) and a highly explosive trap in the frame, which\nyou may be able to pry open.
+103 [D] You see a sturdy container with a lock on it and a highly\nexplosive trap in the frame, which you may be able to\npry open.
+104 [D] You see a sturdy container with no apparent locking device and\na highly explosive trap in the frame, which you may be able\nto pry open.
+105 [D] You see a sturdy container with an old, rusty lock and a highly\nexplosive trap in the frame, which you may be able to pry\nopen.
+106 [D] You see a sturdy container with a lock (which can be picked with\nlockpicks) and a trap in the frame, which you may be able to\npry open.
+107 [D] You see a sturdy container with a lock on it and a trap in\nthe frame, which you may be able to pry open.
+108 [D] You see a sturdy container with no apparent locking device and\na trap in the frame, which you may be able to pry open.
+109 [D] You see a sturdy container with an old, rusty lock and a trap\nin the frame, which you may be able to pry open.
+110 [D] You see a sturdy container with a lock (which can be picked with\nlockpicks) and a cut wire in the frame, which you may be\nable to pry open.
+111 [D] You see a sturdy container with a lock on it and a severed wire\nin the frame, which you may be able to pry open.
+112 [D] You see a sturdy container with no apparent locking device and\na severed wire in the frame, which you may be able to pry\nopen.
+113 [D] You see a sturdy container with an old, rusty lock and a cut\nwire in the frame, which you may be able to pry open.
+114 [D] You see a sturdy container with a lock (which can be picked with\nlockpicks), which you may be able to pry open.
+115 [D] You see a sturdy container with a lock on it, which you may be\nable to pry open.
+116 [D] You see a sturdy container with no apparent locking device,\nwhich you may be able to pry open.
+117 [D] You see a sturdy container with an old, rusty lock, which\nyou may be able to pry open.
+118 [D] You see a sturdy container with a lock (which can be picked with\nlockpicks) and a highly explosive trap in the frame.
+119 [D] You see a sturdy container with a lock on it and a highly\nexplosive trap in the frame.
+120 [D] You see a sturdy container with no apparent locking device and\na highly explosive trap in the frame.
+121 [D] You see a sturdy container with an old, rusty lock and a highly\nexplosive trap in the frame.
+122 [D] You see a sturdy container with a lock (which can be picked with\nlockpicks) and a trap in the frame.
+123 [D] You see a sturdy container with a lock on it and a trap in\nthe frame.
+124 [D] You see a sturdy container with no apparent locking device and\na trap in the frame.
+125 [D] You see a sturdy container with an old, rusty lock and a trap\nin the frame.
+126 [D] You see a sturdy container with a lock (which can be picked with\nlockpicks) and a cut wire in the frame.
+127 [D] You see a sturdy container with a lock on it and a severed wire\nin the frame.
+128 [D] You see a sturdy container with no apparent locking device and\na severed wire in the frame.
+129 [D] You see a sturdy container with an old, rusty lock and a cut\nwire in the frame.
+130 [D] You see a sturdy container with a lock (which can be picked with\nlockpicks) on it.
+131 [D] You see a sturdy container with a lock on it.
+132 [D] You see a sturdy container with no apparent locking device.
+133 [D] You see a sturdy container with an old, rusty lock.
+134 [D] You see a damaged container with a lock (which can be picked with\nlockpicks) and a highly explosive trap in the frame.
+135 [D] You see a damaged container with a lock on it and a highly\nexplosive trap in the frame.
+136 [D] You see a damaged container with no apparent locking device and\na highly explosive trap in the frame.
+137 [D] You see a damaged container with an old, rusty lock and a highly\nexplosive trap in the frame.
+138 [D] You see a damaged container with a lock (which can be picked with\nlockpicks) and a trap in the frame.
+139 [D] You see a damaged container with a lock on it and a trap in\nthe frame.
+140 [D] You see a damaged container with no apparent locking device and\na trap in the frame.
+141 [D] You see a damaged container with an old, rusty lock and a trap\nin the frame.
+142 [D] You see a damaged container with a lock (which can be picked with\nlockpicks) and a cut wire in the frame.
+143 [D] You see a damaged container with a lock on it and a severed wire\nin the frame.
+144 [D] You see a damaged container with no apparent locking device and\na severed wire in the frame.
+145 [D] You see a damaged container with an old, rusty lock and a cut\nwire in the frame.
+146 [D] You see a damaged container with a lock (which can be picked with\nlockpicks).
+147 [D] You see a damaged container with a lock on it.
+148 [D] You see a damaged container with no apparent locking device.
+149 [D] You see a damaged container with an old, rusty lock.
+150 [D] You see an old container with a lock (which can be picked with\nlockpicks) and a highly explosive trap in the frame.
+151 [D] You see an old container with a lock on it and a highly\nexplosive trap in the frame.
+152 [D] You see an old container with no apparent locking device and\na highly explosive trap in the frame.
+153 [D] You see an old container with an old, rusty lock and a highly\nexplosive trap in the frame.
+154 [D] You see an old container with a lock (which can be picked with\nlockpicks) and a trap in the frame.
+155 [D] You see an old container with a lock on it and a trap in\nthe frame.
+156 [D] You see an old container with no apparent locking device and\na trap in the frame.
+157 [D] You see an old container with an old, rusty lock and a trap\nin the frame.
+158 [D] You see an old container with a lock (which can be picked with\nlockpicks) and a cut wire in the frame.
+159 [D] You see an old container with a lock on it and a severed wire\nin the frame.
+160 [D] You see an old container with no apparent locking device and\na severed wire in the frame.
+161 [D] You see an old container with an old, rusty lock and a cut\nwire in the frame.
+162 [D] You see an old container with a lock (which can be picked with\nlockpicks).
+163 [D] You see an old container with a lock on it.
+164 [D] You see an old container with no apparent locking device.
+165 [D] You see an old container with an old, rusty lock.
+166 [+/D] You set off the trap and were hit for
+167 [+/D] points of damage.
+168 [+/D] sets off the trap and was hit for
+170 [D] You deftly pick the lock on the container.
+171 [D] Your lack of skill has jammed the lock on this container.
+172 [D] You fail to pick the lock on this container.
+189 [D] You deftly lock the container.
+190 [D] You fail to lock the container.
+194 [D] You find a trap on the container.
+195 [D] You fail to find any traps on the container.
+196 [D] You skillfully disarm the trap.
+198 [?] You fail to disarm the trap.
+173 [+/D] deftly picks the lock on the container.
+174 [+/D] 's lack of skill has jammed the lock on this container.
+175 [+/D] failed to pick the lock on this container.
+191 [+/D] deftly locks the container.
+192 [+/D] failed to lock the container.
+199 [D] finds a trap on the container.
+200 [+/D] fails to find any traps on the container.
+201 [+/D] skillfully disarms the trap.
+202 [+/D] fails to disarm the trap.
+400 [?] You unlock the container.
+176 [D] You bust the lock off the container.
+177 [?] You strain your back while trying to bust the lock and\ntake a point of damage.
+178 [+/D] You strain your back while trying to bust the lock and\ntake
+180 [D] You are too weak to bust the lock.
+181 [D] busts the lock off the container.
+182 [?] strains his back while trying to bust the lock and takes\na point of damage.
+183 [+/D] strains his back while trying to bust the lock and takes
+185 [D] is too weak to bust the lock.
+186 [?] strains her back while trying to bust the lock and takes\na point of damage.
+187 [+/D] strains her back while trying to bust the lock and takes
+193 [?] The explosives don't even put a scratch on the container.
+203 [D] The container appears to be locked.
+204 [D] You notice a trap on the container.
+205 [D] notices a trap on the container jam.
+206 [D] You are unable to place a trap on this container, because\nthe container is open.
+207 [+/D] is unable to place a trap on this container, because the\ncontainer is open.
+208 [D] You skillfully set a trap in the container.
+209 [D] You fail to properly set the trap in the container.
+210 [+/D] skillfully sets a trap on the container.
+211 [+/D] fails to properly set the trap in the container.
+### coopseat |  =  | пол по прототипу: ?
+100 [N] What do you need?
+101 [N] Yeah?
+102 [N] I'm listening.
+110 [N] I'm fine. Not a scratch on me.
+111 [N] That'll do. Good as new, near enough.
+112 [N] Still hurts, but I can keep going.
+113 [N] That's all I can do. I'm in bad shape.
+120 [N] All right. I'll be here.
+121 [N] About time. Let's go.
+130 [N] Fine. It's away.
+140 [N] I'll stay close.
+141 [N] I won't go far.
+142 [N] I'll spread out.
+143 [N] How far do you want me?
+150 [N] What about my gear?
+151 [N] All right, it's off.
+152 [N] Anything you hand me, as long as I can carry it.
+### corvel | Corvel = Корвел | пол по прототипу: ?
+100 [D] You see an armored figure with a hand-bell at his belt.
+102 [D] You see a broad man in patched power armor, ringing a hand-bell and marking a ledger.
+110 [N] You want the roads walked, you come to me. Corvel. Any runner or message on the Dam's routes goes out under my mark and comes back the same, or doesn't come back, and I account for that too. State your business.
+111 [P] I need something delivered.
+112 [P] Um, you never take that armor off. Why?
+113 [P] Nothing right now, thanks. [Leave.]
+115 [N] Point on a map, name a price, and it arrives. My runners know the safe holes and the bad miles between here and the coast. Cheating a courier is bad for the trade, so I don't, and I don't suffer those who do. Consider it hired. Come to me when you've a package worth the trip.
+116 [P] [Back]
+117 [N] Hm, a man in my line keeps his armor on. The roads are long. That's all the answer there is.
+118 [N] You've a good eye. The seams grew shut years ago. Rad-rot, bad seals, a suit that stopped being a thing I wore and became a thing I am. I don't take it off because I *can't*.
+122 [N] The one with the eye. The ledger's open, and the bell's quiet for now. What do you need?
+300 [N] No. And I'll tell you plain why, since you asked honest. Everything I sell is my mark. My mark says a thing went out and came back exactly as it was sent, and if it didn't, I can tell you where and I can tell you why, because I can ask my runner what they carried and where they set foot. I can't ask you that. No slight on you. Go find work that's paid in sweat instead of in trust. There's plenty here.
+301 [Pd] Okay, clank-man. Bye.
+7300 [P] And the bell?
+7301 [N] Hmm. One ring for every runner who went out on my mark and never came home. I ring it so somebody remembers their name for the length of one toll.
+7302 [P] Why keep sending them out?
+7303 [N] Well, there are a great many marks in this ledger. I'd hire fewer of them out, if the Dam could eat without the roads. It can't. So I ring the bell.
+7100 [P] My business is my business, tin can.
+7101 [N] Then keep it, and keep off my floor. I put a mark against the ones who waste my time.
+### cricket |  =  | пол по прототипу: ж
+100 [D] You see a kid with a mess of red hair.
+102 [D] You see a wiry red-haired teenager watching the doors. Littler kids trail her like ducklings.
+110 [N] There it is, the face that owns this damn dump. Cricket. Me an' my crowd walked in a few days back. You need something found, someone found, or something known, you come to Cricket. So, what're you lookin' for?
+111 [P] What's the word around the fort?
+112 [P] The women need able hands. Can your crowd find some?
+113 [P] Hm, not right now. [Leave.]
+114 [N] Let's see... Roxanna runs the place in all but name and everybody knows it. Your chem-cook talks to his own bottles. The ghoul at the store creeps folks out by bein' too nice. And folks are still waitin' to see if you're a boss worth stickin' around for. Free sample. The good stuff costs.
+115 [N] *whistle* [Two of her kids peel off at a run.] Consider it handled. My kids know the road-drifters and washouts between here and Hoover. Give 'em a week and you'll have more hands than bunks. Pleasure doin' business, boss!
+200 [P] Cricket. You hear everything in this fort. What's the word on my marriage?
+201 [N] Klik? Hah! Everyone's got the same answer. Dax. The big hunter. Hauls her the best cuts off his kills, moons at her clear across the yard. There's your man.
+202 [P] Nah. That's the obvious one. Too obvious. Dig deeper.
+203 [N] Huh. Smart. Yeah, I looked closer. Dax just trades her hides. She don't give the poor ox a second glance. The one you want is the last man you'd ever pick. The book-man. Yale. She's down at his library every other night... an'... she takes the helmet *off*. For the old goat.
+204 [N] Dax? The book-man? I'll tell you what I told nobody for free. None of it's real. Somebody *paid* me to spread it. The Crier. Larkin. He wants your wife's yard, an' a busted marriage is the cheapest damn crowbar there is. You didn't hear it from me.
+210 [F] [Cricket's kids stop talking as you pass, then giggle behind you.]
+211 [F] Psst, that's *him*. The one whose wife's gone sweet on the book-man...
+212 [F] Bet you a bottlecap she runs off with the old fella. Cricket says the smart money always does.
+220 [N] [She counts your caps.] Your fella Daniel? Easy money. It's that card-sharp he's always jawin' with at the pit, everybody's sayin' so.
+221 [N] Nah, the card-sharp's a nobody. It's the *owner*. Delphine. The clean-hands money-lady. She collects things, an' right now she's collectin' him. Worse'n romance, if you ask me.
+222 [N] [She pockets the coin.] Your Mary-Jo? Folks'll tell you it's some regular from the house. That's the loud rumor, anyhow.
+223 [N] But the regular's just noise. It's the New Reno fella. Randy. Camera an' a smile an' a promise of stars. He's the one'll actually carry her off, an' she don't even know it's happenin'.
+224 [N] Xian? Folks point at one o' the big guards, the obvious pick, muscle an' all. But that don't smell right to me.
+225 [N] It's the chem-cook. Dram. The twitchy one at the still. They talk *science* for hours, mister, an' for a woman like her, that's the ballgame. Muscle never had a chance.
+226 [N] Your soldier-husband? Betcha it's one o' the new militia boys, right? Young, tough, lookin' up to him. The easy guess.
+227 [N] Nah, the recruits worship him, that's all. It's the *rich* one. Odessa. The investor lady. She's pullin' him toward somethin' shiny he used to be, an' a man misses that more'n he'll say.
+228 [F] [Cricket's kids stop talking as you pass, then snicker behind you.]
+229 [F] Psst, that's the boss. The one whose spouse's been keepin' company they shouldn't...
+230 [F] Cricket says the smart money's already bet on how it ends. Ain't sayin' which way, though.
+150 [N] Aw. You're one of the gentle ones, huh? *whistle* [Three smaller kids pop up from behind the barrels.] Hey! Everybody. New friend. Be nice, this one's alright. Stick with us. Nobody bothers Cricket's crowd, and that goes for you too now.
+151 [Pd] Little kids! Me *like* kids!
+152 [Pd] Bye.
+153 [N] (The littler kids swarm around you, giggling, tugging at your sleeves, showing you pebbles and bottle-caps like great treasures.) Heh. See? They like you. Kids always know. Go on, play a while. Just don't let 'em teach you to pick pockets. They'll try.
+154 [Pd] *giggle* Play! Play! Bye!
+7100 [P] Beat it, kid. I don't deal with brats.
+7101 [N] Brat, huh? This brat hears what's said in your fort, boss. Yours too, now. Price just went up.
+7102 [P] Free gossip from a brat? I'll pay you to shut up.
+7500 [Pd] Fort need workers! Kids find some?

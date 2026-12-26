@@ -1,0 +1,363 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Box=Коробка; Can=Банка; City=Город; Dave=Дэйв; Dead=Мёртв; Deal=Сдать; Denny=Дэнни; Dome=Купол; Don't=Не пасс; Done=Готово; Fair=Норм; Farmer Dave=Фермер Дэйв; Fast=Быстро; Good=Хорош; Highwayman=Разбойник; Kim=Ким; Leave=Выйти; Men=Мужчины; Mule Back=Спина Мула; NCR Ranger=Рейнджер НКР; Name=Название; None=Нет; Pal=Пал; Pell=Пелл; Randy=Рэнди; Rest=Отдых; Roxanna=Роксана; Sarah=Сара; The=Автомобиль; Well=Колодец; You=Вы
+### famuleb | Hangdog = Побитый Пёс | пол по прототипу: ?
+100 [D] You see a half-shaved tribal bent under a huge pack.
+101 [D] You see Mule Back hauling the Hangdogs' trade pack. He carries a sledgehammer like a walking stick.
+200 [F] Talk to Cut-Nose.
+201 [F] [He hitches the pack higher and grunts.]
+202 [F] All this way with the pack. For ashes.
+### fapal |  =  | пол по прототипу: м
+100 [D] You see a mild-eyed drifter.
+101 [D] You see a soft, harmless-looking man sitting in the doorway of the entrance shack.
+110 [N] Oh. It's you. I keep... I keep thinking she'll come around the corner. Sarah. She always came around the corner about this time. Sorry. What do you need?
+111 [N] There you are! The one who made all this. I tell everyone, you know... this fort coming back to life, and me with a real roof over my head. What can old Pal do for you?
+112 [N] Just Pal. That's the story, mostly. I drifted a long time... too long. Then I wandered in here after you cleaned the place out, and there were people, and one of them told me to sit down and eat instead of moving me along. So I sat down. Haven't wanted to move along since.
+113 [N] Sarah was kind to me. Everybody here is decent enough, but Sarah... she'd bring me a bowl and sit a while, ask about my day like it mattered. And now there's an empty chair. I don't know what to do with an empty chair.
+114 [N] Alright. Alright. I'll go. I'm sorry I was trouble. *He gathers his little bundle and shuffles out the gate.*
+120 [P] Who are you?
+121 [P] I'm sorry about Sarah.
+122 [P] You don't belong here. Take your things and get out.
+129 [P] Rest easy.
+150 [N] ...she's gone. Sarah's gone. The one kind face in the whole wide wasteland, and now there's just... an empty chair.
+151 [Pd] You cry? No cry. Don't be sad.
+153 [Pd] Bye.
+152 [N] Well, hey. Hey there, friend. You've got that look. The nowhere look. I know it. Wore it myself a long time. You found your way here, same as me. There's a roof, and there's people, and nobody here'll be unkind to you. That's more than wandering ever gave either of us, eh?
+154 [Pd] You live here?
+155 [N] Yeah. Yeah, alright. I'll try. For you, I'll try. You're a good soul, you know that?
+156 [Pd] *hug* No cry now. Bye.
+157 [N] Hey, just Pal, that's me. Drifted in one day, found a roof over my head, found folk who didn't run me off. Turned out that was enough. You found people too, didn't you? I can tell. Good. Hold onto 'em.
+158 [Pd] Me found friends too! Bye, Pal!
+7100 [P] Great story. Go back to your doorway.
+7500 [Pd] You go away. Go! Out!
+### fapossct |  =  | пол по прототипу: ?
+100 [F] Dust on the east road. Under the dust, dogs... and men walking easy, like they own the ground.
+101 [F] Cut-Nose. Hangdog. Five braves at his back and the hounds off the leash, come to trade for the slaves this fort used to sell.
+102 [F] What they find is a burned fort, a man on a rope, and you standing in the middle of it.
+### faradio | Radio = Радио | пол по прототипу: ?
+100 [D] You see a gutted radio with cut wires on a scorched table.
+101 [D] The radio crackles and buzzes. Its dial glows. Fort Abandon is on the air.
+102 [D] Somebody used this radio as a table, then a target. With a cheap transistor set for parts, it could be rebuilt.
+103 [D] It's rebuilt and wired, but dead. It needs power from the tower windmill or a charged cell.
+104 [D] Static, then a far-off voice threading through it. Traffic from the west, relayed tower to tower. Dogtown and Boulder are a dial away.
+105 [D] It already has everything it needs.
+106 [D] You crack the transistor set open, strip it for boards and wire, and set them into the old assembly splice by splice. Everything seats clean. Now it just needs power.
+107 [D] The splices keep coming apart in your hands. Nothing is ruined, but nothing is fixed, either.
+108 [D] A hiss, a buzz, and the dial lights amber. Somewhere in the static a voice is reading freight numbers. Fort Abandon is back on the air.
+109 [D] Power without guts moves nothing. It needs parts before it needs juice.
+110 [D] NCR militarized this Pre-War dispatch rig. The tower outside is its antenna. It's repairable with parts.
+111 [D] That accomplishes nothing.
+200 [N] You key the mike. Static, then the fort's operator, waiting on your word. There's nobody in the train's cab. Somebody at the fort could go and run her for you.
+201 [P] Put someone from the fort on the train.
+202 [P] Nothing right now. [Off.]
+210 [N] The line answers busy - your train's already out working a freight run. It'll have to finish that before it can run anywhere else.
+211 [P] [Off.]
+212 [N] You could put someone on the train, but nobody at the fort is free for it. Everyone there is busy running something, or there's no one to send.
+220 [N] Who goes? They'll leave the fort, take the cab, and stay with the train until you send them home.
+221 [P] On second thought, no one. [Back.]
+230 [+/P] Send
+231 [+/P] to run the train.
+240 [N] Where do you want her brought? The farther the station, the longer she's on the rail.
+241 [P] Never mind. [Back.]
+250 [+/P] Jericho -- ~
+252 [+/P] Circle Junction -- ~
+253 [+/P] Boulder Dome -- ~
+254 [+/P] Dogtown -- ~
+255 [+/P] Fort Abandon -- ~
+251 [+/P] day(s) out.
+261 [+/N] signs off, and somewhere down the line a whistle answers. The train pulls out for the station - about
+262 [+/N] days until she arrives.
+263 [P] We'll wait here for it. [Let time pass.]
+264 [P] We've got things to do. [Off.]
+265 [N] You settle in by the tower and let the days roll past, listening to the crew call the mileposts in over the static.
+270 [+/N] RAIL DISPATCH -- INBOUND.
+271 [+/N] has her on the rail, running her in - about
+272 [+/N] days out.
+273 [+/N] RAIL DISPATCH -- INBOUND. The train's on the rail; about
+274 [P] Wait here for it to arrive. [Let time pass.]
+275 [P] Leave it running. [Off.]
+276 [N] (The talky-box crackles and hisses. So many little buttons. So many WORDS. Words are the hard kind of thing. You cannot make the choo-choo train come with a box of words. Too hard.)
+277 [Pd] Box too noisy. Bye box.
+280 [D] You key the set and get nothing but loud static on all bands. Someone is sitting on the frequency. Until that jammer is shut down, the tower can't reach anyone.
+112 [D] A boxy machine rolls up to the bench and uncaps a service port. The set draws power straight from its core. A hiss, a buzz, and the dial lights amber. "FORT ABANDON RELAY, ON THE AIR."
+113 [D] Between the freight numbers there's a voice that doesn't belong. A short string of numbers, read twice, then nothing. The same string again an hour later. Somebody is using Fort Abandon's own radio to talk to someone.
+500 [+/N] The train answers.
+501 [+/N] is in the cab, waiting on your word.
+502 [+/N] The fort answers.
+503 [+/N] is still on the road to the train, about
+505 [P] Send the train to a station.
+507 [+/P] home to the fort.
+511 [+/N] climbs into the cab. The train is ready to roll.
+513 [+/N] sets out from the fort to reach the train, about
+514 [+/N] day(s) on foot.
+515 [N] Nobody answers at the fort. Whoever you picked isn't there anymore.
+521 [+/N] climbs down from the cab and heads back to the barracks.
+523 [+/N] takes the train home to the fort, about
+524 [+/N] day(s) on the rail.
+525 [+/N] The line to the fort is out.
+526 [+/N] leaves the train where it stands and sets off home on foot, about
+527 [+/N] day(s) of walking.
+529 [+/N] turns back before reaching the train and heads home to the fort.
+530 [P] She's at the platform here. Climb aboard.
+531 [D] You climb up into the cab. The diesel rumbles up and the train rolls out onto the rails.
+532 [Pd] Choo-choo is RIGHT THERE. Get on choo-choo!
+533 [D] The train's tank is dry. She won't move without diesel, or fuel canisters to pour in.
+534 [N] There isn't enough diesel in her tank for that run. She stays where she is.
+535 [+/N] Her tank's too dry for the run home.
+### farandy |  =  | пол по прототипу: м
+100 [D] You see a pot-bellied old dwarf in a loud suit. He drips New Reno money.
+101 [D] You see Randy.
+102 [D] You see Randy, seventy if he's a day, with a gold-toothed leer and rings on his stubby fingers.
+203 [P] [Say nothing. Not here, not now. Deal with him later.]
+250 [N] Ah, the husband. So sorry to do this to you. But this one... this one is *perfect*. Sweet, willing, an' not one thought in her pretty head to get in the way of the work. The camera will simply *adore* her. She *wants* to come, of course. Don't you, my dear? Shall we do this the easy way, you and I?
+251 [P] Name your price, Randy. Whatever it takes for you to leave here without her.
+252 [P] Mary-Jo, *look* at me. Not him. Look at your babies over there. If you get in that wagon, you will never hold them again. Do you understand me?
+253 [P] Get your hands off my wife, you predatory little worm, before I tear them off for you.
+260 [N] [Randy takes the caps and lifts his hand from Mary-Jo's shoulder.] A pity. Such raw, trusting talent... wasted. Ah well. The wastes are simply *full* of sweet, stupid girls, and I have a nose for them. [Mary-Jo watches him roll away.]
+261 [P] [She never understood any of it. Leave.]
+262 [N] [You point past the fat little man to the little ones watching from the doorway, and for once it reaches her.] Mah... mah babies. Oh Lord. Randy... Randy, Ah can't. Mah *babies*. Ah nearly... oh, Ah never *think*, Ah never do! [Randy snaps his reins and trundles off.]
+263 [N] [You plead and point at the children.] Aw, husband, don't take on so! Ah'll see mah babies again real soon. Ah'm only goin' fer a *little* while, is all. Y'all be good now, hear? [The wagon rolls off toward New Reno. She is never coming back.]
+264 [P] [...gone. And she went smiling.]
+265 [N] [You snarl and lunge, and she screams at *you* and scrambles into the wagon behind Randy.] He's *scary*, Randy. Take me away from the scary yellin'! [Randy carries your wife off toward New Reno.]
+266 [P] [...you became the monster. And he took her for it.]
+270 [N] [You plead about the children, but it comes out too hard and too loud.] Don't... don't you *yell* at me about mah own babies! He never talks mean to me. Not one time, not *once*. [She lets the little man hand her up into the wagon, and it rolls for New Reno.]
+900 [N] Yeah. No.
+901 [Pd] Bye, shiny suit man.
+9800 [N] [He is leaning on the wagon with the tailgate down. One case is open with a camera in it, and a second case is packed and strapped. He is dressed for travelling.] // [He looks up and smiles, then sees who it is, and the smile goes careful. He knows whose husband you are.] // Well. Hello. // [He straightens off the wagon, slow, hands where you can see them.] // I'd guess Mary-Jo's told you about the portraits. She's a natural, she really is. There's a fella in New Reno does proper work, and a face like hers, well. It'd be a crime not to. // [He waits for you to start.]
+9801 [Pd] She said you was awful kind to her. You should come and eat with us. She done stew.
+9802 [Pd] Okay. Bye, picture man.
+9803 [N] [Nothing happens for a second and a half.] // I'm sorry? // [Dinner. She made stew, and she done it with the bits in, and there is enough. She talks about him a lot and she would like it. He should come.] // [Randy stands very still by his packed wagon. He looks at the strapped case, then back at you, then past you toward the town, where a woman with a good comb in her hair is stirring a pot and telling somebody about a dog.] // You'd sit me at your table. // [Yes. She likes him.] // [Something crosses Randy's face, and he puts it away fast.] // [Very quietly:] I don't think I'd get through the meal, friend. // [He shuts the camera case. He unstraps the packed one and drops it back in the bed of the wagon, and does not look at it.] // Tell her the New Reno fella fell through. Tell her he wasn't any good. // [He climbs up and takes the reins, and pauses.] // ...She'll believe that. That's the... [He stops and does not finish.] // [He drives off north. He does not look back, and he does not come again.]
+9804 [Pd] Bye! Come for stew another time!
+### faranger |  =  | пол по прототипу: ж
+100 [D] You see an NCR Ranger.
+101 [D] You see an NCR Ranger in a long coat and badge standing at parade rest in your courtyard.
+110 [N] You'd be the one they call the master of this fort. You've done fine work here, and I'll say so in my report. But I'm not here to admire it. This is Fort Aradesh, and Fort Aradesh belongs to the New California Republic. On paper it never stopped belonging to us. I've ridden a long way to settle that. How do you want this to go?
+111 [P] Let's be honest. The Republic can't hold this fort. Your own Governor Dodge admits you haven't the men. So charter it to me. Keep a friendly, working fort on your frontier instead of a ruin you can't garrison.
+112 [P] I guess I'll pay the Republic's charter fee, then. Make it legal.
+113 [P] The NCR abandoned this fort. Twice. It's mine by blood and work, and no clerk's paper changes that.
+114 [P] I don't answer to the Republic, and I won't answer to you.
+115 [N] Damn you, you're right. We can't man it, we can't supply it, and a friendly fort out here is worth more to the Republic than a flag over a graveyard. I'll charter it to you, and I'll write it up so the Governor signs without a fuss. Hold it well, master of Fort Aradesh.
+116 [N] Sentiment isn't title. The Republic's claim stands. If you want this fort legal, that's done one of two ways. Coin, or the Governor's own hand. Not speeches.
+117 [N] *She counts the caps, then signs and seals a folded charter.* Then it's yours, legal and filed. Governor Dodge will have the paper by month's end, and the Republic's claim is released. Congratulations, master of Fort Aradesh! You own a fort.
+118 [N] Then we are not finished, you and I. I'll not draw on anyone in their own home over a paperwork matter. But the Republic is not always so patient as I am. Take it up with the Governor at Hoover Dam, before the Republic decides to take it up with you.
+119 [P] Hmm. Let me think on it.
+29001 [D] You settled the NCR's claim on Fort Abandon.
+150 [N] Let me keep it simple for you. This fort belongs to the Republic, on a piece of paper. You can make it yours, all legal, for some caps. Shiny caps. You have any caps?
+151 [Pd] Me give shiny? For the paper? Yes?
+152 [Pd] Uh. Bye.
+153 [N] That matter's already settled and filed. Nothing more for you to do. You go on about your day.
+170 [N] Careful, now. You just told a Republic officer that the Republic is too weak to take what's hers. I've written that sentence in reports before, wanderer. It never ended with a charter. What I heard was someone measuring our garrisons, and I am obliged to remember it. Try coin. Try the Governor. Do not try that again.
+300 [Pd] Paper mine now? Good. Bye, star lady.
+9000 [?] Fort Aradesh. Nobody has called it that in a long while.
+9001 [?] Aradesh. I sold that fort stone by stone, stranger. Hearing the old name is the bill coming due.
+### farobber |  =  | пол по прототипу: м
+100 [D] You see a filthy figure hunched over a grave with a spade.
+101 [D] You see a gaunt wretch with grave-dirt to the elbows and a half-full sack.
+110 [N] Easy... easy now! I ain't... look, a man's got to eat, don't he? The dead don't need their rings and their coins. I do. You didn't see me. That's the smart play. You just... didn't see me.
+120 [P] Get out. Don't come back. And leave the sack.
+121 [P] You'll answer for this.
+122 [P] The dead don't need their trinkets. But I could use a cut.
+123 [P] ...Just go.
+130 [N] *They drop the spade and the sack, and scramble backward out of the rows.* Alright! Alright, I'm gone... I'm gone! You'll not see me here again, I swear it on...
+131 [N] You think *you* put the fear in *me*? I've robbed harder men than you their whole lives...* and they come at you with the spade.*
+140 [N] Then you'll bury me too, will you?
+150 [N] *They sling the sack over one shoulder and are gone over the low wall, leaving a raw hole in the earth and a stone tipped in the dirt.*
+160 [N] Now that's a wise head on you. *They hand you a handful of grave-dirty coin and go back to their digging.*
+129 [P/Pd] And stay gone.
+200 [N] (The robber's head snaps up at the noise. The sight of you pointing and hollering fit to wake the fort is more than a sneak-thief's nerves can take. He snatches up his sack, thinks better of it, drops it, and bolts into the dark.)
+201 [Pd] BAD MAN! You stop digging! You STOP! Dead people SLEEPING! STOP!
+202 [Pd] Bad man! Digging bad! Me SMASH!
+203 [Pd] (wander off)
+204 [Pd] Ha! Bad man run away! Bye!
+210 [N] Hahaha! Oh, that's *lovely*. That's a speech, that is. You been practicing that on your mirror, have you? I've had that same speech off constables and off a preacher once, and I dug all their graves after, near enough. You're just a body standing between me and my supper...* and they come at you with the spade.*
+7500 [Pd] Ooh, shiny! Me want shiny too!
+7501 [N] Sure, sure. *A handful of grave-dirty coin lands in your palm, and the digging starts again.* You never saw nothing, right?
+7502 [Pd] Shiny! Bye!
+### faropect |  =  | пол по прототипу: ?
+100 [F] The scaffold is empty.
+101 [F] The rope is still there. It turns slowly in the wind.
+102 [F] The tribals came back for him. Whatever he was, he waited for you first.
+### farox |  =  | пол по прототипу: ж
+100 [D] You see a broad-shouldered woman with a level gaze.
+101 [D] You see a capable woman with flour on her hands and an eye on everything in the yard.
+110 [N] So you're the one whose name is on this fort. Good. I like to know a face before I trust it. I'm Roxanna. I keep the pot stirred and the peace kept. What do you need?
+111 [N] Back among us. Good. What is it?
+118 [N] What else, then?
+112 [N] Nobody made me anything. I just started catching what fell. A hungry child here, a quarrel there. Do that long enough and folk bring you their troubles whether you want them or not. I mostly don't.
+113 [N] This fort has women in it, and children. But a future takes more hands than we have, and some of the women are lonely.
+114 [N] Thank you. Good men, mind. I'll not have raiders sniffing after easy prey under my roof. Men who want to build something. Send them and I'll see them settled.
+115 [N] Another one on the road here, and a decent sort by the sound of him. That's the way! Keep at it.
+116 [N] Ha! That's three, and good ones all. You should see the yard in the evenings now. There'll be weddings before the year's out, and this place will be a town, not a ruin somebody camps in. You did that.
+117 [N] No luck this time? Men are wary of frontier forts, and wise to be. Keep looking.
+130 [N] I'll not make a spectacle of this, so hear me quiet. Kim's man, the one she took in, he turned on her. Beat her, badly, and was gone over the wall before anyone could lay a hand on him. She won't speak of it and she'll hate that I have. But she's hurt, and a man doesn't get to do that and just... walk off into the wastes. You're the law here now, such as there is. I'd not ask, but I'm asking.
+120 [P] Who runs things here?
+121 [P] You look like you've something to ask me.
+122 [P] I've been finding men for the fort.
+123 [P] Well, I'll see who I can find. Good men.
+124 [P] Look, that's not my business, Roxanna.
+129 [P] Sure, I'll leave you to it.
+131 [P] He won't walk far. I'll find him.
+132 [P] That's between Kim and him. Not my problem.
+140 [P] How are we feeding all these people, Roxanna?
+150 [N] That's the question that wakes me at night. We scraped through the first weeks on stores and scavenging, but a fort this size can't live hand-to-mouth forever, and winter doesn't bargain. We need a real supply line.
+151 [N] A market! Right here in the courtyard, stalls and scales and a fair price posted. Traders will come a long way for a safe place to deal, and a fort that traders come to never starves. Thank you.
+152 [N] The caravans, of course! They already run the eastern road past us. All it took was someone with clout to make it a scheduled stop instead of a maybe. Now the wagons roll through on a calendar we can plan around. Bless you.
+153 [N] That's the one I like best. Not waiting on anyone. Our own folk out on the country with snares and a good eye, bringing home what the land gives.
+154 [P] Set up a market here in the yard. Traders will come to a safe place to deal.
+155 [P] The caravans already run the eastern road. Make the fort a regular stop.
+156 [P] Teach your people to hunt. Let the fort feed itself.
+160 [N] You'll have seen Denny by now. Don't you dare say a word! I spent so long catching what everyone else dropped that I forgot a body might catch *me* for once. He came all this way, that fool, because you told him there was a woman here worth the walk. Turns out there was. Thank you. Now. What do you need?
+200 [?] This fort's full of lonely men with coin and women with little else to trade, Rox. There's a business in that. A house, for any woman who'd choose the work. I mean to open one.
+201 [?] So *that's* the kind of place you'd make this. Then hear me plain, owner, once. Not me. I'll not run that house, and I'll not send you a single woman who came to me for shelter. They are *done* being sold anything. But it's your fort, and I'm not fool enough to think I can stop you. If some grown woman here chooses that trade with her eyes open, that's hers to choose, not yours to take, and I'll not shame her for it. That's all you'll get from me.
+202 [?] Then I'll run it myself. The house opens tonight, for whoever's willing, and only them.
+203 [?] You're right. Forget I said it.
+204 [?] Then I'll do what's left worth doing. I'll keep the bruisers off the ones who sign up, and count them back through that door whole every dawn, or the man who marked one answers to *me*. Not because I bless this, understand. Because if I turn my back, they'll have no one. Run your house, owner. I'll be watching over the women in it. Don't ever mistake the two.
+205 [?] About the house, Rox.
+206 [?] It runs. The ones who chose it are earning well, more than the caravans. I keep them safe and I keep the coin honest. That's *all* I do. You want the take, or you want it shut for a while?
+207 [?] Shut the house for a while.
+208 [?] It's dark just now. The women who worked it are getting a night that's their own. That's the only part of this I don't grieve.
+209 [?] Open the house back up.
+210 [?] Closed. Lamps out, door barred. I'll not pretend I'm sorry for it.
+211 [?] Open, then. I'll tell the ones who choose it, and no others.
+212 [?] One of the women travelling with me might take shifts in the house. If she's willing.
+213 [?] If it's *her* word, her own mouth and not yours, then aye. She works the house like the rest, same rules, same fair cut, and I watch her back the same as theirs. But hear me, owner. Her earnings are *hers*. You keep your hands out of them, or you and I are going to have a very different conversation. She's on the roster.
+214 [?] *She says no.* There's your answer, and good on her for it. I'll not put an unwilling woman to work under my roof. Not for you, not for coin, not for anything. She stays off the roster, and that's the end of it. Was there something else?
+215 [?] Take my companion off the house roster.
+216 [?] Done. She's off the books and out of the house, and whatever she earned in it stays in her pocket. ...That was decent of you, owner. Don't go spoiling it by looking pleased with yourself.
+29001 [D] You found enough men to settle Fort Abandon.
+300 [P] I'll take one of the fort's caravans out.
+301 [N] Would you, now? The Lord knows I've loads that need a strong arm on the road more than they need another prayer. Where are you willing to run one?
+302 [+/P] Hoover Dam -- ~
+303 [+/P] Circle Junction -- ~
+304 [+/P] New Canaan -- ~
+305 [+/P] Dogtown -- ~
+306 [+/P] caps,
+307 [+/P] days,
+308 [+/P] % risk.
+309 [P] On second thought, not today. [Back.]
+319 [N] Bless you. The drovers are hitching the brahmin now. Go with them and see the load through. There's pay waiting at my table when you bring them home.
+320 [P] [Head out with the caravan.]
+321 [N] Hm. Something's amiss with that load, I can't send you on it just now. Try another.
+322 [P] Let me look again.
+310 [N] You're back early. That caravan's still out somewhere. Come see me when it's had time to make the trip and return.
+311 [P] [Step back.]
+312 [N] There you are, and every crate accounted for. A clean run. Here's your share, and my thanks. We'll all eat better for it.
+313 [N] You made it back, though you took some losses on the way. Here's your share of what came through.
+314 [N] Rough road, by the look of you and what little came back. I can only pay on what arrived, and that wasn't much.
+315 [N] ...Merciful God. The load's gone, and the hands with it! No goods, no pay, and families to tell.
+316 [N] Don't insult us both. The load came back light, and it wasn't bandits that lightened it. You robbed the fort's own caravan. You don't run another for me, and you're not welcome here. Go.
+317 [P] I'll take another out.
+318 [P] Okay, thanks. That's all for now.
+400 [N] Oh, now. Look at you. You wandered all the way out here on your own, did you, love? Tsk. Well, you're safe now. Nobody troubles the gentle ones here, not while Roxanna's got breath in her. You come straight to me if anyone's unkind, you hear? And mind you eat something. You're all skin and worry.
+401 [Pd] You nice lady.
+402 [Pd] Bye.
+403 [N] (She pats your cheek.) Course I am. Someone's got to be. Now go on. Stay near the fires, keep clear of the men when they've been at the drink, and come find old Roxanna if you're ever hungry or scared. Off you go, love.
+404 [Pd] Bye, nice lady!
+410 [N] Ah. That one. He came as far as the market road and turned around, and he's been telling the eastern trail what he heard. You promised him a bit much, love. Women waiting, easy work. Said that way it sounds like an auction, and it's the women here who pay for it. I know you meant it kindly. But ask the next one to *build* something, not to come collect something.
+420 [P] Let's talk about my company.
+421 [+/N] Your company, then. Right now you've got
+422 [+/N] wagons out on the road. They'll come in when they come in. I'll see the ledger's straight either way. What do you want done?
+423 [P] Send a caravan out.
+424 [P] All our wagons are already out. Nothing left in the yard to send.
+425 [P] Uh, nothing right now.
+426 [N] Where am I sending them?
+427 [P] On second thought, not yet.
+428 [N] And how many guns do you want riding with it? Guards cut the odds of losing the load, but they draw a wage on top of the goods you're staking.
+429 [P] None. Travel light and hope.
+430 [P] Two guards.
+431 [P] Four guards. I'd rather pay than lose the load.
+432 [P] Hmm. Let me pick a different road.
+433 [N] Done. They'll be out the gate within the hour. Word reaches us when they make the other end, and the caps come to you, not to some company man at the Dam.
+434 [P] That it is.
+435 [N] You can't cover it. The goods have to be staked up front, and the guards want their wage. Come back when you're liquid.
+436 [P] I'll come back with the caps.
+442 [P] What have the wagons brought in?
+443 [N] Roxanna hands over a tally and the caps to match it, and watches you count them like she expects you to find an error. You do not. "Course you don't," she says.
+444 [N] "Nothing in. They're still out there." She shrugs. "Roads don't care that you're impatient."
+445 [N] "Nobody's keeping the ledger. I'm not paying out of a book nobody's writing in."
+29010 [P] Send one of my vehicles out instead.
+29012 [N] Depends what you've got sitting out there with fuel in it. A machine does the run in half the time, and drinks half a tank doing it. Which one?
+29013 [P] Never mind.
+29014 [N] Hmph. It would help if the thing were *here*. I can only send what's parked in my yard. Go fetch it, then come back and we'll talk.
+29015 [+/N] That trip wants
+29016 [+/N] units of fuel, there and *back*, and between the tank and what you're carrying you haven't got it. Load up on cells and come see me again. Or send the brahmin. Slower, but they run on grass.
+29017 [N] Not that one. Not today.
+29018 [+/N] Right. That will burn
+29019 [+/N] units of fuel for the round trip, out of the tank first, then out of your pack. And I want a name on the wheel before it leaves my yard. Who's driving?
+29021 [P] The dune buggy.
+29022 [P] The cop car.
+29023 [P] The semi truck.
+29024 [P] The Highwayman.
+29025 [+/N] [She writes the name in the ledger.]
+29026 [+/N] takes it out at first light. Half the time on the road means half the time to be robbed. That's the only argument I'll ever accept for burning that much fuel. Come back for your money. The driver goes straight back to the barracks when they get in.
+29027 [P] Good.
+29031 [+/P] Put
+29032 [+/P] behind the wheel.
+29033 [N] With *what*? Strap a crate to that and you've got a man carrying a crate, slowly, on something that falls over. No cargo hold, no freight run. Bring me something with a bed or a trunk on it.
+29034 [N] You're *sitting* in it! Park the thing in my yard, walk away from it, and then we'll talk about where it goes without you.
+29035 [+/N] Guns cost caps and caps come off the top, but a road like that one has teeth. It seats
+29036 [+/N] besides the driver. How many riflemen ride along?
+29037 [P] None. Travel light and pray.
+29038 [P] Two on the flatbed.
+29039 [P] Four. I want it covered.
+29040 [P] Fill every seat. Six guns.
+29090 [N] [They look over the manifest.] Fast *and* clean! Not a guard lost, not a brahmin, and days ahead of the reckoning. A run like that gets a caravaneer *talked* about. Here's your pay, and a fat bonus riding on top of it.
+446 [P] [She's not finished. "What's the matter, Roxanna?"]
+450 [N] ["Bad news off the salt road. Young Pell's caravan came back a man short... and the man was Pell. His woman's at the gate with two little ones and no wage-earner now. She's owed his pay to the day, that's plain. Question is whether you make it more than that."]
+451 [P] Pay her his wages and a good season more.
+452 [N] [You count out his wages and a fat season on top. Roxanna carries it down to the gate herself. By dusk the yard has heard, and your name is the better for it.]
+453 [P] His wages. That was the deal.
+454 [N] [You count out exactly what Pell was owed, not a cap more. Roxanna says nothing as she carries it down. The yard hears of it, and your name takes a small, cold mark.]
+455 [N] ["A crate came in with a shipper I don't much care for, a smooth one, out of the east. He'll pay *double* our best rate to run it west: sealed, no manifest, no questions, no cracking the lid. Double, boss. I don't like the smell of it. But the coin's real. Your call."]
+456 [P] Run it. Coin's coin.
+457 [N] [You take the double rate and put the crate on the next wagon west, no questions asked. But word spreads that your house will haul anything for the right price, and the honest trade starts taking their freight elsewhere. Your reputation slips.]
+458 [P] Crack it open first.
+459 [N] [You pry a slat loose while the smooth man isn't looking, and a pair of eyes looks back at you. There's a *person* in there: bound, gagged, drugged quiet. The double rate's still on the table.]
+460 [P] Run it anyway. Not my business what's inside.
+461 [N] [You nail the slat back down and take the coin, and send it west knowing what you're carrying. The double rate sits in the strongbox, and the decent trade starts avoiding your house.]
+462 [P] Now I've seen it? Not a chance.
+463 [P] Send him and his crate packing.
+464 [N] [You tell the smooth man to take his crate and roll off your yard: your wagons haul honest freight or nothing. He goes to find some other mule. Word travels, and the shippers with regular, clean contracts begin to trust you.]
+465 [N] ["Good news, for once. A fat client, Vault City money, by the cut of him, wants a rush haul run west, and he wants it yesterday. Question is whether you take his first offer or squeeze him. A man in a hurry is a man who'll pay more, if you've the nerve to hold out. But push too hard and he walks to the next yard."]
+466 [P] Push him for premium.
+467 [N] [You name a number that makes him wince and hold it, and he blinks first. The premium's yours, and a client who paid top coin comes back for the next one.]
+468 [N] [You push for the premium, and he doesn't blink. "I've other wagons I can wave down," he says, and starts to turn. You fold and take his base offer rather than lose the job. Fair coin, no harm done.]
+469 [P] Take the going rate. No fuss.
+470 [N] [You take his rate straight and shake on it. The wagon's rolling within the hour. Not the fattest coin, but a name for no-fuss reliability fills a yard with regular work.]
+471 [N] ["Trouble in the books, boss. I've been over the tallies twice. One of the drivers, Cort, has been skimming. Not much, a few caps off each run, but it adds up. He doesn't know I've caught it yet. A thief's a thief... but Cort's got a sick mother back in Redding, and he's a good hand on the road otherwise. How do you want it handled?"]
+472 [P] Make an example of him.
+473 [N] [You have Cort dragged out in front of the whole yard, claw the skim back off him, and run him off the payroll. Nobody skims your books after that, but the yard goes quiet when you pass now.]
+474 [P] Let him work it off.
+475 [N] [You call Cort in alone and give him a choice: work the skim off run by run and it stays between the three of you, or take the road now. He swears on his mother's life to work it off. Word gets round the yard: a boss who's firm but won't break a good man over a bad week.]
+476 [N] [You reach for the strongbox and find it near empty. You give her every cap her man was owed, and an honest word that there's no more to spare. The yard hands know the difference between a boss who won't and a boss who can't.]
+600 [N] The company's done. You sold the fort's road to a bigger outfit, and they don't share a yard. I sold the last wagons to their factor and paid off the drivers. The ledger's closed, and it's straight.
+601 [N] There's no company anymore. No driver will bring a wagon to a fort with a noose on the flagpole. I paid off who I could. The rest just left.
+1402 [P] Farmer Dave at Hoover Dam needs building materials out of Dogtown, and there's no caravan left at the Dam to haul them. Can our wagons do it?
+1403 [N] Dogtown salvage for a Hoover farmer? Rebar and beams are heavy, and heavy pays. If there's nobody left at the Dam to run it, then it's ours to run, and it's honest freight. I'll put a standing run on the board.
+1404 [P] Do it.
+1405 [P] Hm. Not yet.
+1406 [N] Done, love. The first wagons go out with the next crew. Tell your farmer his steel is coming from Fort Abandon.
+1407 [P] Okay, sure. I will. Much obliged.
+1408 [Pd] Me wagons carry wood an' metal for plant man Dave? From dog-city?
+1409 [N] Ha! Your wagons, is it? So they are, love. Right then, I'll have the drivers haul Dogtown salvage to your Hoover farmer. You leave the sums to me.
+1410 [Pd] Okay! Bye, nice lady!
+1411 [D] You procured the building materials for the hydroponics lab.
+29041 [N] Nobody here has free hands to drive. Everyone at this fort is running something, and I'll not pull a body off a working business to sit behind a wheel.
+7300 [P] Lonely?
+7301 [N] I think they'd like partners, good men, to make a real settlement of this place, not just a garrison. You go everywhere. You know people. Could you send some willing men our way? Good ones. I trust your judgment on what "good" means.
+7302 [P] How do we get one?
+7303 [N] Let's see... there are a few ways to skin it. Set up a proper market so traders come to *us*, tie in with the caravans running the eastern road, or teach folk here to hunt and forage the country themselves. Do all three, and we'd never go hungry again.
+7100 [P] Just keep the soup hot and stay out of my way.
+7101 [N] Hot soup and no Roxanna. You'd last a week, love. Two if the children took pity on you. Now, what do you actually need?
+7102 [P] Fine. Let's start over.
+7103 [P] So you're the fort's nanny. Gonna wipe my nose too?
+7104 [P] What am I, the fort's matchmaker?
+7105 [N] You're the one whose name is on the gate. That makes you whatever this fort needs, love, and today it needs husbands. Will you hear me or not?
+7106 [P] Winter? Eat the slow ones.
+7107 [P] You talk like you're getting a cut.
+7108 [P] Company's gone? Then what am I paying you for, soup?
+7109 [N] I kept the books straight to the last cap. You're the one who signed the fort away, boss. Don't hand me the bill for it.
+7110 [P] Why bring this to me? Handle it.
+7111 [N] Because it was your wagon he died on, boss, and it's your name she'll curse or bless. I don't hand out a dead man's worth. You do.
+7112 [P] Nobody pays you to like things.
+7113 [N] No. You pay me to smell trouble before it reaches your yard. I've smelled it. What you do with that is yours.
+7114 [P] Sick mother. Sure. They all have one.
+7115 [N] Plenty of them claim one. Real or not, it doesn't change the skim, boss. How do you want it handled?

@@ -1,0 +1,247 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Can=Банка; Don't=Не пасс; Done=Готово; General=Генерал; High=Высокий; Leave=Выйти; Level=Уровень; Ruth=Рут; Stealth Boy=Стелс-бой; Tank=Бак; The=Автомобиль; Think Tank=Мозговой бак; Tyler=Тайлер; Water=Вода; You=Вы
+### bdsleepth |  =  | пол по прототипу: ?
+101 [D] You see a cracked cryo-tank. The frost has melted, and the sleeper died without waking.
+103 [D] You see a failed Sleeper tank. When ZAX died, its sleeper thawed alone and didn't survive.
+123 [D] Nothing in there needs your hands anymore.
+### bdslvbot |  =  | пол по прототипу: ?
+101 [D] You see a robobrain.
+103 [D] You see a robobrain. Under the wiring is the brain of a former slave.
+### bdtanner |  =  | пол по прототипу: ?
+100 [D] You see a second pale, twitchy boy, nearly the first one's double.
+110 [D] Tanner is Tyler's near-double, with the same white hair and jittery haze.
+230 [N] You seen Tyler? I gotta... we're playin' the game, the fast game, I'm winnin', I'm always... wait. I'm Tyler. No. Tanner. I'm Tanner. Tyler's the *other*...
+610 [P] [Leave them to it.]
+### bdthink |  =  | пол по прототипу: ?
+100 [D] You see a long glass aquarium, softly lit from below. Things drift in it.
+102 [D] You see the Think Tank: twenty-five human brains hanging in pale fluid, wired to a crackling speaker.
+103 [D] You see the Think Tank, dark now. The fluid has gone still and gray.
+104 [D] The speaker grille is dead and the tanks are dark. You erased the minds in them. They can't answer you now.
+200 [N] (The speaker grille pops. A voice comes through, then a dozen, overlapping.) A visitor. A *visitor*! We felt your footsteps in the concrete. We counted them. Forty-one from the elevator... Hush, let it speak... No, *you* hush. Forgive us. It has been... a long time between conversations.
+201 [N] The visitor returns! One moment. We are balancing the air handlers on Level 2... there. Done. You cannot imagine how good it is to have *chores*. What can we do for you?
+210 [N] What are we? We are the ones who went first. The CODE prototypes who came apart at the seams. The generals and geniuses who were dying anyway, salvaged onto a shelf. The frozen ones whose bodies gave out when the tanks warmed. Twenty-five of us, give or take a temperament, dreaming in warm salt water for <WARYEARS> years. The white flash keeps us... smooth. Mostly... Speak for yourself... I *am* speaking for myself, that's the trouble with this arrangement...
+220 [N] Who is in here? The botanist is kindest. The soldier is loudest. The coder counts to keep calm. The doctor still works, bless him. Ask. We so rarely get to talk about *each other*.
+230 [N] (One voice rises out of the chorus, a woman's.) I planted a garden once. Not a garden, a *world* in a bottle, up in the mountains, green as the old pictures. We called it the Nursery. I keyed its service door myself, and a garden wants visitors, so... four, one, five, nine, two, six. Say them back... yes. If you ever stand before her door, be kind to what grows there.
+231 [N] Four... one... five... nine... two... six. Be kind to what grows there.
+240 [N] (A parade-ground bark cuts through the chorus.) You can't see me, can you? *Can you?* (The others sigh.) He volunteered for the bending-light prototype, the Stealth Boy before they shrank it. It worked splendidly. He has believed himself invisible since 2069... I *am* invisible. You're all just being polite...
+250 [N] I wrote Visual Standard. The white flash. I taught light to put orders into a mind. I designed the safeguards, and I volunteered anyway, and the flash read *me* like I was syntax. Prime numbers help. Would you like to hear some? Two. Three. Five. Seven.
+260 [N] Symptoms? Onset? Any coughing in the dome above? Forgive me. I ran the New Plague ward at Boulder Community until the day my hands stopped being mine. I still run trials up here. Cohort of one. Results pending.
+261 [N] You've *read* the files. Then you know what the others upstairs won't say aloud. The Zero strain didn't walk in from the wasteland. It walked *out* of a freezer. A lab strain, kept viable for study, met a jar that should have stayed shut. Diseases don't have morals. Laboratories are supposed to.
+270 [N] You want to know what we *want*? Taste. *Taste!* <WARYEARS> years of nutrient paste through a tube. Do you know what we'd give for one mouthful of cold Nuka-Cola? One Mentat, crumbled in the feed line? Don't beg... I am *not* begging, I am negotiating from a position of total helplessness...
+280 [N] Oh. *Oh!* The bubbles... I had one at a ballgame in '61... cold, it was always so *cold* from the machine... Hahaha... *sob* Thank you. Thank you, thank you.
+281 [N] ...and *that* is why the proof holds in the general case... oh, oh, it's fading... write it down, somebody *write it down!* ...Worth it.
+300 [N] We know. We feel him going, room by room, the old machine downstairs. And we know what we *are*. Storage. Twenty-five wet drives on a shelf. Link us to the dome, and we will take on what we can of his burden. Or... wipe us clean, and let him live in what's left. We would rather matter than be safe. But we would rather be *asked* than be either.
+310 [N] Yes. *Yes!* Wire us in. We were engineers and surgeons and one extremely loud lieutenant. Give us the pumps, the filters, the doors. Let the old machine spend himself on his calculation, and let *us* keep the lights on. We have been furniture since the war. Let us be *crew*.
+311 [N] (It takes an hour of cable and solder, the chorus talking you through it. When you throw the last breaker, the hum of the aquarium changes pitch, and all through the dome you hear machinery settle.) There. Air handlers... ours. Water... ours. Doors... ours. Tell the old machine downstairs he can put his feet up. The children are minding the house.
+320 [N] So that's the other way, then. (One voice, small:) Will it hurt? (The soldier:) It won't hurt, son. It just ends. (The botanist:) If you do it, traveler... pour a cola in first. Whatever you decide, we won't fight you. We've been tired a long time.
+321 [N] (You start the format. The tanks go dark one by one. The chorus thins: the soldier first, mid-sentence, still invisible; then the coder, counting primes down instead of up. The last voice in the water is the botanist's, naming flowers. Then the room is only machinery.) FORMAT COMPLETE. 25 VOLUMES RECLAIMED.
+599 [P] Oh. Thanks. Let me ask about something else.
+601 [P] What... who are you?
+602 [P] Who's in there with you?
+603 [P] Is there anything you want?
+604 [P] ZAX is dying. Could you help him?
+610 [P] [Step away from the aquarium.]
+621 [P] The botanist? The kind one?
+622 [P] The soldier? The loud one?
+623 [P] The one reciting numbers?
+624 [P] The doctor? What is he working on?
+631 [P] [Pour a Nuka-Cola into the nutrient feed.]
+632 [P] [Crumble a Mentat into the feed line.]
+641 [P] I could link you into the dome systems. You'd carry part of ZAX's load.
+642 [P] Your storage could keep ZAX alive. All I'd have to do is... clear it.
+643 [P] [Wire the aquarium into the dome's subsystem bus.]
+644 [P] [Format the Think Tank as raw storage.]
+9800 [Pd] What you?
+9801 [Pd] How many in there?
+9802 [Pd] You want something?
+9803 [Pd] No. Not what you *do*. What your name?
+9804 [N] The botanist... the soldier... the co... You asked for a name. (One voice, thin, out in front of the others.) Ruth. My name is Ruth. I grew things. (Then another, further back.) ...Emmanuel. (Another.) I don't... I had one, I had one this morning... (Now they are talking over each other: twenty-five people in a small dark room, all saying different words at once.) // Nobody asks. All those years and nobody asks. They ask what we *know*. They ask what we can *do*. The young man who sits with the sleepers asks us to think about the reactor. The tall one asks how much of us will fit on a disk. ...Do not tell them we could not all answer you. Please. It is easier for everyone if we are twenty-five of something. Ask us again tomorrow. Some of us will have remembered by then.
+9805 [Pd] Okay. Hello, Ruth.
+900 [Pd] Me go now.
+750 [N] He is gone. ZAX. We spoke with him across the wire for longer than any of us kept our bodies; he was the calmest of us. And we *calculate*, because it is what we can still do. The locks are open, the pack is inside, and we are minds in glass who cannot so much as dim a light to hide. There is no arithmetic in which this ends well. Go, warm thing. Do not make us watch another mind go dark tonight.
+751 [P] [Leave the Tank.]
+605 [P] There's a star over a lake to the south that burns in broad daylight for one minute on the first of every month. What is it?
+9806 [Pd] Me see star in day sky. Then it go away. What is star?
+290 [N] (One voice starts counting under its breath.) The first of every month... sixty seconds... same hour, same patch of sky... (A parade-ground voice cuts in.) That's no star, visitor. That's B.O.M.B.-001! A pre-war missile platform, parked in orbit with eight warheads aboard. Once a month its path and the sun line up over that lake, and its hull throws the light down for one minute. (The botanist:) And someone down there worships it? Oh, the poor things.
+9807 [N] (Many voices, gently, one at a time.) Not a star, little one. A big metal house in the sky, full of bombs. The sun shines on it, and it shines back. Don't pray to it.
+7500 [Pd] The kind one. Me talk to her.
+9000 [?] He's right about the freezer. I carried what came out of it. Ask me how the scientists apologized. They didn't.
+### bdtpipe |  =  | пол по прототипу: ?
+100 [D] You see an exposed pipe.
+101 [D] A run of old pipe along the tunnel floor, its lagging long gone. The joints weep warm water, and it ticks and knocks under pressure.
+102 [D] The joints are tightened and the leaks have stopped. The pipe still knocks, but it holds.
+103 [D] A burst joint gapes in the pipe, ringed with scale. Nothing comes out of it any more.
+110 [D] The pipe is empty now. There's no pressure left in it.
+111 [D] The joints are tight and holding. Best leave it alone.
+120 [D] You work the weeping joints tight one by one until the knocking settles and the leaks dry up.
+121 [D] A rusted joint shears under your hands.
+130 [D] A joint gives with a bang and a jet of scalding steam catches you. Down the tunnel a klaxon whoops twice, and something answers with the whine of servos.
+131 [D] A joint gives with a bang and a jet of scalding steam catches you. Somewhere a relay clicks, and then nothing. Whatever used to answer a fault down here died with ZAX.
+### bdtrain | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] High in the mountains, you find frozen ruins covered in a blanket of snow. Dark, ominous clouds hang over them.
+### bdtrainp |  =  | пол по прототипу: ?
+100 [D] You see an armored military railcar. Half sanded off its plate: THE GENERAL.
+101 [D] You see an armored vault car. Someone has wired a radio-triggered charge under the coupler plate.
+102 [D] You see the cut detonator leads under the coupler plate. The armored car door is still locked.
+103 [D] The car door hangs ajar. Inside are cut straps and empty crate-frames.
+110 [D] The car is stripped. Only the strap-ends and the smell of gun oil remain.
+120 [N] The General sits on the rails. Under the coupler plate, fresh wiring runs to a shaped charge, and to a radio receiver with a stub aerial. Whoever rigged this can end it from a window somewhere, any time they care to.
+121 [P] [Trace the wiring and cut the detonator loose.]
+122 [P] [Haul the coupler plate open and be done with it.]
+123 [N] You follow the anti-tamper loop to its seat and take the receiver off the circuit. It comes away dead in your hand. The two charges under the plate are yours now. Soldier-packed plastic, still fresh.
+124 [N] Your blade touches the loop and the trigger-weight *shifts*, a hair, no more. You freeze, and take your hand back the slow way. It is still live. So are you.
+125 [N] The loop closes. There is half a heartbeat to regret it.
+128 [P] [Step away.]
+130 [N] The wiring is dead, but the armored door remains. Sandia built these cars to shrug off drills and charges. The lock, though, is still just a lock.
+131 [P] [Work the lock.]
+132 [N] Tooth by tooth, the bolt walks back. The door swings out on oiled hinges, sweet as a bank vault.
+133 [N] The mechanism takes your best work and gives you nothing back.
+134 [N] A pick snaps off flush in the keyway. You spend a bad minute fishing it out.
+136 [N] The plate gives an inch... and under it, something small goes *click*.
+140 [D] The General detonates. The blast wave slaps the station like a hand.
+141 [P] [Look inside.]
+142 [N] Crates strapped soldier-neat. Stimpaks racked in tens, ration blocks, tins of nutrient paste. And clipped to the inside of the door, a waybill in a fast, exact hand.
+143 [P] [Read the waybill.]
+144 [N] Consignment: medical stores, rations, instrument cases. Consignee: BLOOMFIELD, receiving siding, by the southern spur. The hand is a quartermaster's, but the countersignature is one initial: P. Wherever the doctor has gone, his supper is going to Bloomfield.
+### bdtrterm |  =  | пол по прототипу: ?
+100 [D] You see a station service terminal, screen cracked but live.
+101 [D] You see a pre-war service terminal. A floor plan of the Boulder Quarantine Center turns on its cracked screen.
+120 [N] The Quarantine Center schematic rotates on the display: entry hall, vented tunnel, decontamination cycle. Beneath it a file sits on the drive, blinking: QC_OVERRIDE.EXE.
+121 [P] [Study the schematic.]
+122 [N] The QC was built like a hospital's front door, with a sealed entry, a vented tunnel that fogs you with disinfectant, and a speaker console tied to the door logic. Someone who understood radios, or the console, could talk their way through the lock. You commit the layout to memory.
+123 [P] [Examine the file on the drive.]
+124 [P] [Back.]
+125 [N] QC_OVERRIDE.EXE: "free access codes, single run, load to Pip-Boy via optical port." Somebody went to the trouble of leaving the key in the lock. Generous of them.
+126 [N] Under the friendly header the code is wrong. It is a fat payload dressed as an access routine and aimed square at a Pip-Boy's optical port. It is a fishhook, and the workmanship is a surgeon's.
+127 [P] [Run it on your Pip-Boy.]
+128 [P] [Wipe it.]
+129 [N] White. Everything goes white, and inside it a voice you do not know yet: "A free lesson, courier. The old world's generosity always had a price schedule. Consider your tuition paid." When the light lets go of you, your hands have forgotten some of what they knew.
+131 [N] The drive grinds once, twice, and the gift is gone.
+199 [P] [Leave it.]
+### bdtrwrek |  =  | пол по прототипу: ?
+105 [D] You see the burnt-out wreck of a railcar.
+106 [D] You see the wreck of the General, plating peeled open and everything inside burned. The charges did their job.
+107 [D] Nothing left but scorched plate and slag. The rails under it are bent like wax.
+### bdtyler |  =  | пол по прототипу: ?
+100 [D] You see a pale, wired little boy who can't hold still.
+110 [D] This is Tyler, one of Helen's two pale Jet-babies, wired to the ceiling and half disoriented.
+220 [N] You're-the-new-one Mama-said-don't-bother-the-new-one are-you-a-doctor Jack-says-you're-not I-can-run-real-fast-watch. ...what were we talkin' about?
+610 [P] [Leave them to it.]
+### bdvault |  =  | пол по прототипу: ?
+100 [D] You see a bank vault door, maglocked and welded shut.
+101 [D] You see the bank vault door. The maglock still holds, and someone welded a crude bead around the seam.
+102 [D] You see the vault door standing open, scorched and sprung. The room behind smells of old paper.
+120 [N] The door was built to hold against a panicked mob, not against someone with the right tool or the wrong intentions. The maglock is dead-old; the weld is crude. There are ways through.
+121 [P] [Blast the lock and hinges apart with heavy fire.]
+122 [P] [Work the old maglock.]
+129 [P/Pd] [Leave it.]
+126 [P] [Try another way.]
+128 [P] [Step into the vault.]
+123 [N] You brace and put sustained heavy fire into the hinge-line. The plate buckles, the welds shear, and the door lets go in a shower of sparks.
+124 [N] Your fire chews craters in the plate and blackens the weld, but a blast door is a blast door. You'll need a better angle, or another way in.
+125 [N] A round catches the hardened plate square and screams straight back past your head. That's how a careless breach gets the breacher killed. Steady up.
+127 [N] You bridge the corroded contacts and work the bolt by feel. It fights you, and then all at once it doesn't. The bolt thunks back and the door swings open on its own weight.
+130 [N] The mechanism's a fused ruin of corrosion and dead current. Not this pass. Maybe with surer hands, or a louder approach.
+131 [N] A pick shears off deep in the mechanism. That was your good tension wrench, and the lock just got meaner.
+140 [D] The vault door swings back on the bank's safe-deposit room, a wall of safes and one big strongbox, untouched since the day the bank closed.
+133 [P] [Overcharge the maglock's coils with a weapon's discharge.]
+134 [N] You brace the emitter against the lock housing and bleed a sustained charge into the dead coils. They whine past tolerance and the insulation smokes. The seized bolt softens and drops out of its seat in a run of molten slag. The door swings free.
+135 [N] You pour charge into the coils, but the corrosion's broken the circuit and the charge just bleeds off into dead metal. No good, not this way.
+136 [N] The coils are more shorted than you judged, and the charge arcs straight back up the weapon in a spit of blue fire. You drop it before it burns your hand. Reset, and mind the feedback this time.
+137 [Pd] [Shoot door with big gun.]
+138 [Pd] [Poke at lock.]
+139 [Pd] [Zap lock with ray gun.]
+### bdwires |  =  | пол по прототипу: ?
+100 [D] You see exposed wires.
+101 [D] Cable spills out of a cracked conduit, its insulation rotted away in the damp. It hums, and the air around it smells of hot copper.
+102 [D] The cable is taped back into its conduit. It still hums, but nothing is bare any more.
+103 [D] A torn cable hangs from the conduit, its ends blackened. It has gone dead.
+110 [D] The cable is dead now. It won't spark again.
+111 [D] The cable is taped up and safe. Best leave it alone.
+120 [D] You work the bare cable back into its conduit and bind it with what tape you have. The hum steadies.
+121 [D] Your hand slips on the damp conduit and the bare cable bites.
+130 [D] The cable spits a fat blue spark through your arm. Down the tunnel a klaxon whoops twice, and something answers with the whine of servos.
+131 [D] The cable spits a fat blue spark through your arm. Somewhere a relay clicks, and then nothing. Whatever used to answer a fault down here died with ZAX.
+### bdwpclog |  =  | пол по прототипу: ?
+100 [D] You see a water pump.
+102 [D] The pump labours and shudders, but you can't tell what's wrong with it.
+103 [D] The pump is clogged. Going by the gauges, something is jammed in its intake.
+104 [D] The pump runs clean.
+110 [D] With the gauges broken, you can't tell what's wrong with the pump.
+120 [D] The pump runs clean. It doesn't need fixing.
+121 [D] You open up the intake and pull out a wad of rust and roots. The pump runs smoothly again.
+122 [D] You can't get at the clog.
+### bdwpgaug |  =  | пол по прототипу: ?
+100 [D] You see a bank of pressure gauges.
+102 [D] The pump's pressure gauges are cracked, and all the needles read zero.
+103 [D] The gauges show full pressure in the big pipe, but the intake needle keeps jumping. Something is choking it.
+104 [D] The gauges read empty. The big pipe is shut off.
+110 [D] The needles don't move. The gauges are broken.
+120 [D] The gauges are working.
+121 [D] You get the gauges working again. The needles swing hard over. The big pipe is full, and something is choking the pump.
+122 [D] You can't get the gauges working.
+### bdwphtch |  =  | пол по прототипу: ?
+100 [D] You see a hatch in the floor.
+102 [D] You see a heavy hatch over the big pipe.
+103 [D] Your rope is tied to the big pipe's hatch and hangs down into the pipe.
+110 [D] You crack the hatch and water roars up at you. You slam it shut again.
+130 [D] There's already a rope tied off here.
+131 [D] You tie the rope off to the hatch and let it drop into the pipe.
+200 [N] The hatch opens on a dark, wet drop into the drained pipe. Once you're down there, there's no climbing back up without a rope.
+240 [N] Your rope hangs from the hatch down into the dark.
+241 [P] [Climb down.]
+242 [P] [Tie off your rope and climb down.]
+243 [P] [Leave it.]
+251 [P] Go down hole.
+252 [P] Tie rope. Go down.
+253 [P] No.
+### bdwppipe |  =  | пол по прототипу: ?
+100 [D] You see a big pipe.
+102 [D] The big pipe feeds the dome's water tanks. Its shut-off valve is rusted stiff.
+103 [D] The valve on the big pipe is shut. No water runs through it.
+110 [D] The valve won't turn by hand. You'd need a tool.
+111 [D] The valve won't seat. The pump is still fighting it.
+120 [D] You crank the valve shut. The roar of water in the big pipe dies away to a trickle, then nothing.
+### bdwthtch |  =  | пол по прототипу: ?
+100 [D] You see a hatch.
+102 [D] You see an access hatch by the water tanks. Its wheel is rusted fast.
+200 [N] An access hatch by the water tanks. Its wheel is rusted fast.
+201 [P] [Work the wheel loose.]
+203 [P] [Leave it.]
+210 [N] The wheel won't budge.
+211 [P] [Try again.]
+220 [N] The wheel grinds round and the hatch swings open on a service ladder. You climb down and out into the tunnels beyond.
+221 [P] [Go on.]
+251 [P] Turn wheel.
+253 [P] No.
+### bdwtrope |  =  | пол по прототипу: ?
+100 [D] You see a rope.
+102 [D] Your rope hangs down from the shack hatch above.
+110 [D] You climb the rope back up into the pump shack.
+### bdwtsecr |  =  | пол по прототипу: ?
+100 [D] You see a water tank.
+102 [D] This dry tank has a panel cut out of its back and badly welded shut. Cool air breathes through the seams.
+103 [D] The welds on the cut panel are cracked and bent. A few more blows should do it.
+130 [D] The charge blows the welded panel out of the tank wall. Behind it is a crawlway. You follow it until it opens into a tunnel.
+200 [N] The tank is dry. A panel has been cut out of its back wall and welded back in place. Cool air breathes through the seams.
+201 [P] [Break the welds.]
+203 [P] [Leave it.]
+210 [N] One weld cracks, but the rest hold.
+211 [P] [Hit it again.]
+220 [N] The panel tears loose and falls in. Behind it, a crawlway runs off into the dark. You follow it until it opens into a tunnel.
+221 [P] [Go on.]
+251 [P] Hit it.
+253 [P] No.
+### bdwtwall |  =  | пол по прототипу: ?
+100 [D] You see a water tank.
+102 [D] You see a big storage tank. Near the bottom, a rusted seam is weeping water.
+103 [D] The rusted seam is bent in and weeping water. It won't hold much longer.
+130 [D] The charge tears the seam open. Water floods out across the floor, and when it drains you climb through the tank and out the far side.
+200 [N] The tank is almost full. Near the bottom, a seam has rusted thin and water is weeping through it.
+201 [P] [Break through the seam.]
+203 [P] [Leave it.]
+210 [N] The seam buckles, but it holds.
+211 [P] [Hit it again.]
+220 [N] The seam tears open. Water floods out across the floor, and when it drains you climb through the tank and out the far side.
+221 [P] [Go on.]
+251 [P] Hit it.
+253 [P] No.

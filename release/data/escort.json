@@ -1,0 +1,80 @@
+{
+    "professionId": 15,
+    "post": {
+        "standing": 25,
+        "standingPoor": 5,
+        "standingCrit": 8,
+        "critBonusPct": 150,
+        "feeBase": 60,
+        "feePerRank": 25,
+        "hours": 8,
+        "pandemicPct": 2,
+        "payPct": [
+            100,
+            50,
+            25
+        ]
+    },
+    "negotiation": {
+        "minRank": 1,
+        "maxPayBonusPct": 20
+    },
+    "brothel": {
+        "activeGvar": "GVAR_ESCORT_HOUSE_OPEN",
+        "lastDayGvar": "GVAR_ESCORT_HOUSE_DAY",
+        "staffedGvar": "GVAR_MARYJO_HOUSING",
+        "incomePerDay": 110,
+        "standingPerDay": 0,
+        "intervalDays": 1,
+        "maxPerCollect": 1600,
+        "upgrades": [
+            {
+                "key": "decor",
+                "name": "Бархат и свет ламп",
+                "cost": 900,
+                "rankMin": 1,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "cellar",
+                "name": "Частный винный погреб",
+                "cost": 1100,
+                "rankMin": 2,
+                "incomeAdd": 10,
+                "standingAdd": 0,
+                "capAdd": 500
+            },
+            {
+                "key": "guard",
+                "name": "Вышибала",
+                "cost": 1500,
+                "rankMin": 2,
+                "incomeAdd": 20,
+                "standingAdd": 0,
+                "capAdd": 300
+            },
+            {
+                "key": "name",
+                "name": "Имя, которое шепчут",
+                "cost": 1700,
+                "rankMin": 3,
+                "incomeAdd": 10,
+                "standingAdd": 0,
+                "capAdd": 0
+            }
+        ]
+    },
+    "liaison": {
+        "stake": 500,
+        "winMult": 160,
+        "critWinMult": 260,
+        "loseMult": 40,
+        "standing": 20,
+        "critBonusPct": 150,
+        "standingCrit": 10,
+        "incomePerSkillPoint": 3,
+        "hours": 6
+    }
+}

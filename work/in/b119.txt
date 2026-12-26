@@ -1,0 +1,598 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Arroyo=Арройо; Azkee=Азки; Back=Назад; Brotherhood=Братство; Bunker=Бункер; Can=Банка; Cipher=Шифр; Clean=Чист; Deal=Сдать; Don't=Не пасс; Done=Готово; Good=Хорош; Hecate=Геката; High=Высокий; Isaac=Айзек; Junk=Хлам; Leave=Выйти; More=Далее; Name=Название; Odell=Оделл; Radian=Радиан; Robot=Робот; Symm=Симм; The=Автомобиль; Trig=Триг; Well=Колодец; You=Вы
+### mvpoker |  =  | пол по прототипу: ?
+100 [D] You see a green-felt poker table with a deck squared up for a fifth hand.
+101 [D] This poker table has an empty chair. Five-card draw, if you've got the caps and the nerve.
+### mvradbrl |  =  | пол по прототипу: ?
+100 [D] You discover that the empty glowing barrel held contaminated fertilizer.
+101 [D] You see an empty fertilizer barrel with a faintly glowing residue. Best check it with a Geiger counter.
+### mvradian | Radian = Радиан | пол по прототипу: ?
+100 [D] You see a Cipher suffering from a nervous disorder.
+101 [D] You see Radian.
+102 [D] He shakes a lot, especially in his hands.
+150 [D] You cured Radian's illness.
+151 [D] Instead of curing Radian, you gave him some extremely addictive painkillers instead. He'll feel cured, but only for a few hours.
+152 [D] You used Radian's painkiller addiction against him and forced him to sabotage the wind turbine for you.
+200 [N] *cough* What do you want, outsider? Can't hold a count today. Make it quick.
+201 [P] Who are you?
+202 [Pd] Who you?
+203 [P] Goodbye.
+204 [Pd] Buh-bye.
+230 [N] *cough* Hello, again.
+260 [N] Hello, doctor! Thanks again for curing me.
+290 [N] Hey, doctor, I think I'm getting sick again. I could *really* use some more of that medicine.
+291 [P] What do you do around here, Radian?
+292 [Pd] What you do here?
+293 [P] Are you all right?
+294 [Pd] You not look good.
+295 [P] I can probably do something about that illness, Radian.
+296 [P] Well, Radian, that medicine isn't cheap or easy to come by.
+320 [N] R-Radian. My number was a good one once, or...
+321 [P] What do you do around here?
+322 [P] Do you know what's wrong with you?
+350 [N] *cough* No. Pretty sick. Can't get the numbers to sit still no more. Somethin's off in me an' I can't factor it.
+351 [P] Hmmm... dilated pupils, clammy skin... do you feel thirsty and dizzy all the time?
+352 [Pd] You sick. Me doctor. Me fix you.
+353 [P] Sorry to hear that. What do you do here?
+354 [Pd] Oh. What you do here?
+380 [N] Yeah. Been drawin' more than my fraction of the water. More than my share divides out to. *cough*
+381 [P] It sounds like you've got High Desert Fever. It's not contagious, but it'll eventually kill you if it isn't treated.
+410 [N] *cough* Can you help me?
+411 [P] Yes, I can. The fever can be treated with common medicines available in my doctor's bag.
+412 [P] I could, but I don't have a doctor's bag with me right now.
+440 [N] Thank you. *cough*
+441 [P] [Pull out supplies from your doctor's bag and give Radian the cure.]
+442 [P] [Use supplies from your doctor's bag to give Radian some extremely addictive painkillers instead of the cure.]
+470 [N] Please! I need more medicine. Ain't got caps, but I'll do anything. Name any figure, *anything!*
+471 [P] Sing for me.
+472 [P] Anything, huh? Would you sabotage the wind turbine?
+500 [N] Uh... okay. Ahem. "Give me a kiss to build a dream on, and my imagination will thrive upon that kiss. Sweetheart, I ask no more than this: a kiss to build a dream on."
+501 [P] Nice, very nice.
+502 [P] Now I want you to do is to sabotage the wind turbine.
+530 [N] I can't do that! The water figure's thin as it is. Kill the turbine an' all of us divide down to nothin'!
+531 [P] Well, I guess you don't need more medicine after all, then. I'll just go sell it, or maybe throw it away, or feed it to an ill-tempered brahmin...
+560 [N] No, no! Wait! You bastard, what have you done to me? I'll do what you ask - just give me the medicine.
+561 [N] No, no! Wait! You bitch, what have you done to me? I'll do what you ask - just give me the medicine.
+562 [P] I don't think so, Radian. Do what I asked first, and *then* you'll get your medicine.
+590 [N] D-don't go anywhere. I'll do it, and be right back.
+591 [P] All right. Oh, and Radian - don't even think about betraying me.
+620 [N] *cough* Wow... I'm feeling pretty good... and sleepy.
+621 [P] Why don't you just take a nap now, and I'll come see you again in a few hours.
+650 [N] I'll do that. Thanks, doctor.
+651 [P] I'll check back in an hour to see how you're doing. Goodbye.
+680 [N] Wow! I feel much better already! Thanks, doctor!
+710 [N] *cough* Same as the rest, mostly: farm, hunt, guard the village. Used to keep the turbine's figures too, 'fore my count went soft. Been too weak for any of it lately.
+740 [N] I'm back to helping out with the farming and hunting, thanks to you.
+770 [N] I'm feeling a little better, but I'm starting to get the shakes again.
+800 [N] *cough* You, a doctor? That don't add up. *cough* Thanks for the offer, but stay away from me.
+801 [Pd] Okay. What you do here?
+830 [N] Oh. *cough* Thanks, anyway.
+831 [P] What do you do here?
+860 [N] There, it's done. Give me my medicine!
+861 [P] Good. Here's your medicine.
+890 [N] Am I done humiliating myself? Can I have the medicine now?
+891 [P] Sure. Here you go.
+892 [P] Not just yet. I'd also like you to sabotage the wind turbine for me.
+920 [N] Ahhhh... feeling *so* much better again.
+950 [?] *cough* Hey! Hey, doctor! It's me! Radian, remember?
+951 [?] Why, hello, Radian. What are you doing in Hoover Dam?
+980 [?] *cough* Hey, doctor. You, uh, brought some medicine for me?
+981 [?] Yes, I did. You'll need to do something for me first, though.
+1010 [?] *cough* Village is gone. Hounds subtracted everybody but me. I'm the remainder. Hey... you got any more medicine? The stuff round here don't count for much.
+1011 [?] Sure, Radian. But, there's something I need you to do, first.
+1012 [?] Sorry, I'm out.
+1040 [?] Again? Okay, what you want done, and I'll go do it. *cough*
+1042 [?] I want you to work for me at Fort Abandon. Go there on the next caravan.
+1070 [?] *cough* Well, I'm not going anywhere. Do me a favor and scrounge some up for me, will you? *cough*
+1503 [P] [Tell Radian to poison the Ciphers' food if he wants his next dose.]
+1860 [N] [Radian does as you say. He works your poison into the village food stores, and no one suspects him. The Ciphers will never know it was you.]
+1861 [P] Good. That should do it.
+29001 [D] You poisoned Mesa Verde's food supply for the Vipers.
+7500 [Pd] Me got real doctor bag. See?
+7501 [N] *cough* That's a doctor's bag, all right. Can't add up much worse than I am. Go on, then.
+7502 [Pd] Okay. Here medicine.
+7503 [Pd] You welcome. Bye.
+7504 [Pd] You want medicine? Break wind-spinner first.
+7505 [Pd] You want medicine? Put poison in food first.
+7506 [Pd] Go. Me wait here.
+7507 [Pd] Good. Here medicine.
+7508 [Pd] Good. Me go now.
+### mvroul |  =  | пол по прототипу: ?
+100 [D] You see a roulette wheel set into a felt table. Its pockets are worn smooth.
+101 [D] You see a roulette table with a polished wheel and a rack of caps.
+### mvsickp |  =  | пол по прототипу: ?
+100 [D] You see a Cipher, gravely ill.
+101 [D] You see a Cipher on a straw pallet with blistered skin and hair falling out. It's the worst radiation sickness you've seen.
+102 [D] [The pieces snap together.] This is the same poison that's in the fields. The crops are killing the village, one meal at a time.
+103 [F] *wheeze*
+104 [F] ...cold... so cold...
+105 [F] *cough* *cough*
+110 [D] You've already made your diagnosis. Without clean food, there is little more medicine can do for them here.
+111 [D] You examine the lesions and bleeding gums. This is chronic radiation poisoning, absorbed over months. And it's dietary. It's coming from something they eat.
+112 [D] If the sickness comes with the meals, something is wrong with the village's food. The crops would be the place to start asking questions.
+113 [D] Radiation, dietary, chronic. Put that beside what you've learned of the fields, and it's plain that the crops are poisoning the village.
+114 [D] The symptoms blur together. Anemia and infection look like wasting sickness this far along. You can't pin it down.
+115 [D] [The pieces snap together.] This is radiation, taken in with each meal. Whatever is wrong with this village's crops, it is poisoning the people who eat them. Find out what's feeding those fields.
+116 [D] Radiation, dietary, chronic. Whatever is wrong with the village's crops, it's in the food now, and it's killing these people. Find out what's feeding those fields.
+### mvsoil |  =  | пол по прототипу: ?
+100 [D] You see greenhouse soil. The crops rooted here have grown unnaturally large.
+101 [D] The counter shrieks the moment you bring it near the soil. The dirt itself is saturated with radiation. Whatever they're feeding these crops is contaminating the ground.
+102 [D] You can't determine anything unusual about the soil.
+103 [D] You study the soil closely. Its makeup is all wrong for farmland, and the signs point one way. The dirt itself is saturated with radiation. Whatever they're feeding these crops is contaminating the ground.
+104 [D] You've churned this bed into a mess. It can't tell you anything now.
+### mvsymm | Symm = Симм | пол по прототипу: ?
+100 [D] You see a weather-beaten Cipher.
+101 [D] You see Symm.
+102 [D] He seems like an adventurous type.
+200 [N] Yes, outsider? State your value.
+201 [P] Who are you?
+202 [Pd] Who you?
+230 [N] Outsider! What do you know of what was done here? Speak, and let your numbers be true.
+231 [P] What are you talking about?
+232 [Pd] What you say?
+233 [P] Goodbye.
+234 [Pd] Buh-bye.
+260 [N] To remain within the village's count, I must work, and I cannot solve a thing while you disturb me. What do you need?
+261 [P] Trig said you might know something about a docking clamp.
+262 [Pd] You know stuff about docking thingie?
+290 [N] I am Symm. Is there some quantity you need of me?
+291 [P] Nothing actually.
+292 [Pd] No.
+320 [N] My people have been subtracted, slaughtered to the last! You are an outsider. What do you know of this?
+321 [P] Well, last time I was here, they were having some trouble with the Hounds of Hecate. Looks like the Hounds won.
+322 [P] Everything. I was the one who killed them.
+350 [N] Idiot! My people are dead, reduced to zero! What do you know about this?
+351 [Pd] Maybe dog guys kill them.
+352 [Pd] Me kill everybody.
+380 [N] Then the Hounds shall pay in full for the murder of my people. Step aside, outsider. Vengeance is the only balance that remains.
+381 [P] Wait! Do you know anything about a docking clamp?
+382 [Pd] Wait! Me need docking thingie!
+408 [+/N] I have explored many places of the Old World and stored many things in my Pip. Perhaps what you need is in there.
+409 [+/N] But I see that you don't have a Pip. I cannot transfer what I know to you.
+410 [+/N] I see that you, too, have a Pip. I shall transfer what I know to you.
+411 [P] Thank you.
+412 [Pd] Thank.
+413 [P] Crap.
+414 [Pd] Poo.
+440 [N] I shall balance the ledger for my people! Die!
+441 [P] [Defend yourself.]
+### mvtarot |  =  | пол по прототипу: ?
+100 [D] You see a cloth-draped table with a worn tarot deck fanned across it.
+101 [D] You see a fortune-teller's table, candle stubs and the Major Arcana. The cards seem to watch you back.
+### mvtop | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] As you make your way up to the summit of Mesa Verde, a sweeping view unfolds, revealing rugged canyons and the distant mountain ranges. Suddenly, a nearby cry for help pierces the wind.
+### mvtracks |  =  | пол по прототипу: ?
+100 [D] You see a cold campfire and cart ruts. A caravan broke camp here in a hurry.
+101 [D] You see days-old ashes, boot prints, cart tracks, and something else churned into the dirt.
+102 [D] The tracks veer to the northeast, and there is a great deal of dogshit mixed into them. The Ciphers said nothing about the traders keeping dogs, so wherever these slavers come from, there must be a lot of dogs. [Dogtown has been marked on your map.]
+103 [D] You kneel over the churned dirt, but the prints blur together into nothing you can follow.
+104 [D] The trail you read heads northeast, toward the dog-ridden ruins of Dogtown.
+105 [D] A cold, abandoned campsite. Nothing here seems to mean much.
+106 [D] You stoop too eagerly and scuff through the prints. By the time you catch yourself, the campsite is trodden to mud. The trail is gone for good.
+### mvtrig | Trig = Триг | пол по прототипу: ?
+100 [D] You see a busy electrician in her late 20s.
+101 [D] You see Trig.
+102 [D] She sings the schematics aloud as she works.
+105 [D] You helped Trig build an alarm for the path leading up to village.
+106 [D] Trig repaired the Brotherhood's broken Pip-Boy. Time to show it to Commander Brixley at the Maxson Bunker.
+200 [F] Ahr 1, 3 vee resistor, wire sequence 1 dash 29, 3 dash 103 dash 109, ahr 2, 1 point 5 vee resistor...
+201 [F] Resistor in place, wires aligned, now for the capacitor... got to stabilize the current.
+202 [F] Ahr 5, 12-volt supply, let's see if this can handle the load.
+203 [F] Flip the diode, reverse the polarity, no wonder it wasn't working.
+204 [F] Sequence 4, wire's a bit short, let's reroute it through the second port.
+205 [F] Hmm, 1-ohm resistor? That's not going to cut it, let's swap it out for 5.
+206 [F] Capacitor seems overcharged... we're going to need a new one, or it'll blow.
+207 [F] Ah, there's the problem. Ground wire wasn't even connected.
+208 [F] Wiring harness looks frayed... better reinforce it before this thing catches fire.
+209 [F] Circuit breaker, second panel... let's hope this doesn't trip when we power it up.
+210 [F] Fuse is blown... need to find a 15 amp replacement or this thing's dead in the water.
+211 [F] Pin 13 is loose... tighten that up or we're not getting a signal through.
+212 [F] This relay's burnt out. We'll need a replacement, or it'll keep shorting the system.
+213 [F] Ah, forgot the heat sink on the transistor... no wonder it's overheating.
+214 [F] Schematic's got a misprint. That's why it keeps blowing the fuse.
+215 [F] Ahr 6, diode in place, but the voltage regulator's looking fried.
+216 [F] Circuit seems stable, but the oscillation is off. Time to recalibrate.
+217 [F] Potentiometer's set too high, let's dial it back to 20k ohms.
+218 [F] Sequence 7, we're missing the ground connection... time to solder that in.
+219 [F] Looks like the resistor's been swapped... no wonder the power is fluctuating.
+220 [F] The coil's got too much inductance. Let's trim the wire and reduce the loop count.
+230 [N] I'd love to talk, but the angle's all wrong on this thing right now. Arrrgh! Stupid piece of junk! Why won't you *resolve*?
+231 [P] Who are you?
+232 [Pd] Who you?
+233 [P] Goodbye.
+234 [Pd] 'K.
+260 [N] Hi there. What's the new variable?
+9803 [N] Hey, it's you! Your name's been lighting up conversations all over the Mesa, all positive signal, no noise. What's the new variable?
+9804 [N] Oh. It's you. Word around the Mesa's got a bad hum to it where you're concerned. Don't go crossing any wires in here! What d'you want?
+261 [P] Show me what you have for sale.
+262 [Pd] Me buy things.
+263 [P] What do you do here, Trig?
+264 [Pd] What you do here?
+265 [P] What are you working on?
+266 [Pd] What you doing?
+267 [P] Your laser cannon needs a new set of capacitors. The ones you have installed "look" okay, but they're immediately discharging any energy the cells pour into them.
+268 [Pd] Big gun thingie need new... uh... thingie. [You do your best to describe what's wrong with the cannon.]
+269 [P] I fixed your laser cannon. It just needed a new set of capacitors. So, can we shoot something, or "someone", with it now?
+270 [Pd] Me fix gun thingie. It need new, uh, thingies. Me wanna shoot stuff!
+271 [P] I'd like to buy your inventions.
+272 [Pd] Me buy those things you made.
+273 [P] I have the money for your inventions.
+274 [Pd] Me not poor anymore. Me buy things you made.
+275 [P] You wouldn't happen to know how to build a docking clamp, would you?
+276 [Pd] Me need clamp thingie built. You know how?
+277 [P] The Brotherhood of Steel is looking for someone to maintain their equipment, and I told them the Ciphers could do it. They want proof. Care to provide some? [You hold out the broken Pip-Boy 2000.]
+278 [Pd] Metal men have broken beep-thing. You fix, then everybody be friends. [You hold out the broken thing.]
+290 [N] I'm Trig, and... damn it, *why* won't these numbers square?!
+291 [Pd] What job you do here?
+292 [P] What's that thing near the cliff? Some sort of weapon?
+293 [Pd] What big thingie by cliff?
+320 [N] Tryin' to rig an electronic alarm for the village, trip it off the angle of approach, warn us when somethin's climbin' the path.
+321 [P] Oh, I see. Show me what you have for sale.
+322 [Pd] Oh. Me buy things.
+323 [P] Interesting. What else do you do around here?
+324 [Pd] Uh, okay. What more you do here?
+325 [P] I know something about electronics. Mind if I take a look?
+326 [Pd] Me know that stuff. Gimme.
+327 [P] You don't need anything that fancy. I'll show you how to make a simple alarm using materials found in the wild.
+328 [Pd] That no good. Me show you how to build noisy thing with sticks and stuff.
+350 [N] Well, normally I don't trust any figure that doesn't run off a battery, but I guess it'll balance. Show me.
+351 [P] [You show her how to build a primitive but effective alarm.]
+380 [N] Well, it holds within tolerance for now. Thanks!
+381 [P] No problem. Show me what you have for sale.
+382 [Pd] Yup! Me buy things now.
+383 [P] You're welcome. Goodbye.
+384 [Pd] Me go now.
+410 [N] Go ahead. I've run the numbers on this thing 'til I'm ready to throw it over the cliff.
+411 [P] Hmmm... try connecting that wire *here* and this wire over *there*. Okay, that should do it. [The alarm starts shrieking.]
+412 [Pd] Um... that go *here*, that go *there*. Okay, maybe it work now. [The alarm starts shrieking.]
+440 [N] Hey, thanks! With this, no one climbs that path without the numbers catchin' 'em first.
+441 [P] That looks like some sort of cannon at the edge of the cliff.
+442 [Pd] What big gun thingie over there?
+470 [N] Well, it's *supposed* to be a high-yield laser cannon, but right now the figures don't add up to anything but junk.
+471 [P] Who did you want to shoot?
+472 [Pd] You shoot somebody?
+473 [P] What's wrong with it?
+474 [Pd] Why it not work?
+500 [N] Those damn Hounds, bottlin' us up in the village. The cannon's got a clean angle on 'em, a straight line, no obstruction. Now if I can just get the numbers to fire...
+501 [P] What's wrong with the cannon?
+502 [Pd] Why gun thingie broken?
+530 [N] I really wanted to put those Hounds in its sights, but they've been subtracted already, so I'll strip it for parts and carry 'em into somethin' else. The cannon never did solve, anyway.
+560 [N] Go ahead, but be really, *really* careful with it. Most of the parts I used to make it are just about impossible to find.
+561 [P] I see.
+562 [Pd] Me seen.
+590 [N] Oh, I fix the broken electronics folks haul in, read the schematic, match the sequence, trade 'em back. And I work out new ones whenever I've got the parts to figure with.
+591 [P] Do you have anything to trade now?
+592 [Pd] Me can buy things now?
+593 [P] So, what have you invented?
+594 [Pd] What you make?
+620 [?] Here, I'll show you what I have available.
+621 [P] Let me see.
+622 [Pd] Me see.
+650 [N] I've only balanced two that work... sort of. One scares off animals somehow, dogs especial. I was aimin' to build the village an alert system off it.
+651 [P] And the other one?
+652 [Pd] That not two. One plus one equal... two. What number two?
+680 [N] The other's this low-powered laser pointer. All it does is throw a red line at whatever you aim it at, straight as a rule. Was *supposed* to solve out to a miniature death ray.
+681 [P] Are you willing to sell either of them?
+682 [Pd] Me buy them!
+710 [N] Every time I fire it, the fusion cells drain down to zero and nothin' happens. Somewhere the sequence breaks, and I can't factor out where.
+711 [P] Mind if I take a look at it?
+712 [Pd] Me go look at it.
+740 [N] You actually want to *buy* them? Well, it's your money. 100 caps for both of them.
+741 [P] Done.
+742 [Pd] Okay.
+743 [P] That's pretty pricey for a couple of inventions which don't do what they're supposed to. 75 caps is much more fair.
+744 [Pd] Nuh-uh! They not work, so me give you... um... uh... not 100.
+745 [P] Sorry, I don't have the cash on me right now.
+746 [Pd] Ugh. Me too poor. Can't buy.
+770 [N] Well, I doubt anyone else wants them, so come talk to me again when you get the money.
+771 [P] Alright then.
+800 [N] All right, 75 it is.
+801 [P/Pd] Deal.
+802 [P] Damn, I just realized I don't have the money.
+830 [N] All right, not 100. How about 75?
+831 [Pd] Eek! Me too poor! Can't buy.
+860 [N] Damn. I'm out of capacitors. However, there's a place a little west of here called Fort Aradesh where I trade for parts once in awhile. Maybe you can find those there.
+861 [P] Lucky for you, I happen to have a spare set of capacitors on me.
+862 [Pd] Gah! It need these thingies! [Show her the spare capacitors you have.]
+863 [P] Thanks for the information. Goodbye
+864 [Pd] Ugh. Goodbye.
+890 [N] I'm really sorry, but that just doesn't parse for me.
+920 [N] Lucky me, indeed. Come on, let's hurry up and install those things. Those Hounds are going to be in for *such* a surprise.
+921 [P] Let's do it.
+922 [P] Hold on. I'm not just *giving* these to you. I'd like some payment first, please.
+950 [N] Oh, *those*. Why didn't you just show them to me in the first place? Come on, let's hurry and up and install those things. We've got some Hounds to toast.
+951 [Pd] Yeah, yeah!
+952 [Pd] Hey, these not free! Gimme money!
+980 [N] Okay. So, what if I trade you a Geiger counter and a motion scanner for them? Would that be good enough for you?
+981 [P] Sounds good. Let's get these capacitors installed.
+982 [Pd] Yeah, me like. We go fix gun thingie now.
+983 [P] No, sorry. That's not good enough.
+984 [Pd] Nope. Gimme more.
+1010 [N] That's all the items I can spare. If we can't make a deal, then I guess I'll have to find those capacitors somewhere else.
+1011 [P] All right, fine. We have a deal. Let's get these capacitors installed.
+1012 [Pd] Okey-dokey. Me take stuff. Now we go fix gun thingie.
+1013 [P] I guess so. Goodbye.
+1014 [Pd] Me keep gun thingies parts then. Goodbye.
+1040 [N] I can't believe you fixed it without me. Oh, well - let's go toast some Hounds!
+1041 [P] Sounds good to me.
+1042 [Pd] Hee hee! Fun!
+1070 [N] Okay, here you go. I hope they're useful, somehow.
+1100 [N] No, I don't think so. 100 caps, or I hang onto them.
+1101 [P] All right. Here's 100 caps.
+1102 [Pd] Okay. Here money.
+1103 [P] I don't have the caps right now.
+1104 [Pd] Argh. Me poor! Can't buy.
+1105 [P] Keep them, then. Goodbye.
+1106 [Pd] Me not want them anymore. Goodbye.
+1129 [N] I have no idea what that is, but my cousin, Symm, might know. He travels all over the wasteland, collecting odd schematics. He might have what you need.
+1130 [N] I have no idea what that is, but you might still be in luck. My cousin, Symm, showed up yesterday. He travels all over the wasteland, collecting odd schematics. He might have what you need.
+1131 [P] Where is he?
+1132 [Pd] Where he?
+1159 [N] Not sure. He's currently traveling.
+1160 [N] Up at the top of the mesa, inspecting the condensers. Azkee didn't waste any time putting him to work, as usual.
+1161 [Pd] Buh-bye.
+1190 [N] Thanks for trading.
+1191 [P] Bye.
+1220 [N] A Pip-Boy 2000! I've only ever seen drawings of... wait. The steel men sent this? As a *test*? Ha! The condensers took me a whole season. This will take an afternoon!
+1221 [P] Then get to it. If it works, the Brotherhood sends troops to guard the mesa, and you get all the pre-war machines you can fix.
+1222 [Pd] You fix, metal men come protect village. Fix real good, okay?
+1223 [P] Hold on, not just yet. Give it back for now.
+1224 [Pd] Wait. Give back. Me not ready.
+1250 [N] [Hours later, Trig hands the unit back.] Recalibrated the whole thing. It runs better than their factory ever made it! Take it back to your steel men and tell them this. What the Ciphers count, the Ciphers keep working. Oh, and tell them to bring more broken things!
+1251 [P] I'll deliver the message. And the Pip-Boy.
+1252 [Pd] Me tell metal boss. Bye, smart girl!
+1260 [P] I found some spare parts out in the wasteland. I'm no tinkerer. Could you make something of them?
+1261 [P] Is that gadget you were building for me finished?
+1262 [P] How's my gadget coming along?
+1280 [N] Ooh, now these I can work with! Isaac and I will cook something up. Come back tomorrow and we'll see what we've got.
+1281 [P] Great, thanks. I'll be back.
+1282 [Pd] Okay. Bye.
+1283 [N] [She hands you a small bundle.] All done! A motion sensor, some night-eyes and a set of electronic picks. Isaac's soldering, my design. Bring me more parts anytime!
+1284 [P] Nice work, you two. Thanks.
+1285 [Pd] Thanks. Bye.
+1286 [N] Not yet! These things take time if you want them to actually work. Give it a day.
+1287 [P] Oh. All right, I'll wait.
+1288 [Pd] Fine. Bye.
+1263 [P] You've got a lot of Brotherhood gear lying around now. Any chance some of it... slips through the cracks as "irreparable"?
+1290 [N] Careful, now. The steel-heads count rivets. ...Though I'll admit, some of it does come in beyond saving. Why, you looking to make a piece disappear?
+1291 [P] Come on, Trig. One rifle logged as scrap and nobody's the wiser.
+1292 [P] Just curious. Forget I asked.
+1293 [N] [She tosses you a laser rifle and a couple of cells.] You know, now that I look again, this one *was* pretty far gone. Terrible shame. I'll mark it "irreparable." Enjoy, and we never had this chat.
+1294 [P] Thanks. You're a gem, Trig.
+1296 [N] Nnnno. I like my arrangement with the Brotherhood, and I'm not burning it so you can pocket a rifle. Ask me another day, maybe.
+1297 [P] Okay, thanks anyway. Another day, then.
+1298 [Pd] Whatever. Bye.
+1300 [N] Here, I'll show you what I have available. Don't expect much, though. With those Hounds squatting on the trail, no trader's come up the mesa in ages.
+1301 [N] Here, I'll show you what I have available. Pickings are a little slim, I'm afraid. The caves are crawling with mole rats again and everyone's happy eating meat, so the caravans don't bring me much to trade for.
+1302 [N] Here, I'll show you what I have available. Good timing, too. With the Hounds gone, the caravans come up the mesa regular now. They haul in something new for me every few weeks.
+1310 [N] I'd love to talk, but the angle's all wrong on this... Oh. Oh! Look at the load rating on *you*. Hold this brace steady while I re-seat the coupling. No, gently! There. You're a better clamp than any tool in my kit. Now, what did you want?
+1311 [N] I'd love to talk, but the angle's all wrong on this... Huh. Rad-hardened. You could reach into housings I need lead gloves for. Stick around, glow-friend. You're useful. Now, what did you want?
+1320 [P] I'll run a caravan for you.
+1321 [N] Would you? Good. Now that the roads are open to us again, we've surplus the village can't use, salvaged electronics and ore we can't refine. It's worth good caps out there, if it survives the trip. Which run will you take?
+1322 [+/P] Hoover Dam: electronics. ~
+503 [+/P] Circle Junction: ore. ~
+504 [+/P] Dogtown: electronics. ~
+506 [+/P] caps,
+507 [+/P] days,
+508 [+/P] % risk.
+509 [P] Not just now. [Back.]
+510 [N] The load's crated and the drovers know you're leading. Mind the goods. Half of it's fragile and all of it's valuable. Your pay will be here when you return.
+511 [P] [Head out with the caravan.]
+512 [N] Hm. There's a problem with that load. Choose another.
+513 [P] Let me look again.
+514 [N] Back already? The caravan's still out on the road. Give it time to reach the buyer and come home.
+515 [P] [Step back.]
+516 [N] Everything intact, down to the last cell and circuit. A clean run, rare on these roads. Here's your share, and the Ciphers' thanks. You've earned some trust today.
+517 [N] You made it back, though a portion of it was lost on the way. Here's your share of what came through.
+518 [N] It was a hard road, by what little returned. I can only pay against what arrived.
+519 [N] Nothing. The caravan is gone, and those who ran it with it. There's no pay for what never arrived. Sit, if you need to.
+520 [N] Do not insult us. The load returned light, and the shortfall was no accident. One who steals from the Ciphers does not carry our goods again, nor stay welcome behind our walls. Go.
+521 [P] I'll run another.
+522 [P] Thanks. That's all for now.
+1330 [N] Mm-mm. You're pushing too hard, and pushing tells. I count rivets for a living. I can count a hustle just as quick, and yours doesn't balance.
+1331 [P] [Continue]
+1340 [N] Mm. You want to know my margin on that? Neither do I, most days, but I know it better than you just guessed it. We machinists don't argue a price, we *weigh* it, and yours came up light enough to float. Full price. And I'll thank you not to insult my arithmetic twice.
+9800 [Pd] Me found shiny bits out there. You make thing from them?
+9801 [Pd] My thing done yet?
+9802 [Pd] No. Listen. Big metal claw thing. Hold ship still. You know who make?
+1342 [N] Wait, say that again? Oh, *that*. Why didn't you lead with the drawing? That's a docking-clamp control chip. Servo logic and a regulator, nothing mystical. I could... probably build that.
+1343 [P] [Give her the water chip and let her build it.]
+1344 [N] [Three weeks later, Trig holds up a finished chip.] Ha! There. One docking-clamp control. Took me three goes and most of your water chip's guts, but it'll hold. Don't you dare lose it; Symm only brought me the one schematic.
+1345 [N] That docking-clamp thing from Symm's schematic? I can build it. It's just a control chip. But I need a water chip for the regulator core; nothing else I've got runs clean enough. Bring me one and it's yours.
+1346 [N] Finer work than I'm used to, and I'll spoil a few parts getting it right, so it's 25,000 caps, and I don't see them on you. Come back when you do, and bring that water chip.
+29090 [N] All carts accounted for, and days ahead of the projection! Losses: zero. Margin: beautiful. Here is your pay, and the bonus the numbers say you earned.
+7300 [P] What would you need to build it?
+7301 [Pd] What it cost?
+7302 [N] Lemme think. It's finer work than my condensers, so I'll want 25,000 caps for the tooling and the parts I'll ruin, and that water chip you're carrying, for the regulator core. Deal?
+7100 [P] Just show me the junk.
+7101 [N] *Junk*. You just knocked a few digits off your welcome, friend. The junk's in the damn box. Look or don't.
+7102 [P] An afternoon? Big talk for a tinkerer.
+7103 [N] Big talk solves when the numbers back it, and mine do. You want it fixed, or you want to keep guessing at my sum?
+7104 [P] Fine. Fix it.
+7105 [P] A day? Thought you were supposed to be good.
+7106 [P] Not burning it with the Brotherhood? Fine. I'll burn your shop instead.
+9000 [?] Cells drain to naught an' nothin' moves? That's a missin' term, Trig. Bet you it's in the coupling.
+### mvville | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] Perched beneath the protective overhang of a towering cliff, a small pueblo emerges, its adobe structures seamlessly integrated into the rugged landscape.
+### mvvillw | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You enter the western part of the Ciphers' village. There is a huge cannon-like device at the southern edge of the cliff.
+### mvwind |  =  | пол по прототипу: ?
+100 [D] The wind turbine has been sabotaged. It no longer functions.
+101 [D] You see a wind turbine. It is the only source of power for water makers.
+102 [D] You clip some wires on the transformer. The wind turbine no longer functions.
+103 [D] The cutters are of no further use.
+104 [D] That item is useless on the wind turbine.
+105 [?] You notice nothing in particular about the wind turbine.
+106 [?] The wind turbine itself looks fairly tamper-proof; however you notice a set of wires between the transformer and the wind turbine.
+107 [D] You cannot see anything special about this large wind turbine.
+108 [?] You can determine nothing further about the wind turbine.
+109 [?] The wires could be repaired, but it may take a while, and there is no guarantee of success.
+110 [?] You cannot see anything special about the damaged wind turbine.
+111 [?] You are unable to perform any further repair.
+112 [?] There is no need to repair the wind turbine. It is functioning perfectly.
+113 [?] You are unable to repair the functioning wind turbine.
+114 [?] It takes several hours, but you fix the wind turbine.
+115 [?] You cannot fix the wind turbine.
+116 [D] Further tampering with the wind turbine yields nothing.
+117 [D] That skill has no effect on the wind turbine.
+118 [D] A Cipher saw you at the turbine! Word races through the village that you crippled their water supply.
+### mvzaxrit |  =  | пол по прототипу: ?
+100 [+/F] Join your minds to mine, my Ciphers. Tonight we are not many. Tonight we are one machine.
+101 [?] Seven.
+102 [?] Carry three.
+103 [?] One.
+104 [?] Zero. One. Zero. One.
+105 [?] One. One. Zero.
+106 [?] ...converging...
+107 [F] ...IT. IS. SOLVED.
+114 [?] Zero.
+117 [?] Zero. One.
+118 [?] One. Zero.
+120 [?] Carry.
+122 [?] Nine.
+123 [?] Divide.
+124 [?] Remainder two.
+128 [?] Hold.
+130 [?] Now.
+### ncrdossr |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You slot the Brotherhood dossier into your Pip-Boy. Its records download with a soft chime.
+### ncrefug |  =  | пол по прототипу: м
+200 [N] Don't bother asking about the gate. They want you in their river first, dunked and prayed over. A few of us went. Most of us are still out here.
+201 [?] Emma's soup comes down at dusk. Get in line early, or you get the bottom of the pot, and the bottom of the pot is mostly pot.
+202 [?] We had a town once, west of here. It had a name and everything. Now we've got a ditch, and a wall to look at.
+203 [?] The Prophet comes out to eat with us some nights. Smiles a lot, talks about mercy. Then he walks back inside, and they shut the gate behind him.
+210 [N] There's water now. Clean water, every morning, barrels of it. Whoever fixed that plant... I'd shake their hand, if mine would stop shaking.
+220 [N] Odell says somebody stood up for us, inside. Says we might get to stay and dig their drainage. I don't know who that was. If it was you, thank you.
+221 [?] Work, they say. Honest work, by the wall, near the water. That's more than we had a week ago.
+230 [N] Walls on the right side of us, for once. I keep walking past the gate just to see it standing open.
+231 [?] Odell's got us on the water detail. First job in a year where nobody's pointing a gun at the end of it.
+300 [P] Take care.
+700 [N] You hungry too? Soup comes at dusk. You stand by me, I'll show you where.
+701 [N] [A woman with a baby on her hip moves over on the log to make room for you.]
+710 [Pd] Okay. Bye.
+### ncslots
+100 [?] You see a slot machine.
+101 [?] You see a glittering slot machine.
+150 [?] You see a slot machine. You swear you can see it looking at you out of the corner of your eye.
+151 [?] You see a slot machine. Its shiny frame and golden handle gleam seductively beneath New Reno's lights.
+152 [?] You see a glittering slot machine. It is intended for high-rollers…minimum bet is
+153 [?] chips.
+160 [?] *Come play me for a second, cowboy.*
+161 [?] *Hello there, sailor.*
+162 [?] *Put in a chip, pull the arm. I'll be nice to you.*
+163 [?] *Tick…Tick…Tiiiiick…*
+164 [?] *Hey there, beautiful. Come play me for a second.*
+165 [?] *Hello there, beautiful.*
+166 [?] *Well ain't you a pretty lil' thing. Why don't you come play me?*
+175 [?] *Ding*
+176 [?] *Bing*
+177 [?] *Kaaa-ching*
+178 [?] *Zzzzzzz*
+179 [?] *Ring-a-ling*
+180 [?] *Dingity-ding*
+185 [?] You see a strange golden metal box with three eyes and one arm. It is one of the prettiest things you have ever seen.
+186 [?] Me
+187 [?] who you
+188 [?] Me miss MOM.
+189 [?] miss ARR-YO. Me want go home
+190 [?] Shake its hand
+191 [?] you one strange mutant
+192 [?] Praise the Vault! Praise the Vault!
+193 [?] Are you a water chip?
+194 [?] Wander off, look for other shiny things
+195 [?] Leave.
+205 [?] The strange pretty golden metal box with three eyes and one arm does not answer.
+206 [?] ME
+207 [?] ANSWER ME
+209 [?] Me child of Vault Dweller You talk to me NOW
+220 [?] You grab its arm and shake it warmly. As you do, there is a *bzzzzzzz,* and the box speaks! "Please…insert…money."
+221 [?] Aighhhhh! Robot! Robot! Runnnnn
+225 [?] You have enough money to play the slots, and you curse your poverty. Perhaps another time…
+230 [?] You see a slot machine. Its shiny frame and golden handle gleam seductively beneath New Reno's lights. It's coin slot beckons you, and you feel your face flush with anticipation.
+231 [?] (Your hand quivers as you reach for your chips. The machine continues to whisper at you.) *Come on, sugar…that's it…come on now…don't tease…*
+232 [?] (Your hand quivers as you reach for your chips. The machine continues to whisper at you.) *Come on, honey…that's it…grab the handle…grip it firmly…come on now…*
+233 [?] You have
+234 [?] chip to your name. Risk it all?
+236 [?] chips. Bet
+237 [?] chip?
+238 [?] Bet
+239 [?] chips?
+240 [?] Call it a night.
+241 [?] Call it a day.
+245 [?] The chamber spin, and…come up nothing.
+246 [?] NOTHING. NOTHING! You hear her laughing, and you become enraged…the Bouncers are forced to pry your screaming body off the machine.
+247 [?] (The machine chuckles.) *I got what I want out of this relationship. Sorry, sweetheart. Don't let the casino door hit you in the ass on the way out. Ha ha ha ha ha ha.*
+248 [?] You now have
+249 [?] chips remaining. Chase your losses and keep playing?
+251 [?] chip left. Risk it all?
+252 [?] You are broke. You are forced to call it a night.
+253 [?] You are broke. You are forced to call it a day.
+260 [?] Three daggers. You break even.
+261 [?] (The machine continues to whisper at you.) *Come on, sugar…it happens to every one at least once…try again…please…*
+262 [?] (The machine continues to whisper at you.) *Come on, sweetheart…try it again…grab the handle…grip it firmly…come on now…*
+263 [?] You still have
+264 [?] chip. Keep playing?
+265 [?] You now still have
+266 [?] chips. Keep playing?
+275 [?] Three Bullets! You double your money!
+276 [?] (The machine gives a gasp of pleasure.) *That's it, sugah…keep pulling the handle…faster, harder, faster…come on now…*
+277 [?] (The machine gives a groan of pleasure.) *That's it, sweetheart…keep pulling the handle…faster, harder, faster…come on now…*
+279 [?] chips! Keep playing?
+290 [?] Three Grenades! Hot damn! You triple your money!
+291 [?] (The machine squeals in pleasure as the chips clatter into the tray.) *Aieeeeeeee! That's it, sugah! Oh god, yes! Yes! Yes, Again! Faster! Harder! What are you waiting for?! Again!*
+292 [?] (The machine grunts in pleasure as the chips clatter into the tray.) *Ennnnghhhh! That's it, sweetheart! Who's your Daddy?! Who's your Daddy?!! Do it again! Yank it harder this time! Harder!*
+293 [?] Do a victory dance, gyrating your hips and throwing your arms up in the air, then take a deep breath and keep playing.
+294 [?] C'mon, grenades! Baby needs a new pair of shoes! (Keep playing.)
+305 [?] (You see a slot machine. Its shiny frame and golden handle gleam seductively beneath New Reno's lights. Its coin slot beckons you, and you feel your face flush with anticipation. As you stare at it, one of its three windows winks at you. From the coin slot you hear a throaty voice.) *Well, my word! Helloooo there, sugah. Show a girl a good time?*
+306 [?] (You see a slot machine. Its strong, rugged frame and golden handle gleam like a sun god beneath New Reno's lights. Its coin slot beckons you seductively, and you feel your thighs burn with anticipation. As you stare at it, suddenly a heavy male voice whispers from the coin slot.) *Ain't seen a pretty woman like you around before, miss. You looking to take a chance?*
+307 [?] ::Pinch self::
+308 [?] Uh…hello?
+309 [?] ::Take a deep breath, walk away.::
+315 [?] *I'm still here, pretty lady.* (The slot machine lowers its voice.) *Look, come on…you want to place a bet?*
+316 [?] *Ah'm still here, sugah.* (The slot machine lowers its voice.) *You're one fine hunka man, you know that? Come on now…you wanna stick some chips in lil' old me?*
+317 [?] Whooo ARE yoooo?
+318 [?] Surrh I'll plasssh a bet in yooo
+319 [?] I think I better leave before I stick something in you I might regret.
+325 [?] *I'm your ideal man.* (The slot machine gives you a wink.) *Give me some chips, and I'll please you in ways no man has EVER pleased you.*
+326 [?] *I'm your ideal woman, sugar. All's ah want is a little attention. Can you help pretty old me? Come on, just a chip or two?*
+327 [?] Can't we jusht talk
+335 [?] *Course we can, sweetheart, course we can.* (The slot machine looks sympathetic.) *What's troubling your pretty little head?*
+336 [?] *Course we can, sugah, course we can.* (The slot machine looks sympathetic.) *What's troubling you, handsome?*
+337 [?] Me miss MOM and miss ARROYO and I…canna find the GECK and…*sniff*
+338 [?] Me miss MOM and Arroyo wuz ATTACKED and I…dunna where they are…and…*sniff*
+339 [?] Me need to fix big ship…and I dunna know HOW…and muh-muh-my Mom's GONE and…*sniff*
+340 [?] I finsshed the game…anna now I'm jusht wandrin' round and…ah'm worried itz all OVER and…*sniff*
+341 [?] It's jusht that Fhallowt tooo doesnt s'port my 3D Fxxxx card an I spend so much *monee* onnit and *sniff*
+342 [?] I tried ta get a good charactrr but I think I spent the pointz all *wrong*…n' now I ave a shitteee charactrr…n'…*sniff*
+343 [?] ah'm havinn a conversashun with a slot macheen, ah'm pretty bad off
+350 [?] *There, there...don't trouble your pretty little head about it no more…just let me take care of everything. C'mon, rest your head on me. There you go. Let it all out.*
+351 [?] *There, there...don't trouble yourself about it no more, sugah…just let me take care of everything. C'mon, rest your handsome head on me. There you go. Let it all out.*
+352 [?] Thanks, slot macheen *sniff* yer the best
+353 [?] Yooo onlee NICE pershun I met so far everybodee else is so meeen n' tried ta HURT me an' take my monee and…*sniff*
+360 [?] (You rest your weary head on the machine.)
+361 [?] *You going be all right, sweetheart? I don't feel comfortable letting you go out alone when you're like this.*
+362 [?] *You going be all right, sugah? Ah don't feel comfortable letting you go out alone when you're like this.*
+363 [?] I'll be all rite…thasnk fer talkin' with me, slot macheen I loooove you
+370 [?] (A tear seems to form on one of the windows.)
+371 [?] *You're the only heroine we got in this two-bit world of bastards and thieves,
+372 [?] . You take care of yourself now, you hear, sweetheart?* (Turns away.) *You better go fore I start acting unmanly.*
+373 [?] *You're the only hero we got in this two-bit world of bastards and thieves,
+374 [?] . You…you…take care of yourself now, you hear, sugah?* (Turns away.) *You better go before ah start sobbing.*
+375 [?] Byeeeee
+380 [?] You see a high-rolling slot machine - minimum bet is
+381 [?] chips. Its glittering frame and golden handle gleam seductively beneath New Reno's lights. It's coin slot beckons you, and you feel your face flush with anticipation.
+385 [?] chips left. Risk it all?
+401 [?] NOTHING. NOTHING! You hear her laughing, and you become enraged…the Bouncers are forced to pry your screaming body off the machine.)
+407 [?] You can't afford to play any more. You are forced to call it a night.
+408 [?] You can't afford to play any more. You are forced to call it a day.
+415 [?] Three bombs…you break even.
+425 [?] Three Nukes! You double your money!
+435 [?] Three Mushroom Clouds! You triple your money!
+436 [?] (The machine squeals in pleasure as the chips clatter into the tray.) *Aieeeeee! That's it, sugah! Oh god, yes! Yes! Yes, Again! Faster! Harder! What are you waiting for?! Again!*
+439 [?] C'mon mushroom clouds! Baby needs a new pair of shoes! (Keep playing.)
+1000 [?] The odds don't seem quite right.
+1001 [?] Odds look right.
+1005 [?] You can't gauge the odds for certain.
+1006 [?] Odds seem to be about right.
+1010 [?] The odds seem right.
+1011 [?] The odds don't seem right.

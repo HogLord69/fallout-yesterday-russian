@@ -1,0 +1,1 @@
+{100}{}{You find frequent mentions of Brotherhood terms and procedures on this computer. Perhaps too frequent.}

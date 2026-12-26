@@ -1,0 +1,386 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Books=Книги; Brother Ames=Брат Эймс; Brotherhood=Братство; Caesar=Цезарь; Can=Банка; Corporal Royce=Капрал Ройс; Dead=Мёртв; Diana=Диана; Dogs=Собаки; Don't=Не пасс; Done=Готово; Even=Чёт; Fort Surrender=Форт Отречение; Fortuna=Фортуна; Good=Хорош; Halloween=Хэллоуин; Hecate=Геката; Leave=Выйти; Major Baty=Майор Бэти; May=Май; Milky=Милки; Name=Название; None=Нет; People=Люди; Pyramid=Пирамида; Rest=Отдых; Roxanna=Роксана; Stand=Стойка; Still=Самогонный аппарат; The=Автомобиль; Watch=Часы; Water=Вода; Well=Колодец; You=Вы; Yvana=Ивана
+### oufreed |  =  | пол по прототипу: ?
+100 [D] You see a thin, scarred freed slave.
+102 [D] You see a captive you freed from Hecate's pens. The chain scars are fresh, but the eyes are free.
+200 [F] Uh... I was in that cage a long time. Thank you.
+### ougate | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] The towering gates stand sealed against you. Before them a trench of burning oil roars, its flames leaping too high to bypass. A wall of searing heat presses in, and thick black smoke coils upward, stinging your eyes and coating your throat with an acrid, chemical taste. This place is impregnable, a burning wall of agony.
+110 [F] The heat sears your skin and the stench claws at your senses.
+111 [F] Your lungs ache as you labor for breath. Nausea churns in your gut.
+112 [+/F] The toxic air is making you weaker. You can't take much more of it.
+113 [?] Your body is failing in the choking smoke. Retreat, before it is too late!
+114 [?] This is a wall of agony. There is no way through, only back.
+115 [F] Your body is on the verge of collapse. Get out of here, NOW!
+120 [F] An azure flame lashes out and passes clean through your flesh, searing something deeper, the very spirit within you.
+### oul1 |  =  | пол по прототипу: ?
+100 [?] A fallen follower of Hecate. The corpse is wrapped in slow, writhing tendrils of black shadow.
+102 [?] The dead body radiates black tentacles of shadow that coil and reach as though tasting the air for the living.
+200 [?] The shadows tear free of the corpse and knot into a shrieking creature that lunges for you!
+### oul2 |  =  | пол по прототипу: ?
+100 [?] A worn stone stair winding up through the tiers of the Pyramid.
+102 [?] The ascent to the next level of the Pyramid. Its copper walls are scrawled with sacred runes.
+200 [?] At the centre of the chamber Hecate stands wrapped in darkness. Her voice rises in a low, droning chant.
+201 [?] The four pillars erupt. Writhing tentacles knot into hideous serpents that rush at you! Weapons rise on unseen hands to shield Hecate as she turns and walks calmly toward the passage above.
+210 [?] The last shadow dissolves into smoke. The stair to the next tier of the Pyramid lies open.
+211 [?] The serpents fall to writhing smoke. Above, the passage to Hecate's summit chamber stands open.
+### oumural |  =  | пол по прототипу: ?
+100 [?] A wall of carved hieroglyphs, worn by incense-smoke but still legible.
+102 [?] Rows of carved figures march across the copper-clad wall. They tell some sacred story.
+111 [?] A great serpent devouring its own tail, coiled around the chamber.
+201 [?] The serpent that swallows its own tail rings the chamber. It is the Ouroboros, the wheel of life, death, and rebirth. Beneath it one figure is carved over and over, falling, dying and rising again, each time crowned brighter. This is the creed of Hecate. Death is not an ending, but a door.
+112 [?] A proud tribe of braided warriors, and rising against them, the standard of a legion.
+202 [?] Here stand the Twisted Hairs, braided and fierce, the terror of their neighbors, taking food and slaves as they pleased. Then a new banner rises, Caesar's Legion, who taught the cowed tribes to fight back. The Twisted Hairs are driven from their lands and cut down to the last... save one woman, carved fleeing the slaughter.
+113 [?] A lone woman turned away by the tribes, wandering into a sea of sand.
+203 [?] The lone survivor wanders from tribe to tribe, and at gate after gate she is refused. Cursed, marked by the Legion, a bringer of death. She flees into the deep desert, where the sun burns away her home and her very name, until only her hatred remains. At last she lies down in the sand and gives herself to death.
+114 [?] A radiant figure lifting a fallen woman from the sand into a green paradise.
+204 [?] A shining one finds the dying woman and lifts her into paradise. Diana, who has lived two centuries and more, names her. As Diana is the full and bright moon, so this one shall be Hecate, the new and dark moon. She is the Dark Mother. She is tended back from death, granted divinity, and taught the secrets of herb, medicine and breeding. She learns which seeds are strong, and how the weak may be culled away.
+115 [?] Veiled women in black robes moving among the tents of the tribes.
+205 [?] Hecate returns veiled and braided, her face painted so that none would know her. To the very tribes that spurned her she brings healing and midwifery, and her gospel of life, death, and rebirth. Young women take the black robe and silver trim as the Daughters of Hecate. Soon no child is born but by a Daughter's hand, no marriage made but by a Daughter's leave, and to raise a hand against one is to be struck barren.
+116 [?] Strong children carried away in the night; weak ones left behind in the cradles.
+206 [?] In secret the Daughters steal. The strongest children of the tribes are carried off, and sickly ones left in their place. The finest boys are brought here to be forged into the Hounds of Hecate, once called the Vipers, and the finest girls raised as Daughters. Year upon year the tribes wither while the goddess's people grow strong.
+117 [?] A tide of warriors sweeping down on withered tribes, and a green paradise beyond.
+207 [?] The last carving is a prophecy. When the tribes are bled weak enough, the Hounds will sweep down and wipe them from the earth; then Caesar and his Legion will follow them into dust. When all who ever wronged the Dark Mother are gone, her faithful will march upon paradise itself and take it as their reward. The stone gives no hint that a stranger might come to storm the goddess's own paradise instead.
+210 [?] You have seen this carving's truth already, in a birthing tent among the Blackfoots, in the health of the Iron Rivers who refused the knife. Now the sixth panel closes the circle. The strong children the Daughters "lost to fever" were never lost. They were carried HERE. The boys raised to Hounds at the gate you fought through, the girls raised to Daughters in these very halls. The warriors and priestesses of the Ouroboros are stolen cradles grown to serve the woman who emptied them. The serpent devours its own tail, and calls the eating holy.
+### oupass |  =  | пол по прототипу: ?
+100 [D] You see your second-in-command.
+102 [D] Your second stands in the quiet courtyard of a city that's only a city again.
+103 [D] Your second waits at the circle's edge. They watch the slaughter, ready to lead the uprising.
+200 [N] It is over. Her reality is gone, and this is only a city again. I have strength left for one more passage. One. It will take you to the lake, to the Nursery. After that, the way is shut for good.
+201 [P] Open it. Let's go home.
+202 [P] Not yet.
+210 [N] Not now, Commander. People are dying all around us. Protect them first, then we take the Pyramid together.
+211 [P] Right. Let's go.
+### oupreach |  =  | пол по прототипу: ?
+100 [D] You see the great serpent mosaic, worn smooth by generations of the faithful.
+102 [D] You see the Ouroboros circle inlaid in colored steel. From here, your voice would carry across the courtyard.
+300 [N] [Your second follows your eyes to the loyalists.] They fight for her because they believe she is their mother. You know what she truly is, Commander. Tell them, and some may listen. Or we let the blades decide.
+301 [N] [Yvana follows your eyes to the loyalists.] An hour ago I was one of them. They fight for her because they think she is their mother. You know whose children they really are, Commander. Tell them, and some may wake as I did. Or we let the blades decide.
+310 [P] [Step into the circle and tell them what they are.]
+311 [P] No speeches. To arms.
+312 [Pd] Me tell them! They stolen babies!
+313 [Pd] Fight now.
+320 [N] [You step into the circle and shout across the courtyard.] You think she is your mother? Ask her which tribe she took you from! Every one of you was born strong in some tribe's cradle, and a Daughter carried you off in the dark and left a dying child in your place. Your elders ran the swaps. They knew. You are the stolen ones. Hecate did not bless you. She took you, and made you the knife she holds to your own mothers' throats! [At the edges of the fight, some of the younger Daughters go still...]
+322 [N] [You shout it across the courtyard, but the din of the fighting drowns you out. A few heads turn. None of the blades do.]
+323 [P] [Done]
+203 [F] ...and then they turn their blades on the sisters beside them.
+### oupyfoe |  =  | пол по прототипу: ?
+210 [F] [The last shadow dissolves into smoke. The stair to the next tier of the Pyramid lies open.]
+211 [F] [The last of Hecate's guardians falls. Above, the passage to her summit chamber stands open.]
+### ozias |  =  | пол по прототипу: м
+100 [D] You see a lean man in a preacher's coat, mid-sermon.
+102 [D] You see a hollow-cheeked man with burning eyes preaching to frightened settlers.
+110 [N] The owner! Good. They should hear this from you, too. We survived, friends, we *survived*, but ask yourselves *how* the rot got inside our walls in the first place. Traitors. Outsiders. Things that wear a friendly face and aren't like us. Send the not-us away, the ghoul, the muties, the drifters no one vouches for, and we are clean. We are safe. Isn't that all these good people want?
+111 [N] The owner comes! Then say her name with me. Roxanna. Dead. Murdered inside our own walls, by a face we *trusted*. Grief without justice is only a wound that festers. And I know where the poison came in. It wears a ghoul's grin at your store. It hides among the mutants and the strangers you waved past the gate. Cast them out, and let poor Roxanna rest. That is all mercy asks.
+112 [P] That's a lie dressed as mourning, and I'll say so to their faces.
+113 [P] [Leave.]
+114 [P] Enough. You're done here. Get out of my fort.
+115 [P] ...Go on. Point them at the ones who don't belong.
+116 [N] (You turn his own crowd against him, one plain truth at a time: who really opened the gate, who bled to hold it, and who he is really protecting: himself. Settlers drift off ashamed, and Ozias has nobody to preach to.) You've cost these people their one comfort. They'll remember that, when the next bad night comes.
+117 [N] You hear the owner defend them. Ask yourselves why! Pretty speeches don't unmake a fear. You'll need better than words to move me, or the stomach to do worse.
+118 [N] (You put yourself between him and the crowd and march him to the gate. The settlers let you. The ghoul at the store, the mutants, the strangers: they can breathe again. For now.)
+119 [N] (You give him the nod. By nightfall there are torches at the store and fists in the dark, and the ones the fort called 'not us' learn exactly what your growing town is worth to you. Ozias smiles.)
+121 [N] (Whatever passed between you and the crowd, it is settled now. He has no more sermons for you.)
+150 [N] Ah. A simple soul. The Republic's cruelty made you thus, no doubt, as they made *all* of us suffer! Tell me, child. Tell the good people here. Do you not *fear* the twisted ones who walk among us? The ghoul? The mutie? The *other*?
+151 [Pd] No. Ghoul man nice. He give me apple. He my friend.
+152 [Pd] Bye.
+153 [N] You understand *nothing*. Nothing! Bah. Go! Go on, get away from here, before you soften my crowd with your... your idiot mercy!
+154 [Pd] Okay. Bye, shouty man.
+7500 [Pd] You go away! Out of fort!
+7501 [Pd] Yes. Ugly ones bad. Make them go.
+7502 [Pd] No. *You* go. Shouty man out!
+### paambush |  =  | пол по прототипу: ?
+100 [F] You cost us the chapel. Now you pay for it.
+101 [F] There's the traitor. You sold your own kind in the dirt back there. This is for them.
+### paames |  =  | пол по прототипу: м
+100 [N] You shouldn't have come, child. No one respectable comes here anymore, and now two armies both call it neutral, which is a fine word soldiers use for a place they don't mind ruining. I've dug for both sides in my time. The dirt doesn't check your colors.
+101 [N] Aye. I'll take to the cellar and pull the stone over. An old man knows when to be underground. Bless you for the thought. Few enough spare one for me.
+103 [N] Stopped? Heh. Each side needs a little extra weight on the scale, and you're the weight, child. Whichever way you lean, someone gets buried out back tonight. If you could lean it toward no one at all, that's the only side worth taking. But I'm an old man, and no one's asked my counsel in twenty years.
+110 [N] [You lay the hidden cards bare: Baty's ambush, Riss's tracker, the lot. Both sides stand down. No one dies on Brother Ames's ground tonight.]
+120 [N] You did it. You did the impossible thing. You sent two armies home with all their sons. I'll say your name in the prayers, child. Every night, as long as I've breath.
+121 [N] [He is laying the dead of both armies side by side in the same trench.] They hated each other to the last breath. Now look at them. Can't tell whose bones are whose. I'll not thank you for the work. But I'm glad you pulled me clear. Someone has to bury them.
+130 [D] You see an old preacher tending the graves.
+131 [D] He's Brother Ames, the last who still tends this cursed ground, frail but unafraid.
+200 [P] Get to safety, old man. This is about to turn.
+201 [P] Can this be stopped?
+202 [P] [Broker a truce between them.]
+209 [P] [Leave.]
+9800 [Pd] What is this place for? It has got a broke roof and pictures in it.
+9801 [N] [The old man stops scraping at the headstone.] // What is it *for*. // Nobody has asked me that. The soldiers asked was it defensible. The officers asked was it neutral. The last three strangers through that gate wanted to know how many graves and which side dug them. // It's a chapel, child. It's where people came to say the things they couldn't say anywhere else. That window there had colors in it. You'd get a red patch on the floor about this time of day, and the children used to stand in it. This end is where you'd bring a baby to be named. That end is where you'd bring the same person, later. // And I keep it. That's my whole office. I sweep a floor nobody stands on and I dig for both armies, and in twenty years nobody has asked me one single question about God. // ...Not one. Not even the ones I buried.
+9802 [Pd] It sounds nice. Me is sorry about the roof.
+9803 [Pd] [Take his arm and walk him away from here.]
+7100 [P] Nobody asked for a sermon, old man.
+7101 [N] No. Nobody does, anymore. What do you want, then? I've graves to keep.
+7102 [P] All right. I'm listening.
+7103 [P] And I'm not asking now.
+### pabattle |  =  | пол по прототипу: ?
+100 [D] The graveyard is full of fresh dead in both armies' colors. The parley went ahead at midnight without you, and neither delegation walked away from it.
+101 [D] Midnight. Out among the graves the parley ends before it starts. Both delegations reach for their guns, and you are still standing between them.
+### pabos |  =  | пол по прототипу: ?
+100 [N] You're the one the NCR man was whispering at. Of course you are. Ha! Let me guess: midnight, the chapel, stand very still, look dangerous. Here's a better offer: walk with me a while first. I've a thing that needs doing, and it pays better than what the Major's counting out. Don't fret about his little appointment; I'll have you back before the bell. Half now?
+101 [N] [She slips you the pay.] Good. I do like a practical soul.
+102 [N] Going on? A truce. A lovely, doomed little truce. Between us, nobody at this chapel intends to walk away empty-handed. Least of all me. So when it turns, and it will, be standing near a friend. I can be a very good friend.
+110 [N] Say it, then. I've been bored as hell all evening.
+111 [N] There's my practical soul. Steel up.
+112 [N] Oh, you stupid, honest thing. [And then everyone is shooting.]
+120 [N] We're square, and you're still breathing, which is more than I promised anyone tonight. Go on.
+121 [N] [She hands you a beautiful piece of pre-war tech.] Yours. Earned. Do enjoy it.
+122 [N] [You crack the housing and pluck out a Brotherhood locator bead.] Huh. Keep the toy, then, clean. You'd have led my people right to your bedroll.
+113 [N] No side at all? Oh, sweet thing. Out here that's just picking who's angriest at you. [She drifts off. Before long, someone you've insulted comes to collect.]
+123 [N] Didn't realize I was working with one of the order. No games between Brothers. You've earned a straight share and the Elders' thanks. [She hands you clean tech.] Steel be with you.
+124 [N] The order remembers who does the necessary work. This one's yours, clean, no strings. Wear it well.
+125 [N] [She hands you the piece of tech.] Yours. Earned. Do enjoy it.
+126 [N] Republic blood, gunning down NCR troopers for the Brotherhood? Oh, that is delicious. Your rangers would string you off the Hoover spillway for tonight. Don't fret, turncoat, I'd never tell. I'll just... always know. Here's your reward, and a little something so I can find you again. You've no side left to run to.
+300 [D] You see a smiling Brotherhood knight with watchful eyes.
+301 [D] You see Knight-Envoy Riss of the Brotherhood. She's far too charming for a knight.
+200 [P] [Take her offer.]
+201 [P] What's really going on here?
+202 [P] [Decline.]
+203 [P] I'm with you. Spring it.
+204 [P] [Tell each side what the other's planning.]
+205 [P] Not yet.
+208 [P] I'll take no side. Settle it yourselves.
+206 [P] [Take it.]
+207 [P] There's a tracker in this.
+209 [P] [Leave.]
+9800 [Pd] Me likes you. You is the funniest one here.
+9801 [N] [Riss laughs before she can stop herself, and it is a real one.] // Well. There it is. That's the job done, then. // [She leans back against the broken font.] So... *tonight*, you'll stand with... // [And she stops.] // [You have already gone on to a two-headed brahmin you saw, and you expect her to love it, and she does.] // ...Huh. // [Quieter:] Nobody's ever just... left it there before.
+9802 [Pd] Me is not going to fight the other men, though. Me does not know them.
+130 [N] Well. That went badly for my side, didn't it? Keep the half. I won't haggle with the only hire here who's still walking. Next time I'll pick someone luckier.
+131 [N] You told them. Both of them, at once, to their faces. I lost Brothers tonight so you could feel honest about it. I'll remember the face. Run along.
+132 [N] A truce. A real one. The Elders will never believe it, and I'm not sure I do. Go on, then, peacemaker. I've a report to write that nobody will enjoy reading.
+133 [N] Night's over, and you weren't in it. The Brotherhood pays its own, not whoever happened to be standing in the graveyard. Off you go.
+134 [F] Later! Shoot first, chat after.
+9804 [N] Midnight, then. Try not to like anybody else before I see you again.
+9805 [Pd] Me is on your side. When you say, me shoot the army men.
+9806 [Pd] Something inside this go beep. Me not want the beep.
+9807 [N] [She cracks the housing open herself and pockets a little bead.] There. No more beep. Keep the toy.
+7100 [P] Lady, you talk too damn much.
+7101 [N] Ha! So I'm told. Usually by people who end up doing exactly what I ask. Shall we skip to that part?
+7102 [P] Fine. What's the offer?
+7103 [P] Nobody walks away empty-handed? Good. Then pay me first.
+### pabounty |  =  | пол по прототипу: ?
+100 [N] Republic scrip, marked to a dead man's account. You spent some of it, and the notes you spent told us where you'd been. The Major's people put a price on whoever's carrying the rest. Here's how it goes. You pay it back, with as much again for our trouble, and the Republic forgets your name. Or you don't.
+110 [N] [The leader counts it twice.] Books are balanced. Your name's off the board. Don't make us come back for it.
+120 [N] Your call. It's the wrong one.
+140 [F] Huh. That's the one. Spent the Major's paper.
+141 [F] Bounty's paid. Move along.
+150 [D] You see a bounty hunter. A Republic warrant is folded in his breast pocket.
+151 [D] You see a contract hunter from the Republic's bounty net, paid by the head. Yours is on the list.
+200 [P] [Pay it back. 1000 caps.]
+201 [P] Come and take it.
+209 [P] [Leave.]
+9800 [Pd] Me give back the paper money. And more. Okay?
+9801 [Pd] No. Me keep it.
+7100 [P] Vultures with a ledger. Great.
+7101 [N] Vultures eat regular. Ledger says you owe. Price hasn't changed while you were being clever.
+7102 [P] All right. Name it again.
+### padhacol |  =  | пол по прототипу: м
+100 [F] Another marker here. No name on this one.
+101 [F] Water first, then seed. The ground is thirsty.
+102 [F] Mind the wall, sister. It shifts when you lean on it.
+103 [F] We will need more stones before dark.
+104 [F] Rest easy, whoever you were.
+105 [F] So many of them were young.
+110 [F] Uh, the priest will speak for us. Our hands are busy.
+111 [F] Peace on your road.
+112 [F] If you came to help, there is a shovel by the wall.
+120 [D] You see a hooded Dharma acolyte working among the graves.
+121 [D] You see one of the Dharma faithful planting seed and grave markers, small patient work on cursed ground.
+### padharma |  =  | пол по прототипу: м
+100 [N] We are of the Dharma, traveler. Word reached us that two armies bled on this cursed ground, so we have come, as we always do, to take it back. A church for hating was made here once. We will make it a place for peace again, if it takes us the rest of our lives.
+110 [N] They told us that you stood between two armies and would not let this ground drink their blood. Do you know how rare that is, child? Most who pass through a war only feed it. You starved it. This is holy work, and you have already done the hardest part of it.
+111 [N] So much blood soaked this dirt. It cries out, even now. But no ground is beyond peace. Take up water and seed with us. We will give even this place rest, and one day children will play here and never know what it cost.
+112 [N] Brother Ames? He lives, stubborn old root that he is. He would not leave his graves even for two armies. He tends them at our side now, and argues with me about hymns. It is good to have him. He speaks well of you.
+113 [N] The old caretaker did not live to see us come. We found him among the graves he loved, and we buried him in the best of them. We will say his name in every prayer over this ground. He kept it alone for twenty years; the least we can do is not let him be forgotten.
+120 [N] The ground is at peace now, or nearly so. Go gently. And if your road ever turns as dark as this place was, remember it can be reclaimed. Anything can.
+210 [P] I think your work here needs more than prayers. May I help pay for it?
+211 [N] The Dharma take no coin for the giving of peace. It is freely given, or it is not peace at all. // Still, stone must be raised. The dead must have their markers. My brothers and sisters must eat while the work is done. If you would give, not to us but to the peace we are making here, I will not refuse it. It will become a wall, a grave-marker, a warm meal. Small holy things.
+212 [N] You have done enough for this ground. We will not take from one who has already done so much of the work. Keep your caps. Do a gentle thing with them, somewhere the ground still remembers blood.
+213 [P] [A little for the work. -- 100 caps]
+214 [P] [For the rebuilding. -- 500 caps]
+215 [P] [Fund the reconsecration. -- 2,000 caps]
+216 [P] (Not now.)
+217 [N] Then it is given, and received, in the spirit it was meant. This will become something that outlasts us both, a quiet place where once there was only screaming. Go gently.
+218 [N] The Dharma turn no gift away, and judge no giver. Your coin will raise a wall and mark a grave, and do only good. Whether it does *you* any good is not mine to grant. That road you must walk yourself. But a step toward peace is counted, friend. Even yours. Even now.
+219 [N] Your purse holds less than that. The Dharma would rather a true small gift than a great one you cannot make.
+220 [P] [Reconsider.]
+221 [P] [Give again.]
+222 [P] (That is all I can give.)
+130 [D] You see an old Dharma priest working patiently among the graves.
+131 [D] He's a priest of the pacifist Dharma, here with his people to reconsecrate the cursed chapel.
+200 [P] [Stand with them and help reconsecrate the ground.]
+201 [P] The old caretaker. What became of him?
+209 [P] [Leave them to their work.]
+9800 [Pd] Where is the old man with the shovel? Me want to see if he is okay.
+9801 [N] [The priest starts to answer, then stops. All morning it has been the ground: is it safe, are the wells fouled, who is buried here.] // Oh. Oh, the *old man*. // [He points down past the broken wall, where a bent figure is arguing with a seed-woman about where a row ought to go.] // He is right there. He would not leave his graves even for two armies. He tends them at our side now and fights with me about hymns, and it is very good to have him. // ...He has spoken of you. He said somebody took him by the arm and walked him out of it, and did not want anything for it. // He has told everyone here. Twice.
+9802 [N] [The priest kneels down in the dirt.] // He did not live to see us come, friend. We found him among his graves, and we put him in the best one. // He kept this place by himself for twenty years and no one ever asked him why. We will say his name over this ground every time we pray on it, for as long as any of us are here. // He will not be forgotten. That is a promise, and I do not make many.
+7100 [P] Take in the dead? So you're grave robbers in robes.
+7101 [N] Robbers take. We give back to the ground. We have shovels, not sermons, and you are welcome to either. The ground will wait.
+7102 [P] Fine. Go on.
+### pakero |  =  | пол по прототипу: ?
+100 [D] A spark finds the spilled kerosene, and the gate goes up in a roaring sheet of flame.
+101 [D] You see broken lanterns dripping kerosene into a pool by the gate. One spark and it goes up.
+102 [D] You see the gate scorched black where the kerosene burned off.
+103 [D] It's lamp-oil, pooling at the gate. Shoot it or blast it when the right people are standing near.
+### paleash |  =  | пол по прототипу: ?
+100 [N] Knight-Envoy Riss sends her regards. You were easy to find, wastelander. You always will be, as long as you keep her present close. She'd like that favor now. The order's work needs supplies it can't ask anyone for, and three hundred caps buys a lot of not asking.
+110 [N] She'll be pleased. Don't wander too far. We'll know if you do.
+120 [N] [He turns the trinket over in his gauntlet and slips it away.] Smart. Then you're no use to her, and no one will come looking. Walk on.
+130 [N] Then she'll have to collect another way.
+160 [N] The signal led us here, and you're not carrying it. Sold it, dropped it, buried it? Doesn't matter. No trinket, no favor. Riss will be disappointed. Walk on.
+140 [F] Hey, that's the one Riss tagged.
+141 [F] Move along.
+150 [D] You see an armored Brotherhood knight watching you like he owns you.
+151 [D] He's one of Riss's people. They didn't stumble on you. They followed something.
+200 [P] [Pay. 300 caps.]
+201 [P] [Hand the trinket back.]
+202 [P] Tell Riss she can whistle for it.
+209 [P] [Leave.]
+9800 [Pd] Me give caps. Then you go away.
+9801 [Pd] Here. Take the beepy shiny thing back.
+9802 [Pd] No. Go away.
+7100 [P] Riss sends her lapdogs now? Woof.
+7101 [N] Dogs that found you across the desert. Three hundred caps, wastelander. Or the trinket. Pick one.
+7102 [P] Fine. Let's settle it.
+### pancho | The Life and Times of Pancho Villa = Жизнь и времена Панчо Вильи | пол по прототипу: ?
+100 [D] You learn bits of Spanish after finishing this comic.
+101 [D] There's only so much Spanish you can learn from this comic.
+### pancr |  =  | пол по прототипу: м
+100 [N] You've the look of someone who's seen a fight and walked off it. I like that. Republic business, quiet business, and I find myself short a few neutral pairs of eyes for a delicate meeting tonight. Midnight, here, at the chapel. Stand where I put you, and see that nothing unfortunate interrupts the diplomacy. Half your pay now.
+101 [N] [He pays you.] Wise. Be here at midnight. The Republic rewards discretion.
+102 [N] What's going on is diplomacy, friend. Two tired powers, one table. Of course, diplomacy has a way of... breaking down. If it does, I'd hate to be short a gun I trusted. That's all.
+110 [N] Ready when you are. Say the word and this becomes a very short negotiation.
+111 [N] Good. Then let's stop pretending. On my mark.
+112 [N] You witless... [Too late. Both delegations are already reaching for iron.]
+120 [N] We're square. I'd not stick around, if I were you. The Republic has a long memory and a short patience.
+121 [N] [He pays you with a fat roll of Republic scrip.] The other half, as promised. Spend it in good health.
+122 [N] [You hold up a note: the serials are flagged, traceable to a dead man's account.] Clever. Keep it, then, and choke on it.
+113 [N] No side? You took Republic coin, friend. Out here, that damn well *is* a side, and whoever forgets it catches the first bullet from everyone. [Minutes later, the shooting starts, and it's coming your way.]
+123 [N] Ah... but you're one of ours, aren't you? Republic blood. I don't play games with citizens. You'll be paid straight, and paid well. [He pays you in clean scrip.] The Republic looks after its own.
+124 [N] Good work tonight, citizen. I'll see it noted in the right ears.
+125 [N] [You pocket the roll of scrip. It feels like money. It won't, later.] Pleasure doing business. Do spend it freely.
+126 [N] A Knight of Steel, gunning down the order's own at a Republic's word. The Elders would weld you into your own armor for tonight. Useful of you, but if you'll sell your own steel, you'll sell anyone's. [He pays you in scrip.] Take it and go. And do watch the road home, turncoat.
+300 [D] You see a trim NCR officer in a clean coat, badly out of place among the graves.
+301 [D] You see Major Baty, NCR, the smoothest thing for miles. Everything about him says "deniable."
+200 [P] [Take the job.]
+201 [P] What's really going on here?
+202 [P] [Decline.]
+203 [P] I'm with you. Spring it.
+204 [P] [Tell each side what the other's planning.]
+205 [P] Not yet.
+208 [P] I'll take no side. Settle it yourselves.
+206 [P] [Take the pay.]
+207 [P] This scrip is marked, Major.
+209 [P] [Leave.]
+9800 [Pd] You said watch and keep people safe. Me will do that. Me will keep everybody safe.
+9801 [N] [Major Baty's pen stops.] // Everybody. // I want to be certain I follow. You're to observe the parley, and secure the ground. // [Yes. You will watch, and keep people from getting hurt.] // And when you say people. // [You list them. The soldiers in the grey coats. The ones in the metal. The old man with the shovel. Probably the dogs.] // The men in the power armor are... // [He stops and looks at you.] // ...No. // [He picks the pen back up.] // No, that's... that's fine. Secure the ground. // *Everybody's* fine.
+9802 [Pd] Okay. Me is not helping either of you fight, though. Me will just keep everybody safe.
+701 [P] Corporal Royce here says she's heard "observe and secure" before, Major. She'd like to know what it meant that time.
+702 [N] Corporal. Royce. Fort Surrender detachment. I'd been told that roster was a loss. How nice to be wrong. // [To you:] Your corporal is confusing a briefing with a conspiracy. "Observe and secure" means observe, and secure. [Back to her:] It also means a corporal does not interrogate a major in front of a contractor. You've been out of the chain a long while. It shows.
+703 [P] Then it'll read fine on paper. Write it out, Major: "observe and secure," your signature, tonight's date. She'll carry it. Contractors like documentation.
+599 [P] [Go on.]
+704 [N] I think not. Paper has a way of outliving the situation that produced it. You'll have your instructions verbally, as agreed, and we will all remember tonight however we find it convenient to remember it.
+130 [N] We had the numbers, we had you, and we still lost the ground. Someone will have to explain that at Hoover, and it won't be me. Keep the half you were paid. Consider it the price of never seeing you again.
+131 [N] You've cost the Republic a good many men tonight, and me a career I was rather fond of. I'm told that's called honesty. Leave, while I still remember my manners.
+132 [N] A ceasefire. On paper, with witnesses, in a graveyard. The Republic will call it a triumph of diplomacy, and I'll be the one who signs it. Enjoy the peace. It's the most expensive thing anyone bought here tonight.
+133 [N] The meeting's over, and you were never part of it. The Republic doesn't pay strangers for standing nearby. Good evening.
+134 [F] Not now. Keep your head down and your gun up.
+9804 [N] Midnight, then. Be here. And do keep everybody safe.
+9805 [Pd] Me is on your side. When you say, me shoot the metal men.
+9806 [Pd] This paper money smell wrong. Me not want it.
+9807 [N] [He takes the roll back and tucks it away.] Can't fault the nose. Off you go.
+7100 [P] I don't run errands for Republic suits.
+7101 [N] How refreshing. Most people wait until they've been paid before they get insolent. The offer's still open. My patience is a separate matter.
+7102 [P] All right. Let's hear it again.
+7103 [P] Diplomacy. Right. I've heard better lies from raiders.
+7104 [P] Spineless. I figured as much.
+### pasab |  =  | пол по прототипу: ?
+100 [D] You work quietly, and in a few minutes it's so much dead weight. Whoever was counting on this tonight is going to have a very bad surprise.
+101 [D] You kneel over it a long while, but the workings mean nothing to you. Best leave it before someone notices.
+102 [D] You already ruined this. Leave it be.
+103 [+/D] Too late. The shooting's already decided who's standing.
+104 [?] Nobody's counting on this anymore. The war ended before the parley's night came.
+110 [D] An NCR spotter-and-comms rig, tucked out of sight.
+111 [D] You see a hidden Brotherhood heavy-weapons cache.
+112 [D] You see the NCR's edge tonight, a spotter's scope and a field radio. Fragile, if you knew where to cut.
+113 [D] It's the Brotherhood's edge, heavy ordnance to break the NCR line in one stroke. Delicate, in the wrong hands.
+### pasoldr |  =  | пол по прототипу: ?
+100 [F] Move along, civilian. Republic business.
+101 [F] Stand clear. This does not concern you... yet.
+110 [D] You see an NCR trooper watching the graveyard like it might bite.
+111 [D] You see a Brotherhood soldier in scarred armor, still as a gravestone.
+112 [D] You see one of the NCR delegation. They outnumber the other side, and all carry armor-piercing loads.
+113 [D] You see one of the armored Brotherhood delegation, each worth three ordinary men in a fight.
+120 [F] The cache is fouled! Heavy guns are dead!
+121 [F] Spotter's down! We're firing blind!
+### pgcharli |  =  | пол по прототипу: ?
+100 [+/D] The grave marker reads:
+101 [+/D] Charlie. Until we play again.
+### pgdogmt |  =  | пол по прототипу: ?
+100 [+/D] The grave marker reads:
+101 [+/D] Dogmeat. Thanks for bravely walking beside me, old friend.
+### pgfish |  =  | пол по прототипу: ?
+100 [+/D] The grave marker reads:
+101 [+/D] The Fish. Swim against the current, my little friends.
+### pgmilky |  =  | пол по прототипу: ?
+100 [+/D] The grave marker reads:
+101 [+/D] Milky. Loved by all, forever free.
+### pgratata |  =  | пол по прототипу: ?
+100 [+/D] The grave marker reads:
+101 [+/D] Ratata and Hugo. Always in my heart.
+### pgrea |  =  | пол по прототипу: ?
+100 [+/D] The grave marker reads:
+101 [+/D] Rea. Sleep peacefully, dear.
+### pgrumle |  =  | пол по прототипу: ?
+100 [+/D] The grave marker reads:
+101 [+/D] Rumle and Musli. Deep peace of the quiet earth to you.
+### pgsplash |  =  | пол по прототипу: ?
+100 [+/D] The grave marker reads:
+101 [+/D] Splash. Into the sunshine.
+### pgtyupa |  =  | пол по прототипу: ?
+100 [+/D] The grave marker reads:
+101 [+/D] Tyupa. Until we meet again.
+### pgvalent |  =  | пол по прототипу: ?
+100 [+/D] The grave marker reads:
+101 [+/D] Valentin. We miss you.
+### pip2000 | Lil-Pip 3000 = Лил-Пип 3000 | пол по прототипу: ?
+100 [D] Happy New Year's Day!
+101 [D] Happy Valentine's Day!
+102 [D] Happy All Fool's Day!
+103 [D] Happy Ship Day!
+104 [D] Happy Independence Day!
+105 [D] Happy Halloween!
+106 [D] Happy Thanksgiving Day!
+107 [D] Merry Christmas!
+200 [D] Welcome to the RobCo Lil-Pip 3000.
+201 [D] So long.
+202 [D] Doo da doo da dum dee dee doodly doo dum dum dum doo da doo da doo da doo da doo da doo da doo
+203 [D] "The spread of civilization may be likened to a fire; first, a feeble spark, next a flickering flame, then a mighty blaze, ever increasing in speed and power." -Nikola Tesla
+204 [D] "I can calculate the motion of heavenly bodies, but not the madness of people." -Sir Isaac Newton
+205 [D] Mr. Fixit! upgrade installed and ready to assist.
+300 [?] Wake up.
+### provext |  =  | пол по прототипу: ?
+100 [D] You crest the rise expecting Dry Wells, a thirsty scatter of tents. Instead: a wall, whitewashed and topped with sharpened stakes. Woodsmoke and the smell of cooking. Somewhere inside, a child laughs. Over the strong iron gate, in careful painted letters: FORTUNA -- ALL ARE PROVIDED FOR. The gate is shut.
+101 [D] The great gate of Fortuna is propped wide open in the daylight now. Without the fear to hold it up, it's just a wall.
+### proxbomb | Suspicious Device = Подозрительное устройство | пол по прототипу: ?
+100 [D] You see: Suspicious Device.
+101 [D] An old label on the bomb-like device reads: "Immobile Calamity Unit - I.C.U. - by RobCo Industries, for the U.S. Army." It appears to be in operation, with red lights on each side periodically scanning the surroundings.
+### prvchild |  =  | пол по прототипу: ?
+100 [D] You see a child.
+101 [D] You see one of Hope's children, round-cheeked and in no hurry.
+102 [D] A small, sleepy-eyed child, plump the way only well-fed children get out here.
+110 [+/F] Leave me alone!
+111 [+/F] Mama! MAMA!
+112 [+/F] Don't hurt me! I didn't do nothin'!
+130 [F] We get porridge in the morning *and* at night. Every day!
+131 [F] Mama says I'm not s'posed to talk to strangers.
+132 [F] The Provider gave me a sweet once. He's got a great big book with everybody's name in it.
+133 [F] I don't remember being hungry. Mama says that's good.
+134 [F] I'm not allowed near the gate. Nobody is.
+135 [F] Wanna see how fast I can run? Watch!
+140 [F] Mama says we have to make the food last now.
+141 [F] The Provider's gone. Is he coming back?
+142 [F] The gate's open! But Mama won't let me go out.
+150 [F] Where's Mama? She said she'd be right back.
+151 [F] ...I want Mama.
+152 [F] Nobody will tell me where Mama went.

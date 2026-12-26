@@ -1,0 +1,344 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Amplifier=Усилитель; Bob=Боб; Boot=Ботинок; Brotherhood=Братство; Can=Банка; Catherine=Кэтрин; Cook=Повар; Don't=Не пасс; Downtown=Центр города; Draw=Замена; Empathy Amplifier=Усилитель эмпатии; General=Генерал; Good=Хорош; Iguana=Игуана; Larkin=Ларкин; Leave=Выйти; Lizzie=Лиззи; Low=Низкий; Mark=Марк; Measles=Мизлс; Mikey=Майки; Milko=Милко; More=Далее; NCR Army Gym=Спортзал армии НКР; Navarro=Наварро; Restaurateur=Ресторатор; Rim=Колёсный диск; Skeletal Reinforcements=Скелетные усиления; Stuart Little=Стюарт Литтл; The=Автомобиль; Well=Колодец; You=Вы
+### hdmark | Mark = Марк | пол по прототипу: м
+13201 [?] The medic? Gone, huh. She tried to stitch a cut on my hand once and I told her I'd do it myself. She watched me do it, then pulled it out and redid it. Better. I hope she's safe. That's about all I've got.
+13202 [?] Ashley. Yeah, I think about her some. She used to quiz me on the road. Where I grew up, what my folks did, my boy's name. Friendly questions. I dodged most of them. She kept asking. I'd answer a couple now.
+13203 [?] Do I miss Ashley? More than I'd admit to most. She found an old wound on me once, the one I don't talk about, and never asked how I got it. Just checked it every week. I still catch myself expecting it.
+13204 [?] Ashley was the first one in this crew I sized up the way I was trained to. No threat. Worst call I ever made. She had me liking the lot of you inside a month. If we find her, I owe her a straight answer to the questions I dodged.
+13241 [?] Xian? The doctor. Gone, I guess. Sharp mind, no small talk. I don't miss her. But I respected the work she did. Leave it there.
+13242 [?] I think about Xian now and then. Smartest one in the party by a long road. She was trying to un-poison the world. That's a better use of a sharp mind than most I've seen. I surely hope she pulls it off.
+13243 [?] Do I miss Xian? In a strange way, yes. She'd go a whole day without a word, then correct something I'd said at breakfast. Usually right, too.
+13244 [?] Xian, now that you know? She was carrying that plague and I was carrying Navarro, and we each knew it about the other without a word. Telling you didn't kill me. If you ever find her, tell her the guarded gunman opened up and lived. She'll know what that's worth.
+14300 [P] Mark, I've learned enough to fit an implant. Interested?
+14301 [N] Mark rolls his sleeve up before you've finished asking. "You've kept me alive twice already. I'm not going to start doubting you now."
+14302 [N] "I'm carrying all I can hold," he says, tapping his chest. "You'd have to take something out, and I'd want a reason."
+14303 [N] "You've got nothing on you I can use," he says. "Find the hardware and I'm your man."
+14304 [N] He tests the arm, flexes, nods once. "Good. That's good work. Don't tell me if it wasn't."
+14400 [P] Bio-Regulators
+14401 [P] Electropolymer Muscle Enhancers
+14402 [P] Empathy Amplifier
+14403 [P] Logic Sub-Processors
+14404 [P] Reflex Boosters
+14405 [P] Retinal Sharpeners
+14406 [P] Rad Filters
+14407 [P] Toxin Binders
+14408 [P] Skeletal Reinforcements
+14409 [P] NEMEAN Armor Implants
+14410 [P] NEMEAN Armor Implants, Stg. II
+14411 [P] PHOENIX Thermal Implants
+14412 [P] PHOENIX Thermal Implants, Stg. II
+14413 [P] Auto-Psycho
+14414 [P] Rad Filters, Stg. II
+14415 [P] Toxin Binders, Stg. II
+14305 [P] Mark, I should take one of those out.
+14306 [N] "You're the doctor," Mark says. "Which one?"
+14307 [N] He watches you work the whole time. Afterwards he pockets the extracted implant himself. "Waste not."
+14308 [N] It won't shift, and forcing it would cost him more than leaving it. Mark looks at your face and shrugs. "Then it stays."
+14310 [?] Mark, sit down, let me look at you.
+14311 [?] He sits without argument. "Go on then."
+14317 [?] You work; he bears it in silence and thanks you afterwards, briefly.
+14318 [?] You check him over twice. "Told you," Mark says. "I'd have said if something was wrong."
+14319 [?] It's past you. Mark takes that better than you do. "Then it waits."
+14320 [?] Nothing in your training covers that.
+14312 [?] [Patch the wounds.]
+14313 [?] [Draw the poison out.]
+14314 [?] [Flush the radiation.]
+14315 [?] [Set what's broken.]
+14316 [?] [Treat the sickness.]
+14330 [P] The fort's caravan house has nobody running it. Would you take it on?
+14331 [N] "Roxanna's dead and the wagons are still out there," Mark says. "I'm no caravaneer. I can count wagons, keep a ledger and tell a driver he's wrong to his face. That's most of it, isn't it."
+14332 [P] That's all of it. The seat's yours.
+14333 [N] "Right. Then the house is open. Send me routes and I'll send you wagons. And I'll keep her books the way she kept them, near enough."
+9031 [F] They used to send rockets up from here. Imagine the day they lit one off.
+14416 [N] At ease. I'm married, and it isn't to you. Whatever else you need can wait; I've got a perimeter to walk.
+9860 [Pd] Go home, husband. Wait for me.
+9861 [Pd] Fort.
+9862 [Pd] Hoover house.
+9863 [Pd] Rim house.
+7300 [P] A clean op?
+7301 [N] Rumor seeded even, distributed on schedule, aimed to break exactly one thing. That's *tradecraft*.
+7302 [P] Whose tradecraft?
+7303 [N] Larkin. The Crier. I'm the one set of eyes at this fort he can't run his cons past, and he knows it. Break the marriage, the soldier walks. Don't let him win it for the price of a lie.
+7100 [P] What's it to you?
+7101 [P] Cut the charm, Gannon. It's not working.
+7102 [N] Charm's free, partner. I hand it out like rations. Answers cost more, so make your questions good.
+7103 [P] Poor Catherine. Does she know you flirt?
+7104 [N] (The grin goes away.) Low shot, partner. She knows exactly who I am. Eyes front.
+7105 [P] Never mind. You're not that interesting.
+7106 [P] You sing like a dying brahmin.
+7107 [N] (He laughs, short, and doesn't sing again.) My mother sang it better. You won't hear it now.
+7108 [P] Not now, Mark. Go walk your wall.
+7109 [P] A flower? Next you'll be knitting, Mark.
+7110 [N] I soldiered so somebody, somewhere, could plant a flower. Turns out it's me. The flower stays, wife.
+7111 [P] You ran from them once. You'll run again.
+7112 [N] (His jaw sets.) I didn't run from them. I walked away from them, to you. Don't mix those up again, wife.
+7113 [P] Not much of anything, are you, Mark?
+7114 [N] Mark doesn't blink. "I've been plenty. Most of it would've had you shot for that. You want the books kept or not?"
+7115 [P] Forget it.
+7116 [P] Wasn't asking, soldier boy.
+7520 [N] Wife. This place had a back window that didn't latch and a street door that opened for anyone with a hairpin. Had. Welcome home. Folks say that, I'm told. It's growing on me.
+7521 [N] House life. I've fixed the locks on the street side, learned which neighbors talk and which ones watch, and planted... *ahem*... one flower. By the door. It seemed like the kind of thing a house has. If it dies I'm blaming the soil, and if you tell anyone I'll deny everything.
+7522 [N] You're at capacity, and I don't ride on laps. Come back with an open slot and I'm yours. I mean that in the enlistment sense *and* the other one. Till then somebody's got to keep this house, and the Dam's watch can't be everywhere.
+7523 [Pd] Come. We go walk again.
+### hdmbox |  =  | пол по прототипу: ?
+100 [D] You see a battered wooden footlocker half hidden from casual eyes. Someone didn't want it found.
+101 [?] You see a sturdy metal box.
+102 [D] You give the footlocker a long, careful inspection. A pressure trigger under the lid stands out plainly - it's trapped, and you're sure you could disarm it. The lock is a simple catch - child's play for nimble fingers.
+103 [D] You give the footlocker a long, careful inspection. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. The lock looks like it would yield to a skilled hand.
+104 [D] You give the footlocker a long, careful inspection. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. You see nothing resembling a lock on it.
+105 [D] You give the footlocker a long, careful inspection. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. You can't make out anything useful about the lock.
+106 [D] You give the footlocker a long, careful inspection. Something about the lid looks rigged to you. The lock is a simple catch and easy to pick.
+107 [D] You give the footlocker a long, careful inspection. Something about the lid looks rigged to you. The lock looks like it would yield to a skilled hand.
+108 [D] You give the footlocker a long, careful inspection. Something about the lid looks rigged to you. You see nothing resembling a lock on it.
+109 [D] You give the footlocker a long, careful inspection. Something about the lid looks rigged to you. You can't make out anything useful about the lock.
+110 [D] You give the footlocker a long, careful inspection. It is certainly not trapped. The lock is a simple catch and easy to pick.
+111 [D] You give the footlocker a long, careful inspection. It is certainly not trapped. The lock looks like it would yield to a skilled hand.
+112 [D] You give the footlocker a long, careful inspection. It is certainly not trapped. You see nothing resembling a lock on it.
+113 [D] You give the footlocker a long, careful inspection. It is certainly not trapped. You can't make out anything useful about the lock.
+114 [D] You give the footlocker a long, careful inspection. Whether it's trapped, you couldn't say. The lock is a simple catch and easy to pick.
+115 [D] You give the footlocker a long, careful inspection. Whether it's trapped, you couldn't say. The lock looks like it would yield to a skilled hand.
+116 [D] You give the footlocker a long, careful inspection. Whether it's trapped, you couldn't say. You see nothing resembling a lock on it.
+117 [D] You give the footlocker a long, careful inspection. Whether it's trapped, you couldn't say. You can't make out anything useful about the lock.
+118 [D] You look the footlocker over. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. The lock is a simple catch and easy to pick.
+119 [D] You look the footlocker over. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. The lock looks like it would yield to a skilled hand.
+120 [D] You look the footlocker over. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. You see nothing resembling a lock on it.
+121 [D] You look the footlocker over. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. You can't make out anything useful about the lock.
+122 [D] You look the footlocker over. Something about the lid looks rigged to you. The lock is a simple catch and easy to pick.
+123 [D] You look the footlocker over. Something about the lid looks rigged to you. The lock looks like it would yield to a skilled hand.
+124 [D] You look the footlocker over. Something about the lid looks rigged to you. You see nothing resembling a lock on it.
+125 [D] You look the footlocker over. Something about the lid looks rigged to you. You can't make out anything useful about the lock.
+126 [D] You look the footlocker over. It is certainly not trapped. The lock is a simple catch and easy to pick.
+127 [D] You look the footlocker over. It is certainly not trapped. The lock looks like it would yield to a skilled hand.
+128 [D] You look the footlocker over. It is certainly not trapped. You see nothing resembling a lock on it.
+129 [D] You look the footlocker over. It is certainly not trapped. You can't make out anything useful about the lock.
+130 [D] You look the footlocker over. Whether it's trapped, you couldn't say. The lock is a simple catch and easy to pick.
+131 [D] You look the footlocker over. Whether it's trapped, you couldn't say. The lock looks like it would yield to a skilled hand.
+132 [D] You look the footlocker over. Whether it's trapped, you couldn't say. You see nothing resembling a lock on it.
+133 [D] You look the footlocker over. Whether it's trapped, you couldn't say. You can't make out anything useful about the lock.
+134 [D] You glance at the footlocker, though your attention keeps wandering. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. The lock is a simple catch and easy to pick.
+135 [D] You glance at the footlocker, though your attention keeps wandering. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. The lock looks like it would yield to a skilled hand.
+136 [D] You glance at the footlocker, though your attention keeps wandering. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. You see nothing resembling a lock on it.
+137 [D] You glance at the footlocker, though your attention keeps wandering. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. You can't make out anything useful about the lock.
+138 [D] You glance at the footlocker, though your attention keeps wandering. Something about the lid looks rigged to you. The lock is a simple catch and easy to pick.
+139 [D] You glance at the footlocker, though your attention keeps wandering. Something about the lid looks rigged to you. The lock looks like it would yield to a skilled hand.
+140 [D] You glance at the footlocker, though your attention keeps wandering. Something about the lid looks rigged to you. You see nothing resembling a lock on it.
+141 [D] You glance at the footlocker, though your attention keeps wandering. Something about the lid looks rigged to you. You can't make out anything useful about the lock.
+142 [D] You glance at the footlocker, though your attention keeps wandering. It is certainly not trapped. The lock is a simple catch and easy to pick.
+143 [D] You glance at the footlocker, though your attention keeps wandering. It is certainly not trapped. The lock looks like it would yield to a skilled hand.
+144 [D] You glance at the footlocker, though your attention keeps wandering. It is certainly not trapped. You see nothing resembling a lock on it.
+145 [D] You glance at the footlocker, though your attention keeps wandering. It is certainly not trapped. You can't make out anything useful about the lock.
+146 [D] You glance at the footlocker, though your attention keeps wandering. Whether it's trapped, you couldn't say. The lock is a simple catch and easy to pick.
+147 [D] You glance at the footlocker, though your attention keeps wandering. Whether it's trapped, you couldn't say. The lock looks like it would yield to a skilled hand.
+148 [D] You glance at the footlocker, though your attention keeps wandering. Whether it's trapped, you couldn't say. You see nothing resembling a lock on it.
+149 [D] You glance at the footlocker, though your attention keeps wandering. Whether it's trapped, you couldn't say. You can't make out anything useful about the lock.
+150 [D] You can't get a good look at the footlocker. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. The lock is a simple catch and easy to pick.
+151 [D] You can't get a good look at the footlocker. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. The lock looks like it would yield to a skilled hand.
+152 [D] You can't get a good look at the footlocker. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. You see nothing resembling a lock on it.
+153 [D] You can't get a good look at the footlocker. A pressure trigger under the lid stands out plainly. It's trapped, and you're sure you could disarm it. You can't make out anything useful about the lock.
+154 [D] You can't get a good look at the footlocker. Something about the lid looks rigged to you. The lock is a simple catch and easy to pick.
+155 [D] You can't get a good look at the footlocker. Something about the lid looks rigged to you. The lock looks like it would yield to a skilled hand.
+156 [D] You can't get a good look at the footlocker. Something about the lid looks rigged to you. You see nothing resembling a lock on it.
+157 [D] You can't get a good look at the footlocker. Something about the lid looks rigged to you. You can't make out anything useful about the lock.
+158 [D] You can't get a good look at the footlocker. It is certainly not trapped. The lock is a simple catch and easy to pick.
+159 [D] You can't get a good look at the footlocker. It is certainly not trapped. The lock looks like it would yield to a skilled hand.
+160 [D] You can't get a good look at the footlocker. It is certainly not trapped. You see nothing resembling a lock on it.
+161 [D] You can't get a good look at the footlocker. It is certainly not trapped. You can't make out anything useful about the lock.
+162 [D] You can't get a good look at the footlocker. Whether it's trapped, you couldn't say. The lock is a simple catch and easy to pick.
+163 [D] You can't get a good look at the footlocker. Whether it's trapped, you couldn't say. The lock looks like it would yield to a skilled hand.
+164 [D] You can't get a good look at the footlocker. Whether it's trapped, you couldn't say. You see nothing resembling a lock on it.
+165 [D] You can't get a good look at the footlocker. Whether it's trapped, you couldn't say. You can't make out anything useful about the lock.
+166 [+/D] You set off the trap and suffer
+167 [+/D] points of damage.
+168 [+/D] sets off the trap, taking
+170 [D] You skillfully pick the lock on the footlocker.
+171 [D] You fumble badly and jam the lock.
+172 [D] You fail to pick the lock.
+173 [+/D] picks the lock on the footlocker.
+174 [+/D] jams the lock on the footlocker.
+175 [+/D] fails to pick the lock.
+176 [D] With a mighty heave, you force the lid open.
+177 [?] You strain something in the attempt and take 1 point of damage.
+178 [+/D] You strain something in the attempt and take
+180 [D] Despite your best efforts, the lid won't budge.
+181 [D] forces the lid open.
+182 [?] strains something in the attempt and takes 1 point of damage.
+183 [+/D] strains something in the attempt and takes
+185 [D] can't get the lid open.
+189 [D] You lock the footlocker up tight.
+190 [D] You can't manage to re-engage the lock.
+191 [+/D] locks the footlocker.
+192 [+/D] fails to lock the footlocker.
+193 [?] It doesn't look like it can be destroyed.
+194 [D] You discover a trap wired to the lid!
+195 [D] You don't find anything unusual.
+196 [D] You carefully disarm the trap.
+199 [D] The trap on the footlocker has been spotted.
+200 [+/D] doesn't find anything unusual.
+201 [+/D] disarms the trap.
+202 [+/D] fails to disarm the trap.
+203 [D] The lid won't budge. It's locked.
+204 [D] You have found a trap on the footlocker!
+205 [D] A trap has been found on the footlocker.
+206 [D] You can't set a trap on it while the lid is open.
+207 [+/D] can't set a trap on it while the lid is open.
+208 [D] You rig the explosive to the lid.
+209 [D] You fail to set the charge properly.
+210 [+/D] rigs an explosive to the lid.
+211 [+/D] fails to set a charge properly.
+212 [?] You see an old refrigerator.
+### hdmikey | Mikey = Майки | пол по прототипу: ?
+100 [D] You spot a man selling lizard kebabs.
+101 [D] Ah, the lizard-on-a-stick vendor.
+102 [D] He's diligently promoting Son of Bob's Iguana Bits, an NCR vendor food franchise.
+103 [N] Feeling hungry, stranger? I've got the finest lizard in town. Just ask around!
+104 [N] What can I get for you?
+105 [Pd] Meat, please.
+106 [P] I'll take one.
+107 [P] Can you tell me more about this town?
+108 [P] Goodbye.
+109 [N] Enjoy your meal, stranger!
+110 [N] The mustard and onions are right over there.
+111 [P] Hey, buddy.
+112 [P] Okay, bye.
+113 [N] Next!
+114 [N] Look, I have a rule. I don't talk about anyone. It's a good rule because if I keep quiet, I stay out of trouble. Got it?
+115 [N] I don't hear anything, I don't see anything, and I certainly don't say anything. Now, quit pestering me about it.
+116 [P] Fine. Look, I'm hungry.
+117 [P] Is that a pet gecko?
+118 [P] Sorry for bothering you, for goodness' sake!
+119 [N] Yeah, that's Lizzie, our mascot. She's a silver gecko pet. Harmless, but still, be careful not to get bitten. She might mistake you for something edible if you get too close!
+120 [P] I'm still hungry.
+121 [P] Well, thanks for very little.
+200 [+/F] Serving up Iguana Bits so good, you'll forget they're sometimes not the real thing!
+201 [+/F] Iguana Bits: the perfect snack for your cravings!
+202 [+/F] Taste the NCR with our savory Iguana Bits!
+203 [+/F] For a taste that's out of this world, try our irradiated Iguana Bits!
+204 [+/F] Iguana Bits: the crunchy, protein-packed treat for every citizen!
+205 [+/F] Get your daily microdose of radiation with every bite of our delicious Iguana Bits!
+206 [+/F] From the depths of the nuclear wasteland to your plate: fresh, fried Iguana Bits!
+207 [+/F] Surviving the NCR-Brotherhood war never tasted so good - thanks to the Son of Bob's Iguana Bits!
+208 [+/F] For a quick, satisfying meal, grab a bag of the Son of Bob's famous Iguana Bits!
+209 [+/F] Iguana Bits: comfort food for the end of the world!
+210 [+/F] Sink your teeth into the legendary crunch of the Son of Bob's Iguana-on-a-stick!
+211 [+/F] When life gives you mutated lizards, make some Iguana Bits!
+212 [+/F] Son of Bob's Iguana Bits: absolutely no connection to Bob from "Hock-it to Bob" bounty hunting agency!
+213 [+/F] Experience the fusion of flavor and survival with the Son of Bob's signature Iguana-on-a-stick!
+214 [+/F] Son of Bob's Iguana Bits: because in the Republic, every bite counts!
+215 [+/F] Satisfy your hunger and your curiosity with the Son of Bob's exotic Iguana-on-a-stick!
+216 [+/F] For an adventurous meal, try the Son of Bob's Iguana Bits!
+217 [+/F] Discover the secret to satisfaction with the Son of Bob's Iguana Bits!
+218 [+/F] Indulge in the nostalgia of pre-war cuisine with the Son of Bob's timeless Iguana Bits!
+219 [+/F] When the world goes to hell, the Son of Bob's Iguana Bits remains!
+900 [Pd] Mmm. Food good. Bye!
+130 [P] Son of Bob's could use a second pair of hands. Let me work the stand for a cut.
+131 [N] Now *that's* the Son of Bob's spirit! You moved Iguana Bits like they were going out of style. Which, between us, they aren't, 'cause nobody's sure what's in 'em. Here's your cut, partner.
+132 [N] Slow shift. Half of 'em took one look at the Bits and remembered they had somewhere to be. You didn't lose me the franchise, but you're no Employee of the Month, either. Take your cut.
+133 [N] That's the lunch rush. Cart's closing. Swing by tomorrow! Always another crowd that hasn't heard about the "sometimes not the real thing" part.
+134 [P] Keep the skewers turning. I will take another round at the cart.
+135 [P] Okay, that's my shift done.
+140 [?] Shut down my own stall for now.
+141 [?] I want to set up a food stall of my own.
+142 [?] Look at you, a stand of your own! Set it where the hungry pass, and it'll bring in caps whether you're minding it or not. Come back and collect your take anytime, partner.
+143 [?] A cart of your own's a big step. Either you're a name in this trade, a real Restaurateur, or you put the caps down and buy the pitch outright. Son of Bob's started with one man and a skewer, y'know.
+144 [?] I'll buy the pitch outright. (6000 caps)
+145 [?] [He counts the caps.] Sold! The pitch is yours. Keep 'em fed, and remember the little guy who staked you when you're rich. Come by for your take whenever.
+146 [?] Ehh, that won't cover the pitch. Come back when your purse is fatter, or work your way up to a name that opens doors for free.
+147 [?] Cart's shuttered. Say the word and we'll fire it back up. The hungry aren't going anywhere.
+148 [?] Never mind.
+136 [N] *That's* the Son of Bob's magic! Line clear round the cart, Bits flying faster than we could skewer 'em. Corporate would *weep*. Here's a fat cut, and one for the road.
+137 [N] Whoa... *whoa*. That batch was green, friend, and now all of Hoover Dam knows Son of Bob's for the *wrong* damn reason. That's coming out of your cut, and out of my good name. Ease off next time, huh?
+29012 [N] Hey, I *know* that look! You're in the trade too! Pro to pro, the secret's plenty of salt. Covers a *lot*. So what'll it be, colleague?
+29020 [+/N] You lean on the price. After a moment, a grudging nod:
+29021 [+/N] % more on the day. Don't tell corporate.
+29022 [N] You push for a better cut, but there is no give in the price today.
+29023 [N] *snort* Talk terms? Cook one good shift first. Then we'll talk rates.
+29024 [P] Haggle the day rate first.
+29025 [P] Okay, good. Now put me on the line.
+29078 [N] A lawman! Good, good. A badge on the beat means fewer sticky fingers near my grill. First stick's on the house, deputy. Keep the riffraff moving, huh?
+7100 [P] Your Iguana Bits taste like boot leather.
+7101 [N] Boot leather's a *premium* cut, friend. Corporate wants you to know that. Now, another round or not?
+### hdmilko | Milko = Милко | пол по прототипу: ?
+100 [D] You see the midget owner and proprietor of the General Store.
+101 [D] You see Milko, the store owner.
+102 [D] He does not realize he is small.
+150 [+/F] This store is closed for you. Get the hell out before I get into my "super mutant mode."
+200 [N] Hello, traveler. I'm Milko the Giant and I run the General Store around here. A man of my stature needs to keep busy, you know. Do you see anything you fancy?
+201 [P] Well, I could always use some extra supplies. Heard you're the best in town.
+202 [P] You certainly do "stand tall", Milko. How did you end up in Hoover Dam?
+203 [P] Of course. What's your perspective on the war?
+204 [P] Let's see what you have in stock.
+205 [P] You're no giant. You're barely 5 feet tall!
+206 [P] I've got to go.
+207 [Pd] Gugi!
+230 [N] Best in the wasteland, if I say so myself. I'm a big presence in the business. Literally.
+260 [N] Ah, I wandered in from New Reno years ago. Decided to settle down and contribute to this community with my considerable... presence.
+261 [P] Indeed. So how did you get this "big?" I've heard some stories...
+290 [N] Well, a man of my size needs to keep hydrated, you know. That's what makes me the towering figure I am today. 6 feet 7 inches at a muscular 360 pounds.
+291 [P] Yeah, but what *exactly* did you drink that made you like this?
+320 [N] Ah, more fighting. Not good for business, not good for the community. I may be big, but I'm a man of peace.
+321 [P] I bet I can whoop your ass on any day of the week.
+350 [N] For a respectful customer like you, I can show you my special collection. You seem like someone who appreciates quality.
+351 [P] Much appreciated, Milko.
+380 [N] See you around and remember, in Milko's store, the deals are as big as I am!
+381 [P] [END]
+410 [N] I'll make you eat those damn words, buddy. I'll see you in the ring! Make sure to talk to my cousin Stuart Little in the NCR Army Gym. Hmph!
+411 [N] I'll make you eat those damn words, missy. I'll see you in the ring! Make sure to talk to my cousin Stuart Little in the NCR Army Gym. Hmph!
+412 [N] That's it, I'm done with your crap! Out!
+440 [N] Welcome back to Milko's! What'll it be today?
+470 [N] I might have had a bit too much of the local water when I first arrived. Some people died, but look at me. I thrived like a mutated cactus in the wasteland!
+471 [P] Thanks for sharing that with me. I've got to go.
+500 [N] Ah, crap... it's you. Let's not speak of what happened in the ring so I can sleep better at night. You're here to buy something or what?
+501 [P] Yeah.
+502 [P] No.
+530 [N] Whoa! You're *almost* as big as me. Well, what can I see, there's only one Milko the Giant around these parts.
+400 [Pd] Bye, gun man.
+9800 [Pd] Me want to see your things.
+9801 [Pd] Bye bye.
+### hdmitch | Police Captain = Капитан полиции | пол по прототипу: ?
+100 [D] You see a stout police officer.
+101 [D] You see Police Captain Mitch.
+102 [D] You see a police officer in a nice uniform. He seems to be in charge here.
+150 [?] Under the influence of alcohol or drugs, that's a violation of NCR law. You're going to sleep it off in a cell. Come along, and don't make this difficult.
+200 [N] Hello there. I'm the person in command of security here.
+201 [N] Hello, citizen. What can I do for you?
+202 [P] What is this place?
+203 [P] Why is security so tight here?
+204 [P] If it's not too much to ask, I'd like to know more about your background.
+205 [P] Goodbye.
+206 [N] You again. What can Police Captain Mitch do for you?
+207 [N] Hello once more, dear citizen. What can Police Captain Mitch do for you?
+208 [N] I know that look, citizen. Downtown lets it slide, so long as you keep your hands off your holster. Now, what do you need?
+230 [N] This is Downtown. Nearly all the power for Hoover Dam comes from here.
+231 [P] How is the power generated?
+233 [P] Never mind.
+260 [N] Look, this place matters. Everything in the city runs on power from right here. Lose it, and the Dam can't defend itself.
+261 [P] So in case of an attack, you're going to barricade here?
+262 [P] What threats are you prepared for?
+290 [N] Old fashioned, water going through intake towers making the generators spin. Nothing fancy, just bigger than what you might have seen out there.
+291 [P] So this is important, no wonder you're all on permanent alert status...
+292 [P] Aren't you afraid of being near generators all the time?
+320 [N] Not exactly, but it is important that we hold our station. Damage to the facility could tip the balance in favor of the Brotherhood.
+321 [P] We wouldn't want that. Tell me, what threats are you expecting?
+322 [P] Aren't you afraid? I mean, gunfire... Those are electrical generators, after all.
+350 [N] Well, we're prepared all the time to hold the facility against a full-scale siege. Brotherhood and as of recent, Caesar's Legion are threats. If we got very desperate, we can even destroy the elevator so that no one gets here. Plus, there's other potential dangers - saboteurs, bombers, spies...
+351 [P] What are your defense procedures?
+352 [P] What could be the results of a blackout at Hoover Dam?
+353 [P] Good to know that power is in the right hands. Heh heh. Goodbye.
+380 [N] Hardly. Well-maintained electrical generators don't just explode. We trust our engineers. And I've got a hell of a lot more immediate threats to care about.
+381 [P] What threats are you speaking of?
+382 [P] I see. Well, I don't want to disrupt your attention any more. Bye.
+410 [N] I'm sorry, I can't divulge that information. But I can assure you, that we're well-prepared.
+411 [P] I'd like to ask you a few questions about this place.
+412 [P] If you say so. Goodbye.
+440 [N] I'm Mitch Stiller, the chief of security for this here facility. Before the Brotherhood attacked us, I was to become a Sheriff. The best of all officers. Since the start of the war and the loss of Shady Sands, I've been training selflessly to improve my abilities to better serve our people. I know all 'bout laser and plasma guns. In my position here I learned much about tech maintenance, but mainly in theory. And I'm a good negotiator, too. I'm also tough-as-nails.
+441 [P] So, should I call you Mitch, or Mr. Stiller...?
+442 [P] I have some more questions about this place.
+443 [P] Now that's a success story. Goodbye.
+470 [N] You may call me Susan if it makes you feel better. Now, if you'd excuse me, I cannot be interrupted.
+471 [P] Goodbye, Susan.
+472 [P] Alright, sir.
+500 [N] You're not too bright, aren't you, sunshine? Please leave before you end up locked behind the bars.
+501 [Pd] Bar! Bar! Ghud-bar!
+502 [N] Whatever you took, sunshine, it didn't help. Go sit down somewhere and keep your hands to yourself.
+503 [Pd] Hee hee. Pretty colors.
+9000 [?] He tell a stranger everythin', an' he call himself tough. Tough men keep their mouths shut, amigo.
+9001 [?] He tell a stranger everythin', amigo. The doctor gonna like this one. Measles already writin' it down.

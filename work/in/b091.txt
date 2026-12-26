@@ -1,0 +1,570 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Ailis=Эйлис; All=Все; Back=Назад; Bad=Плох; Bear=Медведь; Beatrice=Беатрис; Black=Чёрное; Bob=Боб; Brotherhood=Братство; Bull=Бык; Caesar=Цезарь; Can=Банка; Canyon=Каньон; Cat=Кот; Clean=Чист; Daniel=Дэниел; Doctor=Доктор; Dog=Пёс; Don't=Не пасс; Dorris=Доррис; Downtown=Центр города; Dusty=Дасти; Fire=Огонь; Frieda=Фрида; Friend=Друг; Glass=Стекло; Good=Хорош; Hammer=Молоток; Ice=Лёд; Ivan=Иван; Jim=Джим; Killer=Убийца; Leave=Выйти; Luke=Люк; Major Jack=Майор Джек; Mallet McBride=Маллет Макбрайд; Mallet=Киянка; Mantis=Богомол; Mark=Марк; Milko=Милко; Murder=Убийство; NCR Army Gym=Спортзал армии НКР; NCR Ranger=Рейнджер НКР; Name=Название; Papers=Бумаги; Pass=Пасс; Prisoner=Заключённый; Red=Красное; Rim=Колёсный диск; Ripper=Потрошитель; Scorpion=Скорпион; Smooch=Смуч; Stand=Стойка; Stu=Стю; Sugar=Шугар; Tank=Бак; Teacher=Учитель; The=Автомобиль; Train=Поезд; Vinnie=Винни; Well=Колодец; Wolf=Волк; You=Вы
+### hdmjo | Mary-Jo = Мэри-Джо | пол по прототипу: ?
+12228 [?] Oh, husband... Ah was just a silly trog girl down in the earth's belly that never figgered on seein' much past the cave mouth. An' ya didn't just take me out. Ya showed me the whole *world* an' said it was mine now. Sunsets an' new places an' folks who love me! Ah wouldn't trade one more mile with ya fer the softest bed there is. Now hold mah hand an' let's go see what's over the next hill. Ah love you so much it don't all fit inside me!
+12255 [P] What should I be doing next, you think?
+12256 [P] How are you finding life out here?
+12257 [P] Do you ever miss anyone who doesn't come by with me anymore?
+12258 [P] What do you make of who I married?
+12259 [N] Who ya thinkin' of?
+12280 [P/Pd] Klik.
+12281 [P/Pd] Daniel.
+13161 [?] Oh, ya married Miss Klik too, the queen lady? She talks at me in that picker jabber, real fast, an' Ah just smile an' nod. She seems right pleased about it. Ah got a feelin' Ah agreed to somethin', husband.
+13162 [?] Miss Klik's yer wife too. Ah was scared of her at first, husband, so fierce, a real queen. Ah figgered she'd look down on a simple Dam girl. But she don't! She growls at me an' then gives me the best bit of meat. Nothin' bad's gettin' past Miss Klik!
+13163 [?] Miss Klik? Well... when Ah heard Ah'd be sharin' ya with a warrior queen, Ah figgered Ah'd feel awful small an' jealous. How's a Dam girl s'posed to measure up to somebody so *strong*? But Ah never did feel bad. You tell her Mary-Jo's glad we're fam'ly. She'll grumble, but Ah seen her almost smile. Hee-hee!
+13164 [?] Husband... growin' up down in the earth's belly, Ah had kin aplenty, a whole mess o' cousins an' such. But Ah never had nobody like Miss Klik. Then ya married me, an' Ah thought, well, now Ah got him, an' that's more'n Ah ever hoped. But ya gave me Miss Klik too. A whole new *fam'ly*! Miss Klik's mah sister now. Ah got a sister who'd tear apart anythin' that tried to hurt me! Tell her Ah love her, all right? An' thank ya. Thank ya fer her.
+13169 [?] Ya married Daniel, darlin'? He talks so pretty it makes mah head spin. He sold me a bottle o' genuine pre-war perfume fer three caps. Smelled like the river. Ah still wear it, though.
+13170 [?] Daniel's yer husband, darlin'. Ah like Daniel! He makes me *laugh*. He's got a story fer ev'rythin' an' a wink fer ev'rybody, an' he talks to me like Ah'm clever an' pretty. A girl could git used to that! Ah reckon he's got a real good heart under all that charm, an' he loves ya true.
+13171 [?] Daniel an' me seem like opposites, huh? He's got all them clever words an' Ah ain't got many. But he figgered the real him weren't worth much. Tell him Ah like the fella under the pretty words best.
+13172 [?] Daniel told me 'bout his young'uns back in that white-wall town, darlin'. Five plates at supper an' none of 'em his to call. He went all wet in the eyes an' blamed the smoke.
+13233 [?] Bear's gone? Aw... Ah liked Bear. He let me ride up on his shoulders once t' see over the rooftops, an' Ah swear Ah could see clear to New Reno. Prob'ly Ah couldn't. Felt like it, though.
+13234 [?] Ah miss Bear, husband. He was teachin' me mah letters, slow, with a stick in the dirt. Ah got all the way to 'M' fer Mary. Now Ah'm stuck at 'N'. Ah don't even know what 'N' is fer.
+13235 [?] Oh, Ah do miss him. One time a man out front o' our place called me trog-meat right to mah face, an' Bear just stood up. Didn't say nothin'. Just stood up, all the way. That man's still runnin', Ah reckon! Ah laugh ev'ry time Ah think of it.
+13236 [?] Can Ah tell ya somethin', husband? Bright days, the sun near kills me, an' one time Ah just sat down on our step an' cried. Bear sat in front o' me so his shadow covered me all over, an' read me a poem 'bout night 'til the worst was past. Ah wanna hear the rest of it.
+13265 [?] Beatrice is *gone*? Oh no. Oh no, husband. She's one of mah dearest friends! Where'd she go? Is she all right? Please tell me she's all right.
+13266 [?] Ah miss Beatrice so much, husband. Folks called us both dumb our whole lives, an' treated us like we didn't count, but neither of us turned mean. We knowed that 'bout each other right off, without hardly sayin' nothin'. Ah love her. Ah hope somebody's bein' gentle with her out there. She gave so much gentle to ev'rybody else.
+13267 [?] Miss her? Like Ah'd miss a sister! Folks poked fun at us both the same way, called us stupid an' slow. Lotsa folks turn bitter from that, but Beatrice didn't, an' Ah didn't. Findin' her was like findin' out Ah weren't the only one. She don't got much armor, Beatrice. She just gives an' gives. Ah looked after her an' she looked after me, an' Ah don't feel right not knowin' she's safe. Please find her, husband. Please?
+13268 [?] Husband, folks called Beatrice stupid her whole life, an' she stayed kind anyway, brave as anythin'. If'n ya find her, bring her by, an' Ah'm gonna hug her so hard her eyes pop. Please go look fer her.
+29160 [P] Come run my house at the fort. It's yours to mind.
+29161 [N] Mah *own* house? A whole house, an' folks bring *me* the presents? Ooh, yes yes yes! Ah'll be real good at it, you'll see!
+29162 [N] Hi! The house is just *swell*. Ev'rybody's so nice to me, an' they leave the prettiest presents on the table.
+29163 [P] What's the house taken in while I was away, Mary-Jo?
+29164 [?] Pack up, sweetheart. Come with me again.
+29165 [P] Keep at it. I'll be back.
+29166 [N] Here's all the present-money! Ah kept it real safe in the box, just like ya said. Did Ah do good?
+29167 [N] Aw, the box is empty right now. Give it a night or two. Folks always come back.
+29168 [?] Back on the road? Okay! Ah like it best when it's just us two anyhow.
+29170 [P] Settle at the fort, but keep the house shut. Just live there.
+29171 [N] Heh. A room of mah own an' nobody in it but me? Hun, that's a stranger notion than the other one. All right. Ah'll set up at the fort, doors closed, just Mary-Jo keepin' her own comp'ny fer once. Ya change yer mind 'bout the house, ya know where Ah am. Ah always did.
+29172 [N] Well, look who it is. House is shut, like ya wanted. Ah'm just a woman with a quiet room an' time to read, imagine that. Say the word an' Ah'll light the lamps an' open the floor.
+29173 [P] Open the house after all.
+29174 [P] Close the house. Just live at the fort.
+29175 [P] Let's talk about the house.
+683 [+/N] Wait. One of 'em's a whole *chief*? Of a tribe? With other husbands too, 'sides you? Lordy. Ah don't even know how that'd work. Who does the cookin'?
+29176 [N] Sorry, sugar. Ah'm a married woman now, an' mah man ain't you. Y'all go on, now.
+29177 [P/Pd] Oh. Right. See ya.
+9880 [Pd] Gimme caps.
+9881 [Pd] Close house. Just live here.
+9882 [Pd] Open house again.
+9883 [Pd] Talk house.
+7300 [P] Nice how?
+7301 [P] Well, never mind, then.
+7302 [N] The gentlemen give me an' Miss Dusty gifts - caps, mostly - just fer keepin' 'em comp'ny. An' the fun parts... Hee-hee! ...well, them's just a bonus!
+7100 [P] Pass. I can smell the last three customers from here.
+7101 [P] Ungrateful brat. Go home already.
+7102 [N] *Her lip pokes out.* Ah ain't no brat! Ah'm a growed woman, an' Ah'll live where Ah please. Hmph!
+7103 [P] He's playing you for a fool, dummy.
+7104 [N] *Her smile goes all crumply.* Ah ain't a dummy. Ah *ain't*. ...He's real nice to me. Nicer'n you just was.
+7105 [P] Yeah, yeah. Shut up and keep the presents coming.
+7500 [Pd] Me no want be married. You go home.
+7501 [N] Go... go home? But we're *married*, sugar. We got the babies. Ya don't mean that. Do ya?
+7502 [Pd] Me mean it. You go home to Pappy.
+7503 [Pd] No. Me sorry. Me stay.
+7504 [Pd] Me go now.
+7520 [Pd] Okay. Me come back.
+### hdmlbar |  =  | пол по прототипу: ?
+100 [D] You see an NCR trooper.
+101 [D] You see an NCR trooper with a notebook, watching who drinks with whom.
+150 [F] Oh, evening. Don't mind me.
+151 [F] *He writes something down.*
+152 [F] Two... three... four.
+153 [F] Easy on the bar tab, citizen.
+154 [F] *He licks his pencil and watches you.*
+200 [N] Evening. Don't mind me, I'm just counting heads. Major's orders.
+201 [P] Counting heads?
+202 [P] Huh. Doesn't Dusty mind?
+203 [P] Any curfew in here?
+204 [P] Sure, I'll leave you to it.
+205 [Pd] You count me?
+206 [Pd] Bye.
+210 [N] Who comes in, who buys, who buys from who. Somebody's moving smooch through this bar. *He taps the notebook.* I'll find them.
+211 [P] Hm, any idea who?
+212 [N] Not yet. Dusty's covering for somebody. When I've got a name, they go off the dam.
+213 [N] *He laughs.* She minds. She pours me a free one every night to show me how much.
+214 [N] Curfew's for the street. In here you're Dusty's problem, till you walk out that door.
+215 [N] *He makes a mark in the notebook.* Got you. One big one.
+220 [P] Something else.
+### hdmlchk |  =  | пол по прототипу: ?
+100 [D] You see an NCR sergeant.
+101 [D] You see an NCR sergeant with a clipboard, planted between you and the lift.
+150 [F] Papers ready. Next.
+151 [F] Nobody rides without a pass.
+152 [F] Arms out, pockets open.
+153 [F] Er, lift's shut till dawn.
+154 [F] Keep it moving.
+160 [?] The NCR sergeant steps in front of the lift doors. Nobody rides without clearing the checkpoint.
+161 [?] The lift is locked down for the night. The NCR sergeant shakes his head at you.
+162 [D] The sergeant takes your smooch.
+200 [N] Hold it. Martial law, Major Dodge's orders. Nobody rides that lift without a pass. Got one?
+201 [P] Check the Major's list. I've done Hoover some favors.
+202 [P] What does a pass cost?
+203 [P] I'm here on the Major's business. You want to be the one who held me up?
+204 [P] Uh, never mind.
+205 [Pd] Me no have paper. Me go up?
+206 [Pd] Uh... bye.
+207 [Pd] Major know me! Me good guy!
+208 [Pd] Me pay for paper?
+210 [N] *He runs a finger down the page.* You're on it. Somebody upstairs likes you. Keep this card on you.
+211 [P] Oh, thanks, sergeant.
+212 [Pd] Card! Me keep.
+220 [N] Permit fee's fifty caps. Goes to the garrison's coffee fund, officially.
+221 [P] Well, fine. Fifty it is.
+222 [P] Ouch. Too steep for me.
+223 [Pd] Me give shiny caps!
+224 [Pd] Me no have.
+225 [N] Card's yours. Show it and you ride.
+230 [N] Fine. But I'm writing your face down. Arms out first.
+231 [N] Sure you are. The Major's business comes with a pass. Fee, or turn around.
+240 [N] How did you even get down here? Fine, big fella. Arms out first.
+250 [N] Well, well. Smooch. You know half of Downtown can't stand up straight because of this stuff?
+251 [P] It's medicine. For a sick friend on the Rim.
+252 [P] Say a hundred caps, and you never saw it.
+253 [P] Take it.
+254 [Pd] Is happy powder! You want some?
+255 [Pd] Me give.
+256 [N] Clean. Go on up.
+257 [P] Thanks.
+258 [Pd] Okay!
+260 [N] *He looks at you a long moment.* Get out of my sight. Lift's yours.
+261 [N] Medicine. Right. *He empties your pockets.* Ride on, and don't come back carrying.
+262 [N] *He snorts and bags it anyway.* Not on duty. Go on, big fella.
+263 [N] *The caps disappear into his jacket.* Clean as a whistle. Go on up.
+264 [N] Smart. *He bags it.* Ride on.
+280 [N] Pass. *He glances at your card.* Arms out.
+281 [P] Here.
+282 [Pd] Me have card!
+290 [N] You're cleared for today. Go on.
+291 [P] What's going on down here?
+292 [N] Smooch, that's what. Half of Downtown's high and the other half's selling. The Major's had enough.
+293 [P] Why does it matter who rides the lift?
+294 [N] The Rim's still clean. The Major means to keep it that way, one pocket at a time.
+295 [Pd] Me go up!
+300 [N] Lift's locked down dusk to dawn. Major's orders. Come back at six.
+301 [P] Fifty caps says it opens for me.
+302 [P] I'm on the Major's business, sergeant. It can't wait for morning.
+303 [P] Okay, thanks. I'll wait.
+304 [Pd] Me go up now?
+305 [N] *He pockets the caps and keys the panel.* You never saw me. Arms out first.
+306 [N] *He sighs and keys the panel.* If he asks, you forced me. Arms out.
+307 [N] Then the Major can sign you a night pass. Six o'clock.
+308 [N] Not tonight, big fella. Go sleep it off.
+309 [Pd] Me pay caps?
+### hdmlpat |  =  | пол по прототипу: ?
+100 [D] You see an NCR trooper.
+101 [D] You see an NCR trooper on patrol, eyes on the doorways.
+150 [F] Keep moving.
+151 [F] Papers ready, citizen.
+152 [F] Nothing to see here.
+153 [F] Move along.
+154 [F] Eyes front.
+160 [F] Curfew! Off the street!
+161 [F] Hey! Curfew's at dusk. Get inside.
+162 [F] You. Indoors. Now.
+170 [D] An NCR patrol orders you off the street. The curfew runs until dawn.
+200 [N] Move along, citizen. Unless you've got something to report.
+201 [P] What's the curfew?
+202 [P] Report what?
+203 [P] Nothing. Sorry.
+204 [Pd] Me go now.
+205 [Pd] What curfew?
+210 [N] Dusk to dawn. Anyone on the street after dark pays a fine or spends the night in the lockup.
+211 [N] Dealers. Anyone selling smooch. Tell the sergeant at the lift and the Major remembers your name.
+212 [P] Got it.
+300 [N] You were told. Curfew means off the street. That's a fine, or a night in the lockup.
+301 [P] I've got a lift pass.
+302 [P] Uh, all right, here's the fine.
+303 [P] I'm going inside right now. Dusty's is right there.
+304 [P] Then lock me up.
+305 [Pd] Me lost. Where bed?
+306 [Pd] Me pay?
+307 [Pd] No!
+310 [N] The pass is for the lift, not the street. Fine. Get indoors. Last warning.
+311 [N] Twenty-five. Now get off my street.
+312 [N] Then walk. I'm watching.
+313 [N] You said that last time. Fine or lockup.
+314 [N] Suit yourself.
+315 [N] Christ. Dusty's is that way. Go.
+316 [P] Going.
+317 [Pd] Okay!
+318 [P] Fine.
+320 [D] You spend the night on the floor of the NCR lockup. At dawn they turn you loose.
+321 [D] The patrol keeps your smooch.
+### hdmorgue | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You descend into the morgue. The flickering light reveals bodies not only crammed into every available drawer but also laid out on the cold, tiled floor, their coverings stained with bodily fluids. The sterile smell mixed with the stench of death creates an overwhelming sense of despair.
+### hdmrchnt | Merchant = Торговец | пол по прототипу: ?
+100 [D] You see a friendly person.
+101 [D] You see a merchant.
+102 [+/F] Welcome! Step right up, folks!
+103 [+/F] Hey! Wait! I have things that could help you along!
+104 [+/F] Hey! Do you have anything to trade for these?
+105 [+/F] This must be my lucky day. Come, see what I have for sale.
+106 [+/F] Looking for something special?
+107 [+/F] Caps jingling in your pocket? In need of a little pick-me-up? I've got just the right kind of stuff.
+108 [+/F] Friend! Let's see if we can strike a deal.
+109 [+/F] Need supplies for your next journey?
+110 [+/F] I've got the best deals and a smile for every customer.
+111 [+/F] Looking to trade? You've come to the right place!
+112 [+/F] Fresh off the caravan, straight to you! Quality goods at fair prices, guaranteed.
+113 [+/F] Come one, come all! I've got you covered.
+114 [+/F] Let's make some magic happen with a little barter.
+115 [+/F] Feeling lucky? Test your fortune with my selection of junk.
+116 [+/F] Caps burning a hole in your pocket? Let's fix that.
+117 [+/F] A visit to my stand is sure to lift your spirits.
+118 [+/F] Welcome to the NCR market, where quality goods meet unbeatable prices!
+119 [+/F] Need supplies for your journey through NCR territory?
+120 [+/F] Looking to trade? You won't find better deals this side of Hoover Dam, partner.
+121 [+/F] Step into my shop and browse the finest selection of NCR-approved gear and provisions.
+122 [+/F] Caps or no caps, everyone's welcome here!
+123 [+/F] Don't let the desert sun get you down! Stock up on essentials and keep on fighting the good fight.
+124 [+/F] Feeling parched? Quench your thirst with our selection of almost 60% purified water and Nuka-Cola.
+125 [+/F] Got your eye on something shiny?
+126 [+/F] We've got tasty treats to satisfy any craving.
+127 [+/F] Got junk to trade? Bring it on over.
+128 [+/F] Gear up! The geckos and giant hornets won't wait for you to be ready.
+129 [+/F] My shop has everything you need to thrive in the NCR.
+130 [+/F] Welcome to the heart of the Republic! Let's make sure you're well-equipped.
+200 [N] Would you like to trade?
+201 [N] Hey there! It's really great that you dropped by. Would you like to trade some things?
+202 [N] Would you be interested in a little trade?
+250 [P] That'd be good.
+251 [P] Sorry, have to keep on moving.
+252 [Pd] Yah. Me got stuff!
+253 [Pd] Me go.
+254 [?] Got any reading that isn't for the shelf?
+260 [N] Good trading with you. Good luck in your travels.
+261 [P] Bye.
+270 [N] Glad to have you back. Can I interest you in something else?
+280 [?] Paper comes my way. A Crimson Caravan clerk sold me a ledger page with three numbers on the back. They open the wall safe in McLafferty's office. Five hundred caps, and we never talked.
+281 [?] Five hundred. Hand it over.
+282 [?] Not at that price.
+283 [?] Pleasure. Now buy a book, so it looks right.
+### hdnancy |  =  | пол по прототипу: ж
+100 [D] You see a trog!
+101 [D] You see a pale, translucent figure glaring at you from the dark with a disfigured face.
+102 [D] You see Sugar, the trog speaker.
+103 [D] You see a tall, see-through-skinned trog. Her eyes work the room unlike the others.
+200 [N] Stop! Don't hurt us, we're harmless!
+201 [P] Uh, I wasn't even thinking of it. Who are you?
+202 [Pd] Jesus, don't *do* that. You scared the hell out of me! What are you people?
+203 [P] Eek! Get away from me, freaks!
+204 [N] We're trogs. We came here from the Canyon.
+205 [P] Charmed. Really. I've got to go, though.
+206 [P] Why? Why did you leave the Canyon?
+207 [P] Why don't you take your sorry parched mutant hides back there? [pat your weapon menacingly]
+208 [?] Don't bother. We'll leave. We're used to this kind of treatment.
+209 [?] Goodbye, and good riddance!
+210 [?] I've altered my disposition. I shall simply extirpate you myself.
+211 [?] I've changed my mind. I'll just butcher you myself.
+212 [N] Well, we dug the glowing ore, but the vein was running dry. Trade got thinner and thinner, and we started falling into poverty. When it became too hard to eke out any kind of existence, some of us left to start over.
+213 [P] I'm glad you made it. But why are you hiding down here?
+214 [P] It was folly to come here. I insist you leave this town... or else.
+215 [?] Without the glowing ore we couldn't keep the mine's output up. Making a living got harder every season. We started falling into poverty, and when it became too hard to eke out any kind of existence, some of us left to start over.
+216 [?] Some humans took action against us. Trogs started disappearing into the night, or worse, killed in the light of day. We tried to stand up for ourselves, but what can underdogs like us do but fear for our lives? When it became too hard to eke out any kind of existence, some of us escaped here.
+217 [N] We keep out of the citizens' sight. We fear they may not be very open-minded, especially with all this hate propaganda going around.
+218 [P] Oh? What hate propaganda?
+219 [P] You're right. You're so hideous I don't want to look at you either. Get out of my sight and out of my city.
+220 [P] You just stay put and everything will be all right. Bye.
+221 [N] Someone's been painting graffiti all over Downtown. We fear some people may take it to heart.
+222 [P] Any idea who's writing it?
+223 [P] Sounds like it's popular demand that you leave, then. Oh well. Make like the wind and blow.
+224 [N] We're not sure. We believe it's more than one person. Pappy would know more.
+225 [P] Could you take me to Pappy?
+226 [P] Do you have any other clues?
+227 [P] I don't have time for this right now.
+228 [N] Not really. We only know some folk are disgruntled about trogs being here.
+229 [P] Hmm. That didn't help much. Thanks anyway. I'll leave the matter be.
+230 [?] I'd like to see him. Could you show me where he is?
+231 [N] Pappy Billy-Bob keeps the deep halls at Baseline. I could send word ahead. But I'll wait outside. I... prefer not to disturb him.
+232 [P] Okay, do that, thanks. I'll go see him.
+233 [P] I have to take care of some things first. You know, like purchasing ammunition.
+300 [N] Hello again! It's nice our appearance doesn't put you off so much as to keep you from visiting.
+301 [P] Who are you people, anyway?
+302 [P] I *am* put off. I'm giving you all a day to get out of my city.
+303 [P] Just passing through. Thanks. Bye.
+304 [P] Who leads your people?
+305 [P] Actually, I've promised the NCR I'd cull the lot of you. Persuasive people, the NCR!
+306 [P] I wanted you to know I've settled your problem with the NCR. They won't be troubling you anymore.
+307 [N] That's... thank you. The kin will sleep easier for it.
+308 [P] You're welcome. Goodbye.
+400 [N] Uh, sorry, but we have no business with you whatsoever.
+401 [?] Please leave us be.
+402 [?] And I thought *we* were the less fortunate ones.
+403 [?] Yes, I know I'm scaring you. Stop staring.
+500 [P] [Her voice is smooth, her grammar polished. 'Eke out any manner of existence' is a strange phrase to hear from a cave-dweller.] You talk awfully fancy for a trog.
+501 [P] [The lantern light catches her arm. The pallor doesn't sit *in* the skin like the others'. It sits *on* it, like paint.] Your skin. It doesn't glow like theirs. It rubs off, doesn't it?
+502 [P] [The other trogs squint and shy from your torch. She doesn't even blink.] Bright light doesn't bother you at all, does it?
+510 [N] [A half-second pause.] Pappy had me schooled off a shelf of pre-war books, so the kin would have a voice the waste-walkers respect. Some of us have to talk pretty so the rest can stay quiet.
+511 [N] [She draws the rag sleeve down.] Oh, that. Cave-chalk. We powder it on when the sun-scald gets bad. You'd know that if you'd ever lived under stone.
+512 [N] Uh, I got the strong eyes in the family.
+513 [P] Huh. If you say so.
+514 [P] [Let it go... for now.]
+520 [P] You're no trog. You're Nancy Haggard, and there's a bounty on your head for two tries at Governor Dodge.
+521 [Pd] Me lady... you no cave lady. You painted-on lady! Bob want your head!
+530 [N] The bounty man's been telling tales, has he? Look around you. I'm Sugar. I speak for these people. Now, unless you plan to shoot a refugee in front of her starving kin, we're done here.
+531 [P] We're done when I say we're done. [Leave.]
+532 [P] Maybe I can't prove it yet. But I will.
+540 [N] Clever. Cleverer than the last one they sent. The Circle will want to know how you managed it, but they'll have to settle for knowing you died here.
+541 [P] The Circle of Steel. So it's true. Why Dodge?
+542 [P] Less talk. [Attack!]
+543 [N] Dodge props up a corpse of a war the Elders should have won a year ago. The Circle corrects what weak men mismanage. That's all the eulogy you get.
+544 [P] Yours is the only eulogy being read tonight. [Attack!]
+560 [F] ::A pale figure kneels by the fence line with a scoped rifle trained on the NCR headquarters door::
+561 [N] Third time pays for all, they say. You should have stayed in bed, friend.
+562 [P] Nancy Haggard, I presume.
+563 [P] Drop the rifle. Now.
+564 [P] [Attack!]
+565 [N] So somebody finally did the arithmetic. A pity for you it happened tonight.
+570 [N] As you wish. The kin have been driven from better places by worse people. We'll be gone by morning.
+571 [P] See that you are.
+572 [P] [Say nothing and leave.]
+580 [D] Sewn into the lining of her rags you find a strip of oilcloth holding movement schedules for Governor Dodge, a hand-drawn map of the NCR headquarters, and orders, unsigned, in a precise military hand: "CONFIRM TERMINATION OF PRIMARY. THE CIRCLE PROVIDES." Under the paint, this was no trog.
+581 [D] Me find papers in dead lady's clothes. Papers got pictures of Governor house. Bad sneaky lady!
+590 [?] The Circle provides!
+591 [?] You die for a town of ghosts!
+592 [?] Should have minded your own business!
+600 [?] [She watches you go, eyes narrowed.]
+601 [?] We have nothing more to say to a butcher.
+610 [N] Stop! Don't hurt... You're... changed. Like us. The rads got you too. You know what they do to things that look like us. Please, we're harmless. We only want to be left alone.
+611 [N] Stop! Don't... You're... you're one of the changed too. Bigger. Different-changed. But they'd hunt you same as us, wouldn't they? Please, we're harmless. We only want to be left alone.
+900 [Pd] Okay. Bye, pale lady.
+901 [Pd] Me go now.
+7520 [Pd] Your white skin come off. Like paint!
+7521 [Pd] Light no hurt your eyes. Why?
+7522 [Pd] You go away! Back to your hole!
+7523 [Pd] Army no hurt you now. Me fix.
+### hdncrgym |  =  | пол по прототипу: ?
+100 [D] You've entered the NCR Army Gym, where the NCR troopers appear to be enjoying themselves. Maybe a bit too much by military standards.
+150 [?] [PREVIOUS]
+151 [?] [MORE]
+301 [?] Whisper
+302 [?] Spider
+303 [?] Measle
+304 [?] Teacher
+305 [?] Mover
+306 [?] Bull
+307 [?] Skipper
+308 [?] Shush
+309 [?] Lefty
+310 [?] Righty
+311 [?] Eyebrows
+312 [?] Tornado
+313 [?] Moulty
+314 [?] Monkey Boy
+315 [?] Lumpy
+316 [?] Mitts
+317 [?] Gooch
+318 [?] Meat Cleaver
+319 [?] Brocco
+320 [?] Two-Times
+321 [?] Romeo
+322 [?] Vinnie
+323 [?] Rook
+324 [?] Silencer
+325 [?] Hammer
+326 [?] Knuckles
+327 [?] Bender
+328 [?] Grocer
+329 [?] Snake Eyes
+330 [?] Wolf
+331 [?] Hatchetman
+332 [?] Smiley
+333 [?] Fats
+334 [?] Pearl
+335 [?] Reno Jimmy
+336 [?] Jade
+337 [?] Scarface
+338 [?] Diamond
+339 [?] Ace
+340 [?] One-Eyed Jack
+341 [?] Nikki
+342 [?] Iceman
+343 [?] Sly
+344 [?] Slick
+345 [?] Charlie
+346 [?] Opium
+347 [?] Dagger
+348 [?] Angel-Eyes
+349 [?] Fixer
+350 [?] Shark
+351 [?] Hound
+352 [?] Reverend
+353 [?] Magnum
+354 [?] Iceberg
+355 [?] Gina
+356 [?] Vicki
+357 [?] Chase
+358 [?] Guillotine
+359 [?] Frost
+360 [?] Valentino
+361 [?] Coffinmaker
+362 [?] Little Joe
+363 [?] Ice Queen
+364 [?] Switch
+365 [?] Bucks
+366 [?] Chips
+367 [?] Lucky
+368 [?] Saint
+369 [?] Numbers
+370 [?] Mantis
+371 [?] Scorpio
+372 [?] Fat Man
+373 [?] Sam
+374 [?] Blue Lou
+375 [?] Tommy the Gun
+376 [?] Crazy Jane
+377 [?] Widow
+378 [?] Trashman
+379 [?] Nine Inch Nick
+380 [?] Rainmaker
+381 [?] King
+382 [?] Killer
+383 [?] Santana
+384 [?] Joey
+385 [?] Caesar
+386 [?] Mickey
+387 [?] Drifter
+388 [?] Giuseppe
+389 [?] Butcher
+390 [?] Red
+391 [?] Ruby
+392 [?] X
+401 [?] Jabby
+402 [?] Spinning Jenny
+403 [?] Piston
+404 [?] Hurricane
+405 [?] Big Bad Muthuh
+406 [?] Chosen One
+407 [?] Raging Bull
+408 [?] LaMotta
+409 [?] Sledge
+410 [?] Glass Joe
+411 [?] Hoover Dam Nancy
+412 [?] Bald Bull
+413 [?] Princess
+414 [?] Duke
+415 [?] Machoman
+416 [?] Iron Maiden
+417 [?] Ripper
+418 [?] Valkyrie
+419 [?] Hook
+420 [?] Sidewinder
+421 [?] Bad Grrrl
+422 [?] Rockjaw
+423 [?] Stonewall
+424 [?] Chainsaw
+425 [?] Ice Heels
+426 [?] Tommy Gunn
+427 [?] Black Widow
+428 [?] Smash
+429 [?] Delilah
+430 [?] Lightning
+431 [?] Jocco
+432 [?] Sister Steel
+433 [?] Super Sledge
+434 [?] Apollo
+435 [?] Scrapiron
+436 [?] Tigress
+437 [?] Mallet
+438 [?] Lady J
+439 [?] Dragos
+440 [?] Clubber
+441 [?] Duchess
+442 [?] Bulldozer
+443 [?] Grace
+444 [?] Ironhand Luke
+445 [?] Faith
+446 [?] Doctor Fist
+447 [?] Flying Nun
+448 [?] Bobo
+449 [?] Floyd Ray Willis
+450 [?] Calamity Jane
+451 [?] Cobra
+452 [?] Bloody Murder
+453 [?] Executioner
+454 [?] Freight Train
+455 [?] Super-Duper Vixen
+456 [?] Hoover Dam Jim
+457 [?] Crusher
+458 [?] Rico
+459 [?] Hammerhand
+460 [?] Widowmaker
+461 [?] Baliff
+462 [?] Butch Coolidge
+463 [?] Alley Cat
+464 [?] Bad Mojo
+465 [?] Tank
+466 [?] Bruiser
+467 [?] Mynx
+468 [?] Scorpion
+469 [?] Punchy
+470 [?] Cheetah
+471 [?] Verdict
+472 [?] Judge Jury
+473 [?] Piledriver
+474 [?] Athena
+475 [?] Mad Dog
+476 [?] Prisoner
+496 [?] Big Stu
+497 [?] Miami
+499 [Pd] Your Name
+700 [+/D/F] Mal Fisto
+701 [+/F] Tony Gunn
+702 [+/F] "Steel" Mark Torrance
+703 [+/F] Xander "the Sure Thing" Fields
+705 [+/F] Slim
+706 [+/F] Sweet Jones
+707 [+/F] Il Roche
+708 [+/F] Tito
+709 [+/F] Rudy
+710 [+/F] Big George
+712 [+/F] Fat Johnny
+713 [+/F] Nicki
+715 [+/F] Ivan
+750 [?] Milko the Giant
+751 [?] Captain Mitch
+752 [?] Vinnie the Kikazaru
+753 [?] Mallet McBride
+1400 [+/D] You have defeated your first challenger.
+1401 [?] You have defeated your second challenger.
+1402 [?] You have defeated your third challenger.
+1403 [?] You have defeated Mallet McBride!
+1404 [D] You have become the Heavyweight Champion of Hoover Dam.
+1405 [?] You have defeated your last challenger!
+1600 [D] In the heat of the fight, McBride tears your ear off.
+1700 [D] Enraged, you tear McBride's ear off.
+### hdncrtrp | NCR Trooper = Солдат НКР | пол по прототипу: ?
+100 [D] You see an NCR trooper.
+101 [D] You see an NCR trooper stationed at Hoover Dam.
+102 [D] You see an New California Republic trooper.
+103 [F] Patrolling the Mojave almost makes you wish for a nuclear winter.
+104 [F] You lost?
+105 [F] Keep walking.
+106 [F] We won't go quietly. The Brotherhood can count on that.
+107 [F] Is it me, or has the Brotherhood stopped engaging us? Smartest move they ever made, you ask me.
+108 [F] Got business here?
+109 [F] Hoover Dam... just thinking about it makes me nervous.
+110 [F] You better watch yourself around the NCR Ranger veterans, they're tough as nails.
+111 [F] Don't mess with the Ranger veterans, they've been through hell and back.
+112 [F] It's been a long tour. All I can think about now is going back home.
+113 [F] You gotta piss someone off to pull guard duty out here.
+114 [F] Try not to make any trouble.
+115 [F] Don't make any trouble for us, we won't make any trouble for you.
+116 [F] We should be taking the fight to the Brotherhood, not waiting for them to pick us apart.
+117 [F] I really hope Major Jack has a good plan if the Brotherhood comes back.
+118 [F] I pity anyone who crosses Frieda. Or Ailis. Those women are relentless.
+119 [F] You oughta think about enlisting. We need you here.
+120 [F] The Brotherhood's been quiet lately. Guess they finally realized Rangers beat power armor every time.
+121 [F] Just between us, Major Jack scares me sometimes.
+122 [F] Don't bother sweet-talking Dorris. The squad already tried. Word is she don't go for men at all... course, the word comes from the guys she shot down.
+200 [+/F] Don't point your weapon at me!
+201 [+/F] Why the hell are you sneaking? Stop it!
+202 [+/F] I warned you, fool!
+203 [+/F] You're up to something!
+204 [+/F] Tincans contact! Fire at will! Defend the Republic!
+300 [?] I think you should talk to Governor about this mess.
+301 [?] Well they got what they asked for.
+401 [D] You see an NCR trooper stationed at Fort Desolation.
+205 [+/F] Hold it right there! Nobody walks in here in Enclave plate. Stand down!
+### hdnuke |  =  | пол по прототипу: ?
+100 [D] Millions of tons of water and concrete went through here. The Rim, the town and the lake behind them are gone, scoured down to mud and rebar. One intake tower still leans out of the silt.
+101 [D] The missiles of the Great War never touched Hoover Dam. B.O.M.B.-001's did. There's nothing here but a wide, deep crater of irradiated sludge, and one intake tower leaning out of it. The air feels as if millions of invisible needles are piercing through it.
+102 [D] Nuclear Nellie's shell did this. A wide, deep crater sits where Hoover Dam held back the Colorado, and one intake tower leans out of the wreck. The air feels as if millions of invisible needles are piercing through it.

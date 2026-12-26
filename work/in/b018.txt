@@ -1,0 +1,114 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Back=Назад; Bones=Кости; Dogs=Собаки; Dominic=Доминик; Don't=Не пасс; Gate=Ворота; Good=Хорош; Grand Master of Guano=Великий магистр гуано; Kurisu=Курису; Leave=Выйти; Long=Долгое; Mormon=Мормон; Rock=Камень; Start=Старт; Still=Самогонный аппарат; Teacher=Учитель; The=Автомобиль; Wall=Стена; Water=Вода; You=Вы
+### bhguano |  =  | пол по прототипу: ?
+100 [D] You see a thick bed of bat guano.
+101 [D] You see a crusted, spent guano bed.
+102 [D] You shovel up a heavy sack of rank, nitrate-rich guano, exactly what a powder-mill wants. The bats overhead grumble and shift, and by tomorrow they'll have made you more.
+103 [D] The bats are gone, killed off, and with them the guano. You sweep up the last of the old crust. No bats, no batshit.
+105 [D] You've dug this bed over already today. Give the bats a night to do what bats do.
+107 [D] Ground together with coal, guano makes gunpowder. You could mix it yourself at a workbench.
+110 [D] You see a reeking bed of bat guano, full of the nitrate that makes gunpowder.
+130 [D] You have earned the title of Grand Master of Guano.
+### bhguard |  =  | пол по прототипу: ?
+100 [+/D] You see a Blackfoot guard, leaning on a spear and watching the horizon.
+101 [?] You see one of the wall watch.
+102 [D] You see a guard in piecemeal armor with a shiny-gripped pipe rifle. He stares at the horizon.
+110 [N] A new face. A new, *talking* face. I have been watching that same horizon since dawn, and the most excitin' thing on it was a lizard. It went behind a rock. It has not come out. That's the *news*. What the hell d'you want? Take your time. Please.
+111 [N] Back again? Good. Talk slow, an' if you got any lizard news, lead with it.
+112 [N] Four of us, round an' round. Wall, gate, sheriff-house, sleep, wall. Kurisu says eyes *out* at all times, an' she's right, an' I'd sooner be raided than spend one more shift countin' damn rocks. You look like somebody who's *seen* things. Things a body could do with their hands an' their mouth, eyes still on the horizon. Anything. *Anything.*
+114 [N] One... two... three... HA! Best of forty-one. What d'you need, teacher?
+115 [N] Con... den... sed. CONDENSED. It says what's *in* the can, teacher. It's been sayin' it all along.
+116 [N] "...an' the gecko was *wearin'* the hat..." Sit, sit. It's the good part. Eyes out, ears in. Teacher's rules.
+117 [N] Three caps says the next thing over that ridge is a brahmin. Fat Tom says it's dust. *Nobody* says lizard, 'cause after last month, lizard pays out nine to one. You in, teacher?
+120 [N] *You brace your elbow on the rail and show them. Grip, count, pin. Your eyes stay on the horizon the whole time.* *By sundown the watch has thumb-war brackets, a disputed champion, and a rule that the loser carries the winner's water skin. The horizon has never been better watched.*
+121 [N] *You start with the stenciling on their own gear and the faded road signs on the fence, and the watch takes to it.* *Within a week they're hoarding any scrap of printed paper the raids bring in, reading DANGER and DETOUR and CONDENSED MILK to each other. The wall has never been better manned.*
+122 [N] *You start a story, a good one, with a monster and a terrible joke, and rule that the teller must always face the horizon, and the next teller has to top it.* *By month's end the wall watch has a champion liar and a strict judging code. Kurisu reportedly came to listen once, from the shadows, and left without docking anyone.*
+123 [N] That's it? A man walked into a *reactor*? Hell, the lizard was better. The lizard had *suspense*.
+124 [N] *You teach them to gamble on the world itself. What crests the ridge next, how long the wind holds, whether the lizard comes out.* *Stakes stay small, caps and chores, and suddenly anything on that horizon is the most interesting thing any of them has ever seen. The watch has never been sharper. Dominic is furious and cannot say why.*
+150 [+/F] [Counts rocks, audibly.]
+151 [?] The damn lizard's still behind the rock.
+152 [?] *sighs at the horizon*
+153 [?] Wall. Gate. Sleep. Wall. Gate. Sleep.
+160 [+/F] One-two-three-four, I declare a thumb war.
+161 [?] *flexing one thumb, menacingly, at nobody*
+162 [+/F] [Sounding out a scavenged label, letter by letter.]
+163 [?] C-O-N... condensed! HA!
+164 [+/F] An' *that's* why you never trust a gecko in a hat.
+165 [?] Your turn. Top the gecko story. I'll wait.
+166 [+/F] Hey, three caps on dust. Any takers?
+167 [?] *rattling caps in a cupped fist, eyes on the ridge*
+200 [P] Long watch?
+204 [P] [Leave them to it.]
+210 [P] [Teach them Thumb War, a strength-test that keeps the hands busy and the eyes out.]
+211 [P] [Teach them to read the scavenged labels and signs.]
+212 [P] [Start a storytelling contest, eyes out, mouths going.]
+213 [P] [Teach them to gamble on anything that moves out there.]
+214 [P] [You'd teach them arm-games, but they'd snap you like kindling. Best not.]
+9810 [Pd] Me show you thumb fight! Is fun. Thumbs go to war.
+7100 [P] I don't care about your damn lizard.
+7101 [P] Bored? Go pick a fight with a raider, rock-counter.
+7102 [N] Rock-counter, huh. Say it again an' I'll count your teeth instead. I got all day, remember?
+7103 [P] Easy. What were you saying?
+### bhhcnt |  =  | пол по прототипу: м
+100 [?] You see a watchful, narrow-faced Blackfoot man.
+101 [D] You see Counts-Twice.
+102 [D] A narrow, watchful man who seems to be doing sums on everything his eyes land on, you included. His rifle is cleaner than anything else in the room.
+110 [F] Don't mind me. I'm just countin'.
+111 [F] Three ways out of this house, stranger. I know all of 'em. Do you?
+112 [F] She keeps the strong ones for show. She keeps me for the numbers.
+113 [F] You're the new one. I worked out what you're worth to her. You won't like the answer.
+114 [F] You walked out on her. I counted the days 'til you would. I was off by two.
+120 [F] I counted every step you took since you broke her. This is the last one. Counts-Twice calls you out!
+### bhhealed |  =  | пол по прототипу: ?
+120 [D] You see a Blackfoot woman with a fat, squalling baby.
+122 [D] The baby is loud, round-cheeked and furious, and its mother doesn't mind at all.
+220 [F] Oh, listen to him! A month ago he hadn't the breath to cry.
+221 [F] The Daughter's 'blessings' went in the fire, where they belonged.
+222 [F] My sister is with child again. Nobody says 'curse' now.
+130 [D] You see a Blackfoot child, loud, grubby and very alive.
+132 [D] These two run, shriek and fall over. Whatever sickness hit the village has let them go.
+230 [F] *shrieks with laughter*
+231 [F] Can't catch me!
+232 [F] You're it! You're it!
+### bhhsun |  =  | пол по прототипу: м
+100 [?] You see a strikingly handsome Blackfoot man.
+101 [D] You see Sun-On-Water.
+102 [D] A lean, beautiful man with oiled braids and old scars he wears like jewelry. He knows exactly how he looks, and he wants you to know he knows.
+110 [F] Look all you want. Everybody does.
+111 [F] She picked me for my face. Don't pretend you didn't notice it.
+112 [F] You're standin' in my light.
+113 [F] Another husband. Huh. She likes 'em rougher these days.
+114 [F] There goes the man who walked out on Kurisu. Bold. Stupid, but bold.
+120 [F] You took her chair, so I'm takin' your hide! Sun-On-Water calls you out!
+### bhhyoke |  =  | пол по прототипу: м
+100 [?] You see a huge Blackfoot man with a thick, scarred neck.
+101 [D] You see Breaks-The-Yoke.
+102 [D] A huge man with a neck like a bull's. Pale, smooth scar tissue rings it where a collar sat for years. Whatever put it there, he outgrew it.
+110 [F] Move.
+111 [F] I wore a collar once. She cut it off me herself. Remember that, when you look at her.
+112 [F] You're in my way.
+113 [F] She took you into the house. That makes you mine to look out for. Don't make me regret it.
+114 [F] You walked out on her. I'll remember your face.
+120 [F] She cut the collar off my neck with her own hands, an' you put her on her knees. I'm the last of us. Breaks-The-Yoke calls you out!
+### bhkid |  =  | пол по прототипу: ?
+100 [D] You see a Hangdog child, all elbows and dust. A pup orbits close behind.
+101 [D] You see one of the Hangdog kids.
+102 [D] You see a Hangdog kid raised among the pack, already thinking like a dog.
+150 [+/F] Stupid! You're stupid!
+151 [?] You said mean things!
+152 [?] I don't like you!
+153 [?] You smell like poop!
+200 [+/F] I like dogs!
+201 [?] Dogs are smart!
+202 [?] My dog can beat up your dog!
+203 [?] Poop-smell! Poop-smell!
+204 [?] Teacher is a good dog trainer.
+### bhkkeep |  =  | пол по прототипу: ?
+100 [D] You see a thin woman with old coffle scars who watches the road.
+102 [D] You see a freed woman keeping something that isn't hers.
+200 [N] You travel with a Blackfoot woman? Hard face, Blackfoot paint... is her name Kurisu? Then this is hers. A big tribal cut my chains a few days back, bone through his nose. He carved this little charm and said if I ever met Kurisu, give it to her and tell her Bones is coming. Here. It was never mine to keep.
+201 [P] [Let Kurisu take the charm.]
+### bhknear |  =  | пол по прототипу: ?
+100 [D] You see a camp-hand banking a still-hot fire.
+102 [D] This camp-hand was here when the last traveler passed through.
+200 [N] The big Blackfoot? You just missed him. Two, three days, no more. Sat right by that fire, asked his question, and was gone before dawn. Still asking after that woman. Kurisu. Said he'd walk till his legs quit or he found her. He won't be far ahead, but he moves fast. Said he was making for the Mormon town up north. New Canaan.
+201 [P] [Days, not years. Push on. We can still catch him.]

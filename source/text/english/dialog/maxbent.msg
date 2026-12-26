@@ -1,0 +1,1 @@
+{100}{}{You stumble upon a huge hangar door that dates back over a century or two, nestled into the side of a cliff. It is not clear what this place used to be.}

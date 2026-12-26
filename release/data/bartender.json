@@ -1,0 +1,79 @@
+{
+    "professionId": 4,
+    "post": {
+        "standing": 25,
+        "standingPoor": 5,
+        "standingCrit": 8,
+        "critBonusPct": 150,
+        "feeBase": 40,
+        "feePerRank": 15,
+        "hours": 5,
+        "payPct": [
+            100,
+            60,
+            30
+        ]
+    },
+    "negotiation": {
+        "minRank": 1,
+        "maxPayBonusPct": 20
+    },
+    "bar": {
+        "activeGvar": "GVAR_BAR_OPEN",
+        "lastDayGvar": "GVAR_BAR_DAY",
+        "staffedGvar": "GVAR_BARTENDER_STAFFED",
+        "incomePerDay": 90,
+        "standingPerDay": 0,
+        "intervalDays": 1,
+        "maxPerCollect": 1400,
+        "upgrades": [
+            {
+                "key": "stock",
+                "name": "Напитки с верхней полки",
+                "cost": 900,
+                "rankMin": 1,
+                "incomeAdd": 15,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "cellar",
+                "name": "Погреб в подсобке",
+                "cost": 1100,
+                "rankMin": 2,
+                "incomeAdd": 10,
+                "standingAdd": 0,
+                "capAdd": 500
+            },
+            {
+                "key": "barback",
+                "name": "Помощник бармена",
+                "cost": 1500,
+                "rankMin": 2,
+                "incomeAdd": 20,
+                "standingAdd": 0,
+                "capAdd": 300
+            },
+            {
+                "key": "sign",
+                "name": "Свой оркестр и вывеска",
+                "cost": 1700,
+                "rankMin": 3,
+                "incomeAdd": 10,
+                "standingAdd": 0,
+                "capAdd": 0
+            }
+        ]
+    },
+    "tables": {
+        "stake": 500,
+        "winMult": 160,
+        "critWinMult": 260,
+        "loseMult": 40,
+        "standing": 20,
+        "critBonusPct": 150,
+        "standingCrit": 10,
+        "incomePerSkillPoint": 3,
+        "hours": 6
+    }
+}

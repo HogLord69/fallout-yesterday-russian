@@ -1,0 +1,1 @@
+{100}{}{Nothing remains of the Reservation but a wide black crater, still radiant with heat and worse. The gate towers, the trading post and the sub-levels where Clark kept his war are all fused to glass. The ghouls who had outlived the end of the world once did not outlive this.}

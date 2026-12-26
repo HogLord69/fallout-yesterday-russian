@@ -1,0 +1,647 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Aldo=Альдо; All=Все; Back=Назад; Bad=Плох; Big Circle=Большой Круг; Blood=Кровь; Can=Банка; Canyon=Каньон; Cipher=Шифр; Don't=Не пасс; Done=Готово; Excellent=Отл; Forking Road=Развилка; Good=Хорош; Leave=Выйти; Little Circle=Малый Круг; May=Май; More=Далее; Name=Название; Odge=Одж; Play=Играть; Red=Красное; Road=Дорога; Scrapmaster=Ломовик; Sig=Сиг; Sobrannia=Собрания; Stand=Стойка; Still=Самогонный аппарат; Stimp=Стимп; Storr=Сторр; Tank=Бак; The=Автомобиль; Well=Колодец; You=Вы
+### cjshdgat |  =  | пол по прототипу: ?
+100 [D] You see the shed's big double doors, chained shut.
+101 [D] You see the shed's big double doors.
+102 [+/D] Heavy timber doors under a brick arch are chained shut with a fist-sized padlock.
+103 [?] Heavy timber doors under an arch of brick. The padlock hangs open on its chain. Aldo's key still turns it.
+104 [?] Heavy timber doors under an arch of brick. The padlock hangs open, its keyway scratched bright where you worked it.
+105 [?] Heavy timber doors under an arch of brick. The chain lies on the step. One link is cut clean through.
+106 [?] Heavy timber doors under an arch of brick. The iron hasp hangs by one bolt where you tore it out of the old wood.
+107 [?] Heavy timber doors under an arch of brick, scorched black around a ragged hole where the padlock used to be.
+108 [+/D] Aldo would have the key, if anyone does.
+200 [D] The doors are chained shut and padlocked.
+201 [?] Aldo's key turns stiffly. The padlock drops open and you pull the chain free.
+202 [?] The old padlock fights you, then clicks open. You pull the chain free.
+203 [D] The padlock's rusted insides won't give.
+205 [?] The welder's arc eats through a link of the chain in a shower of sparks. The chain slithers off the handles.
+206 [?] The grinder screams through a link, and the chain drops off the handles.
+207 [?] The Power Burner melts a link of the chain to slag. The chain falls away.
+208 [?] You jam the crowbar behind the hasp and heave. The old wood gives, and the hasp tears loose, chain and all.
+209 [D] You heave on the crowbar, but the hasp holds.
+210 [D] You wedge the charge against the padlock and light it. Better step back.
+211 [?] The blast tears the padlock off and scorches the doors black.
+212 [D] The tool's power cells are dead.
+213 [D] The doors aren't locked any more.
+214 [D] You heave on the crowbar, and something in your back gives before the hasp does.
+### cjsig |  =  | пол по прототипу: м
+100 [D] You see a grease-stained man tending a running machine.
+101 [D] You see Sig, the Iron Rivers' engineer.
+102 [D] You see a quiet man in ill-fitting tribal clothes. His forearms are scarred by machinery.
+9 [?] Bad idea! I tend a reactor. I'm not afraid of a little heat.
+10 [N] Legion. Keep your distance from my generator, and we'll have no trouble. What is it you want?
+11 [N] Careful. A lot of things in here will bite you if you touch them. What brings you back to my corner?
+12 [N] The one who sees clearly. Come to talk shop, or shall we speak of... other things? Careful how loud, either way.
+13 [N] Name's Sig. I keep the lights on around here. The turntable too, and that big crane, back when it worked. Everything in this town runs off my generator, so mind your elbows, eh? What do you need?
+14 [N] Back again? Generator's still running, town's still lit. What can I do for you?
+15 [N] Careful. A lot of things in here will bite you if you touch them. Name's Sig. I keep the lights on. What do you need?
+20 [N] Sig. Pa'tock, the tribe calls me. I mend the machines nobody else understands. Out here, that makes a man useful enough to keep around.
+21 [N] Another wrench? I gave you one already. Try not to drop this town's tools down a hole, eh?
+22 [N] A wrench? Sobrannia sent you, I'd wager. She's been on about those bolted-down chairs for a month straight. Here. Bring it back if you remember, but I'll not miss it.
+23 [N] Ha! Tell her to actually *use* it this time, instead of playing with those three cups and that little ball all day.
+24 [N] The turntable? Aye, in theory. El Loco came through it at full speed. Twisted the mechanism out of true. I can't lift the wreck or true the ring alone.
+25 [N] Hmm. You'd need muscle, and you'd need know-how that neither the Iron Rivers nor I have all of. Bring me Reaver hands from out east, and someone from Dogtown who's kept the old machines running.
+60 [N] The turntable? It's *done*, friend. Listen to her turn! Every rail out of the Junction is open again, and that's your doing as much as anyone's.
+61 [N] El Loco's lifted clear at last. Good work with the crane. But the ring itself took the worst of it. The mechanism's twisted where the train plowed through. // That has to be cut apart and hauled off before we can set new parts. A job for a proper industrial grinder... or a very, very good hand with a torch.
+62 [N] The ring's cut and the Iron Rivers have hauled the scrap off. Next we need the broken parts remade, and far as I know, there's no forge west of the Blackfoot furnace hot enough for it. // Find their smiths, and find the book they call 'Trackonometry: the Grail of Rail'. It's got the true blueprints.
+63 [N] The new parts are cast and waiting. Now it's just weight and wheels. Get a faction with real vehicles to haul them here.
+64 [N] [He works alongside you, and the twisted ring finally comes apart in sections.] There. I'll have the Iron Rivers haul this scrap clear. Now comes the hard part. The new pieces have to be forged at the Blackfoot furnace. Mind the blueprints.
+65 [N] No. You need a proper grinder, a Scrapmaster. I'll not have you lose a limb trying. Come back with the right tool, or a better, stronger hand than that.
+66 [N] You found someone who can run the old crane? She'll turn, if a real operator's on the levers. Say the word and we raise her and lift El Loco off the ring.
+67 [N] [The great crane's boom swings out over the wreck. The winch screams, and El Loco rises, swings, and comes down clear of the tracks.] There. She still remembers her work. The way's open now. Only the twisted ring left to deal with, and that's the ugly part.
+26 [N] This little fusion cell? Ancient and cranky, and the only thing keeping this town lit. I'd sleep easier running the big reactor under the hotel.
+27 [N] Say that a little quieter, friend. What makes you so sure of yourself?
+28 [N] Sharp eyes. Aye. I was Cipher once, Mesa Verde-born, before I had reasons to be somewhere I wasn't known. Keep my name my own, and I'll count you a friend.
+400 [+/F] Easy, easy. Hold your temperature, you old beast!
+401 [?] One reactor, one town. No pressure.
+402 [?] That basement reactor, though... now that's a machine!
+403 [?] Everything in this junction runs through me. Funny old thing.
+404 [?] Mind the cabling. Mind *all* the cabling.
+405 [?] Quiet life. That's all I wanted. Quiet life.
+406 [?] Turntable's dead weight till someone helps me lift that wreck.
+420 [+/F] I've a reactor to mind. Go.
+421 [?] Leave me to my work.
+422 [?] Nothing more to say.
+423 [?] Away from the machinery, please.
+424 [?] We're done.
+425 [?] Off with you.
+200 [Pd] Hoo you?
+201 [Pd] Me need turning-iron tool. The twisty one.
+203 [P] Who are you?
+204 [P] I need a wrench. Can you spare one?
+205 [P] Could the turntable be repaired?
+206 [P] Can you tell me about the generator?
+207 [P] You're no tribal. Nobody out here learns reactor work like that.
+208 [P] Oh, thanks. This is exactly what she needs.
+209 [P] The way you handle that reactor, no wasteland tinker learns that. Where did you learn it?
+210 [P] I can cut it. Let's clear the ring.
+211 [P] Do it. Raise the crane.
+399 [P] That's all. [Leave]
+9899 [Pd] Me go now.
+7100 [P] Just keep the lights on, tinker.
+7101 [P] Skip the gossip. Just hand it over.
+7102 [N] Manners are free. Tools aren't. Take it.
+7103 [P] [Take the wrench]
+7300 [P] What would it take?
+7301 [N] Worth it? Big Circle wants it done. Get the town its rails back, and the Iron Rivers need never be cornered like this again. Come find me when you've got the people for it.
+7302 [P] Hmm. Is it worth the trouble?
+7304 [P] Who has vehicles like that?
+7305 [N] Your Reaver kin would be best, I figure, but the NCR out of Dogtown or even the Legion could do it, if you've made those friends. Bring the parts home and we'll set them together.
+7306 [P] So why don't you?
+7307 [N] Look, with the Legion up top and the shining evils down below? Nobody's been able to get near it.
+7308 [P] Uh, do the Iron Rivers know?
+7309 [N] The Iron Rivers took in a quiet engineer and asked no questions. I've done right by them ever since.
+7310 [P] I'd like to know about the Ciphers.
+7311 [N] If it's ever real electronics you're after, it's the Ciphers you want. The old ones etched whole schematics into the walls of the village. Most of what I know, I read off those stones.
+68 [N] Canyon told you that? The mutant? On mentats, I'd wager. Well, he's right. Say the word and we raise her.
+212 [Pd] Big green Red say... out-riggers!
+213 [Pd] Me watch!
+69 [N] Outriggers? Canyon's been at the mentats again. Well, he's right. Come on, then. Let's wake the old girl up.
+7500 [Pd] Tank you! Me take twisty tool!
+7501 [D] The ring has fused solid. No torch will cut it now.
+### cjsobran |  =  | пол по прототипу: ж
+100 [D] You see a young woman whose short, blonde hair contrasts with her dark skin.
+101 [D] You see Sobrannia, the Iron Rivers tribal.
+102 [D] She smiles, working three golden shells and a pea with a conjurer's speed.
+9 [?] I have a knife. Be warned!
+10 [N] [The young woman glides three golden shells around one another on a table. Every so often you glimpse a pea before it vanishes under one of them.]
+11 [N] Oh! Sorry, I did not see you there, stranger.
+12 [N] I am Sobrannia. Those of us in this box-of-bricks are the Iron Rivers.
+13 [N] It is a game. Your spirit lacks the joy for such things, so its value will be lost on you.
+15 [N] Slaver! *Slaver*!
+16 [N] Get away from me! Keep your poisoned hands off me!
+17 [N] Oh! You again, stranger.
+18 [N] Greetings again, <DUDENAME>. Did you understand what Stimp said?
+19 [N] You are so sweet, simple soul. Tread with the guidance of the Iron Spirit.
+20 [N] It's a game I learned from a traveler. Do you want to play?
+21 [N] It's simple! You see this pea?
+22 [N] Maybe another time. I believe you like games too much to stay away for long!
+23 [N] I call this the "mystery wheel". All you have to do is guess which shell it's hiding under once I stop moving them.
+24 [N] Amazing! You have the eye of an eagle. Do you want to play again?
+25 [N] Shall we make it more fun? You give me one bottle cap before I start. If you pick the right shell, I give you two back. If you guess wrong - pop! I keep the bottle cap.
+26 [?] Fortune does not breathe its blessing on you this time. Try again?
+27 [N] How much do you want to bet this time? Remember: if you find the mystery wheel, I give you back twice as much.
+28 [N] May you walk with the spirit of prosperity again soon, traveler.
+29 [N] I will always be here if The Trickster guides you to return.
+30 [N] The trickster spirit does not like it when you rob her of her cloak.
+31 [N] Yes, but I also like to sky-dream about what my tribe could do with this wagon-that-stands.
+32 [N] You speak the tongue of the ancients! Yes, room. But I prefer our name.
+33 [N] I call this the "mystery wheel". Guess which shell it's hiding under once I stop moving them.
+34 [N] Do you need me to explain the game again, or are you ready to play?
+35 [N] Amazing! Look at that! You found the mystery wheel!
+36 [N] This is a quiet place where I can let my hands dance with the spirit of The Trickster, but my day-visions also show me that it could be a great place for my people to gather.
+37 [N] Imagine! We will fill this wagon-that-sits with our poetry, our songs, our art, our stories! Other tribes would travel from beyond where the earth meets the sky and we would hold great festivals!
+38 [N] We cannot. It is not our way to sit like crop rows on a farm, using the sits the ancients used.
+39 [N] Yes, as you say.
+40 [N] The sits... seats... are bound to the ground with the turning ties of iron, like the ancients used on the iron lines and the great iron horses. Without the steel arm of turning, we cannot take them out.
+41 [N] Yes, you speak the tongue of the ancients so well! Do you know where to find this... wrench?
+42 [N] May I have it?
+43 [N] Iron Spirit pour His blessings onto you like the sun! Now I can take away the sits and free this place!
+44 [N] Half of those moneys.
+45 [N] I won this money from you; it is mine. Be glad I offer half.
+46 [N] All of it?
+47 [N] [She takes the wrench and counts out the money she owes you.] Here, this is yours.
+48 [N] You would do that for us?
+49 [N] Sig might have one. His shrine to the Iron Spirit is south of here.
+50 [N] He repairs the bounty left for us by the ancients there. He is skilled with machines like I am with the shells.
+51 [N] 'Work-shop'. Hmm. A strange word. But, yes. Look for Sig there.
+52 [N] That's so kind! May I have it?
+53 [N] I must give you something in return! I don't have much, but you can have this trinket.
+54 [N] That's so kind!
+55 [N] It is our way. A gift must be met with a gift.
+56 [N] This is a good place for me to practice my shell game.
+57 [N] It's more than that, though. If I could take away the sits-in-rows, we could make this wagon-that-sits a place where my people meet and sing and dance.
+58 [N] 'Wagon-that-sits'. It is what we call living spaces that do not move. The ancients' name for it was 'rum' or 'room'.
+59 [N] Yes, that is it, I believe.
+60 [N] Hee-hee! You are very clever! Thank you for your wisdom.
+61 [N] Do you not see how all the sits are in rows, like crops in a settler's field? This is no good for us.
+62 [N] 'Chairs'. That could be the ancients' name for them.
+63 [N] I would like that, <DUDENAME>, thank you.
+64 [N] We need a special rod of steel the ancients used. It turns out the iron threads that hold the chairs to the earth. Do you know this turning iron?
+65 [N] [She makes an up-and-down, twisting gesture, like drawing water from a pump.] A turning iron. You use it like this on the threaded pins. Maybe you know it by the ancients' word.
+66 [N] Stimp might know the ancients' name for the turning iron. Ask him. He might know where to find one, too.
+67 [N] He is with the tribe. Ask around for him.
+68 [N] What do your sky-dreams show you?
+69 [N] I have heard this word! The traveler who taught me the game of the three shells also taught me about casinos. They were great temples built by the ancients where games like mine were played in honor of The Trickster.
+70 [N] You would turn this wagon-that-sits into a casino?
+71 [N] I would like that. I would like that very much.
+72 [N] Tables. These are the wooden horses settled people sometimes use? I can find many of those.
+73 [N] The traveler spoke of a magic token the worshippers used in The Trickster's temple. A round chip. I should like ten hundred of these. The Trickster will like these.
+74 [N] There is a great box-of-bricks in the direction of the morning sun from here. It has a giant devil woman on it. The traveler said this was a casino temple built by the ancients.
+75 [N] The devil woman does not scare me. There are other evil spirits in the building, though. We dare not go there.
+76 [N] What was it you said? 'From one gambler to another'. Ha! I like this. Name your price.
+77 [N] Per-scent-age. I do not know this word. Explain it to me.
+78 [N] There are some who understand the systems of counting, but I am not one of them. No. You must choose another price.
+79 [N] I understand. It is like dividing food for your family. You want me to feed you some of the money I take from the casino worshippers.
+80 [N] Yes. I will give you a fair share of all the money that comes into the casino.
+81 [N] This is fair. It will take more courage than finding the wrench. I agree to this.
+82 [N] Is that your truth?
+83 [N] [She squeals with delight.]
+84 [N] Hee-hee! You have them? And I can have them?
+85 [N] Yes, our deal still holds. I will give you a... per-cent-age of the money the casino gathers.
+86 [N] Your share will be waiting.
+87 [N] Foolish game! What kind of person finds such trickery funny?
+88 [N] Hmph! Good. So. [She holds out a hand in expectation.]
+89 [N] Yes. Here is your money.
+90 [N] Thank you! The spirit of joy and dance fills me when I imagine what I can do with these!
+91 [N] The Trickster's blessing on you, traveler.
+93 [N] Of course, traveler.
+200 [+/F] Where the mystery wheel goes, nobody knows!
+201 [?] Now you see it, now you don't!
+202 [?] My hands are faster than rad-storm lightning!
+203 [?] Little pea, little pea, where can you be?
+204 [?] Who will try to find the mystery wheel?
+205 [?] Which shell, which shell, can you tell?
+210 [+/F] We will fill this wagon-that-sits with music, dance and song!
+211 [?] The children will love the stories we tell here.
+212 [?] The walls will sing the stories of our ancestors!
+213 [?] This will be a hallowed place.
+214 [?] The other tribes will visit us here and be awed.
+215 [?] I see a time of peace and prosperity for my people.
+220 [+/F] The merchants shall bring their money and we shall be rich!
+221 [?] My people will never want for food or water again!
+222 [?] The trickster spirit will bless our games!
+223 [?] Trickster spirit, bless this wagon-that-sits!
+224 [?] The dice will sing, the cards will sing!
+225 [?] What fun and tricks we shall weave!
+230 [+/F] Our warriors will bring the Iron Spirit's wrath upon you!
+231 [?] I walk with The Trickster, you walk with the Spitter of Lies!
+232 [?] Take your evil spirit from this holy wagon-that-sits!
+233 [?] I have a knife, be warned!
+234 [?] You may break our bodies, but never our spirits!
+235 [?] Go, and take your withered soul with you!
+300 [P] Excuse me, miss?
+301 [Pd] Wot that?
+302 [P] Who are you?
+303 [P] What nonsense are you up to with those shells?
+304 [P] What are you doing with those shells?
+305 [P] What can you tell me about this place?
+306 [Pd] Wot 'dis place?
+307 [P] I'll be the judge of that. Tell me about your game.
+308 [P] Correct. My spirit lusts only for blood.
+309 [P] Keep your damn voice down!
+310 [P] I'm nothing to do with any slavers, I promise!
+311 [P] I'll have to kill you before you shriek this place down.
+312 [P] Okay, okay, I'm going! [Leave]
+313 [P] I need to talk to you about something.
+314 [Pd] Me got rench for you.
+315 [Pd] Yuh. 'Rench'. Me no wot is 'rench'. Me find.
+316 [Pd] Me play shell game.
+317 [P] Sure, I'll play. What are the rules?
+318 [P] Wait, I know this one. You're practicing the feint where you transfer the ball from the back of one shell to another whilst shielding the move from the player's eyes with your hands.
+319 [Pd] Uh-huh.
+320 [Pd] Nuh-uh.
+321 [Pd] Yuh.
+322 [P] I see it.
+323 [P] Sounds easy enough. Let's play.
+324 [P] If it's that easy, why not?
+325 [P] Maybe another time. Can I ask you about something else?
+326 [P] What bottle caps? I'm broke.
+327 [P] Sure, I'll take your money, game on.
+328 [P] Wait, I see where this is going. Maybe not.
+329 [P] Absolutely.
+330 [P] Actually, I'm stone broke. Maybe another time.
+335 [P] You're pretty good, kid. The surface you chose to practice on suits the move. Is that why you're here?
+336 [P] Wagon-that-stands... do you mean 'room'?
+337 [P] What plans do you have for this room?
+338 [Pd] 'Kay.
+339 [Pd] Play.
+340 [Pd] 'Splain 'gen.
+341 [Pd] Ha! Again!
+342 [Pd] Me too clever for dis.
+343 [P/Pd] [More]
+344 [P] So do it already.
+345 [P] The seats? Do you mean the seats?
+346 [P] Why not just remove them?
+347 [P] Wait... do you mean the chairs are bolted to the ground and you need a wrench to take the bolts out?
+348 [P] I just so happen to have one right here.
+349 [P] No, but I can find one for you.
+350 [P] I don't. I was hoping you might.
+351 [P] Please accept it as a gift.
+352 [P] Not so fast. I want the caps back you won from me playing your shell game.
+353 [P] No.
+354 [P] Half, okay. Here's the wrench.
+355 [P] No. All of the money.
+356 [P] Every last cap.
+357 [P] Just kidding, but before I give it to you, I need to ask you about something else.
+358 [P] I need to look for a shrine?
+359 [P] I think you mean a 'workshop'.
+360 [Pd] Yuh, dat wot me just say.
+361 [Pd] Nuh-uh. Rench prezzie.
+362 [Pd] T'anks!
+363 [Pd] Wagon-that-wot?
+364 [Pd] Sitsen-roes?
+365 [Pd] Room! Room! I no dat word! You say it "room"!
+366 [Pd] Me smart! Me teach lady.
+367 [Pd] Sits? Da chairs?
+368 [Pd] Aw, lady not no words gud like me. Me help.
+369 [Pd] Why you not do chairs go-away?
+370 [Pd] Wut?
+371 [Pd] Duh?
+372 [Pd] Where Stimp?
+373 [P] Do you know what a casino is?
+374 [P] Something like that, yes.
+375 [P] You mean this hall? Why not? You have a gift for games. Imagine the money your people could make from passing travelers and merchants.
+376 [P] A craps table here... a poker table there... let's make it happen.
+377 [P] Great! What else do you need?
+378 [P] 1,000 casino chips? Where would you find those?
+379 [P] The morning sun... that must mean east.
+380 [P] That sounds promising.
+381 [P] I can search the building for you, for a price.
+382 [P] If there are any casino chips there, I will bring them to you as a gift.
+383 [P] I want a percentage of the money you make in the casino.
+384 [P] I want the money you won from me with your shell game.
+385 [P] [Attempt to explain the concept of percentages to Sobrannia.]
+386 [P] All right, another price, then.
+387 [P] Then we're agreed?
+388 [P] It is my truth, Sobrannia. It brings me joy to help others.
+389 [P] As promised, a gift from me to you.
+390 [P] Our deal still holds?
+391 [P] Ha! No.
+392 [P] Done! I'll travel by every so often to pick it up.
+393 [P] Just kidding! Of course I'm going to give the casino chips to you.
+394 [P] ...and here are your chips.
+395 [P] Can I play the shell game again?
+396 [P] I have a wrench for you.
+397 [P] Speaking as one gambler to another, I have a suggestion for what you could use this place for.
+398 [P] I have found all the casino chips you wanted.
+459 [P/Pd] [Leave]
+470 [N] No. You make small the thing you want and big the thing you give, and you think I do not see the trick because I do not count well. I count *people* well. My price does not move.
+471 [P] [Continue]
+472 [Pd] You not like room?
+29001 [D] You cleared the hotel conference room for Sobrannia.
+9899 [?] Me go now.
+9800 [Pd] Who you?
+9802 [Pd] Wot you do wid' shells?
+9803 [Pd] What this place?
+9900 [Pd] Okay. Bye.
+94 [N] The Trickster smiles on the tables. This is your fair share, as I promised. Come back when the moon has turned a few more times.
+95 [N] Not yet, traveler. The Trickster's money comes slowly. A few days more, and there will be a share for you.
+96 [N] The sits are gone, traveler! Look how wide the floor is now. My people gather here as they should, with our poetry, our songs, our stories. The day-visions were true.
+97 [N] It is The Trickster's temple now! When the games are done, my people still gather here to sing. Your day-visions were as good as mine, traveler.
+399 [P] About my share of the casino's takings.
+400 [P] Something else.
+98 [N] That is not the trickster spirit! That is the liar spirit, and I do not like it!
+99 [N] Bless you, <DUDENAME>, you are so kind! Be careful others do not take advantage of the kindness the gods have granted you.
+103 [N] Aw, I hope so, kind soul. I will pray for you.
+104 [N] [You follow the pea. The "mystery wheel" is under the left shell.]
+105 [?] [You follow the pea. The "mystery wheel" is under the middle shell.]
+106 [?] [You follow the pea. The "mystery wheel" is under the right shell.]
+107 [N] [She straightens the shells, then lifts yours. The "mystery wheel" is under it.] Look at that, just where you said! Do you want to play again?
+108 [N] [She lifts your shell. Nothing.] Maybe you weren't so fast this time, traveler. Another try?
+109 [N] [She straightens the shells, then lifts yours. Nothing.] Fortune does not breathe its blessing on you this time, friend. Try again?
+110 [N] [She pockets your money.] Watching?
+111 [N] [Her hands are too fast. You lose the pea.]
+112 [N] [She lines up the shells, then lifts yours. There is the pea.] You are so fast and clever!
+113 [N] Maybe you know it in the tongue of the ancients. A building, I think the word is.
+410 [P] What are you doing?
+411 [P] Stop that!
+412 [P] Pleased to meet you. I'm <DUDENAME>. Who are you?
+413 [P] What were you doing with those shells?
+414 [Pd] Bocks-o-brix?
+415 [Pd] Bill ding. Me no that word.
+416 [P] Impertinent bitch. [Leave]
+417 [P] I'm going to have to silence this bitch one way or another.
+418 [P] I'll leave you to your shells. [Leave]
+419 [P] Maybe some other time. [Leave]
+420 [P] Looks like a scam to me. Keep it, tribal. [Leave]
+421 [Pd] Mmm. [Leave]
+422 [P] Tell me about it. [Leave]
+423 [P] Can I ask you about something else?
+424 [P] Let me ask you about something else.
+425 [P] You're trouble, but I like you. [Leave]
+426 [P] Not likely. [Leave]
+427 [P] No thanks. [Leave]
+428 [P] What dreams do you have for this wagon-that-stands?
+430 [P] Nope. [Leave]
+431 [P] My pleasure. Can I ask you about something else?
+432 [P] Glad to help. [Leave]
+433 [P] Absolutely, but I need to ask you about something else, first.
+434 [P] I have a question about something else first.
+435 [P] Can I ask you about something else before I leave?
+436 [P] Excellent. I will speak to you again when I have found the chips. [Leave]
+437 [P] Before I go, can I ask you about something else?
+438 [P] I'll be back with those chips as soon as I can. [Leave]
+439 [P] Until then. Goodbye for now. [Leave]
+440 [P] Good luck with the casino. [Leave]
+441 [P] Good luck with the casino! [Leave]
+442 [P] Ha ha! [Leave]
+443 [P] Pleasure doing business with you. [Leave]
+444 [P] It would be my pleasure to honor your tribe with such a humble gift. [Leave]
+445 [P] One wrench for a wench! Coming right up. [Leave]
+446 [P] I'll do just that. [Leave]
+447 [Pd] No worree, lady. Me smart *an'* brave!
+448 [Pd] Aw. He he. [Leave]
+449 [Pd] Eww! [Leave]
+450 [Pd] Bye bye. [Leave]
+451 [Pd] 'Kay, me look dere. [Leave]
+452 [P] Forget it. Let me ask you something else, instead.
+453 [P] Me neither. Let me ask you about something else.
+454 [P] Me, that's who. See you around, tribal.
+455 [P] Actually, that's all for now. [Leave]
+456 [P] The left shell.
+457 [P] The middle shell.
+458 [P] The right shell.
+460 [Pd] [Point to the left shell]
+461 [Pd] [Point to the middle shell]
+462 [Pd] [Point to the right shell]
+463 [P] I'm watching.
+464 [P] I got this. Yes.
+465 [Pd] Me not need. You take.
+7100 [P] Iron Rivers? Never heard of you.
+7101 [N] You have not heard of many things, I think. We heard of *you* the moment you walked in.
+7102 [P] Still fleecing travelers with that pea?
+7103 [N] Fleecing! They walk away smiling when they lose to me. I do not think anyone smiles around you.
+7104 [P] Your game's rigged, you little cheat.
+7105 [N] Cheat! Hmph. My hands are fast and your eyes are slow. The Trickster does not call that cheating.
+7106 [P] Spirit of prosperity? Then give me my caps back.
+7107 [P] Trickster spirit my ass. You palmed it, kid.
+7108 [N] Palmed it, yes! It took me a whole winter to learn that. The Trickster is proud of me.
+7109 [P] Fine. Is that why you're in here?
+7110 [P] It's a chair. Just sit in it.
+7111 [N] Just sit! Like a turnip in a row, waiting to be pulled? You sit. I would rather dance.
+7112 [P] A wrench? Use your teeth.
+7113 [P] A shrine? You people worship toasters now?
+7114 [N] Toast-er? I do not know this god. Sig honors the Iron Spirit. It fixes things. What does yours fix?
+7115 [P] Temples? They were for robbing drunks blind.
+7116 [N] Hee-hee! Then The Trickster ate well in those days. You make the temples sound better, not worse.
+7117 [P] Ten hundred? Can you even count that high?
+7118 [N] No. So you will count them for me, and I will watch your fingers very closely.
+7119 [P] That's it? You're skimming off my share.
+7120 [N] Skim-ming? Like fat off a stew? I take nothing from your bowl. The tables pay what they pay.
+7121 [P] Forget it. You'd only con me anyway.
+7122 [Pd] Me not simple! You simple!
+7123 [N] Hee-hee! Then we are two simple souls together. That is not so bad, is it?
+### cjstill |  =  | пол по прототипу: ?
+100 [D] You see a homemade still.
+101 [D] You see a steel boiler piped to an old keg. Nobody has used it for some time.
+102 [D] You see a clean still with a pile of empty beer bottles behind it.
+103 [D] The boiler is full of rotten fruit and wood chips. The smell makes your eyes water.
+104 [D] Somebody has dumped the keg out on the floor. It smells like rotten fruit.
+105 [D] The boiler is empty.
+106 [D] You could run this. All it needs is beer, water and a fire.
+107 [D] You find a full bottle under the tap and take it.
+108 [D] There's no bottle under the tap yet.
+109 [D] There's a full cup under the tap. You know better than to drink it.
+### cjstimp |  =  | пол по прототипу: м
+100 [D] You see a relaxed but watchful wanderer.
+101 [D] You see Stimp, a Vault-dweller among the tribe.
+102 [D] A lean, easygoing man in a patched vault jumpsuit, lounging where he can watch the exits.
+9 [?] Whoa, whoa, so much for the laid-back approach. Fine!
+10 [N] Legion, huh. I've dodged your lot from the Boneyard to here. Ask your question and move along.
+11 [N] Hey, it's the tribe's new muscle. Sobrannia send you my way? She does that when the words get all tangled up. What's she after this time?
+12 [N] Hey there, big fella. Take a load off. Stimp's always got time for a friendly face.
+13 [N] Well, a face I don't know. Refreshing. Name's Stimp, vault stock, same as your granddaddy probably, wanderin' the same big empty world. Pull up some floor.
+14 [N] Back for more of Stimp's sparkling company? Can't blame you. What's up?
+20 [N] Stimp. Vault 13, way back. Same well the Iron Rivers' ancestors were dipped from, which is why they put up with me. I wander, I watch, I keep my head down and my wits up.
+21 [N] The world? Bigger and meaner than these good folks know. The Iron Rivers hear it from me and figure I'm spinning tales. Maybe I am.
+22 [N] Ha! Forking Road. Big sweet lug found the ancients' exercise room and decided it's where the gods birth the trains. Barbells for wheels, get it? // I told him straight: "It's a *gym*, ya damn dummy!" But my shoulder's shot, so I couldn't show him the weights, and now he's *more* sure than ever. You want a laugh, go visit his little temple.
+23 [N] A "turning iron," huh? Bless you, that's a *wrench*, friend. But you'll have forgotten that clean by the time you walk back, won't you. This'll go quicker if I just come sort it out with Sobrannia myself. Lead on.
+24 [N] Right behind you. Let's go teach you a new word the fun way. Sobrannia! Hey, Sobrannia, your friend here and I need a minute!
+400 [+/F] Nice and easy. That's how you last out here.
+401 [?] These tribals wouldn't believe what's out there.
+402 [?] Vault stock. We stick together, sort of.
+403 [?] A gym, Forking Road. A *gym*.
+404 [?] Keep your eyes on the exits, kid. Always the exits.
+405 [?] Somebody's got to tell 'em how big the world really is.
+420 [+/F] Suit yourself.
+421 [?] No skin off my nose.
+422 [?] Catch you later. Or don't.
+423 [?] Easy come, easy go.
+424 [?] Whatever you say.
+200 [Pd] Hoo you?
+201 [Pd] Cup-lady want turning-iron thing. Me forget word. You help?
+203 [P] Who are you?
+204 [P] What's the news from the wider world?
+205 [P] What's the deal with Forking Road and that gym?
+206 [Pd] Okay! Come see cup-lady!
+399 [P] Be seeing you. [Leave]
+9899 [Pd] Me go now.
+15 [N] Well now. That's no wasteland face. That's a *Vault* face. Name's Stimp, Vault 13. Vault stock sticks together out here, so pull up some floor and tell old Stimp which hole they raised you in.
+7100 [P] You never shut up, do you?
+7101 [N] Ha! Not often. Folks who hurry me tend to miss the part worth hearing. Your call.
+7102 [P] Fine. Keep talking.
+7500 [P] Meaner how?
+7501 [N] Let's see... there's an Enclave that thinks it still runs things, mutants that used to be men, a war brewing over that dam out west.
+600 [?] This, err, simple feller was trying to tell me about a tool or something.
+601 [?] This, err, simple gal was trying to tell me about a tool or something.
+602 [?] Yes, a turning iron. For taking threaded pins out.
+603 [?] A turning iron? Threaded pins? You might need to help me out a little more, honey.
+604 [?] Like this. [She makes the pumping, twisting motion.]
+605 [?] Oh! A wrench! That it? For screwing and unscrewing bolts.
+606 [?] Yes! Thank you, Stimp. That's what I wanted our friend to learn.
+607 [?] Don't mention it, kiddo.
+### cjstorr |  =  | пол по прототипу: м
+100 [D] You see two wary tribal warriors barring a door.
+101 [D] You see Storr and Odge, the door-guards.
+102 [D] Two tribal warriors guard a barred door. One grins. The other scowls over his spear.
+9 [?] Odge, looks like we earn our keep today! Have at 'em!
+10 [N] Far enough, Legion. This door stays shut to your kind if we have to die across it. And Odge here's been *itching* for a slaver.
+11 [N] The door's open for you, friend. Go where you please. Odge, quit your scowling, the stranger's one of ours now.
+12 [N] Hold it right there. This door's barred, and it stays barred. The Legion came through the last one we left open. I'm Storr; the cheerful one's Odge. State your business, and no closer.
+13 [N] Back again? Door's still barred. What is it?
+20 [N] Storr. That lump of misery beside me is Odge. We've held this door since the slavers came, me talking, him glaring. Between us it's kept the tribe's front safe. Well. Safe-*ish*.
+21 [N] The chief speaks well of you. And Odge trusts no-one, so if *he's* not reaching for his spear, that's good enough for me. Stand back. We'll unbar it.
+22 [N] Sorry. We don't know you from a hole in the ground. The last stranger we trusted wore Legion steel under his smile. Win the tribe over, or get the chief himself to vouch for you. Then we'll talk.
+23 [N] No. No, you don't. And spirits know we could use a friend. Odge, stand down. We're opening it. On your head be it, stranger.
+24 [N] Odge says no, and Odge is the careful one for a reason. Come back when the tribe knows your face, eh? No hard feelings.
+25 [N] [They heave the bar aside, and the hotel's front door swings open.] There. Go on in. The tribe's yours to walk among now. Try not to make Odge regret it.
+400 [+/F] Anything, Odge? ...No. Good.
+401 [?] Stay sharp. Slavers don't knock.
+402 [?] [Odge grunts.]
+403 [?] Nobody in, nobody out. That's the job.
+404 [?] My feet are killing me. Odge, are your feet killing you? ...He says yes.
+405 [?] This door held once. It'll hold again.
+420 [+/F] Then move along.
+421 [?] Door's barred. Nothing's changed.
+422 [?] [Odge points his spear at the exit.]
+423 [?] Away from the door.
+424 [?] No.
+200 [P] Uh, who are you two?
+201 [Pd] Me go in door now. Open please?
+202 [P] I need to get inside. Open the door.
+203 [P] Who are you two?
+204 [P] My thanks. You won't regret it.
+205 [P] Look at me. Do I look like Caesar's? Your tribe needs every friend it can get. Open up.
+399 [P] Never mind. [Leave]
+500 [N] Save the honey. Odge smelled it before I did. Door's barred, and now it's barred to you special. Move along, and be glad we're only pointin' the spears.
+9899 [Pd] Me go now.
+14 [N] Hold. Blood of the Iron Rivers, or I'm a Legion mule. The door stays barred all the same. But it's a glad thing, seeing one of our own come home. What is it, cousin?
+7100 [P] Nice door. Bet you two hold hands behind it.
+7101 [P] Open up, or I burn the door down with you on it.
+7102 [N] Burn it? Hear that, Odge? Odge says he'd like to see you try.
+7103 [P] All right, all right.
+206 [Pd] Tank you! Me go in.
+### cjtailwk |  =  | пол по прототипу: ?
+100 [D] You see the tail section of the Athena Dawn, torn off in the crash.
+101 [D] You see the tail section of the Athena Dawn. Its access panel hangs open.
+102 [D] The crumpled tail. Somewhere in it is the flight recorder, if you know machines or science.
+103 [D] The access panel under the fin hangs open. The recorder rack behind it is empty.
+104 [D] The recorder rack is empty. You already have what was in it.
+105 [D] You find the access panel under the fin, pry it open and cut the flight recorder out of its rack.
+106 [D] The panel is buckled shut, and you can't see a way to the rack that wouldn't wreck what's in it.
+107 [D] You've tried that already. You would need to know more before trying again.
+### cjtion |  =  | пол по прототипу: ж
+100 [D] You see a middle-aged tribal.
+101 [D] You see Tion-King, an Iron Rivers member.
+102 [D] You see a cheerful, wistful Iron Rivers woman, half-listening for a train that isn't coming.
+10 [N] The Great Rails bring you to us, stranger. You don't look like a slaver, Iron Spirit be praised for that mercy.
+11 [N] That you may. I'm Tion King.
+12 [N] No time for sweet-talk, I see. My name's Tion King, if you must know.
+13 [N] You don't look like a slaver, but you sure act like one. Scram, before I call for help.
+14 [N] Ha-ha! You'd prefer I was called Tion Queen, and looked more regal to go with it, right?
+15 [N] Our parents name us after the first thing they see when we're born. Me? It was a machine crafted by the ancients before their power grew too great and burned the world.
+16 [N] I would love that! My mother said she and father needed to ask a trader what the writing on the ancient machine said, as they couldn't read it themselves.
+17 [N] A tele- what?
+18 [N] That... that sounds beautiful! Thank you so much, stranger!
+19 [N] Oh, great gods of the Iron Road! That's awful!
+20 [N] What? No! In what poisoned world is that anyone's idea of funny?
+21 [N] Consti-what?
+22 [N] That... can't be true. Mother and father would never make a mistake like that!
+23 [N] Why do I get the feeling you're feeding me brahmin shit?
+25 [N] Apology accepted, youngster.
+26 [N] Maybe the mystery makes a prettier story than the truth. "Tion King", don't you think that's got a special ring to it?
+27 [N] Oh, dear-heart. This is no place for you to be wandering. It's dangerous outside.
+28 [N] You can call me Tion King, sweety.
+29 [N] Ha! No, but I get that a lot.
+30 [N] Ha ha! No, I'm not that, either. Would you like me to tell you how I got the name?
+31 [N] When my people are born, their mommies and daddies name them after the first thing they see, after we come into the world.
+32 [N] Well, my mommy named me after some writing she saw on a very, very old machine.
+33 [N] Oh, sweetie. It's not here. This was somewhere far away.
+34 [N] The writing was in an ancie... a very old language. My mommy and daddy asked a trader to read it to them.
+35 [N] What? No, the trader wasn't a king. He read the word 'king' on the machine.
+36 [N] You mean, was the machine a king? I think it was just a name. Like mine.
+37 [N] No, sweetie. Look, I know this is hard to understand. No-one is the king. It's just a name.
+38 [N] You're back, stranger. You need something?
+39 [N] <DUDENAME>! May the Iron Spirit bless your travels.
+40 [N] Heh. That happens as you get older, trust me. I'm Tion King.
+41 [N] Get away from me, you slaver devil! May the Iron Spirit strike you blind!
+42 [N] Oh my. You're still wandering around here, child?
+43 [N] But you see the world with the eyes of a child, dear one. That is no bad thing, but you could get hurt.
+44 [N] First the slavers, now you!
+45 [N] No. No more silver tongue, no more games. I've heard all I care to from you.
+200 [+/F] I hope we can be reunited with our brothers and sisters soon.
+201 [?] The iron gods bring a plague on the slavers!
+202 [?] The gods have sent iron angels to smite the slavers!
+203 [?] I hope Little Circle and the others are surviving out there.
+204 [?] I wonder if we are truly safe here.
+205 [?] We will never be safe whilst the slavers live.
+206 [?] We might be safer further away from this place.
+207 [?] I would rather die than be a slave.
+210 [+/F] Away with you!
+212 [?] Big Circle should have you exiled!
+213 [?] Forsaken devil!
+214 [?] Fork-tongued bandit!
+215 [?] We have enough troubles without you!
+216 [?] Leave me alone!
+217 [?] Begone!
+218 [?] I have nothing more to say to you!
+220 [+/F] Is it true? Are the slavers gone?
+221 [?] Was it you who drove away the slavers?
+222 [?] Finally we can reunite with our brothers and sisters!
+223 [?] Gods be praised. We are free again!
+224 [?] I fear the slavers may return.
+225 [?] The iron angels came and smote the slaver devils!
+226 [?] Bless those who drove away the slavers.
+227 [?] The avengers of our tribe walk with the iron gods' blessing.
+228 [?] May the slavers have learned from their divine fate!
+300 [P] I'm <DUDENAME>. May I ask who you are?
+301 [P] Who are you?
+302 [P] Who the hell are you, tribal?
+303 [Pd] Not slaver. <DUDENAME>.
+304 [P] Tion King? Strange name for a woman.
+305 [P] Listen, we got off to a bad start. I'm <DUDENAME>. Let's talk.
+306 [P] You'll shut your damn mouth, if you have any sense.
+307 [P] How did you get that name?
+308 [P] I'd prefer you shut the fuck up and let me go about my business. [Leave]
+309 [P] Do you want to discover the origin of your name?
+310 [P] I don't know myself. I'm just curious if you want to know.
+311 [P] Your parents must have seen the remains of a television, with the logo Radiation King on it.
+312 [P] It wasn't a machine. It was a pre-war packet of 'Constipation King', with the brand name rubbed off.
+313 [P] A television. Before the bombs, the ancients used to watch epic stories and learn about the world beyond on their glass screens.
+314 [P] A television. The hint's in the name: Radiation King. They were used to execute criminals in horrific ways.
+315 [P] My pleasure, Tion King. See you around. [Leave]
+316 [P] Call me <DUDENAME>, I'm just glad to help. [Leave]
+317 [P] Awful, but kind of funny, don't you think?
+318 [P] Your idiotic culture and parents lumbered you with a horrible name and you have to live with it forever. You're welcome. [Leave]
+319 [P] Relax, it was just a joke. Are you still curious to know the real origin?
+320 [P] I'm laughing, so that makes one of us. See you around! [Leave]
+321 [P] I was just joking. Do you want to know the real origin of your name?
+322 [P] Constipation. It means you're full of shit. The name suits you.
+323 [P] Mistake? They probably did it for fun! Anyway, I have things to do. [Leave]
+324 [P] Tion King, forgive my childish sense of humour. I still have much to learn.
+326 [P] Fuck this, you're getting boring. [Leave]
+327 [P] You'd still like to know the real origin of your name?
+328 [P] It really does. Stay special, Tion King. [Leave]
+329 [P] No, it sounds fucking ridiculous. Congratulations, you got screwed over by your own tribe.
+330 [Pd] Who you?
+331 [Pd] You king?
+332 [Pd] You queen?
+333 [Pd] Yuh.
+334 [Pd] [More]
+335 [Pd] Where mash-een?
+337 [Pd] Trader king?
+338 [Pd] King mash-een?
+339 [Pd] What? Who king? You king? Mash-een?
+340 [P] Remind me of your name.
+341 [P] Please, call me <DUDENAME>. Could I ask you to remind me of your name?
+342 [P] This is embarrassing. You've remembered my name and I've forgotten yours.
+343 [P] I knew wearing this was a mistake. [Leave]
+344 [P] You will feel Caesar's wrath in good time, tribal. [Leave]
+345 [Pd] No want blind! [Leave]
+346 [Pd] Me no child. Me *big*!
+347 [Pd] Me show me big. Me *kill*!
+399 [P/Pd] [Leave]
+9899 [?] Me go now.
+9800 [Pd] Me not know words too. Nobody read for me neither.
+9801 [N] No. No, they don't, do they. Sixty years I've had folk explain my own name at me, sweetie. Clever ones, mostly. Not one of them ever once said they didn't know either. Heh. Tion King. Two people who can't read a word of it, and it's still my name. That'll do. That'll do fine.
+9802 [Pd] You nice lady.
+46 [N] I've heard enough from your forked tongue, stranger. Away with you. My tribe has enough problems to deal with already.
+348 [P] Cry me a fucking river. [Leave]
+350 [P] Whatever. [Leave]
+351 [Pd] Nuh. [Leave]
+352 [Pd] Me head hurt. Me go. [Leave]
+353 [P] I'm looking for someone else. [Leave]
+354 [P] Just checking to see you're okay, friend. [Leave]
+355 [P] Why, thank you. [Leave]
+356 [P] I'll be sure to remember next time. See you around, Tion King. [Leave]
+357 [P] Tion King? That's an odd name for a woman.

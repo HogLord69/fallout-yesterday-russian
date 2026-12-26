@@ -1,0 +1,401 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bear=Медведь; Beatrice=Беатрис; Blood=Кровь; Bob=Боб; CONTROL=УПРАВЛЕНИЕ; Can=Банка; Chrissy=Крисси; Corvega=Корвега; Don't=Не пасс; Endurance=Выносливость; Fair=Норм; Generator=Генератор; Good=Хорош; Hecate=Геката; Highwayman=Разбойник; Jillian=Джиллиан; Job=Джоб; Kurisu=Курису; Kyrna=Кирна; Level=Уровень; Mark=Марк; Name=Название; Nap Time=Тихий час; People=Люди; Reactor=Реактор; Rest=Отдых; Robots=Роботы; Rusty Hook=Ржавый Крюк; Sid=Сид; The=Автомобиль; Timothy Carter=Тимоти Картер; Well=Колодец; You=Вы
+### scsid | Sid = Сид | пол по прототипу: ?
+100 [D] You see a grimy, twitchy man surrounded by half-built junk.
+101 [D] You see Sid.
+102 [D] He's filthy and wild-eyed. He mutters over half-built contraptions and hasn't washed in years.
+130 [P] Goodbye.
+200 [N] What the hell d'ya'll wan... WHOA!  HOLY MUTANT SHIT!  Wow, uh, sorry there - we don' get no ghouls aroun' these 'ere parts.  Name's Sid.
+201 [N] Will ya jus' fuckin' lemme work...?!  Oh!  Uh sorry.  Thought ya'll was someone else.  Name's Sid.  Ya'll 'ere to trade, or somethin'?
+210 [P] I'm not a ghoul.
+211 [P] Me no gool!  Me hooman.
+212 [P] Me ask questions.
+213 [P] Can I ask you some questions?
+300 [N] Y'all yankin' my horn!  Y'all gots a face like a witchdoctor's rattle...  Name's Sid, by the way.  Now, what'cha need?
+301 [N] Well strip me naked an' call me tribal, ya'll as dumb as ya'll ugly.  Y'all been beatin' up radscorpions with y'all's face?  Took a few stingers ta the noodle, too?  Bah, I'm Sid.  What'cha need, gorgeous?
+400 [N] Go 'head.  But make it quick, I gots a bunch o' shit to do.
+401 [N] Make it quick, I gots a bunch o' shit ta do.
+402 [N] Why not?  It's not like I gots a screwy boss'll shoot me in the noodle if'n I don' gets my shit done.  Please, seal my fate an' ask.
+403 [N] What part o' make it quick don' ya'll get?  AH, fine, ask another damn question.
+404 [N] This 'ere ain't never gonna end, is it.  Ask...
+29133 [N] Oh... you. Folks 'round Bloomfield been sayin' good things 'bout ya. Don't hear that much. Whaddya need? Quick-like.
+29134 [N] I heard 'bout you, I did. Folks say yer trouble, an' I got trouble enough. Say yer piece an' git, 'fore my boss sees us jawin'.
+410 [P] Who are you?
+411 [P] Tell me again who you are.
+412 [P] What do you do here?
+413 [P] Tell me again what you do here.
+414 [P] Never mind.  Goodbye.
+500 [N] The name's Sid, an' I fix things aroun' 'ere.  Best fix-it guy in the Rusty Hooks, but then again, I'm the only fix-it guy 'round 'ere.  Hey, I trade stuff, too - in'erested?
+501 [N] Don' 'member too good, eh?  The name's Sid!  I'm with the Rusty Hooks.  Got it?
+510 [P] Who or what are the Rusty Hooks?
+511 [P] I want to ask you something else.
+512 [P] Let's trade.
+600 [N] We here's the Rusty Hooks, that's who - not what!  We been 'ere fer a couple o' years now.  This place once been known as Bloomfield.  Don' know why, though - don' look like no field aroun' 'ere.
+601 [N] Like I says before, the Rusty Hooks' a raider gang I'm a part of.  This 'ere base is ours, we foun' it.  T'was called Bloomfield, for some stupid reason. But that don' matter now, 'cause this here's Rusty Hook land.
+610 [P] Do you know what Bloomfield was once used for?
+611 [P] What else can you tell me about the Rusty Hooks?
+700 [N] Beats the shit outta me, kid!  I read bits an' pieces 'ere an' there 'bout stars an' space thing-ama-jigs.  Mostly stuff I ne'er heard of.  A couple o' the computers work, sorta, an' that's where I gots some o' the lingo.
+701 [N] I've gots no goddam idee.  Ya'll hafta do yer own huntin' aroun' to find out.
+800 [N] Well, we're run by Kyle the Hook.  He took o'er the Hooks three years 'go, 'bouts.  Shot the other leader clean inna face.  Back then, Kyle's only one with a gun, so the one with the gun leads.
+801 [N] As I says before, we're run by Kyle the Hook.  He took o'er the Hooks three years 'go, 'bouts.  Shot the other leader clean inna face.  Back then, Kyle's only one with a gun, so the one with the gun leads.
+810 [P] Continue.
+900 [N] We was 'bout to jump Kyle at one time, but Bear came along an' they be friends, now - no one messes with Bear.  Now all them guys follow Kyle 'cause o' findin' this place.  Tell the truth, it's Bear runs stuff 'round 'ere, not Kyle.
+910 [P] Tell me more about Bear.
+1000 [N] First off, he's super mutant.  Biggest and ugliest guy I's ever seen.  Foun' him when we was raidin' a caravan.  He was a guard, or somethin'. T'was an ugly raid and Bear got shot up real bad.
+1001 [N] Like I says 'fore, he's super mutant.  Biggest and ugliest guy I's ever seen.  Foun' him when we was raidin' a caravan.  He was a guard, or somethin'. T'was an ugly raid and Bear got shot up real bad.
+1100 [N] Kyle musta shot Bear a dozen times 'fore he finally fell flat on 'is face.  But bust my nuts, that super mutant survived, an' for some, uh, reason Bear took to Kyle real nice.  That's it.
+1110 [P] For "some reason" Bear and Kyle hit it off?  What do you mean by that?
+1200 [N] Wha'?  Nothin'!  Nothin' at all.  I was jus' sayin', that, uh, it seemed kinda strange-like that Bear liked Kyle af'er gettin' all shot up an' stuff.  Ya know?
+1201 [N] Again? No!  Nothin' at all.  I was jus' sayin', that, uh, it seemed kinda strange-like that Bear liked Kyle af'er gettin' all shot up an' stuff.  Ya know?
+1210 [P] You're not telling me everything.  Tell me the whole story.
+281 [P] "Nothin' at all," huh.  Sid, your hands are shakin' and you can't hold my eye.  You're sittin' on somethin', and we both know it.
+282 [N] Ya'll gots a suspicious mind, is what ya'll gots.  Bear likes Kyle, end o' story. An' if'n ya reckon ol' Sid's hidin' somethin', well... ya can reckon whate'er ya please.  An' quit lookin' at me like that.
+283 [P] [Let it go... for now.]
+1300 [N] But I... How...  AHG!  Fine!  I'll prob'ly get hooked next week, anyways.  T'was me made Bear Kyle's bitch!  I done put a bomb next ta Bear's ticker.
+1301 [N] Heat sappin' your noodle, eh?  Fine, fine.  I done put a bomb next ta Bear's ticker.
+1400 [N] Af'er I patched Bear's holes from the fight way back, Kyle put his forty-five at my head an' told me ta put a bomb he made next to Bear's ticker.  I didn' wanna be scorpion food, so I's did it!  I wishin' I didn', but I did.
+1410 [P] What activates the bomb?
+1411 [P] I see.  I've other questions.
+1500 [N] It's a radio trigger, 'at's how.  I built it inta that gaudy watch Kyle wears, outta some radio guts I done scavenge, an' linked it ta Bear's heart bomb.  Kyle uses it ta make Bear 'is frien'.  Bear be a good heart, too.  He don' deserve this shit.
+1510 [P] Perhaps I can help find a way to disable this heart bomb and radio trigger.
+1511 [P] That's pretty shitty, Sid.  You need to make amends for what you did, no matter the cost to yourself.
+1512 [P] Me ask other questions.
+1600 [?] Ya be willin' ta help?  Then 'ere, take this.  It be a short range radio jammer.  Make sure it's on when ya'll near Kyle, jus' so he can't use his trigger 'gainst Bear.  I'd use it myself, but me bein' old...
+1601 [N] Ya be willin' ta help?   Then make sure that jammer I gives ya'll is on when ya'll near Kyle, jus' so he can't use his trigger 'gainst Bear.  I'd use it myself, but me bein' old...
+1602 [N] Ya be willin' ta help? Then... 'ere. I been tinkerin' on this. A radio jammer, ta scramble Kyle's trigger an' set Bear loose. Couldn't never get 'er finished, though. My hands ain't what they was. Ya'll need a good hand with a wrench, or a good head for science, ta make 'er work.
+1603 [N] [You work on Sid's half-built jammer until a little test light blinks green.]  Well strip me naked an' call me tribal. Ya done it!  That'll scramble Kyle's signal good an' proper.  Keep it on when yer near him, an' Bear's safe.
+1610 [P] Yeah, right, that should be useful.  I've other questions.
+1611 [P] You know, I really prefer you sacrificing yourself, instead.  It just helps so many more folks in this troubled land.
+1612 [P] I understand.  Let's trade, now.
+1700 [N] What ya'll tryin' ta say?  I... I reckon I done a pretty shitty thing.  This 'ere guilt, I tell ya, it's been eatin' me up inside.  I don' know what's ta do!
+1710 [P] You'll go your whole life riddled with guilt knowing the pain you brought your good friend, Bear.  You must sacrifice yourself to redeem your wicked deed and allow Bear to be free.
+1800 [N] Ya'll right, ya know.  I gots a bunch o' plastic explosives 'ere, maybe I can strap 'em on, jump on Kyle, an' blow us both ta Hell.  HAHAHA...!  Uh, how's come you ain' laughin'?
+1810 [P] Because I think that's a great plan.  You'll not only free your friend, but you'll be freeing yourself from tormenting guilt.  You must do this, Sid.
+1900 [N] KILL MYSELF?  Ya'll fuckin' crazy!
+1910 [P] I'm serious, Sid.  End Bear's suffering and remove two blemishes on the hind end of the wasteland.  The pain will go away and you'll be looked upon as a hero.
+1911 [P] Maybe I can help find another way to disable this heart bomb and radio trigger.
+1912 [P] Okay, forget I said anything, Sid.
+2000 [N] Ya know, there be a kinda off-kilter wisdom ta what ya'll be sayin'.  You're right, stranger, I gots ta redeem myself, and I'm takin' that no good sack o' lizard balls with me!
+2010 [P] It takes a brave man to confront his wrongs and try to right them.  You go get 'em, Sid!
+2100 [N] I bein' the fix-it guy 'round 'ere.  I done fix the main power gen'rator - well, sorta - an' I gots some ol' weapons workin' 'gain.  Oh, an' I'm workin' on this 'ere contraption.  I calls it the mega-flamer!
+2101 [N] Like I says, I bein' the fix-it guy 'round 'ere.  I done fix the main power gen'rator an' I gots some ol' weapons workin' 'gain.  Oh, an' I'm workin' on this 'ere contraption.  I calls it the mega-flamer!
+2110 [P] Tell me about the mega-flamer.
+2111 [P] Tell me about the power generator.
+2200 [N] Well strip me naked an' call me tribal, ya'll as dumb as ya'll ugly.  But hey, ol' Sid 'ere's not much better off 'an you. What'cha need, gorgeous?
+2211 [P/Pd] Me trade.
+2300 [N] Now hol' on there!  Ol' Sid 'ere ain't gots time ta 'splain things ta someone who can't e'en grasp the fun'amentals o' wipin' his own butt.  Y'all get along an' go find somethin' shiny ta stare at.
+2301 [N] Answerin' y'all's questions is like tryin' ta teach a gecko ta courtesy.  Give it up an' jus' take ta drinkin', it'll numb whate'er's left o' y'all's itsy-bitsy mind.
+2310 [P] Me have big book here.  You take.
+2311 [P] Me help things.
+2400 [N] Eager simpleton, ain't ya.  Y'all know what?  I be needin' help with this 'ere base's sub-reactor an' completin' this 'ere mega-flamer.  If'in y'all wanna help, them's y'all's choices.
+2401 [N] So, which'll it be - wanna help with the sub-reactor, or my mega-flamer 'ere?
+2402 [N] Ain't gots nothin' left fer y'all ta do.  Now quits waistin' my time an' either trade or leave, frien'.
+2410 [P] What sub-ree-ak-toor?
+2411 [P] What mega-flay-mur?
+2500 [N] The sub-reactor t'is what makes them lights flicker pretty.  It's only runnin' 'bout forty percent, but I knows I can make it do better.  So, y'all wanna help ol' Sid make it run better?
+2510 [P] Yes.
+2511 [P] No.  Me ask other question.
+2600 [N] Well tie me up an' whip me wid a gecko's tale.  Y'all okay, fer a moron.  Alls I needs y'all ta do is find me a big, heavy book that reads science... y'all kin read, right?
+2610 [P] Uh...
+2700 [N] If'in not, then get someone who kin point it out ta y'all.  Now, don' y'all worry none, I can pay ya'll back and throw in some more fer y'all's troubles.
+2711 [P] Me find big book for Sid.  Me ask other questions.
+2800 [N] Hot damn!  Y'all done impressed ol' Sid.  I be a man o' my word, so 'ere, take these 'ere caps an' I'll even throw in a ten-percent discount on my trade loot.
+2900 [N] It's a big fire spittin' gun.  This'll turn a whole gaggle o' tribals into charred shit!  I jus' gots a couple more things ta do onnit.  Wanna help me finish it?
+2901 [N] It's a big fire spittin' gun.  This'll turn a whole gaggle o' tribals into charred shit.  I jus' gots a couple more things ta do onnit.  Y'all change yer mind an' wanna help ol' Sid finish it?
+3000 [N] Hot Damn!  I gots me a human siphon.  Now, y'all takes this 'ere end o' this 'ere hose an' when I tells y'all ta suck, y'all suck on that there hose 'til you taste somethin' downright nasty.
+3010 [P] Uh-huh...
+3100 [N] When you taste nasty, y'all puts that there hose in that there open nozzle onna mega-flamer.  Y'all got that?  Okay, 'ere we go...
+3110 [P] Slurp!  Slurp!  COUGH!  GASP!  NASTY!
+3200 [N] Whooo-doggie!  Y'all suck better'n a starvin' hag snake onna fat brahmin.  Anyways, thanks an' 'ere's a little somethin' fer y'all's trouble, an' I'll knock ten percent from my stock prices.
+3210 [P] Me ask other question.
+3300 [N] Whooo-doggie!  Y'all don' look that good.  Don' be such a pussy an' suck it up!  HA!  Anyways, thanks an' 'ere's a little somethin' fer y'all's trouble, an' I'll knock ten percent from my stock prices.
+3310 [P] Uhg...  Me ask other question.
+3400 [N] Dat be the whole story, dipshit!  Y'all gots gecko shit in them ears?  Looky-here, I ain't gots time to babble with y'all, so git goin' an' leave me be.
+3410 [P] Wait, I've other questions.
+3412 [P] Not before I crush your skull, old man!
+3511 [P] No.  I've other questions.
+3512 [P] I'd like to trade, instead.
+3610 [P] I'm not sucking fuel through a hose.  Is there something else I can help with the mega-flamer?
+3611 [P] "Taste something nasty," I got it.
+3800 [N] Whooo-doggie!  Y'all suck better'n a toothless whore inna raider camp.  Anyways, thanks an' 'ere's a little somethin' fer y'all's trouble, an' I'll knock ten percent from my stock prices.
+3810 [P] I've other question.
+3811 [P] I'd like to trade.
+3900 [N] HA!  Y'all lookin' green as a mutie.  Don' be such a pussy an' suck it up!  HA!  Anyways, thanks an' 'ere's a little somethin' fer y'all's trouble, an' I'll knock ten percent from my stock prices.
+3910 [P] Uhg...  I've other questions.
+4000 [N] Y'all scared it'll rot y'alls pretty mug, eh?  Fine, fine.  Reckon I'll siphon it myself.  Since y'all knows a tad o' mechanics, kin I's counts on y'all ta watch this meter an' shut off when it's full?
+4010 [P] That I'll do.
+4100 [N] Jumpin' jeehosafat!  I never thought o' turnin' that knob.  Y'all knows yer shit pretty damn good.   That'll boost the range o' the mega-flamer.  Hot damn!  Y'all's damn good.
+4110 [P] Seemed like the logical thing to do.
+4200 [N] Whatever.  But I reckon I do owes y'all somethin' for helping ol' Sid outta a jam, tho.  'Ere, take some o' these caps I been savin', and I'll throw inna fifteen percent discount on my trade stuff.
+4210 [P] I've other questions.
+4300 [N] Blech!  Yuck!  Ne'er get used ta that...  Alrighty, that'll do 'er.  It done should work likes a charmer.  'Ere's some caps fer y'all's troubles, an' I'll knock ten percent off my goods.
+4400 [N] 'Tis a small reactor that powers e'erythin' in this 'ere complex.  I gots it runnin', but only at 'bout forty percent - but I knows it kin do better.  So, y'all wanna help ol' Sid make it run better?
+4411 [P] Not right now.  I'd like to ask you about something else.
+4412 [P] Maybe later.  Let's trade.
+4500 [N] Wells, y'all looks like y'alls know yer way 'round machinery, so maybe y'all kin looky at that there sub-reactor an' see iffin y'all kin squeeze some more juice outta her.  What'dya say?
+4510 [P] Sure, I'll take a look at it.  Where is it?
+4512 [P] Hm, maybe later.  Let's trade.
+4600 [N] Hot-digity!  Jus' go on yonder ta that there big building next ta this here shop o' mine.  At the center o' the buildin's first floor is the sub-reactor.  Jus' tell 'em ol' Sid sent y'all.
+4610 [P] I'll do that.  I've other questions.
+4611 [P] Sounds good.  Let's trade, first.
+4700 [N] That's what I's wantin' ta hear.  Now, I need me one o' them fancy science type o' books.  Not the ones simpletons use ta fixin' barrel holes usin' gum an' piss, but one like ta fix big shit.
+4710 [P] I have a book like that here.  Take it.
+4711 [P] I'll find this book for you.  I've other questions.
+4712 [P] Consider it done.  In the meantime, let's trade.
+5000 [N] She's a beauty, ain't she, our mega-flamer. Now, the boys'll come askin' who done built the thing. Kyle too. What is it I tell 'em, frien'?
+5001 [P] Tell them it was all your work, Sid. I just fetched a few parts.
+5002 [P] Tell them we built it together.
+5003 [P] Tell them I did the hard part, but you pitched in.
+5004 [P] Tell them I built it. All of it. You just watched.
+5005 [P] About the mega-flamer, who gets the credit?
+5010 [N] Ya... ya mean it? Ya'll let ol' Sid have it? HOT DAMN! Boys're gonna look at me diff'rent now! Frien', anything in my stock, you get it thirty percent off, and that's me bein' stingy. I owe ya.
+5011 [P] Glad to help, Sid.
+5020 [N] Both of us, huh? That's... that's fair, real fair. Reckon that earns ya fifteen percent off my goods, standin' offer. Pleasure workin' with ya.
+5021 [P] Likewise.
+5030 [N] Yeah. Yeah, awright. I s'pose ya did do most of it. Here, five percent off my stock. Ain't much, but it's what I got left after ya took the shine off it.
+5031 [P] Heh. It'll do.
+5040 [N] Yer... yer gonna tell Kyle I didn't do *nothin'*? But... but he'll... oh, God. Kyle don' keep mechanics that can't earn their keep. Ya just killed me, stranger. Ya know that? ...Reckon the Hooks got themselves a new fix-it hand. Congratulations.
+5041 [P] [Say nothing.]
+5050 [N] Ya tried tellin' Kyle I didn't lift a finger. Don' think I didn't hear. He weren't fully buyin' it, thank God, so I still got my head. But everyone knows ya done most o' the work now. Here, five percent off. That's all the gratitude ya left me able to spare.
+5051 [P] I'll take it.
+1515 [P] You built that trigger, Sid, which means you know how to un-build it. Sneak in while Kyle sleeps and kill it. Make this right yourself.
+5100 [N] Un-build... me?  But if'n Kyle catches me pokin' at his... No.  No, yer right.  T'was my hands what done it, so it oughta be my hands what undoes it.  Kyle sleeps like the dead after his rotgut.  Tonight, I'll slip in an' pinch that trigger coil dead. Watch'll look fine an' never speak 'gain.  Fer Bear.
+5101 [P] You're doing the right thing, Sid.
+1516 [P] Better idea, Sid. Don't kill the trigger. Rewire it. Next time Kyle presses that button, let it go off in *his* hand for a change.
+5110 [N] In *his* hand...? Heh-heh-heh. Oh, that's wicked.  That's downright *poetic*, is what that is.  Kyle maimin' hisself with his own leash... an' the best part?  He can't even blame me. *He's* the one what pressed it! // Awright, awright.  Tonight, when he's snorin', I'll fold that charge right back inta the case.  One press, an' that watch bites the hand what fed it.  Fer Bear... an' a little fer me, too.
+5111 [P] Poetic justice, Sid. Pure poetry.
+415 [P] You've got good instincts. Want me to show you a few real tricks of the trade?
+5200 [N] Ya'd... teach *me*? Nobody never showed me nothin'. I jus' banged on things 'til they quit smokin'.  [You spend the afternoon on wire and solder. Finally he traces the fault in an old servo without your help.]  Ha!  Y'ALL SEE THAT?  Ol' Sid found 'er hisself!  Damn... so that's what knowin' feels like.
+5201 [P] You did that yourself, Sid. Remember that feeling.
+5210 [N] Eatin' me alive... yeah.  Yeah, that be about the size of it.  E'ery mornin' I wake up an' 'member what I put next ta that big fella's ticker.  Kyle held the gun, sure, but t'was *my* hands done the sewin'.  I ain't slept a whole night since.  What kinda man does that ta a frien' an' keeps on breathin' easy?
+5211 [P] A coward would've run and never looked back, Sid. You stayed, and you've been trying to fix it. That counts for something.
+5220 [N] A good man... handed a bad choice. Heh. Ain't nobody never put it that way.  Maybe... maybe a man ain't the worst thing he e'er done, eh?  Maybe he's what he does about it, after. Thank ya, frien'.  I mean it.  Ol' Sid's gonna sleep tonight.
+5221 [P] That's the spirit, Sid.
+5230 [N] Frien', I been thinkin'.  'Tween the work we done an'... the things ya said, ol' Sid feels like a gen-u-wine mechanic for the first time in his sorry life.  The boys is even startin' ta come ta *me* with their busted gear, 'stead o' laughin'. // [He pushes a battered tool kit into your hands.]  My ol' super kit. I want ya ta have 'er.  An' from 'ere on out, y'all pay friendly prices at my shop, best I gots, no bull.
+5231 [P] Glad to see it, Sid. You've earned it.
+5232 [P] I'm honored, Sid. Let's see that stock of yours.
+1517 [P] That guilt's been eating you alive for years, hasn't it, Sid? Talk to me.
+1713 [P] Guilt only means you're still a good man, Sid. Come on, talk to me.
+5300 [F] No time, frien'. Ol' Sid's got hisself an appointment with Kyle.
+5310 [N] What the hell d'ya'll wan... Sweet merciful... a *super* mutant. A'ight. A'ight there, big fella. Sid don't want no trouble with nobody your size. Ya'll 'ere to trade, or... or somethin'?
+5311 [N] What the hell d'ya'll wan... WHOA! HOLY MUTANT SHIT! A real live ghoul, right 'ere in Bloomfield! Uh... no offense meant there, friend, ya just startled me is all. Name's Sid. Ya'll 'ere to trade, or somethin'?
+5312 [P] That woman travellin' with me. Your boys'd pay for a night, wouldn't they. Set it up.
+5313 [N] Yeah. Yeah, I can set that up. Boys pay, I take a cut I ain't proud of, you get the rest. But you ask *her*, frien'. Her *own* mouth. I done enough draggin' folk where they don't wanna go to last me two lifetimes.
+5314 [P] [Put it to her.]
+5315 [N] [Morning. Sid pays your share as your companion collects her own. "...She handled herself. Boys minded their manners or I'd have heard."]
+5316 [N] [She refuses, and Sid lets out a breath. "...Good. That's... good. Smart girl."]
+5317 [N] [Ashley's eyes fill up. "Is that all I am to you now?" Sid steps toward the girl, hands up. "Hey, hey, no, missy, nobody's makin' you..." To you: "...The hell's *wrong* with you, bringin' *her* to me for *this*."]
+5318 [N] [Xian refuses. Sid just nods. "Aye. Course. Course she won't."]
+5319 [N] [Kurisu bares her teeth at the very idea. Sid holds up both hands. "Whoa, whoa, no, ma'am, wasn't *my*... I only *arrange*, I don't..." To you: "Don't you *ever* bring a warlord to my counter for this again."]
+5320 [N] [Alkaya steps back and folds her arms. "No. Not for you, and not like this." Sid sags with relief. "Smart woman. Smart, *smart* woman," he mutters. "Listen to her, waster."]
+5321 [N] [Chrissy refuses. "I served under a flag. I did not follow you out here to be rented like a mattress." "Damn right," Sid says to you, low. "The lady's got more spine than the both of us."]
+5322 [N] [Beatrice frowns. "Dirty man wants Beatrice to *what*?" Sid squeaks "nothin'! Nothin', big lady, misunderstandin'!" and dives behind his counter. To you, muffled: "...Get her *out* of here 'fore she pulls my arms off, you absolute lunatic."]
+5323 [N] [Alexandra stares Sid down until he's babbling. "N-not my idea, I swear it on my mother, it was..." She's already looking at you instead. "...Yeah," Sid mutters. "Yeah, look at *that* one."]
+5330 [N] [Alkaya goes bloodless: the Legion, and what they did. "No. Not that. Not ever again." You let it drop at once. Sid sets down his tools. "...Whatever you did to her before this, waster, don't. Just don't."]
+5331 [N] [Kyrna refuses. "I was bound to Hecate before I was old enough to refuse. I did not break that binding to be sold for coin, least of all by you." Sid nods. "Good for you, ma'am."]
+29001 [D] You tuned the Sub-Reactor's efficiency into the safe range.
+29002 [D] You got Sid to talk about Bear's heart bomb and Kyle's trigger.
+29003 [D] You found a way to disable the trigger of Bear's heart bomb.
+29004 [D] You rewired Bear's heart-bomb trigger to blow in Kyle's hand.
+29005 [D] You convinced Sid to make amends for the heart bomb his own way.
+29006 [D] You helped Sid finish his mega-flamer.
+29007 [D] You helped Sid feel better about himself.
+29117 [N] Boys always need hands fer a run, an' someone's gotta hand out the jobs. That'd be me. Take one, put down what needs puttin' down, an' I'll count ya yer cut. Fair's fair.
+29118 [N] Ya run with the Hooks now, so ya know the drill. There's always a job wantin' doin'. Which'll it be?
+29119 [P] You dole out the raid work? Cut me a piece.
+29120 [P] [Run a job with the warband]
+29121 [P] [Run another job]
+29122 [N] Hoo! Perfect ambush, heavy haul, an' not a Hook lost! 'At's how ya make a name, 'at is. Here's yer cut, an' then some.
+29123 [N] Wagons loaded, guards split, rode out fat. Good run. Fair pay, an' the boys seen it.
+29124 [N] Mark come up light an' the road was dead. Barely worth the powder, but it counts, I s'pose.
+29125 [N] Job went sideways. Convoy had teeth nobody counted on, an' we scattered. 'At comes off yer name, not jus' yer pay.
+29126 [N] Crew's rode hard enough fer one day. Rest 'em up, come back tomorra.
+29127 [P] [Cut yourself a better share first]
+29128 [+/N] Awright, an extra
+29129 [+/N] percent off the top. Don't make me sorry.
+29130 [N] Cut yer own share? Ya ain't bled enough fer that yet. Ride a few jobs first.
+29131 [N] Didn't push, so it's the reg'lar split.
+29132 [P] [Back]
+5340 [P] About this outfit's name. I think it's time for a change.
+5341 [?] Rusty Hooks
+5342 [?] Name the gang:
+5343 [+/D] From today, the crew answers to "
+5345 [N] Huh. Yeah. Yeah, I can holler that when we ride. Whatever you say, boss. I'll pass the word to the boys. Kyle woulda made it somethin' dumb an' polysyllabical anyhow.
+5346 [P] Back to business.
+5347 [+/D] Sid sweeps a hand over the stock: "Best prices anywhere, boss,
+5348 [+/D] discount an' all."
+5400 [D] The swallowed fuel roils your guts. You feel weak and queasy. (-1 Endurance for a day)
+5410 [P] How does anybody take the Hooks away from their boss?
+5411 [N] Ain't but one way, an' it's the ol' way. Ya calls Kyle out in front o' the whole pack. Fists in the ring, no guns, no blades, an' whoever's still standin' runs the Hooks. But the boss gets ta pick 'im a champion, an' Kyle always picks Bear. So it ain't Kyle ya'd be fightin'. It's Bear. An' Bear'll stomp ya flat, less'n he's got a reason ta go easy.
+5412 [P] How me be boss of mean men?
+5413 [N] Heh.  You?  Ya punch Kyle in the ring 'til he falls down.  'Cept Kyle don' fight, he sends Bear.  Bear be big.  *Real* big.  Ya do the math.  ...Never mind, ya can't.
+5420 [P] Why Bear do what Kyle say?
+5421 [N] Why? ...Hell. Ain't like you'll understand it, an' maybe that's why I kin say it. It was me. I put a bomb in Bear's chest, right next ta his heart. Kyle had his forty-five at my head an' I done it anyways. Kyle's got a button on that shiny watch o' his. He pushes it, Bear dies. That's why. Bear's the best of us, an' I done that to him.
+5422 [P] Me help Bear.
+5423 [P] That bad, Sid.
+5424 [P] You good fixer, Sid. You fix all things.
+5425 [N] Ya mean that? Nobody 'round here ever said... Heh. Get on outta here, ya big lug. ...Thanks.
+7100 [P] And you never had the guts to try.
+7101 [N] Guts? I gots guts, I jus' like 'em on the *inside*. Ya seen Bear's fists? Go on, laugh. Ever'body else does.
+7102 [P] Nobody asked what you think.
+7103 [N] No, boss. Nobody never does. ...I'll go tell the boys, then.
+7104 [P] Count my cut? You can't even count your own teeth, Sid.
+7105 [P] Five percent? Cheap, even for you.
+7106 [N] Cheap? Ya took the credit an' now ya want the caps too? Five. It's all ol' Sid's got left ta give.
+### scsubrec | Generator Control Computer = Компьютер управления генератором | пол по прототипу: ?
+100 [D] You see a Generator Control computer.
+101 [D] It's still the Generator Control computer.
+102 [D] You see a barely functional computer console. A plaque above the monitors reads: "Generator Control".
+150 [D] You restored the Sub-Reactor's efficiency from 45% to 85%. Full ground control is available.
+151 [D] You restored the Sub-Reactor's efficiency from 45% to 60%. The basic Mission Control systems are back online.
+152 [D] You restored the Sub-Reactor's efficiency from 45% to 75%. Additional systems are back online.
+153 [D] You push the Sub-Reactor's efficiency the rest of the way, up to 85%. Full ground control is available.
+160 [D] Jillian tunes the sub-reactor's efficiency from 45% up to 85%.
+161 [D] Jillian goes over your work on the sub-reactor and takes its efficiency the rest of the way up to 85%.
+230 [N] The console is off. The monitors are blank.
+231 [P] [Power up the console]
+232 [P] [Walk away]
+260 [N] WARNING: Auxiliary reserves low. Engage auxiliary generators? Y/N
+261 [P] [Yes]
+262 [P] [No]
+290 [N] Auxiliary Generators online.
+291 [P] [Continue]
+320 [N] GENERATOR CONTROL: Command? >
+321 [P] [Engage Primary Generators]
+322 [P] [Disengage Primary Generators]
+323 [P] [Engage Auxiliary Generators]
+324 [P] [Disengage Auxiliary Generators]
+325 [P] [Status Report]
+326 [P] [Advanced Power Management]
+328 [P] [Have Jillian McKinley service the reactor]
+327 [P] [Logoff]
+350 [N] Access restricted. An emergency lockdown is in effect. Report to Security Control on Level 1.
+351 [P] [Attempt to override the lockdown]
+352 [N] OVERRIDE REJECTED. Security authorization required. Lockdown remains in effect.
+380 [N] Primary generators shutting down...
+410 [N] Auxiliary generators disengaged. Hibernate? Y/N
+440 [N] Executive override: Code 16. Primary generators engaged. A security robot has been dispatched to your location.
+470 [N] Hibernating... [The monitor goes dark]
+471 [P] [End]
+500 [N] POWER MANAGEMENT: Command? >
+501 [P] [Divert power from Habitation & Administration]
+502 [P] [Divert power from Operations & Communications]
+503 [P] [Divert power from Rocket Assembly]
+504 [P] [Restore power to Sub-Reactor]
+505 [P] [Generator Control]
+530 [N] Diverting power from Level 1: Habitation & Administration...
+560 [N] Diverting power from Level 2: Operations & Communications...
+590 [N] Diverting power from Rocket Assembly...
+620 [N] Restoring power to Sub-Reactor...
+660 [N] [Jillian gets to work at the console. A few minutes later the readouts climb.] There. She'll hold at that now. Getting me home was worth more than any book you'd have hauled back for this.
+650 [N] Sub-Reactor: <!ERROR> Security Fields: <1/0> Security Robots: <1/0> Automated Systems: <1/0> Museum: <1/0>
+651 [P] [Run diagnostics on the Sub-Reactor systems]
+680 [N] Starting Diagnostics... failed. The system is not responding. Please contact maintenance.
+681 [P] [Back to Status Report]
+29001 [D] You tuned the Sub-Reactor's efficiency into the safe range.
+### seblood | Blood = Кровь | пол по прототипу: м
+100 [D] You see a mutated feral dog.
+101 [D] You see Blood.
+102 [D] This dog has evolved in unusual ways.
+150 [+/D] The dog's "voice" rings inside your mind saying "
+200 [+/D] Breeding is an ugly thing.
+201 [+/D] War is hell.
+202 [+/D] Sorry for peeing on your leg.
+203 [+/D] When my master annoys me, I keep calling him Albert.
+204 [+/D] People tell me I'm son of a bitch as if that would insult me.
+205 [+/D] I want popcorn.
+### sebob | Bob = Боб | пол по прототипу: ?
+100 [D] You see a used car dealer.
+101 [D] You see Bob, the dealer.
+102 [D] He's an odd one.
+200 [F] Hey there! I'm Bob.
+201 [F] Feel free to take one of these beauties for a spin.
+202 [F] Don't forget the rust preventive paint.
+203 [F] How about an auto alarm to keep those wasteland bandits at bay?
+204 [F] Sorry, on my coffee break. Come back later.
+230 [N] Greetings! Welcome to my previously owned car lot. Interested in any of these fine machines today?
+231 [P] These cars look like they've been through hell and back.
+232 [P] Nothing catches my eye, thanks.
+233 [+/P] Silence, peasant. I'm
+234 [+/P] , a new breed of wasteland royalty. Kneel before me and kiss my feet.
+235 [Pd] Lug!
+260 [N] Apologies, but you don't seem like you can handle our financing rates.
+261 [Pd] Gug!
+290 [N] But sir, these vehicles are in prime condition.
+291 [N] Ma'am, these are top-notch rides.
+292 [P] They can't be in working condition.
+293 [P] Yeah, right. Okay. Bye.
+320 [N] Our cars undergo a rigorous 100-point service by our expert mechanics.
+321 [P] Where's your service department located?
+322 [P] You're out of your mind.
+323 [P] Goodbye.
+350 [N] Just over there, sir. [The dealer points to nothing.]
+351 [N] Just over there, ma'am. [The dealer points to nothing.]
+352 [P] Where? I don't see anything.
+353 [P] You're crazy.
+380 [N] What do you mean? They're working on a newly purchased '56 Corvega. A fantastic deal, if you ask me.
+381 [P] Sure, whatever you say.
+382 [P] You're delusional.
+410 [N] And we offer an excellent warranty. Plus, your first oil change is on the house. What do you think?
+411 [P] Throw in a full tank of gas, and we have a deal.
+412 [P] You need professional help.
+413 [P] I'm leaving now.
+440 [N] Apologies, but we're fresh out of petrol. Maybe next time. Goodbye.
+441 [P] What's the story with that silver car over there? It looks salvageable.
+470 [N] I'm offended. I don't have to tolerate that shit from a customer. Have a nice day.
+471 [P] [END]
+500 [N] Oh, that. Chryslus Motors Highwayman? Belonged to some tribal, now it's in rough shape.
+501 [P] Can I try to fix it up?
+502 [P] I see. Goodbye.
+530 [N] You seem like someone who'd cherish it. 5,000 caps, and it's yours, along with these... Hey, where are my tools? Thief!
+531 [N] You seem like someone who'd cherish it. 5,000 caps, and it's yours, plus these tools. If you manage to restore the car, it's yours to drive off into the sunset.
+532 [P] Oh, thank you. I'll have it shining like new in no time!
+533 [P] Crap! Out of caps. Catch you later.
+534 [P] Oops!
+### sebtruck |  =  | пол по прототипу: ?
+100 [D] You see Helen's armored truck. She has left the cargo door open for trading.
+101 [D/N] You see an armored truck. Its cargo door stands open for trading.
+201 [P] [Sneak into the back and hide.]
+210 [P] Walk away.
+240 [N] Helen's truck is very big, and the back door is open. Something in the back catches your eye.
+241 [N] The truck is very big, and the back door is open. Something in the back catches your eye.
+250 [P] Toys! [Enter the back of the truck.]
+251 [P] Shamble off.
+### secarib | Cave = Пещера | пол по прототипу: ?
+100 [D] You step into a dim cave. Spider webs stretch across the walls and ceiling.
+### secarter |  =  | пол по прототипу: м
+100 [D] You see a robed man shuffling a deck of cards he doesn't deal.
+101 [D] You see Timothy Carter.
+102 [D] You see a robed man with sharp, laughing eyes. He watches the room like a cat at a feeder.
+149 [F] Care to answer a riddle, friend? The house pays better than the tables do.
+200 [N] Well met. Timothy Carter, riddler-in-residence. The tables here take your caps a roll at a time, but I offer a different wager. One riddle, one guess, and a prize worth more than any pot in this room. Interested?
+201 [N] Back again. The riddle still stands. Care to guess?
+202 [N] We've had our game, friend. One guess per customer. The prize sleeps on. Though between you and me... locks have been picked before.
+203 [N] Ah, the one who *knew*. How's Nap Time treating you? Gently, I hope. It only ever says one word at a time.
+204 [P] All right, I'll play. What's the riddle?
+205 [P] Nah, not interested. Goodbye.
+206 [Pd] Me like games! Ask!
+230 [N] Then listen well, because I only ask it once: how many faces does a cat have?
+231 [P] One, obviously...
+232 [P] Two.
+233 [P] What's a cat???
+234 [P] What kind of question is this? Go away!
+235 [Pd] [count on fingers very carefully] ...Two?
+260 [N] Mm. No. A fair guess, but the answer is two. The face it shows you, and the one it wears when you leave the room. One riddle, one guess, friend. Them's the rules. *He pats the pocket where something small and brass sits.* The prize keeps.
+261 [P] Huh. Two faces. Of course. Goodbye, Carter.
+290 [N] Hahahahaaa! *Two.* The face it shows you, and the face it wears when you leave the room. Twenty years I've asked, and the wasteland keeps guessing one. *He gives you a small brass key.* The house safe, back of the room. There's a rifle inside I've been keeping for exactly this occasion. Her name is Nap Time. She's yours.
+291 [P] Huh. Why two? What's the story?
+292 [P] Thank you. A pleasure doing riddles with you, Carter. Goodbye.
+320 [N] Knew a cat once, before the war took the species out of circulation. Sweetest thing you ever saw at dinnertime, and an assassin the moment you turned your back. Two faces. I loved her for both of them. The trick is guessing right about which one is looking at you.
+321 [P] Huh. Words to live by. Thanks. Goodbye, Carter.
+330 [P] That deck you keep shuffling. You never deal it.
+331 [N] Sharp eye, friend. It's not for dealing. Twenty-two cards, the old trumps of a tarot deck, and they all have two faces. The right way up, and upside down. Same as a cat. Ten caps and I'll lay three of them out for you.
+332 [N] Sharp eye. It's not for dealing. Twenty-two cards, the old trumps of a tarot deck, and they all have two faces. The right way up, and upside down. Same as a cat. For the one who *knew*, the reading's on the house. Sit.
+333 [P] Lay them out.
+334 [P] Eh, some other time.
+335 [N] There's your three. Mind the ones that came up upside down. That's the face a thing wears once you've turned your back on it.
+336 [Pd] Pretty cards! Show me!
+337 [Pd] Yes! Show the pictures!
+338 [N] Ha! You like them. Good. The ones the right way up mean luck. The upside-down ones mean watch your back.
+500 [D] You gain the Lost Luck Safe Key and Carter's respect.
+240 [P] I guess another time, then.
+900 [Pd] Me go now.

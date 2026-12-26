@@ -1,0 +1,557 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Anton=Антон; Back=Назад; Baka=Бака; Bones=Кости; Brotherhood=Братство; Can=Банка; Caravan Stop=Стоянка каравана; Clean=Чист; Club=Дубинка; Cook=Повар; Crypt=Склеп; Daniel=Дэниел; Deal=Сдать; Delphine=Дельфин; Dog=Пёс; Dolores=Долорес; Don't=Не пасс; Done=Готово; Dram=Драм; EMP=ЭМИ; Even=Чёт; Fool=Дурак; Friend=Друг; Generator=Генератор; Good=Хорош; Guido=Гвидо; Harn=Харн; Leave=Выйти; Lenny=Ленни; Lex=Лекс; Mark=Марк; More=Далее; Name=Название; Palm=Пальма; People=Люди; Phil=Фил; Play=Играть; Porter=Портер; Rayze=Рэйз; Rest=Отдых; Start=Старт; Still=Самогонный аппарат; The=Автомобиль; Traveler=Путник; Watch=Часы; Well=Колодец; You=Вы
+### crvnwsm |  =  | пол по прототипу: ж
+100 [D] You see a leathery old woman tending a low fire.
+101 [D] She's sun-dark and rope-muscled, with a trail boss's squint and a brahmin-goad for a cane. She watches the road.
+120 [N] Well now. You walk like somebody who's bossed a line. I know the walk. Harn. This is my stop; I keep the fire lit and the well clean for whoever comes by. What do you need, trail boss?
+121 [N] Those are a Driver's hands, or I'm a bank clerk. Name's Harn. I ran the roads before I settled onto this patch of dirt to keep the stop. You're welcome at my fire. What'll it be?
+122 [N] New to the caravaneer's life, are you? You've still got both your illusions. Harn. I keep this stop. The road bosses you'll meet all started right where you're standing. What do you need?
+123 [N] Traveler. You've found the Caravan Stop. A well, a fire, and me. Name's Harn. What'll it be?
+124 [N] I placed you since last we talked. You're one of the names the young hands trade around the fire. Didn't like to say so. Sit, then. What do you need?
+125 [N] Back again, I see. The fire's lit, the well's clean. What do you need?
+130 [P] What's the news on the roads?
+131 [P] I could use a rest by your fire.
+132 [P] Can you sell me a resupply kit?
+133 [P] Eh, just passing through. [Leave.]
+140 [N] Caravaneer to caravaneer, then. The Hoover Dam companies, Three-Some and the Crimson, are always short a guard or three; Guido and that McLafferty woman'll put you on a run for good caps if you've the standing. // Word is, raiders have been damn thick on the eastern hauls, so mind your brahmin and don't run a line thin on guns.
+141 [N] A tip, since you're new to it? Go sign on with the Hoover Dam companies. Guido runs the Three-Some, McLafferty the Crimson. And put some runs behind you. Standing's the only thing out here that opens doors. Come back a Driver and I'll tell you the things I don't tell strangers.
+142 [N] Nothing new. Brahmin, bandits, and the price of water. The Hoover Dam caravans still run west, and last I heard the raiders are bold as ever on the long hauls. If you're minded to make a living of the roads, that's where a body starts.
+143 [P] Huh. Good to know. Much obliged. Something else.
+144 [P] Thanks for that. [Leave.]
+150 [N] Fire's warm and the well's sweet. Rest as long as you like. I'll keep watch on the road. Nobody's robbed a body under my eye yet, and I don't aim to start the tally.
+151 [P] Yes, I'll rest a while.
+152 [P] Hmm, maybe later. [Back.]
+153 [N] You stretch out by the fire. When you wake, the coals have burned low and the light's shifted. Harn is still watching the horizon.
+154 [P] Ah, much obliged. Something else.
+155 [P] Thanks, Harn. [Leave.]
+160 [N] I keep a little stock for the road, nothing fancy, just what keeps a traveler breathing between towns. What'll you have?
+161 [+/P] Traveler's kit: two stimpaks,
+163 [+/P] Trail kit: three doses of healing powder,
+162 [+/P] caps.
+164 [P] Nothing right now. [Back.]
+165 [N] Harn digs two stimpaks out of a battered tin and hands them over. "Keep 'em dry and keep 'em close."
+166 [N] She measures out three twists of healing powder for you. "Tribal medicine. Slower'n a stimpak, but it never let me down on the trail."
+167 [P] Anything else?
+168 [N] Caps first. I run a stop, not a damn charity.
+169 [P] Okay, let me look again.
+170 [P] Never mind. [Back.]
+199 [N] Safe roads. Watch the horizon. It's the dust you don't see that gets you.
+900 [Pd] Me go now.
+7100 [P] Shut it, old woman. What are you selling?
+7101 [N] Hah! Short on manners, are you. Suits me. I don't sell manners. What do you need?
+### dax |  =  | пол по прототипу: м
+100 [D] You see a still, weathered hunter with a rifle across his knees.
+102 [D] You see a weathered man sitting very still, a long rifle across his knees.
+110 [N] You run this place. Good. I hunt the ranges west. Fort eats because of it. You want something, or you just looking?
+111 [P] I'd like to see your kills. [Trade]
+112 [P] Would you keep the fort fed? Regular meat, regular hides.
+113 [P] Oh, just looking. [Leave.]
+114 [P] Doesn't the wasteland out there ever get to you?
+115 [N] Beasts don't lie. Don't beg, don't scheme, don't turn on you smiling. Out there it's simple. You're the better killer or you're meat. In here... I'm learning it can be simple too. Now, was there something?
+116 [N] Deal, then. Meat and hides to your stores, every few days, whatever the ranges give. My share's fair and you'll never find me short. A place worth feeding. Been a while since I had one.
+117 [P] [Back]
+120 [N] Owner. Stores are stocked. What is it?
+130 [N] Take what you need. It's clean.
+150 [N] (The hunter looks at you for a long, silent moment. Then he reaches into a satchel and hands you a strip of dried meat.) Eat. Trade, if you want. No cheating.
+151 [Pd] Me trade? Shiny?
+152 [Pd] Bye.
+153 [N] (A single, slow nod. He is already looking back out toward the ranges.)
+7100 [P] Beasts don't lie? You smell like one, too.
+7500 [Pd] You bring meat for fort? Lots meat?
+### delphine |  =  | пол по прототипу: ж
+100 [D] You see an immaculately-groomed woman watching the pit.
+102 [D] You see a spotless woman with perfect coppery hair, watching the fights like a banker.
+110 [N] The owner. At last. I have been admiring your little games. Crude, but the crowd does love them, and a loving crowd is money left lying in the sand. I am Delphine. I run pits. Good ones. A crowd is the one thing I have never learned to fake, and you have it by accident. Let me run your pit.
+302 [N] The owner. And not just any owner. Everyone in this fort speaks well of you. Do you know what a crowd that loves whoever owns the pit is worth? It empties its pockets gladly and thanks you for the privilege. I am Delphine. I run pits, good ones. Let me run yours.
+303 [N] The owner. I will be candid, since candor is cheap between professionals. This fort does not love you. A crowd that resents the house keeps its caps in its fist. That is a problem for someone in your position. It is also precisely the sort of problem I make disappear. I am Delphine. Let me run your pit.
+111 [P] Run it how? What's in it for me?
+112 [P] This is my fort. I don't need a partner.
+113 [P] Hmm. I'll think about it. [Leave.]
+114 [N] Wise. Here is how it works: I run the house, properly. Purses that draw real fighters, betting that draws real money, and a cut for you that dwarfs the coppers you scrape now. We have a deal.
+115 [N] No? How refreshingly principled. Keep your little pit, then, and your little profits. I will stay a while regardless. The crowd is too good to leave, and you may yet reconsider. Owners usually do, once they count what they are losing.
+121 [N] Ah, the owner, come to admire the machine. It runs beautifully, does it not? Was there something you needed, or did you simply want to watch the money come in?
+139 [P] Okay. Fine. Run it, then.
+200 [N] A mechanic. I made you the moment you crossed my floor. A card-sharp wears it like cologne. So understand, my house runs clean, or it runs you out. Play straight at my tables and we're friends. Palm one card and we are very much not.
+201 [N] I've run pits for rougher trade than you and buried some of it under the stands. My house keeps a long memory and a short patience. Behave, and there's coin in it for us both.
+202 [P] My husband spends a great deal of time at your table.
+203 [N] Daniel. Mmm. A charming man with a saloon, a wandering eye, and no head at all for the long game. Do you know how *rare* that is, and how useful? I'm not romancing your husband, darling. I'm *acquiring* him. He's an asset. I collect assets. You should have kept better inventory.
+204 [P] Delphine. Stay away from Daniel.
+205 [N] There it is. The jealousy. Predictable, but let's be adults about it. I have no sentimental attachment to your husband whatsoever, which means, unlike you, I can be perfectly rational about his disposal. What are you proposing? I do love a negotiation.
+206 [P] Name your price to drop him. Everything's a transaction with you, so transact.
+207 [P] Your business runs on my fort's goodwill. Push me and it dries up overnight.
+208 [P] I'm done talking. Reach.
+209 [N] [She counts the caps and sweeps them away.] Pleasure doing business. Your Daniel is officially delisted. I'll find another charming fool. The wasteland overproduces them. No hard feelings, darling.
+210 [N] Oh, darling. If you're going to buy a woman like me out, come correct. That wouldn't cover my damn *bar* tab. Come back when you're serious.
+211 [N] Now that is a real argument. I don't burn a franchise over one disposable man. Fine. He's yours. Keep your goodwill, keep your fool. I'll not touch him again.
+212 [N] [A derringer is in her hand, and two large men peel off the wall behind her.] How *tiresome*. And here I thought you were the clever one. I did offer to be reasonable. Do note that, when they're writing it up.
+213 [P] About you and Daniel. Now that it's handled...
+214 [N] The saloon-man? Off my books, darling, as agreed. Do keep him entertained at home. An unminded asset is how this started, and I'd hate for you to have to come see me twice. Now. Unless you're gambling, I have a house to run.
+300 [N] Run along, sweet thing. The pit's no place for the likes of you, and I've business with people who can hold a thought. Off you go. Mind the crowd.
+301 [Pd] Okay. Bye.
+7300 [P] And what's the catch?
+7301 [N] Of course, a house is a house. Whoever runs it hears everything, owes nothing, and in time becomes... difficult to remove. But that is tomorrow's problem, and tomorrow you will be too rich to mind.
+7100 [P] Sniffing for a cut, Delphine? Get your nose out of my pit.
+7101 [N] Sniffing? Darling, I don't sniff. I *appraise*. And your pit appraises at very little without me. Shall we talk numbers, or would you rather sulk?
+### democomp | Computer = Компьютер | пол по прототипу: ?
+100 [D] This is a badly worn-out desk with a dusty, cracked computer seated precariously atop it.
+101 [D] You plug a loose chip back in and surprisingly the monitor lights up.
+102 [?] Many circuits are fried from an EMP burst.
+103 [D] It doesn't work.
+104 [D] You slice your hands on the case.
+105 [N] Wyndoze 99 booting up.\nU:\ >
+106 [P] dir
+107 [P] exit
+108 [N] FALLOUT    <DIR>          10-20-99   1:04p\n0 bytes in 1 file     0 bytes allocated\n4,379,255 bytes free
+109 [P] cd fallout
+111 [N] U:\ >
+113 [P] fallout.exe
+115 [N] .          <DIR>               10-20-99   1:04p\n..         <DIR>               10-20-99   1:04p\nfallout.exe     1384432   10-20-99   1:04p\n1,384,432 bytes in 3 files 1,384,482 bytes allocated
+116 [P] [more]
+118 [F] Hmm. This is a great game!
+119 [D] You gain 100 experience points for playing Fallout.
+### democryp | Crypt = Склеп | пол по прототипу: ?
+100 [D] You see a ganger.
+101 [D] You see a Crypt.
+102 [?] Welcome to the gang, man.
+103 [?] We Crypts will bury those Fools.
+104 [?] I'm glad you're on on our side.
+105 [?] With your help, we can kill them Fools.
+106 [?] This town is all ours now.
+107 [?] I like your style.
+108 [?] You gotta get yourself some leather. You a Crypt now.
+109 [?] We don't want your kind around here, Fool.
+110 [?] Get out, before we throw you out.
+111 [?] If you start any trouble, the Crypt will come down on you.
+112 [?] You made the wrong choice. Now you gonna be buried.
+113 [?] What are you doing here?
+114 [?] Scrapheap belongs to us.
+115 [?] In Scrapheap, if you ain't with us, you are either a loser or a Fool. What are you?
+116 [?] You talking to me? Are you talking to me?
+117 [?] This ain't no game, man. You either a Crypt or you gonna be buried.
+118 [?] Only Crypts got the right to wear leathers.
+119 [?] Run, Fools, while you still have a chance to live.
+120 [?] Hey, Rayze, hunting season just opened, and Fools are on the list of dumb animals.
+121 [?] Hey guys, leave a Fool for me to kill.
+203 [+/F] The Crypts will bury you!
+204 [+/F] Fools got no reason to live.
+205 [+/F] The Foolish shall perish.
+206 [+/F] Look who got hit with the ugly stick.
+207 [+/F] You going to get buried, Fool!
+208 [+/F] I am going to kick some serious ass! I am ready to ruuummmblllle!
+209 [+/F] Crypts rule! And Fools drool!
+210 [+/F] We are the bringers of death!
+211 [+/F] Don't worry, it'll be quick and painful!
+212 [+/F] PURPLE BABOONS!
+213 [+/F] The Brahmin have more sense than a Fool.
+214 [+/F] The Fools are so weak, even Lex could beat them all up.
+215 [+/F] Haha! More fools to kill!!
+216 [+/F] The only thing you Fools will rule is a tombstone.
+217 [+/F] It's about time.  I've been waiting for this.
+218 [+/F] Even Lenny has better aim than you.
+219 [+/F] Eat lead, fools.
+220 [+/F] I'll mount your head on a spike.
+221 [+/F] I'm gonna take you apart like a cheap watch.
+222 [+/F] I'm gonna give you such a walloping.
+### demodog | Dog = Пёс | пол по прототипу: ?
+100 [D] You see a dog. He seems to be following you.
+101 [D] You see a dog.
+102 [F] Woof!
+103 [+/F] Grrr!
+104 [D] It seems that you have made a friend of this dog.
+105 [?] You earn 550 experience points for befriending the dog.
+106 [?] You earn 335 experience points for defeating the dog and letting Phil back into his house.
+107 [?] You earn 35 experience points for killing the dog.
+150 [?] This wiry dog has a patchy coat and a wary gaze, but its movements are sharp and deliberate.
+### demodoor | Refrigerator = Холодильник | пол по прототипу: ?
+100 [D] You successfully unlock the refrigerator.
+101 [D] You are having trouble with this lock.
+102 [D] It is closed and locked.
+103 [D] It is open.
+104 [D] It is closed.
+105 [D] The refrigerator is locked.
+106 [D] That does nothing.
+107 [D] It is already unlocked.
+108 [D] You see a refrigerator.
+109 [D] There's a broken pick jammed deep in the lock.
+### demofool | Fool = Дурак | пол по прототипу: ?
+100 [D] You see a ganger.
+101 [D] You see a Fool.
+102 [?] They call us Fools, but you's just stupid for showing up here.
+103 [?] You gonna start something with us?
+104 [?] This ain't your place.
+105 [?] Don't think you can come walking in here and start something.
+106 [?] Watch out, or you can end up in a crypt, Crypt.
+107 [?] Yeah, we gonna work those Crypts.
+108 [?] Scrapheap ain't gonna be the same without those Crypts. It's gonna be ours!
+109 [?] Ha ha ha! Ha ha ha ha!
+110 [?] Fools! Fools! Fools! Yeah!
+111 [?] Didja hear the one about the chicken and the foxhole?
+112 [?] Be cool.
+113 [?] He who laughs last, laughs last.
+114 [?] Life's a joke, yuk it up.
+115 [?] If it wasn't for them Crypts, we would rule this town. Or at least kick Lenny in the crotch.
+116 [?] Be a fool.
+117 [?] You think that puny leather will save you from Baka?
+118 [?] What happened? Your mom drop you on your head at birth?
+119 [?] If I were that ugly, I'd kill myself.
+120 [?] You Crypts look like you just came out of one.
+121 [?] Only a fool would try something that stupid. Oh, wait, I am a Fool.
+150 [+/D] You see a crazed looking woman
+151 [+/D] You see a crazed looking man
+152 [+/D] seemingly laughing at nothing.
+153 [+/D] with black paint slashed across their eyes.
+154 [+/D] reciting a joke... or a threat?
+155 [+/D] clad in metal armor.
+201 [+/F] You're no match for us!
+203 [+/F] You Crypts don't have a chance.
+204 [+/F] Do you like pain?
+205 [+/F] I'm going to enjoy this.
+206 [+/F] You shall die scum!
+207 [+/F] It's pay back time.
+208 [+/F] Are you ready for some pain?
+209 [+/F] The only thing stupider than you is Rayze.
+210 [+/F] I guess afterbirth can live a little while.
+211 [+/F] The Crypts shall be buried once more!
+212 [+/F] Perish scum!
+213 [+/F] Who said you could come out of your graves? Return!
+214 [+/F] Thy lowly ways shall be eradicated from the earth!
+215 [+/F] Only Fools have true knowledge to rule Scrapheap.
+216 [+/F] Begone gut slime of a three legged chicken!
+217 [+/F] What happened to you? You momma drop you on your head at birth?
+218 [+/F] I'm gonna take you apart like a cheap watch.
+219 [+/F] I'm gonna give you such a walloping.
+### demogen | Generator = Генератор | пол по прототипу: ?
+100 [D] The power generator has been sabotaged. It no longer functions.
+101 [D] You see a power generator. It is the only source of power in Scrapheap.
+102 [D] You clip some wires on the transformer. The power generator no longer functions.
+103 [D] The cutters are of no further use.
+104 [D] That item is useless on the generator.
+105 [D] You notice nothing in particular about the generator.
+106 [D] The generator itself looks fairly tamper-proof; however you notice a set of wires between the transformer and the generator.
+107 [D] You cannot see anything special about this large generator.
+108 [D] You can determine nothing further about the generator.
+109 [D] The wires could be repaired, but it may take a while, and there is no guarantee of success.
+110 [D] You cannot see anything special about the damaged generator.
+111 [D] You are unable to perform any further repair.
+112 [D] There is no need to repair the power generator. It is functioning perfectly.
+113 [D] You are unable to repair the functioning generator.
+114 [D] It takes several hours, but you fix the power generator. With the power restored, and the gangs gone, the townspeople are grateful. They give you some valuable information. Your task in Scrapheap is done.
+115 [D] You cannot fix the generator. The people of Scrapheap will lead a poorer life without their power; but with the gangs gone, at least they will have a life. Your task in Scrapheap is done.
+116 [D] Further tampering with the generator yields nothing.
+117 [D] That skill has no effect on the generator.
+118 [D] The generator is already running.
+119 [D] You are unable to start the generator, because it is broken.
+### demopeas | Peasant = Крестьянин | пол по прототипу: ?
+100 [D] You see a peasant.
+101 [?] Oh, yeah, big man running from a scary dog. Phil, you sure showed it. Yep, you sure did.
+102 [?] What are you doing, Phil? You're checking the tread on those sneakers, aren't you?
+103 [?] Man, that dog looks hungry. It sure wants to eat you alive, Phil.
+104 [F] That might be a little overkill for a poor defenseless animal, don'cha think?
+105 [+/F] That sure is a nice pooch you have there.
+106 [F] I'm sure Phil would appreciate it if you were to get rid of his dog.
+107 [+/F] Thanks for dealing with that dog.
+108 [F] That might be a little overkill, don'cha think?
+150 [D] A peasant, unimposing, dirty and frail - a common sight in the Wasteland.
+### demophil | Phil = Фил | пол по прототипу: ?
+100 [D] You see a peasant.
+101 [D] You see Phil.
+102 [+/F] It ain't my dog!
+103 [+/F] Damn right, shoot that beast!
+104 [+/F] I wouldn't trust that beast, if I was you. That thing is a killer.
+105 [?] Mister,
+106 [?] Ma'am,
+107 [+/N] I would be really happy if you were to get rid of that damn dog.
+108 [P] Why?
+109 [P] Nah, I only deal with important stuff.
+110 [P] Where did it come from?
+111 [Pd] Hnnn.
+112 [N] Mebbe you can talk it to death.
+113 [N] It won't let us back into our house, that's why.
+114 [P] Okay.
+115 [P] Isn't it your dog?
+116 [N] It was the "pet" of a traveler. When the traveler died, this damn dog just plopped its furry ass down on my doorstep and wouldn't leave. It's been there for days.
+117 [P] Oh.
+118 [P] Who was this traveler?
+119 [P] What did the traveler look like?
+120 [N] I don't know. Some guy. He came from the east, he said. Like anyone could get past the deadlands to the east. He ran afoul of Gizmo, trying to interfere with Gizmo's business. So, Gizmo had a couple of boys beat him up and throw him from the casino roof. The traveler broke his damn fool neck and died. The dog was pissed.
+121 [P] [END]
+123 [N] Oh, the guy was tall, dark-haired with a little graying around the edges. He was dressed all in black leather, like that's a good idea in the desert, and carried a shotgun. He had some funny accent. The dog was his constant companion, followed him everywhere.
+125 [P] Appreciate the gossip.
+126 [+/F] I hate that dog.
+127 [+/F] Thanks for your help.
+128 [?] You get 50 experience points.
+150 [D] His face is red with a notable widow's peak, despite his armor, he's quite unnasuming.
+### dolores |  =  | пол по прототипу: ж
+100 [D] You see a striking woman in black at a candlelit booth.
+102 [D] You see a woman in a black gown laying out painted cards. She sings with the band.
+110 [N] Sit, stranger. They call me Dolores. I sing for the Club and I read for anyone with the coin and the nerve. The cards don't lie. People do. Shall I turn one for you?
+111 [P] I'd like a reading. [30 caps]
+112 [P] There's more than a tune in those songs of yours, isn't there?
+113 [P] Hm, maybe later. Thanks. [Leave.]
+114 [N] Short of coin? Truth's cheap, but it isn't free. Come back when your purse is heavier than your curiosity.
+115 [N] [She taps the last card and reads it: a road gone bad, a name worth chasing, a caravan that won't arrive.] The cards favor the ones who listen. Mind that road. And mind who you tell I told you.
+116 [P] [Back]
+117 [N] Sharp eyes. Yes. A song can go where a letter can't. Past checkpoints. Past ears that shouldn't hear. A verse changed here, a name sung there, and a woman running for her life three towns over knows which way is safe. // I sing the news to the people the wasteland's decided to bury. Now you know. Keep it to yourself, and we'll get along fine.
+118 [P] [Nod.] [Leave.]
+119 [N] Cold feet? The cards will keep.
+120 [Pd] Me want card magic!
+122 [N] The one who listens. Sit. Ask, or just stay a while. The next verse is for someone who needs it.
+900 [Pd] Me go now.
+7100 [P] Fortune-telling is a racket for suckers.
+7101 [N] A racket? Then sit down, sucker. The cards don't care what you believe. They only care that you paid.
+### door | Door = Дверь | пол по прототипу: ?
+100 [?] You see a wooden door.
+101 [D] You see a metal door.
+102 [D] You see a sturdy door with a lock (which can be picked with\nlockpicks) and a highly explosive trap in the doorframe, which\nyou may be able to pry open.
+103 [D] You see a sturdy door with a lock on it and a highly\nexplosive trap in the doorframe, which you may be able to\npry open.
+104 [D] You see a sturdy door with no apparent locking device and\na highly explosive trap in the doorframe, which you may be able\nto pry open.
+105 [D] You see a sturdy door with an old, rusty lock and a highly\nexplosive trap in the doorframe, which you may be able to pry\nopen.
+106 [D] You see a sturdy door with a lock (which can be picked with\nlockpicks) and a trap in the doorframe, which you may be able to\npry open.
+107 [D] You see a sturdy door with a lock on it and a trap in\nthe doorframe, which you may be able to pry open.
+108 [D] You see a sturdy door with no apparent locking device and\na trap in the doorframe, which you may be able to pry open.
+109 [D] You see a sturdy door with an old, rusty lock and a trap\nin the doorframe, which you may be able to pry open.
+110 [D] You see a sturdy door with a lock (which can be picked with\nlockpicks) and a cut wire in the doorframe, which you may be\nable to pry open.
+111 [D] You see a sturdy door with a lock on it and a severed wire\nin the doorframe, which you may be able to pry open.
+112 [D] You see a sturdy door with no apparent locking device and\na severed wire in the doorframe, which you may be able to pry\nopen.
+113 [D] You see a sturdy door with an old, rusty lock and a cut\nwire in the doorframe, which you may be able to pry open.
+114 [D] You see a sturdy door with a lock (which can be picked with\nlockpicks), which you may be able to pry open.
+115 [D] You see a sturdy door with a lock on it, which you may be\nable to pry open.
+116 [D] You see a sturdy door with no apparent locking device,\nwhich you may be able to pry open.
+117 [D] You see a sturdy door with an old, rusty lock, which\nyou may be able to pry open.
+118 [D] You see a sturdy door with a lock (which can be picked with\nlockpicks) and a highly explosive trap in the doorframe.
+119 [D] You see a sturdy door with a lock on it and a highly\nexplosive trap in the doorframe.
+120 [D] You see a sturdy door with no apparent locking device and\na highly explosive trap in the doorframe.
+121 [D] You see a sturdy door with an old, rusty lock and a highly\nexplosive trap in the doorframe.
+122 [D] You see a sturdy door with a lock (which can be picked with\nlockpicks) and a trap in the doorframe.
+123 [D] You see a sturdy door with a lock on it and a trap in\nthe doorframe.
+124 [D] You see a sturdy door with no apparent locking device and\na trap in the doorframe.
+125 [D] You see a sturdy door with an old, rusty lock and a trap\nin the doorframe.
+126 [D] You see a sturdy door with a lock (which can be picked with\nlockpicks) and a cut wire in the doorframe.
+127 [D] You see a sturdy door with a lock on it and a severed wire\nin the doorframe.
+128 [D] You see a sturdy door with no apparent locking device and\na severed wire in the doorframe.
+129 [D] You see a sturdy door with an old, rusty lock and a cut\nwire in the doorframe.
+130 [D] You see a sturdy door with a lock (which can be picked with\nlockpicks) on it.
+131 [D] You see a sturdy door with a lock on it.
+132 [D] You see a sturdy door with no apparent locking device.
+133 [D] You see a sturdy door with an old, rusty lock.
+134 [D] You see a damaged door with a lock (which can be picked with\nlockpicks) and a highly explosive trap in the doorframe.
+135 [D] You see a damaged door with a lock on it and a highly\nexplosive trap in the doorframe.
+136 [D] You see a damaged door with no apparent locking device and\na highly explosive trap in the doorframe.
+137 [D] You see a damaged door with an old, rusty lock and a highly\nexplosive trap in the doorframe.
+138 [D] You see a damaged door with a lock (which can be picked with\nlockpicks) and a trap in the doorframe.
+139 [D] You see a damaged door with a lock on it and a trap in\nthe doorframe.
+140 [D] You see a damaged door with no apparent locking device and\na trap in the doorframe.
+141 [D] You see a damaged door with an old, rusty lock and a trap\nin the doorframe.
+142 [D] You see a damaged door with a lock (which can be picked with\nlockpicks) and a cut wire in the doorframe.
+143 [D] You see a damaged door with a lock on it and a severed wire\nin the doorframe.
+144 [D] You see a damaged door with no apparent locking device and\na severed wire in the doorframe.
+145 [D] You see a damaged door with an old, rusty lock and a cut\nwire in the doorframe.
+146 [D] You see a damaged door with a lock (which can be picked with\nlockpicks).
+147 [D] You see a damaged door with a lock on it.
+148 [D] You see a damaged door with no apparent locking device.
+149 [D] You see a damaged door with an old, rusty lock.
+150 [D] You see an old door with a lock (which can be picked with\nlockpicks) and a highly explosive trap in the doorframe.
+151 [D] You see an old door with a lock on it and a highly\nexplosive trap in the doorframe.
+152 [D] You see an old door with no apparent locking device and\na highly explosive trap in the doorframe.
+153 [D] You see an old door with an old, rusty lock and a highly\nexplosive trap in the doorframe.
+154 [D] You see an old door with a lock (which can be picked with\nlockpicks) and a trap in the doorframe.
+155 [D] You see an old door with a lock on it and a trap in\nthe doorframe.
+156 [D] You see an old door with no apparent locking device and\na trap in the doorframe.
+157 [D] You see an old door with an old, rusty lock and a trap\nin the doorframe.
+158 [D] You see an old door with a lock (which can be picked with\nlockpicks) and a cut wire in the doorframe.
+159 [D] You see an old door with a lock on it and a severed wire\nin the doorframe.
+160 [D] You see an old door with no apparent locking device and\na severed wire in the doorframe.
+161 [D] You see an old door with an old, rusty lock and a cut\nwire in the doorframe.
+162 [D] You see an old door with a lock (which can be picked with\nlockpicks).
+163 [D] You see an old door with a lock on it.
+164 [D] You see an old door with no apparent locking device.
+165 [D] You see an old door with an old, rusty lock.
+166 [+/D] You set off the trap and were hit for
+167 [+/D] points of damage.
+168 [+/D] sets off the trap and was hit for
+170 [D] You deftly pick the lock on the door.
+171 [D] Your lack of skill has jammed the lock on this door.
+172 [D] You fail to pick the lock on this door.
+189 [D] You deftly lock the door.
+190 [D] You fail to lock the door.
+194 [D] You find a trap on the door.
+195 [D] You fail to find any traps on the door.
+196 [D] You skillfully disarm the trap.
+198 [?] You fail to disarm the trap.
+173 [+/D] deftly picks the lock on the door.
+174 [+/D] 's lack of skill has jammed the lock on this door.
+175 [+/D] failed to pick the lock on this door.
+191 [+/D] deftly locks the door.
+192 [+/D] failed to lock the door.
+199 [D] finds a trap on the door.
+200 [+/D] fails to find any traps on the door.
+201 [+/D] skillfully disarms the trap.
+202 [+/D] fails to disarm the trap.
+176 [D] You bust the lock off the door.
+177 [?] You strain your back while trying to bust the lock and\ntake a point of damage.
+178 [+/D] You strain your back while trying to bust the lock and\ntake
+180 [D] You are too weak to bust the lock.
+181 [D] busts the lock off the door.
+182 [?] strains his back while trying to bust the lock and takes\na point of damage.
+183 [+/D] strains his back while trying to bust the lock and takes
+185 [D] is too weak to bust the lock.
+186 [?] strains her back while trying to bust the lock and takes\na point of damage.
+187 [+/D] strains her back while trying to bust the lock and takes
+193 [D] That doesn't even put a scratch on the door.
+203 [D] The door appears to be locked.
+204 [D] You notice a trap in the door jam.
+205 [D] notices a trap in the door jam.
+206 [D] You are unable to place a trap on this door, because\nthe door is open.
+207 [+/D] is unable to place a trap on this door, because the\ndoor is open.
+208 [D] You skillfully set a trap in the door frame.
+209 [D] You fail to properly set the trap in the door frame.
+210 [+/D] skillfully sets a trap in the door frame.
+211 [+/D] fails to properly set the trap in the door frame.
+300 [D] You unlock the door.
+301 [D] You lock the door.
+302 [?] You are unable to lock this door while it is open.
+303 [?] That key does not fit in this lock.
+320 [?] There's no way to lock this door.
+330 [?] This door is jammed open.
+417 [?] You see a sturdy door which you may be able to pry open.
+500 [?] This door is too heavy to pry open.
+501 [?] Looks like you need to get the generator working first.
+502 [?] You see: Elevator door.
+503 [?] Looks like you need an electric device to open this lock.
+30000 [?] The inner airlock door must be sealed before this outer door can be opened to space.
+30001 [?] You key in the access codes. The lock disengages with a heavy clunk.
+30002 [D] Holding your breath, you slip through the airlock and seal it behind you -- unseen.
+30007 [?] You see the outer door of an airlock. Beyond it is open space.
+30003 [?] The airlock seals behind you and hisses full of pressure. Fine jets of decontamination mist stab down from the seams -- cold, stinging, thorough -- and hold you there for a long five-count. Then a light blinks from red to green. Cleared for entry.
+30004 [?] The second charge blows the silo bay's hull wide open. In an instant the world becomes a shrieking gale of escaping air -- papers, tools, loose gear, and then YOU, torn off your feet and dragged toward a ragged hole full of cold stars. There is nothing to hold on to. The black reaches in and takes you.
+30005 [?] The blast cracks and blackens the hull plating around the door, but the reinforced silo bay holds. It would take more than that to breach it -- and if you DO breach it, you'd better not be standing here.
+30006 [?] A crowbar is no use against this lock.
+### dram |  =  | пол по прототипу: м
+100 [D] You see a wiry, twitchy man with chem-stained fingers.
+102 [D] You see a jittery man with needle-marked arms. He sips from unlabeled vials beside his still.
+110 [N] New face! New *face*. Heard the fort was filling up, so I followed the smell of caps and desperation. That's where a chemist eats, friend. Dram. I cook, I cure, I distill, and... (he knocks back another vial)... oh, shit, that's a *bad* one, that's... whoof. I test everything myself, see. Every batch. What d'you need?
+111 [P] What do you make, exactly?
+112 [P] Hey. You alright, Dram? You're shaking.
+113 [P] Uh, never mind. [Leave.]
+114 [N] Ah, booze that won't blind you, mostly. Stims when I can get the makings. Somethin' for the shakes, somethin' for the sleep, somethin' for the *other* thing. And I'll taste any mystery jar you drag in and tell you what it does, assumin' it doesn't tell *me* first. Get this still properly stocked and the fort'll never go dry or bleed out.
+115 [N] Shaking? Ha. Always shaking. Price of the trade. Somebody's gotta swallow the first sip so nobody else has to. I'm *fine*. I'm always fine. Right up until I'm not.
+116 [P] Can you patch me up? [150 caps]
+131 [N] You? Hell, you're fine, friend. Nothing on you a drink wouldn't fix, and the drink I'll sell you cheaper. Come back when you're actually bleeding.
+132 [N] Hundred and fifty caps, and I count a good deal less than that on you. I patch, I don't donate. A man's got to buy his own damn ingredients. Come back with coin.
+133 [N] There. Bones set, holes closed, and only a little of what I used will give you dreams. Try not to need me again too soon, though we both know you will.
+134 [P] Dram. You and my wife. You spend an awful lot of hours at that still together.
+135 [N] Xian? Oh... oh, she's... do you have any *idea* what she is? She looked at my reduction column for ten seconds an' found a flaw I'd chased for a *month*. A mind like that, out here, in the *dirt*... I mean. She's, uh. She's a good colleague. Very. We just talk. About the work. Mostly the work. You should. Ask her yourself. Yeah.
+136 [P] Dram. Stay the hell away from Xian.
+137 [N] Okay. Okay okay okay. I hear you. Loud. I never... look, I never *laid* a finger, I swear on the still, I just... she's the only person at this fort who understands half of what I say, an' a fella gets... what the hell do you want from me? Name it. I test poisons on myself for a livin', I'm not lookin' to add a jealous husband to the menu.
+138 [P] Here. Caps. Move your still to the far end of the fort. Take the hint.
+139 [P] Keep your distance, chem-cook. Last warning.
+140 [P] Words won't fix this. On your feet.
+141 [N] [He counts the caps and is already stacking flasks.] Done, done, moved, gone, you won't see me near her bench again, I'll haul the rig across the square tonight. Smart. Everybody breathes. Thank you. I like breathing.
+142 [N] Buy me off? Friend, you couldn't... well. You *could*, but not with what's in that pocket. Come back when the purse is heavier, or don't, and we'll both just... sweat about it.
+143 [N] Yep. *Yep*. Distance. All the distance. I'm basically a rumor already, you'll forget I exist. No trouble. Please. So much no trouble.
+144 [N] Yeah? I don't fight fair, husband. I fight like something that tests acid on its own skin for fun. Your damn funeral. Come on then.
+145 [P] About you and Xian. Now that it's settled...
+146 [N] Yeah. Yeah, we're... it's handled, I keep to my side of the square. She's a hell of a mind an' I was a lonely idiot, an' that's the sad chemistry of it. No hard feelings. I'll stick to poisons. Poisons never look at me like I disappointed 'em.
+300 [N] H-hello, hello. You're a simple one, aren't you, yes. That's fine, that's fine, simple's honest, I always say. You hurt anywhere? Bleeding, aching, broke? Old Dram can patch a hurt right up. Costs a few shiny caps, mind. But I'll fix you good.
+301 [Pd] Me got owie. You fix owie?
+302 [Pd] Bye.
+303 [N] No shiny, no medicine. You come back with a few caps when you're hurting and I'll see you right.
+304 [N] There. All patched, good as I can make you. Try not to go breaking yourself again too soon, eh? Off you go, off you go.
+7100 [P] I'm not drinking anything you cooked.
+7101 [P] You're a junkie with a still.
+7102 [N] Junkie! No, no. A junkie *needs* it. I just... need it for the work. Big difference. Huge. Ask me again when I stop shaking.
+### dt3dog |  =  | пол по прототипу: ?
+100 [F] [Three heads lift from the bones at once. Three sets of eyes find you.]
+101 [F] [The three-headed dog from the Dogtown ruins. It has found you out here.]
+110 [F] *HOOOWL*
+111 [D] All three heads howl at once. Out in the ruins, the pack answers.
+120 [D] The ward hall stinks of dog, but nothing moves. Gnawed bones, a bed of rags trampled flat. Whatever lived here has fled the tone.
+130 [D] The last of its three heads goes still. Out in the ruins, the barking falters.
+### dtanton |  =  | пол по прототипу: ?
+100 [D] You see a big man with a foul sneer. Armed salvagers flank him.
+101 [D] You see Anton, the rival salvagers' boss.
+102 [D] He's a graying bruiser with bored eyes. His crew looks at you like lunch.
+1 [?] What the shit is this? You lost?
+29310 [N] Heard about you. Word is this shithole can't stand the sight of you. My kind of stranger. Talk, then.
+29311 [N] Oh, I know you. Dogtown's little darling, struttin' around like the place owes you somethin'. It don't, and neither do I. Start talkin' before my boys get bored.
+29312 [N] Shit! *You're* the one they talk about, the devil the wasteland loses sleep over. Anybody that mean's earned a hearin'. Talk.
+29313 [N] Heard your name on the wind, and it ain't a soft one. Good. Soft don't last out here. What d'you want?
+29314 [N] Oh, I know you. The wasteland's little hero, saves the orphans, frees the slaves, makes the rest of us look bad. You've got a lot of nerve, draggin' that shiny halo into *my* house. Talk fast, hero, 'fore my boys get curious how holy you bleed.
+7 [?] Ha! Hahaha! What, you think we're with Porter? Oh, you poor stupid bastard, you really have no idea.
+13 [N] Ha! Hahaha! What, you think we're with Porter? Oh, you poor stupid bitch, you really have no idea.
+15 [N] Oh, you're not going *anywhere*.
+6 [?] Boys? I want this asshole dead. I want his body stripped. I want his head up over our front door so Porter doesn't think to send any more stupid cunts wandering into our hideout. [The rival salvagers attack!]
+9 [?] Boys? I want this asshole dead. I want her body stripped. I want her head up over our front door so Porter doesn't think to send any more stupid cunts wandering into our hideout. [The rival salvagers attack!]
+23 [N] The...what the shit are you supposed to be?
+25 [N] Woah, woah, boys - where do you think you're all going? You think this tin-can asshole's anything to be afraid of? It's just a few sheets of metal nailed together. It probably doesn't even *work*.
+27 [N] Now, what we're going to do is, we're going to pry it open, and we'll find something soft and fleshy inside that *bleeds* real good. [The rival salvagers attack!]
+10 [N] The shit is this? You lost?
+12 [N] No, I'm not a fucking greet - forget it. Would somebody please shoot this stupid asshole for me? [The rival salvagers attack!]
+18 [N] What d'you mean, buh? That's not even a word. What the hell are you talking about?
+20 [N] The - how the fuck did you get here, crossing a goddamn desert, running through a city filled with vicious hounds, through countless fucking perils, when you can't even fucking speak?
+22 [N] I just - forget it. Would somebody please shoot this stupid asshole for me? [The rival salvagers attack!]
+28 [?] I'll pickle your goddamn eyeballs and wear them round my neck.
+29 [?] Hear the dogs? You hear them? They're howling 'cause they know they're about to get fed!
+30 [?] You...aargh...shit. You'll pay for that.
+31 [?] Better part of valor, and all that.
+2 [?] It's good to see there's still some salvagers around on this side of the city. I just came from Porter's camp. How're you guys doing?
+3 [?] Er...I think I am, yeah. Don't worry, I'll see myself out.
+5 [?] You look as if you're spoiling for a fight. Well...you found one.
+11 [Pd] Yah, me lost. You greeter? I looking for merchant.
+17 [Pd] Buh?
+19 [Pd] Uh-huh. Wuh! Wuh!
+21 [Pd] Muh.
+500 [P] [Continue]
+501 [P/Pd] [Attack.]
+900 [Pd] Okay. Bye.
+40 [N] Business? Huh. You're not NCR, and you're not one of Porter's whipped dogs come to preach. So talk fast, before I get bored.
+41 [N] Hah! A freelancer. A body with some *sense* in it, for once. Fine. You bring me what you claw out of those ruins, I pay better than Porter's tin cup and I don't ask where it came from. You and me, we're in business. Name's Anton.
+42 [N] Back again. You got salvage, or you got talk? One of 'em I've got time for.
+43 [N] Your tin soldiers pay on the nail, I'll give 'em that much. You did all right by us, wastelander. Didn't think you had it in you.
+44 [N] The good stuff comes to me, quiet, like we said. The Brotherhood can paw through the busted scrap and thank us for it.
+45 [N] Word traveling my way says you've been drinking with the men in the metal suits. Talking *contracts*. That better be a lie, friend, for your sake, and your teeth.
+46 [N] Let's see your goods, then. And don't waste my time with dog-chewed crap.
+47 [N] The Brotherhood, eh. ...Regular coin. Enough that I'd never have to fence a laser to some Legion middleman just to keep my boys fed. Ha! And I've no love for arming Caesar's dogs. I ran from those bastards halfway across a continent. Aye. All right. They get my high-tech finds, at a fair count, and we're square with your tin men.
+48 [N] Now *that's* thinking, freelancer. Let the knights have the busted toasters and feel holy about it. The cream, the real Old-World cream, comes to me. You take your cut off the top. Our little secret.
+50 [P] Hold your fire. I'm not here for blood. I've got a proposition. Let's do business instead.
+51 [P] Coin talks louder than powder. A buyer who doesn't care where the salvage came from is worth more to you alive than another corpse.
+52 [P] I dig, you buy. I've got salvage to move and you've got the buyers. Simple as that.
+53 [P] Nothing. Forget it.
+54 [P] Let's trade.
+55 [P] The Brotherhood wants the high-tech you're pulling out of these ruins. Come into their deal, a fair, regular price. You'd never again have to fence the dangerous stuff to whoever's got the caps, Legion slavers included.
+56 [P] The Brotherhood thinks they're getting the salvagers' best finds. Sell the cool tech to me on the quiet instead. Let the knights have the scrap.
+57 [P] Just passing through.
+60 [N] Ask, then. Don't mean I'll answer.
+61 [N] Oh, the Midwest. Home of the big radioactive cyclones... and Caesar's dogs, and I'll take the cyclones. Ran west to make a life somewhere no man in a red skirt gets to tell me whose boot to lick. Ha. Fat lot of good it did me. His slavers are camped not a mile from where you're standing, waiting out the storms so they can crawl home. Small damn world, ain't it.
+62 [N] My boys? Old raiders, the lot of 'em. Got tired of taking a living off whatever poor fool crossed the road, so we drifted here to dig it out of the dirt instead. Honest work, near enough. // But this end of town's picked clean, and a man can only promise 'em the next big haul so many times. One of these mornings I'll wake and they'll be gone, thrown in with some tribe, or off chasing that 'real civilization' they won't shut up about.
+63 [N] Oh, we raise a little hell. Mark our patch and break the hand that reaches over the line, sure. But we don't run folk down for sport, and we don't string ghouls up for a laugh like some I could name. // I did my share of that when I was young and stupid and thought it made me a big man. Man gets old, he just wants his patch of dirt and to be left the hell alone on it.
+64 [P] Uh, mind if I ask you something?
+65 [P] Where are you from, anyway?
+66 [P] Your boys look worn out.
+67 [P] You don't hunt people down like other raiders I've met.
+68 [P] Never mind.
+29290 [P] There's more money in chemistry than in scrap. Put me on it.
+29291 [N] Well, shit. A cook. You know I've got buyers from here to the Legion camp screaming for product and nobody who can make it worth a damn. You and me are going to get along fine.
+29292 [N] Ha! Chemistry. Listen to this one. ...Got a point, though. Scrap's chickenfeed. Somebody who can cook could move real weight through my crew. You got the hands for it, there's coin in it, and I don't ask what a batch does before I sell it.
+29293 [P] Let me cook and push a batch through your crew.
+29294 [P] Let's settle my cut first.
+29295 [P] I've got a whole shipment to move.
+29296 [P] Eh, never mind.
+29297 [N] Now *that's* a batch. Clean, strong, and the buyers came back begging. My boys haven't smiled like this in a season. Here's your cut, cook, and there's more where that came from.
+29298 [N] Solid work. Moved the lot, no complaints, no bodies. That's how you build a trade. Your share.
+29299 [N] The hell did you cook? Batch turned, and one of my boys is green to the gills for sampling it. Word gets around a cook that poisons the crew, and it ain't good for either of us. Wash up. That one cost you.
+29300 [N] Easy, cook. The crew's run as much as we can move for one day. Flood it harder than this and the price craters and the law starts sniffing. Come back tomorrow.
+29301 [N] Yeah, slow trade today. Buyers were skittish, half of 'em short on caps. You moved a little. Better'n nothing.
+29302 [N] A bigger cut? To a cook I've barely watched work? Move some weight for me first, then come talk numbers, freelancer.
+29303 [+/N] Fine. I'll bump you
+29304 [+/N] percent on the next run. Don't make me regret being generous.
+29305 [N] You... you moved the *whole* load. Flooded the damn district and had 'em fighting over the last of it. A town's going to wake up sick tomorrow, and we're going to wake up rich. Take your Kingpin's share. Christ. Remind me never to cross you.
+29306 [N] Cold day out there. Buyers smelled how much you were carrying and sat on their caps, waiting you out. You cleared it, barely, and cheap. Some you win.
+29307 [N] Shit, the market *walked* on us. Word got out, the price bottomed, and the shipment moved for pocket lint. Your stake's gone and your name took the hit for it. That's the game, cook.
+29308 [N] You want to move a shipment that size, you front the caps for the product first. Come back when you're carrying real money.
+29309 [N] One shipment a day, cook. Push another this quick and you'll knock the bottom out of your own damn price. Let the streets dry out and come back tomorrow.
+7500 [Pd] Me trade stuff!
+7100 [P] I don't talk fast for raider trash.
+7101 [N] Ha! Raider trash. My boys'll want that painted on the door. Still waiting, though. Talk.
+7102 [P] Trade with you? I'd catch something.
+7103 [P] Cheap bastard.
+7104 [N] Cheap *and* breathing, cook. Both on purpose. Cook me something worth bragging about and we'll see who's cheap.

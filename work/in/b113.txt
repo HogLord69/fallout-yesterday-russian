@@ -1,0 +1,415 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Beatrice=Беатрис; Blood=Кровь; Chrissy=Крисси; City=Город; Claim Jumper=Захватчик участков; Clean=Чист; Don't=Не пасс; Eugene=Юджин; Even=Чёт; Fire=Огонь; Frank=Фрэнк; Good=Хорош; Hecate=Геката; Kitzer=Китцер; Kurisu=Курису; Kyrna=Кирна; Laser Turret=Лазерная турель; Leave=Выйти; Machine=Машина; Mark=Марк; May=Май; Men=Мужчины; Mine=Шахта; More=Далее; None=Нет; Pass=Пасс; People=Люди; Pete the Machine=Пит «Машина»; Rest=Отдых; Still=Самогонный аппарат; The=Автомобиль; Watch=Часы; Well=Колодец; Widowmaker Pass=Перевал Вдоводела; You=Вы; Zack=Зак; Zita=Зита
+### mbtribal | Tribal Trader = Торговец из племени | пол по прототипу: ?
+100 [D] You see a friendly tribal.
+102 [D] The tribal smiles at you.
+200 [N] [As you approach, a tribal trader comes from the east, offering goods for trade.]
+201 [P] [Engage in trade with the tribal trader]
+202 [P] [Politely decline, indicating you're not interested]
+203 [P] Hands up, primitive. This is a robbery!
+204 [Pd] Hand up, primi-tive. Me rob you!
+230 [N] [The tribal trader greets you and continues along the path.]
+231 [P] [END]
+300 [+/F] A sky-demon walks among us! The Brothers in steel must hear of this.
+301 [?] *grips a crude spear and stares up at the giant*
+302 [?] The old ones spoke of your kind. None of it was kind.
+305 [+/F] The rot-that-walks. The glow marked you and would not let you rest.
+306 [?] *makes a sign against the walking dead*
+307 [?] Even the Brothers fear the glow. Keep it far from our fires.
+310 [+/F] Hm. You lead a sky-demon on a tether? You are either great or mad.
+311 [?] *everyone in camp watches the giant, spears half-raised*
+312 [?] Keep that thing from the children and the steel-shrine.
+313 [+/F] A thinking-metal follows you! The Brothers pay well for such things.
+314 [?] *stares in open awe at the walking machine*
+315 [+/F] A good hunting-beast at your heel. The spirits smile on you.
+316 [?] Fine dog. Ours died in the last bad-water season.
+320 [+/F] So young to walk far from your kin-fire. Brave, little wanderer.
+321 [?] A cub with a warrior's road ahead. May you live to grow old.
+322 [+/F] Grey-hair. You have out-walked the wastes. The elders will trade words with you.
+323 [?] You carry many cold-seasons. That is wisdom, or great luck.
+330 [+/F] A woman who walks as a hunter walks. The old mothers were strong so.
+331 [?] *nods to you, one traveler to another*
+332 [+/F] A stranger with a warrior's hands. We have seen such come and go.
+333 [?] *keeps you in sight until you pass the fire*
+340 [+/F] The elders say fire-spears flew from the sky-house, an' somebody up there turned most of them aside.
+341 [?] The sky-demon war is over. The Brothers in steel speak of it in their bunker with long faces.
+342 [?] Fire fell on far-off camps, the traders say. The spirits took many. We burn sweetgrass for them.
+345 [F] [Makes the strongest ward-sign they know, twice.]
+346 [F] The spirits shine on this one. Touch their shadow for luck.
+347 [F] The elders said you are not welcome at our fires. The elders are right.
+348 [F] Sit at any fire you like, friend of the tribe. The best cut is yours.
+370 [F] Blood-smell on you. The spirits circle the wounded.
+371 [F] Bad venom in you. Chew this root, or don't, but don't die on our ground.
+372 [F] The sky-sickness marks you. Stay downwind of the little ones.
+373 [F] Spirit-water walks your legs for you. Sit, before it drops you.
+374 [F] A limb hangs dead on you. The tribe knows bone-setting, if you ask it.
+375 [F] One of your pack bleeds. A wounded companion draws the wrong beasts.
+500 [P] I'll run a caravan out of the bunker.
+501 [N] Well, the big fight's done. The wheels turn again, and we've loads that need a good hand on the road. You've got the walk for it. Which way?
+502 [+/P] Hoover Dam: energy cells. ~
+503 [+/P] Circle Junction: electronics. ~
+504 [+/P] New Canaan: medical supplies. ~
+506 [+/P] caps,
+507 [+/P] days,
+508 [+/P] % risk.
+509 [P] Hm, not today. [Back.]
+510 [N] Good. The load's lashed down and the drovers know your word rules out there. Walk it clean and there's pay waiting.
+511 [P] [Head out with the caravan.]
+512 [N] That load's not fit to travel. I'll not send you out on it. Pick another.
+513 [P] Let me look again.
+514 [N] Back so soon? That caravan's still somewhere out in the dust. Come find me when it's had time to reach the buyer and turn for home.
+515 [P] [Step back.]
+516 [N] Crates and hands, all the way through! Here's your pay, and the bunker's thanks.
+517 [N] Back, and lighter than you left. You lost some of the goods, but you brought the people home. Here's your share of what arrived.
+518 [N] Rough road. Most of the load's scattered behind you and the drovers look half-dead. I pay on what came through, and that's thin. Rest before you drop.
+519 [N] Nothing came back. Not the goods, not the hands. The bunker's buried enough of its own. There's no pay for a caravan that never arrived.
+520 [N] Don't. The load came home light and no raider did that. You robbed the folk who trusted you with it. We don't hand goods to a thief twice. Be gone before word spreads.
+521 [P] I'll run another.
+522 [P] Okay, that's all for now. Thanks.
+29090 [N] You come back fast, and nobody is lost, not one man, not one brahmin! The elders will tell this one. Here is your pay, and more on top.
+7100 [P] Haul your own loads. I'm nobody's pack-brahmin.
+7500 [Pd] Me walk caravan for bunker?
+7501 [Pd] No. Me go back.
+7502 [Pd] Me pick other one.
+7503 [Pd] Me walk again!
+7504 [Pd] Me done now.
+### mbturr |  =  | пол по прототипу: ?
+100 [D] This is a highly advanced Laser Turret. It is built using a technology you haven't seen before.
+101 [D] You didn't learn anything new about this turret.
+102 [+/D] 's laser rifle.
+103 [D] The laser rifle is wrecked beyond saving.
+### mcavein |  =  | пол по прототипу: ?
+100 [D] You ease through the shaky stretch a step at a time. The shoring holds. Off to the side, something big shifts in its sleep... and goes still.
+101 [D] The ceiling lets go, but you're already moving. You dive clear of the worst of it.
+102 [D] Too heavy a step, and the shored section comes down on top of you.
+104 [D] An unstable stretch of tunnel, shored with Jack's rigged supports. It does not look like it wants company.
+105 [D] The props are half-rotted and wired to give. One wrong move and it all comes down. Walk it carefully.
+120 [D] The breach is already sealed. Leave it be.
+121 [D] You set the charges the way they were meant to go and touch them off. The roof comes down over the breach in one clean slab. When the dust clears, there's only stone. Bombay Jack would be proud. Or he'd blow something up to celebrate.
+122 [D] Not yet. The shoring won't take a charge set like that. Try it again with the same hands and the roof may come down the wrong way. Jack's logbook, wired to the bulkhead, has his charge sequence.
+123 [D] Half a ton of rock comes down... and it's the wrong half. The bulkhead splits the other way, and out of the black gap behind it the swarm comes pouring, fast as spilled water.
+124 [D] You see a slab of rock and wired charges across the tunnel. The big door, at last.
+125 [D] Old charges are creeping loose, and the works groans under what's behind it. This is a dam, and it's cracking.
+126 [D] You see stone from floor to roof, sealed tight. Whatever's back there stays there.
+127 [D] Too late for that. The bulkhead is split wide open and the nest is loose behind it. No charge in the world puts that back.
+128 [D] What's left of Jack's dam is split rock and a truck-sized gap. The nest is still emptying out.
+129 [D] You see Jack's bulkhead torn open, wire dangling around a black hole.
+140 [N] Jack's bulkhead, and the breach cracking open behind it. His charges are still here, and so is the nest. This is the moment. What do you do?
+141 [P] [Re-lay the charges and seal the breach.]
+142 [P] [Rig it to come down the wrong way. Loose the swarm.]
+143 [N] You set the charges the way Jack meant them and bring the roof down clean over the breach. It's sealed. Moletown is quiet again.
+144 [N] You don't have the plan or the hands for this. Do it wrong and it comes down the wrong way. Jack's logbook is wired to the bulkhead, charge sequence and all. Without it, you'd be setting a charge yourself and gambling.
+145 [N] You rig Jack's own charges to fail instead of hold. Then you walk back up the tunnel, and behind you the dark comes pouring out.
+149 [P] [Leave it.]
+130 [D] You pack the charge and touch it off. It bites, but the shoring shrugs it off. The roof holds, and so does the breach. Set one wrong like that again and the rock may not be so forgiving.
+146 [N] You'd be rigging Jack's charges to fail. Once the dam goes, nothing between here and the open waste stops what comes up after you.
+147 [P] [Do it.]
+148 [P] [Step back from it.]
+131 [D] You see Jack's bulkhead, the only thing between the nest and daylight.
+### mlbed |  =  | пол по прототипу: ?
+100 [D] You wake at night to the boarding house's "respectable" guests come to gut you. You fight them off, and they scatter back to their rooms as if nothing happened. People here want you dead.
+101 [D] You see a lumpy boarding-house cot.
+102 [D] It's a sagging boarding-house cot. The other guests glared at you on the way in.
+103 [D] You sleep... and sometime in the night you get up without waking. You wake at dawn with muddy boots and raw knuckles. You can't remember the hours between. The camp barber has been found strangled in his shop, Motherlode's first murder. The gates are shut. No one leaves until it's solved.
+104 [D] The boarding-house keeper waves your caps away. "Your money's no good in Motherlode, friend. Not after what you done for us. Best bed in the house, such as it is."
+105 [D] The boarding-house keeper waves your caps away. "Doctor's orders. Bed and board's all paid up for you. For good! Come back SOON." The house seems strangely delighted to have you.
+### mlcarvn |  =  | пол по прототипу: м
+100 [D] You see a trail-worn caravan runner.
+102 [D] He's a rangy caravanner with rope-burned palms, smelling of brahmin and dust.
+200 [N] You know what kills this town? Ain't Redding, ain't the gas. It's the *road*. Ore route doubles back through Widowmaker Pass, switchbacks so mean we lose a full day every run and a brahmin a month over the edge. There's *got* to be a straighter line through them damn mountains. Ain't nobody here can read country well enough to find it.
+201 [P] What can you tell me about this route of yours?
+202 [P] Huh. Sounds rough. Good luck with it.
+210 [N] Same story as ever. A day lost in Widowmaker Pass every run, and the runners' pool getting thinner. You come to sympathize or to help?
+211 [P] I read country better than anyone you've met. I'll scout your shortcut.
+212 [P] Just sympathizing. Bye.
+213 [Pd] Bye, mule man.
+220 [N] [A day in the high country: you find a clean line past Widowmaker Pass and cairn it.] [The runner walks your cairns the next morning.] A day and a *half* off the run, and no switchbacks! The runners' pool voted you this before I finished talkin'. Ore's gonna move like it never has.
+221 [P] Thanks. Glad to help the ore roll.
+222 [Pd] Me finded the good path! Follow the little rock piles!
+230 [N] [A day in the high country buys you three dead ends: every line cliffs out above the pass.] No shame in it. That country's been beatin' us for years. Rest up and try again if you've the legs for it.
+231 [P] I'll take another run at it.
+232 [D] You lose your footing on a rock face and take a bad fall.
+240 [N] Runs come in *early* now. Your bench route's the only road anybody takes. First brahmin in months died of old age instead of falling.
+241 [P] Keep them rolling.
+242 [Pd] Moo-moos live long now. Good.
+29001 [D] You scouted a shortcut past Widowmaker Pass for the caravans.
+300 [P] I'll haul a load of ore for you.
+301 [N] Now you're talkin' my language. Ore don't sell sittin' in the yard, and my drovers are too green to keep a load alive past the first canyon. Where'll you run it?
+302 [+/P] Hoover Dam -- ~
+303 [+/P] Circle Junction -- ~
+304 [+/P] Dogtown -- ~
+305 [+/P] caps,
+306 [+/P] days,
+307 [+/P] % risk.
+308 [P] Not today, thanks. [Back.]
+309 [N] Load's on the carts and the damn brahmin are complainin' already. Go on with 'em and keep 'em movin'. There's caps waitin' when you roll that ore back through the gate.
+310 [P] [Head out with the ore.]
+311 [N] Hm. Somethin's fouled up with that load. Can't send you on it right now. Pick another.
+312 [P] Let me look again.
+313 [N] You're back quick. That ore's still somewhere out on the road. Come find me when it's had time to reach the buyer and back.
+314 [P] [Step back.]
+315 [N] Ha! The whole load, right where it oughta be. Clean run. Here's your cut, and the camp's fed another week 'cause of it.
+316 [N] You made it, though you left some ore and maybe some blood on the trail. Here's your cut of what came through.
+317 [N] Rough haul, by the look of what limped in. I pay on what arrives, and that weren't much this trip.
+318 [N] That ain't a caravan, friend, that's a rumor. Ore's gone, drovers with it. No pay for a load that never showed.
+319 [N] Don't. The load came up light and it weren't raiders skimmed it. A hand that robs the camp's own ore don't run another cart for me. Clear off!
+320 [P] I'll haul another.
+321 [P] I think that's all for now.
+900 [Pd] Okay. Bye.
+901 [Pd] Me find better path in the rocks.
+902 [Pd] Rocks win today. Me try again.
+29090 [N] Well, I'll be. Ain't lost a single head, an' you're days ahead. Folks'll be talkin'. Here's yer pay, an' a fat bonus on top.
+7100 [P] Widowmaker Pass? I've dated worse.
+7101 [N] Your dates ain't killed nobody, I'll wager. You ever watch a drover go over the edge at Widowmaker? You want to hear it or not?
+7102 [P] Neither. I came to watch you cry about rocks.
+### mlcase |  =  | пол по прототипу: ?
+110 [D] You break the seal on Cinch's case and pocket the drugs inside.
+200 [N] The case is wired shut, and a lead tag stamped with a crude "C" seals the latch. Break it, and there's no closing it again or hiding that you did.
+201 [P] [Break the seal.]
+202 [P] [Leave it sealed.]
+203 [Pd] [Pull on the shiny wire.]
+204 [Pd] [Leave it alone.]
+210 [N] You twist the wire loose and snap the tag. Inside, packed tight in oily rags, are jet inhalers and a few ampules of psycho. Cinch's product, and yours now.
+211 [P] [Take it.]
+212 [Pd] [Take the pretty stuff.]
+### mlcjmap |  =  | пол по прототипу: ?
+100 [D] You match the inked trails to the land around you. The camp ringed in red sits up in the high rock, a few days off. You mark Motherlode on your map.
+101 [D] The red rings don't tell you anything you don't already know.
+### mlcjmp |  =  | пол по прототипу: м
+100 [D] You see a Claim Jumper.
+102 [D] You see a raider with a claim stake sharpened into a spear.
+### mlfinfo |  =  | пол по прототипу: ж
+100 [D] You see an older woman with a cigarette.
+102 [D] She was handsome once and is still dangerous. Now she's graying behind cigarette smoke.
+200 [N] Motherlode's traitor, huh? Honey, I'm Zita, and I knew that man back when he was just another cutthroat with big ideas. You want the King of the Claim Jumpers. What's it worth to you to be *sure* it's him?
+201 [P] How do I know the King's really Frank?
+202 [P] Never mind.
+210 [N] I already gave you the tell, sugar. Check his collar for the KNG mark. Now leave me to my smoke.
+211 [P] Thanks. Enjoy your smoke.
+220 [N] You're not buying and you're not selling, so what are you? Folks call me Zita. The King came up from the south, is all I'll say to a stranger. The rest costs, and you don't look like you're paying yet.
+221 [P] Forget it, then.
+222 [Pd] [Leave.]
+230 [N] Here it is, then. Men can change their names out here, even their faces. But not the marks God gave 'em. Your King Frank's got a birthmark under his collar, ugly purple thing, shaped near-perfect like three letters. K. N. G. He thinks it's a sign he was born to rule. *snort* Peel down his collar and you'll *know*. Now go do what Motherlode's too gutless to do itself.
+231 [P] Ha. I owe you one.
+232 [P] This camp's a hundred lonely men with wages and nowhere to spend 'em, and I travel with a woman. Seems a waste.
+233 [N] Huh. Ain't heard *that* pitch since Reno. I take a third for arrangin' an' keepin' the boys civil. Rest is yours, less her cut, an' she *gets* a cut. That's how I ran a clean house. But hear me, hon. I don't put a girl to work who don't *want* it. So you go ask her. Her mouth, not yours.
+234 [P] [Put it to her.]
+235 [N] [Come morning Zita pays you your share. "She earned honest an' the boys behaved. I saw to it." Your companion pockets her own cut.]
+236 [N] [She refuses. Zita nods. "There's your answer, hon. An' good on her." She doesn't hand you a single cap.]
+237 [N] [Ashley: "You'd let some... some *stranger*. ...I trusted you." She backs away. Zita puts herself between you. "Easy, girl. Nobody's makin' you do a thing." To you: "...The tender ones you *don't* ask, hon. Shame on you."]
+238 [N] [Xian refuses. Zita holds up both hands. "That's a no in any language, an' a lady's within her rights. Let it lie."]
+239 [N] [Kurisu turns. "Yuh offer I... I... to a broke ol' bawd inna dirt-hole?" Zita steps back. "...Aye. That'd be a no."]
+240 [N] [Alkaya: "No. Not for you, and not like this." Zita: "She don't trust you that far yet, hon, and she's *right* not to. Come back when you've earned it. Or don't."]
+241 [N] [Chrissy: "I wore NCR colors. I did not come all this way to be brokered out to a mining camp like a mule." Zita nods. "Career woman. Respect it. You," she adds to you, "picked the wrong girl to try that on."]
+242 [N] [Beatrice: "Beatrice not *kiss* strangers for caps. Beatrice *smash* strangers." She thinks. "...Wait. Which one you want?" Zita: "Ha-ha! Oh, I *like* her. No, sugar, nobody's smashin'... or the other thing. We're done here."]
+243 [N] [Alexandra: "Suggest that again and I'll leave you for the geckos." Zita: "...We're done, hon. We are *done*."]
+260 [N] [For a breath Alkaya is back in the Legion's hands. "No. Not that. Never again." You back off. Zita: "...Somebody hurt this one bad, hon. Don't you be the next."]
+261 [N] [Kyrna: "I was taken as a child and bound to Hecate. I did not break that binding to be owned again. Not by anyone, and least of all by you." Zita nods. "Heard *that* story from the inside myself, honey. You keep your no."]
+244 [P] [That's all.]
+7500 [Pd] Me hunt bad Frank. How me know him?
+7501 [N] Easy. Listen close. Frank has a purple birthmark under his collar. Looks like three letters: K, N, G. Pull his collar down. Mark is there, it is him. Now go on.
+7502 [Pd] Okay. Me look at collar.
+7100 [P] Just talk, or I find someone cheaper.
+7101 [N] Ain't nobody cheaper, honey, an' nobody else knew him back when. Ask nice, or go ask the rocks.
+7102 [P] All right. How do I know it's Frank?
+7103 [P] KNG on the collar. Got it. Now go choke on your smoke.
+### mlfrank |  =  | пол по прототипу: м
+100 [D] You see the King of the Claim Jumpers.
+102 [D] He's a fat man in stolen finery and a tin crown. He's counting the exits.
+200 [N] Another pilgrim come to kiss the King's ring. Something to say, digger? Say it, before my boys use you for stakes practice.
+201 [P] Pull down your collar, "King." Let's see that birthmark. K... N... G. Hello, Frank.
+202 [P] Your Claim Jumpers have been bleeding the ore roads dry.
+203 [P] Nothing. (Leave.)
+210 [N] Kneel or keep walking, digger. This is the King's country now, and the King's country has a toll. What the hell do you want?
+220 [N] ...Nobody's called me that in fifteen years. You came all this way for *Motherlode*? That inbred shithole full of lobotomized sheep? I didn't betray them, digger. I *woke up*. Took what was owed me. And you think you'll drag me back to hang beside poor stupid Pluke? You'll die out here, and they'll never even find your teeth.
+221 [P] [Kill the traitor.]
+230 [N] The roads are *mine*, digger. The ore's mine, and now I'm thinking you're mine too. Boys! Looks like we've got ourselves a volunteer.
+231 [P] [Fight.]
+250 [D] The King falls. In the loot at the foot of his throne you find Motherlode's founders' cache, a battered strongbox.
+900 [N] [The man goes rigid when you look at him, as if he's waited years to be recognized.] [You don't. You ask him where the water is.] [Relieved, he gives you very good directions and a bit of food he was saving.]
+901 [Pd] Thank you! Bye, jumpy man.
+7100 [P] Takes one to know one, tin-crown.
+### mlghcan |  =  | пол по прототипу: м
+100 [D] You see a feral, blood-caked ghoul.
+102 [D] You see a feral ghoul with filed teeth, from a cannibal pack that hunts the roads.
+29001 [D] You culled five of the cannibal ghouls raiding Motherlode's caravans.
+### mllrcpt |  =  | пол по прототипу: м
+100 [D] You see Pete the Machine.
+110 [D] You see a hard old gun with quick, clever eyes who's clearly working an angle.
+140 [N] I don't know you, and I like it that way. Move along.
+141 [P] Fine.
+142 [Pd] [Leave.]
+150 [N] You've got the look of someone with business. Say it or walk.
+151 [P] I've got a letter for you. From Zack.
+152 [P] Never mind.
+160 [N] You already gave me Zack's letter. That ghost's had his say. Leave me be.
+161 [P] Er, sorry. I'll go.
+200 [N] ...Zack. Son of a bitch. After all this time he finds the words, and it takes dying to do it. Tell him... no. He won't last for a message back, will he? Just tell him Pete read it. That's enough.
+201 [P] Yeah. I will.
+153 [Pd] [Hold out the folded paper.] For you. From cough man. Him dying.
+### mlreug |  =  | пол по прототипу: м
+103 [D] You see Eugene.
+113 [D] You see a gaunt man whose grin lands half a second after the joke.
+140 [N] I don't know you, and I like it that way. Move along.
+141 [P] Fine.
+142 [Pd] [Leave.]
+150 [N] You've got the look of someone with business. Say it or walk.
+151 [P] I've got a letter for you. From Zack.
+152 [P] Never mind.
+160 [N] You already gave me Zack's letter. That ghost's had his say. Leave me be.
+161 [P] Take care.
+230 [N] The Vault City job. I do remember... some of it. He always did tell that story better than it happened. Tell Zack... tell him Eugene says no hard feelings. We were friends once.
+231 [P] Thanks. I'll tell him.
+153 [Pd] [Hold out the folded paper.] For you. From cough man. Him dying.
+### mlrkitz |  =  | пол по прототипу: м
+102 [D] You see Kitzer.
+112 [D] You see a slow-spoken slab of a man, squinting like he's reading you.
+140 [N] I don't know you, and I like it that way. Move along.
+141 [P] Fine.
+142 [Pd] [Leave.]
+150 [N] You look like you've got business. Say it or walk.
+151 [P] I've got a letter for you. From Zack.
+152 [P] Never mind.
+160 [N] You already gave me Zack's letter. That ghost's had his say. Leave me be.
+161 [P] Okay. Bye.
+220 [N] "You dumbass." Heh. Yeah, I learned to read, Zack, no thanks to you. Backstabber to the end. Had to get the last word from the grave. You win, you bastard. You win.
+221 [P] I guess I'll let him rest, then.
+153 [Pd] [Hold out the folded paper.] For you. From cough man. Him dying.
+### mltram |  =  | пол по прототипу: ?
+100 [D] You see an old ore tram, dead on its rail.
+102 [D] You see a scorched ore tram. Its cable is rotted, and fallen rock buries the rail.
+103 [D] You work the controls. Nothing happens. The line is dead.
+104 [D] You go over the tram from motor to rail. The windings are burnt out, the cable is gone and the track is buried somewhere down the line. There's nothing left here to fix.
+### morvun |  =  | пол по прототипу: ?
+100 [D] You see two ragged buskers working a corner.
+102 [D] You see two threadbare buskers sharing a corner and trading verses about the pointlessness of everything. Morvun is tall and grinning too wide. Phineas is slumped and dazed.
+110 [N] Welcome, welcome, to the only honest act in Dogtown! We sing the one true song: NOTHING MATTERS, so you may as well laugh! Born for nothing, die for nothing, and the wasteland eats the difference! Phineas here does the harmonies. Phineas, say hello. ...Phineas says hello.
+111 [P] Yeah, sure. Give me the routine, then.
+112 [P] Here, something for the act. [Tip]
+113 [P] Okay, I've heard enough. [Leave.]
+114 [P] There's still one thing worth caring about, Phineas.
+115 [N] (Morvun launches in, rhyming ruin with a showman's glee: empty vaults, dead gods, caravans that never come, while Phineas mutters the grim endings under his breath. It *is* funny, grimly, until you catch the look on the quiet one's face.)
+116 [P] [Back]
+117 [N] (Morvun pockets the caps.) Generous! For a dead man's song. The bit started as a bit. Then Dogtown took his girl and my nerve and the joke got... accurate. Now we sing it because it's the only thing that's stayed true. Laugh with us. It's cheaper than crying.
+118 [N] (Phineas lifts his head.) One thing. There was a song she liked. I stopped singing it because it hurt. Maybe that's the wrong lesson... that it hurts because it *mattered*. Alright. I'll sing the other kind for a while. See if I remember how. Morvun, the good one. From the top.
+119 [N] No coin, no comfort. That's the show, friend! Come back when the wasteland's paid you and you can spare a little of your nothing for ours.
+120 [N] Our benefactor returns! Same song, or have you come to argue us out of it again?
+122 [N] You've ruined him, you know. He *cares* now. Do you know how damn hard it is to write despair-comedy for a man with hope? ...Thank you. Truly.
+150 [N] *Nothing* matters, my simple friend! We are all of us *dust*, dancing for an empty house! Joy is a lie, hope is a joke, and the punchline is the grave! ...and here's a face that don't understand a word of it. Beautiful.
+151 [Pd] Ha ha ha! Funny men!
+152 [Pd] Me give shiny!
+153 [Pd] Bye.
+154 [N] (Morvun grins in spite of himself. And Phineas, who performs each night that nothing is worth caring for, watches this happy fool clap at the sky, and for just a moment something shows behind the paint.) Huh, says Phineas. Huh.
+155 [Pd] [clap clap clap]
+156 [N] (He catches the coin and bows.) The simple ones tip best of all. They haven't been told money's meaningless either. Go well, you happy thing.
+157 [Pd] Bye, funny men!
+7100 [P] Nothing matters? Then quit begging for caps.
+7101 [N] A critic! Phineas, write that down. ...He won't. Your opinion matters exactly as much as everything else, friend. Still stings, though.
+7102 [P] Boo! Get off the stage!
+### mrigged |  =  | пол по прототипу: ?
+100 [D] You spot the rig before you touch it. A hair of wire runs under the lid.
+102 [D] It's rigged: a wire where no wire should be, and something heavy on the other end.
+103 [D] You see an old container, right where the last crew stopped looking. Almost too inviting.
+104 [D] It's spent. Whatever Jack wired to it has already had its say.
+110 [D] The lid shifts under your hand... and the charge Jack wired beneath it lets go.
+### mtdoorfr |  =  | пол по прототипу: ?
+100 [D] You see a rigged doorframe collapsed in splinters. Something is scratched into it.
+101 [D] Scratched into it in shaky letters: "MARN WENT IN. BIG DOOR AT THE BOTTOM. THE FORTUNE." Gouged deeper below: "WALLS."
+### mtjack |  =  | пол по прототипу: ?
+100 [D] You see Bombay Jack kneeling at the bulkhead with a sack of dynamite.
+101 [D] You see Bombay Jack sorting dynamite by some system only he understands. For once he isn't scared.
+200 [N] There you are. Took your time, pendejo. Okay, here's the deal. Soon as I start packing the shoring, they'll hear it. And they'll come. Lots of 'em. You keep 'em off me. I need a minute. Maybe two. Ready?
+201 [P] Do it.
+202 [P] Whoa, not yet.
+203 [Pd] Jack fix wall!
+204 [Pd] Wait.
+210 [N] Fire in the hole in sixty seconds. Maybe ninety. Don't let 'em touch me!
+211 [P] [Turn to face the tunnel.]
+212 [N] Not now! Keep them off me!
+220 [?] More powder. Always more powder.
+221 [?] Keep them off me!
+222 [?] Almost... almost...
+223 [F] FIRE IN THE HOLE!
+224 [F] Huh. You beat me to it.
+225 [F] No. No, no, no... nothing puts that back now.
+231 [D] The bulkhead jumps and drops in a roar of dust. When it clears, the breach is buried under a hundred years of rock. Jack is laughing so hard he has to sit down.
+240 [N] Perfect. Hear that? That's the sound of nothing coming up. I'm going home. Come see me. And when they tell you crazy Bombay Jack blew up half of Moletown for no reason? Let 'em.
+241 [P] See you, Jack.
+242 [Pd] Bye, Jack.
+250 [N] You did it yourself? [He slaps the new rock wall.] Left shoring. Three charges. Huh. Good. Good! Somebody listened. I'm going home.
+7100 [P] Quit fussing and light it, old man.
+7101 [N] Ha! Bossy. I like bossy. Okay, okay. Say when.
+7102 [P] You're as crazy as they say, Jack.
+7103 [N] Crazy *and* right, pendejo. Worst combination there is.
+### mtplans |  =  | пол по прототипу: ?
+100 [D] A logbook is wired to the bulkhead where gold-hunters wouldn't stop to read it. The hand is cramped and sure: "Anyone who got this far, listen. There is no fortune. Never was. Behind this wall is a termite nest the size of the town. If it ever chews up to daylight, it takes the whole region with it. I spent eight months boxing it in. The traps and the tunnels are a dam, not a vault. The fools digging for treasure have been kicking holes in it. Re-lay the charges the way I've drawn them below and put this roof down over the breach. CAREFULLY. Or get out, and let a better idiot fix it. -- B.J." Below it, in careful detail, is the charge sequence.
+101 [D] This is Jack's log. Beneath it the charge sequence is drawn out step by step. You know how to bring this roof down clean now.
+130 [D] You see a soot-stained logbook wired to the bulkhead.
+131 [D] You see Bombay Jack's log, thick with cramped handwriting and a careful diagram of charges.
+102 [D] Jack's log. You did what it asks. The roof is down over the breach, and the nest is sealed behind it.
+103 [D] Jack's log, and the charge sequence that would have held it. Too late for that now.
+9800 [D] Lots of small writing. Some pictures. A picture of a big bug, under the ground, under the town. Arrows. The bug wants OUT. The man drew where the boom-sticks go, so the bug stays IN. No gold anywhere. Just bug.
+9801 [D] Bug picture. Boom-stick picture. Bug stays in.
+### mtqueen |  =  | пол по прототипу: ?
+100 [D] The brood-mother heaves once and goes still. Somewhere in the walls the scratching changes pitch, then thins out to nothing.
+### mtrap |  =  | пол по прототипу: ?
+100 [D] You catch it just in time. A hidden trap, worked into the ground the way only one man builds them.
+102 [D] You see one of Bombay Jack's traps. Now that you're looking, the trick is plain.
+103 [D] You see ground that doesn't sit quite right. Nothing in Moletown does.
+106 [D] Looking closely, you spot a hair of wire and a seam in the dirt. Jack's work.
+110 [D] A pressure plate clicks under your foot. Somewhere close, a fuse takes light.
+111 [D] Something snaps taut... and darts spit out of the wall at you.
+112 [D] A valve opens and acrid gas pours out around you. Your eyes burn.
+113 [D] Steel jaws slam shut on your leg with a wet crunch.
+114 [D] A spark jumps in the dirt... and the ground erupts in a sheet of flame.
+115 [D] A hidden clapper bangs, loud as a gunshot. The noise carries a long way down... and something down there answers.
+116 [D] Your own racket trips one of Jack's charges. He wired them to blow at exactly this kind of noise.
+### mtrbox |  =  | пол по прототипу: ?
+100 [D] You see a battered steel strongbox.
+101 [D] You see the crew's strongbox, chained shut. Their boss keeps the key.
+102 [D] You see a battered steel strongbox. Nobody's watching it anymore.
+### mtrooke |  =  | пол по прототипу: м
+100 [N] Another one. No. No, this is *my* score, pal. Rooke's score. Three days in these tunnels and I'm one door off the mother lode. Turn around, or be a problem.
+110 [N] Mine. The rotten town is mine. Stay the hell out of my way and you keep your teeth.
+111 [N] Fine. Two guns get deeper than one. We split what's down there. But listen. The floors bite, and noise brings something up. Go soft. Watch your feet.
+113 [N] Split it? With *you*? Ha! Not a chance. Go find your own damn dirt to die in.
+114 [N] Alright. Alright! Take your cut. It's in the strongbox. Just don't kill me over it.
+115 [N] Boys! This one wants what's mine. Show 'em what we do with claim-jumpers!
+116 [N] [You tell him about the bulkhead and the nest.] A nest. Three days. All of it, for... [He waves his crew up.] We're leaving. Right now. You're a fool if you stay. Move!
+117 [N] No gold, huh? So I pack up and hand you the run of the place? Nice try. Real damn nice. Keep me off your score some other way, treasure-hunter.
+120 [N] Still breathing. Good. Go soft down there. I mean it.
+121 [N] We're square. Take what you took and let's neither of us mention it again.
+122 [N] You again. Rooke doesn't forget a face. We doing this, or are you walking?
+200 [P] Whose find is this, exactly?
+201 [P] Look, we could split it. Work together.
+202 [P] Hand over what you've found.
+203 [P] There's no gold. It's a nest. I've seen the bottom.
+209 [P] [Leave.]
+210 [P] [Back off.]
+211 [P] Make me. [Attack.]
+212 [P] Good. Watch yourself.
+130 [D] You see a lean, wired-up scavenger with a well-kept SMG.
+131 [D] He bosses the crew that beat you here, gaunt and twitchy, one door from rich. He keeps glancing at the walls.
+9800 [Pd] No gold here. Bugs in the walls. Big bugs. You go out now?
+9801 [N] [The gun doesn't come down.] // Sure they do. No gold, terrible danger, so I clear out and hand you the run of the... // [He stops. He looks at you a long time.] // ...You're not even selling it. // You're just telling me. // [He looks back up the tunnel. Then he's waving his crew up off their packs.] // We're leaving. Right now. Move, *move*! // [At the corner he stops.] // ...Well? Come on. You too, idiot.
+118 [N] [He stops dead.] A nest. You're not playing me. You've watched my back down here. And I almost walked us both into its mouth. Boys! Up! We're done! And you, partner? Don't be the last one out of this hole.
+123 [N] Still here? Thought you'd have found your own hole to die in by now. What the hell do you want?
+7100 [P] Don't tell me how to walk.
+7101 [N] Then lose a foot. See if I carry you.
+7102 [P] Square? We're square when I say so.
+7103 [N] Yeah. Figured you'd say that. Just walk away, okay?
+7500 [Pd] Me dig too. We share gold?
+7501 [Pd] Okay. Bye.
+### mtscav |  =  | пол по прототипу: м
+100 [N] You hear it? In the walls. They're in the walls. Don't stop. Fortune's just ahead, I saw the door, I saw it. Marn went in and never... *cough*... go on, go on, it's right there...
+101 [N] The door. Big door, at the bottom. That's where he keeps it. Crazy old man, all that gold, all of it, behind the... you'll see it. Go on. Go...
+110 [N] ...it's not gold. It was never gold. The walls... they build, they're building, all the time, that's what he was keeping... get out, get out before they...
+120 [D] The scavenger shudders once, and is still.
+130 [D] You see a scavenger pinned under a fallen doorframe. One leg is bent wrong. He stares at something only he can see.
+131 [D] He's dying under a rigged doorframe, and raving. Nothing in his kit was worth the wire that killed him.
+132 [D] The scavenger is dead. Whatever he saw, he took it with him.
+200 [P] [Try to help him.]
+201 [P] What's ahead?
+209 [P] [Leave him.]
+9800 [Pd] Is there things in the walls? You said there was things in the walls.
+9801 [N] [He's still on about the door. Everyone listens to the part about the door.] // [You ask him again. Are there things in the walls?] // What? // [He has said *walls* to everyone who came through that entrance. They all leaned in and asked which way the gold was.] // [His hand closes on your sleeve.] // Yes. In the walls. There's no gold. Never was. That's the old man's joke. He built this place to keep them *in*. // [He coughs for a long time.] // They build. All the time. You can hear it if you stand still. // Everybody runs past the walls to get to the door. // ...You stood still.
+9802 [Pd] Okay. Me will not go to the door. Me is sorry.

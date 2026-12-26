@@ -1,0 +1,531 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Badger=Барсук; Battery=Аккумулятор; Bear=Медведь; Beatrice=Беатрис; Bob=Боб; Box=Коробка; Can=Банка; Chrissy=Крисси; Clean=Чист; Colonel Green=Полковник Грин; Daniel=Дэниел; Deal=Сдать; Dog=Пёс; Don't=Не пасс; Done=Готово; Even=Чёт; Florence=Флоренс; Good=Хорош; Green=Зелёное; Hank=Хэнк; Hope=Хоуп; Horatio=Горацио; Ingmar=Ингмар; Inventory=Инвентарь; Ivan=Иван; Jillian McKinley=Джиллиан Маккинли; Jillian=Джиллиан; Job=Джоб; Kurisu=Курису; Kyrna=Кирна; Leave=Выйти; Lynx=Рысь; Marcus=Маркус; Mark=Марк; Measles=Мизлс; More=Далее; Name=Название; Otto=Отто; Post=Столбик; Rain=Дождь; Sid=Сид; Sign=Указатель; The Reservation=Резервация; The=Автомобиль; Trading Post=Торговый пост; Watch=Часы; Well=Колодец; Wolf=Волк; You=Вы
+### rehdarch |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### rehdnbg |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### rehdtest |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### rehorati |  =  | пол по прототипу: ?
+100 [D] A rancid ghoul. Stocky and tall. He's a BIG dude.
+101 [D] Horatio. Slave trader. Short fuse. A dirty mother... hold on, brother!
+102 [D] It's Horatio. Proving once again that humans can spawn some oddly wonderful stuff from time to time. He's a sturdy specimen of ghoul. Scientists of old would be thrilled to study him. If such a thing were possible.
+200 [F] Are you here to serve or be served?
+201 [F] I need to get out more. My choking skills suffer from disuse. The throat is a delicate thing...
+300 [N] What is it you want? Do be brief.
+29091 [N] Well now, the Reservation's darling! Word like that brings customers, and customers bring caps. For a friend of the camp, I'll even pretend to be honest. What'll it be?
+29092 [N] The damn camp's got its back up over you, and a ghoul learns young not to be seen with trouble. I'll still trade, caps don't care whose hand they're in... but make it quick.
+29093 [N] Well, well. I don't often get to say I'm honored, but here we are. A soul like yours is good for business and better for company. Whatever you need, name it. For you, the friend price.
+29094 [N] There's a fine stink of blood on your name, and my nose has always been good. We're going to get along, you and I. What'll it be?
+9865 [N] Ahh. A friend to the collared, are you? I've heard tell of your... charity. It's bad for business, friend. Buy, if you're buying, but keep your goddamn noble notions clear of my stock. What do you want?
+301 [P] What is this place?
+302 [P] Who are you?
+303 [P] What can you tell me about the town?
+310 [N] Did you miss the sign outside, or is reading not your thing? Don't see cabeza juice leaking out of your nose, so let's see if the eyes work. See those tied-up unfortunates behind me? I trade in slaves. Please say you're here as a recruit.
+311 [P] Not at all.
+312 [P] Do you trade in anything else?
+313 [P] Recruit?
+320 [N] Yo soy de Horatio. Do you have business here, or what?
+330 [N] Not your guide. You lost? Looking for a job?
+331 [P] Maybe I could loosen your tongue?
+332 [P] Job?
+333 [P] Well, maybe I am lost.
+340 [N] Then leave. It's best for all of us.
+341 [P] Ok.
+350 [N] I trade in special things. You interested, human?
+351 [P] Sure.
+352 [P] Nope.
+360 [N] Yes. You'd be useful to the RES in many ways.
+361 [P] That's pretty vague.
+362 [P] Will I get paid?
+370 [N] There's more than that to loosen, but it'll take more than puta.
+371 [P] I'm sure.
+372 [P] Maybe later.
+380 [N] Nice try, but my cigar is not lit for you.
+381 [P] But it could. Try me.
+382 [P] Fine. You're missing out.
+390 [N] I know a guy who'd be very interested in meeting with you.
+400 [N] You certainly will. Take it up with him. Ready to go?
+401 [P] Yeah.
+402 [P/Pd] On second thought...
+410 [N] Going to take a long lunch.
+411 [N] I hope you can go long. It takes a bit to get me over the top.
+412 [P] Let's see what you got.
+413 [P] I can give better than I get.
+414 [P] [The two of you slip away from the trading post...]
+420 [N] Damn! You're working it. Let's go.
+421 [N] I hope you can go long. It takes a bit to get me over the finish.
+430 [N] The same can be said for you. Now, is there anything else?
+431 [P] No.
+440 [N] Put this on.
+441 [N] It's just a jacket. Let me help you.
+442 [P] Why?
+443 [P] [Let him help you with the jacket.]
+444 [N] [Everything goes black.]
+450 [N] Your work will help keep the town running. Ready to get started?
+452 [P] More details, please.
+460 [N] [You and Horatio get to know each other better, and you both drift off to sleep right after.] Humans are not high on my list of favorite people, but you've got me thinking.
+461 [P] About what?
+462 [P] We haven't treated you well?
+463 [N] [You and Horatio get to know each other better, and you both drift off to sleep right after.] The gate's open to you now. I'll tell the guards you're with me. Humans are not high on my list of favorite people, but you've got me thinking.
+464 [N] You came back. Good. That's... good. What do you need? Name it.
+472 [N] What else do you need? Name it.
+465 [F] There she is.
+466 [F] Hey. Hey! Over here. ...No reason.
+467 [F] You eat today? You look thin. Thinner. For a human.
+468 [F] Eyes front, the lot of you! She's with me.
+469 [N] He'd pay well. He'd... no. Not you. Forget I brought it up.
+470 [N] [Keeping up with Horatio in the various positions he enjoys wore him out.] I'm exhausted. A state... that's usually true of my... partner.
+471 [P] Not used to my species?
+480 [N] Before my change, I was. This is something new... for me.
+481 [P] You're stuttering.
+490 [N] You've taken my breath away.
+491 [P] I'll give it back. Maybe.
+500 [N] I can't get you out of my mind. When can I see you again?
+501 [P] If you have a key? Often.
+502 [P] I'm pretty busy. Rain-check?
+503 [P] Depends. What's going on around here?
+510 [N] Great. Step over here. Right on this dot. Can you see how many fingers I'm holding up?
+511 [P] This a trick question? That's a closed fist.
+520 [N] Good. Look up for me, please.
+530 [N] It's a long shift of physical work, but I think you're up to it. Well, human?
+532 [P] Hard pass.
+540 [N] Maybe there's room for one.
+541 [P] That's cute. What would the other ghouls have to say about that?
+542 [P] Think you can handle this?
+550 [N] No. Even when I was one of you... I didn't fit in. Sports was all I had. Let's talk about anything else.
+551 [P] What's around here?
+552 [P] Is that gate always guarded?
+553 [P] Aren't there any ghouls to make time with?
+560 [N] No need for that. Just tell them you're with me. I'll have a talk with them. Anyone gives you attitude, come see me.
+561 [P] Is that a done deal?
+570 [N] Hell, yes! As soon as I rest up, it'll be done. Anything else I can do for you?
+573 [P] Anything going on in town?
+580 [N] Bummer. You've got staying power. Don't know how you can move around. I need to sleep. Come by the trading post anytime.
+581 [P] Sure, but before I go...
+590 [N] Right. You had questions. Lay them on me.
+600 [N] The anticipation is killing me. Anything in particular you want to know about?
+610 [N] It'd be in whispered tones, if they know what's good for them. Our hate for humans can burn brighter than our sense, sometimes. What other questions did you have?
+620 [N] You brought more than I was expecting. Not everyone has made it to the final round with me, but I'll be ready next time. Enough of that, though. Questions?
+630 [N] Where few humans tread, willingly. I must warn you: this is ghoul barrio. Please don't cause trouble. I won't be able to intervene.
+631 [P] Little old me?
+640 [N] After our romp, it's clear you're more than you seem. Just be careful around here. A few buildings are around. Colonel Green and his crew operate out of this section. The lower levels are not a place for you.
+641 [P] Colonel Green?
+642 [P] What's down there?
+650 [N] It is. You'll be dead before starting anything, so don't.
+670 [N] Babe, it just ain't the same. You remind me of what was lost.
+671 [P] Lost?
+672 [P] I guess.
+680 [N] The usual. Slave trading. Dr. Clark has big plans. I wish he'd reconsider...
+681 [P] Why slaves?
+682 [P] Dr. Clark?
+683 [P] Oh? Reconsider what?
+690 [N] Just an old stiff. Loco. Leave him alone.
+700 [N] It's politics, and he's on the wrong side. Just trust me on this.
+701 [P] So, the lower levels? What's down there?
+710 [N] Nothing for your lovely eyes. I wouldn't wish any of that for you. Humans don't last long down there. Save for one. Anyway, I'm getting tired. We can talk more later.
+711 [P] Yeah. I'll meet you at the trading post.
+720 [N] Good. Anyone at the gate shovels crap your way, I'm cracking skulls.
+721 [P] See you later.
+730 [N] I had a life before the blood and bombs. All gone now. Such a long-ass time, too. Well, if there's anything else? Ask. I'm about ready to hit it. Sleep, I mean.
+740 [N] Take my word for it. Since this change, it's a loss that defies description. Now that you've loosened me up, what can I inform you about?
+750 [N] Why not? You have a better idea? Dr. Sebastian tried to get Dr. Clark to use Endless Walkers instead, but was overruled. Surprised the hell out of me. Sebastian has a full-time hard-on for experimenting on humans. Must've been some power play.
+752 [P] Dr. Sebastian?
+753 [P] Reconsider what?
+754 [P] Anything else?
+760 [N] He found me wasting my life on a farm, doing enforcement. Ok dinero. "Hired muscle," he called it. Brought me here. Gave me purpose. Used to be his bodyguard. Don't get the human hate, but what the hey, he's el hefe.
+770 [N] Said too damn much already. Don't kick a hornet's nest.
+780 [N] Grade-A nut. Wouldn't trust him with my spit. Wouldn't follow him to the lunchroom. Mark my words.
+790 [N] Talk to Florence. Good at gossip, bad at getting with the program. She should be around here somewhere. Don't believe everything she says. That's all I got. Going to sleep 'us' off. Hit me up here or the post, anytime. I'm all for doing this again... Again... Anytime you want. Headache or snow.
+791 [P] Yeah. Thanks.
+304 [P] I've got slaves to trade.
+305 [P] I know of a potential slave route.
+800 [N] Now you're talkin' my language. Which of your little friends here is for sale? An' don't try to pass off a lame one. I know good stock when I see it.
+804 [N] You've got no one worth a cap on you. Come back when you're travelin' heavier.
+802 [P] On second thought, they're not for sale.
+911 [N] [He pays, and his men close in around your former companion.] Sold. Pleasure doin' business. They'll fetch a fine price... or a fine end. Not my concern which. Now git!
+846 [P] ...Right.
+810 [N] A route, you say. Fresh bodies, an' me not havin' to send my own out into the sand to fetch 'em. Talk. Where, an' how many?
+811 [P] [Tell him about the pacifist tribe.] North of here, a day, maybe two. The Twin Mothers. A whole tribe of them, and they don't fight. Pacifists. Won't raise a hand even to save their own skins. A wagon and a few armed men could walk in and take your pick.
+812 [P] On second thought, forget I said anything.
+820 [N] Pacifists. Madre de dios! You are tellin' me there is a herd of soft, unarmed bodies sittin' a day north an' nobody's been milkin' it? Oh, I will be lookin' into this Twin Mothers. Here, for your trouble, an' to keep that mouth pointed my way. [He pushes a stack of caps at you.]
+821 [P] Pleasure doing business.
+822 [N] I already pointed you north, to the Twin Mothers. Bring me a new route, or bring me slaves. Otherwise you're just noise.
+830 [P] How's business out in the fields?
+840 [N] Ingmar says you keep runners from running. From *him* that is poetry. You want regular work, you find his column on the Hoover trails, an' you tell him Horatio says to stop wastin' pencil on grave markers for people he has not killed yet.
+841 [N] Bad, since you are askin'. My catch columns stopped comin' in. Ingmar is dead in a ditch somewhere an' the fields are short forty hands. You know what a picker costs me *now*? Madre de dios! Whoever did it, I hope they got paid damn well, because it came out of *my* pocket.
+842 [N] Better. I put a new catcher on the trails. Grelka. Meaner than Ingmar, half the wit, twice the appetite. The fields are filling back up.
+843 [N] The fields eat hands an' Ingmar finds more. Last I heard, he works the Hoover trails. You want to see how the sausage is made, that is where the grinder is. Me, I just sell the sausage.
+844 [P] Let me ask about something else.
+845 [P] Okay, that's all. Goodbye.
+850 [N] You. The pawn-man at Hoover paid a thousand caps for Ingmar's head, an' it was *you* who carried it in. I do not kill customers, wanderer. It is bad ledger-keeping. But you cost me my best set of hands an' forty pickers' worth of catch, so hear me. In *this* house you pay double, you touch nothing, an' if you ever stand between me an' merchandise again, the ledger closes. Comprende?
+851 [P] Comprende. Now, about business...
+852 [P] He had it coming. Every cap of it. Goodbye.
+853 [P] Close it now, then. [Attack!]
+855 [N] My catcher stopped reportin' in. Ingmar. Best set of hands on the trails, dead in a gully with his head gone, they say. Bounty work. Forty pickers short this season. Somebody at Hoover Dam is laughin' at my goddamn ledger an' I do not know whose teeth to count yet.
+856 [P] Tragic. About business...
+857 [P] My condolences to the ledger. Goodbye.
+860 [N] Two shipments now. Two! Legion caravans that leave on schedule and never reach my gate. And here you are, walking those same roads, in and out of my Trading Post like you own it. I do not believe in coincidence. So look me in the eye and tell me you've got nothing to do with my caravans going quiet.
+861 [P] I don't know anything about your caravans. Bad roads, bad luck. Take it up with the Legion.
+862 [P] The wasteland's a dangerous place. Caravans die out there. That's not on me.
+863 [P] Yeah. That was me. Both of them. What are you going to do about it, big man?
+870 [N] Hm. One of ours. The rot sits better on you than on most. Kinship buys you a civil tone, mind, not a discount. What is it you want? Do be brief.
+871 [N] A super mutant. In my shop. Mind the shelves, mind the merchandise, and above all mind your damn elbows. What is it you want? Do be brief.
+1000 [P] I'll run one of your caravans.
+1001 [N] Huh. Not just slaves an' routes, then. Good. I move more than bodies, partner. Produce off the fields, scrap, whatever the Reservation can spare. Trouble is, half my damn drovers are dead men who forget to duck. Where you willin' to run a load?
+1002 [+/P] Hoover Dam: goods. ~
+1003 [+/P] Circle Junction: scrap. ~
+1004 [+/P] New Canaan: produce. ~
+1006 [+/P] caps,
+1007 [+/P] days,
+1008 [+/P] % risk.
+1009 [P] Not now. [Back.]
+1010 [N] Load's roped, drovers know you're callin' it. Get 'em movin' an' keep 'em alive. I don't pay for what don't arrive. Caps'll be here when you haul back through, partner.
+1011 [P] [Head out with the caravan.]
+1012 [N] Somethin's fouled with that load. Can't send you out on it right now. Pick another.
+1013 [P] Let me look again.
+1014 [N] Back already? That load's still out there somewhere, eatin' road. Come see me when it's had time to reach the buyer an' come home.
+1015 [P] [Step back.]
+1016 [N] Every crate accounted for. Clean run. Here's your cut, an' don't let it go to your head, partner, you're still the help.
+1017 [N] Made it, but light. Left some of the load an' some blood on the sand, looks like. Here's your share o' what got through.
+1018 [N] Hnh. Rough road. Half never made the gate an' the guards did worse. I pay on what arrives, an' that were thin. Better luck next haul.
+1019 [N] ...Gone. The whole load, the whole crew. That ain't a caravan, that's a goddamn hole in the ground. No pay for what never showed.
+1020 [N] Don't. Load come back light an' it weren't bad luck that skimmed it. A body that robs Horatio's own caravan don't run another, an' walks careful the rest of his short life. Get the hell outta my sight.
+1021 [P] I'll run another.
+1022 [P] That's all.
+950 [N] Buyin' or sellin'? Horatio does both, an' Horatio don't judge. What'll it be?
+951 [P] I want to buy one. For myself.
+952 [P] I've got one to sell.
+953 [N] You're already leadin' all the stock you can handle. Work 'em down before you buy more.
+954 [N] Your string's full up as it is. Lose one first. I ain't particular how. Then we'll talk.
+955 [N] Seven hundred caps a head, walkin'. That's the price of one you keep. Come back heavier.
+956 [N] Seven hundred, then. Man or woman? I'll cut one out of the pen.
+957 [P] A man.
+958 [P] A woman.
+959 [N] [He counts your caps and shoves one from the pen to your side.] Done. It's your problem now. Keep it fed or don't. No refunds either way.
+960 [N] Pen's picked clean just now. Nothin' to hand you. Come back later.
+3000 [P] The Hanged Man.
+3001 [P] Otto.
+3002 [P] Marcus.
+3003 [P] Alexandra.
+3004 [P] Ashley.
+3005 [P] Jack.
+3006 [P] The Black Box.
+3007 [P] Measles.
+3008 [P] Jillian.
+3009 [P] The Devil Dog.
+3010 [P] Kurisu.
+3011 [P] Beatrice.
+3012 [P] Mark.
+3013 [P] Daniel.
+3014 [P] Ivan.
+3015 [P] Xian.
+3016 [P] Bajar.
+3017 [P] Bear.
+3018 [P] Alkaya.
+3019 [P] Job.
+3020 [P] Battery.
+3021 [P] Chrissy.
+3022 [P] Alpha.
+3023 [P] The Grizzly Bear.
+3024 [P] The Lynx.
+3025 [P] The Dire Wolf.
+3026 [P] The Badger.
+3027 [P] Kyrna.
+961 [P] One of my own slaves. I want to sell it back to you.
+962 [N] [He looks the slave over, then pays you.] Three-fifty. Back in the pen it goes. I buy low an' sell high.
+963 [N] You ain't leadin' anything I'd take back. Beat it!
+3028 [N] I've dealt with cutthroats and worse, but a thief I watch close. My stock's chained and my strongbox wears a Reservation lock. Browse honest, or don't browse at all. Which is it?
+880 [P] That motorcycle parked out front. I want it.
+881 [N] That's my ride. Carried me north to the Twin Mothers' country and back, an' it's the one machine on this dock that's never let me down. But I'm a tradin' man before I'm a sentimental one. For the right pile of caps, or a damn good reason out of that mouth of yours, I might could be talked off her. Might.
+882 [+/P] Here's
+883 [+/P] caps. We done?
+884 [P] You don't need her. The Reservation needs a man on his feet at this post, not one out joyriding, and I need wheels more than you do. Do the sensible thing.
+885 [P] Forget it.
+886 [N] That ain't even close. Come back when your pockets rattle like you mean it. Till then, keep your hands where I can see 'em an' off my bike.
+887 [N] [He pockets the caps and flips you a greasy key.] Sold, then. She's fueled an' waitin' out front. Now get the hell off my dock before I remember I liked that machine.
+889 [N] Hell. One of our own, standin' there talkin' sense while the smoothskins burn the world down. [He tosses you the key.] Take her. Keep her runnin', an' don't make me regret bein' soft with kin.
+890 [N] You got a tongue on you, smoothskin, I'll give you that. Slick enough it's cheaper to hand you the damn bike than keep listenin'. [He throws the key at your chest.] There. Ride it out of my sight.
+888 [P] [Take the bike.]
+940 [N] Hm. Big through the back. Bad teeth, but they all have bad teeth. Docile. Very docile. That's the expensive part, you know. The breaking. Costs me weeks, costs me stock, and half of 'em are ruined by the end of it. You'd have come pre-broke. And you walked in here on your own damned feet, didn't you? Free as air. Nothing I can do about that without Green's boys asking questions. Go on. Get out of my sight before I think about it too hard.
+941 [Pd] Me not for sale. ...what is sale?
+912 [Pd] Okay. Bye.
+9800 [Pd] [Big through the back! Show him the arm.]
+9801 [N] [You did not follow most of that. But you followed *big through the back*, and nobody here has said a nice thing to you since you came.] // [So you roll your sleeve and show him the arm, and you tell him you can carry two water drums at once, one under each, and you did it at the gate and the gate men laughed but you did do it.] // [Then you pick up the crate that is right there and hold it out at arm's length so he can see, grinning at him.] // [Horatio does not answer.] // [<WARYEARS> years. He puts a hand out slowly and pushes the crate back down onto the sand.]
+9802 [Pd] Me is strong. Is that good? You looked pleased before.
+9803 [N] [He sits down on the crate. It takes him a while, because he is enormous, and because he does not seem to have decided to do it.] // Put your sleeve down. // [You do.] // [He looks out past the tent flap at the yard, where his stock is roped in the shade, and he does not look at you at all while he talks.] // I have stood in this tent since before your grandmother's grandmother. Do you know what comes through that flap? Frightened ones. Angry ones. I like the angry ones, they've fight in 'em, fight is worth caps. Clever ones that reckon they'll talk their way clear, and they never do, and I let 'em try because it passes the afternoon. // Not one of them ever *helped* me. // [A long silence. Out in the yard somebody coughs.] // I was Willem's man, kid. His guard. I carried him out of the glow on my back when I was new-made an' he was near dead of it, an' he give me my life, an' when he said Horatio, take the tent, I took the tent. That were a hundred an' ninety years ago an' I have not thought about it since. Not once. Not one hour. There's no thinkin' in it. You just do the arithmetic an' the arithmetic comes out. // [He rubs his jaw.] Big through the back. Very docile. You'd have come pre-broke. // [He says it again, quieter, hearing it this time.] // ...Pre-broke. // [He gets up, and he is very large, and the thing that has gone out of his face is not mercy. It is that the work was pleasant an hour ago and is not pleasant now.] // Get out the tent. // [And as you go, flat and without turning round:] Don't come back in it. Not for the shade, not for the water, not if it's raining. I'll not have you standin' about in here bein' liked at.
+9804 [Pd] Okay. Bye, big man.
+765 [F] I know that one. He counts people the way you count caps.
+970 [P] Seven hundred's steep for a stranger's word on the goods. Let's talk it down.
+971 [N] Hah. You've done this before. All right, all right. Five hundred, and I only say it 'cause haggling with a fool bores me and you ain't one. Don't tell the others I went soft.
+972 [N] Six hundred. That's me being neighborly, and it's as neighborly as I get. Take it or keep walking, I've stock to move either way.
+973 [N] You come to *my* house and try to lowball me on my own goddamn floor? Eight hundred now, and be glad I don't have you added to the string. Insult me again and the price goes up with my temper.
+974 [N] Seven hundred. It was seven hundred before you opened your mouth and it's seven hundred after. I don't move for pretty talk. I move for caps.
+975 [N] That's my price, an' you ain't carryin' it. Come back heavier.
+9810 [P] Got a coffle that needs driving? I'll take it.
+9811 [N] Now that's the right question. The Legion at Mars's Glory buys flesh faster than my catchers can bring it in, and they pay in hard coin, but I've lost three of my drives on the way to their gate already. I need a driver who delivers the count he leaves with. That's you, is it?
+9812 [+/P] Mars's Glory: a coffle for the Legion. ~
+9819 [P] Not this time. [Back.]
+9820 [N] Then they're yours to walk, chained, counted, watered enough to keep their feet. The Legion counts again at the gate, and my coin follows their count. Bring them through whole and we both eat well. Lose them and we don't.
+9821 [P] [Head out with the coffle.]
+9822 [N] That string's half-dead as it stands. I'll not throw good stock at a bad road. Choose another.
+9824 [N] Back so soon? The Legion's gate is a long walk. That coffle's still out in the dust. Come see me when it's had time to arrive and you've turned for home.
+9826 [N] Every head delivered, counted clean at the gate. The Legion's quartermaster smiled, and that man does not smile. You've a surer hand than the three drivers who fed the buzzards before you. Your coin.
+9827 [N] Lighter than you left, but you brought the count home breathing... most of it. The Legion pays on what walks in, and so do I. Here's your share of the arrivals.
+9828 [N] A poor drive. Most of that coffle never reached the gate, dead on the trail or scattered into the rocks, and the Legion has no use for a story. I pay on delivered heads. There were few. Thin coin for it.
+9829 [N] Nothing reached Mars's Glory. Not one head. That's four drives lost now, and a buyer like the Legion remembers a supplier who cannot supply. There's no pay for a coffle that vanished.
+9830 [N] Don't take me for a damn fool. I count for a living. That coffle came up short and no raider trims a string that neat. You sold them off the road and kept the coin, or turned them loose to play the saint. Either way you stole from me and made me short to the Legion. We are finished, you and I.
+9832 [P] That's all for now.
+9840 [N] A whole string for the wire-heads up north, in that dome? Willem'd not miss a coffle of the weak stock, and gold's gold. Quiet work, no questions. It'll run you a fair price.
+9841 [N] The string'll be roped and walking the north road by morning. What the science-men make of them once they arrive, their bad luck, and your business. Pleasure.
+9842 [N] Caps first. Horatio don't sell flesh on a promise.
+9843 [P] I want a coffle bought outright, stock for the science-men up north.
+9844 [P] Done. [Pay 900 caps]
+9845 [P] [You don't have the caps.] Another time.
+29090 [N] Ay, fast an' clean! Nobody lost, not a man, not a brahmin, an' days early. That's a run people talk about, partner. Here's your pay, an' a fat bonus on top.
+9846 [P] I want to work the trade, not just deal.
+9847 [N] Work? There's always work for a man with the stomach and no soft spots. Names get made out on the road, hunting stock alive. The caps get made here at my post, minding the block and walking the coffles north. You in?
+9848 [P] Sign me on.
+9849 [P] Nah. Not for me.
+9850 [N] Back for honest work, then. Out there's where your name grows. Take them breathing. And the coin's in walking a coffle north. What'll it be?
+9853 [P] Who's worth taking?
+9854 [N] Then you're on my books. Bring them breathing. A corpse is dead weight I won't pay for.
+9864 [N] Slaves, peasants, tribals, anything that walks and works, taken alive. That's your name in the trade. And it costs you something the caps won't buy back, your ledger, not mine.
+9866 [P] Understood.
+7100 [P] You'd sell your own mother.
+7101 [N] If she held still an' the price was right. You here to trade, or to preach? Horatio don't trade with preachers. He buys 'em.
+7102 [P] To trade. Go on.
+7103 [P] Neither. I'm leaving.
+7104 [P] That rusted heap? I'd sooner walk.
+7105 [N] Then walk, an' keep walkin'. Talk about my bike like that again, friend, an' you'll be doin' it on one leg.
+7106 [P] Easy. Let's talk price.
+7107 [P] Fine. I'll walk, then.
+7108 [P] Like I care about your damn fields.
+7109 [N] Then why'd you ask, friend? Horatio don't waste breath on folk who don't want the answer. Next time, keep your mouth shut.
+7110 [P] For your pay? Find another dead man.
+7111 [P] Find your own slaves, you rotting pimp.
+9950 [Pd] Me know soft people. North. They no fight.
+9951 [Pd] Okay.
+3100 [P] What do you make of the Legion slaver in the big tent?
+3101 [N] The centurion? Bah, the bastard. The ammo an' grain his column hauls in, he sells us at twice what it's worth, an' smiles while he takes it. Bleeds the Reservation white, if you ask me. But who else comes this far into the hot country to trade, eh?
+3102 [P] Let me ask you something else.
+### reingmar |  =  | пол по прототипу: м
+100 [D] You see a balding ghoul with a pencil behind his fucked-up left ear. He's missing the other one.
+101 [D] You see Ingmar, the slave-catcher.
+102 [D] A chain hangs at his hip. The pencil behind his ruined ear is the best-kept thing on him.
+200 [N] Can't you see I'm fucking busy? [He jerks a thumb at the chained column behind him.] Inventory doesn't walk itself, sunshine. State your business or clear the road.
+201 [P] Who the hell are you?
+202 [P] What is all this?
+203 [Pd] Why you got peoples on a rope?
+204 [P] Uh, just passing through. Bye.
+205 [P] Those people are coming with me. [Attack!]
+210 [N] Ingmar. I catch what runs and I deliver what doesn't, on behalf of a gentleman of commerce down at the Reservation. And before your face finishes making that shape, yes, I'm a ghoul, no, you can't catch it, and *no*, I don't glow in the fucking dark. Anything else, or are we done with the zoo exhibit?
+211 [P] So you're a slaver.
+212 [P] A "gentleman of commerce." Meaning what, exactly?
+213 [P] You glow a *little* bit.
+214 [P] Done. Goodbye.
+220 [N] "Slaver." I'm responsible for keeping the Reservation's fields stocked with able-bodied labor. Pretty neat job, if one does not mind the screaming. Somebody's got to do it, and I'm a ghoul. I was going to live forever in a hole either way. Might as well get paid, dickhead.
+221 [P] Where do the slaves even come from?
+222 [P] Doesn't it bother you? It's people.
+223 [P] You seem good at this. Where'd a ghoul learn the slaving trade?
+224 [P] Charming. I'll be going.
+225 [P] Looking for an extra pair of hands on your next grab?
+230 [N] "It's *people*." That's the biggest load of brahminshit I've ever heard. You think the fields pick themselves? You think the coal hauls itself out of the Reservation so your precious caravans have something to trade for? Labor goes *in*, goods come *out*, like burning firewood, only with a much greater fortitude of whining. Geez, did you skip fucking economics class in school?
+231 [P] There's a hole in that theory, and one of these days somebody's going to put a matching one in you.
+232 [P] All right, no reason to get so wound up. Let me ask you something else, asshole.
+233 [P] When you put it that way, it's still evil. Bye.
+240 [N] The idea is quite simple, really. At least until you get down to the chain-work. The fields need pickers, and pickers wear out, so we restock.
+241 [P] The Hoover caravan companies have a price on you for exactly that, you know.
+242 [P] Efficient. Horrible, but efficient. Let me ask you something else.
+243 [P] Thanks for the info, old man. Bye.
+250 [N] I was always a bookworm, believe it or not. Found a pre-war stash in a vault once, whole shelf on logistics, husbandry, and accounts receivable. Read the lot. And since I'm a ghoul and don't need feeding, shade, or a conscience of any kind, I'm the perfect man for the job, dickhead.
+251 [P] Huh. Accounts receivable. Right. One more thing.
+252 [P] Good for you, asshole. Bye.
+260 [N] Huh. You've got the shoulders for it, and you don't smell like a lawman. Fine. There's a grab tonight, two debtors holed up off the Hoover road. You keep the runners from running, I cut you in.
+261 [P] Deal. Let's go catch some "inventory."
+262 [P] On second thought, no. Forget it.
+263 [Pd] Me help catch peoples! Caps good.
+270 [N] [The two debtors are chained to the column before midnight, and Ingmar pays you.] Clean work, sunshine. There's more where that came from, any night you find me on the trail. Now clear the hell off before the merchandise learns your face.
+271 [P] Pleasure doing business.
+272 [P] [Take the caps and say nothing.]
+280 [P] I'm here for your head, Ingmar. Bob at Hoover Dam sends his regards. The caravan companies chipped in for the honor.
+281 [Pd] Me here for you head. Bob pay caps for it.
+282 [N] [He slides the pencil from behind his ruined ear.] The pawn-man. A thousand caps, is it still? I keep this for writing grave markers, sunshine. Yours I'll spell right. That's the last courtesy you get.
+283 [P] Less writing. More dying. [Attack!]
+290 [N] I liked you better as a zoo visitor. One more crack like that and the column gets a new hire, smoothskin.
+291 [P] Noted. Let me ask you something else.
+292 [P] Worth it. Bye.
+300 [?] Fresh inventory, boys!
+301 [?] You'll pick beans with the rest of 'em!
+302 [?] I got a pencil with your name on it!
+310 [+/F] Keep the line moving! Daylight's free, *my* time isn't!
+311 [?] Quit your sniveling back there or I'll give you something to snivel about!
+312 [?] [He counts heads with the pencil.]
+320 [N] Can't you see I'm fucking busy? Huh. One of ours. Fine, you get the polite version. Inventory doesn't walk itself. State your business or clear the road.
+321 [N] Can't you see I'm fucking bu... Busy. Real busy. [He jerks a thumb at the chained column behind him.] You're not here for the merchandise, I hope, because you are *not* in the ledger. State your business, big 'un. Politely.
+900 [Pd] Okay. Bye.
+901 [N] Ha-ha! Oh, that's... no. No, that's just *lazy*, that is. [He unhooks a spare collar off the saddle and holds it up.] Here you go, big 'un. There's a place right at the back, plenty of room, and we'll feed you tonight. [Several of the chained people are shaking their heads at you and one of them is silently screaming at you to run.] Come on, then. Don't make me chase you. I've had a day.
+902 [Pd] No! Me not go in line!
+903 [Pd] [You back away. Then you run.]
+905 [N] No? Ha. They all say no, sunshine. Then about three miles down the road they say "yes, boss." The hard way it is, then. Boys! Fresh inventory!
+906 [Pd] [Fight.]
+7300 [P] Who's buying?
+7301 [N] Horatio pays per head, the heads pick the crops, the crops feed the town.
+7302 [P] Where do you catch them?
+7303 [N] As for hunting grounds, we work mainly the Hoover trails, you dimwit.
+7304 [P] What's my cut?
+7305 [N] Two hundred caps, no questions, and if you ever breathe my name to anyone I will personally write it on your grave marker. That's what the pencil's for.
+7306 [Pd] How many caps?
+7307 [P] Restock with who?
+7308 [N] Hmm. Debtors, mostly. Strays. The odd caravaner who wandered off to piss in the wrong gully.
+907 [Pd] Me no wear that. Me help you catch peoples!
+908 [N] Help. You. [He looks you over slow, like he's pricing a mule.] ...You know what, big 'un? You're keen, you're strong, and you're too thick to talk to a lawman. That's worth more running debtors down than walking at the back. Grab's tonight, two runners off the Hoover road. You catch 'em, I pay you.
+### rejill | Jillian = Джиллиан | пол по прототипу: ?
+100 [D] You see a woman in a protective radiation suit.
+101 [D] You see Jillian, a captive of Hank's.
+102 [D] She appears to be perspiring inside her radiation suit.
+200 [N] [She quickly glances at you but remains silent]
+201 [P] Hello there.
+202 [Pd] Hullo!
+203 [P] [Leave her alone]
+230 [N] Hello, sir. I'm sorry, but if Hank catches me talking to you, I'll get in trouble.
+231 [N] Hello, madam. I'm sorry, but if Hank catches me talking to you, I'll get in trouble.
+232 [P] Can you at least tell me your name?
+233 [Pd] Wut yur name?
+260 [N] Jillian... Jillian McKinley. Goodbye, sir.
+261 [N] Jillian... Jillian McKinley. Goodbye, madam.
+262 [P] Goodbye, Jillian.
+263 [Pd] Bye-bye Jill!
+290 [N] I can't talk, sir. I have work to do.
+291 [N] I can't talk, madam. I have work to do.
+292 [P] Ah, I understand. Goodbye then.
+293 [Pd] Oki. Bye-bye.
+300 [P] How are you holding up?
+320 [P] About getting you home...
+330 [P] What's our best route to Bloomfield?
+331 [N] Southwest, but not the straight line. Only a damn fool takes the straight line! It crosses two patrol tracks and a dead irrigation channel that'll swallow us to the knees.
+332 [P] No straight lines, got it. Lead the way in your head; I'll walk the ground.
+340 [N] So you're the one who got me out. I haven't decided yet whether to thank you or fear you, stranger. Which is it to be?
+341 [P] Easy. I'm not your new owner. I'd like to know who you really are.
+342 [P] Neither. I'm getting you out of here. Where's home?
+343 [P] [Say nothing and leave.]
+350 [N] Home. God. You mean it? Bloomfield... it's called Bloomfield, southwest of here. I was days from it when the patrol took me. Get me there and I'll owe you everything I have. Take me with you. Please.
+351 [P] Then let's not waste another minute. Come on.
+352 [P] Uh, soon. Sorry, there's something I have to do first.
+360 [N] Ask, then, but keep it quiet. What do you want to know?
+361 [P] How did a woman like you end up a slave here?
+362 [P] Um, you've been sweating in that suit for months. Are you sick?
+363 [P] Where are you from? Really?
+364 [P] Ah, never mind. Later.
+365 [P] Let me ask you about something else.
+370 [N] Well, there's a place out in the desert, a prison, though they'd never call it that. Tibbets. They kept people like me locked away and ran... tests. When the chance came, a lot of us ran.
+371 [P] A lot of you ran, but you're the one who made it out. What did that take?
+372 [N] You want the truth of it? I spent a month being sweet to a technician until he stopped watching his pockets, and I lifted his keycard. When a guard turned the wrong corner at the wrong moment, I put a wrench through the back of his skull and I kept walking. I don't lose sleep over the bastard. And for my own... for the few people I've ever cared about, I'd do a great deal worse than that and call it a fair price. Remember that about me, stranger.
+380 [N] Sick? ...Not the way you mean. But I carry something. We all did, everyone who came out of Tibbets. A strain of the New Plague, asleep in the blood.
+390 [N] My people came from a Vault. A real one, with a whole library of the old knowledge. That's where I learned machines and science. We left when I was young, and I don't speak of why, or of what became of them. Let's just say the door didn't stay sealed. Leave it there, please.
+391 [N] My family is my own business. No offense, but you haven't earned that story. Ask me something else.
+400 [N] Is this... is this really it? Is this Bloomfield? Then this is where we part, isn't it. Tell me true, am I home?
+401 [P] You're home. Go on.
+402 [P] Well, not yet. Soon, I promise.
+410 [N] Find Sid, tell him Jillian's come home, and that she owes you her life. And stranger... when you're ready to talk about what we both carry, you'll know where to find me.
+411 [P] Take care of yourself, Jillian.
+5040 [N] All right. Get me clear of this place and pointed toward Bloomfield, and I'm yours until we get there. Lead on.
+5041 [P] Welcome aboard.
+5042 [P] Okay. Let's move.
+5050 [+/F] Let's go. Quickly.
+5060 [N] What is it?
+5061 [N] I'm right behind you.
+5062 [N] Every mile is a mile closer to home.
+5063 [N] Say the word.
+5090 [N] Good as new. You've a gentle touch.
+5091 [N] Thank you. That's much better.
+5092 [N] I can breathe again. Thank you.
+5093 [N] Patched up and ready.
+5094 [N] I was barely scratched, but thank you.
+5095 [N] You needn't have, but I'm grateful.
+5096 [N] A little fussing never hurt. Thanks.
+5097 [N] That one I needed. Thank you.
+5098 [N] Better. Not perfect, but better.
+5099 [N] The pain's easing. Thank you.
+5100 [N] You're out of medicine, I'm afraid.
+5101 [N] Save your supplies for when it's truly dire.
+5102 [N] That didn't take, I'm sorry to say.
+5120 [N] Wait here? All right. I'll keep out of sight.
+5121 [N] I'll stay put. Don't be long.
+5122 [N] Here? ...Fine. But hurry the hell up.
+5123 [N] I'll wait. Watch yourself out there.
+5150 [N] Away it goes.
+5151 [N] As you like.
+5152 [N] All right, no weapon.
+5180 [N] I'll stay close.
+5181 [N] I'll hang back and give you room.
+5182 [N] A middle distance, then.
+5210 [N] How close do you want me?
+5211 [N] Where would you like me?
+5212 [N] Your call.
+5240 [N] Want to see what I'm carrying?
+5241 [N] Take a look.
+5242 [N] Here's my kit. Not much, but it's mine.
+5243 [N] Some of this I lifted off the dead. They weren't using it and I was. No sense being precious about it.
+5270 [N] You want the suit off? ...All right.
+5271 [N] If you say so.
+5272 [N] There. Better?
+5300 [N] Give me a rifle and I'll not embarrass either of us. I can shoot.
+5301 [N] I'm handier with a wrench than a gun, but I'll hold my own.
+5302 [N] Point me at something and I'll make it stop moving.
+5330 [N] Ready when you are. Let's keep moving.
+5331 [N] Back to it, then. Lead on.
+5340 [F] I still flinch when someone raises their voice. Hank did that to me. But you never do. Thank you for that.
+5341 [F] Every morning I wake and remember I can just... walk out the door. I don't think I'll ever get used to it. I hope I never do.
+5342 [F] Do you think Bloomfield is still standing? My family... I try not to hope too hard. Hope was a dangerous thing, where I was kept.
+5343 [F] The sun feels different when nobody owns you. Warmer, somehow. Is that a silly thing to say?
+5344 [F] I keep my rad-suit patched even now. Old habit. It kept me alive.
+5345 [F] If you ever need anything, friend, you have only to ask.
+5346 [F] I hum to myself when I'm frightened. My mother taught me the tune. Mm-mm-mmm... mm-mm...
+5347 [F] Will you stay close on the road? I'm braver when I'm not alone.
+5348 [F] This is it. This is Bloomfield. I... I'm home! After everything, I'm actually *home*. Thank you. A thousand times, thank you.
+5349 [F] These streets, I know them. That's where I skinned my knee as a girl. There's where my father sold his salvage. It's all still standing. It's all still *here*.
+5350 [F] I keep expecting to wake back in that shack. But I won't, will I? This is real. You made it real. I will never be able to repay you.
+5351 [F] [Jillian turns in a slow circle, taking in the town of her childhood. She is crying.]
+5352 [F] The man who wanted to burn the world, Presper, he's finished. Because of you. I got my home back, and you gave everyone else theirs too. That is a great many lives.
+5353 [F] My freedom, my home. I'd given up on both. Now I have to remember how to grow beans.
+5354 [F] [Jillian sleeps through the night now. The fear has finally let her go.]
+5355 [F] No. No, no, no. This can't be Bloomfield. Where's the... where are the... I came so far. I came so *far*. And there's nothing left to come home to.
+5356 [F] My mother's house was there. The market, there. My whole life was *here*, and now it's just glass. I should have been here. I should have *been* here.
+5357 [F] [Jillian sinks to her knees in the rubble of her home and does not move for a long, long time.]
+5358 [F] I know what she is. A slaver. A damn *warlord*. When she speaks I hear the men who kept me chained. But she holds herself like someone who wore a collar too. I saw the scars. So I say nothing. For now.
+5359 [F] She caught me staring at the old marks on her wrists. She did not look away. She just nodded, like we shared a secret we both hated. Maybe we do.
+5360 [F] [Jillian keeps her distance from Kurisu, but her eyes hold more grief in them than hate.]
+900 [Pd] Okay. Bye.
+395 [N] You're vault-born. I'd know the carriage anywhere; I wear it myself. My people came from a Vault too, before it all went wrong. Makes me want to trust you further than good sense allows. What do you want?
+5361 [N] This isn't Bloomfield. Don't you tease me about home. Not about that.
+5362 [Pd] You come with me. Me take you home.
+5363 [Pd] Yes. We go now.
+5364 [Pd] Not now. Soon.
+5365 [Pd] This your home? You stay here now?
+5366 [Pd] Yes. You home. Bye-bye.
+5367 [Pd] No. Not yet.
+5368 [Pd] You take care, Jillian.
+780 [F] Oh! Sorry. Sorry, I'll move.
+781 [F] There. I'm out of your way, see?
+782 [F] You first. I'll stay right behind you.
+783 [F] [Jillian flinches, then steps aside.]
+7300 [P] So which way do we go?
+7301 [N] Let's see... we cut west to the old rail bed, follow it south, then break east into the valley. Longer on a map, faster on your feet.
+7302 [P] Huh. You sound awfully sure of yourself.
+7303 [N] I kept the Hooks' vehicles running for years. Don't try to out-think me on machines or on ground. Just get me moving and I'll get us there.
+7304 [P] Where did you run?
+7305 [N] Oh, I went southwest, toward home. Got within a few days of it before a ghoul patrol scooped me up.
+7306 [P] What did the ghouls want with you?
+7307 [N] Ha. The others they'd have thrown to the breeding pits. Me, they kept. Turns out knowing your way around a rifle and a wrench is worth more than a womb out here.
+7308 [P] Why are you telling me this?
+7309 [N] You've got the Tibbets look about you yourself. If I'm right, then what I carry is a piece of something you need. But not here, not with ghoul ears everywhere. Get me somewhere safe, and I'll tell you the rest.
+7100 [P] Fear. It'll keep you useful.
+7101 [N] So nothing's changed but the owner. All right. Ask what you want. I've had practice answering.
+7102 [P] Who are you, really?
+7103 [P] Nice story. Bet half of it's true.
+7104 [N] Ask the guard which half. ...You still see the girl in the suit. Careful.
+7105 [P] Fine. Keep your damn secrets.
+7106 [P] Fine, genius. Less talk, more walking.

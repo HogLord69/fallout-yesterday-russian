@@ -1,0 +1,416 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Ash=Зола; Back=Назад; Bad=Плох; Bear=Медведь; Brotherhood=Братство; Dead=Мёртв; Deal=Сдать; Dog=Пёс; Dogs=Собаки; Don't=Не пасс; Done=Готово; Eli=Илай; Friend=Друг; Good=Хорош; Jim=Джим; Leave=Выйти; May=Май; People=Люди; Play=Играть; Porter=Портер; Repair=Ремонт; Roxanna=Роксана; Sarah=Сара; Sparky=Спарки; Still=Самогонный аппарат; The=Автомобиль; Toby=Тоби; Tunnel=Туннель; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### fadinah |  =  | пол по прототипу: ж
+100 [F] Grrrrr...
+101 [F] Hssssss!
+102 [F] Rrrrrr...
+110 [D] You see a wild-eyed woman hiding among the rocks.
+111 [D] You see a filthy, sharp-boned woman gone wild. There's no recognition in her flat, animal eyes.
+120 [N] You smell of walls. Of cook-fires, and *people*. I'm done with all that. Down there is a cage with the door left open, and only a fool walks back into a cage. Go back down. Go back *down*, before I open you up!
+121 [P] It's me. It's over. Come home.
+122 [P] [Back away slowly and leave her to the mountains.]
+150 [N] (A woman crouches in the rocks. Her hair is wild and matted, her nails are black, and her lips are peeled back off her teeth in a low snarl. She smells like an animal. She does not look safe. ...But she is a lady, all alone up here, and ladies are nice.)
+151 [Pd] Nice lady? [reach out to pet her]
+152 [Pd] Scary lady! Teeth! Me go! Bye!
+### fadog | Hunting Dog = Охотничий пёс | пол по прототипу: ?
+100 [D] You see a Hangdogs hunting dog harnessed for a travois.
+101 [D] This dog was trained from a pup to track runaways, and it's already got your scent.
+200 [F] [A long, low growl.]
+201 [F] [It looks at you, then at Cut-Nose, waiting for one word.]
+202 [F] [It sniffs the air in your direction and files you away.]
+### faelev |  =  | пол по прототипу: ?
+100 [D] You see a dark hole in the fort floor.
+101 [D] You see a jagged shaft where the freight elevator fell into the flooded dark. Something down there is moving.
+102 [D] From somewhere far down in the shaft, a child is crying. It's Toby.
+103 [D] A fresh cave-in of rubble and timber has sealed the shaft.
+110 [N] Toby's voice comes up out of the dark. He's down in the nest, and the ants are all around him.
+111 [N] Toby is up top, wrapped in a blanket and shaking. The shaft still gapes, ants boiling up over the lip. Left open, this hole won't close on its own.
+112 [N] Rubble and silence where the shaft was. Whatever was down there is buried with it.
+113 [N] The dark shaft of the warehouse's old freight elevator. Its car fell away into the flooded cellar years ago. A cold, wet draft rises from below.
+114 [N] You lower yourself into the shaft, into the clicking dark and stabbing mandibles. You come away bleeding from a dozen bites, but you haul the boy up into the light, kicking and sobbing and *alive*.
+115 [N] You set the charge and climb clear. The blast folds the shaft in on itself, and cuts the child's cries off mid-breath, buried under a hundred tons of stone. Then, from across the fort, a woman's scream. The shockwave has brought a wall down on Sarah.
+116 [N] You set the charge and climb clear. The blast folds the shaft shut, burying the nest for good. Then, from across the fort, a woman's scream. The shockwave has brought a wall down on Sarah.
+120 [P] [Climb down after him.]
+121 [P] [Drop the charge and seal the shaft, boy and all.]
+122 [P] Dynamite the shaft shut. (It will cave in the fort walls.)
+129 [P/Pd] [Back away from the edge.]
+117 [N] You wrestle with the old freight mechanism for most of an afternoon, freeing the seized car and rigging a new brake off scavenged cable. At last it grinds upward and locks home, sealing the shaft under solid decking.
+118 [N] The old mechanism is seized solid, and no amount of coaxing will turn it today. You'll need a surer hand... or a cruder solution.
+119 [N] The freight elevator runs again. Its car is seated flush over the shaft. Where a lethal hole once gaped, there's only solid decking now.
+29001 [D] You rescued Toby from the ant nest beneath the fort.
+150 [N] (There is a dark, dark hole in the ground, and far down inside it a little voice is crying and crying. A child, all alone and so scared. You have to get the baby. You have to.)
+151 [Pd] Baby in hole! Baby *scared*! Me go get baby! Me go get baby *now*!
+152 [Pd] [back slowly away from the dark hole]
+153 [N] (The little one is safe up top now, but the black hole still gapes in the floor, and horrible biting bugs are boiling up out of it. You do not want to go near that hole again. No.)
+154 [N] (Just a hole in the ground. You don't like it.)
+123 [P] [Repair the freight elevator and cover the shaft.]
+200 [N] [Down in the shaft two voices carry up: the boy's, high and terrified, and beneath it, Ashley's.] "Toby! Toby, I've got you, I'm here, I'm *here*. Hold onto me and don't you let go..." [She went in after him the second he fell. Now the nest has them both.]
+201 [P] Hold on, Ash. I'm coming down!
+202 [N] [You drop into the dark and find her wedged into a cleft of stone with Toby against her chest, her back a ruin of bites. You hand the boy up first. Then you haul her back up into the sun, torn and shaking and alive.]
+160 [P] [There is enough plastic explosive in your pack to do more than seal a hole. Sunk deep enough in this shaft, under the load-bearing spine of the warehouse... it would bring down the fort.]
+161 [N] [People live here now: you can hear Roxanna's voice in the courtyard, someone laughing, a child. This charge ends Fort Abandon and everyone inside its walls.]
+162 [N] [The fort is a corpse already. Sunk deep in the flooded cellar, the charge would bring the old warehouse down on its own bones. There is no undoing it.]
+163 [P] [Set the charge.]
+164 [D] The blast starts deep under your feet, and the chain reaction follows. Pillar after pillar lets go. The warehouse folds inward, and the walls of junk and telephone poles pour down after it.
+165 [D] When the dust settles, there is no fort. Just a debris field, with the windmill lying across it like a dropped toy.
+166 [D] Not everyone got out. You knew that when you set it.
+167 [N] [It is done. Nothing moves in the rubble but the dust.]
+168 [N] [A crater of packed rubble where the shaft used to be. Far below, the cellar is sealed forever.]
+169 [D] You see a debris field.
+170 [D] You see the ruin of Fort Abandon, girders and telephone poles lying where you brought them down.
+171 [P] [Walk away.]
+7500 [Pd] Bugs bad! Me throw boom in hole!
+7501 [N] (The boom stick is big. A boom that big could shake the fort. Walls might fall down. Somebody might get hurt.)
+7502 [Pd] Me throw boom anyway!
+7503 [Pd] No boom. Me go away.
+### faemplc |  =  | пол по прототипу: ?
+100 [D] You see a heavy weapon emplacement.
+101 [D] You see a rusted pre-War gun on a watchtower mount. The action's frozen, but someone who knows guns could fix it.
+102 [D] The restored wall gun covers the long straight approach a war party would have to use.
+103 [D] You see a bare weapon mount with four sheared bolts and a clean patch where the gun sat.
+105 [D] The action is frozen solid. It wants Repair, and patience. A gunner would know the trick of it faster than most.
+110 [D] Hours of scraping and coaxing, and skinned knuckles. Then the action cycles once, twice, and the old gun swings free on its mount.
+111 [D] You know this weapon. You clean it, ease the springs and true the feed tray. It dry-cycles smoothly.
+112 [D] It already tracks true. Leave it to its watch.
+113 [D] Nothing left up here but the mount and four bolt holes.
+114 [D] The mount bolts would come loose with some leverage, and the gun could come off the wall and travel. The fort would lose its overwatch. Use it again if you mean it.
+115 [D] The bolts shriek loose one by one and the gun comes off the wall and onto your shoulder, heavier than sin.
+116 [D] The Hangdog blood debt is not settled, and they will come at this fort again. The gun stays on the wall until it is.
+117 [D] That skill accomplishes nothing here. The gun needs Repair, and maybe a gunner's eye.
+118 [D] Frozen bolts, rust welded to rust. It defeats you today. It will still be here tomorrow.
+### faenvoy |  =  | пол по прототипу: м
+100 [D] You see an envoy in faction colors, hand near a weapon.
+101 [D] This is the envoy of the faction blamed for Roxanna's death, here to broker a peace.
+110 [N] You. They say you've kept a level head in this madhouse. My people did *not* kill your matron! But everybody in this fort is looking at us like we're already guilty, and if that doesn't change, fast, I ride out of here and come back with two hundred guns. So tell me true. Do you have anything but their fear and their pointing fingers?
+111 [N] Don't. Don't you come at me with the same rope the rest of them are fitting for my neck. My people did not do this thing. I've said it a dozen times to a dozen damn frightened fools. They want a throat, and mine's the nearest. Bring me proof, or bring me a horse. One of the two happens before nightfall.
+112 [N] The Battalion. Not us! I'll put this in front of my people, and in front of yours. There'll be no war party, not over a lie some outsider told to set us at each other's throats. My faction won't forget who kept the peace when it would have been easier to let us burn.
+120 [P] [Show them the proof it was the Battalion.]
+129 [P] Not yet, but I'll find the truth.
+150 [N] Gods. Away with you, simpleton. This is blood-business, no matter for the likes of you. Get somewhere safe before it all comes down.
+151 [Pd] Angry man scary. Me go. Bye.
+160 [N] ...What is that in your hand? That's Battalion sign. Their mark. Then it wasn't us. Gods, it wasn't us. Give it here, and let them all see it.
+161 [Pd] Bad army did it! See? See?
+162 [Pd] No fight now. Good. Bye.
+### faext | Fort Abandon = Форт Отречение | пол по прототипу: ?
+100 [D] You look like you were late for whatever fight took place here. Broken arrows and spears jut from the corpses around the walls. Smoke still threads up from inside the fort.
+110 [D] You hear a lot of dogs baying somewhere down the east road. Under them, men's voices are coming this way.
+500 [D] The last of the work is done. The scavengers are gone and the dead are buried. The radio works and the windmill turns again. Fort Abandon is whole, and it answers to you now. This place is yours.
+120 [D] War drums roll down the street, and the answering howl is nothing like a trading party. The Hangdogs have come back to the dead fort for you.
+29001 [D] You decided what to do with the man hanging in Fort Abandon.
+520 [D] Word comes up from the town while your back is turned. Roxanna is dead, knifed in her own doorway, and the fort is already at each other's throats over which of the claimants did it. You need to get back there. Now.
+530 [D] A figure comes in through the gate at that unhurried, winched-together walk you'd know anywhere. The Hanged Man has come back.
+540 [D] Word reaches you from the eastern road. The detachment holding your fort has changed its colors. The knights on your ramparts answer openly to the Circle of Steel now, and to the Steel Hand who rules the bunker. Your fort has been the Circle's eastern eye all along.
+541 [D] Word reaches you from the eastern road. With the Circle of Steel broken and its Elder brigged, the detachment at your fort struck its tents in the night and marched west without a word. Your walls are your own again... and, with the Battalion still out there, undefended.
+542 [D] The detachment is gone, marched west in the night. The Elder will hear exactly why.
+550 [D] The Dogtown salvagers roll in through your gate, wagons piled high with scrap, Porter at the head and Gustavo's racks lashed down behind. Your fort has a salvage yard now.
+121 [D] Screaming starts at the corral wire before a single arrow flies. The charge has run into the live fence. The smell of burnt hide rolls across the fort. Not all of them get up.
+122 [D] From the parapet the old gun opens up, walking fire down the straight of the street. The charge breaks around the bodies it leaves.
+123 [D] Fort Abandon is a debris field now. The warehouse folded on its own cellar, the walls poured in after it, and the windmill lies across the wreck. Nothing to enter. Nothing to claim.
+560 [D] The fort smells of sickness. The settlers are on short rations and there are two fresh graves outside the wall. Each pot in the kitchen gets sniffed before anyone eats from it.
+561 [D] There was a fight in the yard while you were gone. Settlers against claimant men, fists and then a knife. Nobody died. Nobody will say who started it, either, and the envoys have put guards on their own doors.
+562 [D] Somebody cleaned out the fort's strongbox in the confusion. The caps waiting for you from the pit and the salvage yard are gone.
+563 [D] Riders came in from the east two nights ago, met someone outside the walls and left before dawn. The watch saw the lantern. Nobody saw the face. By morning three settlers had packed up and gone looking for safer walls.
+564 [D] Someone took a wrench to the generator on the way out. The fort's power is out until it's repaired.
+### faflag |  =  | пол по прототипу: ?
+100 [D] You see the fort's flagpole.
+110 [D] You see a makeshift flagpole flying a faded Twin Mothers rag. Someone wanted the pacifists blamed.
+111 [D] The flagpole flies your colors now.
+112 [D] The two-headed Bear of the New California Republic snaps in the wind above the fort.
+113 [D] The Legion's gold eagle on red hangs from the pole. It warns everyone on the eastern road.
+114 [D] A dog-skin banner flies from the pole, Hangdog-fashion, to ward off ghosts and men.
+115 [D] The flagpole stands bare, the halyard tapping against it in the wind.
+120 [N] The tattered Twin Mothers flag snaps overhead - a lie hung to frame a tribe that never lifts a spear. Until this place is yours, you can cut the rag down, but you can't raise your own.
+121 [N] The flagpole is yours now, and the eastern road can read what flies from it. Whose colors go up?
+130 [P] Cut down the Twin Mothers rag.
+131 [P] Run up my own colors.
+132 [P] Fly the Bear of the Republic.
+133 [P] Fly the Eagle of the Legion.
+134 [P] Fly the Hangdog dog-skin.
+135 [P] Fly nothing. Leave the pole bare.
+140 [P] Change it again.
+141 [P] [Step back from the pole.]
+151 [?] You run your own colors up the pole. Anyone on the road can see who holds Fort Abandon now.
+152 [?] You raise the two-headed Bear. The Republic's colors fly over its old eastern fort again - whatever the Republic would make of who put them there.
+153 [?] You raise the Legion's Eagle. Caesar's mark over Fort Abandon is a message that will travel a long way east, and not a friendly one to anyone flying stars.
+154 [?] You raise a dog-skin banner, Hangdog-fashion. The tribes of the Great Basin will know this fort stands with the dog-men now.
+155 [?] You haul the flag down and leave the pole bare.
+200 [N] (A ragged, ugly flag flaps overhead on the pole, torn and stained, the mark of whoever wrecked this place. It is not a nice flag. You do not like it.)
+201 [Pd] Ugly flag! Bad flag! Me pull it *down*!
+202 [Pd] Pretty pole. Bye.
+203 [N] (The pole over your fort has no flag on it now. It's yours. You could put your very own mark up there, if you wanted. Something that means *you*.)
+204 [Pd] Me put up *my* flag! My own one!
+160 [D] A length of knotted rope flies from the unclaimed fort's pole instead of a flag.
+161 [D] A noose hangs from the pole where a flag should be. Travelers passing by know whose fort this is.
+162 [D] The Crimson Caravan's red pennant flies over the fort, their eastern depot now.
+163 [D] The Three-Some Caravan's sun-faded pennant flies over the fort. It's their eastern depot now.
+164 [N] The pole isn't yours to change anymore. You gave the fort away, and what flies here is the new owner's business.
+165 [N] (This flag is not yours anymore. You gave the fort to somebody. You leave it alone.)
+### faflagct |  =  | пол по прототипу: ?
+100 [F] The tattered rag the sackers left on the pole comes down.
+101 [F] There is no ceremony. A settler ties a knot on the halyard and heaves.
+102 [F] Your colors go up over Fort Abandon, and they can be seen a mile down the road.
+### faflash1 |  =  | пол по прототипу: ?
+100 [D] The street tilts. The light goes the color of old paper, and the ruin around you un-ruins itself. Walls stand whole, dusk comes down, and the fort's windmill turns. This is not now. This is his.
+103 [F] Dusk. We came at dusk, when people watch their suppers and not the road.
+104 [D] A war cry rises somewhere up the street, then a dozen more, closing in. Dogs bark under them.
+105 [F] Water first. Always the water. A fort drinks before it fights.
+106 [D] Torches come slowly down the street one at a time. Somewhere ahead of them, a gate is opening from the inside.
+107 [D] At the head of the line stands a figure that carries no torch and no spear. Slowly, across a whole year, the mask turns toward where you stand.
+108 [F] I priced every stone of it. Then I stood where you're standing, and I watched them collect.
+### faflash2 |  =  | пол по прототипу: ?
+100 [D] The fort again - but wrong. The light comes from nowhere, the color of old paper, and there is no wind at all. Fort Abandon is not usually this quiet.
+101 [D] They stand in a ring, the fort's dead - arrows still in them, burns still on them. They are not screaming. They are not accusing. They are only watching.
+102 [D/F] I know your faces. I KEPT the ledger. Every name. Every price.
+103 [D] One by one, without moving, they stop looking at what he was and start looking at what he is. They look at the new, burned face. He makes a sound you haven't heard from him before.
+104 [D/F] Tell me the moral! If I'm the lesson - TELL ME THE MORAL!
+### fagames |  =  | пол по прототипу: м
+100 [D] You see a loud man in a patchwork coat.
+101 [D] A wiry, restless fellow in a patchwork coat, working a crowd even when there isn't one.
+110 [N] *There's* the boss of the fort! Listen to me. You've built something fine here. Walls, water, full bellies. And you know what full-bellied folk want next? *Entertainment!* A reason to cheer and *wager*!
+111 [N] Step right *up*, boss! The Fort Abandon Games, and the house always makes room for whoever signs the paychecks. What's your poison? Fists in the ring, a sure hand on the shooting line, or the honest tumble of the bones? Small wager, big glory!
+120 [P] Here's your stake. Run your Games.
+121 [P] Uh, sorry. Maybe later, showman.
+130 [N] The Fort Abandon Games are *open*! You won't regret this, boss! By week's end there won't be a glum face inside these walls, or a caravan on the road that doesn't stop to see the show!
+129 [P] Just here to watch. Carry on.
+140 [?] Let's see what you've got. I'll enter a contest.
+141 [P] The ring. Put up your best. I'll knock him down.
+142 [P] The shooting line. My eye against your plates.
+143 [P] The bones. Let's see how the dice like me.
+144 [P] [You haven't the coin to wager right now.]
+150 [N] Winner! Winner and *still* the boss of the fort! *He hands you the pot.* Come back and defend that title anytime, boss.
+151 [N] And *down* goes the boss! It happens to the best of 'em! House takes the wager. Shake it off and try again, eh?
+152 [N] Dead center, every one! The boss can *shoot*, folks! *He hands over the purse.* Remind me never to owe you money.
+153 [N] Ohhh, so close! A hair to the left and it's yours. The house keeps the wager, but the line's always open, boss.
+154 [N] And the dice *love* the boss tonight! Rake it in, rake it in!
+155 [N] The house eats that one, I'm afraid. That's why they call it a wager and not a wage. Care to win it back?
+160 [P] Again. Deal me in.
+145 [P] Enough parlor tricks. Show me the *pit*: real fighters, real stakes. I'll go in myself.
+170 [N] *Now* you're talking my language, boss! The crowd's *thirsty*. So how do you want it? A friendly exhibition, where everybody walks away, or the *blood*-pit, where the loser doesn't get up? A whole pack turned loose on you and yours at once, or one challenger after another climbing to my champion? The house takes a buy-in either way.
+171 [P] Exhibition. Send your team at me and mine, knockdowns, no killing.
+172 [P] Exhibition gauntlet. One at a time, till someone yields.
+173 [P] The blood-pit. Your team against mine. To the death.
+174 [P] The blood-pit gauntlet. One after another, to the death, up to your champion.
+175 [P] On second thought, back to the little games.
+176 [N] [You haven't the coin for the pit's buy-in right now.]
+177 [N] The burned man's rules, boss, and he'll enforce them personally. No blood on his sand. A friendly bout it is. A whole side at once, or one climber at a time? Either way, everybody who steps in steps back out.
+180 [N] Gloves *on*! A friendly turn, boss. First side flat on the sand loses, and everyone shakes hands after. Step in when you're ready!
+181 [N] A gentleman's gauntlet! They'll come at you one at a time, and whoever's had enough throws in the towel. No graves today, just glory. In you go!
+182 [N] The blood-pit it is! My whole pack, all at once, and no quarter asked or given. Last ones breathing win the sand. May it be you, boss. Step in!
+183 [N] The *gauntlet*! One killer after another, each meaner than the last, right up to my champion, and only one of you walks out. Into the pit!
+184 [P] [Step onto the sand.]
+185 [N] Not *now*, boss. You're in the damn middle of it! Put 'em down and *then* we'll talk purse. Unless you're crying off?
+186 [P] [Forfeit the bout.]
+187 [N] Bottled it, eh? No shame. The sand's always here tomorrow. House keeps the buy-in, mind. That's the rules.
+190 [N] And *still* undefeated, your *champion*, the boss of the fort! *He throws you a fat purse.* Not a grave dug! Folk'll be talking about that for a week. Come back and do it again, champ!
+191 [N] The last one's *down* and the boss stands *alone* in the red sand! Your *champion*, folks, unbeaten! *He presses a heavy purse on you.* That's the kind of legend puts a fort on the map!
+192 [P] [Take the purse.]
+200 [N] Well now! A card-sharp struts up to *my* dice. Takes one showman to know another, friend, but the crowd's watching, and so am I. Loaded bones an' light fingers get a fella tossed the hell off the wall. Play it straight, and step right up!
+201 [N] I run games for honest folk an' the other kind both. Your coin spends the same either way. Just keep your trouble outside my ring, hey? Now, what's your game?
+250 [N] Well step right *up*, my friend, step right up! What'll it be? The shooting, the bones, or the good honest *fists*? ...ah, fists, is it. Course it's fists. Put your coin down and let's see what you've got!
+251 [Pd] Me *punch*! Me strong! Me punch good!
+252 [Pd] Bye.
+253 [N] No games running just yet. Somebody's got to pay to open 'em up first. You come on back when the ring's lit and the coin's flowing, eh? Then we'll have some fun.
+254 [N] (You wind up big and slow and clumsy, and the challenger, grinning, steps right into it, and goes down like a dropped sack. The crowd *roars*. Somebody presses a fat handful of shiny into your fist.)
+255 [N] (He's quicker than he looks. You end up flat on your back staring at the sky, and your wager's gone. The crowd laughs, but not unkindly.)
+256 [Pd] Again! Again! Me punch *more*!
+257 [Pd] ME WIN! ME CHAMPION! Ha ha ha! Shiny!
+258 [Pd] Me stop now. No more fight. Owie.
+259 [Pd] [keep fighting]
+900 [Pd] Okay. Bye.
+210 [P] I've been reading this fort since I walked in. Southwest room off the courtyard - felt scraped off the tables, dice-corner wear on the floor, a lookout slit facing the door. That was the gaming room, back when this place had money in it.
+211 [N] You read *all* that off a damn floor? Friend, you have the eye! That's the room, sure as rain is rare. The old-timers called it the House of Both Heads. When these walls fill back up, that room reopens, and somebody with your talents will always have a seat in it. On the house.
+212 [P] Thanks. Keep the seat warm.
+300 [P] Who's on the sand today? I'd like to watch a bout.
+301 [P] Back to the games.
+302 [N] The bouts, boss! You don't fight, you don't bleed. You pick a side and put a hundred on it. Win inside the first exchange and I throw in a little extra. So what's it gonna be, fists or fangs?
+303 [N] Under the burned man's damn rules it's fists only, and they shake hands after. No beasts on his sand. You still want a bout?
+304 [P] Fists. Put two of your fighters in.
+305 [P] Fangs. Let's see the animals.
+310 [N] That's all the sand gets for today, boss. Fighters need their rest and the beasts need feeding. Come back tomorrow.
+330 [+/P] My hundred's on
+332 [P] Hm, let me take a closer look at them first.
+333 [P] No bet. I'll just watch.
+334 [P] Not right now.
+340 [N] Done and done! Clear the sand!
+341 [N] The boss has spoken! Places, everybody!
+342 [N] Get yourself a good spot, boss. They're coming out!
+343 [P] [Watch the bout.]
+350 [?] Gravel
+351 [?] Hatchet Joe
+352 [?] Lefty Garza
+353 [?] Quick Eli
+354 [?] Two Crows
+355 [?] Big Ollie Kettle
+356 [?] Preacher Hale
+357 [?] Sunny Dusk
+360 [?] Digger the mole rat
+361 [?] Old Gums the mole rat
+362 [?] Bulldozer the greater mole rat
+363 [?] Mama Tunnel the greater mole rat
+364 [?] Scrap the wild dog
+365 [?] Rustbucket the wild dog
+366 [?] Gold Tooth the gecko
+367 [?] Sparky the gecko
+368 [?] Stinger Jim the radscorpion
+369 [?] Undertaker the radscorpion
+370 [?] Bacon the pig rat
+371 [?] Sweet Pea the pig rat
+380 [?] Today's bout:
+381 [?] against
+383 [?] On the sand in a minute:
+384 [?] , and taking the other corner,
+387 [?] versus
+388 [?] . Gonna be a good one.
+390 [?] The book can't split 'em. Either one pays double.
+391 [?] The book likes
+392 [?] . Bet on that one and you get your stake back with half again.
+393 [?] pays three for one.
+394 [?] Chalk says
+395 [?] is near a lock. Pays a fifth on top of your stake and not a cap more. Put your coin on
+396 [?] and it comes back five-fold.
+397 [?] And with the house paying fat this season, there's another hundred on top of any winning bet.
+400 [F] Felt that one in the back row, folks!
+401 [F] Look at 'em circle! Neither one wants to blink first.
+402 [F] Inside, inside! Work the ribs!
+403 [F] That's a hit you'll be telling your grandkids about.
+404 [F] Still standing! Somebody check if that's even legal!
+405 [F] Ooh, that's gonna leave a mark.
+406 [F] The sand's getting red and the crowd's getting loud!
+407 [F] Too slow! Way too slow!
+408 [F] Keep your coin in your fist, folks. This one could go either way!
+409 [F] Now *that* is what you paid for!
+410 [F] Up, up, damn it! Nobody quits on my sand!
+411 [F] Dodge, weave, and... no, didn't dodge that one.
+412 [F] Whoever had money on a short fight, you can put it back in your pocket.
+413 [F] I've seen caravan brahmin fight cleaner than this. I *love* it!
+420 [+/F] And that's it!
+421 [+/F] is still standing and
+422 [+/F] has had enough!
+424 [+/F] takes the bout! Somebody help the other fella off the sand.
+426 [+/F] wins it! Drag the loser out, boys.
+427 [+/F] It's over!
+428 [+/F] is the last one breathing, and
+429 [+/F] is tonight's stew.
+430 [F] Fists only, to the yield! FIGHT!
+431 [F] Open the pens!
+432 [F] Not now, boss, I'm calling a bout!
+440 [+/D] You collect
+441 [+/D] caps on your wager.
+442 [D] Your wager stays with the house.
+443 [D] The showman adds a bonus for the quick finish.
+450 [+/D] You size them up.
+451 [+/D] is the better fighter, whatever the book says.
+452 [D] You size them up, but you can't tell which one has the edge.
+453 [D] You size them up. It's as even a match as it looks.
+260 [Pd] Fight! Me watch fight!
+261 [N] No more fights today. Tomorrow, okay? Tomorrow!
+262 [+/N] Ha! A fan! Okay, here's who's fighting:
+263 [+/N] and
+264 [+/N] . Want to put a coin on one?
+265 [+/Pd] That one!
+267 [Pd] Me just watch.
+268 [Pd] Watch!
+7300 [P] Oh? What kind of entertainment?
+7301 [N] Give me a stake and a corner of your yard and I'll give you Games! Fights, shooting matches, dice, regular as the sunrise.
+7302 [P] What's in it for the fort?
+7303 [N] Happy folk stay. Happy folk spend. And the traders on the eastern road will hear about Fort Abandon. What do you say? Let's make this place *sing*!
+7100 [P] You talk too much, showman.
+7101 [N] Talking's the trade, boss! A quiet barker is a hungry barker. But fine, short version. Games, crowds, caps. Yours, if you fund it.
+7102 [P] These games are rigged and you know it.
+7103 [N] Rigged? Boss, the only crooked thing in my yard is my smile. The dice are honest. It's *luck* that cheats.
+7104 [P] Fine. Let's see your games.
+7105 [P] You sell blood for caps. Vulture.
+7106 [N] Vulture? I sell what the crowd pays for, boss. You're the one asking to climb in. So which is it?
+7107 [P] Fine. Let's talk fights.
+7108 [P] You'd sell tickets to your own funeral.
+7500 [Pd] Me fight in big pit!
+7501 [N] Ha! I like the spirit, friend, but the pit takes a buy-in and your purse is short. Come back with more caps.
+7502 [N] The burned man's rules. Gloves only, and nobody dies. All of them at once, or one at a time?
+7503 [Pd] All come at once! Play fight!
+7504 [Pd] One, then next one! Play fight!
+7505 [N] *Now* you're talking! A play fight where everybody gets up after, or the blood-pit where the loser doesn't? All at once, or one at a time? Costs a buy-in either way.
+7506 [Pd] Real fight! All at once!
+7507 [Pd] Real fight! One, then next one!
+### fagarscr |  =  | пол по прототипу: ?
+100 [F] Please don't touch the equipment. The radio shack is a Brotherhood facility now.
+101 [F] The Steel Hand wants every frequency on this frontier logged.
+### fagarsn |  =  | пол по прототипу: ?
+100 [F] Elder's orders. We hold the walls; you run the town.
+101 [F] Ad Victoriam. Keep your people back from the ramparts.
+102 [F] Quiet on the eastern road. Quiet's how we like it.
+103 [F] The Battalion comes, they come through us first.
+104 [F] The Steel Hand holds this wall now. The rest is your concern.
+105 [F] Keep walking, keeper. The Circle remembers who opened the gate.
+106 [F] The old Brotherhood went soft in the west. Out here, we don't.
+110 [D] You've turned your guns on the Elder's knights. The garrison won't forget it, and neither will the bunker.
+### fagen |  =  | пол по прототипу: ?
+100 [D] You see a dead generator.
+101 [D] You see a gutted pre-War generator. With the right parts and a good hand with machines, it could power the fort.
+102 [D] The generator you fixed throbs on, feeding lights and pumps all through the fort.
+103 [D] The generator's a snarl of crossed wires now. It'll take a far better hand to save it.
+110 [D] That skill accomplishes nothing on a dead generator.
+111 [D] It's already running. No sense fixing what isn't broken.
+112 [D] You work for the better part of an hour, reseating boards and splicing what the scavengers left. It sputters, then catches. All through the fort, lights blink and hold. The place has power again.
+113 [D] You get a fistful of sparks and a curl of acrid smoke for your trouble. Not today, and you've maybe made it a touch worse fumbling in there.
+### fagitenf |  =  | пол по прототипу: ?
+100 [D] You see a settler you don't quite recognize, working the edge of a small crowd.
+101 [D] One of the fort's newer faces, helpful, easy to talk to, somehow at the center of whatever's going wrong today. Something about the way he watches the room doesn't match the smile.
+111 [?] You come on him in the middle of a knot of frightened settlers, feeding them a story about how one of the claimant factions has been slipping armed men in after dark, how the fort's own people will be first against the wall when it comes. The crowd is drinking it down, and their eyes are getting ugly.
+112 [?] You catch him kneeling at the water barrels, back to the yard, with a small vial tipped over the open bung. He hears your step and straightens too fast. His hands are too empty, his smile too quick. One bead of something dark still slides down the wood.
+113 [?] You round a corner onto him with a smaller settler bunched up in one fist, his voice low and flat: "... so you talk to the wrong people again, friend, and next time it won't be a warning." He clocks you, lets go, spreads his hands, all easy.
+121 [?] [You take the story apart in front of them until the crowd drifts off. The agitator melts into the press of bodies.]
+122 [?] [You catch his wrist and hold his vial of cutting agent up for the yard to see. He wrenches free and vanishes, but the barrels are clean, and you can prove the stores were poisoned by a hand, not by rot.]
+123 [?] [You put yourself between them and make it plain that this fort looks after its own. He eases back into the crowd, but you've marked his face.]
+130 [N] [You lean in, a word here, a suggestion there, and the mood turns darker. The agitator catches your eye: he knows exactly what you are, and he's delighted. The fort tips a little closer to the fire.]
+140 [N] [You try, but the moment slides past with the agitator riding it. No proof, no thanks.]
+150 [N] [He's already got a blade out.] Should've walked on.
+151 [N] Have it your way, then.
+200 [P] [Step in and defuse it.]
+201 [P] [Feed the fire.]
+202 [P] [Put him down.]
+209 [P] [Walk on.]
+250 [Pd] BAD MAN! You a BAD MAN! Stop it! Everybody, BAD MAN HERE!
+251 [Pd] (wander on)
+252 [N] (You throw out an arm and holler, pointing right at him, loud as a klaxon, and the crowd turns, not toward whatever poison he was pouring, but toward the shouting simpleton and the man you're pointing at. His whole trade is the quiet word, the unseen nudge; a fool bellowing his name and stabbing a finger at him is what he cannot work around. He curses under his breath and melts away into the crowd before the staring turns to questions.)
+253 [Pd] Bad man gone! Ha ha! Me did good! Bye!
+### fagitrum |  =  | пол по прототипу: ?
+100 [D] You see a settler you don't quite recognize, working the edge of a small crowd.
+101 [D] One of the fort's newer faces, helpful, easy to talk to, somehow at the center of whatever's going wrong today. Something about the way he watches the room doesn't match the smile.
+111 [?] You come on him in the middle of a knot of frightened settlers, feeding them a story about how one of the claimant factions has been slipping armed men in after dark, how the fort's own people will be first against the wall when it comes. The crowd is drinking it down, and their eyes are getting ugly.
+112 [?] You catch him kneeling at the water barrels, back to the yard, with a small vial tipped over the open bung. He hears your step and straightens too fast. His hands are too empty, his smile too quick. One bead of something dark still slides down the wood.
+113 [?] You round a corner onto him with a smaller settler bunched up in one fist, his voice low and flat: "... so you talk to the wrong people again, friend, and next time it won't be a warning." He clocks you, lets go, spreads his hands, all easy.
+121 [?] [You take the story apart in front of them until the crowd drifts off. The agitator melts into the press of bodies.]
+122 [?] [You catch his wrist and hold his vial of cutting agent up for the yard to see. He wrenches free and vanishes, but the barrels are clean, and you can prove the stores were poisoned by a hand, not by rot.]
+123 [?] [You put yourself between them and make it plain that this fort looks after its own. He eases back into the crowd, but you've marked his face.]
+130 [N] [You lean in, a word here, a suggestion there, and the mood turns darker. The agitator catches your eye: he knows exactly what you are, and he's delighted. The fort tips a little closer to the fire.]
+140 [N] [You try, but the moment slides past with the agitator riding it. No proof, no thanks.]
+150 [N] Should've walked on.
+151 [N] Have it your way, then.
+200 [P] [Step in and defuse it.]
+201 [P] [Feed the fire.]
+202 [P] [Put him down.]
+209 [P] [Walk on.]
+250 [Pd] BAD MAN! You a BAD MAN! Stop it! Everybody, BAD MAN HERE!
+251 [Pd] (wander on)
+252 [N] (You throw out an arm and holler, pointing right at him, loud as a klaxon. The crowd turns to the shouting simpleton and the man you're pointing at. His trade is the quiet word; he cannot work around a fool bellowing at him. He curses under his breath and melts away into the crowd.)
+253 [Pd] Bad man gone! Ha ha! Me did good! Bye!
+### fagitsab |  =  | пол по прототипу: ?
+100 [D] You see a settler you don't quite recognize, working the edge of a small crowd.
+101 [D] One of the fort's newer faces, helpful, easy to talk to, somehow at the center of whatever's going wrong today. Something about the way he watches the room doesn't match the smile.
+111 [?] You come on him in the middle of a knot of frightened settlers, feeding them a story of how one of the claimant factions has been slipping armed men in after dark, how the fort's own people will be first against the wall when it comes. The crowd is drinking it down, and their eyes are getting ugly.
+112 [?] You catch him kneeling at the water barrels, back to the yard, with a small vial tipped over the open bung. He hears your step and straightens too fast. His hands are too empty, his smile too quick. One bead of something dark still slides down the wood.
+113 [?] You round a corner onto him with a smaller settler bunched up in one fist, his voice low and flat: "... so you talk to the wrong people again, friend, and next time it won't be a warning." He clocks you, lets go, spreads his hands, all easy.
+121 [?] [You take the story apart in front of them until the crowd drifts off. The agitator melts into the press of bodies.]
+122 [?] [You catch his wrist and hold his vial of cutting agent up for the yard to see. He wrenches free and vanishes, but the barrels are clean, and you can prove the stores were poisoned by a hand, not by rot.]
+123 [?] [You put yourself between them and make it plain that this fort looks after its own. He eases back into the crowd, but you've marked his face.]
+130 [N] [You lean in, a word here, a suggestion there, and the mood turns darker. The agitator catches your eye: he knows exactly what you are, and he's delighted. The fort tips a little closer to the fire.]
+140 [N] [You try, but the moment slides past with the agitator riding it. No proof, no thanks.]
+150 [N] Should've walked on.
+151 [N] Have it your way, then.
+200 [P] [Step in and defuse it.]
+201 [P] [Feed the fire.]
+202 [P] [Put him down.]
+209 [P] [Walk on.]
+250 [Pd] BAD MAN! You a BAD MAN! Stop it! Everybody, BAD MAN HERE!
+251 [Pd] (wander on)
+252 [N] (You throw out an arm and holler, pointing right at him, loud as a klaxon. Heads in the crowd turn to the shouting simpleton and the man you're pointing at. His trade is the quiet word; a fool bellowing at him is something he cannot work around. He curses under his breath and melts away into the crowd.)
+253 [Pd] Bad man gone! Ha ha! Me did good! Bye!

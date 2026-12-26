@@ -1,0 +1,470 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bear=Медведь; Can=Банка; Cook=Повар; Croz=Кроз; Don't=Не пасс; Earth=Земля; Eugene=Юджин; Even=Чёт; Gail the Meat Cleaver=Гейл Мясницкий Тесак; Gail=Гейл; Gamma=Гамма; Good=Хорош; Grandmother Spider=Бабушка Паучиха; Hocus=Хокус; Hope=Хоуп; Kurisu=Курису; Leave=Выйти; Long=Долгое; May=Май; Mechanic=Механик; Mine=Шахта; People=Люди; Prisoner=Заключённый; Still=Самогонный аппарат; Strength=Сила; Sulik=Сулик; The=Автомобиль; Watch=Часы; Well=Колодец; Wiggie=Вигги; You=Вы
+### tbgail | Gail the Meat Cleaver = Гейл Мясницкий Тесак | пол по прототипу: ?
+100 [D] You see an older, attractive woman.
+101 [D] You see Gail the Meat Cleaver.
+102 [D] Her head is shaved, and she's wearing a blood-stained uniform.
+150 [D] That will leave a nasty scar but hey, you feel better than ever!
+230 [N] Hel- Ouch! Looks like you've gotten yourself into one hell of a mess. And those makeshift bandages... You must have a deathwish, my boy. You should have sought professional help ages ago! Sit down on the table right now!
+231 [N] Hel- Ouch! Looks like you've gotten yourself into one hell of a mess. And those makeshift bandages... You must have a deathwish, my girl. You should have sought professional help ages ago! Sit down on the table right now!
+232 [P] But... [Obey her.]
+233 [P] I don't really need your help right now.
+234 [Pd] Me good. Me go.
+260 [N] Hi there, youngster. I see you're a new face in prison. Hope you're staying the hell out of trouble. But if you've already found it, you've come to the right place. So, what can Gail do for you?
+261 [+/P] Hi, I'm
+262 [+/P] . I was just getting to know people in Tibbets. Maybe you could answer some questions for me?
+263 [P] I just couldn't help but notice that you're looking quite good for your age.
+264 [P] I doubt an old crone like you could be of any use to someone like me.
+265 [P] Sorry, I mistook you for someone else. I'll be going now.
+266 [Pd] [Drool a bit on the floor and then leave.]
+290 [N] Ah, well, there's not much for me to say. I used to be a debt collector, but now I'm the Prodigal Surgeon, or Gail the Meat Cleaver, or Gail the Loose Cannon, depending on who you ask. Some of the scars you see on other prisoners are my handiwork. But if that's what it takes to save a goddamn life, then so be it.
+291 [P] I see. Impressive work, by the way. I've seen some of it already.
+292 [P] Wow, I've seen the scars you left on some of those poor souls! I can only imagine the pain they endured. Did you ever lose a patient?
+293 [P] I suppose it's been a difficult path with little reward, I imagine. I believe in people helping each other if we want to rebuild our society from the ashes. You know what I mean?
+294 [P] Alright then. I'll leave you to your work.
+295 [P] Look, Gail, I think it's about time you reconsider your career. It's just not suited for someone with your... unique approach. Let's put it that way. Maybe it's time to put up a big, glowing ad that says: "Gail and The Soft Parts. They painfully bleed to death when she touches them."
+320 [N] Nice to see you again, darlin'. And in one piece, no less. Are you here to chat or are you feeling worse than you look?
+321 [P] I thought I'd stop by for a chat. I have some questions you might be able to answer.
+322 [P] Um, I'm fine, thanks. Bye.
+323 [P] Hey, I noticed something different about your hair. You look absolutely stunning today.
+350 [N] Well, thank you, darlin'. I'm flattered. Is there anything else you need?
+351 [P] I'd like to get to know you better.
+352 [P] Oh, no, nothing else, thanks. Have a great day.
+900 [Pd] But... [Do what she says.]
+911 [P] Put me to work. A shift.
+912 [N] Gail runs you off your feet and never loses her temper, and by the end the ward is in better order than she keeps it herself. She pays you properly and tells you to eat something.
+913 [N] You are slow, and Gail is too busy to hide that she noticed. Nothing is lost that cannot be mended, but you go home knowing exactly how far you have to go.
+914 [N] You lose a patient. Gail sits with you afterwards and does not fill the silence with anything comforting or false. "It was not carelessness," she says eventually, and leaves it there.
+915 [N] "You've done your share and then some," Gail says, steering you out. "Nothing left on the boards today. Go and be a person for a few hours."
+916 [N] Gail straightens up when she sees you, and the professional wariness she wears for everyone else just isn't there. "Oh, thank God, it's you." She says it before she's decided to. "Sorry. It's... there's nobody here I can say 'his pressure's dropping' to and have them know what I mean. You'll do."
+9820 [N] *whistle* Textbook. Hell, better than textbook. A hand that sure, you should have been born to this. Word of a save like that runs the length of Tibbets by morning. Take your pay, and take the credit.
+9500 [N] Hi there, youngster. Can't say I've seen your face on my table before. Hope you're staying the hell out of trouble. But if you've already found it, you've come to the right place. So, what can Gail do for you?
+### tbgamma | Gamma = Гамма | пол по прототипу: ?
+100 [D] You see a confident-looking man.
+101 [D] You see Gamma the Yamnayan, who exudes confidence.
+102 [D] Upon closer inspection, you notice his constant state of alertness.
+200 [+/N] Hey there, kid.
+201 [+/P] The name's
+202 [+/P] . And you are?
+203 [P] Can you spot me?
+204 [P] Hey there, old man.
+205 [P] Gotta run!
+206 [Pd] [Point at him.]
+207 [Pd] Me go.
+230 [N] They call me Gamma the Yamnayan.
+231 [P] Huh. Gamma the Yamnayan?
+232 [Pd] Gum the Honey?
+233 [P] I have a second name too, they call me Number 13 here.
+234 [P] That's the most ridiculous name I've ever heard. Why not just call yourself Genghis Khan and be done with it?
+260 [+/N] I see you've never heard of the Yamnayans, the great warriors of the past, our very ancestors! But if you've encountered the Legion or even the Khans, then you've tasted some of that past glory. One people, one banner, one man giving the orders. That's how you take a land back from the soft men who lost it. You know, we people are a cursed bunch. Our greatest flaw is that we forget. Look at us, we've forgotten about all the great things from our past and we're willing to kill our fellow men for a fistful of bottle caps. *sigh* It's our duty to remember and hold onto greatness. Wouldn't you agree,
+262 [P] I'm not much into books, history, or what life was like for our ancestors a trillion years ago. I'm living in the present, in reality.
+263 [P] Absolutely, sir, I mean, sir Yamnayan. Your wisdom is as vast as your deltoids.
+264 [P] I couldn't agree more. Luckily, my Pip-Boy never forgets.
+290 [N] Sure thing, kid. Do you know what you're doing?
+291 [P] Watch this!
+292 [P] Heh...
+320 [N] So, are you here to pump iron or just proudly display your ignorance of our nation's glorious history?
+321 [P] I'll happily live and die in ignorance. What's in the past should stay there.
+322 [P] Why the hell not? Can you spot me?
+323 [P] [Leave without saying a word.]
+350 [+/N] Let me give you some advice since it seems nobody else has. Escaping won't be easy here. People have nothing to lose. It's better to be nice to others unless you want trouble.
+351 [P] And what if I enjoy causing trouble and don't particularly like you?
+352 [P] I apologize for being rude. Sometimes, it helps break the ice with new faces I meet.
+380 [N] Knowing that you don't like me will probably keep me up at night. What will I ever do?
+381 [P] Well, maybe you shou...
+382 [P] Whatever, I'm outta here.
+410 [N] What a damn idiot! Stop wasting my time! Get out of my sight!
+411 [Pd] Me no idiot! Me angry!
+412 [Pd] Yes.
+413 [P] Okay.
+414 [P] Make me.
+445 [N] [He sets the bar down slowly and looks at you like he's memorizing your face.] Not here, kid. And not today.
+446 [P] Fine. Not here.
+470 [N] That's what I thought. Just an ignorant, weak punk.
+471 [P] You talk big. Let me teach you a lesson.
+472 [P] [Just leave.]
+500 [N] As long as it doesn't break your bones. So, are you here to lift weights or just test my patience?
+501 [P] Let's pump some iron!
+502 [P] I'm good. See you around... old man.
+503 [P] I'm good. See you around.
+600 [+/N] [One man is mid-set on the bench, counting his reps out loud in a drill cadence. He racks the bar and sits up, towel over his shoulder.]
+601 [P] You count reps like a drill sergeant.
+602 [N] Habit. Count it out loud and the body stops arguing. Works on men, too. You need a spotter or a history lesson, kid?
+603 [P] A spotter.
+604 [P] A history lesson.
+605 [N] [He looks at you a beat longer than a gym rat should.] Thirteen. Huh. That's a number people around here pay attention to, kid. Wear it carefully.
+607 [P] Took it back from who?
+608 [P] Uh... I'll keep that in mind.
+609 [P] Our nation? Which nation would that be?
+610 [N] [He wipes his hands slowly.] I used to have men under me, kid. Good men. They'll be along. This place will open up, sooner than the doctors think, and when it does you'll want to be standing with the right people. So tell me. Are you the kind who follows orders, or the kind who gets people killed thinking for yourself?
+611 [P] Well, I follow orders when they make sense.
+612 [P] I don't take orders.
+613 [P] Whose orders?
+614 [N] Good answer. Rare one, too. Remember it.
+615 [N] [He smiles like he already knew.] Then you'll do fine out there. Or you won't.
+616 [N] Mine, maybe. Someday. We'll see if our paths cross again.
+617 [P] I will.
+619 [+/N] Unless someone opens the door from outside. Then it's very easy. You'd want to be near the exit that day, kid.
+### tbgasbot | Gasbot = Газобот | пол по прототипу: ?
+100 [D] You see a gasbot.
+101 [D] Gasbots are utility robots commonly found in Poseidon gas stations.
+102 [D] You see a hard-working gasbot.
+105 [D] This is a pre-war robot designed to provide customer assistance at Poseidon Oil gas stations; it has a gas pump for its right arm.
+200 [+/F] I'm not here to chat.
+201 [+/F] I'm not a service unit. I'm currently occupied.
+202 [+/F] Sorry, I can't assist you.
+203 [+/F] I'm busy right now.
+204 [+/F] Please wait patiently.
+205 [+/F] I'm responsible for fueling operations.
+206 [+/F] My primary task is to ensure efficient gas station operations.
+207 [+/F] I'm programmed to handle fueling tasks, not engage in conversation.
+208 [+/F] My sensors are detecting a fuel leak. I must attend to it immediately.
+209 [+/F] Maintenance request received. Initiating diagnostic procedures.
+210 [+/F] If you require assistance, please contact a human attendant.
+211 [+/F] Unauthorized access detected. Alerting security personnel.
+212 [+/F] I'm designed to perform specific tasks. Socializing is not one of them.
+213 [+/F] My programming restricts me from interacting with customers beyond necessary tasks.
+214 [+/F] My apologies, but I'm unable to provide information or assistance at the moment.
+215 [+/F] I'm currently performing routine maintenance.
+216 [+/F] Fuel inventory check in progress.
+217 [+/F] I'm monitoring the station's fuel pumps.
+218 [+/F] Please refrain from obstructing the refueling area. Safety regulations must be followed.
+219 [+/F] Attention customers: Poseidon gas station offers premium fuel at competitive prices.
+220 [+/F] Fueling complete. Proceed to the payment kiosk.
+221 [+/F] The gas station appreciates your business. Have a safe journey.
+222 [+/F] Inclement weather advisory: Please exercise caution while refueling.
+223 [+/F] Refueling operations temporarily suspended.
+224 [+/F] I'm unable to assist with payment or transaction-related inquiries.
+225 [+/F] System update in progress. Expect minor disruptions.
+226 [+/F] Emergency shutdown initiated. Please evacuate the premises immediately.
+227 [+/F] Attention, customers: The gas station will be closing in 15 minutes.
+228 [+/F] In case of fire or emergency, follow the designated evacuation routes.
+229 [+/F] Reminder: Smoking is strictly prohibited at the gas station.
+230 [+/F] Alert: Fuel levels are critically low. Urgent restocking required.
+231 [+/F] Safety reminder: Keep flammable objects away from the refueling area.
+232 [+/F] System malfunction detected. Initiating diagnostic procedures.
+233 [+/F] Attention, customers: Restroom facilities are located inside the main building.
+234 [+/F] Thank you for choosing Poseidon gas station. Your satisfaction is our priority.
+235 [+/F] Attention, customers: Free air for tires available near the fueling area.
+236 [+/F] Unauthorized tampering with gas station equipment is a punishable offense.
+237 [+/F] Emergency fuel cutoff activated. Notify an attendant for assistance.
+238 [+/F] Apologies for any inconvenience caused during our system update.
+239 [+/F] Please ensure the fuel nozzle is securely placed back before leaving.
+### tbgran | Grandmother Spider = Бабушка-паучиха | пол по прототипу: ?
+100 [D] You see an old, frail lady.
+101 [D] You see Granny Spider.
+102 [D] You can hear her humming some ancient ritual song to herself.
+200 [N] Bless up, mi yute. I and I did feel yuh spirit a come cross these steel corridors, 'cause I sight your feathers inna mi dreams, y'know. *cough* *cough* Long time back, nuff moon cycles ago, when I an' I was jus' a likkle xander root. *cough* And now, here again, seen?
+201 [P] Dreams? What kind of dreams?
+202 [P] So, you've been dreaming about me, huh? Well, I do have an effect on the ladies.
+203 [P] Granny, ease up on the drugs.
+204 [P] How did you end up here in the first place?
+205 [P] That's a nasty cough you've got there. Are you feeling unwell?
+206 [P] Oops, wrong cell. Sorry.
+207 [Pd] Me no bird!
+208 [Pd] Me go. Bye bye.
+230 [N] Show love to all, hate none. *cough* 'Cept dem who deserve a thousand death. *cough*
+231 [P] What's with the teeth? Are you a cannibal?
+232 [P] You mentioned something about a dream.
+233 [P] [Make a random sign in the air.] Peace, grandma. I need to go.
+260 [N] The metal tomb *cough* tek away, but also *cough* give. The doc dem 'round here can't tell if it's 'cause a mi age or some duppy tek hold a mi body. Can't reach mi healing powders here. Nothing a likkle broc flower, xander root, and darka mushroom couldn't sort out, y'know.
+261 [P] There are doctors here too?
+262 [P] Can you teach me how to make those healing powders?
+263 [P] Tell me something...
+290 [N] Eatin' the flesh of another bring 'bout a thousand snakes. *cough* Mi husband an' our pickney dem all have dem teet sharpen. A family ting dat, not one of our tribe. Oh Spider Granny, we a your pickney dem. Bless we, guide we, an' show we your ways. Hey, hey, hey. *cough*
+291 [P] Spider Grandmother?
+292 [P] Let's change the subject. I've never been much into religion.
+293 [P] Well, it's time for me to leave you to your prayers.
+320 [N] When I was just a baby bird, *cough* I and I dream many time say mi life woulda end inna what ancient text call the iron maiden - a metal tomb mi couldn't escape from. *cough* A dark stranger with a jangling set a keys do dat to mi. I and I couldn't see him face, but mi memba di sounds. When him move, him foot dem make sounds like hooves.
+321 [P] Was he a mutant?
+322 [Pd] Brahmin-man?
+350 [N] Him lead I and I cross a desert, play trick pon mi into steppin' inna di iron maiden disguise as a totem. *cough* Mi coulda hear him evil cackle as him stride off into di sunset. Mi pain make him laugh. *cough* As mi deh inside, dyin', a savior, just like you, forward an' rescue I and I. Dat's when mi whisper a warning inna mi savior's ear...
+351 [P] A warning?
+352 [Pd] Huh?
+380 [N] The devil a go trod 'pon these lands again... And hold the keys to the gates of hell... We a go link up again when the time is right... That's the dream I did have before, and now I have it again. It always end with my spirit departing for the happy hunting ground, seen?
+381 [P] When the time is right?!
+382 [P] This is the biggest load of brahmacrap I've heard. And I've heard lots of it over the years. Congrats.
+383 [Pd] Righti Tim?
+384 [Pd] Brahma crap!
+410 [N] You fi play your part, eagle. Fi act. Fi strike down the devil once more, just like in mi dream.
+411 [P] I'm nobody. The wasteland is filled with devils. I can't fix the entire world. What do you want from me?
+412 [+/P] Let him come. I'm
+413 [+/P] and I'll deal with whatever comes my way.
+414 [Pd] Me no hero. Me moron.
+415 [Pd] Me kick their groins!
+440 [N] Strength and honor, eagle. *cough* Granny Spider trust say your spirit ago find a way.
+441 [P] Grandma Spider?
+442 [P] We'll see. But before that, tell me this...
+443 [P] I'm off to find the way. Farewell.
+470 [N] Healing powder ain't no drug, but a powerful gift from Mama Earth. *cough* Show respeck, eagle, and it a go show you where fi find everything you need. *cough*
+471 [P] Can it show me where to find a working laser rifle? That's what I need right now.
+472 [P] Can you teach me how to make healing powder?
+473 [P] I don't trust nature. There are some nasty shits out there that look like they came straight out of a lunatic's nightmare.
+500 [N] *cough* Aam-i-humm, humm, humm, aam-i-humm, humm, humm, aam-i-o, o, o, o, aam-i-o, o, o, o, aam-i-o. *cough*
+501 [P] [Join in.] Humm, humm, aam-i-humm, o, o, o, humm.
+502 [P] [Join in.] Hurm-am- hurm-hyuo-hyuo-o. Hu-ha-hu-ha.
+503 [P] Ahem. I have some questions.
+504 [P] I'll leave you to your prayers.
+505 [Pd] You magic woman? Teach no-hurtie dust?
+506 [Pd] [Shamble off.]
+530 [N] One thing, eagle. If you ever meet mi pickney dem, tell dem... *cough* ... tell dem their mom think 'bout her little ones every day.
+531 [P] How will I recognize them?
+532 [P] I wish someone would think of me too. Maybe someone is, but I don't know.
+533 [P] I can't promise that. First, I need to find a way out of here. Farewell.
+534 [P] Sure, sure. If I ever see them, I'll pass on your message.
+535 [Pd] Lil' ones? How know?
+560 [N] Oh, you ago know, seen. [She smiles, revealing her sharpened teeth.]
+561 [P] Ah, I understand now. Farewell, dear old lady.
+562 [P] I'll need more than a hunch, old lady.
+563 [Pd] Oki!
+564 [P] Do they have names?
+590 [N] Haha, yuh got a irie sense of humor, eagle. *cough* But make mi give yuh a piece a wisdom: listen good and keep your eyes wide open. You'll find what you're searching for, even a blazing light gun! With that, yuh can mash up those wicked robots into likkle pieces. *cough* Sound fulfilling, don't it?
+591 [P] Thanks for the advice. I'll try to trust in it more. Goodbye.
+592 [P] I have another question.
+620 [N] Them lowdown Great Bear warriors tek weh mi precious fruit basket. *cough* So mi tek a bite outta one a them. Them respond by fling mi inna a jail cell, and the next thing mi know, I and I wake up here.
+621 [P] That's quite interesting. I'll do my best to uncover the truth behind Tibbets.
+622 [P] I'll make sure those NCR bastards pay for what they've done!
+623 [P] I'm a sort of a citizen of the New California Republic.
+624 [P] Actually, I happen to be a something like a citizen of the New California Republic. And we're not "evil". Please apologize.
+650 [N] There a way you can tell your folks to make we live in peace? *cough* We wish fi live in harmony and not under the totem of the Great Bear.
+651 [P] I don't have the authority to make such decisions, and I can't guarantee our escape from here either. However, if the opportunity arises, I will convey your message.
+652 [P] I won't betray my people and the Republic! I won't entertain your request. Fuck you and your little tribe.
+680 [N] Give thanks, eagle. *cough*
+681 [P] I must take my leave now.
+682 [Pd] Me ask.
+683 [Pd] Me go.
+710 [N] [She begins to hum a prayer.]
+711 [P] [END]
+740 [N] Good job. *cough* You a quick learner.
+741 [P] I'm the best! Let them come, I'll triumph in every test of skill!
+742 [P] Answer me this...
+743 [P] Heh, thank you, dear old lady. Goodbye.
+744 [Pd] Hughhh!
+745 [Pd] [Bang your chest.] Haug!
+770 [N] That was kinda unfortunate. *cough* I and I sorry, eagle, but your singing sound like a hurt gecko. Maybe you should try play the flute instead. *cough*
+771 [P] Hmph! An apology would be appropriate.
+772 [P] I'll make an effort to improve.
+773 [Pd] Bitch!
+774 [P] Whatever! I still have some questions though.
+799 [N] You forget say mi show you how fi prepare them? Mi sure you write it down inna your likkle gadget there, Mr. Fixit, wasn't it?
+800 [N] I and I will, but yuh haffi watch mi prepare it first. *cough* Forward back when yuh find di broc flowers, xander roots, and darka mushrooms. *cough* Broc flower grow near water, and xander root deh inna di drylands. *cough* Darka mushroom like dark, cool place wid likkle light. But nuh stress if yuh cyaan find dem all. Mi can do widout. Walk good, mi yute.
+801 [P] Understood, I'll be back when I have them.
+802 [P] I've already gathered all three ingredients. Here they are. Now, show me how to prepare them.
+803 [P] Here are the broc flowers and xander roots. Now, show me the next step.
+804 [Pd] Broc! Xander!
+805 [Pd] Broc! Xander! Shroom!
+806 [P] Oh, right! I completely forgot!
+830 [N] [She sits down and draws a spider in chalk, arranging red stones over its back and eyes.] Please, tek a seat, eagle.
+831 [P] [Sit down.]
+860 [N] *sigh* Sadly, someone did teef mi precious ruby record keepers. Without them, I and I can't carry out the ritual.
+861 [P] Are those stones absolutely necessary for the ritual?
+862 [P] Are these the stones you're referring to?
+863 [Pd] [Show her the pouch with red stones.] Peebles?
+864 [Pd] [Shrug your shoulders and leave.]
+890 [N] Yes! Where you find them?
+891 [P] I, uhh... someone traded them to me. I got them in exchange for a bottle of beer.
+892 [P] Actually, I must confess that it was I who took them.
+893 [P] I'm sorry, but it was me who took them.
+894 [Pd] D'nno.
+920 [N] Maybe, but I and I don't vibrate with their ways. *cough* Mi people have dem own customs and beliefs.
+921 [P] Very well. I have a question for you.
+922 [P] Stimpaks are unbeatable! Farewell.
+950 [N] Ask weh yuh want, mi yute. *cough* I and I a go offer mi help if mi can.
+951 [P] You mentioned something about a dream?
+952 [P] May I know your name?
+953 [P] I have some broc flowers and xander roots. Can you teach me how to create healing powders?
+954 [P] I have broc flowers, xander roots, and darka mushrooms. Can you teach me how to utilize them for healing purposes?
+955 [P] Actually, I must take my leave.
+980 [N] I and I known as Granny Spider, named after we creator, Spider Granny. *cough* It's both a great honor and a heavy load.
+981 [P] What makes you say that?
+982 [P] Wait, so you're called Grandmother Spider because you were named after Spider Grandmother, right? I assume your parents didn't name you "Grandmother" at birth... did they?
+1010 [N] Everybody expect mi help, eagle, but nobody help mi back. *cough* Mi have a ting mi need help wid.
+1011 [P] Apologies, but I am unable to assist at the moment. I have other pressing matters.
+1012 [P] I could provide assistance, but it would come at a price.
+1013 [P] I can help! What do you need assistance with?
+1040 [N] I and I only got wisdom to give.*cough* Yuh know how to create healing powders?
+1041 [P] No, but I'm eager to learn. Please teach me!
+1042 [P] Indeed, I have acquired the knowledge of crafting healing powders through practice.
+1043 [P] No, and I have no interest in learning. Farewell.
+1070 [N] That's excellent. *cough* I and I can create a treasure map fi yuh, revealing the hiding spots of the items stolen by the Great Bear warriors.
+1071 [P] Alright, you have my interest. However, there's no need for a map. Just indicate the location on my Pip-Boy. Now, what do you need me to do?
+1072 [P] Still not interested, I'm afraid.
+1073 [P] Alright, you've piqued my curiosity. I'm willing to help. What's the task at hand?
+1100 [N] Respect. *cough* Yuh have di heart of a true warrior, eagle.
+1101 [P] I must depart now.
+1102 [P] Tell me something else.
+1103 [+/P] I am the best. That's right,
+1105 [Pd] Me go now.
+1130 [N] Spider Granny a di mother of all. *cough* She watch over and guide you, eagle.
+1131 [P] That's reassuring. I must be on my way now.
+1160 [N] A true ting. *cough* Yuh nuh di first one fi wonder 'bout it. But di name mi get at birth was Ameline.
+1161 [P] Could we change the subject, please?
+1162 [P] My mind is weary. I need some rest.
+1190 [N] Please follow mi lead. *cough*
+1191 [P] Alright.
+1220 [N] Oh Spider Granny, we are your pickney. *cough* Bless we, guide we, and light up your path for us. Hey hey hey.
+1222 [Pd] Hey hey hey.
+1250 [N] [She tosses the powder into the air.] Blessings a flow from the upper world. *cough*
+1251 [P] [Toss the powder into the air.] Blessings a flow from the upper world.
+1252 [Pd] [Toss the powder into the air.] Bless up!
+1280 [N] [She sprinkles the powder on the ground.] Blessings a rise from the lower world. *cough*
+1281 [P] [Sprinkle some powder on the ground.] Blessings a rise from the lower world.
+1282 [Pd] [Sprinkle some powder on the ground.] Bless down!
+1310 [N] Spider Granny weaves at her sacred loom, and the patterns she weaves become so. *cough* She is of this world, the world above, and the world below. As she weaves, her patterns come to life. Now, she sit at her loom, weaving the healing powder for I and I. *cough* Thank you for the blessings you spin for I and I.
+1311 [P] Thank you for the blessings you spin for me.
+1312 [P] Is the healing powder ready?
+1313 [Pd] Song over?
+1314 [Pd] Thank old spider lady!
+1340 [N] Yes... yes, it is. *cough* Well done, mi yute.
+1341 [P] Thank you.
+1342 [Pd] Bye-bye.
+1370 [N] That was well done, mi yute. *cough* *cough*
+1371 [P] I appreciate it. Thank you.
+1400 [N] Yes, mi yute. *cough* They are, but I and I must find them first.
+1401 [P] That's disappointing. Tell me something else instead.
+1402 [P] If I find them, I'll bring them to you. Goodbye.
+1430 [N] [She arranges the pouch's contents on the spider drawing, then sits on the floor, inviting you to join her in the ritual.]
+1460 [N] Sulik-n-Kurisu, mi pickney dem.
+1461 [P] Alright, I'll write that down. Tell me something else.
+1462 [P] Got it. Farewell.
+1463 [P] Sulik? Your son... is he still alive?
+1464 [N] Mi boy? Aye. Sulik live yet. I and I feel him heartbeat in mi own, di way only a mother can. *cough* An' travelers bring word to mi door. A man wit' a bone through him nose, cuttin' slaves loose all cross di waste, askin' every soul him pass for a girl name Kurisu. Dat mi son, eagle. Twenty year him look for him sister, an' she up dere pon di Blackfoot seat thinkin' him dead, an' hatin' him for it. If yuh ever stand before Kurisu, tell her. Tell mi girl her brother never once stopped comin' for her. Yuh hear mi? Tell her.
+1465 [P] I'll tell her, Granny. What else?
+1466 [P] Sulik? I've met him, out on the road. Do you know what he's looking for?
+1470 [N] ...Kurisu? Mi girl? Mi own girl come back to me... Spirits, dem hear a old woman at last. *cough* Come, come, let mi look pon you.
+1471 [P] [Step back.] Go with her, Kurisu. Take your mother home.
+1472 [P] [Say nothing. Let them be.]
+1473 [N] Mi cannot walk far, child, *cough* but you carry mi and mi walk anywhere. Tek mi home to di village, to di red earth. Mi want fi dead where mi people bury. Bless you, stranger. You bring mi pickney back to mi. Now go on, di both a you. Go home.
+1478 [F] ...Mama? Mama, it's me. It's Kurisu.
+1479 [F] I'm taking her home, to the village. Thank you. Walk in the light.
+1490 [N] Mi cannot walk far, child, *cough* but you carry mi and mi walk anywhere. Tek mi home to di red earth. Bless you. You bring mi pickney back to mi. And Ameline keep her word. Di Great Bear, dem soldiers, dem bury what dem steal all round di big dam, and mi never forget a hiding place in mi life. Mi put dem in yuh head now, eagle, every one. Go dig up what dem owe. Now go on, di both a you. Go home.
+1480 [F] No... no, no. Mi know dat face. Di duppy-man. Di devil from di long-ago. Him come back fi me at last...
+1485 [F] So. The little spider still draws breath. Not for long. I always keep an appointment, old woman.
+1486 [F] MAMA! No, breathe, breathe! ...You. YOU did this. I'll send you back to the pit myself!
+900 [Pd] Okay. Bye.
+### tbhairc | Prisoner = Заключённый | пол по прототипу: ?
+100 [D] You see one of Tibbets' numerous prisoners.
+101 [D] You notice someone struggling with a pair of scissors.
+102 [D] You see someone attending a Barber College class.
+200 [+/F] How do you like your haircut?
+201 [+/F] This is more challenging than I expected.
+202 [+/F] I need to focus and concentrate.
+203 [+/F] That robot is driving me crazy.
+204 [+/F] Oh no! I messed it up now!
+205 [+/F] Ta-da!
+206 [+/F] I hope I'll get to style Miss Tibbets' hair next year!
+207 [+/F] People in the wasteland have such unruly hair, full of lice and who knows what else.
+208 [+/F] Mohawks are so 2251!
+209 [+/F] I have the skills to make you look fabulous, you know?
+210 [+/F] You made me make a mistake!
+211 [+/F] Why does it have to shout all the time?
+### tbhdnuke |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### tbhdpubs |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### tbhdsurv |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### tbhdvboy |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### tbhdvloc |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### tbhdvsta |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
+### tbhocus | Hocus = Хокус | пол по прототипу: ?
+100 [D] You see a person with heavily scarred skin.
+101 [D] You see Hocus.
+102 [D] He gazes at you with his sunken, haunting eyes.
+200 [N] I noticed you talking to Eugene over there. Just a word of caution, Wiggie owes a substantial debt to someone called the Mechanic, so he's hiding here. Keep an eye out for him. He's been afflicted with a severe case of crazies. Also, Dr. Yvreth has been asking to see you. There's no right, there's no wrong, there's only popular opinion. Take care, you.
+201 [P] Perhaps he perceives things beyond our grasp.
+202 [P] Thank you for the heads up. What makes you think he's crazy?
+203 [P] Is that Wiggie over there? He does strike me as peculiar, but harmless.
+230 [N] Right, like you're any less eccentric than he is.
+231 [P] Farewell.
+260 [N] If you ask me, he's consumed by paranoia. First, it was the Mechanic. Then, he believed robots were out to get him. Just last week, he thought Dr. Carl was possessed by a ghost residing within that large "Mr. Nixon" doll. Trust me, Wiggie's lost his damn grip on reality.
+261 [P] I'm inclined to believe he poses no threat.
+262 [P] I'll exercise caution when dealing with him.
+290 [N] That's what you say now. Wait until he deems you some kind of monster and comes after you with a blade.
+291 [P] He actually resorted to violence?
+292 [P] He's unwell, that's all.
+320 [N] Twice. Just keep your distance from him.
+321 [P] It seems like he's in need of assistance.
+322 [P] I think I'll heed your advice.
+350 [N] He may be sick, but he's beyond help. They should take measures before he harms someone.
+351 [P] I'll keep that in mind.
+400 [N] So it's come to the culling at last. Nora's list. I'm on it, you know. 'Irrevocably insane.' A guard named Croz couldn't prove I hurt his wife, so he wrote three words in my file and buried me here for life. I have been the sanest man in this building for fifteen years, and it has never mattered. There is no wrong, there is no right, only what's written down. So am I on your list, too?
+401 [P] No. Walk out of here. You're free.
+402 [P] [Say nothing. Leave him.]
+410 [N] Free. Fifteen years I taught myself not to want it, so it could never be taken from me. If any of them ask, and they won't, tell them the madman let himself out. Thank you. There's a first time for everything. Even this.
+411 [P] [Watch him go.]
+900 [Pd] Okay. Bye.
+### tbhouse |  =  | пол по прототипу: ?
+100 [D] You see a cell-block boss holding court over a patch of the prison.
+101 [D] You see a boss of one of the feuding factory houses that run the cell blocks.
+200 [P] I'd like to know about your trade.
+201 [Pd] What do you make?
+202 [P] Who are you at war with?
+203 [Pd] Who do you hate?
+204 [P] [Put your house over the rest. I'll back you.]
+205 [Pd] [Make you the boss of the block.]
+206 [P] [There's another way. Let me broker a peace among the houses.]
+207 [Pd] [Stop the fighting instead.]
+208 [P] See you around.
+209 [Pd] [Leave.]
+212 [P] How does a person get ahead down here?
+213 [Pd] How do I get big?
+214 [P] [Ask something else.]
+215 [Pd] [Ask more.]
+230 [N] You spend days walking the blocks, spending whatever leverage you've earned, not to crown a king but to end a war. You get Sump and Rust to fix a grain price. You get Cinder and Rust to split the metal fair. You get the Cook to pull chems out of the Still's block, and the Loom to put the terms in writing. The bosses on the row now owe you something, and none of them likes it.
+231 [N] The block wars are done, and your fingerprints are all over how. Whatever this boss thinks of the outcome, they know who ended it. Down here, that doesn't get forgotten, or forgiven, in a hurry.
+232 [N] Get ahead? Same as anywhere. You earn a name in the fighting pit, or you get your hands on something everyone's afraid of, like that old records cache that went missing down below. Dirt on all the houses in the hole, if you're fool enough to crack it. Do that, and I'll listen when you talk about who runs this block. Until then? You're just another mouth.
+1000 [+/D] Sump. This here's the Still, blocks twenty-two through twenty-four, and the only reason anybody in this hole gets a drink or a hot meal. You want something. Everybody who comes to Sump wants something. Talk.
+1001 [?] We run the drink and we run the food, which means we run what the other houses pretend they're too proud to need. The Forge can make you a knife. The Cook can make you fly. But when the shift's over and a man wants to feel human for an hour, he comes to me, hat in hand.
+1002 [?] War? Ha. I don't make war, I make thirsty men wait. But if you're asking who I can't stand, the Scrap thinks they can squeeze me on grain, and the Cook's been poaching my customers with chems, turning drinkers into users. A man on chems don't buy my beer. That, I take personal.
+1003 [?] You mean it? You'd put the Still over the block. Then hear me. A house that feeds everyone can starve anyone. Back me, and the day I say drink dry and kitchens cold, the other bosses in this hole come to heel inside a week. No blood. Just hunger. Welcome to the winning side, friend. Have a beer.
+1020 [?] Cinder. The Forge, thirteen through fifteen. We make the metal in this hole. The tools, the bars, the blades everybody swears they don't carry. You're standing in the one house that arms all the others. Mind how you speak to me.
+1021 [?] Everything down here that holds an edge came off my anvils. Cuffs and cell bars for the guards, shivs and worse for the cons, and both sides pay, and both sides know better than to cross the house that makes their weapons. You can eat through the Still's stores and snort through the Cook's supply. You never stop needing steel.
+1022 [?] The Cook thinks chems beat blades. We'll see whose customers last longer. And the Scrap, they dig the metal I forge, so they think they've got their hand around my throat. They forget a forge-boss owns a great many sharp things and a very long memory. Let them squeeze. I'm sharpening while they do it.
+1023 [?] All right. You put the Forge on top, and I'll arm your peace or your war, whichever you end up wanting. The other houses will remember that the hands that make their weapons can just as easily stop making them. Steel first. Steel always.
+1040 [?] Vitriol. The Cook. Sixteen, seventeen, eighteen. We make what the wasteland really runs on. The up, the down, the not-feeling-this-place-anymore. Don't touch anything. Don't breathe too deep. And don't lie to me. I can always tell.
+1041 [?] Food and steel. Please. People need those and resent needing them. But my product? People want. They'd sell their bunk, their boots, their best friend for what I cook, and half of them already have. That's a leash, and I'm holding the other end of most of this block. The Still hates me for it. The Still can't compete with love.
+1042 [?] Everyone, quietly. The Still because I take their drinkers, the Forge because they think muscle beats chemistry, the guards because they can't stamp me out without half of them going through withdrawal. I don't fight anybody. I just stop supplying them, and let the shakes do my fighting for me. It always, always works.
+1043 [?] You want to hand me the block? Oh, that's rich, that's lovely, because I already half-own it, one habit at a time. Back me, and the bosses in this hole are all on something of mine inside a month, and then there's no war, is there? There's just me, and a great many very agreeable people who'd do anything for their next dose. Anything at all.
+1060 [?] Silk. The Loom, nineteen through twenty-one. We make the soft things. Clothes, blankets, the small comforts that make a cage feel a fraction less like one. The other houses laugh at us. The other houses also sleep under my blankets.
+1061 [?] We don't hold anyone by the throat, and that's precisely our strength. Sump feeds you, Cinder arms you, Vitriol hooks you, and all of those are grips you'll come to resent. But comfort? Comfort you're grateful for. The Loom is the only house in this hole that people are glad to owe. I've built a little empire on that.
+1062 [?] War is bad for business, so officially the Loom is at war with no one. Unofficially, I sell to everyone. I carry secrets in the lining of everyone's coats. And I'm the first to know when two houses are about to come to blows, usually before they do. I don't win fights. I broker the ends of them. For a fee. There's always a fee.
+1063 [?] You'd put the soft house on top? How wonderfully unexpected of you. Very well. Back the Loom, and I'll bind this block together with a thousand small kindnesses and a thousand small debts, until every boss in this hole owes me a favor they can't refuse to repay. No one will even feel the collar go on.
+1080 [?] Rust. The Scrap, twenty-five to twenty-seven. Everything the other houses build, they build out of what my people dig out of this hole's guts. Forget the drink and the drugs. I sell the raw stuff of the economy. Nobody makes anything without me.
+1081 [?] I control the material. Cinder can't forge without my metal. The Loom can't weave without my salvaged fiber. Even the Cook needs my glassware and tubing. I can pinch any of them shut whenever it suits me. They call us the lowest house. The lowest house is the one holding up all the others.
+1082 [?] The Forge is the real fight. Cinder thinks that because she shapes the metal she's above the ones who dig it, and I think a forge with no ore is a very expensive room. We've been squeezing each other for years. She hoards blades, I hoard material, and we both wait to see who blinks. The rest stay out of it. They know whose supply lines they're standing on.
+1083 [?] Ha. You've got a better eye than most, coming to the house everyone else looks past. Back the Scrap, and I'll choke the material to any house that won't kneel. No metal for the Forge, no fiber for the Loom, no glass for the Cook. Let them all find out the hard way how far up the food chain the bottom really sits.
+1100 [?] Fathom. They call these the Deep, twenty-eight, twenty-nine, thirty, the bottom of the bottom. We don't make anything down here. We move things. In, out, past the guards, between the houses. If it isn't supposed to exist in this hole, it exists because I carried it. Including, I'd guess, half of what you're carrying.
+1101 [?] Everyone else makes. I move. And moving is where the real money and the real secrets are. A weapon's just metal until someone smuggles it where it isn't allowed. I run the lines. I know what the houses are really shipping, and to whom, and what they'd kill to keep quiet. The others hold products. I hold secrets. Guess which lasts longer?
+1102 [?] War? I profit from everyone's war and I bleed from no one's. I just move the weapons for both sides and let them thin each other out. Officially the Deep is beneath the notice of the great houses. Unofficially the great houses would collapse in a week without the things I smuggle for them. Nobody makes war on their own smuggler. Nobody that lives, anyway.
+1103 [?] You'd put the Deep on top? The house nobody respects and everybody needs. I like you. Back me, and I won't rule this block. I'll simply own the flow of everything through it. Let the great houses keep their thrones. Down here at the bottom is where the doors are. And I keep the keys.
+7100 [P] Six bosses in one hole. Small-time, all of you.
+7101 [N] Small-time? This block is my whole world, and you're standing in it. Say that again on my floor and see how small I am.
+7102 [P] All right. Let's talk business.
+7103 [P] What's for sale? Besides your mother.
+1015 [?] A huge man with forearms like hams, tending a still built out of reactor plumbing.
+1016 [?] The boss of the Still. The block reeks of mash and woodsmoke.
+1018 [?] [The block reeks of mash and woodsmoke. A huge man looks up from a bubbling still.] Sump. This here's the Still, blocks twenty-two through twenty-four, and the only reason anybody in this hole gets a drink or a hot meal. You want something. Everybody who comes to Sump wants something. Talk.
+1035 [?] A wiry woman with burn-scarred arms, watching you over an anvil.
+1036 [?] The boss of the Forge. Heat rolls off the block in waves.
+1038 [?] [Heat rolls off the block in waves. A burn-scarred woman watches you over an anvil.] Cinder. The Forge, thirteen through fifteen. We make the metal in this hole. The tools, the bars, the blades everybody swears they don't carry. You're standing in the one house that arms all the others. Mind how you speak to me.
+1055 [?] A gaunt figure in a stained mask, bent over a rig of tubes and burners.
+1056 [?] The boss of the Cook. The air in this block bites the back of your throat.
+1058 [?] [The air bites the back of your throat. A masked figure looks up from a rig of tubes and burners.] Vitriol. The Cook. Sixteen, seventeen, eighteen. We make what the wasteland really runs on. The up, the down, the not-feeling-this-place-anymore. Don't touch anything. Don't breathe too deep. And don't lie to me. I can always tell.
+1075 [?] A neat, mild person with clever hands and a merchant's smile.
+1076 [?] The boss of the Loom. The block is warm and clean, and hung with woven cloth.
+1078 [?] [After the other blocks, this one is almost pleasant: warm, clean, hung with woven cloth.] Silk. The Loom, nineteen through twenty-one. We make the soft things. Clothes, blankets, the small comforts that make a cage feel a fraction less like one. The other houses laugh at us. The other houses also sleep under my blankets.
+1095 [?] A hard old woman leaning on a magnetized cane.
+1096 [?] The boss of the Scrap. Her crews pick over heaps of sorted junk.
+1098 [?] [Sorted junk is heaped to the ceiling, and lean crews pick it over. An old woman taps her way over on a cane.] Rust. The Scrap, twenty-five to twenty-seven. Everything the other houses build, they build out of what my people dig out of this hole's guts. Forget the drink and the drugs. I sell the raw stuff of the economy. Nobody makes anything without me.
+1115 [?] A soft-spoken figure who keeps to the shadows.
+1116 [?] The boss of the Deep. People down here move like they would rather not be seen.
+1118 [?] [It's dark down here. A figure steps out from behind a bunk stack. You didn't hear them coming.] Fathom. They call these the Deep, twenty-eight, twenty-nine, thirty, the bottom of the bottom. We don't make anything down here. We move things. In, out, past the guards, between the houses. If it isn't supposed to exist in this hole, it exists because I carried it. Including, I'd guess, half of what you're carrying.

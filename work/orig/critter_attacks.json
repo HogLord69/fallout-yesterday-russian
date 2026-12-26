@@ -1,0 +1,242 @@
+{
+    "statDrainCritters": [
+        {
+            "pid": 16779990,
+            "stat": "ST",
+            "amount": 1,
+            "permanent": true,
+            "saveStat": "EN",
+            "saveDiff": -2,
+            "chance": 100,
+            "float": "The creature's touch leaches the iron from your bones -- you feel your strength wither."
+        }
+    ],
+    "maxHpDrainCritters": [
+        {
+            "pid": 16779991,
+            "amount": 3,
+            "saveStat": "EN",
+            "saveDiff": -1,
+            "chance": 60,
+            "float": "It drinks deep from the wound. Something vital is gone for good -- you will never be quite as hale again."
+        }
+    ],
+    "crippleCritters": [
+        {
+            "pid": 16779991,
+            "limb": "random",
+            "saveStat": "AG",
+            "saveDiff": -2,
+            "chance": 40,
+            "float": "Its jaws crush down and something snaps -- a limb gives way beneath you."
+        },
+        {
+            "pid": 16778533,
+            "limb": "random",
+            "saveStat": "AG",
+            "saveDiff": 0,
+            "chance": 15
+        }
+    ],
+    "breakThroughCritters": [
+        {
+            "pid": 16778684,
+            "objects": [
+                50331789,
+                50331790,
+                50331791,
+                50331792,
+                50331793,
+                50331794,
+                50331795,
+                50331796,
+                50331797,
+                50331798,
+                50331799,
+                50331800,
+                50332923,
+                50332924,
+                50332925,
+                50332926,
+                50333031,
+                50333035,
+                33554520,
+                33554519,
+                50332135,
+                50332136
+            ],
+            "radius": 2,
+            "debris": [
+                33554705,
+                33554706
+            ],
+            "sound": "WOODPLNK"
+        }
+    ],
+    "dragCritters": [
+        {
+            "pid": 16778684,
+            "saveStat": "AG",
+            "saveDiff": -2,
+            "chance": 50
+        },
+        {
+            "pid": 16779992,
+            "saveStat": "AG",
+            "saveDiff": -2,
+            "chance": 75,
+            "float": "The ground erupts -- it seizes you and hauls you off your feet."
+        },
+        {
+            "pid": 16778533,
+            "saveStat": "AG",
+            "saveDiff": 0,
+            "chance": 10
+        },
+        {
+            "pid": 16777226,
+            "saveStat": "AG",
+            "saveDiff": 0,
+            "chance": 30
+        },
+        {
+            "pid": 16777330,
+            "saveStat": "AG",
+            "saveDiff": 0,
+            "chance": 30
+        },
+        {
+            "pid": 16777435,
+            "saveStat": "AG",
+            "saveDiff": 0,
+            "chance": 30
+        },
+        {
+            "pid": 16777729,
+            "saveStat": "AG",
+            "saveDiff": -1,
+            "chance": 40
+        }
+    ],
+    "poisonCritters": [
+        {
+            "pid": 16778666,
+            "amount": 6,
+            "saveStat": "EN",
+            "saveDiff": -3,
+            "chance": 50,
+            "float": "The weapon was coated with something. The wound starts to burn."
+        },
+        {
+            "pid": 16778667,
+            "amount": 6,
+            "saveStat": "EN",
+            "saveDiff": -3,
+            "chance": 50,
+            "float": "The weapon was coated with something. The wound starts to burn."
+        },
+        {
+            "pid": 16778668,
+            "amount": 6,
+            "saveStat": "EN",
+            "saveDiff": -3,
+            "chance": 50,
+            "float": "The weapon was coated with something. The wound starts to burn."
+        },
+        {
+            "pid": 16777649,
+            "amount": 12,
+            "chance": 100,
+            "float": "Burk coats everything he shoots. The poison burns its way into the wound."
+        },
+        {
+            "pid": 16778514,
+            "amount": 4,
+            "saveStat": "EN",
+            "saveDiff": -1,
+            "chance": 40,
+            "float": "The filthy beak tears the wound open -- it starts to fester."
+        },
+        {
+            "pid": 16778515,
+            "amount": 6,
+            "saveStat": "EN",
+            "saveDiff": -2,
+            "chance": 35,
+            "float": "The queen's mandibles leave venom in the bite -- it burns."
+        },
+        {
+            "pid": 16777221,
+            "amount": 5,
+            "saveStat": "EN",
+            "saveDiff": -3,
+            "chance": 100,
+            "float": "The stinger pumps venom into the wound -- it burns, and the burning spreads."
+        },
+        {
+            "pid": 16777222,
+            "amount": 5,
+            "saveStat": "EN",
+            "saveDiff": -3,
+            "chance": 100,
+            "float": "The stinger pumps venom into the wound -- it burns, and the burning spreads."
+        },
+        {
+            "pid": 16777764,
+            "amount": 6,
+            "saveStat": "EN",
+            "saveDiff": -2,
+            "chance": 100,
+            "float": "The wasp's sting leaves venom in the wound."
+        },
+        {
+            "pid": 16777571,
+            "amount": 8,
+            "saveStat": "EN",
+            "saveDiff": -4,
+            "chance": 100,
+            "float": "The black stinger drives deep -- the venom sears through you."
+        },
+        {
+            "pid": 16777572,
+            "amount": 8,
+            "saveStat": "EN",
+            "saveDiff": -4,
+            "chance": 100,
+            "float": "The black stinger drives deep -- the venom sears through you."
+        },
+        {
+            "pid": 16777925,
+            "amount": 11,
+            "saveStat": "EN",
+            "saveDiff": -5,
+            "chance": 100,
+            "float": "The glowing stinger burns like acid -- the venom courses through you, hot and relentless."
+        },
+        {
+            "pid": 16778085,
+            "amount": 16,
+            "saveStat": "EN",
+            "saveDiff": -7,
+            "chance": 100,
+            "float": "The nightmare's sting is agony -- venom floods you far faster than any radscorpion's."
+        }
+    ],
+    "auraCritters": [
+        {
+            "pid": 16777833,
+            "damageType": "electrical",
+            "amount": 4,
+            "radius": 4,
+            "intervalSec": 3,
+            "resistExempt": 80,
+            "float": "Arcs of current leap from the beetle's carapace -- your hair stands on end and your muscles seize."
+        }
+    ],
+    "standingTargetOnlyAttacks": [
+        {
+            "art": "nahalf",
+            "attack": "kick"
+        }
+    ]
+}

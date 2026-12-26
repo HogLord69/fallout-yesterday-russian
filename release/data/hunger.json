@@ -1,0 +1,199 @@
+{
+    "startingStomachFull": 75,
+    "meals": {
+        "drink": {
+            "fill": 5,
+            "pids": [
+                106,
+                126,
+                628,
+                942,
+                124,
+                125,
+                310,
+                311,
+                469,
+                819,
+                1012,
+                1013,
+                1014
+            ]
+        },
+        "snack": {
+            "fill": 10,
+            "pids": [
+                81,
+                103,
+                378,
+                284,
+                71,
+                295,
+                641,
+                632,
+                633,
+                636,
+                1015,
+                1016
+            ]
+        },
+        "light": {
+            "fill": 25,
+            "pids": [
+                226,
+                468,
+                902,
+                623,
+                1017,
+                1018
+            ]
+        },
+        "medium": {
+            "fill": 50,
+            "pids": [
+                899,
+                634,
+                635,
+                646,
+                1019,
+                1020
+            ]
+        },
+        "large": {
+            "fill": 75,
+            "pids": [
+                900,
+                901,
+                904,
+                1021,
+                1022
+            ]
+        },
+        "huge": {
+            "fill": 90,
+            "pids": [
+                903,
+                1023
+            ]
+        }
+    },
+    "heals": {
+        "899": [
+            8,
+            14
+        ]
+    },
+    "outdoorsman": {
+        "chefFactorPer100": 0.5,
+        "drainSlowPer100": 1.0,
+        "starveResistPer50": 1
+    },
+    "wellFed": {
+        "enabled": true,
+        "tiers": [
+            {
+                "minFill": 5,
+                "healPerHour": 1,
+                "acBonus": 0,
+                "hours": 6
+            },
+            {
+                "minFill": 25,
+                "healPerHour": 2,
+                "acBonus": 5,
+                "hours": 12
+            },
+            {
+                "minFill": 75,
+                "healPerHour": 4,
+                "acBonus": 10,
+                "hours": 18
+            }
+        ],
+        "messageWellFed": "Еда пошла впрок. Вы сыты.",
+        "messageWornOff": "Тепло последней трапезы угасает.",
+        "messageHungry": "В животе урчит. Скоро нужно будет поесть."
+    },
+    "forage": {
+        "enabled": true,
+        "intervalHours": 6,
+        "baseChance": 25,
+        "skillPerItem": 50,
+        "maxItems": 5,
+        "partyForaging": true,
+        "helperShare": 0.25,
+        "message": "Вы обыскиваете пустошь и собираете:",
+        "table": [
+            {
+                "pid": 1007,
+                "weight": 20
+            },
+            {
+                "pid": 1008,
+                "weight": 18
+            },
+            {
+                "pid": 1009,
+                "weight": 14
+            },
+            {
+                "pid": 1010,
+                "weight": 5
+            },
+            {
+                "pid": 1011,
+                "weight": 10
+            },
+            {
+                "pid": 272,
+                "weight": 14
+            },
+            {
+                "pid": 271,
+                "weight": 12
+            },
+            {
+                "pid": 623,
+                "weight": 12
+            },
+            {
+                "pid": 71,
+                "weight": 10
+            }
+        ]
+    },
+    "variety": {
+        "enabled": true,
+        "windowHours": 24,
+        "repeatHours": 6,
+        "repeatDecay": 0.5,
+        "varietyBonusPerGroup": 0.25,
+        "maxVarietyBonus": 1.0,
+        "balancedThreshold": 3,
+        "message": "Разнообразная пища особенно хорошо вас подкрепила."
+    },
+    "thirst": {
+        "enabled": true,
+        "maxBase": 100,
+        "startFull": 80,
+        "drainHours": 2,
+        "dmgPeriodHours": 4,
+        "dehydrationDamage": 3,
+        "message": "В горле пересохло. Вам нужно попить.",
+        "restore": {
+            "126": 40,
+            "628": 35,
+            "942": 35,
+            "1011": 30,
+            "106": 20,
+            "124": 15,
+            "125": 10,
+            "310": 15,
+            "311": 15,
+            "469": 10,
+            "819": 10,
+            "1012": 25,
+            "1013": 25,
+            "1014": 15
+        }
+    }
+}

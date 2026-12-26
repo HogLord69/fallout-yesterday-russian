@@ -1,0 +1,419 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Ailis=Эйлис; All=Все; Apprentice=Подмастерье; Back=Назад; Bad=Плох; Brotherhood=Братство; Bunker=Бункер; Can=Банка; Canyon=Каньон; Cipher=Шифр; Contact=Контакт; Cordite=Кордит; Delma=Дельма; Devon Hill=Девон Хилл; Dome=Купол; Don't=Не пасс; Done=Готово; Excellent=Отл; General=Генерал; Good=Хорош; Laser Turret=Лазерная турель; Leave=Выйти; Long=Долгое; May=Май; Miss Lottie=Мисс Лотти; Nail Gunner=Гвоздомёт; None=Нет; Sarah=Сара; Still=Самогонный аппарат; Stranger=Незнакомец; The=Автомобиль; Trig=Триг; Warden=Начальник тюрьмы; Well=Колодец; Wick=Уик; You=Вы
+### lawfug |  =  | пол по прототипу: ?
+101 [D] You see a wanted fugitive.
+102 [D] You see a cuffed fugitive, done running.
+210 [F] [The cuffs click shut. Done running.]
+211 [F] [The cuffs won't hold on a squirming target. Try again.]
+212 [F] [Still on their feet. Put them down before you can cuff them.]
+220 [N] [Cuffed, they've got nothing to say worth hearing.]
+222 [P] [Leave them.]
+230 [F] You'll never take me alive, lawman!
+### llambush |  =  | пол по прототипу: ?
+100 [D] You see a lean Nail Gunner who hasn't drawn his weapon yet.
+102 [D] He wears Nail Gunner colors without the swagger, the careful kind Cordite sends when he's worried.
+110 [N] Long way from anywhere, on a road that only goes two places. A Republic fort, and back to us. Who put you on it? Where are you headed? And why the hell should I believe a word of it?
+111 [N] Sure. Go on, then. But we'll be on this road when you come back. And the one after that. [As you pass:] Somebody in the Canyon's gone soft on the Republic. When we find out who, and we will, there won't be enough of 'em left to bury.
+112 [N] See, I'd near believe you... except that's not the story the last one told, and you've got the same guilty way of not looking at Fort Desolation. Cordite said bring back whoever's carrying for the damn traitor. Didn't say bring back all of you. Boys.
+113 [N] Wick. That's the name we've been missing. You can go, courier. You've done more for us than you know.
+114 [N] Wrong answer, friend. Out here, "none of your business" *is* the business. [Guns come up.]
+115 [N] We're done talking, you and me. Keep walking.
+116 [N] Well. You again? Funny. The boys radioed in a description a while back, and it fits you real close. So this time, take it slow. Who put you on this road? Where are you headed? And why should I believe a word of it?
+200 [P] Uh, just scavenging the war-wrecks. Good salvage out here.
+201 [P] NCR hired me to run mail. Nothing to do with the Canyon.
+202 [P] A man named Wick. I carry letters for him.
+203 [P] None of your business.
+204 [P] [Attack.]
+210 [P] [Move on.]
+211 [P] [Ready yourself.]
+400 [N] Is it slow? [To the others:] It's slow. [Back to you:] Who. Gave. You. The. Letter.
+410 [Pd] Nice quiet man at canyon gave me paper. Him name Wick.
+411 [Pd] Me just walk. No letter. What letter.
+7100 [P] Run along back to your boss, errand boy.
+7101 [N] Careful, friend. I remember faces. Yours I'll remember longer than most.
+### llbadlnd |  =  | пол по прототипу: ?
+100 [D] No-man's-land between the Canyon and the river. Burned rigs, a toppled NCR half-track and unburied Brotherhood dead lie here.
+101 [D] Somewhere out past the wrecks sits Fort Desolation. Delma is there waiting on her letter. Between here and there is a mile of open ground and whoever's watching it.
+110 [D] You keep to the shade of the wrecks and the dry washes, moving when the wind moves the dust. Neither army sees you cross.
+111 [D] Out in the open a beat too long... and a spotter's scope glints from a far ridge. You duck into cover, but the damage is done. Someone just logged a stranger crossing.
+### llcanyon |  =  | пол по прототипу: ?
+100 [D] The canyon road is the fast way down to the river fort... and the watched way. An echo carries a mile between these walls.
+101 [D] Something's denning in the rocks up ahead. Whatever it is, it heard you coming a long time before you saw it.
+110 [D] You pick your way through, fighting only where you have to and ending it fast and close. Word of it doesn't leave the canyon.
+111 [D] Gunfire in a canyon like this doesn't stay local. It rolls downcanyon and out over the water. You wonder who at the fort was counting the shots.
+### lleyebot |  =  | пол по прототипу: ?
+100 [D] You see a battered eyebot listing in the air.
+102 [D] You see an eyebot in sandblasted NCR livery. One optic is cracked, and the other is a beat slow. Its audio loop stutters.
+103 [D] You see a dead eyebot hanging dark in the air.
+110 [N] ...HALT... citizen... welcome, traveler! The border is *closed*... the border is *open*... please proceed to the nearest checkpoint for your complimentary... [a burst of static]... you are being observed for your safety. Smile.
+111 [N] Ah! Directions! Take the *left* fork. Certain death that way. Bandits, radiation, a very large animal. But it is the *faster* route, and the Republic values your time. The *right* fork? Also certain death. Slower. Wetter. Unless I have them reversed. I may have them reversed. My left, or your left? I no longer possess a left, in the technical sense. Best to simply pick one and find out. For your safety.
+114 [N] I am Border Sentry Unit... [static]... assigned to observe, deter, and *report*. I observe. I deter, somewhat. And I report *everything* to Fort Desolation, as I have every hour of every day for... I do not recall how long. No one answers. I report anyway. Contact logged: one armed stranger, eastbound, demeanor... shifty. Transmitting now. You're welcome!
+116 [N] The logic core is slag. But the transmitter is clean, and it's live. Every few minutes it squirts a contact report at Fort Desolation on a dead Republic frequency. Nobody's listening at the other end... but the fort's log is. Walk past it, and the fort already knows a stranger's coming.
+117 [N] [You reach into its cracked skull and rewrite the loop. The new report goes out:] Contact logged: NCR courier, credentials VALID, routine mail run, demeanor... WHOLESOME. Transmitting. [The eyebot drifts off. The fort's about to hear exactly what you want it to.]
+118 [N] [You tear the transmitter module out by its wiring. The looping voice cuts off mid-word.] Whatever it was telling Fort Desolation, it isn't telling them anymore.
+119 [N] [The eyebot bursts in a shower of sparks. The chatter dies with it.] Whatever it was telling Fort Desolation, it isn't telling them anymore.
+130 [N] [The eyebot is still switched off, right where you left it.]
+200 [P] Which way to Fort Desolation?
+201 [P] What are you?
+202 [P] [Look it over.]
+203 [P] [Smash it.]
+204 [P/Pd] [Leave it babbling.]
+207 [P] [Listen to more of this.]
+220 [P] [Rip out the transmitter.]
+221 [P] [Reprogram it: feed the fort a false report.]
+222 [P] [Leave it for now.]
+400 [N] Hello small confused person! Go that way! Or that way! Both are lovely and fatal! Byeeee!
+410 [Pd] [Smash the noisy floating head.]
+7100 [P] Shut up, you busted tin can.
+7101 [N] Insult logged! Thank you for your feedback. Demeanor updated: shifty, *and* rude. The Republic values your input. Smile!
+7102 [P] Useless. I'll find it myself.
+### llletter |  =  | пол по прототипу: ?
+100 [D] A folded letter sealed with a thumb-smear of candle wax.
+101 [D] It's Wick's sealed letter to Delma. Opening it would betray him, and a careful eye might spot the lifted seal.
+200 [N] [The wax cracks. It will not sit back down clean.] [Inside, in a Gunner's hand:] Delma, I count the days by which of your watches I can see the tower from. I know what we are on paper. Your rifle points at my canyon and mine at your wall, and there is a war that says one of us should have shot the other by now. Paper is a liar. // I would trade all my rounds for one more hour on the wrong side of your wire. Tell me you are eating. Tell me the sergeant with the scar has stopped watching your mail. Tell me to stop writing if you want me to stop, but do not tell me you have stopped reading. -- W.
+201 [P] [Fold it back up. The seal will have to do.]
+202 [Pd] [Put the paper away.]
+### llwash |  =  | пол по прототипу: ?
+100 [D] The toxic wash is a slow brown river. A half-rotted jonboat is tied to a dead tree with its oars still shipped.
+101 [D] Nobody watches the poison river. The fort's eyes all face the land. Take the boat and you slip the pickets between here and Delma's gate. The river takes its own toll.
+120 [D] The hull leaks at the seams. You bail and jam patches where you can, and the far bank comes up before the old boat gives out.
+121 [D] The bottom opens up halfway across. You go into the burning wash to your chest and haul yourself and the boat to shallows downstream, coughing up something that isn't quite water.
+130 [D] Something long as a bus rolls under the surface alongside the boat, close enough to rock you in its wake. It surfaces, then sinks again without waking all the way. You don't breathe until the far shore.
+131 [D] Something takes the boat from beneath. You're in the water and swimming before your mind catches up, the jonboat folding over where you sat. You reach the bank torn and half-drowned.
+140 [D] A whirlpool opens off the bow. You read the drift of the foam, dig an oar, and pull the boat clear with a hand's breadth to spare.
+141 [D] The current has you before you see it, whipping the boat around like a leaf on a drain. You claw back toward open water, lungs full of poison spray, and the river lets you go... this time.
+### lottie |  =  | пол по прототипу: ж
+100 [D] You see a lovely woman with oddly still eyes.
+102 [D] You see a warm, handsome woman. Up close, her eyes catch the light like still water.
+110 [N] The famous owner. I wondered when we'd finally meet. I'm Miss Lottie, came in with one of the caravans, oh, weeks ago now, and I've quite fallen for this little fort of yours. So much... vitality. You must be exhausted, holding it all together. Come, sit. Tell me everything.
+111 [P] Settling in alright, Miss Lottie?
+112 [P] Folk near you keep taking sick and going grey before their time, everyone but you. Why is that?
+113 [P] Uh... some other time. [Leave.]
+114 [P] I know what you are, Miss Lottie. And I know what happens to the people who get close to you.
+115 [N] Heh-heh. Better than I've any right to. Warm bunks, good company, a whole town of new faces. A woman could feed on a place like this for years. I do like the ones with a little life left in them. Here, at least, things are still... growing. I intend to enjoy it. Slowly.
+116 [N] Clever. Clever and unkind, to notice. Yes. I take a little. A few years off a drunk who won't miss them, a night's warmth from a bunk. It keeps me young. It keeps me *ahead*. You don't know what's behind me, owner, or you wouldn't begrudge a woman a quiet corner and a slow meal. Let it lie. I'll be careful.
+117 [N] Then hear all of it. I drain the life out of what I touch, a sip here, a year there, because the thing that hunts *me* does the very same, and I must stay young enough to keep running. // Your fort was to be a larder and a hiding-hole both. You can put me down, if you're strong enough. Or you can let me slip away before my hunter catches my scent here and burns your pretty town to the ground getting to me. Choose quickly. He is not far.
+118 [P] [Keep your hand near your weapon.] I haven't decided what to do with you yet.
+120 [N] The owner who sees. Have you decided? The larder's closed either way. Will you be the door I leave by, or the wall I die against?
+121 [P] [Let her slip away before her hunter finds her.]
+122 [N] Wise. I'll be a rumor by morning. A word, though, since you were kind. If a tall man in grey ever comes asking after a woman with cold eyes, you never saw me. (And she is gone.)
+150 [N] Well, hello, sweet thing. Aren't you a lovely, uncomplicated little morsel? So trusting. You and I are going to be such good friends. Come and sit with me a while. Come a little closer.
+151 [Pd] You pretty lady! Ha ha!
+152 [Pd] Bye.
+153 [N] Heh-heh. Yes, yes. Run along for now, sweetness. I'm a patient soul. I'll still be here. There's no rush at all, is there?
+154 [Pd] Bye, pretty lady!
+7100 [P] Fallen for my fort? Fall for somebody else's, you old vulture.
+7101 [N] Heh-heh. Prickly. I do like prickly, owner. The prickly ones keep. They last all winter.
+7102 [P] Purr at somebody else, Miss Lottie.
+### maxbcosc | Circle of Steel Commando = Коммандос Круга Стали | пол по прототипу: ?
+100 [D] You see a Brotherhood of Steel hardliner.
+101 [D] Dark and haunted eyes betray this person's mental state.
+200 [+/F] I've met my match.
+201 [+/F] You've proven yourself worthy.
+202 [+/F] Fuck you!
+203 [+/F] Defiler!
+204 [+/F] I must acquire a superior weapon.
+205 [+/F] Our technology needs enhancement!
+206 [+/F] They've discovered our presence!
+207 [+/F] You align yourself with the false Brotherhood, do you not?
+208 [+/F] Who sent you, spy?
+209 [+/F] Prepare for target practice!
+210 [+/F] We are the *true* Brotherhood!
+211 [+/F] The Circle shall guide the Brotherhood back to its righteous path!
+212 [+/F] An NCR infiltrator!
+213 [+/F] A spy working for the false Brotherhood!
+214 [+/F] We're under assault!
+215 [+/F] You shall never infiltrate us again.
+216 [+/F] The Circle of Steel tightens its grip around you.
+217 [+/F] Negotiation and diplomacy hold no place here.
+218 [+/F] The Steel Plague lives on!
+219 [+/F] We are the Circle of Steel! We are the Steel Plague! And your demise is certain!
+220 [+/F] Well, the Warden vouched for you. Doesn't mean I have to like it.
+221 [+/F] Talk to the Warden. The rest of us don't talk to outsiders.
+222 [+/F] [His hand never leaves his weapon.]
+223 [+/F] The quartermaster says you're solid. The quartermaster's been wrong before.
+224 [+/F] Keep walking, friend-of-the-Circle. And keep your hands where I can see them.
+### maxbcosh | Circle of Steel Hideout = Убежище Круга Стали | пол по прототипу: ?
+100 [D] Ruins of a small, eerily quiet village lie to the east.
+### maxbcpi | Door Entry Computer = Компьютер входной двери | пол по прототипу: ?
+100 [+/F] Apologies, but access is restricted at the moment due to technical difficulties. Please try again later.
+101 [+/F] We're aware of the damage caused to our laser turret. You'll be responsible for the repair costs.
+102 [+/F] Impressive power armor you have there. Please remain where you are. Someone will arrive shortly to greet you.
+103 [+/F] Cease that behavior immediately.
+104 [+/F] Good to have you back, Brother.
+105 [+/F] Good to have you back, Sister.
+106 [+/F] Warning! Hostile mutant detected near the gates!
+107 [D] You see the bunker blast door entry computer.
+108 [D] The speaker crackles to life.
+### maxbent | Maxson Bunker Cliff Map Script = Скрипт карты утёса у бункера Мэксона | пол по прототипу: ?
+100 [D] You stumble upon a huge hangar door that dates back over a century or two, nestled into the side of a cliff. It is not clear what this place used to be.
+### maxbturr |  =  | пол по прототипу: ?
+100 [D] This is a highly advanced Laser Turret. It is built using a technology you haven't seen before.
+101 [D] You didn't learn anything new about this turret.
+102 [+/D] 's laser rifle.
+103 [D] The laser rifle is wrecked beyond saving.
+### maxbunkr | Maxson Bunker Map Script = Скрипт карты бункера Мэксона | пол по прототипу: ?
+100 [D] You have entered a highly-advanced military bunker, where the cool breeze of conditioned air envelopes you.
+200 [F] Brothers and Sisters of the Brotherhood, we gather here today to witness another momentous occasion in our history.
+201 [F] Our techno-religious, military order has faced many challenges, but through the unwavering dedication and valor of one among us, we stand on the brink of a new era.
+202 [F] Hmph!
+203 [F] For your exceptional skills and bravery in bringing an end to the conflict with the NCR, you have proven yourself a true exemplar of our ideals.
+204 [F] It is with great honor that I bestow upon you the rank of Senior within the Brotherhood of Steel!
+205 [F] *clap* *clap* *clap*
+206 [F] Bravo!
+207 [+/F] You showed them,
+209 [F] *whistle*
+210 [F] Ahem... As a Senior, you will shoulder greater responsibilities and wield greater influence in our ranks.
+211 [F] Our solemn duty is to guide, preserve and protect humanity, together with its ways, and to see that our principles endure through the ages.
+212 [+/F] Rise,
+213 [+/F] , and accept this symbol of your elevated status among us.
+214 [F] May it remind you of the part you played in securing the future of the Brotherhood, and with it that of humanity.
+215 [F] Wear this emblem with honor, Senior.
+216 [F] I will, Commander.
+217 [F] Together, let us continue to uphold the legacy of Roger Maxson, and aid humanity in rising from the ashes!
+218 [D] Hours later, the celebration is over and the hall has emptied.
+### mbandrea | General Commander Brixley = Генерал-командующий Бриксли | пол по прототипу: ?
+100 [+/D] You see a woman who appears extremely sick and frail.
+101 [+/D] It's Elder Brixley, the Commander of Maxson Bunker. She seems unaware of your presence.
+102 [+/D] You see a woman on the verge of death. Her eyes are sunken, and her skin clings tightly to her bones.
+105 [D] Congratulations! You have advanced one rank in the Brotherhood of Steel.
+106 [D] You returned the stolen Stealth Boys to the Brotherhood.
+107 [D] The Ciphers proved they could repair Brotherhood equipment. The Brotherhood and the Ciphers formed an alliance.
+110 [?] You see a thin, weak woman.
+111 [?] It's Elder Brixley, the Commander of Maxson Bunker. She greets you with a warm smile.
+112 [?] You see Elder Brixley. She still appears frail, but there's a noticeable improvement in her health.
+200 [+/F] *groan*
+201 [+/F] *moan*
+202 [+/F] End... please let it end...
+203 [+/F] Glenn? Glenn, is that you?
+204 [+/F] You left the beer out again, Jerry! It's going to get warm!
+240 [+/F] *wheeze*
+241 [+/F] The machines... where are the machines...?
+242 [+/F] So cold. Why is it so cold?
+243 [+/F] *cough* *cough*
+244 [+/F] Can't... breathe...
+230 [+/F] I can't thank you enough.
+231 [+/F] I feel so much better.
+232 [+/F] How's it going, Doc?
+290 [N] *groan* Who...?
+291 [P] I'm here to help you, ma'am. Let's start by checking your memory. What's your name?
+292 [P] [Administer a dose of Rad-Away as treatment.]
+293 [P] [Administer a second dose of Rad-Away as treatment.]
+294 [P] [Administer a third dose of Rad-Away as treatment.]
+295 [P] [Administer a fourth dose of Rad-Away as treatment.]
+296 [P] [Administer a fifth dose of Rad-Away as treatment.]
+297 [P] Apologies for disturbing you. Goodbye.
+320 [+/N] If it isn't Doc
+321 [+/N] ! Can I help you with something? Just let me know.
+29011 [+/N] And the bunker singing your praises, no less. The Brotherhood's fortunate to have you. What can I do for you?
+29012 [+/N] Doc
+29013 [+/N] . I owe you my life and I won't forget it, but I've heard what you've been up to out there, and I don't much care for it. What do you want?
+322 [P] How are you feeling today?
+323 [P] Nothing for now.
+324 [P] Andrea, I have found the poisoner! It was Devon Hill, the quartermaster. He resisted arrest, so I had to eliminate him.
+325 [P] Andrea, I have discovered the location of the Circle of Steel's hideout!
+326 [P] Andrea, I have destroyed the Circle of Steel! Here are their Stealth Boys. They posed a significant threat, but they won't trouble the Brotherhood anymore.
+327 [P] Andrea, I have destroyed the Circle of Steel! They posed a serious threat, but they won't trouble the Brotherhood anymore.
+328 [P] I came across something you might be interested in. It's a pre-war facility, a dome full of high-tech equipment. I believe it could be beneficial for the Brotherhood.
+329 [P] I see you've taken control of the dome. How is the situation?
+330 [Pd] Found shiny old place. Big bubble full of smart stuff. Think we like it.
+331 [Pd] You boss of bubble now. Every good?
+332 [P] Andrea, I have destroyed Hoover Dam. The war is over!
+333 [Pd] Me do BIG BADA BOOM on Huv-R! Now Huv-R sleep with big fishies.
+334 [P] Andrea, with traitors Devon and Ailis out of the picture, I've laid the groundwork for peace negotiations with Governor Dodge. The end of the war is within sight!
+335 [Pd] Devon gone. Ailis gone. We do peace with NCR. You end war!
+336 [P] Are you interested in getting your hands on some enriched uranium?
+337 [Pd] Me get you rich uran. You want?
+346 [P] Andrea, I identified the poisoner - Devon Hill, the quartermaster. He must have realized I was closing in. His bunk was empty last night. He's bolted into the wasteland.
+347 [Pd] Bad man was Devon, the gun-room man! He run-run away before me could catch.
+348 [Pd] Bad man Devon, the gun-room man, made the poison! Him fight me, so me made him dead.
+338 [P] I've been to Mesa Verde, home of the tribe called the Ciphers. Their tinkerers rebuild pre-war machines out of wire and scrap, and their children learn mathematics before they learn to hunt. You're short on Scribes. They could maintain your equipment. Consider an alliance.
+339 [Pd] Me know paint-face people on big rock. They real smart, fix machines good. You make friends with them, they fix your things?
+340 [P] About that broken Pip-Boy you gave me... I seem to have misplaced it.
+341 [Pd] Me lose the broken beep-thing you give me.
+342 [P] Any word from the initiate you sent to Mesa Verde?
+343 [Pd] Your walking man come back from paint-face place yet?
+344 [P] Trig fixed your Pip-Boy. See for yourself. It runs better than new.
+345 [Pd] Smart paint girl fix your beep-thing. Look!
+350 [N] I'm... Andrea... Brixley... Elder Paladin... General Commander... of... Maxson Bunker.
+351 [P] Elder, Dr. Sarah asked me to assist you. I'm going to conduct a few tests to determine what's wrong.
+352 [P] Well, I hope you recover soon, Elder. Goodbye.
+380 [N] It hurts... so much...
+381 [P] [Attempt to diagnose the condition.]
+410 [?] [As you turn to leave, the Elder grasps your arm.] Please... the pain... make it stop...
+411 [?] What do you mean?
+412 [?] I'll do everything I can to help you. Hang on. Goodbye.
+440 [?] Just... end it... make the pain go away...
+441 [P] [END]
+470 [N] [After a series of tests, you diagnose her with an extremely severe case of radiation poisoning.]
+471 [P/Pd] [CONTINUE]
+500 [N] [However, the tumors haven't irreversibly damaged her organs yet. A combined dosage of 5 Rad-Aways as soon as possible may destroy the cancer and give the Elder a chance at recovery.]
+530 [N] [You conclude that her radiation poisoning is fatal. The cancer has spread too far for any hope of recovery.]
+560 [N] [You administer a dose of Rad-Away. Four more doses are needed to complete the treatment.]
+590 [N] [You administer a dose of Rad-Away. Three more doses are needed to complete the treatment.]
+620 [+/N] [You administer a dose of Rad-Away. Two more doses are needed to complete the treatment.]
+625 [+/N] [Something is wrong. Three doses in and her color hasn't changed. The Geiger at her bedside reads barely above background, and her symptoms don't match any rad-sickness you know. It may not be radiation at all, and Rad-Away is hard on a body that doesn't need it.]
+650 [+/N] [You administer a dose of Rad-Away. One more dose is needed to complete the treatment.]
+655 [+/N] [Four doses and no improvement. This isn't radiation sickness, and the last dose might be the one her organs can't take. Better to find what's really poisoning her first.]
+680 [N] [You administer a dose of Rad-Away. The treatment is now complete.]
+681 [P] [WAIT]
+710 [N] [The Elder slips into a deep coma. The Brotherhood's medical equipment shows your diagnosis and treatment were unsuccessful. Her internal organs are badly damaged, and her prognosis is grim.]
+711 [P] Elder, wake up! Andrea! Can you hear me?
+740 [N] [She is unresponsive.]
+741 [P] [Collect yourself and quietly leave her quarters.]
+770 [N] You're the Brother who helped me figure out what was wrong. You've cured me! I can't express how grateful I am.
+771 [N] You're the Sister who helped me figure out what was wrong. You've cured me! I can't express how grateful I am.
+772 [P] No thanks necessary. I'm just glad you're feeling better.
+773 [P] Well, if you're looking for a way to show your gratitude, an advanced armor or a laser rifle would be quite impressive.
+800 [N] You're a remarkable person. It's rare to find someone like you in this world. You've given me another chance at life, and I intend to make the most of it. I can be independent again, not relying on others.
+801 [P] That's great, but remember to take it easy and give yourself time to recover.
+829 [N] I'd love to reward you, but our quartermaster guards supplies like a dragon. What I can give you is access to our library archives on this floor.
+830 [N] I'd love to reward you, but our quartermaster guards supplies like a dragon. What I can give you is access to our library archives on this floor. Here's the key.
+831 [P] Take it easy now. You're not out of danger yet.
+832 [P] Well, I save your life and don't receive a single cap. See you around.
+860 [N] Feeling great, Doc, just great. I can even walk on my own again. Some might say it's not much progress, but only time will heal my wounds now. Thank you for everything you did.
+861 [P] No problem. Take care, Elder.
+890 [N] [She salutes you.]
+891 [P] [Return the salute.]
+920 [+/N] Initiate
+921 [+/N] , I've been contemplating how to properly thank you for saving my life. There's only one way: an immediate promotion to Senior Initiate. Congratulations! [She hands you your military dog tags.]
+922 [P] Thank you, Commander!
+923 [P/Pd] Thank, Comm!
+950 [+/N] Urrgh... the dog tags and all the formal ranks, they never appealed to me. From my perspective, you're the one who saved my life, so let's drop the official titles. You can call me Andrea. You're a man who gets things done. As you can see, a spy infiltrated our ranks! Doc
+951 [+/N] , I'm giving you another mission: find the poisoner and bring them to justice.
+952 [+/N] Urrgh... the dog tags and all the formal ranks, they never appealed to me. From my perspective, you're the one who saved my life, so let's drop the official titles. You can call me Andrea. You're a woman who gets things done. As you can see, a spy infiltrated our ranks! Doc
+953 [P] Of course, Andrea. Once I get my hands on the traitorous little maggot scum, I'll... I'll... [Clench your fist.]
+954 [Pd] Thank, Andre! Yes, Andre! Me hurt bad person bad... [Clench your fist.]
+980 [N] Devon?! I would have never suspected... Why, Devon? Did you uncover his motives?
+981 [P] He shouted something about the Brotherhood going in the wrong direction and being replaced by the Circle of Steel. I don't know what that means exactly.
+1010 [N] The Circle of Steel? Intriguing... it sounds like something worth investigating. Devon couldn't have acted alone. Find his contacts and discover more about this Circle of Steel. If they pose a threat to the Brotherhood, you have the authority to eliminate them. We already have enough trouble with the NCR; we don't need another enemy right now.
+1011 [P] Find Devon's contacts and uncover the secrets of the Circle of Steel? Understood.
+1040 [N] You have? Excellent work, Doc! Hmmm, let's not waste any time... I want you to launch a surprise attack on their hideout and eradicate them. We've had occasional clashes with deserters. This might put an end to it.
+1041 [P] But that sounds like a suicide mission. Can someone from the Brotherhood accompany me?
+1042 [P] You can count on me, Andrea.
+1070 [+/N] You already know the answer to that question, my dear Doc. We can't afford to lose any more Brothers and Sisters. Honestly, you're currently the best the Brotherhood has. I trust you'll return alive and victorious. Do it for the future generations,
+1071 [+/N] . Don't let the Brotherhood perish.
+1072 [P] I'll do my best, but I can't make any promises. We'll see how it goes.
+1100 [?] Good luck, Doc. May the divine light of knowledge guide your way back home.
+1130 [+/N] One more thing,
+1131 [+/N] . For everything you've done for the Brotherhood, I'm promoting you to Apprentice. Congratulations!
+1132 [P] Thank you. I'm honored.
+1160 [+/N] And you've returned unscathed to share the story...
+1161 [+/N] , you're the best thing that has happened to the Brotherhood in a long, long time. There's nothing you can't accomplish. You embody hope for our future,
+1162 [+/N] . I'm promoting your rank to Journeyman and have another critical mission for you. End the war with the NCR. Travel to Hoover Dam and find a way.
+1163 [+/N] . I'm promoting your rank to Journeywoman and have another critical mission for you. End the war with the NCR. Travel to Hoover Dam and find a way.
+1164 [P] One person to end a war? Stranger things have happened. I'll do it, Andrea.
+1165 [P] Travel to Hoover Dam and end the war? If the opportunity arises, I'll do what I can.
+1190 [N] A pre-war facility, you say? Unclaimed and untouched? The Brotherhood has always been dedicated to preserving such relics. But we need to proceed with caution. Do we have the required expertise to handle this technology?
+1191 [P] That's a concern. The facility is operated by an AI named ZAX. Without proper technical understanding, ZAX might fail. The Brotherhood lacks such expertise right now.
+1192 [Pd] Bad stuff. Big brain robot ZAK in charge. No ZAK smarts, ZAK go boom. We no have big brain for this yet.
+1220 [N] An AI? That's a worry. But this is a chance we can't pass up. The payoff's too big.
+1250 [N] We'll put together a team to secure the dome. Thank you for this. With luck, the place will serve the Brotherhood well.
+1251 [P] Just remember to tread carefully. ZAX is critical to the facility's operation. Good luck, Commander.
+1252 [Pd] Be smart, ZAK main boss! Gud luk, Comm.
+1280 [N] Well, the dome's ours, and ZAX is still running, though it's hard going without proper techs. Your warning saved us a lot of trouble. We're moving carefully, keeping the place running and learning what we can. Thank you.
+1310 [+/N] My dear
+1311 [+/N] , you've brought great honor to the Brotherhood. This long, ugly war is finally ending. I'll call the council together right away and open peace talks with the NCR. As for you, nothing less than Senior rank will do. And pick any Brotherhood armor you like. Your name goes up beside Vree and Rhombus. They'll be telling this one for generations. Come on, follow me. We're doing your promotion properly.
+1312 [+/P] Thank you, Andrea. It wasn't easy but I proved to be the right person for the job. And thank you for the generous reward,
+1313 [+/P] I will take a Power Armor suit.
+1314 [+/P] I will take a Brotherhood Combat Armor suit.
+1315 [?] [She leans in, whispering.] But perhaps it's best if we keep your involvement in the Dam explosion between us, shall we?
+1340 [N] , I have a vital task for you. Our bunker's supply situation has been dire for some time now. During the war, I even had to order our troops to ambush caravans... and I'm not just talking about NCR's caravans. We are no longer receiving shipments from the Brotherhood in the west.
+1341 [P] That's concerning news. Without those supplies, our operations here will be severely impacted.
+1370 [N] Precisely. We cannot allow our resources to dwindle to the point of strategic defeat. We must find a solution, and quickly.
+1371 [P] What do you propose we do?
+1400 [N] We need a new trade route, or this bunker doesn't survive. I think Hoover Dam's caravans could supply us. Go and make a deal with them.
+1401 [P] Understood, Andrea. I'll make the necessary arrangements.
+1402 [P] I'm really too busy now.
+1430 [N] I have faith in your abilities, Senior. May the Brotherhood's wisdom guide you in Hoover Dam.
+1460 [N] No, you're not.
+1461 [P] No, I'm not.
+1490 [N] There's no one more suited for this mission than you. Your Hoover Dam connections are the best we have.
+1491 [P] True.
+1520 [N] Absolutely! That sort of resource has a wide range of ultimate technological and military uses. Do you have it? We would be able to trade our rare ammunition for it.
+1521 [P] Yes, I have it.
+1522 [P] No, not yet.
+1523 [Pd] Yep!
+1524 [Pd] Nope.
+1550 [N] Excellent! Thank you for your unwavering loyalty and contribution to the Brotherhood's holy mission.
+1551 [P] You're welcome.
+1552 [Pd] 'K.
+1580 [N] Tribals, maintaining Brotherhood technology? Six months ago I would have had you escorted out for that suggestion. Now... Since the Scribes left us, we've been cannibalizing working equipment for parts, and the repair backlog grows by the week. What makes you think these... Ciphers... are up to the task?
+1581 [P] They keep century-old condensers running with nothing but scrap and arithmetic. Math and electronics are practically their religion. Their best tinkerer could give any of your Knights a run for their money.
+1582 [Pd] They make dead machines go beep again! All numbers live in their heads. Real, real smart.
+1583 [P] Well, just think it over. I'll come back another time.
+1584 [Pd] You think about it. Me go now.
+1610 [N] Words are cheap, and the Council will not treat with outsiders on a stranger's word. I need proof. [She produces a battered Pip-Boy 2000 from a drawer.] This unit failed years ago. Take it to this master tinkerer of yours. If it comes back working, we will talk about an alliance. Brotherhood troops to reinforce their mesa, in exchange for Cipher maintenance of our equipment.
+1611 [P] Well, all right. I'll take it to them.
+1612 [Pd] Okay! Me take beep-thing to smart paint people.
+1613 [P] Do I look like a courier to you? Send one of your own. An envoy in Brotherhood colors would show the Ciphers you come to them in good faith, a far better first impression than any middleman could make.
+1614 [P] Hm. Maybe later.
+1615 [Pd] Not now.
+1640 [N] Very well. Mesa Verde is a long march from here, so guard that unit well. Scribe artifacts are not trinkets. Return it to me working, and you will have your alliance.
+1641 [P] Thanks. I'll be back before you know it.
+1642 [Pd] Me go now. Come back with working beep-thing.
+1670 [N] A fair point. Very well. One of our initiates will carry the unit to Mesa Verde at first light, under a peace banner. The round trip should take a week or so. See me then.
+1671 [P] Much obliged. I'll check back in a week.
+1700 [N] The Brotherhood does not run errands to prove itself to tribals. If you believe in this alliance of yours, you can carry the unit yourself. Otherwise, we are done discussing it.
+1701 [P] Fine. Give me the unit, I'll deliver it.
+1702 [P] Fine. Then we're done. For now.
+1730 [N] You *lost* a Scribe artifact? That unit survived the end of the world, only to be misplaced by a courier. Here. Our backlog has no shortage of broken equipment. Do not lose this one.
+1731 [P] Uh... it won't happen again.
+1732 [Pd] Me hold on real tight this time.
+1760 [N] Hm, the initiate hasn't returned from Mesa Verde yet. Travel takes time, even for the Brotherhood. Come back in a few days.
+1761 [P] Okay, thanks. I'll come back later.
+1762 [Pd] Okay. Me wait more.
+1790 [+/N] Ah, good timing. Our initiate returned from Mesa Verde this morning, and the unit works better than the day it left the factory. Recalibrated, even. I have put the matter before the Council. The Brotherhood will treat with the Ciphers. You have done both our peoples a service.
+1791 [P] Glad I could broker a little peace in the wasteland for a change.
+1792 [Pd] Everybody friends now. Me like that.
+1793 [+/N] Take this key as well. Our supply room is open to the Brotherhood's allies, and as of today, that includes you.
+1820 [+/N] It passes every check. Better than factory calibration... and with scrap tools, no less. Very well, I will hold up my end. The Council has agreed, and the alliance is formed. You have done both our peoples a service.
+1850 [N] Now, the team is assembled and on its way to the Dome as we speak. Securing a facility of that size, carefully, mind you, without upsetting this ZAX of yours, takes time. Ask me again in a couple of weeks.
+29001 [D] The NCR and the Brotherhood have agreed to terms. A public signing has been arranged.
+29002 [D] You identified the poisoner.
+29003 [D] You found the Circle of Steel.
+29004 [D] You acquired the Ciphers' enriched uranium.
+1860 [P] You've held the field. So why do you look like you're losing, Elder?
+1861 [N] Because winning and surviving stopped being the same thing a long while ago. Put one of my paladins in the line and he'll break a company of theirs. Ten of their conscripts for every suit of steel. That is not a boast. It is the problem. // They raise ten farmhands in the time it takes us to train and armor one initiate, and when I bury a knight, I bury a piece of everything we still know how to do. They spend bodies. We spend Brotherhood. Do that arithmetic long enough, and the side that's winning runs out of army first.
+1862 [P] A sobering way to count it, Elder.
+3300 [P] Your chapter bleeds for want of supply, Elder. Would the Brotherhood take a patron's coin?
+3301 [N] Hmm. The Brotherhood does not beg. But my paladins go into the field with cells half-charged and armor I cannot fully mend, and I have buried too many to let pride bury more. Coin becomes cells and plating, and I will not refuse it. The Codex can forgive me when the war is won.
+3302 [N] No more. You have armed us as far as coin can arm steel. I will not have it said the Brotherhood was bought. Keep the rest.
+3303 [P] [A soldier's purse. -- 5,000 caps]
+3304 [P] [A patron's stake. -- 15,000 caps]
+3305 [P] [A chapter's war-chest. -- 40,000 caps]
+3306 [P] (Nothing now, Elder.)
+3307 [N] It will not be wasted, not one cap of it. My quartermaster will account for every cell. I may not live to see what it buys.
+3308 [N] You have not that much on you. Do not make an offer your purse cannot keep.
+3309 [P] [Reconsider.]
+3310 [P] [Give more.]
+3311 [P] (That is all, Elder.)
+3312 [N] It is finished. What your coin might have bought, the field has already decided. Put your purse away.
+1870 [N] You have walked into this bunker off the open waste, and you presume to instruct an Elder of the Brotherhood in how she conducts her diplomacy. Let us be clear about your standing here. You have none.
+1871 [P] [Continue]
+1880 [P] Um, you should know the Boulder Dome is gone. Someone put a warhead on it.
+1881 [Pd] Bubble place go boom. All gone now.
+1890 [N] Gone. All of it. I had knights on that floor. Knights and scribes, a whole detachment, and a machine older than any of us that had finally chosen to trust the steel over the man who'd caged it. I told them the risk was worth the knowledge. // Now there is a crater where the library was, and I get to write the letters. Do not tell me who did it. If you tell me, I will have to do something about it, and I have too few paladins left to spend on grief.
+1891 [N] We had a team closing on that facility, good people, moving slow the way I ordered so as not to spook the AI. They were almost inside. There is no facility now, and no telling how many of them were near enough to feel it. // I sent them toward that place on the strength of your word and my own judgment, and I do not regret the judgment. But I will be counting empty bunks over it for a long while. The Brotherhood does not get many second chances at something like Boulder. We just spent ours on a hole in the ground.
+1892 [P] I'm sorry, Andrea.
+1893 [P] Me sorry.
+29010 [D] Andrea signs a chit, and a Knight hands you a squat, armored field radio. "Brotherhood frequencies are keyed into it. Do not lose it, and do not let it fall into NCR hands."
+900 [Pd] Me go now.
+349 [P] Commander, the poisoner was Devon Hill, the quartermaster. He's dead. I killed him before I knew what he was, but the doctors at Tibbets read it out of his head. He dosed you, a little at a time, on someone else's orders.
+353 [Pd] Gun-room man Devon made the poison! Me killed him first. Tibbets doctors look in his head and see it.
+982 [P] He never told anyone. The doctors found it in his memories. He was a Brotherhood stealth operative once, until the Stealth Boys broke his mind. His old team calls itself the Circle of Steel now. They left him here to cover their theft, and to kill you.
+983 [Pd] Me not know why. Him bad man.
+354 [Pd] Me find bad steel men hideout!
+355 [Pd] Me kill all bad steel men. Here, they hide-boxes.
+356 [Pd] Me kill all bad steel men. They no bother you now.
+7100 [P] Fancy way of saying you're losing, Elder.
+7101 [P] No more? Great. I'll spend it on booze and hookers instead.
+7102 [N] Spend it as you like. The Brotherhood will not be bought, least of all by the likes of you. Go.
+7103 [P] Fine. Show me the terms.
+7104 [P] They'd do better than your knights, apparently.
+7105 [N] My knights bleed for the road you walked in on. Mind your tongue, wanderer, and make your case properly.
+7106 [P] Fine. Hear me out.
+7107 [P] Carry it myself? What are your knights for, decoration?
+7500 [Pd] Okay. Me find bad steel men.
+7501 [Pd] Me take power armor!
+7502 [Pd] Me take Brotherhood armor.
+7503 [Pd] Me no good at trade talk. Other thing?

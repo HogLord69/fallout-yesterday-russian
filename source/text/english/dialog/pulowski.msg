@@ -1,0 +1,1 @@
+{100}{}{You spot three preserved, coin-operated, personal fallout shelters.}

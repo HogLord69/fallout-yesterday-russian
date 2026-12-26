@@ -1,0 +1,579 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Big Book of Science=Большая книга по науке; Black=Чёрное; Bloomfield Space Center=Космический центр Блумфилд; Bob=Боб; Brotherhood=Братство; Caesar=Цезарь; Can=Банка; Candice Morris=Кэндис Моррис; Candice=Кэндис; Canyon=Каньон; Dean's Electronics=«Электроника Дина»; Don't=Не пасс; Draw=Замена; Even=Чёт; Fire=Огонь; Good=Хорош; Grand Canyon=Гранд-Каньон; High=Высокий; Hunter=Охотник; Leave=Выйти; Luck=Удача; Mallet=Киянка; Men=Мужчины; Mikey=Майки; More=Далее; Page=Стр.; People=Люди; Phil=Фил; Red=Красное; Robot=Робот; Roll=Бросок; Science=Наука; Scout Handbook=Справочник скаута; Scout=Разведчик; Start=Старт; Still=Самогонный аппарат; Tandi=Тэнди; The=Автомобиль; Wasteland Scribe=Писарь Пустошей; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### hdbounty | Bounty Hunter = Охотник за головами | пол по прототипу: ?
+100 [D] You see a traveler with an oiled gun and a folded paper.
+101 [D] You see a bounty hunter. The sketch on the notice in his belt looks a lot like you.
+200 [N] Hold it right there, friend. Word's out of Hoover Dam. Some trog Pappy called Billy-Bob's put good caps on the head of the waste-walker who, ah... "ruint" his daughter, Mary-Jo. Sketch matches you real well. Now, we ain't butchers. Pappy wants you walking. So walk. To Hoover Dam. Settle your business with the trogs, or a crew less polite than us comes collecting.
+201 [P] Fine. I'll go to Hoover Dam and settle it. Happy?
+202 [P] How about 500 caps says you never saw me?
+203 [P] The only thing getting collected today is your gear. Draw.
+210 [N] Hold it right there, friend. You the one that made a baby with the trog girl at Hoover? ...Yeah, the sketch matches. Even the dumb-ass look. Pappy Billy-Bob wants you back at the Dam to do right by her, savvy? Go. To. The. Dam. Or meaner folk than us come next.
+230 [N] [He weighs the pouch of caps.] You know what? Sketch don't look a damn thing like you after all. Boys, we're chasing shadows - let's ride. Word of advice. Caps buy us, but they don't buy Pappy. That bounty stays posted till you square it with the trogs.
+231 [P] Noted. Now get lost.
+260 [N] We're square. But that bounty's still posted - square it with the trogs at Hoover, not with me.
+261 [P] Yeah, yeah. Moving on.
+290 [N] Smart. We'll let Pappy know you're coming - don't make a liar out of me. And listen, were I you, I'd not dawdle. Trog patience runs shorter every month, if you take my meaning.
+291 [P] I take it. So long.
+300 [Pd] (Men with guns. They want you to go to the big water wall. That is a thing you can do.) Okay. Me go to Dam.
+301 [Pd] [You hold out a fistful of shinies, hopefully.] Me give shinies. You go away now?
+302 [Pd] NO! Me not go! [You swing at the nearest one.]
+303 [Pd] [You have run out of things to say, which did not take long.] Me go now.
+### hdboxer | Boxer = Боксёр | пол по прототипу: ?
+100 [D] You see a boxer.
+150 [?] You see a heavily-muscled man. He looks like he has just finished working out.
+151 [?] You see a huge man. HUGE.
+152 [?] He looks like he has just finished working out.
+153 [?] You almost mistook him for a small mountain.
+154 [?] He is huge. Huuuuuge.
+155 [?] He is grinning at you toothlessly.
+160 [D] He is jabbing at an invisible opponent and snarling threats to the air.
+161 [D] He looks momentarily confused, as if having forgotten who he was, then smiles and scratches his head.
+162 [D] He is doing squats.
+163 [?] You see a large man. His arms look like tree trunks.
+164 [?] You see a heavily-muscled man. He is flexing and grunting to himself.
+165 [?] You see a heavily-muscled man. He is eyeing your head like a punching bag.
+168 [?] He is eyeing your head like a punching bag.
+200 [F] Hnffff
+201 [F] Hnrggg
+202 [F] ::Flexes::
+203 [F] ::The boxer looks at you with frightened eyes::
+204 [F] Yessur?
+205 [F] Ken I borrow sum teef?
+206 [F] You need spotter?
+207 [F] Uh-huh.
+208 [F] ::Nods stupidly at everything you say::
+209 [F] U big pershun. Me small.
+210 [F] U tough. Me weak.
+211 [F] Me hungry.
+212 [?] Me no like talk.
+213 [?] You smell guuud.
+214 [?] You smell like Mom.
+215 [?] Enough talk. Time for bed.
+216 [?] ::Smiles toothlessly::
+217 [?] ::Scratches self::
+219 [?] Grunt
+220 [?] You fight me?
+221 [?] Get mad get mad get mad.
+222 [?] Fow-cuss, Fow-cuss.
+223 [?] Get critikal.
+224 [?] Fight past that shit.
+225 [?] Me need spotter.
+226 [?] You small person.
+300 [?] Ernhhh
+301 [?] Unfff
+302 [?] Hrghhh
+303 [?] Nfff
+304 [?] Hrggg
+305 [?] Ooof
+310 [?] Too slow!
+311 [?] Not the face!
+312 [?] You punch like my grandma!
+313 [?] No hitting below the belt!
+314 [?] You ain't bad.
+315 [?] Dat all you got?
+320 [?] And stay down!
+321 [?] You got knocked da fuck out!
+322 [?] Who's your Daddy?
+323 [?] If he dies, he dies.
+330 [?] Coulda been a contender!
+331 [?] How could such a... geggghhh...
+332 [?] *Huuuuurrrrllllll*
+333 [?] OooooOOOoooo...
+334 [?] I think I'll just lay here for a little while.
+335 [?] No pain, no pain, no pain...
+340 [?] Eat this!
+341 [?] You want some of this?!
+342 [?] Bitch!
+343 [?] Now you're mine.
+344 [?] I eat punks like you for breakfast.
+345 [?] Good night!
+346 [?] Now you DIE.
+347 [?] N... C... R!
+350 [?] Weak ass bitch! Weak ass bitch!
+351 [?] You're going down!
+352 [?] Make you a bitch...
+353 [?] I must break you.
+354 [?] You're fighting like a bum!
+355 [?] You got no guts!
+356 [?] You're a bum! A bum!
+357 [?] Gonna beat you like a dog...
+360 [?] Ain't gonna be no rematch!
+361 [?] Hit like a butterfly...
+362 [?] Keep your hands up...
+363 [?] Stay sharp!
+364 [?] Fight past that shit!
+365 [?] Get critical!
+366 [?] Cut me.
+367 [?] Remember, stick the jab!
+368 [?] I see three of 'em!
+### hdboxfan | Fan = Вентилятор | пол по прототипу: ?
+100 [D] You see an NCR trooper, now transformed into a rabid boxing fan.
+150 [D] You see a wild-looking man. He is yelling his head off about something.
+151 [D] You see a rabid boxing fan. He is screaming for blood.
+152 [D] You see a wild-looking woman. She is screaming her head off about something.
+153 [D] You see a rabid boxing fan. She is screaming for blood.
+200 [?] Yeeeaaaaahhhhh!
+201 [?] ::scream:: ::bellow:: ::scream::
+202 [?] Kill,
+203 [?] You're the best,
+204 [?] Get 'em,
+205 [?] Yeah! Give it!
+1206 [?] is the BEST. The BEST.
+1208 [?] , you are the man!
+1209 [?] is the best boxing champ I've ever seen.
+1210 [?] is really smart, too. He really knows how to hurt someone.
+1211 [?] cares about his fans. He doesn't cripple them like the other boxers.
+1212 [?] is sooooo handsome.
+1213 [?] is sooooo manly.
+214 [?] I love
+1214 [?] Aiiiieeeeeeeee!
+215 [?] ::screech:: ::screech::
+1216 [?] is caring and nurturing. That's what he told me last night.
+253 [?] I hear
+1253 [?] was almost an unknown, fresh out of the wastes, before he came to box in Hoover Dam.\nMysterious! Deadly!
+254 [?] Oh god!
+1254 [?] ! Talk to me!
+255 [?] High five! High five! I want to tell my kids you high-fived me!
+1256 [?] ! Give 'em hell!
+1261 [?] , you are the BEST. The BEST.
+1266 [?] , you are the toughest woman in the world!
+267 [?] You're tougher than the late president Tandi!
+1268 [?] , you are the woman!
+1269 [?] is really smart, too. She really knows how to hurt someone.
+1270 [?] cares about her fans. She doesn't cripple them like the other boxers.
+1271 [?] was almost an unknown, fresh out of the wastes, before she came to box in Hoover Dam. She's so mysterious!
+280 [?] Kiss for luck?
+1283 [?] has got the build of a tank!
+1286 [?] was almost an unknown, fresh out of the wastes, before he came to box in Hoover Dam. Mysterious! Deadly!
+289 [?] You're the best
+320 [?] will kill anyone who stands in his way!
+323 [?] is the man!
+351 [?] I have some of your posters at home.
+356 [?] Go get 'em,
+1360 [?] , you are the best boxing champ I've ever seen.
+1361 [?] , you really know how to hurt someone.
+1362 [?] , you really care about your fans. You don't cripple them like the other boxers.
+363 [?] I hear you were an unknown, fresh out of the wastes, before you came to box in Hoover Dam. Where are you from?
+1382 [?] , you are sooooo handsome.
+383 [?] ::Looks faint as you speak to her::
+388 [?] Kill 'em,
+### hdbsmnt |  =  | пол по прототипу: ?
+100 [D] You see an NCR engineer in grease-black overalls.
+101 [D] You see an NCR engineer with a wrench and a dog-eared manual, out of his depth.
+200 [F] I guess the trogs kept this place running on moonshine and spite. We've got a manual.
+201 [F] Mind the floor. Half of it's leaking something.
+202 [F] The Army sent two engineers to do the work of a whole clan. Two.
+203 [F] They smashed what they couldn't carry. We're patching what's left.
+204 [F] Don't touch that. I don't know what it does either.
+205 [F] Busy. Come back when the lights stay on.
+210 [F] Huh. Who wired this? Who wires anything like this?
+211 [F] Page forty says it should hum. It doesn't hum.
+212 [F] Hand me the big wrench. No, the bigger one.
+213 [F] Smells like moonshine in here. Still.
+214 [F] Somebody's going to have to crawl in there. It isn't me.
+### hdcandic | Candice = Кэндис | пол по прототипу: ?
+100 [D] You see a young woman standing before you.
+101 [D] You see Candice Morris, a schoolteacher with the Followers of the Apocalypse.
+102 [D] She looks like she runs this place.
+150 [D] You helped Candice get school attendance up to norm.
+151 [D] You taught a class on Wasteland survival.
+152 [D] You relayed lost Hoover Dam history to the Followers of the Apocalypse.
+153 [D] You relayed new history of the wasteland to the Followers of the Apocalypse.
+154 [D] The Followers of the Apocalypse have named you a Wasteland Scribe.
+155 [D] Candice presses a small pouch of caps "from the research fund" into your hand.
+156 [D] The Followers of the Apocalypse now consider you a History Vandal.
+157 [D] Candice archived your colorful account of the wasteland.
+200 [N] Hello, sir. I'm Candice Morris. I teach the school here. What can I do for you?
+201 [N] Hello, ma'am. I'm Candice Morris. I teach the school here. What can I do for you?
+202 [P] Hello there. You don't seem to be from around here.
+203 [P] Uh... I think I just heard my mom calling me.
+204 [Pd] Uhh... Miss Candice? Me found this... thingy. [Drop your pants.]
+230 [N] Haha, alright then. Have a pleasant day, sir.
+231 [N] Haha, alright then. Have a pleasant day, ma'am.
+232 [P] [END]
+260 [N] Well, about five years ago I was living in Shady Sands, and I had a boyfriend. He started up a local chapter of the Followers of the Apocalypse and ran it.
+261 [P] Please, go on.
+290 [N] It didn't last. When the war started, the Followers fell apart fast. I heard a lot of them went over to other groups. We tried to keep our chapter going, but he... it broke him. He killed himself.
+291 [P] I'm sorry to hear that.
+320 [N] Thank you, sir. After that, I dated an NCR soldier who turned out to be a spy for the Brotherhood, although I had no knowledge of it at the time.
+321 [N] Thank you, ma'am. After that, I dated an NCR soldier who turned out to be a spy for the Brotherhood, although I had no knowledge of it at the time.
+322 [P] How did you find out?
+350 [N] When he was apprehended and executed for high treason, I naturally fell under suspicion as well. I lost all hope and wandered into the desert, hoping to meet a terrible fate.
+351 [P] Clearly, that didn't happen.
+380 [N] No. After about three days, I stumbled upon a caravan that was headed this way. That's how I found myself here. I grew tired of traveling... and running away. I needed a fresh start, and this town provided it. So, that's my story. Where are you from?
+381 [P] Well, I come from a place with locked doors and a number instead of a name. I walked out. Now I'm here, embarking on a journey of self-discovery, you might say. Anyway, you suggest this town is quite pleasant, correct?
+382 [P] That's nice. I must be going now.
+410 [N] Wonderful! The kids could learn a lot from you. People here are good, mostly. There's a bar, but as far as I know nobody makes trouble. I started teaching the little ones in my home. My way of doing my part.
+411 [P] That's interesting. Tell me more.
+412 [P] It was nice listening.
+440 [N] Then about three years ago a caravan trader went bust, and the government let me use his place for a school. It took off better than I ever dreamed. But the war's hurting us. Fewer kids every week. This room used to be so loud. Now it's just quiet.
+441 [P] That must be tough for you. What if I could help get the students back?
+442 [P] I see. Good luck then.
+470 [N] Would you? That would mean so much. But I'm afraid we can't do much until the war's over. So... I read. A lot.
+471 [P] Haven't you heard? The war is over, thanks to me!
+472 [P] Ah, yes, the war is causing complications for everyone. I must bid you farewell. Goodbye.
+473 [P] Upon further consideration, I'm not sure if that's for me. Goodbye.
+474 [?] What's your opinion on the war?
+475 [P] Haven't you heard? The Brotherhood's guns have gone quiet, no attacks in months. The war is as good as over. It's safe to open the school again.
+476 [N] Quiet... yes, now that you say it, I can't recall the last time I heard shelling. If the Brotherhood has truly stood down, then I've been keeping these children from their lessons for nothing. Very well. I'll trust your word.
+477 [P] Trust me, the danger has passed. Let's fill those desks again.
+500 [N] What?! Get out of my sight, you despicable scoundrel!
+501 [P] Despicable scoundrel? You wanna see crazy, huh?
+502 [P] Where's your sense of humor?
+530 [N] It was a pleasure speaking with you. Just remember, history is our guide. We can learn from it, so we don't repeat our past mistakes.
+560 [N] Hey, cut it out, you butthole!
+590 [N] Welcome back, sir. How are you holding up?
+591 [N] Welcome back, ma'am. How are you holding up?
+599 [N] Welcome back! The children ask about you, you know. The one who looks out for the Dam. How can I help?
+600 [N] Oh... it's you. I've heard what people say. I'd rather not discuss it in front of the students. What do you need?
+592 [P] I've been exploring the wasteland, you know. Seen things that might pique your interest.
+593 [P] Can I assist with the school? What if I could help get the students back?
+594 [P] Could you tell me more about yourself?
+595 [P] I've informed the parents that the school is open once again.
+596 [P] Goodbye.
+597 [P] I've come across these rare holodisks containing historical records of Hoover Dam.
+598 [P] I've seen things out in the wasteland that belong in your archives. Care to hear them?
+620 [N] I know, isn't it wonderful, sir? I already had them coming over to arrange all the paperwork.
+621 [N] I know, isn't it wonderful, ma'am? I already had them coming over to arrange all the paperwork.
+622 [P] Is there anything else I can assist you with?
+623 [P] Happy to have been of help, Ms. Morris. Have a good day.
+650 [N] I did hear about that, of course, but I must admit, I'm a bit skeptical even though you seem capable. So, you are the one who brokered the peace agreement?
+651 [P] Consider it done, Candice. We can now all focus on the future and continue with our lives. We'll bring learning back to Hoover Dam.
+680 [N] Oh? That sounds exciting! You've done so much for us. Now that the school's running again, I'd love to hear your stories. Would you teach a class? Tell the kids what it's really like out there?
+681 [P] Alright, I'm in. I've learned quite a bit about surviving in the wasteland. I'd be happy to share my knowledge.
+682 [P] Oh, certainly. That's the easy part. The challenge lies in refraining from devouring them. They're so small and sweet, like candy.
+683 [P] I suppose I could share some stories.
+710 [N] Alright, sir. I trust you. Could you talk to the parents? Tell them the fighting's over and it's safe to send the kids back. I'll start visiting them today, too.
+711 [N] Alright, ma'am. I trust you. Could you talk to the parents? Tell them the fighting's over and it's safe to send the kids back. I'll start visiting them today, too.
+712 [P] Certainly. Time to let them know the school is open again.
+740 [?] It's tragic. Lives being lost over ideals and territory. It's disrupted the peace here, scared the children away from school. I just wish there was something more we could do.
+770 [N] Wonderful! Let us begin.
+771 [P] [Start teaching the class.]
+800 [N] That was enlightening. You have a gift for teaching. I'm sure the children learned a lot today. Thank you for your time.
+801 [N] Well, that was... different. But the kids were glued to you! That's what counts.
+802 [P] Well, I ain't the smartest but I told 'em how I've managed so far. So long.
+803 [P] You are welcome. So long and good luck.
+830 [N] That was fine. Every real-world experience is just as valuable.
+831 [P] Well, at least someone was listening...
+860 [+/F] In the wasteland, knowledge is your most powerful weapon. It can save you when bullets can't.
+861 [?] Is it true that radscorpions glow in the dark?
+862 [+/F] Not exactly. They are resistant to radiation, but it's not the radiation that makes them glow.
+863 [+/F] Always know your exits. In a dangerous situation, knowing where to run can save your life.
+864 [?] What if you can't run?
+865 [+/F] Then you stand your ground. But remember, courage is not about not having fear. It's about acting in spite of it.
+890 [?] Rule one of the wasteland: don't poke the deathclaws.
+891 [?] What's a deathclaw?
+892 [?] Something you don't wanna meet in a dark alley, trust me.
+893 [?] When you're hungry, even a mole rat can look like a brahmin steak. Just make sure it's really dead before you start eating.
+894 [?] What does mole rat taste like?
+895 [?] Depends on how hungry you are.
+920 [+/F] Fire geckos are not your friends. They may look cute, but they're basically tiny, adorable flamethrowers.
+921 [?] What do fire geckos taste like?
+922 [+/F] A bit like deathclaw, but with a hint of self-loathing for having to eat something so cute.
+923 [+/F] Always remember, the bigger the creature, the bigger the poop. Tracking is a dirty business, but it sure beats walking into a deathclaw den unprepared.
+924 [?] Have you ever stepped in deathclaw poop?
+925 [+/F] Let's just say it's a very... impactful experience.
+950 [?] Never get in a drinking contest with a super mutant. Trust me.
+951 [?] Why not?
+952 [?] Let's just say that it's not the drinking that gets you, it's the morning after.
+953 [?] Always check your boots for radroaches. They're sneaky little buggers.
+954 [?] What happens if you find one?
+955 [?] Well, you get a free breakfast, but you might need to change your socks.
+980 [+/F] Ok kiddos, gather 'round. Today we're going to learn about the historical use of energy weapons in the wasteland.
+981 [?] Is he talking to us or his imaginary friend?
+982 [?] I don't know. But his stories are not as fun as my old teddy bear.
+983 [+/F] Once upon a time, they didn't use laser rifles and plasma pistols...
+984 [?] *yawn* Does anyone have some bubblegum? My mouth feels bored.
+985 [+/F] Now, the important thing to remember is...
+986 [?] Is it snack time yet?
+987 [?] Not quite, but...
+988 [?] Oh, is he still talking?
+989 [+/F] Yes, and if you'd just listen...
+990 [?] Alright, I've gotta go, Mr. Buzzy, my toy robot, needs me.
+991 [+/F] ...and that's why energy weapons are so... important. *sigh*
+1011 [?] Is she talking to us or her imaginary friend?
+1012 [?] I don't know. But her stories are not as fun as my old teddy bear.
+1018 [?] Oh, is she still talking?
+1040 [N] *gasp* Ah, that's a... very important part of your body. You need it for peeing and also for some other things.
+1041 [Pd] So... it's like a battery for... umm.. "the birds and the bees?"
+1070 [N] Well... simplifying it, yes.
+1071 [Pd] Can I show it to others?
+1100 [N] No, no, absolutely not. It's very rude. It's your private part.
+1101 [Pd] Oh, gotcha. So... can I drink pee?
+1130 [N] No, you really can't. Please, just don't try putting any pee in your mouth, okay?
+1131 [Pd] Okay, Miss Candice. I won't show it... or drink pee... What can I charge with my battery?
+1160 [N] Once you find your significant other, I am sure you'll figure it out on your own.
+1161 [Pd] Cool, I'm gonna find one of them... significant others. Thanks, Miss Candice!
+1190 [N] Just... please be careful, okay? And put those pants on before someone sees you.
+1191 [Pd] Yes, Miss Candice. [Wander off.]
+1880 [Pd] Uhh... Miss Candice? Me got these... bumps. [Lift your shirt.]
+1881 [N] *gasp* Ah, those are... a very normal part of a woman's body. Someday they might even feed a baby.
+1882 [Pd] So... they're like canteens... for babies?
+1883 [Pd] Can I show them to others?
+1884 [N] No, no, absolutely not. It's very rude. They're your private parts.
+1885 [Pd] Oh, gotcha. So... can I fill them up with Nuka-Cola?
+1886 [N] No, you really can't. Please, just don't try pouring anything down your shirt, okay?
+1887 [Pd] Okay, Miss Candice. I won't show them... or pour Nuka-Cola... When do my canteens fill up?
+1888 [N] Please be careful, okay? And pull that shirt down before someone sees you.
+1220 [D] She smiles at you but doesn't say anything.
+1250 [N] Oh, how interesting! Hoover Dam must have so much history. Can I see them?
+1251 [P] Of course, here they are. I thought the Followers might appreciate having these in their archives.
+1252 [P] Perhaps later, when I'm done with them.
+1280 [N] This is a remarkable find. You've made my day.
+1281 [P] I'm glad to hear that. I was hoping you might have some books in return.
+1310 [N] Absolutely! I have a few volumes that might interest you. Here, take these.
+1311 [P] Thank you, Candice. Let me know if you ever need anything else.
+1340 [N] Likewise, if you ever come across more artifacts or historical documents, please bring them to us. We're always eager to expand our knowledge. Especially concerning the events of the Great War.
+1341 [P] Got it.
+1342 [P] As a matter of fact, I've already seen a thing or two out there worth writing down.
+1370 [N] I'm all ears. The Followers will take any knowledge the wasteland gives up. What can you tell me?
+1371 [P] There's a pre-war prison out east - the Tibbets Facility. Hundreds of convicts asleep in suspension pods, watched over by machines that never stopped working.
+1372 [P] I met the Twin Mothers - a tribe descended from vault dwellers. They're watched over by a 'goddess' who speaks to them... and she's not exactly divine.
+1373 [P] There's a great pre-war dome out over Boulder - a sealed research vault that outlasted the war. NCR scientists fled into it a few years back and shelter there now; but below them, in the deep levels, are rows of stasis tanks - pre-war sleepers frozen since before the bombs. An old machine-mind keeps them cold. They dreamed while the world ended above.
+1374 [P] In the cliff ruins of Mesa Verde live the Ciphers - tribals who keep pre-war mathematics and engineering alive as sacred knowledge.
+1375 [P] New Canaan - a whole city of believers up north, built on the bones of old Ogden. They take in anyone, even ghouls.
+1376 [P] Burham Springs is a mining town where the ground itself caught fire before the war. It's still burning, and something's alive down in the tunnels.
+1377 [P] Bloomfield Space Center - the old space program's launch site. The rockets are still on the pads, and people are living around them.
+1378 [P] Well, that's everything worth telling for now. Thanks for your time.
+1379 [P] [Go on.]
+1381 [P] Ever heard of the Gila Monster Cult? A whole theocracy out there worships the sacred reptiles. I've walked among them.
+1382 [P] I've learned something about Caesar himself. His real name... is Phil. I've seen it written down.
+1383 [P] I once found a vault populated entirely by master chefs. Generations of them, perfecting sauces in the dark.
+1400 [N] A functioning pre-war detention facility... machines tending prisoners for over a century? That confirms accounts we'd dismissed as tall tales! Here, take this copy of Dean's Electronics from our shelves.
+1430 [N] A vault line that returned to the tribal ways, guided by a machine goddess... do you understand what that means for how we teach the story of the vaults? Marvelous! Please, accept this Big Book of Science.
+1460 [N] Pre-war scientists - alive? If even half of that is true, everything they remember is priceless. I'll get word to our senior scholars at once. Take this first aid manual as thanks - we print them ourselves.
+1490 [N] Mathematics preserved as scripture! That is going straight into my next lecture. Here - a Scout Handbook, so your own travels go a little easier.
+1520 [N] A city that rebuilds and takes in ghouls and tribals alike... The children should hear that not everything out there is raiders. Please, take this - Guns and Bullets. An odd gift from a teacher, but you'll need it out there more than we do.
+1550 [N] Coal seams burning underground for decades, and people still mining beside them? I've read of such fires from before the war - Centralia, if I recall. Take this Dean's Electronics, and may it serve you better than it served its last owner.
+1580 [N] The space program... my mother used to tell stories about the rockets. To think they're still standing! Here - a Big Book of Science, with my gratitude.
+1610 [N] Do you realize what you've brought us? Whole chapters of the wasteland that no Follower has ever set to paper. We have a title for people like you - Wasteland Scribe. I'll see that your accounts are copied and sent to the chapters that still stand.
+1611 [P] Actually, there's more I can tell you right now.
+1612 [P] Huh. A Wasteland Scribe... I like the sound of that. Thank you, Candice.
+1640 [N] A theocratic society based on reptile worship? Fascinating! The adaptive symbolism - shedding skin as rebirth, venom as both poison and medicine... this could mirror the pre-war cargo cults! Tell me, what was their stance on geckos? Lesser clergy, or heretical offshoots?
+1641 [N] To think - a fully realized theocracy existed under our very noses! This reframes all our models of tribal development. I must draft a monograph at once. Here, take this - for expanding our understanding so dramatically.
+1670 [N] 'Phil'... a deliberately mundane name. If he stripped himself of it, that implies 'Caesar' is the fabricated institution, not the man. This is... a genuinely useful lens. Do you have any material evidence? A data chip? A diary?
+1671 [N] This explains everything - the overcompensation, the brutal theatrics. It's the rage of a man hiding a profoundly ordinary core. You've handed us the key to dismantling his myth. Please, take this.
+1700 [N] A Vault-Tec experiment in societal stability through gourmandise? The implications for morale versus resource allocation are staggering! Did they develop a caste system - sauteing versus baking? Please, describe their mayonnaise reserves. For research.
+1701 [N] A society that channeled all conflict into culinary competition... it's beautiful. It could be a blueprint for post-war conflict resolution! Please, accept this, with the Followers' gratitude.
+1730 [N] Wait. Hold on. Something like that simply doesn't hold together. You're embroidering a folk tale, aren't you? Please. Stick to the observable facts.
+1731 [P] You know what - some of that may have reached me secondhand. Let me start over.
+1732 [P] Hm, worth a try. Goodbye.
+1760 [N] You... you used *history* as a joke. You saw my life's work - keeping the truth alive - and you thought it was a game. You are worse than an ignoramus. You are a vandal. Leave. Now. If I ever see you near my students again, the NCR Rangers will escort you off the Dam.
+1761 [P] Tough crowd. [Leave.]
+1790 [N] I have nothing to say to you. I told you what would happen if you came back. Get out of my classroom.
+1791 [P] [Leave.]
+1820 [N] You have a remarkable imagination, you know. You spin tales with the intuitive logic of a born myth-maker. A pity that talent is so often the enemy of truth... but for now, the stories are - instructive. Do go on.
+1821 [P] Oh, I've got plenty more where those came from.
+1822 [P] I have no idea what you're implying. Goodbye, Candice.
+1833 [P] You're a teacher. Would you teach me sign language?
+1830 [N] Gladly. Not many ask. I catalogued two signing communities in my traveling years. The deaf of the old NCR poorhouses, a whole tribe up north who prize silence. Watch my hands. ... There. You'll pick up the rest with practice.
+1831 [N] You already sign as well as I do. Go find someone who needs to be heard.
+1832 [P] Thank you, Candice.
+1850 [P] Your order keeps a library, doesn't it? I need to learn how to build a generator that runs on salicornia oil, for the water plant out at Jericho.
+1851 [N] Salicornia? Marsh samphire. The Followers preserved a great deal of pre-war halophyte agronomy, and yes, the plant's oil renders into a serviceable biodiesel. Let me copy out the pressing ratios and the conversion steps for you... there. Put it to good use.
+1852 [P] Thank you, Candice. There was more I wanted to ask.
+1860 [P] The Lesser Ones, the survivors I sent you from Presper's laboratory. Did they make it here?
+1861 [N] They did. I nearly turned the wagon away at the gate; you have never seen such a broken cargo of people. But we are the Followers of the Apocalypse. We do not get to choose our wretched. They are warm and clean in the east ward now, and the children have taken to reading them stories they cannot follow. We cannot save them; I will not lie to you, most will not see the year out. But they will not die afraid, and they will not die alone. You did a decent thing, bringing them to us.
+1862 [P] It's more than they had.
+900 [Pd] Okay. Bye.
+1870 [N] Oh, hello again. Did you need something?
+1871 [Pd] Water man in Jericho need fire box that eat salty weed juice. You know how?
+1872 [N] Salty weed... oh! Salicornia! Here, I'll write it down for you, step by step, in big letters. Squeeze the oil out of the weed, cook it with a little lye, and it burns in a generator like diesel. Give this page to the water man. Don't lose it, and please don't eat it.
+1873 [Pd] Me no eat it. Thanks, Miss Candice!
+1874 [Pd] Me just say hi. Bye!
+7100 [P] Forget it. Nobody ever got rich or laid reading history.
+7101 [P] Hey, I was *there*! You weren't! Write it down!
+7102 [N] Shouting it louder doesn't make it truer. One more like that and we are finished, you and I.
+7103 [P] Call me a liar again, teacher, and see what happens.
+7104 [N] I called you a storyteller. I'm saving the other word in case you need it.
+7105 [P] Fine. Let's go on.
+7106 [P] One lousy book? I want caps, lady, not homework.
+7107 [N] That lousy book is more than most people on this dam will ever own. Go on, if you have more.
+7500 [Pd] Me help kids come back to school?
+7501 [N] Oh, would you? The war is over now, so it's safe again. Please tell the moms and dads in town that the school is open.
+7502 [Pd] Okay. Me tell everybody!
+7503 [N] Thank you! Just talk to the parents. I'll start visiting them too.
+7504 [Pd] Me tell moms and dads. School open!
+7505 [N] You did! The children are coming back. Thank you so much.
+7506 [Pd] Me find shiny disks. About big dam.
+7507 [N] Holodisks about Hoover Dam? Oh, how wonderful! Can I see?
+7508 [Pd] Here. You take.
+7509 [Pd] No. Me keep.
+7510 [N] This is a remarkable find. Thank you! Here, these books are for you.
+7511 [Pd] Thank you, Miss Candice!
+9000 [?] A real school, and the desks are *empty*? I'd sit in one myself. I'd *teach* in one!
+### hdcaspat | Casino Patron = Посетитель казино | пол по прототипу: ?
+100 [D] You see a casino patron.
+150 [D] You see one of the casino patrons. He looks tired.
+151 [D] You see one of the casino patrons. He has a golden gleam in his eye.
+152 [D] You see one of the casino patrons. He is cupping his face in his hands.
+153 [D] You see one of the casino patrons. He looks a little tipsy.
+154 [D] You see one of the casino patrons. He gives you a broad wink, then staggers off.
+155 [D] You see one of the casino patrons. He is trying to get the waitress's attention.
+156 [D] You see one of the casino patrons. She looks tired.
+157 [D] You see one of the casino patrons. She has a golden gleam in her eye.
+158 [D] You see one of the casino patrons. She is cupping her face in her hands.
+159 [D] You see one of the casino patrons. She looks a little tipsy.
+160 [D] You see one of the casino patrons. She gives you a broad wink, then staggers off.
+161 [D] You see one of the casino patrons. She is trying to get the waiter's attention.
+200 [?] ::Claps::
+201 [?] ::Cheers::
+202 [?] Way to burn those Battalion bastards! Way to go!
+203 [?] Way to crush the Battalion,
+204 [?] Congrats on stomping the Battalion,
+206 [F] Uh-oh. Get out of the way.
+207 [F] Just looking at him... her... it...*whatever* it is gives me the shivers.
+208 [F] Think that thing's looking to cap anyone?
+209 [F] It's hell's fury given flesh. Uh, underneath the armor, that is.
+210 [F] Stay outta that thing's path.
+211 [F] Talk about dangerous-looking...
+212 [F] *Gulp*
+213 [F] I think that robot dude was scanning me.
+214 [F] I think that walking tank just gave me the stare of death. I'm outta here.
+215 [F] I heard that thing fragged three slavers just yesterday.
+216 [?] Just looking at him gives me the shivers.
+217 [?] Think he's looking to cap anyone?
+218 [?] Stay outta that man's path.
+219 [?] I think he was looking at me.
+220 [?] I think he just gave me the stare of death. I'm outta here.
+221 [?] I heard he shot down three slavers just yesterday.
+223 [?] It's hell's fury given flesh.
+226 [?] La femme fatale, then some.
+227 [?] Just looking at her gives me the shivers.
+228 [?] Think she's looking to cap anyone?
+229 [?] I think she was looking at me.
+230 [?] I think she just gave me the stare of death. I'm outta here.
+231 [?] I heard she shot down three slavers just yesterday.
+232 [?] What an ass! Uh, bad ass, that is.
+233 [?] You don't look so tough, Mr. Prizefighter.
+234 [?] I got 20 caps riding on ye!
+235 [?] Hey, champ! That last fight was great!
+236 [?] Saw you fight in the ring. Damn good right hook you throw.
+237 [?] You gonna take the fall? I got 30 caps riding on you.
+238 [?] How much you bench?
+239 [?] Where do you work out?
+240 [?] Watch out for Mallet. He has a taste for ears.
+241 [?] I'd get you a drink if I hadn't blown all my money betting on your opponent.
+242 [?] You don't look so tough, Ms. Left Hook.
+243 [?] Can I see your abdominal muscles flex?
+244 [F] Whoa. Check that out.
+245 [F] Would you look at *that*?
+246 [F] ::Mouths the word 'damn.'::
+247 [F] I KNEW I should have shaved today.
+248 [F] Come chat with me for a sec, honey-tits.
+249 [F] She got them tits! Damn!
+250 [F] Check out the rack on that babe.
+251 [F] That there's the main filly of my herd.
+252 [F] I'd bathe for that woman.
+253 [F] I got your mother lode right here.
+254 [F] Shake it!
+255 [F] Work it!
+256 [F] ::Whistles::
+257 [F] Them legs go all the way up?
+258 [F] Daaaaaamn.
+259 [F] You got fries to go with that shake, beautiful?
+260 [F] Maybe she'll dance tonight.
+261 [F] Did you see her latest film? Red hot, man, red HOT.
+262 [F] Excuse me. I have to go to the bathroom and er, comb my hair for a sec.
+263 [F] I'd like to be her underpants.
+264 [F] I'd like to be her underwear.
+265 [F] I'd like to smell her shorts.
+266 [F] That is one foxy bitch.
+267 [F] Damn. All them curves and me with no brakes.
+268 [F] Well, hellloooo stud.
+269 [F] A stallion like you in need of a saddle? I'm free tomorrow night.
+270 [F] What you doing later, sailor?
+271 [F] Can I feel your muscles?
+272 [F] How come you don't pass out when you get erect?
+273 [F] Wanna come over to my place for a drink?
+274 [F] I want to eat my dinner off your chest.
+275 [F] Need a partner for your next film?
+276 [F] ::Stares at your biceps.::
+277 [F] Is that some kind of slot machine that's following you around?
+278 [F] Is that a robo-slot machine?
+279 [F] Does your robot do tricks? Uh... magic tricks, I mean.
+280 [F] That sounds crazier than foxes lovin' hens.
+281 [F] Roll the bones.
+282 [F] Baby needs a new pair of shoes...
+283 [F] Damn lowrolling tourists...
+284 [F] Dammit! I was up *53* caps, then...
+285 [F] Of all the rotten luck...
+286 [F] So close!
+287 [F] I'm making bank.
+288 [F] Me? I'm making bank. Watch me go.
+289 [F] House was against me.
+290 [F] Fortune's against me.
+291 [F] Lady Luck, don't fail me now.
+292 [F] The House ha'mercy on me.
+293 [F] Between tips and these drunken spending sprees...
+294 [F] Keep betting like that, and you're going to be calling the Grand Canyon home...
+295 [F] Waitress, another drink!
+296 [F] Waiter, another drink!
+297 [F] These drinks taste... odd.
+298 [F] I got the fever!
+299 [F] Are all my caps gone already?
+300 [F] Luck's a fickle bitch, and so is my mother-in-law.
+301 [F] More Rangers in town recently.
+302 [F] Wonder what goes on in Fort Desolation outside of town.
+303 [F] Another feud may start soon.
+304 [F] Damned crossroaders all over the place...
+305 [F] Great, another low roller.
+306 [F] I am SO money.
+307 [F] I'll sleep when I'm dead.
+308 [F] Man, I gotta piss. My teeth are swimming.
+309 [F] Man, I gotta drain the snake.
+310 [F] Damn, they'll let anyone in here.
+311 [F] C'mon 7!
+312 [F] You've got moxy, baby.
+313 [F] Who's the big winner tonight? Mikey!
+314 [F] Don't crap out... c'mon...
+315 [F] I've gotta 'jet'...if you know what I mean.
+316 [F] This is SUCH bullshit.
+317 [F] I only lost 60 caps. In the first five minutes, that is.
+318 [F] Red 23! Red 23! C'mon... red 23...
+319 [F] 50 caps on Black 15...
+320 [F] Round and round it goes... where it stops, nobody knows...
+322 [?] I always knew the pre-war people wanted to kill us all.
+323 [?] Humans from pre-war world were among us? When did we invent the time machine?
+324 [?] Destroyed the Battalion, huh? Well, let me buy you a drink.
+326 [?] With the destruction of the Battalion, you've made this casino a better place for my children. How can I ever thank you?
+327 [?] The Battalion never messed with me, but I'm glad they're gone.
+328 [?] I can't believe the Battalion were planning a doomsday after all this time. Idiots.
+329 [?] Good riddance to the Battalion, I say!
+332 [F] You looking for your brother Robby? You know, the Robot? Aw, nevermind.
+333 [F] Sorry, was I in your way? I'll leave town.
+334 [F] Sorry, was I breathing your air? I'll stop.
+335 [F] I wasn't aware they made doorways in your size.
+336 [F] ::Knocks on armor:: Anybody in there?
+337 [F] "Someone made a robot out of a huge tin can!" Heh-heh. Uh... just a joke.
+338 [F] Niiiiice armor. Does it have air conditioning?
+339 [F] Don't you get hot in there?
+340 [F] Can I rub these dice against your armor for luck?
+341 [F] Lose your heart, tin man?
+342 [F] Uh, hello, sir... or ma'am... or whatever you are.
+343 [F] Give my regards to whoever gave that armor to you.
+344 [F] Anything wrong, sir... ma'am... uh, whatever you are?
+345 [F] Are you one of the new bouncers? Or some new walking arcade game?
+346 [F] No, I'm NOT going to oil your joints.
+347 [F] Can your armor transform into a jet and fly around? Ridiculous idea, I know.
+348 [F] Yeah, yeah, "clank-whirrr-clank" to you, too.
+349 [F] If you think that armor intimidates me, you're right.
+350 [F] You must be one of those pre-war video game consoles.
+351 [F] Look, please... I don't want any trouble. I'm just in town for the day.
+352 [F] Look, please... I don't want any trouble.
+355 [F] Give my regards to your boss.
+356 [F] Uh...*gulp*...anything wrong?
+359 [F] You selling?
+360 [F] Can I buy your clothes? I mean, right now?
+361 [F] I *knew* I should have shaved today.
+363 [F] C'mon, honey-lips... walk with me.
+364 [F] Nimble little minx, aincha?
+365 [F] I'd bathe for you.
+368 [F] You gonna dance tonight?
+370 [F] I'd like to be your underwear.
+371 [F] I'd like to smell your shorts.
+372 [F] You are one foxy bitch.
+373 [F] Screw me if I'm wrong, darling, but don't you want to kiss me?
+375 [F] Know what would look good on you? Me.
+376 [F] Your panties may not be the best thing on earth, but they're damn close to it.
+504 [?] ! You kick ass! You kick ASS!
+505 [?] ! You are so MONEY!

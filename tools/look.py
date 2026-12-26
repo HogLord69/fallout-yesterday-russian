@@ -1,5 +1,5 @@
 import re,pickle,os,sys,names
-C='F:/FalloutYesterdayRus/work/lines.pkl'
+C=__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__)))+'/work/lines.pkl'
 def L():
     if not os.path.exists(C) or '--new' in sys.argv: pickle.dump(list(names.load()),open(C,'wb'))
     return pickle.load(open(C,'rb'))

@@ -1,0 +1,1 @@
+{100}{}{The second hangar is the twin of the first, caved in and charred on the west side, except that this one has smoke. Up where the roof still holds, ghouls have made a warren, and they stop to watch a stranger pick a way through their scrap.}

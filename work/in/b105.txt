@@ -1,0 +1,421 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Can=Банка; Caulwell=Колвелл; Coyle=Койл; Daniel=Дэниел; Delphine=Дельфин; Doc Lane=Док Лейн; Don't=Не пасс; Dram=Драм; Earth=Земля; Even=Чёт; Friend=Друг; Good=Хорош; Green=Зелёное; Hope=Хоуп; Larkin=Ларкин; Leave=Выйти; Long=Долгое; Mark=Марк; More=Далее; Name=Название; October=Октябрь; Odessa=Одесса; Post=Столбик; Red=Красное; Rest=Отдых; Ruth=Рут; Stranger=Незнакомец; The=Автомобиль; Timmy=Тимми; Warden Coyle=Варден Койл; Warden=Начальник тюрьмы; Watch=Часы; Water=Вода; Well=Колодец; Yale=Яйл; You=Вы
+### jrshlog |  =  | пол по прототипу: ?
+100 [D] You see a brittle civil-defense logbook.
+102 [D] You see a civil-defense logbook from these makeshift shelters. The later entries turn frantic.
+110 [D] [Entry, Oct. 2077:] Ward Committee has finished sealing the east drain. We are forty-one souls. If the sirens are right, the surface is finished. We will hold here until the all-clear. God bless the United States of America.
+111 [D] [Entry, undated:] No all-clear. The radio gives only that hissing. The Reds must have jammed the emergency bands. We ration and we wait. Discipline holds. We are AMERICANS.
+112 [D] [Entry, later hand:] Perkins went up for a look and came back changed: his skin, his eyes. Says the sky is empty. We know better. It is a COMMUNIST TRICK to draw us out. We have voted: no one goes up. No one.
+113 [D] [Entry, much later, the writing barely legible:] They are still up there. We hear them at the grates, Reds in the shapes of our own dead, begging to be let in. We do not open the gate. We NEVER open the gate. The Ward endures. The Ward is forever.
+114 [D] The remaining pages are covered in a single word, written thousands of times: VIGILANCE.
+### jrsickw | Sick Worker = Больной рабочий | пол по прототипу: ?
+100 [D] You see a gaunt, grey-faced worker laboring through sickness.
+101 [D] You see a sick worker, from radiation and infected bites by the look of it.
+102 [D] You see an indentured worker with sores and thinning hair. Something down here is slowly killing the workers.
+110 [N] You're not the deputy... Don't mind me. Just a bit under the weather. We all are, down here. Doc Lane gave me some pills but they don't do a thing.
+111 [P] Let me take a look at you.
+112 [P] What's wrong with you?
+113 [P] Rest up. Goodbye.
+120 [N] Hair's coming out in clumps. Sores that won't close. And down on the lower level, in the wet, there's things that bite. Leeches, big ones. Seems like most of us that pull shifts down there end up like this. Lane just shrugs and hands out Buffout.
+121 [P] Let me look closer.
+125 [N] [You're no healer. You can't say what's wrong beyond "sick."]
+126 [P] Now let's get you treated.
+130 [N] You really think you can do something? Lane never could. If you've got the skill, or something for the radiation... I'd be in your debt.
+131 [P] Hold still. I'll treat you.
+132 [P] Here, take this Rad-Away.
+133 [P] I'll come back for you.
+140 [N] I can breathe again. Whatever you did, it worked! Bless you, stranger. You're the first one here who gave a damn.
+141 [P] Take care of yourself.
+150 [D/N] [The worker has acute radiation sickness and infected bites from the radioactive leeches on the flooded lower level. Drain the level or pull them off it and treat the rads, and they'd recover.]
+151 [D/N] [The worker has radiation sickness and infected leech bites, but with the lower level drained, the source is gone. Treat the radiation and dress the bites and they'll mend for good.]
+160 [D/N] [You dress the bites, dose the radiation, and get some clean water into them. The grey fades from their face.]
+161 [D/N] [They swallow the Rad-Away. Already they look better.]
+170 [D] You haven't the medical skill to help them. Rad-Away might do what your hands can't.
+171 [D] The worker is on the mend now, resting easy.
+29001 [D] You diagnosed and treated the sick plant workers.
+180 [D/N] No... no, we're being tended. The traveling preacher, the kind one, lays hands on us and prays. He says the sickness is only a test the savior will lift, if our faith holds. We don't need your needles and your bad news. Leave us to him.
+181 [P] [Leave them to the preacher.]
+182 [D] Don't. The Prophet says an unbeliever's touch undoes the healing. We're in better hands than yours now.
+190 [F] They all left. Said we'd only slow 'em down.
+191 [F] Plant's quiet... Everybody's gone. Nobody came back for us.
+900 [Pd] Me go now.
+9800 [Pd] Here. Drink. Make you better.
+400 [D] You see a hired plant hand with sores and thinning hair. Something down here is slowly killing the workers.
+401 [N] You're not Brother Lund... Don't mind me. Just a bit under the weather. We all are, down here. Doc Lane gave me some pills but they don't do a thing.
+9000 [?] See? See?! That's what I've been saying. Hair, sores, leeches. That plant eats people.
+### jrsilt |  =  | пол по прототипу: ?
+100 [D] You see a hump in the silt, too regular to be a rock.
+101 [D] The hollow you dug him out of. The silt is already creeping back in.
+102 [D] You see a long ridge in the dried silt with something pale at one end.
+103 [D] Two centuries of grit have drifted into this corner of the level, burying whatever was here.
+104 [D] There's an emptied hollow in the silt, roughly the length of a man.
+110 [D] You pull a body from the muck. It is a man in plant coveralls, gone to leather and bone. His hand is still shut around a wrench. On him you find a gold locket on a broken chain and a pay packet of caps.
+111 [D] Under the crumbling silt is a body. It is a man in plant coveralls, gone to leather and bone. His hand is still shut around a wrench. On him are a gold locket on a broken chain and a pay packet of caps.
+112 [D] You've already dug him out. Let him alone.
+### jrstill |  =  | пол по прототипу: ?
+100 [D] You see a crude still of salvaged pipe and a cracked solar collector: the Mormons' whole water supply.
+101 [D] You've worked out how the Mormons' still is built. You could teach them to make more.
+102 [D] You see a scrap-built desalination still that barely serves the camp. A few more would change everything.
+110 [D] You study the condensation coil and the salt trap, then the collector angle. You could teach the Mormons to build a dozen of these.
+111 [D] The workings of the still don't come together for you. This needs a better hand with machines or chemistry.
+112 [D] Someone with a head for machines could work out how it's built.
+113 [D] You've already worked out how the still is built.
+### jrtimmy |  =  | пол по прототипу: ?
+100 [D] You see a small boy so focused on the old man that he doesn't notice you.
+102 [D] A boy of about six, all his attention on the Captain's hands and the knot he's tying.
+110 [N] Hello. Are you a friend of the Captain's? He's teaching me to tie the traps. I'm getting good at it.
+111 [P] Do you like stories?
+112 [P] [Leave him to his lesson.]
+120 [N] Stories? I love stories! The Captain tells me one every night, but he only knows a few, and I know them all by heart now. I wish... I wish I had a real book.
+121 [P] Here, this book is for you.
+122 [P] Well, maybe I'll find you one someday. Goodbye.
+130 [N] [He takes the book.] For me? Really and truly? I'll read every page. I'll read it to the Captain! Thank you, thank you!
+131 [P] [Smile, and go.]
+140 [N] [Timmy is curled up with his book, sounding out the words.] "...and the old man... knew he was beaten now... and without... remedy." [He looks up.] It's the best thing anyone ever gave me.
+180 [+/F] ...and then you pull the loop tight, right, Captain?
+181 [?] Is this knot right?
+182 [?] *tongue poking out in concentration*
+183 [?] I caught three shrimp all by myself yesterday!
+184 [?] *doesn't look up from the net*
+29001 [D] You brought Timmy his storybook.
+9800 [Pd] Here. This is for you. Me can't do the words in it.
+9801 [Pd] Maybe me find you a book. Bye.
+9802 [N] [He takes it.] For me? Really and truly? ...You can't? But then you won't know what happens. Sit down. I'll do the words out loud and you can hear them. That's the same, the Captain says it's the same, that's how he does it for me. [He opens the book on his knees and starts.] "There was an old man who fished alone..."
+9803 [Pd] Me listening.
+9804 [Pd] You like stories?
+7300 [P] A real book? Where would you get one?
+7301 [Pd] Where you get book?
+7302 [N] A proper one, with a story that goes on and on. The caravan men say there's a man at Hoover Dam who sells nothing but books. A whole shop of them!
+### jrtowns |  =  | пол по прототипу: ?
+100 [D] You see a Jericho townsperson.
+102 [D] You see one of Jericho's townsfolk, not quite meeting your eyes.
+103 [D] You see a townsperson. Now that you know the secret, a guilty gaze slides off yours.
+110 [N] We don't get many strangers, and we like it that way. Keep your nose clean and your questions to yourself, and we'll get along fine.
+111 [P] Why's everyone in this town so tense?
+112 [P] Thanks. Goodbye.
+120 [N] No reason. Hard country, is all. Forget I said anything.
+121 [P] All right. Goodbye.
+130 [N] So the sheriff told you. About New Canaan, about the gates we kept barred while they died at them, screaming for the water we hoard. Then you know why nobody here sleeps easy.
+131 [P] It happened recently. It wasn't your fault.
+132 [P] Does it haunt all of you like this?
+133 [P] I've heard enough. Goodbye.
+140 [N] Kind of you to say. But I was there. When the mob came for the gates, I didn't lift the mob's torch... but I didn't lift a hand against it either. I stood in the crowd and I watched. // And when it was done, I walked into a dead man's house and I took what I needed to live. We all did. That's the truth of Jericho. We didn't build this town. We inherited it off the backs of the people we let die.
+141 [P] ...Thank you for telling me.
+145 [N] I've got nothing to say about it. Leave it be. Please.
+146 [P] As you wish.
+400 [N] Wasn't my fault. That what you brought in here to hand me? You weren't standing at that gate. You didn't hear what we heard through it. Don't you stand in my street and forgive me for it. You haven't got the right, and I haven't got the stomach. Leave it be.
+150 [N] All of us old enough to remember. We heard them screaming for us through the walls, Mormons, women, children, begging us to open the plant to them. We barred the doors and we listened until the screaming stopped. God has a long memory. So do I.
+151 [P] [Say nothing, and leave.]
+160 [+/F] Hm, caravans don't stop here no more. Not since the sick water.
+161 [?] Vats full to the brim, and not a soul downriver will buy a drop.
+162 [?] Somebody poisoned our water. Now it's our name that's poison.
+170 [+/F] Word is, water's running sweet up the line to New Canaan this season.
+171 [?] Keep the plant turning and this town keeps eating.
+172 [?] Them Mormons up the line pay honest coin for honest water. No complaints here.
+181 [?] We don't want any trouble.
+182 [?] Keep to yourself and we'll be fine.
+183 [?] You're not with the Mormons, are you?
+184 [?] Best not to go digging around here.
+185 [?] *glances away and says nothing*
+190 [+/F] I still hear them some nights.
+191 [?] We could have opened the gates. We didn't.
+192 [?] New Canaan's ghosts don't rest easy.
+193 [?] You look at us differently now, don't you?
+194 [?] New Canaan folk still spit when they pass our wagons.
+195 [?] *won't meet your eyes*
+300 [+/F] God almighty. A mutie, walking upright and talking like a man.
+301 [?] We got no quarrel with you, monster. Just keep moving through.
+302 [?] *pulls a child back a step as the big one passes*
+305 [+/F] Poor devil. The glow got you and let you keep walking.
+306 [?] A ghoul. We have buried enough of those we made ourselves.
+307 [?] *makes a warding sign against the walking dead*
+310 [+/F] You keep a mutie on a leash? Braver than I would be.
+311 [?] That thing at your back had best mind its manners in Jericho.
+312 [?] *counting the exits, same as everyone else on the street*
+313 [+/F] Look, that machine of yours is giving folks the crawls.
+314 [?] Old-world tin man. Hope it minds better than the last one through here.
+315 [+/F] At least the dog has honest eyes. More than most who pass through.
+316 [?] Good animal. Keep it off the chickens and we'll get along.
+320 [+/F] Barely weaned and out here alone? God help you, child.
+321 [?] A youngster on this road. Hard country to grow up in.
+322 [+/F] Huh. Gray in your hair and still walking. Out here that's a warning or a miracle.
+323 [?] You've got years on you. You must know things worth knowing.
+330 [+/F] A woman traveling alone. Brave, or desperate. Same thing out here.
+331 [?] You've got a hard look on you, ma'am. This town would suit you.
+332 [+/F] Another hard man passing through. We've seen plenty of those.
+333 [?] Keep your hands where we can see them, mister.
+340 [?] They say the sky burned, out east. And that it would've burned everywhere, but for one soul up there among the rockets.
+341 [?] The madman's dead. First good news to reach Jericho in years.
+342 [?] Maybe this town's debts aren't the biggest thing in the world after all. The whole world nearly went the way of New Canaan.
+345 [F] [They see your face, go white, and find urgent business indoors.]
+346 [F] Hey, that's them, the good one, from the stories. Maybe there's decent folk left after all.
+347 [F] You've got a hell of a nerve showing your face in Jericho after what you've done here.
+348 [F] Jericho doesn't forget its friends. There aren't enough of them.
+370 [F] You're leavin' a trail of red behind you. There's a doc, if your caps stretch that far.
+371 [F] Huh. Green sweat like that. Rattler, or scorpion? Either way, sit down before you drop.
+372 [F] You've been somewhere hot. Whole town can smell the glow comin' off you.
+373 [F] Half in the bag already? Jericho'll take your caps drunk or sober.
+374 [F] Movin' like a busted wagon, you are. Get that seen to.
+380 [+/F] Water's ours and we still pay damn outsider prices for it now.
+381 [?] Lane's shelves get thinner every month. Nobody's got the caps to buy anyway.
+382 [?] We were poor before the plant. Feels like we're going back.
+383 [?] O'Connor sold us to a stranger. Guess we've got a history of standing by, don't we?
+375 [F] Your friend there's bleedin'. We got no charity beds, but we got a doc.
+900 [Pd] Me go now.
+410 [D] You see a sun-cracked local with a New Canaan water chit tucked in a hatband.
+411 [N] Stranger, huh? You'll want Brother Lund for anything official, or Caulwell if it's the plant. The rest of us just work here.
+412 [P] What's it like, living out here?
+413 [N] Oh, better than the camp outside New Canaan's wall. We get water first, being right on top of it, and the Mormons pay fair. They won't let the likes of us inside their walls, mind. But they pay fair.
+414 [?] The whole world nearly burned. And here we sat, pumping water like any other day.
+415 [?] You come down from New Canaan?
+416 [?] Mind the pipes. They bite.
+7100 [P] Questions to myself? Fine. Here's one. Why's everybody here so ugly?
+### jrvalve |  =  | пол по прототипу: ?
+101 [D] You see a patched, watertight section of the plant. No more drips.
+103 [D] This one's already been patched.
+104 [D] The patch won't hold. Water keeps finding a way through. You'll have to try again.
+110 [?] You cut out the corroded section, fit a new length of pipe, and seal the joints. The pipe holds.
+111 [D] You strip and reseat the shutoff valve. It bites down clean now. Not a drop escapes when it's closed.
+112 [?] You grind out the hairline cracks and weld them shut. The vat wall is sound again.
+120 [?] You see a length of old, corroded pipe. Water sprays from a split seam.
+121 [D] You see the shutoff valve, dribbling water even when closed.
+122 [?] You see the great storage vat. Fine cracks web its side, weeping water.
+130 [?] Decades-old pipe, more rust than steel. A firm patch and a new section would stop the bleed.
+131 [D] The shutoff valve never quite seats. Reseating the worn packing would fix it. Mechanic's work.
+132 [?] The storage vat is structurally fine but crazed with hairline cracks that weep away the town's water. Grind and weld. Mechanic's work.
+140 [?] The fitting's sheared off inside the line. What's left in there is past patching by hand. That section would have to come out whole.
+141 [D] The valve stem's snapped off inside the body. No hand repair will close this one now.
+142 [?] The weld's torn the crack wide open along the seam. That wall is past grinding and patching now. It would take a whole new plate.
+### jrvat |  =  | пол по прототипу: ?
+101 [D] You see a patched, watertight section of the plant. No more drips.
+103 [D] This one's already been patched.
+104 [D] The patch won't hold. Water keeps finding a way through. You'll have to try again.
+110 [?] You cut out the corroded section, fit a new length of pipe, and seal the joints. The pipe holds.
+111 [?] You strip and reseat the shutoff valve. It bites down clean now. Not a drop escapes when it's closed.
+112 [D] You grind out the hairline cracks and weld them shut. The vat wall is sound again.
+120 [?] You see a length of old, corroded pipe. Water sprays from a split seam.
+121 [?] You see the filling-station shutoff valve. Even closed, water dribbles into the dirt.
+122 [D] You see the great storage vat. Fine cracks web its side, weeping water.
+130 [?] Decades-old pipe, more rust than steel. A firm patch and a new section would stop the bleed.
+131 [?] The shutoff valve never fully seats. Worn packing, most likely. Strip it and reseat it and it'll hold. Mechanic's work.
+132 [D] The vat's hairline cracks weep away the town's water. Grind and weld them. Mechanic's work.
+140 [?] The fitting's sheared off inside the line. What's left in there is past patching by hand. That section would have to come out whole.
+141 [?] The valve stem's snapped off inside the body. No hand repair will close this one now.
+142 [D] The weld's torn the crack wide open along the seam. That wall is past grinding and patching now. It would take a whole new plate.
+### jrvermin |  =  | пол по прототипу: ?
+100 [D] You see a huge sewer rat.
+101 [D] You see a dog-sized sewer rat with a taste for the granary, and its guards.
+### jrwarden |  =  | пол по прототипу: ?
+100 [D] You see a ghoul in a pressed, rotted uniform standing at attention.
+102 [D] You see an old ghoul in a pressed civil-defense uniform with a WARD 3 armband. He guards the door but doesn't lunge.
+110 [N] About time, Inspector! Ward Three, Warden Coyle, reporting. We've held station one hundred percent since the sirens. Does regional finally want a review of the log? You'll forgive the smell. Ventilation's been a fight since '77.
+111 [P] Give me your situation report, Warden.
+112 [P] Warden, the war ended <WARYEARS> years ago.
+113 [P] Uh... carry on, Warden. I've seen enough.
+120 [N] Inspector. Post is secure. Nothing to report since your last visit, which was, ah. Recently. What can Ward Three do for you?
+130 [N] Acknowledged. Forty-one souls sealed at the drill, October of '77. Grates welded, filters holding, water rationed and fair. // Surface remains hostile. Red activity, confirmed, at the east drain nightly, but they cannot breach a secured ward. We have taken exactly one casualty, and it was handled by the book. // Morale is... morale is a warden's responsibility, and I have discharged it. We are waiting for the all-clear.
+131 [P] One casualty. What happened?
+132 [P] And morale, Warden? Truthfully.
+133 [P] Warden. Who did you leave up top? What was the name?
+134 [P] Good work, Warden. Carry on.
+135 [P] Go on.
+140 [N] Perkins went up. Against my order, against the vote, he cracked the east grate to "have a look." He came back three days later. Wrong. // Skin like the rest of us now, and he said... he said the sky was empty, Inspector. Said there was nothing up there but sun and wind. A Communist lie, planted in a man's mouth to draw us out. // I convened the committee. We did what the manual says to do with a compromised warden. I signed the order myself. It is the hardest thing I have done in the service. I would do it again tonight.
+150 [N] Morale holds because of one word, Inspector, one word we keep on the walls. VIGILANCE. // No one goes up. No one opens the grate, no matter whose voice comes through it. The dead have come to that grate wearing our own faces and begged to be let in, and we did not open it. That is why Ward Three is *alive* and the surface is *not*. Write that in your review.
+151 [P] Before I file, is there paperwork? A visitor's permit?
+160 [N] Regulations, yes! Thank God someone still respects them! You're carrying unlicensed scrip. Can't have unauthorized currency circulating in a sealed ward, breeds a black market. I'll confiscate it pending review. Ten will cover the discrepancy. Purely procedural.
+161 [P] [Hand it over.] Of course, Warden. Procedure.
+162 [P] I'll take that up with regional, Warden. Moving on.
+163 [N] No scrip on you at all? Irregular, but I'll note you complied. See the quartermaster on your way out, if you can find him. He's been off-roster a while.
+164 [N] Logged. Ward Three thanks you for your compliance, Inspector.
+170 [N] Say that again. No. No. That is *exactly* what they'd put in an infiltrator's mouth. "It's over. Come up. It's safe." <WARYEARS> years of exactly that, whispered at the grate. You very nearly had me, Inspector. Very nearly.
+171 [P] It *is* over, Coyle. Come up and see the sun.
+172 [P] ...My mistake, Warden. Poor joke. As you were.
+180 [N] ...Ruth. Her name was Ruth. She was up top when the sirens went. I was on shift. // I sealed the grate with my own hands and I told her to run for the church shelter and I have been telling myself ever since that she made it, that she is up there right now, waiting, and any day the all-clear will... // No. No! That's the lie. That's the Red lie, dressed up soft to get the grate open. You will not use her against me. You *will not*.
+181 [P] [Enough talk. Ready yourself.]
+185 [N] Whose name? Stay on topic, Inspector. We haven't got all shift.
+190 [N] SOUND THE ALARM! RED IN THE WARD! WARD THREE, TO ARMS! THEY'RE INSIDE, THEY'RE INSIDE, THEY'RE --
+191 [P/Pd] [Defend yourself.]
+200 [N] Very good, Inspector. I'll expect regional's letter in due course. Dismissed. Back to your post, and mind the east grate on your way. God bless you, and God bless the United States of America.
+201 [P/Pd] [Return the salute, and go.]
+210 [F] Grate check, oh-two-hundred. Grate check, oh-four-hundred.
+211 [F] ...filters at sixty percent. Note it for the log.
+212 [F] Easy. Steady. The all-clear will come.
+213 [F] Nobody opens the grate. Nobody.
+214 [F] [Hums a few bars of a national anthem, slightly wrong.]
+9800 [Pd] You talk funny. What you do?
+9801 [Pd] War over, mister. Long time.
+9802 [Pd] Bye, mister.
+9803 [Pd] Okay. Bye.
+9804 [Pd] No! War over!
+9805 [Pd] Sorry, mister.
+7100 [P] You smell like something died down here.
+7101 [N] Several things did, Inspector. That is what a shelter is for. Mind your language with a serving warden. It goes in the log.
+7102 [P] Forty-one souls? Bet they're all bones now, you crazy old coot.
+7103 [P] Go to hell. You're not getting my caps.
+7104 [N] Refusal to surrender contraband. Abusive language to a warden on duty. Both noted, Inspector, and regional will hear of it. Keep your scrip.
+### jrworker | Plant Worker = Рабочий завода | пол по прототипу: ?
+100 [D] You see a gaunt worker in sweat-soaked clothes hauling at the machinery.
+101 [D] You see one of the plant convicts.
+102 [D] You see a starved convict working off a sentence at the pumps, dawn to dark.
+150 [?] What the hell are you in for?
+151 [?] Go away.
+152 [?] What are you looking at?
+200 [?] This job officially sucks.
+201 [?] Could really use a damn break right about now.
+202 [?] Damn pump!
+203 [?] At least I didn't get hung.
+204 [?] Somebody should stick a knife in that bastard O'Connor.
+205 [?] Man, so many more days to go...
+206 [?] Did you see Anson's new girl? Can't wait to get some of that after I get out.
+207 [?] This town sucks.
+208 [?] How come I gotta work in the damn plant instead of the fields?
+209 [?] *cough* Damn, it's smoky in here.
+210 [?] You hear the one about the brahmin and the bounty hunter?
+211 [?] Watch it. Caulwell's in a shitty mood today.
+300 [+/F] A mutant, here? Put your back into a wall and your eye on it, boys.
+301 [?] Big one. If it lifts, we could use it. If it does not, we run.
+302 [?] *sets down the load and watches the giant pass*
+305 [+/F] A ghoul on the line. Keep it clear of the water pipe, hear?
+306 [?] Rotten luck, that one. Radiation took the skin and left the walking.
+307 [?] *keeps working, jaw tight, till it passes*
+310 [+/F] Huh. You keep a mutie for muscle? Braver than any hand on this crew.
+311 [?] That giant had best not lay a finger on the works.
+312 [?] *the crew goes quiet as the big one passes*
+313 [+/F] A working machine. The foreman would probably trade a month of wages for that.
+314 [?] Old-world tin. Keep it out from underfoot on the scaffolds.
+315 [+/F] Hey, good dog. Keeps the rats off the grain stores, a dog like that.
+316 [?] Mind the hound near the open shafts.
+320 [+/F] Hm, young to be on the road. There is honest work here, if you want it.
+321 [?] A kid with hard eyes. This town ages you fast, believe it.
+322 [+/F] You have worked years, I can tell. A body knows its own kind.
+323 [?] Grey already? Sit with us at the break. Tell us where the roads still run.
+330 [+/F] A woman walking the wastes alone. Takes iron, that does.
+331 [?] *nods once, respectful, and hefts the load again*
+332 [+/F] Another set of hard hands passing through. We have all got them here.
+333 [?] *measures you with a glance and turns back to the work*
+340 [+/F] Hm. Heard the sky burned somewhere east. We just kept working. What else is there?
+341 [?] The madman with the rockets is dead. Somebody up there did the whole world's shift that day.
+342 [?] Foreman says the world almost ended while we were pouring concrete. Concrete's still here. So are we.
+345 [F] [The crew stops talking and glares at you.]
+346 [F] That's the one from the stories. Give 'em room, boys, the good kind of room.
+347 [F] Foreman says don't talk to you. First order I've been glad to follow.
+348 [F] You need anything hauled, mended, or guarded in this town, it's done. We remember.
+350 [?] Now where'd *you* find a woman like her out here?
+351 [?] Bringin' a woman through a work camp fulla lifers. Bold. Keep her close, stranger.
+355 [N] Well, well. Ain't seen somethin' like you since they put me on this rock. C'mon now, foreman won't miss me a few minutes... an' I been *very* good.
+356 [P] Easy, friend. I'm just here on business, and the sheriff knows my face.
+357 [P] Back off. Now.
+358 [P] [Say nothing. Walk away.]
+359 [N] Awright, awright. No harm meant. Can't blame a man for lookin', is all. ...Go on, then.
+360 [N] Hoh. Too good for the likes of us, is it? Long shifts out here, sweetheart. Real long. You'll be back through.
+361 [P] [Leave.]
+362 [P] [Name a price.] Caps first, hands after. A convict's coin spends like anyone's.
+363 [N] *He can't dig the caps out of his boot fast enough.* Best shift I ever pulled at this godforsaken plant! You come back through, sweetheart, you ask for Dell. I'll spread the word you're worth it.
+364 [N] You serious? 'Cause it's been *years* out here, an' a man stops carin' what the company looks like after long enough. How much?
+365 [P] Caps first. Then we talk.
+366 [N] *He settles up.* Hell. Don't you tell a soul, but that's the best I've felt since they put me on this rock. You're all right, friend. Word'll get 'round the crew you do business, an' the crew's got nothin' to spend it on but you.
+370 [F] You're hurt bad, friend. Ain't my shift to carry you, but somebody oughtta.
+371 [F] Uh, you look poisoned clean through. Don't go keelin' over on the work floor.
+372 [F] You're hot as fresh slag. Ought not stand so close to folks, no offense.
+373 [F] Drunk on the clock. Must be nice. Watch you don't walk into a ditch.
+374 [F] That limb's wrecked. Couldn't swing a pick like that, could you?
+380 [+/F] Hell, new owner cut the ration. Same hours, less bread.
+381 [?] Boiler's been screaming for a fortnight. Caulwell's not allowed to order the parts.
+382 [?] Used to be the town worked us. Now it's one man, and the bastard's worse.
+383 [?] Sentence is four more months. I'd not lay odds on the damn pipes lasting that long.
+375 [F] One o' yours is limpin'. Get 'em off their feet a while.
+367 [N] You're sold out for today. The convicts drift back to their work.
+29160 [N] Lord! Worth a month's scrip. Here. And I'll tell the boys, believe me.
+29161 [N] Short and sweet, huh? Here. That's what I got.
+29162 [N] Pay? Foreman's got my scrip till Friday. Shoulda asked first, huh? [He walks off whistling.]
+401 [D] You see one of the plant hands.
+402 [D] You see a sun-dark hand working the pumps for New Canaan's wage. Some came from the squatter camp.
+450 [?] Looking for work? Caulwell does the hiring.
+451 [?] Bringin' a woman onto a plant floor fulla lonely men. Bold. Keep her close, stranger.
+452 [?] Mormons pay in water and flour. Beats the camp.
+453 [?] Brother Lund's got eyes in the back of his head, I swear.
+454 [?] Payday's Saturday. Saturday can't come soon enough!
+455 [?] No drink, no cards, no swearin' on the floor. New Canaan rules. Long week.
+456 [N] Well, well. Ain't seen somethin' like you since I come in off the camp. C'mon now, Lund won't miss me a few minutes... an' I been *very* good.
+457 [P] Easy, friend. I'm just here on business, and your overseer knows my face.
+458 [P] [Name a price.] Caps first, hands after. A plant hand's coin spends like anyone's.
+459 [N] *He settles up.* Hell. Don't you tell a soul, but that's the best I've felt since I come in off the camp. You're all right, friend. Word'll get 'round the crew you do business, an' New Canaan don't leave us much else to spend it on.
+460 [N] You're sold out for today. The hands drift back to their work.
+470 [?] This plant's held together by wire and prayers. Mostly wire.
+471 [?] Another salt clog. I'll bet you a cap it's a rat nest.
+472 [?] If I had a cap for every time this pump jammed, I'd quit tomorrow.
+473 [?] Salt in my boots, salt in my hair. I'm turning to jerky out here.
+474 [?] This machine's older than my granddad. And twice as cranky!
+475 [?] Another day, another leak.
+476 [?] They said desalination. Nobody said a damn word about the leeches downstairs.
+477 [?] I've seen worse water. Hell, I've drunk worse.
+478 [?] Water's life out here. Also death. Depends on the day.
+479 [?] You break it, you fix it. Brother Lund docks the flour for the rest.
+480 [?] Back at the camp we queued half a day for a cup. Can't complain.
+481 [?] Two years I've wanted a hot bath. Two years, standin' next to a boiler.
+482 [?] Could run a still off this boiler easy. Don't tell Lund I said that.
+### jshaft |  =  | пол по прототипу: ?
+29001 [D] The graves above the caved Number Two shaft bear Jack's mark. Someone brought that mountain down on the men in it.
+100 [D] A row of a dozen or more graves dug into the tailings above the old shaft. Each plank marker is scored with the same deep, ragged notch, the kind a jackhammer socket would leave. Someone big dug these.
+101 [D] A row of rough graves above a caved-in shaft, more than you could count on both hands. Each plank marker bears a strange scored notch. Nobody in Motherlode wants to talk about this mine, but somebody who knew these men might.
+102 [D] You climb down into the throat of the collapse. This isn't how a failed roof comes down. It fans outward, thrown. The faces of the stone are shattered from underneath. This shaft didn't give way. It was blasted from below with the seam still full of men. Charges were set past the safety line. And the last hand on the trigger was told where to swing.
+103 [D] The grave-row runs above the throat of the shaft. A dozen men are buried here, killed by a blast set from beneath them. A giant dug and marked their graves without knowing why.
+130 [F] Jack dug these. Jack remember diggin'. Jack don't remember why. Jack no think about that. ...Can we go now? Please?
+131 [F] It's dark down there. Jack don't like it. Jack's friends is down there. Jack think about you. Okay?
+110 [D] You see a row of graves above a collapsed shaft.
+112 [D] You see a row of rough graves in the tailings, each marker scored with the same notch.
+### landing |  =  | пол по прототипу: ?
+100 [D] Your escape pod safely returns to Earth.
+300 [D] You tumble through empty space. Far below, the Earth turns, and the fire you loosed falls slowly toward it.
+### larkin |  =  | пол по прототипу: м
+100 [D] You see a small, bald, energetic man in an embroidered vest.
+102 [D] You see a thin, bald little man in a silk shirt and map-embroidered vest. He is selling to three people at once.
+110 [N] Well, business just walked in! Larkin, the Crier, they call me, and they're right to. Posters, ballads, handbills, a good word in the right ear. If it needs to be *known*, friend, I'm the man who makes it known. And you look like somebody who needs to be known. Am I wrong? I'm never wrong.
+111 [P] What's your trade, exactly?
+112 [P] You seem to carry a grudge against this place.
+113 [P] Nah, not interested. [Leave.]
+114 [N] Trade? I make names. I made half the caravan outfits on this dam into household words. And how does the great NCR thank a man?
+115 [P] Hm. Maybe I do. Take care, Larkin.
+116 [P] As it happens, I hold a fort. Fort Abandon. It needs putting on the map. Come do it.
+117 [N] A fort. *Your* fort. A blank slate, and I know how to fill it. Do you know what I could *do* with that? Caravans rerouting to your gate. Ballads sung about your walls in three towns. I'll make Fort Abandon a name people say with respect. Try and stop me. Ha! You won't want to.
+118 [P] Later, Larkin.
+121 [N] The fort's own patron, returned! Say the word.
+130 [N] There's my favorite investment! This place is *climbing*, and folks three towns over are starting to hear the name. What can the Crier do for you?
+131 [P] Run a real promotion campaign for the fort.
+132 [N] Consider it *done*! Posters on road-posts from here to Hoover, a ballad in every bar: 'Fort Abandon, the fort that's going places.' Give it a few weeks and you'll have more caravans and drifters at your gate than you'll know what to do with. That's the Crier's promise, and I've never broken one that mattered.
+133 [P] Just checking in. [Leave.]
+138 [P] Go make some noise.
+139 [P] Welcome aboard, Larkin.
+200 [P] You've got that look, Crier. Something on your mind?
+201 [N] Friend... I hate to be the one. But a man should know. Your wife, Klik, and the old book-man, Yale. Closer than any trade explains, the yard whispers. I only tell you because I would want to be told. Watch them. You'll see.
+202 [P] I know it was you, Larkin. You planted all of it, to break my marriage.
+203 [N] Come now. A misunderstanding; I only repeated what I heard. But if you insist on being *unreasonable*... fine. No harm done, eh? Your charming wife keeps her scrapyard, and I keep my counsel. Good day to you, friend.
+204 [N] Friend! Terrible business, all that. A marriage came apart, and a woman lit out with some old book-peddler. My sympathies, truly. Somebody had to keep the poor girl's yard running once she'd gone, didn't they? Only decent. No hard feelings, eh?
+205 [P] You engineered all of this. Pack your ledgers, Crier. You're finished at Fort Abandon.
+206 [N] No need for scenes. A promoter goes where he's wanted, and clearly the wind's turned. Enjoy your fort, friend. And your... memories. I'll find another town too busy counting caps to count the cost. I always do. Good day.
+210 [P] You've got that concerned look, Crier. Something you think I need to hear?
+211 [N] Friend... it pains me. But you should know. Your Daniel... and the pit-boss, Delphine. Thick as thieves at her table, night after night, and the yard's noticed. I only say it because I'd want telling. Watch them a while. You'll see what I saw.
+216 [N] Now, now. I merely repeated a rumor. Can I help what tongues wag? But if you insist on being *tiresome* about it... fine. No harm done, eh? Your charming husband keeps his little saloon, and I keep my own counsel. Good day to you.
+219 [N] Friend! Terrible business, a marriage coming apart like that. A good man lit out heartbroken. My condolences, truly. Somebody had to keep his saloon pouring once he'd gone, didn't they? Only neighborly. No hard feelings.
+213 [N] Friend... I hate to bring you this. But your Xian... and that twitchy chem-cook, Dram. Holed up in his still for *hours*, heads together, thick as you please. The fort's talking. I'd want to be told, is all. Keep an eye on that still.
+217 [N] Come now, a misunderstanding. I only passed along what the camp was saying. But if you're going to be *unpleasant*... very well. No harm, no foul. Your clever wife keeps her chemistry set, and I keep my peace. Good day.
+220 [N] Friend! A tragedy, that, so brilliant a woman, driven off by heartbreak. Just awful. But someone had to see all this valuable apparatus put to *use* once she'd gone, eh? The fort's pharma trade runs through me now. Only sensible. No hard feelings.
+215 [N] Friend... this isn't easy to say. Your Mark... and the money-woman, Odessa. He's at her pavilion every evening, talking low, and folks are starting to talk louder. I'd want the truth of it, in your boots. Watch them.
+218 [N] A misunderstanding. Idle rumor. I'd never... But have it your way. No harm meant, none at all. Your soldier keeps his post, and I'll keep well out of his eyeline. Good day.
+221 [N] Friend. Terrible thing, a marriage failing. And that good soldier of yours went off into the waste heartbroken. I took no *profit* from it, mind. Some fellas you're just... easier with, once they've moved along. The fort feels roomier, doesn't it? No hard feelings.
+230 [F] I've stood across the table from a hundred bastards like him. Watch your caps, boss.
+231 [P] [Mark's watching you.] My friend here has your number, Crier. Old soldier. He says you're all angles. Care to prove him wrong?
+232 [N] Your friend has a suspicious mind. Occupational hazard of the trade he was in, I'd imagine. I'm a simple man of business, friend. Ask anyone. Well, anyone but him. Good day.
+233 [P] [Leave it, for now.]
+300 [N] Ahh. No. No, never mind, never mind. You run right along now. Go on.
+301 [Pd] Okay, loud man. Bye.
+7300 [P] So how does it thank you?
+7301 [N] Forms. Fees. A clerk who lost my parents' shop over a misfiled tax slip and never lost a damn night's sleep over it.
+7302 [P] So what are you after?
+7303 [N] Point is, I'm wasted here. I want something to *build*. Something with a future. You wouldn't happen to have one of those?
+7100 [P] You're wrong. Peddle it somewhere else.
+7101 [N] Wrong? Friend, four towns told me no, and all four hum my jingles now. You'll be back. They always come back.
+7102 [P] The NCR stiffed you? Good. You talk too much.
+7500 [Pd] Me got fort! You come make it big!
+7501 [N] A fort? *Your* fort? Well, well. A blank slate is a blank slate, whoever holds it. The Crier is coming. I will put that fort on the map.
+7502 [Pd] You make fort famous! Lots people come!
+7503 [N] Famous? Ha! Now *that* I can sell. Posters on the road-posts, a ballad in the bars. Give it a few weeks, and the caravans come running.

@@ -1,0 +1,20 @@
+{
+    "addictions": [
+        {
+            "name": "alcohol",
+            "addictGvar": "GVAR_ALCOHOL_ADDICT",
+            "cadenceDays": 2,
+            "encounterMap": 0,
+            "message": "The cravings are getting worse. You have an intense urge to drink something with alcohol in it.",
+            "messageMsg": 1300
+        },
+        {
+            "name": "tragic",
+            "addictGvar": "GVAR_ADDICT_TRAGIC",
+            "cadenceDays": 1,
+            "encounterMap": 0,
+            "message": "You cannot think straight. You feel a burning desire to open another box of Tragic cards.",
+            "messageMsg": 1301
+        }
+    ]
+}

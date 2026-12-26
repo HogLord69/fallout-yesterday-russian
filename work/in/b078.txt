@@ -1,0 +1,597 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Books=Книги; Brotherhood=Братство; Can=Банка; Child=Ребёнок; Citizen=Горожанин; City=Город; Costa=Коста; Crius=Крий; Dave=Дэйв; Don't=Не пасс; Downtown Engineering=Центр, инженерный район; Downtown=Центр города; Farmer Dave=Фермер Дэйв; Fire=Огонь; Gate=Ворота; Good=Хорош; Guard=Охранник; Leave=Выйти; Long=Долгое; Men=Мужчины; Officer=Офицер; Otto=Отто; Rim=Колёсный диск; Sara Colton=Сара Колтон; Scum Pits=Ямы отбросов; South Gate=Южные ворота; Still=Самогонный аппарат; Stranger=Незнакомец; The=Автомобиль; Watch=Часы; Water=Вода; Well=Колодец; West=Запад; You=Вы
+### hdcat |  =  | пол по прототипу: ?
+200 [F] *meow*
+201 [F] *mew*
+202 [F] *prrp?*
+210 [F] *purrrr*
+211 [F] *purr*
+212 [F] *mrrow*
+220 [F] *hisss*
+### hdcatrug |  =  | пол по прототипу: ?
+100 [D] You see a rug.
+101 [D] You see a worn rug covered in ginger cat hair. One corner keeps curling up.
+102 [D] You see a worn rug covered in ginger cat hair.
+110 [D] You hear a faint meow. It comes from under the floor.
+120 [D] You drag the rug aside. There's a hole under it, with a ladder going down.
+121 [D] There's nothing else under the rug.
+### hdcatwlk | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You descend down the lengthy ladder, arriving at an improvised catwalk below.
+### hdccgrd | Crimson Caravan Guard = Охранник «Багрового каравана» | пол по прототипу: ?
+100 [D] You see a caravan guard.
+101 [D] You see a caravan guard working for the Crimson Caravan Company.
+102 [D] You see a tough caravan guard.
+103 [F] The boss is inside.
+104 [F] You here for the next caravan run?
+105 [F] Keep walking.
+106 [F] I bet I could take a deathclaw all by myself. But not a thunderbird.
+107 [F] Welcome to the Crimson Caravan Company.
+108 [F] Got business here?
+109 [F] Gotta love Hoover Dam, especially the saloon down below.
+110 [F] Put in a good word with the boss for me?
+111 [F] Uh, is there a problem?
+112 [F] Ailis' inside. Don't talk to me.
+113 [F] Why, hello.
+114 [F] Sorry, can't talk.
+115 [F] I love caravan duty, lots of action and caps.
+116 [F] Caravans come under regular attacks.
+117 [F] The Crimson Caravan is the best.
+118 [F] We're much better than the 3-Some Caravan. Don't do any work for them.
+119 [F] You oughta think about working with us. We need someone like you here.
+120 [F] The boss is smart. She has a plan for expanding the business.
+121 [F] The Crimson Caravan pays me well, I'll retire in a year.
+200 [+/F] You better secure that weapon right NOW.
+201 [+/F] You better stop that sneaking around shit right NOW.
+202 [+/F] I warned you, fool!
+203 [+/F] You're up to something!
+### hdccsafe | Safe = Сейф | пол по прототипу: ?
+100 [+/D] You see a combination safe securely set into the wall.
+101 [?] You see a little door in the wall.
+200 [N] [You examine the little door in the wall. A very, very small person must live inside! There is a doorknob with numbers on it in the middle of the door.]
+201 [?] [You examine the wall safe. It looks securely fastened into the wall and has a combination dial on the outside.]
+202 [+/Pd] [Knock on the door.] Ullo me
+203 [+/Pd] Hoo you?
+204 [Pd] [Turn the knob.]
+205 [Pd] [Wander off.]
+206 [P] Hmmmm. Maybe the numbers I got off the black market can open the safe...
+207 [P] [Spin the dial, listen for clicking noises.]
+208 [?] [Spin the dial randomly.]
+209 [P] [Examine the safe for traps.]
+210 [P] [Leave the safe alone.]
+220 [N] [There is a KER-KLANK. The safe is now unlocked.]
+221 [?] [The safe is unlocked.]
+222 [N] [The door swings open. Th' inside of the tiny house is reeeally dark. And small.]
+223 [?] [The tiny house looks like it can be opened.]
+224 [?] [Search the house for people.]
+226 [?] [Loot the safe.]
+235 [N] [You notice a fuse running into the wall just beneath the safe. Looks like this sucker's trapped.]
+237 [P] [Try to disarm the trap.]
+250 [N] [You turn the dial slowly for several minutes, but you can't make out anything.]
+275 [N] [You don't find any traps on the safe.]
+279 [P] [Examine the safe for traps again.]
+290 [N] [You are turning the knob... when suddenly there is a KER-KLANK, and the door opens!]
+291 [?] [You are spinning the dial randomly, when suddenly the dial catches on a number... there is a KER-KLANK. The safe is now unlocked!]
+292 [Pd] Hullo? Hulllooo? Anbody hoome?
+293 [P] Stop your grinnin' and drop your linen...
+294 [?] Yeah, I have the touch...
+305 [N] [You turn the knob, but the tiny door won't open!]
+306 [?] [You spin the dial for several minutes, and nothing happens.]
+307 [Pd] [Knock on the door.]
+308 [Pd] [Keep twisting its knob.]
+312 [?] [Keep spinning the dial randomly.]
+320 [N] [You don't hear anybody, and you can't see a doorbell. Maybe nobody's home.]
+321 [N] [Nobody comes to the door. The people inside are obviously ignoring you. How rude of them.]
+322 [N] [Your hand is starting to hurt. If anybody's home, they aren't answering the door.]
+323 [+/Pd] [Knock on the door again.] Helloooooo? Me
+324 [+/Pd] Hoo yoo?
+340 [N] [You successfully disarm the trap on the safe.]
+341 [P] Now to crack this safe...
+343 [D] You don't have time to try the safe during combat.
+344 [D] You have cracked the Crimson Caravan Company's safe.
+### hdchild | Child = Ребёнок | пол по прототипу: ?
+100 [D] You see one of Hoover Dam's children.
+101 [D] You see a dirty but happy kid.
+102 [?] You see one of Hoover Dam's rugrats.
+103 [D] You see a kid in a homemade spacesuit.
+104 [D] You see a kid in a homemade spacesuit, all tin and switches. The kid is making rocket noises.
+150 [F] Don't eat me!
+151 [F] Eeeee! The boogy-monster!
+152 [F] Daddy says you're a bad person.
+153 [F] Aieeee! Run away!
+154 [F] You're scaring me.
+155 [F] Stop looking at me.
+156 [F] I'm not supposed to talk to strangers.
+157 [F] You're just like the tincans.
+158 [F] My mom said you'll eat me if I'm bad.
+159 [F] I'm not afraid of you!
+160 [F] Help meee!
+161 [F] It's after me!
+162 [F] Please don't hurt me!
+163 [F] Stay away from me!
+164 [F] Eeeeeeeee!
+165 [F] I hate you!
+166 [F] Mommy, mommy, mommy!
+167 [F] Leave me alone!
+168 [F] You stink!
+170 [F] Hello there.
+171 [F] Want to play house?
+172 [F] Are you really a bad person?
+173 [F] How come you're so funny looking?
+174 [F] My mom says you could be a tribal.
+175 [F] Has your tribe stopped eating people?
+176 [F] Who dressed you so funny?
+177 [F] I'll bet you're nicer than you look.
+178 [F] Let's play tag. You're it.
+179 [F] You don't smell that bad.
+180 [F] Have you seen my invisible friend?
+181 [F] I want to travel the world when I'm as old as you.
+182 [F] You're a nice person, not like the others.
+183 [F] I bet you do to bathe.
+184 [F] You're smarter than tincans.
+185 [F] Is that blade you have really sharp?
+186 [F] I want to be just like you when I grow up.
+187 [F] I wish I had a dog.
+188 [F] I've got a shiny pebble.
+189 [F] Have you met my friends?
+190 [F] Can I join you?
+191 [F] You're nice.
+192 [F] You look funny.
+193 [F] Whatcha wearing?
+194 [F] I want to see a brahmin! And ride it too!
+195 [F] Are you from far away?
+196 [F] Weeee! Ha Ha Ha!
+197 [F] Don't leave!
+198 [F] Do you have some sweets?
+199 [F] Am I bothering you?
+200 [F] Where ya going?
+201 [F] Can I come with you?
+202 [F] How old are you?
+203 [F] What's your name?
+204 [F] Do you like kids?
+205 [F] What is that?
+206 [F] Do you wanna play a game?
+207 [F] Whatcha doing?
+208 [F] Have you seen any radscorpions?
+209 [F] Where did you get that?
+210 [F] Can I have that?
+211 [F] What do you do?
+212 [F] I can run fast. Wanna see?
+213 [F] Watch me! Watch me!
+214 [F] Mommy says I talk too much.
+215 [F] Where is your home?
+216 [F] Heeee! Heeee!
+217 [F] Are you gonna stay here?
+218 [F] Do you have friends? I can be your friend.
+219 [F] Why did the tincans attack us?
+220 [F] I like you.
+221 [F] Do you like me?
+222 [F] Are you married?
+223 [F] One, two, three - weeeeEEEeeeeEEEeee!
+### hdcit | Citizen = Гражданин | пол по прототипу: ?
+100 [D] You see a town inhabitant.
+101 [D] You see one of the local folk.
+102 [D] There is nothing mentionable about the way this person looks.
+29100 [D] You see a City Council member who's been avoiding City Hall.
+29101 [D] You see a City Council member Dodge wants back, trying hard not to be recognized.
+29102 [+/D] City Council members convinced to return:
+29104 [D] You've won over enough of the Council to reconvene it. Report back to Governor Dodge.
+103 [+/F] Ahhh, leave me.
+104 [+/F] I am sorry. I won't do it again.
+105 [+/F] I was just leaving.
+106 [+/F] Police, he's back!
+107 [+/F] Please leave me alone.
+108 [+/F] Look, I don't want to be around you either.
+109 [+/F] You are just evil. Please don't talk to me.
+110 [+/F] Leave our children alone.
+111 [+/F] You're some kind of sick criminal. I hope the police gets you.
+112 [+/F] Just go away, okay?
+113 [+/F] Hey, you shouldn't kill anyone - especially kids.
+114 [+/F] I don't think I like you.
+115 [+/F] Hey, just let me know when you are going to go postal.
+116 [+/F] I have to go.
+117 [+/F] Who the hell do you think you are - coming into this town?
+118 [+/F] Just leave before anyone gets hurt.
+119 [+/F] I don't like you.
+120 [+/F] The just will kill all like you.
+121 [F] What's your damn problem?
+122 [F] Can't we all just get along?
+123 [F] Don't talk to me.
+124 [F] Whatever it is tell someone else.
+125 [F] I don't think you're all that tough.
+126 [F] Why don't you just leave?
+127 [F] Ohh, yeah, you are the new guy in town.
+128 [F] Do you know how to put tin siding up?
+129 [F] Hello, there.
+130 [F] Please don't bother me, I am really busy.
+131 [F] I wonder if there are any more brahmin burgers at Dusty's.
+132 [F] Sometimes I wonder where I am headed.
+133 [F] Umm, thanks, I really have to be going.
+134 [F] Maybe later we can do lunch.
+135 [F] Well I have to get some eggs.
+136 [F] You should talk to the sheriff.
+137 [F] Hear they're going to be building some new houses soon.
+138 [F] Town's been pretty quiet. Good.
+139 [F] Good day, stranger.
+140 [F] Pretty cool place we got here. Nice, eh?
+141 [F] New in town? Check out the Downtown.
+142 [F] The times are hard. When the hell's Dodge gonna do something?
+143 [F] You from the north? Don't get many norther's here.
+144 [F] I heard everybody from the wasteland's a mutant or a savage!
+145 [F] No time for chat. Got to get to work.
+146 [F] Are they having a sale at Milko's? Oh, crap, never mind.
+147 [F] Years of silence from the West. No trains. No caravans. Have they forgotten us?
+148 [F] We haven't gotten news or visitors from Shady Sands in a long time. Are they're gone?
+149 [F] Ohh, yeah, you are the new gal in town.
+200 [+/F] Well, ain't you a ray of sunshine in this bleak wasteland. Our young'uns finally got a place to learn again.
+201 [+/F] Never thought I'd see the day where the ol' schoolhouse would be more than a pile of rubble. Thanks, stranger.
+202 [+/F] You've given our kids something better to do than scavenge and hunt radroaches. We owe you.
+203 [+/F] Education in the wasteland, now that's something. You've brought hope back to Hoover Dam.
+204 [+/F] The world ended once, and you're making sure it doesn't happen again. That school's our future.
+205 [+/F] Schoolbooks instead of gunfire, ain't that a change! Good on ya.
+206 [+/F] Finally, my kid will learn to read and not just how to clean a zipgun. You've done good.
+207 [+/F] That school's a beacon in the darkness, stranger. A sign that life goes on, even here.
+208 [+/F] You've turned a building of ghosts into a place of dreams. The Dam owes you, friend.
+209 [+/F] Kids around here learned their letters off ammo crates. Good to see you've given them another option.
+210 [+/F] Books and pencils instead of bullets and bandages, huh? I like your thinking.
+211 [+/F] Didn't think I'd live to see the day when school was back in session. You've made a miracle, wanderer.
+212 [+/F] Teaching the young'uns more than just survival - that's the real rebuilding of the wasteland. Good job.
+213 [+/F] You've brought something back from the Old World that's truly worth preserving. Bless you, wanderer.
+214 [+/F] Those school bells drown out the noise of the Downtown. That's a sound worth hearing.
+215 [+/F] Thought the Dam was just an NCR fortress, but you've turned it into a place of learning. Impressive.
+216 [+/F] A place to learn amidst the ruin? Now, that's a revolution. You've changed the game, friend.
+217 [+/F] You've given us more than an education, stranger. You've given us a glimpse of a better future.
+218 [+/F] Kids learnin' their letters instead of dodgin' bullets! We owe you, big time.
+219 [+/F] Just when you think the wasteland has sucked out all the hope, someone like you comes along and reopens a school. Remarkable.
+300 [+/F/N] It's time for us to return to our duties at City Hall and rebuild what was lost.
+301 [+/F/N] Let's get back to business at City Hall and focus on serving the people of the NCR.
+302 [+/F/N] Now that peace has been restored, our place is back at City Hall, working for the betterment of the NCR.
+303 [+/F/N] Let's return to City Hall and resume our responsibilities for the prosperity of the NCR.
+304 [+/F/N] It's time to return to our posts at City Hall. The NCR needs us now more than ever.
+305 [+/F/N] Let's go back to City Hall and continue our efforts to strengthen the NCR from within.
+306 [+/F/N] With the war resolved, our focus should shift back to our duties at City Hall.
+307 [+/F/N] Let's return to City Hall and ensure that the NCR remains a beacon of progress.
+308 [+/F/N] Let's return to City Hall and work together to shape the future of the NCR in this new era of peace.
+309 [+/F/N] Let's return to City Hall and reaffirm our commitment to serving the people of the NCR with integrity.
+310 [N] We'll need more than just words to believe the war is truly over.
+311 [N] Forgive us if we remain skeptical until we see evidence of this supposed peace.
+312 [N] Prove to us that the Brotherhood truly seeks peace, and then we'll consider returning to City Hall.
+313 [N] The Brotherhood has been a persistent threat. We won't let our guard down until we're certain the danger has passed.
+314 [N] It's hard to trust such a sudden declaration of peace after years of conflict and bloodshed.
+315 [N] We'll need assurance that this isn't just another Brotherhood ploy before we consider returning to our posts at City Hall.
+316 [N] We can't afford to be naive. Show us concrete evidence that the war has ended, and then we'll talk about returning to City Hall.
+317 [N] The Brotherhood has proven itself deceitful in the past. We won't be swayed by empty promises.
+318 [N] We've heard rumors of peace before, only to be met with renewed hostilities. We'll need more than your word to believe it this time.
+319 [N] Actions speak louder than words. Until we see tangible proof of peace, we'll remain skeptical.
+400 [P] I understand your skepticism, but I've seen firsthand the Brotherhood's commitment to peace.
+401 [P] I wouldn't risk my reputation by falsely claiming the war is over. You can trust me on this.
+402 [P] I know it's hard to believe, but the Brotherhood has extended an olive branch, and we should reciprocate.
+403 [P] I've negotiated directly with Brotherhood leaders. They're serious about ending the conflict.
+404 [P] I wouldn't be here telling you this if I wasn't absolutely certain. The war is truly over.
+405 [P] I've seen the Brotherhood's willingness to cooperate. We can't let suspicion hold us back.
+406 [P] I've put my life on the line to bring about peace. Trust me when I say it's within reach.
+407 [P] I know it's a leap of faith, but we have to believe in the possibility of peace for the NCR's future.
+408 [P] The Brotherhood has shown signs of goodwill. It's time for us to extend the same.
+409 [P] Let's not allow doubt to cloud our judgment. We must seize this opportunity for the greater good of the NCR.
+500 [D] You successfully convinced a key city council member that the war is over and city business may resume.
+501 [D] You failed to convince a key city council member that things are looking up and it's safe to commence proceedings at City Hall.
+600 [F] Uh, just one more hit an' I'll quit. Swear it.
+601 [F] You holding? Come on. *Come on.* You look like you're holding.
+602 [F] Can't feel my teeth. That's the good part.
+603 [F] I traded my ration card. It's fine. Everything's fine.
+604 [F] The shakes only stop when the smooch starts.
+605 [F] Work shift? What work shift?
+606 [F] [He scratches at his arms, eyes glassy.]
+607 [F] They said the water tastes funny. I can fix funny.
+608 [F] My sister's got some. My sister *loves* me.
+609 [F] It's not a problem if everybody's doing it, right? Right?
+610 [F] Seems like even the officers are on it now. Saw a lieutenant sell his sidearm.
+611 [F] The generators skipped again last night. Nobody showed up to check.
+612 [F] The Rim used to have standards. Now it just has smooch.
+613 [F] [She stares at nothing, smiling faintly at it.]
+614 [F] Somebody should tell the Governor. Somebody should tell *somebody*.
+615 [?] Curfew, checkpoints... an' still everybody's high. Some shit law.
+620 [+/F] Keep your voice down. The uniforms take you if you look too happy.
+621 [+/F] They dragged Earl off the lift checkpoint. Just for shaking.
+622 [+/F] Yeah, Dodge's boys run Downtown now. Curfew at dusk, papers at the lift.
+623 [+/F] Martial law they call it. Hell, occupation's what it is.
+624 [+/F] [He eyes the NCR patrol and pulls his collar up.]
+630 [+/F] Well, whatever the Doc put in the water, bless him. First clear morning in months.
+631 [+/F] The shakes are gone. The shakes are *gone*!
+632 [+/F] Back on shift Monday. Never thought I'd be glad about that.
+633 [+/F] [Her eyes are clear again.]
+9840 [?] A mutant, walking our streets. Keep the peace and we will keep ours.
+9841 [?] Big fella. The dam has seen your kind before. Mind the rules and we are square.
+9842 [?] *gives the mutant a wide berth along the walkway*
+9845 [?] A ghoul. Long as the rads stay with you and not the water, we are fine.
+9846 [?] Poor soul. Still, keep your distance by the intakes, understand?
+9847 [?] *wrinkles their nose but says nothing as you pass*
+9850 [?] That your muscle? Big enough. Just keep it well off the turbines.
+9851 [?] A super mutant at your side. Bold. This is not the Master's army days, friend.
+9852 [?] *eyes the giant and grips their market basket tighter*
+9853 [?] A working robot? The engineers will want a look at that.
+9854 [?] Old-world machine. Here is hoping its safeties still hold.
+9855 [?] Fine dog. We could use a few good ones on the night watch.
+9856 [?] Keep the mutt clear of the market stalls, would you?
+320 [+/F] Kinda young to be out in the wastes. The Dam's hiring, if you want honest work.
+321 [?] A kid with a gun on their hip. This country grows them up fast.
+322 [+/F] Well, you've got some miles on you. Sit a while. The bars are open.
+323 [?] Old-timer. You remember before the dam went up? Buy you a drink for the stories.
+330 [+/F] Traveling lady, huh? We get all kinds through the Dam. Welcome.
+331 [?] *nods politely as you pass*
+332 [?] Another armed stranger. The dam sees maybe a hundred of you a week. Behave and we are fine.
+333 [?] *sizes you up, then goes back to their business*
+340 [+/F] Hear about the rockets? Word is, somebody up there stopped most of 'em.
+341 [?] Presper's battalion is finished. The NCR's calling it a victory. Figures. They weren't up there.
+342 [?] Fire fell somewhere east of here, they say. Whole towns. Makes you hold your people a little closer.
+345 [F] I think that's the one from the bounty sheets...
+346 [F] Hey, it's you! The one folks talk about. Good to have you on the Dam.
+347 [F] Police know you're back in town? They oughta.
+348 [F] Make way! This one's done right by the Dam more than once.
+370 [F] You're bleedin' on the walkway. Medical's up the stairs... if you can make the climb.
+371 [F] You've gone green around the gills. Somethin' bite you out in the scrub?
+372 [F] You're tickin' like the turbine room. Go see about some Rad-Away before it gets in your bones.
+373 [F] Steady on. The spillway's a long drop for a fella who can't walk a straight line.
+374 [F] That limb's hangin' wrong. Dam's no place to be workin' half-broke.
+375 [F] One of yours is limpin' bad. Patch 'em up before the wasteland finishes the job.
+700 [N] You think we're scared kids you can lure back with honey? That damn silver tongue's why we left City Hall.
+701 [P] [Continue]
+336 [+/F] Good dog. Keep it away from the market stalls and nobody'll mind.
+337 [?] Nice hound. Plenty of folks here keep one for the rats.
+380 [+/F] A super mutant on the Dam? Mind the railings, big fella. They weren't built for you.
+381 [?] The police will want a word if you start anything. Otherwise, welcome to the dam.
+382 [?] *steps aside to let the giant pass, a little too quickly*
+383 [+/F] A ghoul. We get a few. Keep your business honest and nobody'll mind.
+384 [?] Keep to the shade. The sun off that concrete does nobody's skin any favors.
+385 [?] *glances at your face, then down at the river*
+386 [+/F] Uh, your big friend there going to behave on the dam?
+387 [?] That mutant with you has seen a few fights. Keep that one pointed at the right people.
+388 [?] *gives your super mutant companion a wide berth*
+389 [+/F] A working robot? I figure the turbine crews would trade a lot for one like that.
+390 [?] *eyes the machine at your side, half expecting it to start shooting*
+410 [?] Thief!
+411 [?] Got a thief here!
+412 [?] Grab that thief!
+413 [?] Hands off, thief!
+414 [?] We hang thieves on this dam!
+415 [?] Somebody get a rope!
+416 [?] String the thief up!
+417 [?] Don't let the thief get away!
+### hdcm | Caravan Master = Хозяин каравана | пол по прототипу: ?
+100 [D] It's the tough caravan master.
+101 [D] It's the caravan master for your caravan.
+102 [D] The caravan master is chewing a wad of something you hope won't get spit your way, because it stinks to high heaven.
+103 [?] You here for the drive?
+105 [?] Yes.
+106 [?] No.
+107 [F] Keep your eyes peeled.
+108 [F] Stay together, team!
+109 [F] Keep it up, guys.
+110 [?] Great. Let's roll out. Head 'em out, guys!
+111 [?] Well then, leave me alone. I got a caravan to get on the trail.
+112 [?] You again? Go away.
+113 [N] Well, that was the crapper! Afraid there's no money in this run for any of us. Just be happy you're alive.
+114 [?] Well, the merchants are none too happy - it's only a
+115 [?] Well we had little string of bad luck but did all right. Here's the
+116 [?] Hot damn, you were just fine! There's a
+117 [+/F/N] You're on your own. Good travelling with you.
+118 [+/F/N] You're the worst excuse for a caravanner I've ever seen. Get the hell out of here.
+119 [+/F] We're running behind schedule! Let's get moving, everyone.
+120 [+/F] We've missed our target date completely! This run is a complete disaster!
+124 [?] caps run. Tough luck.
+125 [?] caps you signed on for.
+126 [?] caps bonus in it for you. That and
+127 [?] caps makes your pay. This place better watch out tonight!
+130 [N] Well, the merchants are none too damn happy about this one. Short load, short pay. Your cut is in your hand. Do not spend it all wondering what went wrong.
+131 [N] Well, hell, we had a little string of bad luck out there but we did all right. Here is what you signed on for.
+132 [N] Hot damn, you were just fine! Brahmin and men, all still breathing. That is the kind of run they write into the ledger, and there is a bonus in your cut for it. This place better watch out tonight!
+### hdcolton |  =  | пол по прототипу: ж
+100 [D] You see a scrawny kid by the gate.
+101 [D] You see Sara Colton's kid.
+102 [D] You see a girl of about eight in a too-big jacket. One fist is closed around something.
+225 [N] Mister-or-missus, bad men took my ma. Off the salvage road, three weeks back. Men with black paint on their feet, everybody says, from the slaver village.
+226 [N] Did you find her? My ma? Did you find her yet?
+228 [N] *You tell the kid Sara's free and coming home.* Here! All of it, like I said! *The kid hands over twenty-five caps, warm from three weeks of holding.* Sing-song Sara Colton, comin' *home*! You're the best person that ever lived. Don't argue, I decided.
+229 [N] *Somewhere behind the kid, in a small house, somebody is singing.* Ma says you eat with us any day you're through the Dam. Forever. She *decided*.
+230 [N] *You tell the kid as gently as you can.* ...She wasn't scared of anything, 'cept me being alone. Thank you for goin'. Nobody else went.
+240 [P] I'll find her. I promise.
+241 [P] I can't help you, kid.
+244 [P] [Go.]
+7300 [P] What does your ma look like?
+7301 [Pd] What ma look like?
+7302 [P] What's in it for me?
+7303 [Pd] You give shiny?
+7304 [N] Her name's Sara. Sara Colton. She's got brown hair an' she sings when she's scared so you'll know her.
+7305 [N] Uh... I got twenty-five caps saved. It's yours. Just... somebody has to *go*.
+7100 [P] Your ma's probably dead already, kid.
+7101 [N] *The kid's fist closes tighter.* She's *not*. She sings when she's scared. Somebody'd hear her. ...You're mean.
+7520 [Pd] Me find your ma!
+7521 [Pd] Me no help. Sorry.
+### hdcop | Hoover Dam Cop = Коп с плотины Гувера | пол по прототипу: ?
+100 [?] You see someone donning the unmistakable trench coat of the Hoover Dam Police.
+101 [?] A cop.
+102 [?] Judging by the stern expression, expect little leniency here.
+150 [D] Under the influence of alcohol or drugs. That's a violation of NCR law. You're going to sleep it off in a cell. Come along, and don't make this difficult.
+151 [F] You're flying. Downtown doesn't care, as long as nobody gets hurt.
+152 [F] Whatever you took, keep your weapon holstered and we're square.
+153 [F] Eyes like dinner plates. Go enjoy it somewhere quiet.
+200 [F] Stranger.
+201 [F] I'm on duty, stranger. I can't talk at the moment.
+202 [F] What brings you around the Dam?
+203 [F] HDP, how can I assist you?
+204 [F] Don't make any foolish moves.
+205 [F] I'm not interested in hearing cop jokes.
+206 [F] What is your purpose in and around the Dam area?
+207 [F] Want to hear a cop joke? Neither do I.
+208 [F] Keep your nose clean.
+209 [F] Hoover Dam Police, how can I assist you?
+210 [F] Hoover Dam Police, how can I help you?
+211 [F] HDP at your service.
+212 [F] We don't have a large jail. Get it?
+213 [F] Stay away from the Baseline.
+214 [F] Stop by Downtown sometime.
+215 [F] Welcome to civilization.
+216 [F] Watch your back.
+217 [F] Beware of impostors posing as police.
+218 [F] It's a good thing we're here, keeping everyone safe.
+219 [F] Hoover Dam is the most civilized place I know.
+220 [F] We protect Hoover Dam and its citizens.
+221 [F] The Dam remains secure with our presence.
+222 [F] I bring the force to the Hoover Dam Police Force.
+223 [F] License and registration, please.
+224 [F] I'm on duty, citizen. I can't chat right now.
+225 [F] Citizen.
+300 [+/F] Halt, you motherfucker!
+301 [+/F] Freeze!
+302 [+/F] If you run, you'll just end up exhausted in jail.
+303 [+/F] I'm taking you to the slammer.
+304 [+/F] You're busted!
+305 [+/F] I'll blow you away!
+400 [+/F] Officer.
+401 [+/F] Officer, it's good to see you back.
+402 [+/F] Everything all right, officer?
+403 [+/F] BOLO.
+404 [+/F] Stay safe, officer.
+500 [+/F] We've got a weirdo!
+501 [+/F] Unit requesting backup! Immediately!
+502 [+/F] Damn, you're on fire!
+503 [+/F] I thought you were a dog call.
+504 [+/F] I need backup!
+505 [+/F] I'll be back. With a bigger gun!
+506 [+/F] Call for backup!
+507 [+/F] Backup!
+### hdcorpse |  =  | пол по прототипу: ?
+100 [D] This person suffocated, drowning in blood and fluids. It might be a virus outbreak.
+101 [D] The corpse's skin has a bluish tint to it.
+### hdcosta | Costa = Коста | пол по прототипу: ?
+100 [D] You see a nervous gate guard.
+101 [D] You see a gate guard stationed at the Hoover Dam.
+102 [D] NCR Army dog tags with the name "Costa" are dangling around her neck.
+103 [F] Everything is safe and clear here, sir.
+104 [F] Whenever you're around, I feel like I'm not needed anymore.
+105 [F] *glares at you with admiration*
+106 [F] You're looking sharp, sir.
+107 [F] Sometimes I wonder why I'm here at all. The turrets would shred anyone who causes trouble, right?
+108 [F] Alpha team, the gate is secured...
+109 [F] I wish I was stationed closer to my home.
+110 [F] How do I get out of this uniform?
+111 [F] Sir, I hope you're not carrying anything dangerous.
+112 [F] Move along, sir.
+113 [F] If you need any assistance, sir, please let us know.
+114 [F] Sir, please remember to refrain from littering, using abusive language, committing arson, theft, employing weapons recklessly, or engaging in murder while in our city.
+115 [F] I'm on duty, sir. I'm afraid I can't engage in conversation right now.
+122 [F] Need anything, ma'am, just holler.
+123 [F] Madam, please remember to refrain from littering, using abusive language, committing arson, theft, employing weapons recklessly, or engaging in murder while in our city.
+124 [F] I'm on duty, madam. I'm afraid I can't engage in conversation right now.
+125 [F] Everything is safe and clear here, madam.
+126 [F] Ma'am, I hope you're not carrying anything dangerous.
+127 [F] Move along, madam.
+200 [+/F] Please don't point your weapon at me!
+201 [+/F] Why are you sneaking around? Cease your actions immediately!
+202 [+/F] I warned you, you damn fool!
+203 [+/F] I suspect you're up to something!
+204 [+/F] Tincans contact!
+300 [+/F] Psst!
+301 [D] As you approach the guard slips you a small note and nods knowingly.
+302 [N] Hey, thanks for meeting me here! I heard that you can help people so I thought why not help me too?
+303 [P] What is this all about?
+304 [N] Listen, I want to disappear from the Republic. As in, for good. I'm sick as hell of this "life". I didn't choose any of this and things here are getting worse by the day. We don't have a leader - Dodge is a has-been. And the City Council are a bunch of damn clowns. I need a change in my life. A big one.
+305 [P] So you're going to become a deserter?
+306 [N] I made contact with other deserters who left before me. They now have their own thing going on.
+307 [P] What are they up to?
+308 [N] Sorry, I don't know much about it. Their leader is described as a visionary man of tomorrow who will usher us all into a better future. I want to be part of that movement.
+309 [P] I see, and how exactly can I help you?
+310 [N] Wear my armor and stand in as me at my guard post. If the captain of the guard notices that I'm gone, he'll get suspicious. I need all the money for my journey. But you get to keep my combat armor for yourself. I don't want it anymore.
+311 [P] Sure, let's do it.
+312 [P] Sorry, I can't help you.
+313 [P] I'm reporting you to the authorities.
+314 [N] Thanks friend. Here's the armor. Get into it quickly.
+315 [N] Hmph! Seems those stories about you were a load of crap after all. Thanks for nothing.
+316 [N] Why would you do that?! Throw me into a small jail cell. Now I have to shoot your sorry ass!
+317 [P] [Wink at her.] Maybe I can "help" if you're looking for something big?
+318 [N] Alright, you look good in it. The captain of the guard's gonna give you a hard time. Just say you're a rookie and you'll be fine. Anyway, good luck to us both! See you in happier times.
+319 [N] Please get into my armor.
+400 [D] You helped Costa desert the NCR Army.
+500 [N] ...oh, shit. Oh, no no no. Forget it. Forget the whole thing. Forget you met me, forget I said anything, I was never here and neither were you. Nothing personal, this is my neck and I picked wrong, that's all. Go on. Go be somewhere else.
+501 [Pd] Okay! [You will absolutely not remember any of this, which is exactly what she wanted.]
+205 [+/F] Is that... Enclave armor? D-don't come any closer!
+### hdcrius | Crius = Крий | пол по прототипу: ?
+100 [D] You see a dog.
+101 [D] You see Crius, the Major's dog.
+102 [D] You see an animal with a lot of fur and four legs. If a dog could grin evilly, you would swear this one is doing so.
+### hddave | Dave = Дэйв | пол по прототипу: ?
+100 [D] You see a farmer in charge of Downtown's agriculture.
+101 [D] You see Farmer Dave.
+102 [D] You see a tall, medium-built man in his late forties.
+200 [N] What can I do for you, stranger?
+201 [N] What can I do for you, friend?
+29234 [N] Well, if it ain't the talk of the whole Dam! Folks 'round here owe you plenty, and Downtown don't forget its friends. What can I do for ya?
+29235 [N] I've heard about you, and I don't much like what I've heard. This here's honest ground. I'll thank you not to bring trouble onto it. What d'you want?
+202 [P] I've done it! The Scum Pits are clear of danger, and I've gathered enough building materials from Dogtown to neutralize the toxic pools and start the hydroponics farm.
+203 [P] What are you doing here?
+204 [P] Who are you?
+205 [P] Nothing. Bye.
+206 [P] What happened to your farm?
+230 [N] Oh, you ain't heard? Dodge wants more wheat and corn, to eat and to trade. Problem is, even with that tough new strain Pierre's engineers cooked up, there just ain't room on top of the generator buildings to grow more.
+231 [P] So what are you going to do about it?
+260 [N] The only solution is to build a hydroponics farm in the area known as the Scum Pits. The big problem there is that the Scum Pits are filled with all kinds of critters. Big, nasty, glowing bastards that'd sooner eat you than look at you. Dodge tried sending some men to deal with them, but... it didn't end well. And at this point, he refuses to send any more of his men.
+261 [P] It sounds like you could use some help.
+290 [N] That's an understatement. And if the critters are exterminated, then there is the problem of covering the toxic holes where the generators used to be and just building the farm. It's a hell of a mess, but if we can solve these problems, it would be a boon for Hoover. I don't suppose you'd be willing to lend a hand, would you?
+291 [P] I'd be willing to give it a try. What would you need from me?
+292 [P] What's in it for me?
+293 [P] Sorry, it sounds like too much work. Good luck with your project.
+320 [N] Well, first, somebody's gotta clear the critters outta the Scum Pits. Do that and things get a whole lot easier.
+321 [P] I'll see what I can do about them. Anything else?
+350 [N] Then there's the issue of the toxic pools. If we could find a way to neutralize the toxins or at least cover the pits, that would be a huge step forward.
+351 [P] Hmm, I'll see what I can do.
+380 [N] Lastly, we need building materials. We can't create a hydroponics farm without the right supplies. Maybe there's a town out there that's willing to trade their building materials with us.
+381 [P] Yeah, there might be. I'll keep an eye out for anything that might be useful.
+410 [N] Sure would help. Way to the Scum Pits runs through Baseline, past a locked door on the catwalk north of here. Otto's got the key. Past that, the trogs can help you. Name's Dave, by the way.
+411 [P] No problem. I'll see what I can do.
+412 [P] Trogs?
+440 [N] I'm Dave, in charge of Downtown's agriculture. It was a natural fit for me as I enjoy growing things.
+441 [P] So what are you doing here?
+442 [P] I see. Goodbye, Dave.
+470 [N] Trogs? They live down in Baseline. Been there since before the NCR showed up, and nobody fought 'em over it. When Dodge came, he cut a deal. They help Otto keep the machines running, we give 'em food and water. They been pokin' around down there ever since, making sure the lights blink right. They won't give you trouble.
+471 [P] Alright, good to know.
+500 [N] You... you did it? I can hardly believe my ears. That's incredible! Hoover will have an abundance of food thanks to you. You've done a great service to our community, my friend. I can't express my gratitude enough. This will make a huge difference for Hoover.
+501 [P] It wasn't easy, but the Scum Pits are now ready for farming.
+502 [P] Don't forget about our deal.
+530 [N] You should be proud of yourself. Your help will be remembered and celebrated. And if you ever need anything in the future, don't hesitate to ask, my friend.
+531 [P] Thank you, Dave. I'll keep that in mind.
+560 [N] Well, I ain't got much to offer but caps, gratitude, and a share of the harvest. And let me tell you, nothing tastes better than food you've had a hand in growing. So, what do you say, stranger? Are you up to it?
+561 [P] Sounds like too much work for nothing. Goodbye.
+590 [N] Of course not, of course not! Here's the caps I promised. And you'll get your share of the harvest as well, once we start getting crops in. Can't thank you enough, stranger. You've done a good thing here today.
+591 [P] Thank you, Dave.
+620 [N] What happened? The damn Brotherhood happened, that's what. They were shelling the South Gate and a couple grenades landed on my farm. Whole place went up. Brahmin all dead. I'm deaf in my left ear now. Staying in a house near Downtown Engineering for now. It's a nightmare, but hey, I'm still breathing.
+621 [+/P] I'm sorry to hear that.
+622 [+/P] I'll do whatever it takes to put an end to this damned war. Hang in there.
+623 [+/P] Thanks to my efforts, the war is finally over. Take care of yourself. We'll rebuild from here.
+624 [P] [Leave in silence.]
+29001 [D] You cleared the hostile mutants from the Scum Pits.
+300 [N] Well, hello there, friend. You've got the look of somebody who does their talkin' with their hands, not their head, an' that's no bad thing.
+301 [Pd] Me killed all the wet-place bugs! An' wagon people bring metal now!
+302 [Pd] You got work? Me *strong*!
+303 [Pd] Bye, plant man.
+304 [N] There's a big wet room way down under the dam, crawlin' with nasty bitin' bugs. They're foulin' up my water. You go down there an' you smash the lot of 'em, understand? I'm Dave.
+305 [Pd] Me go smash! Smash! Bye!
+306 [N] You *did* it! Ha! All of 'em, an' the wagons rollin' too! Here, caps. A strong helpin' hand earns a full hand back, that's how Dave does it.
+307 [Pd] Shiny! Thank you, plant man! Bye!
+29220 [P] Uh, any field work I can pick up around here?
+29221 [N] Always. Water don't pump itself, and them algae vats need tendin' round the clock. Put in a day in the wet rooms and I'll see you paid. Or you reckon you're worth more? Then we dicker the rate first.
+29222 [P] [Put in a day in the wet rooms.]
+29223 [P] Sure. Let's talk the day's rate first.
+29224 [P] [Back.]
+29225 [N] Now *that* was a day! Vats ran clear, the greens came in heavy, and you didn't drown a single tray. Word gets around who can farm and who just splashes about. You're the first kind.
+29226 [N] Good day's work. Trays tended, water clean, nothing dead that oughta be livin'. Ain't glamorous, but a fed town's a quiet town, and I've seen the loud kind.
+29227 [N] Well. You put in the hours, I'll give you that, but half them trays are worse off than when you started. Farmin's a feel, not a muscle. You'll get it. Here's somethin' for the day regardless.
+29228 [N] Rough day. You cracked a feed-line and flooded the low vats, lost a whole damn rack of greens, and you come up limpin' besides. That's on both of us; I shouldn'ta put a green hand on the pumps. Go get patched.
+29229 [N] That's the day. The vats are tended and the pay's spent. Come back tomorrow, there's always more water to move.
+29230 [N] Slow down! Nobody dickers a rate they ain't earned yet. Put in some seasons, get a name folk know, and then come talk numbers with me. 'Til then it's the day-wage, same as anybody.
+29231 [+/N] Alright, alright. You know your worth, I'll give you that. I'll bump the day's rate
+29232 [+/N] in the hundred. Now quit jawin' and grab a net.
+29233 [N] Didn't take you for a dirt-hand at first, but I see it now. Vats need tendin' if you're offerin', and I'd rather a real farmer on 'em than any of these dam-rats. Day-work, or you wanna dicker the rate?
+29236 [N] I know you. Not to speak to, but I know the name, an' the number that rides alongside it. That's a powerful lot of dyin' for one soul. I got no quarrel with you, an' I'd dearly like to keep it that way. What do you need?
+7300 [Pd] Me smash bugs. Then what?
+7301 [Pd] How me get down there?
+7302 [N] Then I need metal an' wood, lots of it, from the big broken dog-city out east. That's too much to carry, so you go find the wagon people, the caravan folks, an' tell 'em Dave needs it hauled.
+7303 [N] Hm, door on the catwalk's locked. Otto, the ghoul fella, he's got the key. You ask him nice, now.
+7100 [P] I'd rather drink the algae than farm it, hayseed.

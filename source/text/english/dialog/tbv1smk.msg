@@ -1,0 +1,2 @@
+{100}{}{You see: Smoke.}
+{101}{}{Smoke is rising out of the generator.}

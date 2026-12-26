@@ -1,0 +1,2 @@
+{100}{}{You have discovered Sub-Level-1-Classified. The area's structural integrity has been compromised, and there is murky, yellow-green water all over the floor.}
+{110}{}{The floodwater is gone and the breach in the wall is sealed with fresh ferrocrete. Followers engineers move between the consoles; the pre-war science lab has power again. Someone has strung a work-light over the old central computer.}

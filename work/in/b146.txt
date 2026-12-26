@@ -1,0 +1,309 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Ash=Зола; Back=Назад; Bad=Плох; Bear=Медведь; Brotherhood=Братство; Caesar=Цезарь; Can=Банка; Deal=Сдать; Don't=Не пасс; Done=Готово; Downtown=Центр города; Fast=Быстро; Fortuna=Фортуна; Good=Хорош; Hope=Хоуп; Leave=Выйти; Long=Долгое; Mark=Марк; More=Далее; Nell=Нелл; Page=Стр.; People=Люди; Post=Столбик; Rim=Колёсный диск; Still=Самогонный аппарат; The=Автомобиль; Wall=Стена; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### tbashly |  =  | пол по прототипу: ?
+100 [D] You see a young woman in a too-big prisoner's jumpsuit. You grew up next to that face.
+101 [D] You see Ashley.
+102 [D] You see Ashley, eyeing the doors and wiring like a puzzle she can't wait to solve. She's smiling.
+110 [F] Hey, watch the elbows, you big lug.
+111 [F] Oof! Okay, okay, I'm moving.
+112 [F] Pushy. Some things never change.
+120 [?] So THIS is the sky. Huh. It's... bigger than the book said.
+121 [?] Look how far you can see! How far is that, do you think? A day? A week?
+122 [?] Breathe that! It doesn't even taste like the vents.
+123 [?] We're *out*. We're actually out! Okay... okay... which way's the whole rest of the world?
+124 [?] Whoa! Does the wind always shove like this?
+125 [?] You know what this place needs? A clinic. I could run a clinic out here.
+126 [?] Remember the first time I stitched you up? Took me three tries. You were very brave about it. Very *loud*, but brave.
+127 [?] Stick with me. There's gotta be somewhere better than this, and we're gonna find it.
+128 [?] You've got that look. The 'I'm about to do something reckless' look. I know it, remember?
+129 [?] Whatever happens out here... I'm glad it's happening with you.
+130 [+/F] Together, then. Just like when we were kids. Only with more radscorpions, probably.
+150 [+/F] Off my stuff, huh? From *me*? ...Fine. It's fine. Take it. I just... never mind.
+200 [N] Oh... *oh*, it's you! It's really you! I heard them drag someone new into the blocks, so I looked up the number, and it was *you*! You got my message, right? I knew you'd turn up. You always did, back home. Look at you!
+202 [N] Oh my... oh, what did they... the wasteland got its hands on you, didn't it? ...Hey. Hey, it's still you in there. I can see it. Same eyes. C'mere, you.
+210 [P] Ashley. It's really you. I can't believe it.
+211 [P] Come on. We're getting out of here.
+212 [P] Stay out of my way.
+215 [N] Hey. Hey, look at me. You're not making a whole lot of sense right now. Sit down a sec, okay? We'll talk when your head's clearer.
+216 [P] Okay. Bye, Ash.
+217 [N] You've already got a whole crowd trailing after you. Any more and we'll trip over each other. Ditch someone and I'm all yours.
+218 [P] [Leave.]
+220 [N] It's me. Skinnier, and I've read all the paper in this dump twice, but it's me. God, I missed your face! So what's the plan, huh? You've always got a plan. ...You've got a plan, right?
+221 [P] Give me a minute. I'll be back for you.
+230 [N] ...Oh. Okay. Wow. That's... that's a way to say hello after all this time. ...I'll just be over here, then. When you remember who I am.
+231 [P] ...Sorry. Come on. Let's go, together.
+232 [P] Later.
+240 [N] *Ashley!* You know me! I know you! We're *friends*! Come on, friend. Adventure! Out there!
+241 [P] (Wander off.)
+250 [N] Back for me? Ha! Knew you would. You've got that loyal-puppy thing going, always did. So? We doing this again or are you just here to make sure I'm still breathing?
+251 [P] Oh, just checking on you.
+252 [P] See you around.
+300 [N] Right here, boss. What do you need?
+301 [N] Yeah? Talk while I work.
+302 [N] Hey you! What's the word?
+303 [N] Still breathing, still with you. What's up?
+310 [P] How are you holding up?
+320 [N] Me? Better than I've got any right to be! I'm out of that cell, I'm seeing the actual *world*, and I'm doing it next to you. My feet hurt and something out there tried to eat us and I still can't stop grinning. Is that crazy?
+321 [P] Not crazy. It's good to have you here.
+322 [P] Ha. It's a little crazy. But I'll allow it.
+323 [P] Save the speeches. We've got ground to cover.
+324 [P] Uh, never mind. Let's move.
+325 [N] Yeah. Yeah, it is. Okay. Enough sappy stuff! Lead on, I'm right behind you.
+326 [N] Ha! There she... there *you* are. Careful, keep talking like that and I'll start thinking you like me. Come on, let's go.
+327 [N] Right. Sorry. Ground to cover. I'm on it.
+340 [N] Good as new! Well. Good as the wasteland lets anybody get. Page forty of the field manual, I keep telling you.
+341 [N] There, all patched. See? Told you I read all those books for a reason.
+342 [N] Not a scratch left. Almost like I know what I'm doing, huh?
+343 [N] All fixed up. Try to stay that way for five whole minutes, would you?
+344 [N] Bit of a scrape, nothing serious. Hold still... there. Good.
+345 [N] Just a nick. You'll live. You'd better. I've got plans for us.
+346 [N] Cleaned it out, wrapped it up. You're fine, tough guy.
+347 [N] Okay, that one's real. Hold *still*. ...There. That should hold.
+348 [N] Ooh, that looks like it hurts. Deep breath... annnd done. Don't do that again.
+349 [N] Patched, but you're pushing it. Ease up before you make my job impossible, huh?
+350 [N] I'm trying, I'm trying... hold on... no, that's not... ugh. I can't do much with this. We need real supplies.
+351 [N] I'm out of anything useful and my hands are shaking. I'm sorry. I'm no good to you empty-handed.
+352 [N] That's beyond me right now. I'm sorry. Find me a kit and I'll make it right, I swear.
+360 [N] Here? Okay. I'll poke around and wait for you. Quietly! Don't be long.
+361 [N] Sure, I'll hold down the fort. Try not to get eaten without me!
+362 [N] I'll wait. I'm good at waiting. ...I'm terrible at waiting. Hurry back.
+370 [N] Putting it away. I like you better when we're not shooting anyway.
+371 [N] Away it goes. Fingers crossed we keep it that way.
+372 [N] Okay, all stowed. Peace and quiet. I could get used to that.
+380 [N] Right on your heels. Try not to stop short.
+381 [N] I'll keep pace. Holler if you need me.
+382 [N] Hanging back a bit. I've still got eyes on you, don't worry.
+390 [N] How close do you want me?
+391 [N] Where do you want me, boss?
+392 [N] Say the word: close, easy, or back a ways?
+400 [N] Wanna see what I'm working with? Not much, but I keep it tidy.
+401 [N] Poke through my pack, sure. It's mostly bandages and hope.
+402 [N] Here, take a look. Tell me if I'm missing something clever.
+410 [N] Off it comes. Bit breezy, but okay.
+411 [N] There. Armor's off. This had better be for a good reason.
+412 [N] Done. I feel very underdressed for a war zone, just so you know.
+420 [N] Give me something that goes bang and I'll do my best to point it the right way.
+421 [N] I'm no gunslinger, but I can hold my own. Mostly I'd rather fix folks than fill 'em with holes.
+422 [N] Pistols, mostly. I'd rather be the one patching everybody up after, but I've got your back.
+430 [N] Back to it! Okay, I'm up, I'm up. Lead on.
+431 [N] Thought you'd never ask! Let's go, together.
+160 [?] Is he always like that? He scares me. A little. Okay... a lot. Just, um... keep him on the far side of you, would you?
+161 [?] She trades in *people*. I know she's handy in a fight, but that's not alright. I'll be polite. I can't promise more than that.
+599 [P] What do you make of the big names out here? I'm curious.
+600 [N] Ooh, opinions! I have *so* many, you have no idea. Cell full of pamphlets, remember? Who're we talking about?
+601 [P] The NCR.
+602 [P] Caesar's Legion.
+603 [P] The Brotherhood of Steel.
+604 [P] The Followers of the Apocalypse.
+605 [P] The Powder Gangs.
+606 [P] Actually, never mind.
+608 [P] Can you tell me about someone else?
+609 [P] Okay, that's enough for now.
+610 [N] The NCR? Oh, I want to like them. I really do. Courts, schools, roads, water you don't have to fight over. That's the dream, right? Somebody actually trying to *build* instead of just take.
+611 [P] What's good about them?
+612 [P] And what's not?
+613 [P] Would you throw in with them?
+616 [N] Far as I know, they plan years ahead, and they let regular folks vote on things. After a cell in Tibbets, that sounds pretty good to me.
+617 [N] It's just, the bigger a good thing gets, the more it starts stepping on the little folks at the edges to keep itself fed. I've read enough history to know how that song ends. I hope they're different.
+618 [N] Me? I'd help them build a clinic in a heartbeat. Salute a flag and take orders? ...Yeah, that part's not really me. I'm more of a 'fix it myself and argue about it later' girl.
+614 [P] Let's talk about someone else.
+630 [N] Do we have to? Okay. Okay. The Legion. They keep slaves. They nail people to crosses to make a *point*. I don't... I can't be cute about them. There's no bright side to find and I looked.
+631 [P] Tell me about them.
+632 [P] Well, some say they make the roads safe.
+633 [P] Could you ever deal with them?
+636 [N] The traders say it's one man calling himself Caesar, dragging tribes together by the collar and calling the chains 'order.' They burn the books... wait, no, listen to me... they burn the *books*. Everything I love, they'd feed to a fire and feel righteous doing it.
+637 [N] Safe for who? A road's real peaceful when everyone who might complain is dead or in irons. They call that order? It's a graveyard that hasn't finished filling up.
+638 [N] No. And if you're asking because you're thinking about it, please don't. I'll follow you into a lot of dark places. That one I don't think I could. I'm sorry.
+650 [N] The Brotherhood! Ohh, they make me sad. All that knowledge, all those beautiful old machines and the how and the why of them, and they lock it in a bunker and point guns at anyone who wants to learn. Knowledge you hoard just... rots.
+651 [P] What do you think of them?
+652 [P] Yeah, sure, but they've got the best tech.
+653 [P] Are they the good guys?
+656 [N] Hmm. Scared, mostly. They watched the world end because people had toys they didn't understand, and they decided the fix was nobody gets the toys. I get the fear. I just think the answer's a school, not a vault.
+657 [N] Oh, the best. And what good's the best medicine on a shelf nobody's allowed to reach? Give me one Follower with a first-aid book over a bunker full of guarded miracles.
+658 [N] Well, I don't hate them. They're a locked door, that's all, and I just really, really want to get it open and let the light in.
+670 [N] The Followers? *The Followers?* Oh, don't get me started... too late, you got me started! They go into the worst places on the map with nothing but medicine and books, and they just... help. No flag, no cage, no price. They teach anyone who'll sit still. They're what I want to *be*.
+671 [P] What's so special about them?
+672 [P] You want to be one of them, don't you.
+673 [P] It's a nice dream. Maybe too nice.
+676 [N] The strongest thing in the wasteland? A person who knows how to fix a wound, purify water, coax a busted machine back to life, and who'll *teach* that to the next person for free. Knowledge that spreads instead of dies. That's how you actually beat the apocalypse. With schools!
+677 [N] Yeah. Yeah, I do. More than anything. Someday I'm going to hang up a shingle somewhere that needs it, a real school, a real clinic, doors open to anybody, and I'm going to teach kids their letters and their stitches until the ugly wasteland isn't so ugly anymore.
+678 [N] Maybe. Probably. A dream's supposed to be a size bigger than you can reach, though. Otherwise what's it for? You keep me alive long enough, and I'll show you 'too nice' can still get built. One brick at a time. Watch me.
+690 [N] Oof. The Powder Gangs are a hard one for me. They were prisoners. Like us. They broke their chains and ran, and I want to cheer for that so bad. And then they went and put *new* chains on whoever was weaker than them. So... no cheering.
+691 [P] Who are they?
+692 [P] Eh, they're just raiders now.
+693 [P] You were a prisoner too. Sympathize?
+696 [N] Convicts, mostly. Word is, work gangs and lifers who blew the doors off some prison and took the dynamite with them. Now they're their own little law out on the rail lines.
+697 [N] A lot of them, yeah. And that's the sad part. It didn't have to go that way. Give a scared, angry person a gun and a grudge, this is what you get. Give that same person a teacher and a second chance... I don't know. I have to think it's different.
+698 [N] A little. Yeah, a little. I know exactly what it is to have a door slam and a number stamped on you. But the day I got out, I wanted to build something. They wanted to burn something down. I just hope I never find out how close I came to their side of it.
+162 [?] Quit looking at me like that. You'd have done the same for me. You *have*, more times than I can count. Now stop fussing. I'm fine. ...Mostly.
+700 [N] Hey. Hey, can I... can I say a thing? A big thing? It's gonna burst out of me if I don't. ...I want to build it. The school. For real, not someday. I want to find a place that's hurting and plant a Followers' school right in the middle of it. I'm scared to even say it. But I look at you, out here doing impossible things, and I think... maybe impossible's just a word. What do you think?
+701 [P] Then let's make it happen.
+702 [P] It's a hard world for something that gentle. Be careful.
+703 [P] That's a child's dream, Ashley. Grow up.
+704 [P] Okay, okay. Let's keep moving.
+710 [N] You... really? You mean it? Okay. *Okay!* Then it's real now, it's a *real* thing, because you said so and you don't say things you don't mean. Oh, I could kiss you. I won't, don't panic. But I could. Come on. Let's go build a better world one busted water pump at a time.
+711 [N] I know it is. I've read what happens to soft things out here. ...I'm gonna do it anyway. Somebody has to be the one who plants the tree they'll never sit under, right? Might as well be me. But... thank you. For not laughing. For worrying.
+712 [N] Oh. Right. Yeah. Course it is. Dumb. Forget I said anything. ...Let's just go.
+730 [?] Okay. I think it's time. I can feel it. Everything we've seen, everything you've taught me just by letting me tag along. I'm ready. I'm going to go do it. Find the spot, hang the shingle, open the doors. But I wanted to tell you first, because... because you're the reason I believe it's possible. So tell me true, before I jump. What happens when I do?
+731 [?] Then go build it. And if the world ever comes for it, I'll be there to stand with you.
+732 [?] Build it. I believe in you. Whatever comes.
+733 [?] Don't. Please. It's not worth your life, and it'll cost you that.
+734 [?] That dream was always going to die out here. Don't throw yourself away on it.
+740 [N] You'd come back. For a *school*. For me. Ha-ha! Then it's going to stand. You hear me? It's going to stand, because between the two of us the rotten wasteland doesn't have a prayer. Doors open, lights on, no one turned away, and a friend at the gate if anyone tries. Okay. Okay! Let's finish what we're doing here first. That's our beautiful, wonderful plan.
+741 [N] Then I'll build it, and I'll teach any kid who walks in until my voice gives out, and if it only stands a season, it'll have been the best season this place ever saw. Thank you for believing in it. In me.
+742 [N] You really think so. That it'd just... get eaten alive. Yeah. Maybe you're right, and I've been playing pretend. It's fine. It's fine, I'll... I'll keep it in a drawer, the dream. Take it out sometimes. Doesn't have to be real to be nice to have. ...Let's go.
+743 [N] Yeah. There it is. I knew somebody'd finally say it. Guess it was always gonna be you. Fine. Dream's dead. I'll settle for staying alive. That's what everybody wanted from me all along, isn't it? Let's just go.
+750 [P] Ash... I'm in a bad way. The kind of trouble only caps get me out of, and I'm all out of caps. The girls who work these towns, they... earn. Fast. I'd never ask if I weren't drownin'. ...Would you? Just once.
+751 [N] ...Oh. You're not joking. You're really... You're my oldest friend in the whole world. If it's truly that bad, if it's really you or the coin... then I'd do it. For you. Just this once. But you look at me and be *sure*. Be real sure you're asking me this.
+752 [P] [Let her. You need the caps.]
+753 [P] (No. God, no. Forget I asked. I'll find another way.)
+754 [N] (Come morning she's back before you even wake, and she folds the caps into your hand without counting them, and she smiles at you the way she always has, only there's a new quiet in it now, a door shut soft somewhere behind her eyes.) There. We're okay. We're gonna *be* okay. ...Let's not ever speak of it again. Please. Let's just go back to being us.
+755 [N] No. I did that. Once, when you were going under, and I'd do it again to save your life if it came to it, but don't *ask* me to. Please don't make me the girl you ask for that. I couldn't bear being that to you.
+756 [N] You'd... you'd ask *me* that? Like I'm nothing to you? I've known you my whole life. I taught you your *letters*. And you'd put me out on a corner for pocket coin? ...I thought I knew who you were. Guess that one's on me.
+757 [N] Ha-ha! ...Wait. You're serious. You've got coin *on* you and you'd still ask me that? I don't even know what to say to you.
+758 [N] Okay. Okay. Thank you. Ha... ha. You scared me half to death, you know that? We'll find another way. We always do. You and me, we *always* do. C'mon.
+760 [N] You know what this place needs more than another gun on the wall? Somebody to patch folks up after. I learned out of the Followers' books back in my cell, then on real people who were really bleeding. Give me a room, a cot, and a kettle to boil rags, and I'll keep your people breathing.
+761 [?] It's not much yet. Cot, a curtain, a shelf of what I could scrounge. But it's clean, and clean's half of medicine. Send me the hurt ones. I'll do the rest.
+762 [N] Clinic's open. You need something, for you, for everyone here, or for the books?
+763 [N] Good hands. Steady. Didn't look away from the messy one, either. That's the part they can't teach. Folks'll ask for you by name now.
+764 [N] S'alright. Nobody's good at this the first while. You learn it in blood, everybody does. Watch me a few more rounds. You'll get the feel of it.
+765 [N] *She gives you a modest stack of caps.* Folks pay what they can. Eggs, ammo, caps, a live chicken the once. I turned it all to coin for you. It's not brothel money or card money. But nobody bled wrong for it.
+766 [N] Nothing to hand you yet. Medicine's slow money. You don't get paid 'til folks get sick, and I'd sooner they didn't. Come back in a day or two.
+767 [N] There. Patched *you* up, best a field kit'll manage. Everyone else'll have to wait for a proper table. That's one kit gone. Keep me stocked or I'll be working with lint and a prayer.
+768 [N] There. Everyone, breaks and all. *That's* what the bag's for! Get me another when you can. They don't refill themselves.
+769 [N] I'd patch you in a heartbeat, but I'm cleaned *out*. Get me a first aid kit, a doctor's bag, medical supplies, anything. Put it in my hands and I'll put you back together.
+770 [N] *You hand over the caps.* Now we're *talking*! Real stimpaks, clean needles, antibiotics that aren't half chalk. The fort'll get better care and the books'll show it. Just remember, what I carry on the *road* is still whatever you put in my pack.
+771 [N] Five hundred caps to stock it right, and you're rattling when you walk. Come back when you're flush.
+772 [N] We've got a problem. Something's running through the fort. Fever, the shakes, spreading hand to hand. I can get ahead of it, but I need supplies and I need 'em *now*, or we shut the doors and pray. Your call, and make it quick.
+773 [N] *She works three days straight.* We caught it! Cost us in supplies and I'm dead on my feet, but nobody died and nobody's still sick. That's a win.
+774 [N] *Days later, she finds you.* It burned through before it burned out. We buried four. Might've been fewer if we'd moved faster. I won't forget their faces. See that you don't either.
+775 [N] Got one I can't crack. Belly wound gone bad, fever climbing, and he's slipping. Long shot, past what I've got the hands for alone. You want to try it with me? Might lose him anyway.
+776 [N] He'll live! God knows how, but he'll live. *That's* why I do this. Word of it'll travel. Folks'll come a week's walk knowing this clinic doesn't give up easy.
+777 [N] *She closes his eyes.* We did everything there was. Sometimes the wound's just too far gone before it ever reaches you. Wash up. There's others waiting we *can* help.
+778 [N] Yeah. I'll sit with him so he's not alone at the end. You go on. I've got him.
+779 [N] Fella dragged himself to the door, shot up bad. I don't like his ink. Looks like raider work to me. Could be we save him and he brings his friends back to thank us with knives. Could be he's just a man who's bleeding. I took an oath. What do *you* want to do?
+780 [N] Done. Whatever he is, he walked out breathing 'cause of us. If it comes back on us, it comes back on us. I'd rather answer for saving the wrong man than for turning away the right one.
+781 [N] Your fort, your call. I'll bind him enough he won't die on the doorstep, then send him down the road. I hope you're right about him.
+800 [P] About that clinic of yours...
+801 [P] Set it up. The fort needs a doctor.
+802 [P] Work a shift at the clinic.
+803 [P/Pd] [Take the clinic's earnings.]
+804 [P] Patch us up, would you?
+805 [P] Stock the dispensary properly. (500 caps)
+806 [P] There's something wrong at the clinic.
+807 [P] [Back.]
+808 [P] Get ahead of it. Spend what it takes.
+809 [P] We can't afford it. Shut the doors and pray.
+810 [P] Let's try to save him.
+811 [P] He's too far gone. Let him go easy.
+812 [P] Treat him. An oath's an oath.
+813 [P] Turn him away. I won't risk the fort.
+814 [P] [Back to the clinic.]
+820 [?] Ashley, stay here and run the clinic full-time. The fort needs you more than the road does.
+821 [?] Yeah. Yeah, alright. I've patched you up on the move long enough. A real clinic, four walls, folks who know where to find me when it's bad. I'll be right here. You come back through, you come *see* me, you hear? Don't go a stranger just 'cause I stopped following.
+822 [N] Look who wandered in! Clinic's running good, busy, but the good kind of busy. It's real nice, having you at the door instead of over my shoulder in a firefight. What do you need?
+823 [P] Hang up the coat. Come back on the road with me.
+824 [P] [Take care of yourself, Ash.]
+825 [N] Took you long enough to ask. The place'll keep. I trained 'em right. Let's go. It feels *wrong*, you out there without me to stitch you back together.
+827 [N] Hold still. There, all of you, good as new. This is what the dispensary's *for*. No charge. You built the place. Just try to keep the holes to a minimum out there anyway, would you?
+850 [N] I did a thing! I went and *found* it. My hurting place. There's a settlement half a day out, Dry Wells, dying of thirst and bad luck. Except when I got there... somebody beat me to it.
+851 [P] Then let's go take a look at this Fortuna.
+852 [P] Full bellies behind a wall isn't nothing, Ash. That man's feeding people you couldn't.
+853 [P] Leave it. It's not our fight, and those people aren't asking to be saved.
+854 [N] Yeah. *Yeah!* Just look first. I'm not looking to knock down a thing that's keeping kids alive just 'cause it's not *mine*. If that man's really saving 'em, good, I'll shake his hand and go find another town. But if it's a cage with the bars painted friendly... those are exactly the people I came for. Let's go find out which it is.
+855 [N] I know. I *know*. That's the part that keeps me up. He's got 'em fed, right now, today, and all I've got is a promise and a lot of words. Maybe he's the answer and I'm the fool. But if being fed's the whole story, why's that wall got the gate on the *inside*?
+856 [N] Maybe. Maybe you're right. Who am I to walk in and tell folks their full bellies come with strings? I'm still gonna go have a look. I have to. But I hear you. I won't go blowing anything up over a bad feeling. Promise.
+857 [P] How's the school coming?
+860 [N] The school? Slow. But it's coming. Cot by cot, book by book, kid by kid. One brick. What'd you want to know?
+861 [P] Have you reached out to the actual Followers? For supplies?
+862 [P] Is there any trouble around the school I should know about?
+863 [P] Where do things stand, with Dry Wells, I mean?
+864 [N] I did. I wrote the real Followers of the Apocalypse, the ones I've dreamed about since I was little. And they wrote *back*! They're stretched to breaking, losing their own people out east. But they sent a crate anyway. Medicine, clean needles, three whole *books* on doctoring, and a note that just says, "We can't come. Build it anyway." So I'm gonna!
+865 [N] We've got a problem. The one I was always scared of. Open door, full of children and medicine and no guns. To the wrong sort out here, that's a *prize*, undefended. Somebody's been out past the light two nights running, counting our doors. How do we keep it safe without turning it into the very thing I hate?
+866 [P] Keep the door open. Post a friendly watch, rally the fort. Safe *and* open.
+867 [P] Wall it. Bar it at night. Put guards on the medicine. Safe first.
+868 [P] Don't borrow trouble. Leave it open and hope for the best.
+869 [N] Yeah. *Yeah*, that's it! We don't lock people *out*, we just... stand watch, so nobody has to be afraid to walk in. A couple of the fort's people said they'd take turns. Neighbors minding neighbors. A porch light! I can live with a porch light. Thank you... for not just telling me to brick it up.
+870 [N] *She walls the yard, bars the door and posts a man on the medicine chest.* There. Safe. You know what a kid asked me today? Why the school's got a fence like the Provider's town. I didn't have an answer. I told myself it's different because my heart's in the right place. That's exactly what *he'd* say. Let's not talk about it.
+871 [N] Alright. We leave it open and we trust people. Maybe that's faith and maybe that's me being a coward about a hard call. If I'm wrong, it won't be the books that pay for it. It'll be the little ones. I'll keep a bag packed by the door. Just in case.
+872 [N] Where it stands? You haven't *seen* it yet, not really. Ride out to Fortuna and meet the man himself, the Provider, Harvie. Let him give you the warm speech. Then look past it, at the Ledger he's so proud of and the gate that only opens one way. Then come tell me I'm not crazy.
+873 [N] Now it's about the *people*. There's a girl in there, Nell, and a mother, Hope. Break his hold on them honestly, and it's won. Go on. I'll be here, building.
+874 [N] However it shook out, I heard. Come find me when you've got a minute. I think... I think it's time you and me had the talk about what all this was *for*.
+875 [P] I went through the old Dry Wells schoolhouse outside Harvie's wall. I brought back what was under the collapse.
+876 [N] Oh, you beautiful thing, you went and *looked*! The old schoolhouse, from before Harvie walled the place, and you dug *these* out from under the collapse? Water-swollen and mouse-chewed, but readable. A stack of primers, a battered atlas, and... and a doctor's manual, a real one, with the plates still in it! You can't buy this. Each one of these is a year some kid won't have to learn the hard way. That's a wall of the school right there. A *good* wall. Thank you.
+900 [N] Free, though. They're free. Nell's boy is going to grow up reading, and the gate's open, and that's *real*, that's ours. I just wish it hadn't cost what it cost. I'm a healer. I count it differently than most. So... now I build. And I've got to ask you the question I've been chewing on since the start. When it stands, and the world comes for it, and it will, what happens?
+901 [N] You did it! You did it *without* firing a shot! You let them *see*, and they chose. They walked out of a cage with full bowls in it, just to come out here with us. Ha-ha! Everybody in Dry Wells is at my door asking to learn their letters. Hope's girl called me "teacher" this morning! This is it. So tell me straight, before I hang the shingle for good. What happens when it stands?
+907 [N] You did it! You did it *without* firing a shot! You let them *see*, and they chose. They walked out of a cage with full bowls in it, just to come out here with us. Ha-ha! Everybody in Dry Wells is at my door asking to learn their letters. A little girl from Harvie's yard called me "teacher" this morning! This is it! So tell me straight, before I hang the shingle for good. What happens when it stands?
+908 [N] Free, though. They're free. The gate's open, and that's *real*, that's ours. I just wish it hadn't cost what it cost. I'm a healer. I count it differently than most. So... now I build. And I've got to ask you the question I've been chewing on since the start. When it stands, and the world comes for it, and it will, what happens?
+902 [P] Then go build it. And if the world ever comes for it, I'll be there to stand at the gate beside you.
+903 [P] Build it. It's yours, and I trust it, and you, to stand on your own two feet.
+904 [P] Keep it small. Keep it safe. It's not worth your life, Ash, and it'll cost you that.
+905 [P] Don't fool yourself. Something this open won't last a season out here.
+910 [N] It stands. Kids are learning in it. But you and I both know what we did to keep it standing. I built a fence. I put a bar on the door and a man on the medicine, same as the Provider does it, and I did it for good reasons, which is exactly what everybody says. Tell me it was worth it. Or don't. But tell me something.
+916 [N] It stands. Kids are learning in it. But I know where the caps came from. Nobody out here gives a gift that big without strings, and these came with a gate, and a list of who gets in, and a man to keep the list. You took the smiling man's money. And when I figured it out... I kept the roof. Kids were cold. That part's on me, not you. Tell me it was worth it. Or don't. But tell me something.
+917 [N] It stands. Kids are learning in it. But you and I both know what it cost. You took the smiling man's money, and I figured out where it came from, and I kept it. His caps came with a gate and a list. Then somebody came counting our doors at night, and I built the rest of the fence myself. Bars on the door. A man on the medicine. I did the thing I swore up and down I'd never do, for good reasons, which is exactly what everybody says. Tell me it was worth it. Or don't. But tell me something.
+911 [P] The doors still open for the kids who need them. That's what counts. That's what you keep.
+912 [P] So we make it right. A wall can come down again, one brick at a time, remember?
+913 [P] You built the exact thing you swore you'd never build. Look at it.
+914 [N] Yeah. The kids still learn. I'll hold onto that. It's a compromise wearing the dream's coat. But there are letters being learned under that roof that wouldn't be otherwise. Maybe that's growing up. The shining thing comes out a little tarnished, and you keep it anyway. It'll do. It'll have to. Thank you for not lying to me about it.
+915 [N] Yeah. Yeah! It came up crooked, but crooked's not *done*. I'll teach in it exactly as it is, and every year I'll knock out one more bar, till one day some kid asks why there's a fence and there *isn't* one anymore. Not building it perfect. Building it *better*. One brick. You'll check on me? Make sure I keep pulling them out?
+920 [N] So he kept them. The Provider. They looked at his full plates and warm walls and my hard open road, and they chose the plates, and I can't even blame them. Sometimes the lie's just... comfier. I've still got the dream. I've still got the books. Question is whether I've still got the nerve. So... you tell me. Do I try again? Or was I always just playing pretend?
+921 [P] Build it anyway. Somewhere new, somewhere that'll have you. I'm with you.
+922 [P] Maybe let this one go, Ash. You can't save people who don't want it.
+923 [P] It was always going to end like this. Soft things don't make it out here.
+924 [N] You brought the fort down. I keep seeing it. The clinic, the cots, the books I dug out of that old schoolhouse, under the rubble now. That's where the school was gonna be. That's where it *was*, a little, already. I'm not gonna ask you why. Not today. But a teacher with no school is just a girl with a box of books. Tell me what I'm supposed to do with that.
+925 [N] You gave the fort to the Hanged Man. I heard. Maybe he'll hold it better than any of us could, I don't know. But it's his gate now, and his say-so at it, and a school's gotta belong to the kids who walk in, not to whoever controls the walls. I can't raise it under somebody else's rules. I won't. So where does that leave me?
+926 [N] You sold the fort. To a caravan company. I get it, caps are caps, and folks still get to stay. But I can't plant a school in a warehouse with a man at the gate counting what goes in and what comes out. I just spent all this time hating a place like that. So where does that leave me?
+927 [P] Then don't stop. Teach wherever we bed down for the night. You can teach as we travel, and I'll help.
+928 [P] Maybe it's time to let this one go, Ash.
+929 [N] A school with no walls at all. Ha! Harvie would *hate* that. ...Yeah. Okay. I can teach a kid their letters by a campfire as easy as by a lamp. In the towns we pass through, I'll leave somebody a little smarter than I found 'em. Deal. Let's go.
+931 [N] Yeah. Maybe. I had it all built in my head, you know? Down to the cots. ...It's fine. I'll put it away somewhere and take it out on the bad nights. Let's just go.
+932 [N] You really think so. That it'd just... get eaten alive. Yeah. Maybe you're right, and I've been playing pretend. It's fine. It's fine, I'll... I'll keep it in a drawer, the dream. Take it out sometimes. Doesn't have to be real to be nice to have. ...I've got patients waiting.
+933 [N] Yeah. There it is. I knew somebody'd finally say it. Guess it was always gonna be you. Fine. Dream's dead. I'll settle for staying alive. That's what everybody wanted from me all along, isn't it? ...Go on. I've got work.
+934 [N] They came. Four of them, straight in through the door we left open, while everybody slept. They took the medicine chest, the Followers' crate, all of it. And when one of the little ones woke up and screamed, one of them hit her. She's okay. She's going to be okay. I stitched her myself, and my hands shook so bad I had to stop twice. ...I said it'd be the little ones who paid. I said it, and I left the door open anyway. That's on me, not you.
+935 [N] They came. Four of them, straight in through the door we left open, while everybody slept. They took the books. All the primers, right off the shelves, like they were firewood. And when one of the little ones woke up and screamed, one of them hit her. She's okay. She's going to be okay. I stitched her myself, and my hands shook so bad I had to stop twice. ...I said it'd be the little ones who paid. I said it, and I left the door open anyway. That's on me, not you.
+936 [N] They came. Four of them, straight in through the door we left open, while everybody slept. There wasn't much worth carrying off yet, so they broke what they couldn't take. And when one of the little ones woke up and screamed, one of them hit her. She's okay. She's going to be okay. I stitched her myself, and my hands shook so bad I had to stop twice. ...I said it'd be the little ones who paid. I said it, and I left the door open anyway. That's on me, not you.
+937 [P] I'm sorry, Ash. It was my call too. We'll build it back.
+938 [Pd] Bad men hurt kid. Me sorry, Ash.
+939 [N] Thank you. I needed to hear that from somebody, and I needed it to be you. There's a watch on the door now, two of the fort's people every night, taking turns. I should've done it from the start. Okay. Okay. Let's keep going.
+880 [?] *She catches the old bookworm eyeballing her.* Keep reading, grandpa. I'm a *field medic*. You wink at me one more time and I'll find out fast what's still working under all those wrinkles, and I promise you won't enjoy the exam. *snort* Harmless old goat. ...He *is* well-read, though. Damn it.
+828 [P] Ashley, let's find you a place to settle down and put up your feet.
+829 [N] A door that locks and a bed that doesn't move. God, that sounds good some days. Where've you got in mind?
+830 [P] Fort Abandon: keep the clinic.
+831 [P] My place in Hoover Dam, the Downtown house.
+832 [P] The fancy pad up on the Rim.
+833 [P] [On second thought, stay on the road with me.]
+834 [N] The fort it is. I'll get the clinic squared away. You come see me, okay?
+835 [N] The Downtown place? Ha-ha! Honest little house. That suits me fine. I'll keep the kettle on. Go on, I know the way.
+836 [N] Up on the Rim? *whistle* Look at us, moving up in the world. Alright, I'll settle in. Don't be a stranger.
+837 [N] You don't own a place like that yet, boss. Get one and I'll happily move in.
+930 [?] I read what your file says you are. I knew you back when we were kids sneaking past the cell wardens. I know who you are under all that. Let the others read your record. I'll keep reading *you*. You're still my friend.
+906 [Pd] Okay. Bye.
+940 [?] After my mom was gone, neither of us had anybody but each other. Just us and whatever we could lift off the supply carts. People say orphan like it's a hole in you. It never was. We just built the family part ourselves, out of spare wire and bad jokes.
+941 [?] You had folks. You had a room. A whole room, with a door, all to yourself. I shared a bunk with two other girls and one of them *grinded her teeth*. I haven't forgiven you and I'm not going to.
+942 [?] I still think about your brothers and sisters, you know. Whether any of them got out, or if the fence got them like it got most. If you ever go looking, and don't tell me you won't, I'm coming with you. That's not a question.
+943 [?] Ha! Your table. I ate at your table twice and both times I came away hungrier than I sat down, because there were nine of you and one pot. And all of you counted heads before you counted spoons. That's where you learned to work a crowd. Don't pretend it was charm.
+944 [?] You turned up at the wire half-wild, with dirt in your hair and no idea what a ration card was. Everyone in here figured you wouldn't last the winter. I taught you the fence and you taught me which things out there are worth eating. Best trade I ever made.
+945 [?] I was there after. I remember what you were like for that whole first year, and I remember the exact day you started looking at the horizon instead of the floor. You never told me their names. You don't have to. But I'd listen, if the day ever comes you want to say them.
+12240 [P] Actually, what do you make of a few things, Ash?
+12241 [N] Ooh. Opinions. My favorite thing. Go on, then. Ask.
+12242 [P] The people we travel with.
+12243 [P] What do you think we're really doing out here?
+12244 [P] What do you make of this place?
+12245 [P] And what do you make of me?
+12246 [P] So what do *you* want out of all this, Ash?
+12247 [P] Never mind.
+12248 [N] Which one? I've got thoughts on all of them.
+12249 [Pd] Ashley. Head full of think. You got some?
+12250 [Pd] Bye, Ash.
+12261 [P] That gunslinger. Mark.
+12262 [P] ...him. The one in the noose getup.
+12263 [P] Alexandra. Your bounty hunter.
+12264 [P] Bear. The big fella.
+12081 [?] Lately I don't always know who I'm looking at. You scared me back there. I keep hoping the person I grew up with is still in there somewhere.
+12082 [?] You? You're the reason I got out of Tibbets with all my teeth. I trust you more than anybody breathing. Don't let it go to your head.
+12083 [?] You're the best thing the wasteland ever handed me, and I've said so stone sober. Wherever you're walking, I'm already packed.
+12113 [?] Why do you care right this second? Fine. I want to build something. A clinic. A school. Somewhere kids don't have to learn the fence just to eat. Feels stupid saying it to you like this.
+12114 [?] Me? I want to fix people. Not shoot them. Fix them. The way the Followers do it, with books and clean water instead of bullets. Laugh if you like. I've seen it work.
+12115 [?] I'm going to open a school one day. Real books, real medicine, and a door that stays open to anybody who walks up to it. And you're going to help me, because you always said you would, and because you want it too. Don't pretend you don't.
+13609 [?] We got out of Tibbets. I keep waiting for the part where we work out what that was for. So far it looks a lot like walking and getting shot at.
+13610 [?] Any day outside those walls I count as a win. No count bell, no gray paste. Whatever we're doing out here, I can patch people up while we do it. That's plenty of plan for me.

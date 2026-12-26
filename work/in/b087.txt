@@ -1,0 +1,377 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Arcade=Аркад; Arch=Арка; Back=Назад; Can=Банка; Catherine=Кэтрин; Don't=Не пасс; Draw=Замена; Ghost=Призрак; Good=Хорош; Mark Gannon=Марк Гэннон; Mark=Марк; Navarro=Наварро; People=Люди; Stand=Стойка; Still=Самогонный аппарат; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### hdmark | Mark = Марк | пол по прототипу: м
+100 [D] You see a tall man with a friendly grin.
+101 [D] You see Mark.
+200 [?] It didn't have to come to this,
+201 [?] I'm a professional at this,
+202 [?] Ugh... got to keep it together...
+203 [?] ...for Arcade.
+205 [+/F] It's an old lie, Arcade. Canis caninam non est.
+206 [F] Hmm, where did Mark go?
+230 [N] Are you coming or going?
+231 [P] I'm heading into the Dam.
+232 [P] I'm heading out into the wasteland.
+260 [N] Watch your back. The Dam is no place for honest folks. Take what you need from them and leave their city behind. That's my advice.
+261 [P] [END]
+281 [P] [You know the shape of a lie before it's finished.] That easy story about caravan work, it's a story, Mark. Somebody built you, and they built you the expensive way. Drop the drifter act; I already know it's an act.
+282 [N] Old militia habits, partner. Enrique and Tom, back home, they were sticklers. You watch people too close for my comfort. That's a useful thing in a friend. A dangerous one, otherwise.
+290 [N] Good choice. I arrived at Hoover Dam with a caravan just over a week ago. They claimed there was civilization here, and they were right to an extent. That's why I'm leaving this place as soon as possible.
+291 [P] It sounds like you've had a rough time here.
+292 [P] What happened?
+293 [P] I'll remember that. See you around.
+294 [P] I'm looking for traveling partners. Are you interested?
+320 [N] Well, soft beds. I can appreciate that. I thought I'd be glad to see some law and order, some military discipline. But when I saw it on the horizon, all that aluminum and makeshift walls clinging to the edge of the Old World concrete... Maybe I've been wandering the wasteland for too long.
+350 [N] Not much. Bought some fresh ammunition and asked a few questions. Didn't go over well with the "civilized" types. Maybe I asked the wrong kind of questions.
+380 [N] Take care now.
+410 [N] I'm interested in a traveling partner, but not an entourage. Maybe come find me once you've lost the dead weight.
+411 [N] You don't seem like someone I would travel with. Sorry.
+412 [N] The world will be a better place once I get rid of you.
+440 [N] Travel with you? Huh. I guess, given what you are, you'd be able to access places others can't. Irradiated places. Old World places. You understand?
+441 [P] [CONTINUE]
+470 [N] Can't say I mind the sound of that. Traveling alone gets rough - nobody to keep watch while you're sleeping. And a man who comes walking into Hoover Dam out of the desert... well, I'd say you're probably qualified to watch my back.
+471 [N] Can't say I mind the sound of that. Traveling alone gets rough - nobody to keep watch while you're sleeping. And a woman who comes walking into Hoover Dam out of the desert... well, I'd say you're probably qualified to watch my back.
+500 [N] Name's Mark. I don't like liars, murdering raider scum, or assholes who sit behind a desk and let other people do the work for them. I don't share my ration packs, and I don't want to get drunk with you. Apart from that... well, I'm not such a bad guy once you get to know me. I watch out for the people I'm working with.
+530 [N] When things get rough, I'm handy with a rifle. Pistols, combat shotguns. If it has a trigger, it'll fit my shoulder just fine.
+560 [N] As for what I'm after... well, I'm interested in exploring some of those Old World caches I've heard so much about. Abandoned fortifications, military installations. Dark, deep, and dangerous. The kind of place where a couple of sharp-eyed treasure hunters might be able to make their fortune.
+561 [+/P] . Pleasure to meet you, Mark.
+562 [P] Old World caches, huh? Just wait until you hear about the old prison swarming with lunatic robots.
+563 [P] How about energy weapons? Laser, plasma?
+564 [P] Actually, I've changed my mind. It's better if we go our separate ways.
+590 [+/N] . The pleasure's all mine. Anyhow, it's time we hit the road, I think. You know, I'm actually looking forward to this.
+591 [P] And I think I'm looking forward to this too. Let's go, Mark.
+592 [P] Sure, whatever.
+620 [N] Prison? Mister, I would surely like to hear that story while we're on the road. And maybe even visit it myself if we get the chance.
+621 [N] Prison? Miss, I would surely like to hear that story while we're on the road. And maybe even visit it myself if we get the chance.
+622 [P] Come on, then - let's be on our way.
+650 [N] After you. And maybe once we're on the move, I can hear your story for myself.
+680 [N] Well, I can't say I've had much experience with that sort of technology. But if it has a stock, a barrel, and you point it at somebody when you want them dead, I should be able to get the hang of it all right.
+681 [P] Sounds like you'll be useful. Shall we go, then?
+710 [N] Alright, if you say so. But I won't stick around here forever. We've got a lot of ground to cover.
+740 [N] Back again, huh? I was just about to head out myself.
+770 [N] Sorry, kiddo, move along. I don't have time to play nursemaid. [Under his breath.] This is what radiation does to their brains out here...
+771 [Pd] Hungh..
+800 [+/N] You're not much of a shooter, are you,
+802 [P] What do you mean?
+803 [P] I get by all right.
+830 [N] I can see it in your eyes every time you pick up a gun. You hold it like it's about to go off, then you stow it away in your pack and sell it to the first trader we come across.
+831 [P] Well, maybe it *is* about to go off.
+832 [P] I don't hear you complaining when we take in more caps.
+833 [P] All right, point taken. What do you suggest?
+860 [N] [Mark sets some empty ration tins on the ground a little way away.] Let's do a little shooting practice. Right here, right now.
+861 [P] I really don't think we have time for this now.
+862 [P] OK. Just... stand behind me, yeah?
+863 [P] Shouldn't they be closer?
+890 [N] Aim down the sight. That's it. Now, be prepared for the recoil. And...don't flinch when you squeeze the trigger. Just let it come naturally...
+920 [N] [After a few ricochets, you hit the tins three, four times in quick succession. Your shooting skills have improved.]
+921 [P] Thanks, Mark. That was a great help.
+922 [P] Nothing to it.
+923 [P] What's the deal with these ration packs, anyway? They look brand new. Where did you get them?
+950 [N] You're a good student. Well, let's pick up some more ammunition, and maybe we'll do this again sometime, huh?
+980 [N] I found them out west in a little NCR town. There's a trader named Arch who had them. I don't know where he found them, but they're nice, aren't they?
+1010 [N] Come on. We shouldn't stay in one place for too long.
+1040 [N] Well, suit yourself. Just remember that talking won't always get you out of trouble.
+1070 [N] Well, suit yourself. Just remember that fighting won't always solve your problems.
+1100 [N] Some problems can't be solved with a knife, partner. But okay.
+1130 [+/N] Hey,
+1131 [+/N] , who do you think is quicker on the draw? You or me?
+1132 [P] I'd say you have the edge.
+1133 [P] Not even a contest, old man. My barrel's smoking by the time your arthritic fingers are closing around the stock.
+1134 [P] You're a good shot, no doubt about it. I've always wondered, who taught you to fight like that? It's impressive. I haven't seen many others in the wastes with those kinds of skills.
+1160 [N] Maybe we should have a stand-off someday, once all of this is over. Find a pair of water pistols and face each other down. The first one with a wet chest dies. But don't worry, I'll go easy on you.
+1190 [N] Anyway.
+1220 [N] Who, uh, taught me? Partner, I could ask you the same question. We're self-taught gunslingers, the both of us. The first time you shoot a man dead, it's to save your own life. You keep on killing, you keep on surviving. And you get better at both.
+1250 [N] Until maybe one day you come up against someone who's better at killing, someone who's better at being the one who walks away.
+1251 [P] That's a good time to have a friend by your side who's just as quick on the draw, then.
+1252 [P] Not me, partner. I intend to live forever.
+1253 [P] That's not exactly what I meant. It's the way you move, how you hold your gun. Very precise, almost robotic. It's like you've been trained.
+1280 [+/N] True enough. If you ever see me facing a man who's more than my equal,
+1281 [+/N] , heroically staring him down like one of those cowboys from Old America, facing my own death with quiet courage and dignity... well, you're welcome to shoot him in the back of the head before he has a chance to take me down.
+1310 [N] Well, that's something we all hope for, isn't it? No matter how deluded or wrong it may be.
+1340 [N] What I'm afraid of is being left out in the desert or some Old World hellhole, unburied, unmourned, left for the mutated scorpions or the coyotes... That's why if I ever face someone who's more than a match for me, I hope they have the decency to dig me a grave and leave a marker. "Here lies a man."
+1370 [N] This conversation got maudlin fast. Come on, partner. Let's keep moving.
+1400 [N] Trained? No, sir, no formal training to speak of. I mean, we had a militia back home, a couple of old boys who gave us some marching orders. In a sense, you could say Enrique and Tom provided us with some training, though it's surprising how much it helped us in the end.
+1401 [N] Trained? No, ma'am, no formal training to speak of. I mean, we had a militia back home, a couple of old boys who gave us some marching orders. In a sense, you could say Enrique and Tom provided us with some training, though it's surprising how much it helped us in the end.
+1430 [N] Hold on, you're injured.
+1431 [P] I've had worse. Let's get to the next town and find a doctor.
+1432 [P] Give me a moment to rest- Aarhgh! And I'll be fine.
+1433 [P] [Grin bloodily at him.]
+1460 [N] Sit down for a moment. I have some Med-X and bandages in my satchel. Don't squirm like that, damn it.
+1461 [P] I don't like needles, that's all.
+1462 [P] Are you really qualified to perform first aid, Mark?
+1490 [N] My wife is a doctor. She taught me a few things. Although she never lets me assist her, claiming my fingers are too clumsy. That was just a joke - no need to scowl at me like that.
+1520 [N] That's how I met her. I was fighting with some other lads when I was sixteen. One of them got a good hit above my eye, right here - you can still see the scar. She rushed out of the infirmary with a first aid kit and jabbed a stimpak right into my arm. It hurt worse than the punch, but I could see the fear in her eyes, her steady hand, and her trembling lip. I knew right then that she loved me.
+1521 [P] Where is she now?
+1522 [P] If you're done fucking reminiscing, I think I'm about to bleed out here...
+1550 [N] She's back home, to the west. Hopefully waiting for me. She didn't want me to come out this way, thinking no good could come of it. Then there's our little boy. We had our first real argument about it. But duty called, and they needed to be taken care of.
+1551 [P] You should go back to her, Mark.
+1552 [P] You have a son?
+1580 [N] I will. There's nothing I want more. Just need to finish our business here first.
+1610 [N] He'll be two years old next month. Catherine insists on teaching him herself - languages, sciences, history. She has it all planned out. I think she's worried I'll raise him to be like me, all rough edges and no learning.
+1640 [N] She doesn't need to worry. I'll be proud of him. I may not turn out to be the best father, but I can do that much... as long as I make it back, anyway.
+1670 [N] Almost done. Hold still now - this might sting...
+1700 [N] Sorry, sorry. Okay, here we go. Hold still now...
+1730 [N] There, you're already looking better. Let's get you back on your feet.
+1760 [N] Listen, I just want to make sure we're on the same page here. Are we going after Presper, no matter what? We're taking him out, no matter the obstacles.
+1761 [P] Well, it's that or die. I don't see any other choice.
+1762 [P] Of course, we're going after him.
+1763 [P] Why are you so concerned about him? I'm the one he tried to kill, not you.
+1790 [N] Sweetest words I could ever hear. So let's get to it, partner. We have a long way to go before we face that bastard.
+1820 [+/N] Why am I so concerned? Shit,
+1821 [+/N] , we all have people we care about down here. Don't you think about them?
+1850 [N] Do you really think Presper will wait around while you're wandering across the wastes, fixing broken junk and trading gecko skins? We need to move faster if we want to catch up to him. Otherwise, we'll lose him.
+1880 [N] I... you're right. Let's keep moving forward, at least.
+1910 [N] Have you ever witnessed anything like that? When the old robot blew itself up? Have you ever seen such a sight before?
+1911 [P] I was too busy running to pay much attention.
+1912 [P] It was quite something. For a moment, I thought we wouldn't make it out of there alive.
+1940 [N] The intense heat and the blinding light, it felt like the sun had fallen to earth.
+1970 [N] The Old World, the Old America, held that power in its hands for centuries and chose not to use it. That's true strength, you know. That's real strength.
+1971 [P] But in the end, they did use it.
+1972 [P] Human nature doesn't change. Once they possessed that power, it was only a matter of time before someone pressed the button.
+1973 [P] Are you suggesting I should go scout for nuclear bombs to add to my collection?
+2000 [N] Yeah, well... sometimes extreme measures are the only ones left. You probably understand that better than anyone, partner. Let's keep going...
+2030 [N] Ha, ha. No, I... knowing my luck, I'd probably blow myself up and create more of those damn six-feet scorpions.
+2060 [N] Anything on your mind, partner?
+2061 [P] Can I ask you a few questions, Mark?
+2062 [?] Can you show me your best weapon next time we're in combat?
+2063 [?] I'd like us to stand closer together during our travels.
+2064 [?] Stay here for now.
+2065 [?] Nothing, just making sure you're still with me.
+2090 [N] Sure, what's on your mind?
+2091 [P] Who are you really, Mark?
+2092 [P] Do you have any issues with what I am?
+2093 [P] Where are you from, Mark?
+2094 [P] Any thoughts on what we should be doing?
+2095 [P] Tell me a little about yourself.
+2096 [P] Why don't you drink? Is it a religious thing?
+2097 [P] You seemed startled by that deathclaw. Hadn't you heard of them before? I thought everyone in the wastes knew about them.
+2098 [P] Never mind. Let's keep moving.
+2120 [N] I, uh... what was that?
+2121 [P] You know what? Never mind.
+2122 [P] Come on, let's be honest with each other. I can tell you're not just an ordinary wasteland mercenary. Your skills and knowledge give it away. You're highly trained, probably by some kind of military organization. Your eyes light up every time we enter some Old World nuclear site. I want to know more about your background and who you really are.
+2123 [P] Funny thing about traveling together. You start noticing the little details, like the way you hesitate when you're not being entirely truthful. You're more than just a wasteland hick.
+2150 [N] I... all right, fine. Come on, then.
+2180 [+/N] Listen,
+2181 [+/N] , I, uh, I don't know what you're talking about. But one thing's clear to me: if we can't trust each other, this partnership won't work. So if you're going to keep playing games, maybe it's best we part ways right now.
+2182 [P] Hold on. We're not going anywhere until we have an honest conversation.
+2183 [P] Fine, go ahead and leave. But if I see you following me, it won't end well for you.
+2210 [+/N] Damn it. I didn't expect it to come to this,
+2240 [N] [Mark shoulders his pack and walks away without another word.]
+2270 [N] A problem with... Does it seem that way?
+2271 [P] Yeah, it's pretty obvious. You may not say anything, but I can tell.
+2272 [P] Sometimes you flinch, like you're uncomfortable.
+2300 [N] I didn't mean to offend. Look, the fallout and the FEV got into everybody out here. You just wear yours on the outside. The rest of us hide it under a haircut.
+2301 [P] That's an interesting perspective - everything being mutated.
+2302 [P] I'm not ashamed of what I am, Mark.
+2303 [P] Considering how long you've lived in the wasteland, I'm surprised you haven't encountered more ghouls and super mutants.
+2330 [N] I guess I'm a philosopher at heart.
+2360 [N] Come on, now. I promise I'll be more considerate. I'll try to adjust my behavior around you.
+2390 [N] And you shouldn't be. You are who you are, and it's not your fault. You bear the marks of the War, and there's no escaping that reality.
+2420 [N] Well, uh, you know, where I come from, there weren't many people like you. The village elders didn't take kindly to your kind, so it's still something I'm adjusting to in my own way.
+2450 [N] Me? Oh, I come from a small village up in the hills to the west. It's a humble and rather unremarkable place, much like any other you'd find around here.
+2480 [N] We need to finish that rocket, and fast. Presper is up there, mocking us.
+2510 [N] We must find a way to stop that old man. It's hard to say how much time we have left.
+2540 [N] We should explore and discover Old World locations. That's our best bet for securing resources.
+2570 [N] Me? Nothing worth telling, partner. Strict father, learned the pistol young, left home.
+2600 [N] Expected a grand story? Sorry, kiddo. Some of us just eat, sleep, clean the rifle and do it again tomorrow.
+2630 [N] Of course, considering you were imprisoned by an Old World robot and then thrust into the wilderness, I can understand why you might think everyone has a similar tale to tell.
+2660 [N] No, I'm not one of those New Canaanites, if that's what you're thinking. I simply choose not to drink. I've witnessed firsthand what it can do to a person. It slows you down, makes you foolish, and encourages words best left unsaid.
+2690 [N] My father used to drink back home, and those were unpleasant days, to say the least. So, you go ahead and enjoy yourself, but I'll stay sober, thank you very much.
+2720 [N] Hm? Oh, ah, no. You know how it is. I had heard of them, sure... but I wasn't prepared for it. When it came charging at us like that... it felt like something out of a nightmare, like a creature from the depths of hell.
+2750 [N] Look, I'm sorry. I didn't mean to react like that. It won't happen again, I promise.
+2780 [?] I'd be glad to help, as long as we're not wasting precious bullets on cave rats.
+2810 [?] All right, sounds good.
+2811 [?] Stick close and cover my back.
+2812 [?] Maintain some distance. We'll be more effective if we spread out.
+2840 [?] Understood.
+2870 [?] Right here? Okay, I'll set up camp for now.
+2900 [+/N] Hold on,
+2901 [+/N] . You're not getting on this rocket.
+2902 [P] What's your plan?
+2903 [P] Mark? I almost didn't recognize you in that armor.
+2930 [N] There's no need for things to turn ugly. Just stay back and don't interfere, and I won't harm you.
+2931 [P] After all we've been through, you're turning against me? You're going to let Presper win?
+2932 [P] All right. You have the gun. You're in charge. What's the next move?
+2933 [P] So, you're finally showing your true colors. Who are you really, Mark? Is that even your real name?
+2934 [P] Do you honestly think you can take me down with that rifle before I wrap my hands around your throat?
+2960 [N] I won't let Presper succeed, don't worry. But once he's gone, the Enclave will take control of B.O.M.B-001. Its missile arsenal will be the spark to reignite the United States of America - the fire that purges the wasteland.
+2990 [N] I'm truly sorry about this. When we first met, I thought you could help me get closer to Presper, maybe uncover his plans. But I never expected you to make it this far. I never imagined a mutant could be so resilient, so cunning.
+2991 [P] At least I'm smarter than you. I've installed a fail-safe in the rocket's launch sequence activator. It requires a password, one I personally chose. And if someone enters the wrong password... the engine fuel will detonate.
+2992 [P] What do you mean by "a mutant"?
+2993 [P] Mark, you have a son. Think about him. Don't do this.
+2994 [P] I'm sorry, Mark. I don't want to harm you, but you're leaving me no choice.
+2995 [P] You'll be even more impressed in a few seconds when you're lying there, bleeding and in excruciating pain. I'll step into my rocket-ship and soar away, leaving you behind.
+3020 [N] I... uh... oh.
+3021 [P] You're not going anywhere, Mark. The only person boarding that rocket is me. Stand down.
+3050 [+/N] Give me the password,
+3051 [+/N] . I'm... I'm only asking once. Time is running out. Please give me the password.
+3052 [P] I refuse.
+3053 [P] Suck. My. Dick.
+3054 [P] You can go fuck yourself, Mark.
+3080 [N] GIVE ME THE FUCKING PASSWORD!
+3081 [P] Why don't you try and take it from me?
+3082 [P] You know I can't do that.
+3110 [N] Then you leave me no choice. I'll *make* you give it to me.
+3140 [N] You're a mutant, infected. The bacteria, the diseases, the FEV, radiation, the New Plague - they've consumed you. You're not human anymore, and you don't even know it. You've become a half-creature, bearing the sickness of the New World on your shoulders, limping into the darkness propelled by nothing more than blind instinct.
+3141 [P] And you aren't? You've been breathing the same air as me.
+3142 [P] So, your solution is to wipe us out? The infected, the impure? Do you honestly believe we deserve that fate? Mark, you've walked among these people. You've seen their struggles. Don't some of them deserve to live?
+3143 [P] I don't think you can be persuaded out of your beliefs. Well, neither can I. Go for your gun, you treacherous bastard.
+3170 [N] I understand. When I volunteered, I knew there wouldn't be a place for me in the new America. I've willingly exposed myself to the dangers of the wasteland, breathed in the tainted air. But it doesn't matter. My son and wife will be there. I've saved them.
+3200 [N] I'm doing this for my son. I want him to grow up somewhere the neighbors don't shoot each other over a canteen. This isn't what America was supposed to be. We're the last ones who remember that.
+3230 [N] No. My son deserves more than to live in the faded remnants of the Old World. He deserves safety, comfort, and a sense of purpose. He deserves America.
+3231 [P] Do you think he'd want his father to be a murderer? Do you think he would thank you for giving him America, knowing the price that was paid in innocent lives?
+3232 [P] Your son will grow up without a father, Mark. That's a promise.
+3260 [+/N] Enough,
+3261 [+/N] . Do you think I can't see through your manipulative tactics? Your words won't get you out of this. Not this time.
+3290 [N] Of course, I regret what's about to happen. It's terrible, but it's necessary. It's a wound that must be cauterized. If we are to rebuild America, sacrifices must be made, even the lives of mutants and the infected. We must cleanse the world of the stain left by the War in every aspect.
+3291 [P] That's utter bullshit, Mark. You don't even believe it yourself. You've seen the people out here, and I'm willing to bet they're just like your family back home. Sometimes scared, sometimes selfish, but they are rebuilding with what they have, and they deserve a chance.
+3292 [P] If you truly believe in this new world, Mark, then you must see that it can't be built on the deaths of innocent people. Do you think you can start fresh? Your America will be born in blood, and it will never be free of that stain.
+3293 [P] Once I considered you a friend, Mark. Now, you're just another fool with a gun, and you're standing in my way. Draw.
+3320 [N] You don't understand. If you could have witnessed it yourself - the grand oil rig, vertibirds circling, the speakers playing the old songs, the cheers of the crowd. And then Richardson spoke... he spoke of the glory of the old flags, the old ways, the proud pine forests and the cities of steel and glass...
+3350 [N] ...but when we set foot on dry land, all we found was ashes, darkness, and fire. America had abandoned us.
+3351 [P] That was a dream, Mark. It was always a dream. Presper let himself be consumed by it, and now he's forgotten the lesson of what happened to America. He plans to set off the bombs again, and the world will be consumed by flames once more. Unless you let me stop him.
+3380 [N] I... I...
+3410 [+/N] "...thus be it ever, when free men shall stand between their loved home and the war's desolation." You win,
+3411 [+/N] . The rocket is yours. Take it while you can. Find Presper and stop him. I just hope... did you hear that?
+3412 [P] Vertibird engine. Someone's outside.
+3413 [P] Fuck! Presper's men must've found us.
+3440 [+/N] Get in the rocket,
+3441 [+/N] . Hurry. I'll create a defensive line at the doors and hold them off there. They won't reach you before it launches... I promise.
+3442 [P] You can still come with me, Mark. I could use your help.
+3443 [P] Are you sure about this?
+3444 [P] All right. Take charge, Sergeant.
+3445 [P] Make those bastards bleed, Mark.
+3470 [N] I won't go home without B.O.M.B. And since I'm letting you take the rocket... well, that means I won't be going home. It's better if I end it here.
+3500 [N] In parting, let me say that it has been a true honor and privilege to serve alongside you.
+3501 [P] Likewise.
+3502 [P] And a hell of a lot of fun, too.
+3503 [P] Enough with the sentimental stuff. I'll see you again soon.
+3530 [N] Yeah. Yeah, it certainly has been.
+3560 [N] Perhaps so.
+3590 [+/N] Thanks,
+3591 [+/N] . Thanks for talking your way out of it.
+3620 [N] No! DON'T DO IT!
+3650 [N] Now I'll get in the rocket, and you stay right here without trying anything funny.
+3680 [N] The first rule they taught us in training: Make sure your lie contains enough truth to be believable. My name is Sergeant Mark Gannon, from Navarro.
+3710 [+/N] . Don't do it.
+3711 [P] Let's find out. Try to kill me if you can, you son of a bitch.
+3740 [N] Go ahead, get inside. There's no time for long goodbyes.
+9750 [N] Finally.
+9900 [N] I'm good.
+9910 [N] I'll be OK.
+9915 [N] Ugh.
+9920 [N] Hmm.
+9921 [F] Watch the spacing, partner. You crowd a man's firing lane, you get a man's mistake.
+9922 [F] Easy. I don't shove my own. Do me the same courtesy.
+9923 [F] Mind the elbows. We're on the same side of this line.
+9930 [N] I'll see you later then.
+9940 [N] I hope you have a damn plan.
+9950 [N] Sure.
+9985 [N] This is what I have.
+9840 [N] I hope you have a plan.
+9841 [N] I'm good with firearms. Standard ammunition or energy cells. And I know how to handle cold weapons too.
+9001 [F] So this is where they locked you up? Bet this place must have been really something, in the old days.
+9003 [F] This is it. This is what we've been waiting for, a real Old World remnant. Goddamn!
+9004 [F] Something happened here. The ground is... black. Like tar. Mind where you step.
+9005 [F] Oh, Lord. They kept it alive. Somehow, they kept it all alive. I... I can't believe it.
+9006 [F] I heard about this place. Apparently they keep the old ways alive here. We'll... we'll see.
+9007 [F] [Gannon glances back and forth at the gleaming bunker. He seems to be memorizing the layout.]
+9014 [F] Let's not stay long. This ghoul shit might be catching.
+9002 [F] [Gannon whistles to himself and kneels to scrape the moss off the shattered hull.]
+9008 [F] You go ahead. I'll wait out here.
+9009 [F] No, thank you.
+9012 [F] Come on. I've got a damn bad feeling about this place. Let's get out of here.
+9015 [F] ...when Johnny comes marching home, hurrah, hurrah...
+9016 [F] ...John Brown's body lies a-mouldering in the grave... but his soul, it marches on...
+9017 [F] [Gannon nods to you, raising a finger to his lips in silence.]
+9010 [?] Holy shit... what the fuck is that? WHAT THE FUCK IS THAT?
+9011 [?] Ugh. Disgusting things.
+9013 [?] Goddamn animals! We'll put you down.
+9018 [?] Stay there, partner - I'll try and draw their fire.
+9019 [?] Get down, partner! I'll cover you!
+9020 [F] Ugh... damn, they got me! Not too bad, though...
+9021 [?] Come on, man... ugh... can't lie down and sleep just now...
+9022 [?] For Arcade.
+9023 [?] Come on, partner! They've got us outgunned.
+9024 [?] One down.
+9025 [?] Next.
+9026 [?] Good work, there, partner - now, let's finish this!
+9027 [?] Couldn't have done it better myself.
+9028 [?] They've got me pinned down here, partner - lend us a damn hand here?
+9029 [?] Could... *cough*... could use some back-up here, partner!
+9030 [?] Piece of cake.
+4000 [N] Partner... I'm married. My wife's back west. Catherine, a doctor. Patches people up better than I break them. And a boy, Arcade. He'll be two next month. I'm telling you because I noticed I didn't want to keep it from you. Which tells me something. Let's keep it friendly and leave it there.
+4001 [N] Yeah. All right. It landed. It's been landing for weeks, and pretending otherwise was sloppy of me. I don't know how to do this and stay the man I think I am. I'm going to try anyway. Go slow with me, partner.
+4002 [N] Ask me another day. Or don't. I surely don't know which one I'm hoping for, and that scares me worse than a deathclaw.
+4004 [N] I've run it every way it runs. She's behind a wall I signed my own name to, and I'll love her from this side of it till I stop breathing. That doesn't come off, and you should know it. But I'm not dead, and I'm done marching like I am. So. If you were still asking... ask.
+4044 [N] Her part, plainly. I love Catherine. Present tense. She knew what I signed and let me sign it, and now she lives a widow's life behind a wall I can't cross. The night before Bloomfield I wrote her a goodbye. It's sealed in my kit and can never be sent. If you need me to say she's nothing, I can't, and you wouldn't want the man who could. If you can marry a soldier with a sealed letter and a coin for a boy he'll never see grown... ask me back. I'm yours.
+4626 [P] I'm asking, Mark. Same question. It hasn't moved.
+4627 [P] And your wife, Mark? Say her part out loud first. Then we'll see about rings.
+4010 [N] Off the clock. All right. I can do off the clock. Where to?
+4011 [N] You know what I've noticed? "Off the clock" has become my favorite duty station. Don't tell my work ethic. Where to?
+4012 [N] (You name it, and he goes still. Then, slowly, he finishes the verse, off-key in three places, and holds the last note anyway.) My mother sang that one. That's all you get tonight, partner. Request line's open Thursdays.
+4013 [N] (The lesson is all business: stance, breath, a trigger squeezed slow. His hands settle over yours on the frame, far too practiced for a hired gun. You say so. The hands don't move.) Somebody drilled me young, is all. You shoot like you mean it. I'd have hated to be trained against you. I'd have hated to be anything against you.
+4014 [N] (You ask for all of it, and you get a story: a farm out west, caravan work, a string of bad towns with worse luck. It's smooth. Too smooth. But two beats ring true: a wife, "a doctor; I made work for her and she forgave it," and the boy, Arcade, "two next month, and already bossing his mother." He speaks of them in a careful past tense that doesn't fit a living family.) You talk about them like they're dead, Mark. (He checks the horizon again.) Do I. ...Anyway. That's the tour. Come on, partner. Keep walking.
+4015 [N] (You take the midnight watch beside him and say nothing. For the first hour he keeps glancing over. By the third he's just a man beside you under the big cold sky, shoulder a half-inch from yours.) This. People pay caps for chems that don't do what this does.
+4020 [N] There's... yeah. There's something. It's been sitting behind my teeth a while. Not yet. Not because you haven't earned it. Because I haven't figured out how to say it and still be standing here after. When this job's done, you get all of it. I swear it on the only thing I've got that's true. You'll know what that is when I tell you.
+4030 [N] Here it is, then. All of it. Sergeant Mark Gannon, Enclave remnant, out of Navarro. Sent east two years ago to find B.O.M.B.-001, a satellite that can burn the world twice over. The drifter with a rifle, Hoover Dam, this crew... that was the approach. You were the approach. // Now the part I buried deepest. My wife and my son are alive. Their safe, clean place in the new America was the price of a one-way job. I breathed this air, so I can never stand next to them again. A ghost by contract. I signed anyway, for Arcade. // Behind that door I was supposed to send the signal. I didn't. First order I've ever disobeyed. If I go silent, the deal that shelters them may not hold. I may have just spent my son's future on you. // And the last of it. I love Catherine. Still. And I chose you. I'll stand here while you decide what that makes me.
+4031 [N] All of me, then. Ghost and all. Let's go meet my old friends. They're about to learn how a burned man shoots when he's got something to live for. Together. That word's going to take practice. I like it.
+4032 [N] Understood. I know what a liar's word is worth, but the miles were true. All of them. (He shoulders his rifle and walks off, and doesn't look back.)
+4040 [N] What happens now. (He digs into the breast pocket he's slapped flat a hundred times when you asked what was in it, and comes out with a ring. Plain metal, wire-wrapped, made by hand on watch while you slept.) Been carrying this a while. Before the truth, I know. A liar building a ring. There's a question you're owed first, and I'd think less of us both if you didn't ask it.
+4041 [N] Ha! Terms accepted. (He takes your hand and slides the ring on with the care of a man defusing something, which, fair.) Then here's my vow, and it's all I've got. Mark Gannon, sergeant, formerly of everything I'm done with. Two loves in one life. One behind a wall I built myself, and one standing in front of me. This ring is the allegiance I get to keep. I love you. First thing I ever said with nothing held back.
+4042 [N] (Camp that night is one bedroll and a rifle standing watch by itself for once. He is exactly as thorough off the clock as on it, and a lot less regulation. Afterward you lie in the crook of his arm while he names the constellations wrong, all of them, on purpose, waiting to see how long before you object. In the morning the ring is warm on your finger and he's already made coffee.) Fall in, wife. World's not going to disappoint itself.
+4043 [N] (Camp that night is one bedroll, a rifle standing watch by itself, and a soldier who plans an approach the way he plans everything: thoroughly, patiently, and with no thought for his own comfort until the objective is achieved, several times. "Discipline," he says somewhere in the dark, "wins campaigns." He is as smug as a man can be while this out of breath. You show him what wins wars. In the morning the ring is warm on your finger and he salutes you with the coffee.) Fall in, wife. World's not going to disappoint itself.
+4050 [N] Wife. Your fort had four blind spots and a gate that announced visitors a mile off. Had. Welcome home. Folks say that, I'm told. It's growing on me.
+4051 [N] Wife. Perimeter's quiet. Coffee's strong. Status: married. Come here.
+4071 [N] What else, wife? I'm listening.
+4052 [N] Fort life. I've re-drilled your guards until they stopped calling it "standing around with spears," fixed the sightlines off the north wall, and planted... *ahem*... one flower. By the door. It seemed like the kind of thing a house has. If it dies I'm blaming the soil, and if you tell anyone I'll deny everything.
+4053 [N] No word. There won't be. The Enclave doesn't write to burned men, and I can't write back. The drawer, since you married all of me. The tags. The letter to Catherine from the night before Bloomfield, sealed. I'd take it kindly if that one keeps its secret. And a coin I've kept for Arcade since the day he was born, in case some road lets me hand it to him. Some days I miss them, wife. Then I close the drawer and come find you. That part was never duty.
+4054 [N] Just to see me. You know what I did most of my life? Watched horizons. Turns out I was facing the wrong way. Come here.
+4055 [N] Give me thirty seconds. Rifle's clean, boots are on, affairs are in order. The flower's on the honor system. On your six, wife. It's the best posting I ever had.
+4056 [N] You're at capacity, and I don't ride on laps. Come back with an open slot and I'm yours. I mean that in the enlistment sense *and* the other one. Till then somebody's gotta hold this fort, and I've seen your guards try.
+4057 [N] Understood. I'll hold the fort. Literally. I've been wanting to fix that north wall properly since the day I got here. Come home to me. Husband's orders.
+4600 [P] You're good company, Mark. Better than you let on. Better than anyone lets on, actually.
+4601 [P] Walk with me a while. Off the clock.
+4602 [P] Something's been sitting behind your teeth for weeks, Mark. Say it.
+4603 [P] So what happens to us now, Mark?
+4604 [P] Go home, husband. Hold the fort till I'm back.
+4605 [P] I heard every word, Mark. I'm not asking you to un-marry anyone. I'm telling you what I see when I look at you, and I don't think you want me to stop.
+4606 [P] Hey, forget it. Eyes front.
+4607 [P] Let's get moving.
+4608 [P] You sing on watch when you think no one's listening. I've been listening.
+4609 [P] Teach me the way you shoot. The real way. Whoever taught you... I want what they taught.
+4610 [P] Tell me where you're from, Mark. All of it.
+4611 [P] [Take the midnight watch beside him. Say nothing.]
+4612 [P] [Stay out here a while longer.]
+4613 [P] Then I'll hold you to it, soldier.
+4614 [P] Then I take the whole man, Mark. The ghost, the drawer, and the arithmetic. You didn't send it. We finish this together.
+4615 [P] Every mile of it was a lie. Get out of my sight, Mark. Go.
+4616 [P] [Watch him go.]
+4617 [P] Yes. On one condition: no more signals I don't get to read.
+4618 [P] Not yet. Ask me again under a roof we own.
+4619 [P] [Stay the night.]
+4620 [P] How's fort life treating you, soldier?
+4621 [P] Any word from your old friends?
+4622 [P] Oh, nothing. Just wanted to see you.
+4623 [P] Gear up. I want you with me again.
+4624 [P] At ease, husband. I'll see you at supper.
+4625 [P] One more thing.
+4630 [P] Do you ever miss the fighting, soldier?
+4631 [P] Tell me about the coin. About Arcade.
+4632 [P] Um, and "her"? The letter you can't send.
+4633 [P] Seven false smiles, Mark. Which one do I get?
+4634 [P] Gannon. Is that even your real name?
+4635 [P] If the Enclave ever come looking for you...
+9040 [F] Stop. Before that door, there's something you have to hear. Now. Please.
+9842 [N] Whoa there, kiddo! I'm flattered, truly. But you're too young for this conversation, and I'd like to stay the kind of man worth flattering. Ask me about soldiering instead.
+9997 [P] [Change the subject.]
+9971 [F] You handle yourself well out here, partner. Takes one professional to know another. Stick with me and we'll both come out of this in one piece.
+9972 [F] I've taken a lot of jobs for a lot of bad people. Walking with you is the first honest one in a long while. Feels strange. Good strange.
+9973 [F] Keep your chin up, even when it all goes sideways. Half of surviving out here is looking like you've already won. The other half is keeping your powder dry.
+9974 [F] I keep my past in a locked box, partner. One day I'll show you what's inside. Not today. Today the sun's out and nobody's shooting at us.
+9975 [F] You want the trick? Everybody's got a price and a pressure point. Everybody. A good soldier learns to spot both before the shooting starts.
+9976 [F] Got to keep it together. ...Sorry. Old habit, talking myself down. I'm fine. We're fine. Come on, partner.
+9977 [F] I've walked away from better setups than this one and didn't look back. But you... I think I'd look back for you. Don't let it go to your head, partner.
+9978 [F] [Mark flashes that practiced, easy grin, though for just a moment his eyes are somewhere far away.]
+9990 [F] Hoover Dam. I've been here all of a week and I already know which corners to keep my back to. Keep your eyes open, partner. Folks here have long memories and short tempers.
+9991 [F] A week in a town like this, and everybody already thinks they know your story. Let them. Stay close, partner. I'll manage it.
+9992 [F] The NCR runs this dam like a machine, and a machine has no room for a drifter like me. I meant to be gone inside a week anyhow. Then you came along, and now I'm leaving in better company.

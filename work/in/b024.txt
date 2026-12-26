@@ -1,0 +1,347 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Battery=Аккумулятор; Bear=Медведь; Bloomfield Space Center=Космический центр Блумфилд; Brotherhood=Братство; CONTROL=УПРАВЛЕНИЕ; Can=Банка; Canyon=Каньон; Church=Церковь; Clean=Чист; Complex=Комплекс; Done=Готово; Downtown=Центр города; Fair=Норм; Field=Поле; Fire=Огонь; Frank LaFrancis=Фрэнк ЛаФрансис; Frank=Фрэнк; Glass=Стекло; Good=Хорош; Grand Canyon=Гранд-Каньон; Interior=внутри; Leave=Выйти; Mark=Марк; More=Далее; NOV=НОЯ; Phil=Фил; Red=Красное; Rock=Камень; STATUS=СТАТУС; Sparky=Спарки; Still=Самогонный аппарат; Sugar=Шугар; The=Автомобиль; Watch=Часы; Water=Вода; Well=Колодец; You=Вы
+### blmaint |  =  | пол по прототипу: ?
+100 [D] You see a maintenance terminal.
+101 [D] You see the site maintenance terminal beside the elevator housing.
+102 [D] You see a squat maintenance terminal bolted to the elevator housing. Its screen glows faintly.
+110 [P] [Log off.]
+200 [N] The terminal starts up at a crawl. SITE POWER: 45% OF RATED OUTPUT. NON-ESSENTIAL SYSTEMS SUSPENDED. Only a bare facility directory responds. All mission functions demand 60% reactor output or better.
+201 [P] [Read the facility directory.]
+202 [Pd] Me push the list button.
+203 [N] BLOOMFIELD SPACE CENTER: FACILITY DIRECTORY. Operations & Communications Building: administration, mission control (OFFLINE), sub-reactor level. Rocket Assembly Building: vehicle integration floor. Launch Complex: Pad A, Pad B, service structure, independent security grid (SEE SITE SECURITY). Space Museum: public exhibits. Have a productive day.
+210 [N] The terminal comes up clean. SITE POWER: RESTORED. MISSION SYSTEMS ONLINE. The facility directory is still the first thing on the menu.
+213 [N] BLOOMFIELD SPACE CENTER: FACILITY DIRECTORY. Operations & Communications Building: administration, mission control (ONLINE), sub-reactor level. Rocket Assembly Building: vehicle integration floor. Launch Complex: Pad A, Pad B, service structure, independent security grid (SEE SITE SECURITY). Space Museum: public exhibits. Have a productive day.
+### blmsbmb |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You slot the platform showcase disc into your Pip-Boy. The download plays a burst of orchestral fanfare.
+### blmshis |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You slot the museum history disc into your Pip-Boy. A cheerful pre-War narrator downloads with it.
+### blmuseum | Museum Exhibit Terminal = Терминал музейного экспоната | пол по прототипу: ?
+100 [D] You see a museum information terminal.
+101 [D] You see a museum terminal. Its screen scrolls faded exhibit text.
+102 [D] It's a public terminal for museum visitors, its keys thick with dust.
+200 [N] [The screen shows a single dim line:] BLOOMFIELD SPACE CENTER: site power 45%. Non-essential systems offline. Exhibit archives unavailable.
+210 [N] BLOOMFIELD SPACE MUSEUM. Welcome. Select an exhibit.
+211 [P] > A short history of flight
+212 [P] > The Hermes rockets
+213 [P] > This facility
+214 [P] [Step away.]
+215 [P] [Back to the exhibits.]
+216 [P] > [RESTRICTED] Site addendum: decrypting...
+220 [N] A SHORT HISTORY OF FLIGHT: [Behind cracked glass: a fabric biplane, a silver airliner, a squat lunar lander.] From the first powered hop to boots on the Moon took a single long lifetime. The placard skips what came next, all that genius bent to building better bombs.
+221 [N] THE HERMES ROCKETS: The Hermes series were single-stage chemical rockets, brute-simple in build, raised for the Mars program. Two were finished here, Hermes-13 and Hermes-14, before the mission was quietly changed to something the placards never mention.
+222 [N] THIS FACILITY: Bloomfield Space Center, commissioned 2074, remote and sun-blasted by design. Built to send a rocket to Mars; repurposed for something the exhibit was never updated to explain. The last placard trails off mid-sentence.
+230 [N] [With full power the terminal reaches a sealed partition:] SITE ADDENDUM: ENCLAVE OVERSIGHT, NOV 2076. CLEARANCE: INTERNAL. Control of Bloomfield was assumed by the Enclave in the final months. The Mars mandate was struck, and so was its replacement: resupply of the orbital base. // Hermes-13 was to be refitted a third time, as a lifeboat off this world. Selected personnel only. Destination left blank in every copy of the file. The work was unfinished when the bombs fell. The last technicians shut the sub-reactor off and walked away, and the placard out front kept promising visitors a trip to Mars for <WARYEARS> years.
+### blsat | Dish Signal Terminal = Терминал сигнала антенны | пол по прототипу: ?
+100 [D] You see a dish control terminal.
+101 [D] You see the dish's control terminal, wired to the motors and a bank of breakers.
+102 [D] You see the dish console: positioning wheels and a row of heavy breakers, most of them thrown.
+200 [N] The console is dead. The dish outside sits frozen at whatever angle it held the day the power failed.
+210 [N] DISH CONTROL: ONLINE. Signal-log access restricted.
+211 [P] [Bypass the lockout.]
+212 [P] [Enter Dr. Clark's authorization code.]
+213 [P] [Leave it.]
+214 [N] ACCESS DENIED. The lockout holds.
+220 [N] SIGNAL LOG: For <WARYEARS> years the dish has caught a single automated carrier on a military band, weak but unbroken. Origin tag: B.O.M.B.-001 / ORBITAL / STATUS BEACON. It repeats one string without pause: AWAITING REACTOR. AWAITING CODES. AWAITING CREW. The station is still up there. Still armed.
+221 [P] [Step away.]
+222 [P] [The reactor is running hot enough to wake the positioning motors. Re-aim the dish and patch the site's old wired repeater network into it.]
+223 [+/N] You walk the dish through its groaning arc until the signal meter settles, then splice the old repeater trunk back into the feed. Junction boxes across the site tick to life. Down in the buried levels, a radio will reach somebody now in the reactor room, the collapsed parking and the assembly bay.
+224 [P] [The reactor is too weak to turn the motors on its own. Throw every other breaker on the site and feed the dish the whole load for a few minutes.]
+225 [N] You throw the breakers and give the motors everything the reactor has. The dish lurches a few degrees, and the main breaker trips before the signal meter so much as twitches. Keeping a starved reactor running takes more science than you have.
+226 [+/N] Breaker after breaker goes dark until the dish is the only thing on the site drawing power. The reactor strains, but the motors start.
+### blsidc4 |  =  | пол по прототипу: ?
+100 [F] KYLE! I got somethin' for ya!
+101 [F] The hell is that strapped to your... SID?!
+102 [F] This here's for Bear. An' for me. I'm done bein' afraid of you!
+### blstate5 |  =  | пол по прототипу: ?
+100 [D] You see ten feet of live, crackling fence. A science-trained eye might find where the insulators run thin.
+101 [D] You see a gap sheared in the fence, its edges curled and dead. Somebody beat the charge.
+102 [D] You trace the conductor run to a thin-spaced insulator, short the section across your improvised jumper, and cut. The charge gutters out along this one panel and you peel it back. A way through, for now. The Hooks will have it patched before you're back.
+103 [D] You misjudge the insulator spacing and the fence bites you with a snap of blue current.
+### blturret |  =  | пол по прототипу: ?
+100 [D] You see a massive gatling turret. Its barrel cluster sweeps slowly back and forth.
+101 [D] You see a massive gatling turret. It is dark and silent.
+102 [D] This gatling emplacement could saw a brahmin in half. It swings through its arc to track movement.
+103 [D] You see a dead gatling emplacement. It isn't moving or feeding ammo. Without power, it's just menacing scrap.
+110 [D] The turret draws from its own power line, not the Operations sub-reactor. The conduit runs toward the center of the launch platform, to whatever feeds and aims these things.
+150 [+/F] TARGET ACQUIRED.
+29001 [?] You cleared the launch pad of its last turret.
+### bomb001 |  =  | пол по прототипу: ?
+105 [D] A flat computer voice fills the station: "Attention. Missile launch sequence is running. Eight silos armed. All personnel to launch stations."
+106 [D] The PA voice reports: "Sixty minutes. Silo pre-ignition warm-up commencing."
+107 [D] The PA voice reports: "Thirty minutes. Targeting solutions locked into the launch queue."
+108 [D] The PA voice reports: "Ten minutes. Silo blast doors unsealing. Clear the silo decks."
+109 [D] The PA voice reports: "Five minutes. Final launch checks complete. This is not a drill."
+110 [D] Red launch lighting floods the corridors. The voice begins counting the seconds.
+111 [+/D] The computer voice intones: "T-minus
+112 [+/D] minutes and
+113 [+/D] seconds until missile launch."
+114 [+/D] minute and
+115 [+/D] second until missile launch."
+120 [+/D] seconds until structural integrity failure."
+121 [+/D] second until structural integrity failure."
+122 [D] Klaxons howl through the hull. "WARNING: structural integrity failure. Locked silos are firing against sealed doors. Abandon the station."
+123 [D] The deck kicks and klaxons howl through the hull. "Launch complete. WARNING: launch stress has breached the damaged hull. Structural integrity failure. Abandon the station."
+124 [D] The PA voice reports: "All missiles will fire one minute before core breach. Enter final targeting solutions now."
+125 [D] The deck kicks as the silos empty. "Emergency launch complete. Core breach imminent. Abandon the station."
+130 [+/D] seconds until catastrophic reactor failure."
+131 [+/D] second until catastrophic reactor failure."
+132 [D] "WARNING: reactor containment breach. Coolant venting. Emergency launch protocol engaged. Evacuate immediately."
+140 [+/D] seconds until reactor overload."
+141 [+/D] second until reactor overload."
+142 [D] "WARNING: reactor overload in progress. Emergency launch protocol engaged. Evacuate."
+200 [D] You have boarded Ballistic Orbital Missile Base - 001 space station. The power has been fully activated on the station.
+300 [D] You step out into hard vacuum with no sealed suit. In seconds your blood boils and your lungs rupture. The cold dark of space swallows you whole.
+310 [D] Radiation and coolant gas pour out of the broken core. Without a sealed suit you won't last long on this deck.
+### bosdossr |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You slot the NCR intelligence brief into your Pip-Boy. Its records download with a soft chime.
+### bsagcomp |  =  | пол по прототипу: ?
+100 [D] You see a large pre-war computer terminal.
+101 [D] You see the Agricola Lab's central computer, vacuum tubes behind a scratched amber screen. Its cursor still blinks.
+130 [F] Hey, look at those blast doors! The seals, the airlock rings... This isn't just a lab. Somebody built this like a Vault.
+110 [N] AGRICOLA MINING SYSTEMS -- CENTRAL CONTROL (POSEIDON ENERGY). Vacuum-tube core online. Fire-suppression subsystem: STANDBY (incomplete). Select function.
+111 [N] AGRICOLA MINING SYSTEMS -- CENTRAL CONTROL (POSEIDON ENERGY). Vacuum-tube core online. Fire-suppression subsystem: CYCLE COMPLETE -- no active combustion detected. Select function.
+200 [P] Access the archives.
+201 [P] Complete the fire-suppression program.
+202 [P] Install the Agricola Fire Suppression Module.
+203 [P] Log off.
+204 [P] Back to the main menu.
+300 [N] ARCHIVE SUMMARY: This facility was a Poseidon Energy contract: AGRICOLA mining robots operating a radioactive-waste dump in the old Eagle Rock mines, secured with Enclave assistance. The lab doubled as a bunker. LOG, FINAL ENTRIES: two Poseidon scientists were sealed inside when the bombs fell. One died of illness after four years. The last survived one year more before taking his own life. The MRs have run their maintenance loops ever since. A note flags an UNFINISHED fire-suppression program and references a hard-copy MANUAL OVERRIDE guide kept in this room.
+310 [N] You finish the half-written fire-suppression code where the dead scientist left off and compile it. The screen flashes: PROGRAM COMPLETE. TRANSMITTING TO UNITS. All through the lab the Agricola MRs stir, lift from their bays, and roll out toward the mines to smother the coal-seam fires.
+311 [N] The fire-suppression code is a half-finished tangle of pre-war logic, well beyond your understanding of computers. Only a real expert in science could finish it.
+320 [N] INSTALL MODULE: No Agricola Fire Suppression Module present in drive. Unit manifest: module allocated to sister site, Grand Canyon. Recover module and install here.
+321 [N] You seat the Agricola Fire Suppression Module in the central drive. The terminal chatters and transmits the completed routine. All across the recharging bays the mining robots lift from their cradles and set out for the tunnels to smother the coal-seam fires.
+131 [F] See the tridents stamped on everything? Poseidon Energy. Where you find Poseidon, you'll find the Enclave a half-step behind. Same money, same men. Whatever they buried down here, they meant it to stay buried. Believe me. I'd know.
+132 [F] See the tridents stamped on everything? Poseidon Energy, a big pre-war name. Story goes, where Poseidon's money went, worse men followed a half-step behind. Whatever they buried down here, they meant it to stay buried. My professional opinion? We don't go digging for it.
+301 [N] ARCHIVE ACCESS GRANTED.\n> Three record sets recovered: WASTE-DISPOSAL CONTRACT (Poseidon Energy / Dept. of the Interior); PERSONNEL LOG (final entries); HAZARD-SUPPRESSION DEVELOPMENT.\n> Copying to portable media... complete. Three holodisks dispensed.
+205 [P] [Search the scientists' maintenance racks for usable spares.]
+206 [P] Order the mining robots into standby.
+207 [P] Shut down the active mining robots.
+340 [N] ROBOT CONTROL: ALL UNITS -> STANDBY. One by one, the recharging bays dim as the Agricola MRs spin their sensor grids down. They will not stir now unless someone attacks them directly.
+342 [N] ROBOT CONTROL: ERROR. Units engaged: SECURITY MODE. Remote standby is locked out while hostiles remain on site. The cursor blinks at you, unhelpfully. It means you.
+345 [F] Move over. A dead man's code deserves a proper editor.
+346 [N] Mark sits down at the terminal and finishes the dead scientist's suppression code, line by careful line. The screen flashes: PROGRAM COMPLETE. TRANSMITTING TO UNITS. All through the lab the Agricola MRs stir, lift from their bays, and roll out toward the mines to smother the coal-seam fires.
+330 [N] Among the robots' maintenance stock you find a heavy control assembly, still sealed. All vacuum tubes and relays, not a microchip in it. Built to keep working in the radiation down here. A part like this could stand in for a lot of dead pre-war electronics. You pocket it.
+9800 [Pd] Glass box got words? Me look.
+9801 [Pd] Computer make robot fire program. Me fix it!
+9802 [Pd] [Put fancy computer thingy in computer.]
+9803 [Pd] Make robots go sleep.
+9804 [Pd] Make angry robots stop!
+9805 [Pd] [Look for shiny robot parts.]
+9806 [Pd] [Go back.]
+9810 [N] The amber glass fills up with tiny words, too many, too small, and they make your head hurt. Then the machine goes *click-whirr* and spits three little disks out at you. You keep them. Shiny.
+9811 [N] The same tiny words as before. Still too many. Still make head hurt.
+350 [N] TRANSMIT: NO UNITS RESPOND. Every recharging bay reads EMPTY or DAMAGED. The suppression routine has no working robot to run on.
+### bsagmr |  =  | пол по прототипу: ?
+100 [D] You see a bulky mining robot.
+101 [D] You see a boxy mining robot, inert in its recharging bay. A faded Poseidon Energy logo is on its flank.
+102 [D] A hostile Agricola mining robot, its drilling arm whining as it swings toward you.
+103 [D] The robot is active and attacking. There's no reasoning with a machine that's decided you're waste to be cleared.
+104 [D] You see a robot powered down in its bay. A worn panel on its chassis reads: MAINTENANCE / OVERRIDE. This is a job for tools, not talk.
+105 [F] INTRUDER. INTRUDER. WASTE CONTAINMENT BREACH PROTOCOL ENGAGED.
+120 [?] You key the maintenance panel, cross-reference the override sequence, and set the robot's routine to FIRE SUPPRESSION. It whirs, lifts from its bay and rolls off toward the mines. One by one the other Agricola MRs wake and follow, going to work on the coal-seam fires.
+121 [D] The override panel is a maze of pre-war maintenance logic, beyond your mechanical skill. Without the Agricola override instructions to work from, you'd only risk waking the thing up angry.
+122 [D] Working from the Agricola override instructions, you key the maintenance panel and set the robot's routine to FIRE SUPPRESSION. It whirs, lifts from its bay and rolls off toward the mines. One by one the other Agricola MRs wake and follow, going to work on the coal-seam fires.
+123 [D] You could probably follow the maintenance logic with a careful hand, but not blind. Without the Agricola override instructions to work from, you'd only risk waking the thing up angry.
+130 [F] Ohh... vacuum tubes. These are *beautiful*! Look at that craftsmanship. Okay, big fella. Let's teach you to put fires *out* for a change.
+131 [D] Ashley reads the override instructions twice, then keys the maintenance panel and sets the routine to FIRE SUPPRESSION. The robot whirs, lifts from its bay and rolls off toward the mines. One by one the other Agricola MRs wake and follow, going to work on the coal-seam fires.
+132 [F] Vacuum tubes... a whole lattice of little suns. Your maker wrote you a fire-verse, friend. Sit still while I read it to you.
+133 [D] Battery reads down the override instructions like scripture and keys the maintenance panel in perfect order. The robot whirs, lifts from its bay and rolls off toward the mines. One by one the other Agricola MRs wake and follow, going to work on the coal-seam fires.
+134 [F] Huh. Pre-war money built this. More money than sense. I'm equal parts disgusted and impressed. Mostly impressed.
+135 [D] Mark reads the override instructions twice, mutters something unkind about Poseidon Energy's documentation, and keys the maintenance panel step by careful step. The robot whirs, lifts from its bay and rolls off toward the mines. One by one the other Agricola MRs wake and follow, going to work on the coal-seam fires.
+### bsbomb |  =  | пол по прототипу: ?
+100 [D] You see a canvas satchel with a radio receiver taped to it.
+101 [D] You see a satchel packed with explosives. The receiver taped to it is switched on.
+102 [D] The receiver is wired straight into the charge. You can't just pick it up.
+110 [D] You pull the receiver off and keep the explosives.
+111 [D] You can't tell which wire is safe, so you leave it alone.
+112 [D] You pull the wrong wire. The satchel goes up!
+120 [F] Hey! Leave the wiring alone.
+121 [F] I told you to leave it alone!
+### bscollap |  =  | пол по прототипу: ?
+101 [D] The support timbers give way. The mine mouth caves in behind a billowing wall of dust.
+102 [D] When the dust settles, only a heap of shattered rock remains where the entrance stood.
+110 [D] Ten seconds.
+111 [D] Five seconds.
+112 [D] Both bombs go at once. The blast is deafening, and the ground bucks under you.
+113 [D] The charges went off after you left. Where the mine entrance was, there's only a heap of shattered rock.
+114 [D] Nobody will be salvaging anything out of Burham Springs now.
+120 [D] Behind you, the charges go off. The tunnel jumps, and the timbers start to crack.
+121 [D] The roof comes down.
+### bsdante |  =  | пол по прототипу: ?
+100 [F] (The three salvagers stand in a circle amid the flames, and begin to... perform.)
+101 [F] Midway upon the journey of our life / I found myself within a forest dark, / For the straightforward pathway had been lost.
+102 [F] Poet, I thee entreat, / By that same God whom thou didst never know, / So that I may escape this woe and worse, / Thou wouldst conduct me there where thou hast said, / That I may see the portal of Saint Peter, / And those thou makest so disconsolate.
+103 [F] Through me the way is to the city dolent; / Through me the way is to eternal dole; / Through me the way among the people lost. ... All hope abandon, ye who enter in!
+104 [F] The infernal hurricane that never rests / Hurtles the spirits onward in its rapine; / Whirling them round, and smiting, it molests them.
+105 [F] I understood that unto such a torment / The carnal malefactors were condemned, / Who reason subjugate to appetite.
+106 [F] No hope doth comfort them forevermore, / Not of repose, but even of lesser pain.
+107 [F] Papë Satàn, Papë Satàn, Aleppë!
+108 [F] Here saw I people, more than elsewhere, many, / On one side and the other, with great howls, / Rolling weights forward by main-force of chest.
+109 [F] For all the gold that is beneath the moon, / Or ever has been, of these weary souls / Could never make a single one repose.
+110 [F] Behold Dis, and behold the place / Where thou with fortitude must arm thyself. ... Were he as fair once, as he now is foul, / And lifted up his brow against his Maker, / Well may proceed from him all tribulation.
+111 [F] How frozen I became and powerless then, / Ask it not, Reader, for I write it not, / Because all language would be insufficient.
+112 [F] At every mouth he with his teeth was crunching / A sinner, in the manner of a brake ... That soul up there which has the greatest pain ... is Judas Iscariot; / With head inside, he plies his legs without.
+113 [F] But night is reascending, and 't is time / That we depart, for we have seen the whole.
+114 [F] Thence we came forth to rebehold the stars.
+115 [F] All hope abandon, ye who enter in!
+116 [F] Remember, stranger. It's all about choices. And those choices... can take you to Hell.
+117 [F] Not man; man once I was, / And both my parents were of Lombardy, / And Mantuans by country both of them. ... Thou follow me, and I will be thy guide, / And lead thee hence through the eternal place.
+### bsfiresc |  =  | пол по прототипу: ?
+100 [F] One by one, the recharging bays spin up. Twelve sets of turbines whine to a roar.
+101 [F] The Agricola MRs lift from their cradles and file out through the vault door to start work, nearly two centuries late.
+102 [D] Through the rock you feel them going to work, drilling, venting, smothering. Somewhere above, for the first time in a decade, the fires of Burham Springs are dying.
+103 [F] In time, the robots will return to their stations, sensor grids dimming back to standby. Outside, the smoke has already begun to thin.
+104 [F] In time, the robots will return to their stations, sensors still sweeping for the intruder in their halls. Outside, the smoke has already begun to thin.
+105 [D] The gehennas can't live without the fire. All through the tunnels, they drop where they stand.
+### bsfrank |  =  | пол по прототипу: м
+100 [D] You see a ghoul in leather armor and a motorcycle helmet.
+101 [D] You see Frank LaFrancis.
+102 [D] He's a ghoul in leather and a motorcycle helmet with a slung laser rifle. His fingers keep drifting to a detonator.
+104 [D] Frank thumbs his detonator. A satchel by the door goes up!
+110 [N] Well, well. A live one, and Phil didn't even shoot you. Must like your face. I'm Frank. Watch your step in here. Some of my floor bites back. What do you need?
+111 [N] Back again? Mind the floor. What do you need?
+112 [N] Something else? Go on.
+9851 [N] Well, if it ain't the toast of Burham. Folks here light up when your name comes up... and around me that's a poor choice of words. Good to see you. What's cookin'?
+9852 [N] You. I've heard the talk, and I don't much care for company that makes the neighbors twitchy. What do you want? And mind you don't make *me* twitchy. Bad things happen when I get twitchy.
+200 [P] Who are you? Do you run this place?
+201 [P] What can you tell me about Burham Springs?
+202 [P] Can I see your goods?
+203 [P] What's the deal with that water pump?
+204 [P] Goodbye.
+205 [P] Thanks. Let me ask something else.
+220 [P] I could take a look at it, if you want.
+221 [P] Your pump runs again. Run the numbers on New Canaan one more time?
+222 [N] You fixed a pump nobody in this town could, and you didn't skin me on the price. That changes the risk column. ...All right. Tell Rigdon we'll deal. And tell him it was the pump that did it, not the sermon.
+230 [P] New Canaan wants to open a trade with you: coal for food and water. Hear me out.
+300 [N] Run it? Nah. I just keep it from blowing up. Full-time job, where we live. There's a ring of charges buried round the surface, and I hold the only button. Tribals tried us three times. There's a reason there ain't a fourth. Before all this? A gentleman doesn't tell.
+301 [N] Old coal town. NCR money, NCR railroad, right up until the Republic got bored and left, and the powder gangs moved in. Then some genius major decided to drop the mine on the gang, gangers and all. Been burning underground ever since.
+302 [N] Best salvage in the wasteland, pulled straight out of hell. Guns, tech, the good stuff the geckos and gehennas were kind enough not to want. My prices are fair and my shop is trapped, so browse polite.
+206 [P] How do you pass the days out here?
+303 [N] Days? Days I'm up at the mine mouth or under it. Prime salvage hours, while Phil and Sparky mind the surface. You want me behind this counter? Come by evening. The floor in here is honest to me and dishonest to everybody else.
+320 [N] That water pump out on the surface? It's supposed to pump the standing water up out of the lower caves. Impeller's shot to hell, though. Worse, the hose that runs down into the mines is ruptured clean through. So the caves just... fill. Toxic runoff.
+321 [N] Damn surface pump's still dead. Get that impeller turning first. Mechanics'll do it if you know your way around a machine, or the right part from a real water plant. *Then* worry about the hose.
+322 [N] Pump's running. I can hear it! But that hose down in the mine's still ruptured, so the deep sump won't drain. Patch that hose and you're done, and the whole lower cave opens up.
+323 [N] Good. The pump's out front, by the mine mouth. Can't miss it. The busted hose is down on the first level of the mine, east side, where it runs down toward the caves. Both of 'em, mind, or you've done half a job. Come see me when it's flowing.
+324 [N] Ha-ha! You don't *say*! Both of 'em, flowing clean! I can hear the sump draining from here. You've done us a real service, and yourself, if you're brave enough to go down there now. Here, this is yours. A .45 revolver, shells for it, and a stim. You ever want regular work, you know where the trapped floor is.
+330 [N] Now that... that's just numbers, and numbers I can do. We've got coal nobody within a hundred miles will haul, sitting on a fortune we can't spend. They've got food and water we'd otherwise have to fight geckos for. And here's the part your prophet's too holy to say out loud. There's *nobody* else. No other buyer, no other seller. A monopoly on both ends. A ghoul would be a *fool* to pass that up, and whatever else I am, I'm no fool. Tell Rigdon we've got a deal, and tell him Frank drives a hard bargain.
+331 [N] Nah. Too much risk, too many damn strings. Your Mormons'll want it on their terms, with a sermon thrown in free. I'll keep hauling my coal to the tribals and the caravans, thanks. The devil I know.
+340 [P] You know the lower caves? Could you sell me a map of the worst of it?
+341 [N] Spoken like someone who wants to keep their skin. I've got the deep pools marked, the ones that'll cook you before you feel warm. Three hundred fifty caps and the map's yours.
+342 [P] [350 caps] Done.
+343 [?] Too rich for me right now.
+344 [N] [Frank passes you a soot-smudged map, the hot spots circled in grease pencil.] Stay out of the circles. The rest you'll figure out or you won't.
+345 [N] Nope. No caps, no map. I'm a businessman, not a saint.
+350 [N] Well, *well*. A super mutant, in my shop. You know they say your kind shrugs off small arms? Always wondered how that math holds up against a shaped charge. Professionally speaking! Kidding. Mostly. I'm Frank. Mind the floor. It bites. What'll it be?
+351 [N] Ha! Between your face and my teeth, we could charge admission. No offense. Round here it's the *roasted* kind of ghoul that's trouble, and you ain't smoking. I'm Frank. Watch your step. Some of my floor bites back. What do you need?
+360 [N] Hahaha! *cough* *cough* Oh, that's *precious*. You came in here to sell me on my own coal at your price, and you didn't even do the arithmetic first. Kid, I've been shorted by professionals. I've been shorted by men who could look me in the eye while they did it, and I still bought them a drink after. You? You're just noise. *wheeze* Take that pitch back to your prophet and tell him it needs another forty years underground.
+29001 [D] You repaired the Burham Springs water pump and drained the toxic caves.
+9800 [Pd] Hello. Is you the button man?
+9801 [Pd] Show me your stuff.
+9802 [Pd] Is the water broke? Me can look at it.
+9803 [Pd] Me will fix it for you.
+9804 [P] [Okay.]
+9850 [N] (His thumb is on the detonator. His eyes go over your hands, your belt, your boots. Then the thumb slides off.) Huh. Nothing behind those eyes but what's in front of 'em. Clean water in a poisoned town, that's you. Fair prices, and no funny business with the floor. Sit. Mind the third board.
+9805 [Pd] Church people want your black rocks. They give food. Good trade?
+9806 [Pd] Me fix water. Now church trade?
+9860 [N] So the old girl finally stopped burning. Can't say I'll miss the smell. Can't say I'll miss making a living, either. A fire nobody could put out was the best fence this place ever had. Now it's just a town with coal under it, and towns with coal get claimed.
+7300 [P] Huh. Nobody's tried to put it out?
+7301 [N] Ten years and counting. You can't put out a coal-seam fire. Not by hand. So the three of us pull salvage out of the smoke and try not to become part of the scenery. It's a damn stupid way to live. It's also the only one nobody's willing to come take from us.
+7302 [P] And if it ran again?
+7303 [Pd] Fix it, then what?
+7304 [N] Fix the pump and you'd probably drop the level a good bit. Fix the hose too, and you'd drain the whole sump. There's things down there worth seeing, if a body could reach 'em without cooking. You any good with your hands?
+7100 [P] A gentleman? You're a ghoul with a bomb.
+7101 [N] Both can be true, friend. Every gentleman I ever knew had a bomb somewhere. Mine's just honest about it.
+7102 [P] Fair prices? From a ghoul who traps his own floor? I'll pass.
+9807 [Pd] Caves hot. You got map?
+9808 [Pd] Me ask other thing.
+### bsgecko |  =  | пол по прототипу: ?
+100 [D] You see a gecko.
+101 [D] You see a scaly gecko hissing as it slinks along the edge of the burning town.
+110 [D] The gecko snaps up the fruit in two greedy bites, then staggers and collapses as the radscorpion venom takes hold.
+111 [?] There's no gecko close enough to take the bait.
+### bsgehen |  =  | пол по прототипу: ?
+100 [D] You see a gehenna.
+101 [D] You see a burning, man-shaped horror of tar and oil. It lurches mindlessly until something moves.
+### bshose |  =  | пол по прототипу: ?
+100 [D] You see a thick hose, torn open.
+101 [D] You see a heavy hose to the caves, ruptured clean through. Its ends weep black water.
+102 [?] The patched pump hose. Water runs through it, up from the caves below.
+103 [D] You see a thick hose.
+104 [?] The patched pump hose. It lies slack and dry. The pump it runs to isn't working.
+110 [D] The hose is already patched and holding.
+111 [D] The hose is torn through. Some mechanical skill, or a proper replacement section from a water plant, would set it right.
+112 [D] The hose is torn past patching. Only a whole new section will fix it.
+120 [?] You clamp and seal the ruptured section, cinch it tight, and the water starts running through clean. With the pump above already turning, you can hear the deep sump below beginning to drain in earnest.
+121 [D] You wrestle with the torn hose, but you can't get a seal that'll hold the pressure.
+122 [?] You cut out the ruptured length and splice in the reinforced Jericho hose section. It seals clean and holds the pressure. With the pump above already turning, the deep sump below begins to drain in earnest.
+140 [?] You clamp and seal the ruptured section and cinch it tight. It'll hold, but the hose stays slack and dry. The pump it runs to isn't working.
+142 [?] You cut out the ruptured length and splice in the reinforced Jericho hose section. It seals clean, but nothing runs through it. The pump at the other end isn't working.
+143 [?] Ashley crimps the torn section and seals it. "That'll hold," she says, and gives the hose a kick. It's empty. The pump it runs to isn't working.
+153 [?] Battery pinches the torn section flat, muttering pressure ratios, and seals it, the crimps exactly where the numbers say they belong. The hose stays dry. The pump it runs to isn't working.
+155 [?] Mark clamps the ruptured hose, binds the section and checks his seal twice. It's sound, but there's no water in it to test the seal. The pump it runs to isn't working.
+123 [?] Ashley crimps the torn section and seals it. "That'll hold," she says, and it does. With the pump above already turning, the deep sump below begins to drain in earnest.
+130 [F] Easy one! See? Not everything out here is trying to kill us.
+132 [F] A tear like that's just a leak in the equation. Clamp it, seal it. Balance restored.
+133 [?] Battery pinches the torn section flat, muttering pressure ratios, and seals it, the crimps exactly where the numbers say they belong. The water runs clean, and the deep sump below begins to drain in earnest.
+134 [F] Field repair, the way the Army taught it. Clamp it, bind it, check the seal. She'll hold.
+135 [?] Mark clamps the ruptured hose, binds the section and checks his seal twice. It holds the pressure clean. With the pump above already turning, the deep sump below begins to drain in earnest.
+### bskeepout |  =  | пол по прототипу: ?
+110 [D] You see a hand-painted board.
+111 [D] You see crude red letters three feet tall, painted on scrap: KEEP OUT!
+### bslift |  =  | пол по прототипу: ?
+100 [D] You see a mine lift.
+101 [D] It's an old timber ore lift. The cable has snapped, and the cage is jammed crooked in the shaft.
+110 [D] You pull the lever. Nothing happens. This lift isn't going anywhere.
+120 [D] The motor is slag and the cable is gone. Nobody is ever going to fix this lift.
+### bslmine |  =  | пол по прототипу: ?
+100 [D] You spot a buried mine.
+101 [+/D] spots a buried mine.
+102 [D] You see a buried mine. The dirt over the plate has sunk a little.
+103 [D] Something clicks under your boot.
+### bsmarked |  =  | пол по прототипу: ?
+120 [D] You see a warning sign nailed to the wall.
+121 [D] It's a makeshift sign: WARNING: KEEP OUT OF MARKED AREAS. A shakier hand has added: (we mean it).
+### bsmolech |  =  | пол по прототипу: ?
+100 [D] You see a molech.
+101 [D] This is a hulking, radiation-swollen gehenna studded with glowing nodules. Its serpentine neck ends in dripping fangs.
+### bsmtrap |  =  | пол по прототипу: ?
+100 [D] You see a trap, right where Phil's map marks an X.
+102 [D] A pressure plate wired to a bundle of old blasting powder. One of the marks on Phil's map.
+103 [D] This trap has already been dealt with.
+104 [D] You ease the wire slack and pull the charge.
+105 [D] Your hand slips on the wire. The trap goes off!
+106 [D] A wire snaps tight under your boot. The trap goes off!
+108 [D] Someone in your party steps on a hidden wire. The trap goes off!
+### bsnancy |  =  | пол по прототипу: ж
+100 [D] You see a woman in dark robes.
+101 [D] You see Nancy Haggard.
+102 [D] She's a stern woman in Circle of Steel robes. She studies you like a tool she might use.
+130 [D] You see a Circle of Steel agent.
+110 [N] You look like you get things done, and don't ask too many questions doing them. I speak for the Circle of Steel here. I may have work for a person like that. Interested?
+111 [N] Back again. Is it done?
+112 [N] Then don't let me keep you.
+200 [P] What does the Circle of Steel want with me?
+201 [P] I'll do it. Give me the bombs.
+202 [P] Uh, still working on it.
+203 [P] Goodbye.
+210 [P] I know that face. I've seen it under trog paint. Hoover Dam, Downtown. The trogs called you Sugar. You're Nancy Haggard.
+310 [N] Good eyes. Most people see the paint and the shuffle and stop looking. Hoover Dam is... a long assignment, and the Circle doesn't leave a useful hand idle in the meantime. So hear me once. What I am in that canyon stays in that canyon. The Circle values discretion above all other virtues. There's no profit in repeating what you just said. To anyone. Remember that, and we'll get along famously.
+311 [P] Understood. Discretion it is.
+312 [P] I never forget a face. Or a threat. Goodbye, "Sugar."
+300 [N] That burning hole is bleeding pre-war technology into the wasteland. Three scavengers pull it out of the fire and sell it to any tribal or raider with caps. The Brotherhood proper wants it *reclaimed*, gently, and the squatters left be. The Circle knows better.
+301 [N] Good. Take these: radio bombs, two of them. At the mine entrance there are two support pillars, clearly marked. Set a charge on each and the complex caves in. Mind you're not standing under it when it goes. And the three squatters, all three, or they'll just dig it back out. Come to me when Burham Springs is a graveyard, and the Circle will see you well rewarded.
+320 [N] The squatters cold, the mines a heap of rubble. Clean work. That's a river of dangerous technology dammed at the source, whether the fools out there know it or not. The Circle keeps its word. Your reward. You'd make a fine instrument of the Brotherhood's true purpose, if you ever tire of freelancing.
+322 [N] The three are dead. The hole fell down. Good work. The Circle pays what it says it pays. Caps, and these. Old armor pieces. Worth much.
+120 [+/F] The Circle has no use for your kind. Move along.
+29001 [D] You collapsed the Burham Springs mines for the Circle of Steel.
+204 [Pd] What you want me do?
+205 [Pd] Me do it. Give me the boom.
+206 [Pd] Me still working.
+302 [N] Three people at the burning hole. They take metal that is not theirs. I want them dead, all three. And the hole brought down, so none can dig there again. Do it, and the Circle pays you well. Yes?
+303 [N] [Two bundles change hands.] Boom-things, two. At the mouth of the hole stand two big posts that hold it up. Put one boom on each, then run far. The hole falls. And the three, all dead, or they only dig it out again. Come back when Burham Springs is quiet, and I pay.
+7300 [P] And what does the Circle want?
+7301 [N] Here's the Circle's will. The three of them, the tall one, the twitchy one, the ghoul, dead. And the mines collapsed, so no one salvages another gram from that place. Do that, and you've done the Brotherhood a service it's too soft to do itself.
+7100 [P] So three scavengers pay for some scrap? That's your Circle?
+7101 [N] Over what that scrap does in the wrong hands. Spare me the outrage, and hear the rest.

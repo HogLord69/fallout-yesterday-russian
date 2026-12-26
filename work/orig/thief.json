@@ -1,0 +1,74 @@
+{
+    "professionId": 17,
+    "field": {
+        "standing": 10,
+        "enrolAfter": 5
+    },
+    "post": {
+        "standing": 28,
+        "standingPoor": 5,
+        "standingCrit": 20,
+        "critBonusPct": 150,
+        "feeBase": 80,
+        "feePerRank": 25,
+        "hours": 5,
+        "payPct": [
+            100,
+            60,
+            30
+        ]
+    },
+    "negotiation": {
+        "minRank": 1,
+        "maxPayBonusPct": 20
+    },
+    "fence": {
+        "activeGvar": "GVAR_FENCE_OP_OPEN",
+        "lastDayGvar": "GVAR_FENCE_OP_DAY",
+        "staffedGvar": "GVAR_BATTERY_SETTLED",
+        "incomePerDay": 60,
+        "standingPerDay": 0,
+        "intervalDays": 1,
+        "maxPerCollect": 600,
+        "upgrades": [
+            {
+                "key": "safehse",
+                "name": "Reinforced Safehouse",
+                "cost": 900,
+                "rankMin": 1,
+                "incomeAdd": 20,
+                "standingAdd": 0,
+                "capAdd": 0
+            },
+            {
+                "key": "cellar",
+                "name": "Hidden Cellar",
+                "cost": 1100,
+                "rankMin": 2,
+                "incomeAdd": 10,
+                "standingAdd": 0,
+                "capAdd": 500
+            },
+            {
+                "key": "runners",
+                "name": "Runner Network",
+                "cost": 1600,
+                "rankMin": 3,
+                "incomeAdd": 30,
+                "standingAdd": 0,
+                "capAdd": 300
+            }
+        ]
+    },
+    "bigscore": {
+        "stake": 800,
+        "winMult": 180,
+        "critWinMult": 300,
+        "loseMult": 30,
+        "standing": 60,
+        "critBonusPct": 150,
+        "standingCrit": 40,
+        "incomePerSkillPoint": 3,
+        "hours": 8
+    }
+}

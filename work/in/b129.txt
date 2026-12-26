@@ -1,0 +1,335 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bad=Плох; Can=Банка; Chain=Цепь; Dome=Купол; Don't=Не пасс; Florence=Флоренс; Friend=Друг; Good=Хорош; Hank=Хэнк; Larkin=Ларкин; Leave=Выйти; Long=Долгое; Mark=Марк; Measles=Мизлс; Otto=Отто; Palm=Пальма; Post=Столбик; Powpapa=Паупапа; Rest=Отдых; Shinkpapa=Шинкпапа; Sulik=Сулик; The=Автомобиль; Watch=Часы; West=Запад; You=Вы
+### reklik | Klik = Клик | пол по прототипу: ж
+100 [D] You see a towering figure in scrap armor and a horned helmet.
+101 [D] Klik, the Scaven-picker.
+102 [D] Under the scav-plate and horned helm, Klik is a big woman built to raise a brood.
+200 [?] Traju denk!
+201 [?] Cobu mey!
+202 [?] Cheastu pff!
+203 [?] Niski cen!
+650 [+/N] Yowatra unnade?
+660 [+/N] [You've no idea what she's saying, but she seems to offer a trade.]
+6650 [+/N] [You follow it: "You wanna trade?"]
+651 [P] Sure, weird woman, let's trade.
+653 [P] You're no ghoul. What are you?
+652 [P] Better not.
+380 [+/N] Heh! Losto ngry.
+6380 [+/N] [She cackles: "Heh! Long story."]
+381 [P] I've got time. Tell me.
+382 [P] Never mind. Let's just trade.
+410 [+/N] Slabo vern...
+6410 [+/N] [With comprehension: "Klik born in a slaver pen. Chain on the neck 'fore Klik could walk. Slavers sell, slavers drag, always toward the ghoul-place here."]
+411 [P] [MORE]
+440 [+/N] Chabro inke. Heh.
+6440 [+/N] [You follow it: "Then slavers die. Rad-storm, sickness, Klik does not know. Chains break. Pickers come, pick the slavers clean, an' pick up Klik too. Feed her Rad-X. Klik lives. Klik grows *big*. Now the pickers are Klik's. Heh."]
+441 [P] And the radiation out here?
+442 [P] Who runs this place?
+443 [P] Lovely story. Can I take a look at your stock?
+444 [P] I'd better get going.
+470 [+/N] Barahe ddsre! Hehe!
+6470 [+/N] [She taps her temple: "Rad-X keeps a picker alive out here. Rad-X also eats the head, little bit, every year. Klik lost some head somewhere. Never found it. Hehe!"]
+471 [P] Is the radiation still high around here?
+472 [P] Uh, right, maybe I should go and look for that.
+500 [+/N] Nobahe tdre.
+6500 [+/N] [You understand: "For soft-skin passin' through? Not bad. Stay a year with no Rad-X... then bad. Then you talk like Klik. Hehe!"]
+501 [P] What else can you tell me about this place?
+502 [P] Goodbye for now.
+530 [+/N] Cobasoo meckn!
+6530 [+/N] [She waves: "You find Klik's head, you bring it back! Come back soon!"]
+531 [P] Will do, Klik. Take care.
+532 [P] Sure, whatever. [Under your breath:] wacko.
+560 [+/N] Hank! Ahi skm.
+6560 [+/N] [You catch it: "Hank. Ghoul with the guns, at the Post. Hank talks picker, little bit. Ask him."]
+561 [P] I might see him. But first, I'd like to see your goods.
+562 [P] Thanks for the info, Klik. I'll be on my way.
+590 [+/N] Gofo odlks. Scratra pde.
+6590 [+/N] [You understand: "Ghoul-things? Good folks, for ghouls. Soft an' rich. Pickers bring scrap, trade for Rad-X an' caps. Sometimes pickers take more. Hehe!"]
+710 [+/N] Gotra odde.
+6710 [+/N] [Good trade.]
+711 [P] [END]
+7650 [+/N] [You catch "...trade?" She seems to be offering to deal.]
+7380 [+/N] [She cackles something - you make out "story" but little else.]
+7410 [+/N] [You catch "chain" and "slaver," and a pen of some kind; the rest is a jumble.]
+7440 [+/N] [You gather the slavers died and the pickers took her in.]
+7470 [+/N] [Something about Rad-X and her head; she cackles.]
+7500 [+/N] [You think she's saying it's... not a problem?]
+7530 [+/N] [She waves you off: some kind of farewell.]
+7560 [+/N] [You catch "Hank"; she seems to point you toward him.]
+7590 [+/N] [You make out "ghoul," "scrap" and "trade": something about dealing with the Post.]
+7710 [+/N] [She grunts, satisfied: a good trade.]
+8000 [P] You Scaven-pickers take a beating from the rads out here. I could teach you to make your own Rad-X.
+8001 [P] I've got a lab kit and cockroach guts. I'm ready to show you how to make Rad-X.
+8010 [P] As it happens, I've got a lab kit and cockroach guts right here. Let's do it now.
+8011 [P] I'll bring you a lab kit and some cockroach guts.
+8012 [P] On second thought - maybe later.
+8020 [P] I'll be back with what you need.
+8030 [P] Take care of yourself, Klik.
+800 [+/N] Goi oddea!
+6800 [+/N] ["Rad-X? For *Klik*? Yes, yes! But Klik needs a little lab-box, an' cockroach guts. Guts are the secret. Bring them, an' show Klik how."]
+7800 [+/N] [You catch "lab" and "guts", and that she wants you to bring her something.]
+810 [+/N] Brisoo ngn!
+6810 [+/N] ["Bring the lab-box an' the guts, then. Klik waits right here."]
+7810 [+/N] [She'll be waiting for you to bring the stuff.]
+820 [+/N] Gofri odend!
+6820 [+/N] [Klik takes the little lab and the guts. "You... you do this for Klik. Klik does not forget. You are friend to the Scaven-pickers now. Come to Klik any time, an' she deals fair."]
+7820 [+/N] [She takes the lab kit. You gather she's grateful, and that you're a friend now.]
+8100 [P] You call me a friend now, Klik. Will you teach me your people's fighting style?
+8110 [P] Teach me your way of fighting.
+8111 [P] Ha. Maybe another time.
+8120 [P] Thank you, Klik.
+830 [+/N] Shoyo wu!
+6830 [+/N] ["You are *true* friend to Klik now. Klik shows you Powpapa, the picker way of fightin'! Fists like the sand-devil! You want to learn?"]
+7830 [+/N] [She throws a few wild punches; she's offering to teach you fighting, you think.]
+840 [+/N] Yogo ut!
+6840 [+/N] [Klik drills you in Powpapa until your arms ache. "Ha! Feet like this, fists like that! ...Yes! You have it! You fight like a Scaven-picker now."]
+7840 [+/N] [Klik drills you in wild punches and stomps until you pick up the rhythm of the thing.]
+8200 [P] You made a fighter of me, Klik. Is there more your people could teach me?
+8210 [P] Teach me the knife-work.
+8211 [P] Maybe another time.
+850 [+/N] Blada dence?
+6850 [+/N] [She draws a notched blade. "You got picker fists now, friend. But Klik has more! Shinkpapa: the way of the blade, the sharpened bone. You want the knife-dance too?"]
+7850 [+/N] [She draws a notched blade; she's offering to teach you knife-work now.]
+860 [+/N] Yocu ut!
+6860 [+/N] [Klik drills you in Shinkpapa until your wrists burn. "The low cut, the spin, the shink! ...Yes! You cut like a Scaven-picker now."]
+7860 [+/N] [Klik drills you in low, slashing blade-work until the knife starts to feel right in your hand.]
+8400 [P] A ghoul at the Reservation, Florence, wants to learn your people's fighting. Would you teach her?
+8401 [P] Yeah, sure, I'll tell her.
+870 [+/N] Segho ndul!
+6870 [+/N] ["A ghoul wants picker fists? Ha! Klik likes a fighter. Send her. She brings Klik good junk, Klik shows her Powpapa."]
+7870 [+/N] [She laughs and waves you back the way you came; she'll take the ghoul on, you think, for a price in junk.]
+8300 [P] Klik, have you ever thought about taking your people somewhere new?
+8310 [P] Klik, I'll give you a lab and the know-how to make your own Rad-X, if you take your people and leave the Reservation for good.
+8320 [P] Here, Klik. A little gift, for you and your people. [Offer the smooch.]
+900 [N] "Move-move? Why-for? Good pickin's here, shiny-scrap-much. Klik no leave the good-scrap for empty-words."
+901 [P] There's a huge field of untouched salvage far to the west, more scrap than you could haul in ten lifetimes. You should take your people there.
+902 [P] I've been to a place with good scavenging, far from here. I'll mark it for you. Your people would do well there, away from the ghouls.
+903 [P] Never mind. Forget it.
+910 [N] "West?! Big-shiny-much, untouch-untouch? Ohh, Klik smell it already! Pack-pack, we go-go west, chop-chop! You good-friend, soft-thing. We leave the corpse-town to the corpses!"
+911 [P] Safe travels, Klik.
+915 [N] "True-words in your mouth, Klik hear it. Good place, better place, honest-given... yes. We go there. Leave the ghoul-den behind us. Klik thank you, honest-thing."
+916 [P] Take care of your people, Klik.
+920 [N] Heh-heh-heh! "Rad-med, make-our-own! No more beg the ghouls, no more sneak-sneak their scrap! You give this-this, Klik give word. Scaven-pickers leave the Reservation, never come back. Pact-pact, sealed."
+921 [P] A deal's a deal. Goodbye, Klik.
+930 [N] "Ooooh. Sweet-sweet, warm-good. For Klik? For *all* Klik's people? You bring-more, yes? Bring-more, soon-soon..." [She won't be anyone's problem much longer. Neither will they.]
+931 [P] ...Enjoy, Klik.
+940 [N] [The scaven-picker fires a torrent of gibberish at you, then waits, demanding some kind of answer.] Klik! *Klik.* ...Nnh?
+941 [P] [Smile, nod, and answer as warmly as you can, whatever she said.] Klik. Got it. Good to meet you too, Klik.
+942 [P] Back off, freak, before I make you.
+943 [P] ...I have absolutely no idea what you just said.
+944 [N] [Whatever you said, the tone lands. She thumps you on the shoulder and steps back, content to let you be.]
+945 [N] [Her hand drops to the machete at her belt. Then she snorts, unimpressed, and jerks her head at the junk around her.]
+946 [N] [She gestures impatiently at her wares. Introductions are over.]
+948 [P] [Look over what she has to trade.]
+950 [P] [You understand her tongue now.] Klik, that first day we met. All that jabbering in my face. What were you actually saying?
+951 [N] You still don't know? Hah! That was no promise, soft-skin. Klik does not *wed* strangers. That was Klik offerin' to *breed* you. Good bones, good hide. Klik saw you an' wanted you in her furs. You answered nice, so Klik marked you a willin' one. The offer is still good. Beddin' Klik is *easy*, strong-thing. It is the *other* thing, the keepin' of Klik, that near no one alive has ever managed.
+952 [P] ...I think I'll pass on the furs. But thanks.
+953 [P] I might take you up on that one day.
+954 [P] Not interested. Go find some other set of good bones.
+955 [N] Bah. Your loss. The offer keeps. Klik is patient, an' Klik has many.
+956 [N] Hah! Good stock knows good stock. Come find Klik when the mood takes you, willin'-one. Now, we trade.
+957 [N] Pff. Your loss. Klik has had better, Klik has had worse, an' there is always more good-bones in the Post. We trade anyway, eh?
+964 [N] You still don't know? Hah! That was Klik sayin' who Klik *is*, soft-skin. Klik, first of the pickers, an' this is Klik's ground. New faces get told, loud, so they know whose ground they stand on. Most soft-skins squawk an' run. You answered nice, so Klik marked you a friendly one. That is all. Now, we trade.
+965 [P] Good to finally know. Let's trade.
+958 [P] Wait. Do you offer that to everyone with "good bones"?
+959 [N] Hah! To many! Half the Post has been asked to Klik's furs an' don't know it. Klik offers where she likes, an' she likes plenty. Beddin' Klik, that is easy, soft-skin. But *wed* Klik? Hah! That, near no one has done. *That*, you would have to earn.
+962 [+/N] Traik! Yuvo kesh-nnh. Traju... denk?
+6962 [+/N] [You follow her easily now: "You. Good-bones. You keep comin' back to Klik. Klik likes that. What now, willin'-one?"]
+7962 [+/N] [Roughly: "You... good-bones. Back again. ...Klik likes. What you want?"]
+963 [+/N] [She jabbers something warm and expectant at you, then waits.]
+970 [P] I found something for you, Klik. Thought you might like it.
+971 [N] Ohhh. Ohh... this is *good*. You saw it, an' you thought of Klik. ...Hnh. You keep doin' that, soft-skin.
+972 [N] Bah. You got nothin' on you a picker'd cross the tent for. Bring Klik somethin' that *shines*. Somethin' useless an' beautiful. *Then* we talk.
+973 [P] I'll keep an eye out.
+974 [P] Mind if I bunk down at your camp tonight?
+975 [N] The camp? At *night*? With this lot? Sure, soft-skin. Stay. If Klik's people don't decide you'd trade better as parts, you an' Klik will still be talkin' come mornin'. Sleep light.
+982 [P] ...I'll risk it.
+976 [N] [You sit out the long, loud night with your back to a wall, and morning comes with all your parts still attached. Klik nods, approving. You passed a test you didn't know you were sitting.]
+977 [P] ...Long night.
+978 [N] You already slept in a nest of knives an' woke up whole, soft-skin. Once was plenty.
+979 [N] You keep *makin'* it count, soft-skin. Klik has watched. ...Soon, Klik thinks. Soon, we do this proper, you an' Klik. What now?
+981 [N] [Klik's smile is gone. Klik hears you took the ghoul's coin to be rid of the pickers. To be rid of *Klik*. Her hand rests on the machete. There is no 'you an' Klik,' soft-skin. Say it an' get out of her sight.]
+983 [P] Klik... let's do this proper. You an' me. I'm ready.
+984 [N] [She lifts the little music box from her hoard, the one from that first day, and gives it to you.] This... this is Klik's most-treasure. Now it is yours. Now Klik is yours, an' you are Klik's.
+985 [P] [Close your hand around the music box, and around hers.] Then I'm yours, Klik. You're mine.
+986 [P] This means everything, Klik. Give me a little time, to be sure I can be what you deserve.
+987 [P] Klik... I can't. This isn't something I can give you. I'm sorry.
+988 [N] [What follows is fierce and entirely hers. After, she takes your hand and, with the point of a knife, cuts a small twin mark into your thumb and hers: the claiming-scar. You are married now, by the only law the pickers keep.]
+989 [N] [What follows is clumsy and new to you both; after, she seems pleased, on balance. She cuts a small twin mark into your thumb and hers, the claiming-scar. You are married now, by the only law the pickers keep.]
+990 [N] [What follows is enthusiastic on her side, at least; after, she pats your chest with something close to sympathy. She cuts the small twin claiming-scar into your thumb and hers anyway. Weak stock or no, you are hers now, married, by the only law the pickers keep.]
+991 [P] [Hold up your marked thumb, the little tune still turning in your head.] ...I guess I have a wife now.
+992 [N] Ha-ha! [She folds your fingers back around the music box, yours to keep.] Go, husband. Do husband things. Kill things. Bring Klik shinies. Klik will be here, in her nest, waitin' on you. An' one day, when you have a den worth the name, Klik will come an' fill it with strong young. Now *go*, before Klik decides to keep you in the tent.
+993 [N] Hnh. Careful, then. But do not make Klik wait *too* long, soft-skin. Klik is patient. Klik is not stone.
+994 [P] I won't. I promise.
+995 [N] [She takes back the music box and turns away.] Then go. Klik was foolish. Klik forgot what soft-skins are. Trade, if you must trade. But do not bring Klik your soft words again. There is nothing here for them.
+996 [P] [Leave. You've done enough.]
+997 [N] [What follows is unhurried and entirely on her terms. After, she sprawls against you, well-pleased, and cuts the small twin claiming-scar into your thumb and hers. You are married now, by the only law the pickers keep.]
+998 [N] [Whatever you were to Klik, you threw in the dirt. She'll trade with you. That is all.]
+1200 [N] [You have kept Klik circling too long, and her eye has begun to wander the camp. Bring her something, before some other strong-thing does.]
+1205 [P] [Klik keeps looking you over like a picker sizing up salvage. Let her take your measure.]
+1206 [N] [Klik wants something from you, but she jabbers it too fast and strange to follow, and waves you off. You will have to learn her tongue before she lets you any closer.]
+1210 [N] Talk of bindin' is cheap, soft-skin. Klik does not bind to what she has not *tried*. Before there is any 'you an' Klik', Klik will know what she is gettin'. Come. Show Klik.
+1211 [P] [Let her.] Then find out.
+1212 [P] [You've a bottle on you. Share it with her first. Loosen her judgment.] Here. Drink with me first.
+1213 [P] [Palm the Buffout. A quick dose and you'll be twice the man she's expecting.] Give me a moment. Then find out.
+1214 [P] Not here. Not now.
+1215 [N] [After, she looks at you with frank, greedy approval.] Hnh. *Good* stock. Strong-blood, deep-root. Klik would breed a whole pack off you an' smile doin' it. ...Yes. Klik has decided. Come to her proper, an' soon.
+1216 [N] [After, she rolls onto her back, considering.] Mnh. You'll do, soft-skin. Not the strongest Klik has had, but sound enough. The young would stand. Klik has bound for less.
+1217 [N] [After, she pats your chest, almost with pity.] Eh. Weak-blood, thin-root. Klik has *had* better, much better. Klik does not bind to weak stock, soft-skin. Bring her more than *this*, shinies, standin', a den worth the name, or bring her nothin'.
+1218 [N] [She drinks deep before she pulls you down. After, drunk and generous, she judges nothing too hard. You doubt she'll remember the measuring clearly, which was rather the point.]
+1219 [N] [The Buffout hits, and you go to her with borrowed strength. She feels it and growls something delighted about strong-blood. She has no idea it came from a tin. By the time it wears off she will already have decided you are twice the man you are.]
+1220 [N] Bah. Later, later, always later with the soft-things. Klik does not wait forever. Klik does not wait *long*.
+1230 [P] [Say nothing. Let her have the last word.]
+1290 [P] Feel like some company tonight, Klik?
+1291 [N] Hah! The best stock in the wastes, come back for more. Klik's furs are *always* open to you, strong-thing, wed or no, provider or no. Take what Klik gives free, an' gladly. [What follows is fierce and entirely hers.]
+1292 [N] Eh, Klik's got a moment, an' you are sound enough. Come on, then. [Brief and easy; after, she jerks her head at the flap.]
+1293 [N] Bah. Klik is bored an' you are here. Quick, though. [After, she's lookin' past you for better stock, but she'll not turn you away next time.]
+1294 [P] [Leave.]
+1300 [P] Klik. About what I saw at the camp... you, an' that picker.
+1301 [N] Ah. That. Yes, Klik saw you see. So? Klik is Klik. A picker-mother takes what mates she wants, always has, always will. Young is young; whose seed hardly matters. You knew what Klik was when you took her, husband. So, speak. What is it to be?
+1302 [N] You asked Klik to keep to you only. Klik... tried. Klik is not *made* for only, husband. The blood runs how it runs, an' you knew it ran so when you wed her. An' now here we stand again. What now?
+1303 [P] Your ways are your ways, Klik. I won't fight your nature. Young is young.
+1304 [P] I can't share you, Klik, not because I own you, but because I chose you. Will you choose me back? Only me?
+1305 [P] You're *mine*. I'll gut that picker, and every man who's ever laid a hand on you!
+1306 [P] ...I need to think on it. Not now.
+1307 [N] Hah! Klik knew Klik chose *smart*. You *see* it, husband. Young is young, an' Klik's den is big enough for *all* of it. No more frettin'. Come. There is a wife here who is very, very pleased with you.
+1308 [P] [Let it be.]
+1309 [N] For you. Klik will *try*. Klik makes no promise the blood will listen, but for you, husband, Klik tries. Do not make her sorry she said it.
+1310 [P] That's all I can ask. Thank you, Klik.
+1311 [N] Gut him? For what... for takin' what Klik gave him, freely, gladly? No. *This* is the soft-skin sickness. The ownin', the cagin', the screamin'. Klik thought you strong. You are not strong, husband. You are *afraid*. It is unmade. Klik is no man's kept thing. Go.
+1312 [P] [She has turned her back. Leave.]
+1313 [P] You gave me your word, Klik. And you went back to the book-man anyway.
+1314 [P] You're *mine*. I'll gut that book-man, and every man who's ever laid a hand on you!
+1319 [P] Klik... let's make young. A child. Yours and mine.
+1320 [N] *Yes*. Strong-blood, deep-root. Klik has *waited* for a mate worth breedin'. Come, husband. Let us make somethin' that lasts. [After, she presses a hand flat to her belly.] It takes. Klik knows her own body. The young comes.
+1321 [P] [A child. All right, then.]
+1322 [N] No. Klik will *mate* you gladly, husband. But Klik will not *choose* to bear weak young. Strong young, from strong blood. That is all. Bring Klik more, prove stronger, an' ask again. Or take Klik when the drink is in her, if you cannot wait. But that is a thing Klik would never *choose*.
+1323 [P] [...understood.]
+1324 [N] [Klik meets you carrying a squalling newborn bundled in scav-hide, and holds it up for your inspection.] Look. *Look* what Klik made, yours an' Klik's. Strong-young. An' there will be more, husband. Many more.
+1325 [N] Klik's young grows. Strong, like its sire... or strong *despite* him, hah! You keep bringin' Klik meat an' shinies. Klik eats for two now.
+1326 [N] [After, her ruined nose wrinkles.] It took. Good. But the blood in you runs *sick*, husband, rad-sick, glow-sick. The young will be weak for it, thin an' pale. Strong bones, poisoned marrow. Klik will love it anyway, but wash the glow off you before the next, eh?
+1327 [N] [After, she waits, one hand pressed flat to her belly, then shakes her head.] Nnh. Nothing. The seed did not catch. You are not young, husband. Not even a strong-mate commands *this*. It is nature's to give, not yours. We try again... an' Klik hopes. But Klik's blood does not wait forever.
+1328 [N] No, husband. No more. Klik's blood runs quiet now; the young-making time is past. What Klik has, Klik keeps. It was a good hunt. It was *enough*. ...Come. Old wolves have other things to do than make pups.
+1329 [N] [Klik meets you carrying a squalling scrap of young. The jaw, the set of the eyes: not yours. She answers the question before you can ask it.] Young is young, husband. Klik wanted more, an' your seed... your seed sleeps, these days. Strong-young. Klik's young. Yes?
+1330 [P] Klik... you chew Rad-X like it's candy. We should talk about that.
+1331 [N] Klik's people scavenge the *glow*, husband, the deep-rad places the soft-things fear to walk. The rad-med is what lets Klik walk out again, an' again. ...Though Klik's hands shake now, when the tin runs low. That is new.
+1332 [P] Here, take these. Can't have my wife going without. [Give her the rad-meds.]
+1333 [P] It's got its claws in you, Klik. Let me help you stop, for good.
+1334 [P] ...Never mind. Forget I said it.
+1335 [N] It is *hard*, husband. Klik's skin crawls, Klik's teeth itch. Klik snapped at her own kin over nothing today. Do not let Klik crawl back to the tin. See it through with her. Klik cannot do it alone, an' Klik would not say that to any other soul alive.
+1336 [N] Klik does not chew the tin anymore. *You* did that, you an' your stubborn naggin'. Klik is sharper for it, meaner, better. Do not think it means Klik went *soft*.
+1337 [N] Hnh. Good husband. Klik's good husband keeps her standin' tall. Bring more, always more. Klik does not like to run low.
+1338 [P] [Let it be. She is who she is.]
+1339 [N] Stop? Klik has chewed the tin since Klik had teeth to chew it with. ...But Klik's mate asks. An' Klik is no coward. Klik will *try*. Do not leave her to it alone, husband. That is the one way Klik fails.
+1340 [P] I'll be right here.
+1341 [P] You're almost through it, Klik. Don't quit now. I've got you.
+1342 [P] Take the time you need. There's no shame in it.
+1343 [N] The tin has no more hold on Klik. Cleaner-headed, quicker, a better mate an' a better mother for it. An' *you* gave Klik that, husband. Klik does not forget such things. Klik does not forget *you*.
+1344 [P] [You did that together.]
+1350 [N] You went, husband. You went, an' you did not come back, an' Klik is not a thing that waits in a corner to be remembered. Klik took the young an' went home to her people. There is no 'you an' Klik' now. There is only Klik.
+1351 [N] Klik took your 'gift' to her people with *thanks* in her mouth. An' it was poison, slow-death in a sweet wrapper, from her own mate's hand. There is no word in Klik's tongue low enough for what you are. Get gone, while Klik still remembers she liked you.
+1352 [?] Hnh. You. Klik half wondered if the wastes had ate you. ...Klik does not like wonderin', husband.
+1353 [?] A wife is not a shiny you set down an' come back for when it suits you. Klik has been *alone*, husband. Klik's furs are cold, an' Klik's eye has begun to drift back to the camp's young men. Do not let it drift far.
+1354 [?] Hear Klik, husband, for she says it *once*. Klik is done bein' left. You stay, you tend what is *yours*, Klik an' the young both, or Klik takes the brood an' goes home to her people, an' you do not find her again. Klik is not bluffin'. Choose.
+1355 [P] I've been gone too long, Klik. I'm back, and I'm staying.
+1356 [N] Hnh. Big words, husband. Klik will believe your *feet*, not your mouth. Stay believed, an' Klik forgets this ever was. Wander again... an' Klik does not warn you a third time.
+1357 [P] [I mean it. I'm home.]
+1390 [P] Klik... this marriage. It isn't working, not for what you *are*. I won't cast you out, and I won't cage you. I'm setting you free. Keep the young, keep the yard, take whatever mates you want. Just be Klik.
+1391 [N] ...You would do that. For Klik. Husband... no. Not husband. *Friend*. 'One buck forever' was killin' somethin' in her by inches, an' she never *said*, because you were good to her, an' Klik is not cruel. But *this*, Klik's young playin' at her heel, her pickers, her yard, an' no cage, this is the truest gift anyone has ever put in Klik's hands. Klik stays. The yard stays. Your cut of the crews' coin stays yours, same as before. Klik is *free*, an' she will make you *rich* as a thank-you, hah! Come see her whenever you like, friend.
+1392 [P] [Be happy, Klik. You earned it. We both did.]
+1393 [N] Husband... *Friend*! Hah, the old word still comes first. Come to count the yard's coin, or just to see how well Klik does at bein' Klik? Both, eh. Sit, sit. Klik has never in her life been happier, an' she has *you* to thank for havin' the wit to see it.
+1240 [N] You. Klik has watched you long enough. Rich-strong, old-strong. You have *outlasted* this world, an' Klik would have young by a thing that lasts. No more dancin', no more provin'. Klik does the choosin' here, an' Klik chooses *you*. Say the word, provider. Say it, an' Klik is yours.
+1250 [F] Mmh! Firmu-skinnh.
+1251 [F] Yuvo... goodu bonesh!
+1252 [F] Kliky likey. Likey-likey!
+1253 [F] Hnhh. Strongu-thing.
+1254 [F] Comu closer, meaty-one!
+1255 [F] Ooh. Wide-shoulderu.
+1256 [F] Breedu-good, you. Yeh.
+1260 [?] Sulik think the scaven-woman just made Sulik a mate-offer. Sulik does *not* want to be a mate-offer.
+1261 [?] *ahem* Nope. Nuh-uh. Traded with these folks for years. I know that look. Just keep walkin'.
+1262 [F] Ha! Little scavenger's got bold taste. Sorry, darlin'... you couldn't handle it.
+1263 [?] Heh, see that? She knows quality when she smells it. I still got it. ...She's not gonna knife me, though, right?
+1264 [?] Oh... oh my. That's very... no, ma'am, I'm flattered, truly, but I... oh dear.
+1265 [?] Fascinating. The mating display appears wholly indiscriminate as to species. I shall note it in my chronicle. ...Kindly stop looking at me like that.
+1270 [+/F] [...takes a careful step back.]
+1271 [?] [...decides very firmly not to have heard that.]
+1272 [?] [...looks distinctly unsettled.]
+1273 [?] [...suddenly finds somewhere else to be.]
+1274 [?] [...shoots you a look that begs you to control your friend.]
+9850 [N] No. No-no. Klik sees it now. The way you stand, the way you smell, the way your hand keeps knowing where somebody else is. You are *claimed* already, digger. Somebody said the true words on you. Klik does not pick from another's pile. Most-treasure stays Klik's. Go home to yours.
+999 [P] ...You're right. I'm sorry, Klik. She's waiting for me.
+8330 [N] Nuh-uh, little smoothskin. You got growin' left to do 'fore Klik takes your measure. Come back when the wasteland's put some years on you.
+29001 [D] You taught Klik to make her own Rad-X.
+29002 [D] You learned Powpapa, the Scaven-pickers' unarmed style.
+29003 [D] You learned Shinkpapa, the Scaven-pickers' melee style.
+29004 [D] You sold Marty's smooch to the Scaven-pickers.
+29005 [D] You got rid of the Scaven-pickers for Measles.
+1500 [N] Sit, husband. The wall holds, the pot is full, no soft-thing needs killin' this hour. Rare, that. Talk with Klik a while. What is in you?
+1501 [N] Hah. Look at them. Strong-young, yours an' Klik's, all of them. See the big one bite? Bit a soft-thing trader on the ankle for laughin' at his teeth. *Good.* Klik made young her whole life for the *tribe*, husband. Duty. Numbers on the wall. These ones... these Klik made for *wantin'* to. You did that to Klik.
+1502 [N] No young yet, between us. Klik *feels* it, the empty of it. All Klik's life the young came easy, a whole flood of them, more than the camp could count. Now Klik waits on *one* man's seed. An' waitin' is not a thing Klik does well, husband. Come to the hides more, provider. Klik would fill this tent with strong-young that are *yours*. That is not duty talkin' now. That is Klik.
+1503 [N] Klik's pickers? They *eat*. They are armed. No soft-warlord dares the camp while Klik's mark is on the poles. Weddin' a provider did not soften Klik's fist, husband, it *fed* it. They call you the queen's provider now.
+1504 [N] Ha! Regret? Pah. Klik could crook one finger an' have a *hundred* soft-boys warm these hides, young, pretty, *eager*. Klik has *done* this, many times over. An' Klik chose the *one*. Not because the hundred stopped wantin' Klik, because not one of the hundred could feed a brood, hold a wall, out-provide a whole camp the way you do. The many are a good night, husband. The one is a *winter survived*. Klik is a leader. Klik does the sum the tribe cannot. ...An' the many never even learned Klik's name, under the horn. You did. *That* one, Klik did no arithmetic on. That one just... is.
+1505 [N] ...This. [She works the horned helmet off, sets it in her lap, an' lets you see her, unarmored.] This is a thing the hundred never got, husband. This Klik keeps for the one. Sit. The wall holds. Klik will move when Klik must. ...Not yet.
+1510 [P] Sit with me a while, wife. How fares our life?
+1511 [P] The young. Tell me of our brood.
+1512 [P] And your tribe, my queen? How do the pickers fare?
+1513 [P] Any regret, Klik, binding a woman like you to one man?
+1514 [P] [Sit close and say nothing.]
+1515 [P] [Enough for now. Rest, wife.]
+1516 [P] [Ask her something else.]
+1520 [N] Soft-things look at this an' see garbage. Klik looks at this an' sees a *fortune* nobody troubled to bend down an' pick up. Say the word, partner. Klik brings her pickers here, the hard-hands of the tribe, an' Klik turns your fort's *rot* into *coin*. A yard. A real one. Klik was born for this before ever Klik was born for you. Say yes.
+1521 [?] [She is bellowin' orders before you finish the word; within the hour the tribe is haulin', sortin', stackin', a dozen sharp-eyed pickers where there were only rust-heaps.] It is *done*. Klik's yard. Bring Klik your scrap. Bring Klik the fool-things others throw away. An' when Klik's crews go out... oh, partner, what they will drag home. *This* is Klik's true trade. Beddin', breedin', rulin', yes. But the *seein'* of worth where others see waste? That is the oldest thing Klik is.
+1522 [N] Partner! Come, come. The yard is *fat* today. What does Klik do for you? Take your scrap, send you huntin', or hand you the coin the crews brought home? Speak. Klik is busy bein' rich.
+1523 [N] Show Klik. *All* of it, the junk you think is junk. Worthless. Worthless. *This.* A fool gives you ten caps for this. Klik gives you *forty*, because Klik knows what it becomes. Never sell to soft-traders, partner. They lie about worth. Klik does not.
+1525 [N] [You come back with the crew's cart full of salvage, an' Klik grades the haul piece by piece.] Hah. This one. *Good* eye, partner. This one you should have left, it is slag. But *this*, this you carried like it was nothin', an' it is worth your whole day. You are *learnin'* the seein'. [She pays you.] Prospector, the soft-things call it. Klik's people have an older word. Go again, when your legs remember how.
+1526 [N] [The crew straggles home near-empty.] Bad ground. It happens. Some days the wastes give nothin', no matter the eye. But you brought *this* back, an' you *knew* to. Small. But you saw it. That is the whole trade, partner. Most days a little seein', some days a fortune. Rest. Go again.
+1529 [D] A scrap pile shifts and comes down on you.
+1527 [N] [She drops a heavy pouch into your palm.] The crews' take, partner. While you were off doin' whatever soft-things do, Klik's pickers turned the fort's rot into *this*. Honest coin. Klik did not know coin could be *honest*. But this? This is the tribe workin' good ground, an' the ground bein' *yours*. Feels strange. Feels good. Come back when it fills again.
+1528 [N] Greedy! The crews only just emptied their packs, partner. Coin is not a spring. Give the pickers a day, two. Then come, an' Klik will have a pouch heavy enough to make even you smile. Go be useful somewhere. Klik has scrap to sort.
+1530 [P] Let's talk salvage and scrap, Klik. What of this trade of yours?
+1531 [P] Do it. Bring your pickers here. Build your yard.
+1532 [P] I've got scrap to sell. Give me your honest price.
+1533 [P] Send me out on a scav run with your crews.
+1534 [P] What's the yard earned while I was gone?
+1535 [P] [Back.]
+1536 [P] The crews sent word up, Klik. What's happened?
+1540 [N] Partner! A crew cracked a *sealed* one, pre-war, buried, untouched. Full of good-things, clean-things, the kind soft-collectors weep for. A fortune. Now, do we split it fair with the crew that dug it, or does the yard keep the lion's share? Klik will do either. Klik only asks that you *choose*, an' mean it.
+1541 [P] Split it fair. They dug it. They share it.
+1542 [P] The yard keeps the lion's share. We're a business.
+1543 [N] Good. *Good*. A crew that eats when it wins digs twice as hard the next time. Klik has known this since she was small an' hungry. [She counts your cut in.] They will follow you into the glow now, partner. That is worth more than the caps. Though the caps are also very nice.
+1544 [N] It is your yard. Your call. [The caps sit heavy in your hand.] ...But mark it, partner. A picker who feels cheated picks slower, an' sometimes picks for himself, where Klik cannot see. Coin bought today. We will see what it cost.
+1545 [N] A crew went far, the old rail-cut, good ground, an' did not come home on time. A runner crawled in sayin' *raiders* have them pinned in a culvert, out of water, out of time. Klik can send warriors. It costs us the day, an' maybe blood. Or we do not, an' the ground keeps them. Choose, partner, an' quick. The runner bleeds while you think.
+1546 [P] Send Klik's warriors. Bring them home.
+1547 [P] We can't spare anyone. Write them off.
+1548 [N] [Half a day later the war-party comes home bloodied, the rescued crew slung between them, the raiders left for the geckos, an' the salvage hauled back.] They will not forget this, partner. A picker who knows the yard *comes* for him gives you his whole life. Klik built her tribe on exactly this. You just bought it deeper.
+1549 [N] It is done. Or... it is *not* done, an' that is the point. The ground kept them. The yard will pick again, partner, because the yard must eat. But the hands here now know a number. How many days late you may be before the yard stops comin'. Klik set that number lower than she liked.
+1550 [N] They found somethin' *live*, partner. Under the pre-war concrete, a sealed thing, hummin', lights on it, older than the war an' not dead. Could be a fortune whole. Could take a picker's arm off. A clever hand could make it safe an' rich. Or the crew cracks it rough an' we *pray*. Or we drag it back to the waste an' forget we saw it. You are the clever one, partner. Usually.
+1551 [P] [Make it safe.] Let me at it, carefully.
+1552 [P] Have the crew crack it open. Rough and fast.
+1553 [P] Dump it back in the waste. Not worth a hand.
+1554 [N] Hah! Klik *knew* there was a use for all that head-cleverness. Intact cells, a clean core, worth more than a month of scrap. The crew looks at you like you pulled a rabbit from the rads. Do that again sometime, partner.
+1555 [N] [It goes wrong. A picker burns his hand, an' the salvage slags itself to ruin.] Ptah. That is the trade, partner. The dangerous ones are dangerous. No shame in a bad pull, only in not learnin' from it. The hand will heal. The salvage will not. Onward.
+1556 [N] [The crew pries it open fast an' dirty; it comes apart without takin' anyone with it, an' there's good coin in the guts of it.] Rough an' lucky. Klik's favorite kind of rich. Do not lean on luck too often, partner. She is a fickle wife, that one, an' Klik does not share well.
+1566 [N] Safe. Klik would have *risked* it, but Klik has all her fingers because sometimes Klik did not. No coin today. No burned hands either. A dull kind of wise. You are allowed a *few* of those, partner.
+1557 [N] Another outfit is workin' *our* ground, partner, south of the rail-cut, pullin' salvage that is the fort's by right of Klik's mark. Bold soft-scavvers. We run them off. Klik *enjoys* this. Or we cut a shares deal, split the ground, keep the peace an' less coin. Or we let it lie, an' they bleed our take slow. Klik leans toward the first. Klik always leans toward the first.
+1558 [P] Run them off. This is our ground.
+1559 [P] Cut them a shares deal. Split the ground, keep the peace.
+1560 [P] Let it lie. Not worth the trouble.
+1561 [N] [Klik takes a dozen hard-hands south an' comes back with the rival outfit's tools in a sack, no blood needed, mostly.] Ours again. A yard is only as safe as it is *feared*, partner. Now they tell other scavvers the fort's ground has *teeth*. Worth more than the day it cost. Word travels. Klik makes sure it travels *right*.
+1562 [N] [Klik strikes the deal: shared grounds, a split of the take.] Peace. Less coin. But now there are *two* outfits who owe the fort a favor instead of one that hates us, an' Klik has learned, slow, an' late, that a friend with a shovel is sometimes worth more than a fright.
+1563 [N] Fine. *Fine.* They poach, we lose a little, nobody bleeds. But Klik tells you what happens, partner. The bold ones talk. Soon it is two outfits on our ground. Then three. A yard that will not defend its dirt does not *keep* its dirt. Mark Klik's words. Klik is usually right about dirt.
+1564 [P] Otto could turn your scrap into finished goods, not just sell it raw.
+1565 [N] [You bring Otto down to the yard. Inside a day he's set up a bench in the corner, turnin' Klik's raw salvage into repaired weapons, loaded rounds an' workin' parts that sell for triple the scrap-price.] The quiet one has *good* hands. Klik hates that she likes it. Raw scrap is coin. Scrap that Otto has *touched* is a fortune. Keep him, partner. Klik's yard an' Otto's bench. This is a thing that *lasts*.
+1600 [?] Ha! Bound *others*, did ya? Course ya did. A strong picker takes what mates they can keep an' feed. My own mother kept three, an' the tribe was fatter for it. Smooth-skins knot theirselves to the *one* an' call it love; we call it thin. Bring 'em all to the fort, mate. A proper brood-mother runs the compound. I'll set the young to their chores an' the other mates to their corners, an' none'll go wantin'.
+1601 [P] You know I've bound others besides you.
+1602 [?] That cold Dome woman with the countin' eyes, though... Xian? *She*'ll not share a nest easy. Too much head, too little pack in her. Watch she don't try an' weigh the young on them little scales of hers.
+1680 [P] Klik. Are you straying? With the book-man in the library?
+1681 [N] Ha! The book-man? Klik hauls him glow-junk an' laughs at his old-goat eyes when he thinks she don't see. That is *all*, husband. But you come to Klik's tent with the *ownin'* in your mouth, the cagin'. That is the soft-skin sickness, an' it does not become a mate of Klik's.
+1682 [P] You're right. That was small of me. Forgive it.
+1683 [P] I don't believe you.
+9880 [Pd] You lie!
+1684 [N] Klik... talks to him. He asks of the East, of the deep-glow, of the old dead world, an' he *listens*, like her words are salvage worth the haulin'. You stopped askin', husband. You stopped bein' *here*. That is not beddin'. But do not you dare tell Klik it is nothin'.
+1685 [N] Yes. Klik took him. He is old, an' rich, an' *proven*: lived long an' held much out here where the weak get eaten, an' there is fire in the old goat yet. An' you were *gone*, husband. Gone an' gone. Young is young; whose seed hardly matters. You knew what Klik was when you wed her.
+1686 [N] Hnh. So the strong-thing *can* bend without breakin'. Good. Come back to Klik's furs, husband, an' do not make her wait so long again that her eye goes walkin' the camp.
+1687 [N] You call Klik a liar. In her own tent. Then believe what you like, soft-skin. Klik does not answer to a jealous pup.
+1688 [N] The book-man? Klik hauls him glow-junk, husband, an' that is *all*. But someone has been fillin' your ears. The *crier*, was it? Larkin? He wants Klik's yard. A husband who does not trust his wife is the easiest tool in his box. Do not be it.

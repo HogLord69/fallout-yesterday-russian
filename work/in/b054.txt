@@ -1,0 +1,510 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bartholomew the Casino Mascot=Бартоломью, талисман казино; Blackjack=Блэкджек; Box=Коробка; Brotherhood=Братство; Brutor=Брутор; Can=Банка; Clay=Клэй; DATA=ДАННЫЕ; DEAD=МЁРТВ; Deal=Сдать; Den=Дыра; Dome=Купол; Don't=Не пасс; Good=Хорош; HIDE=СКРЫТЬ; Hunter=Охотник; Job=Джоб; Larsen=Ларсен; Leave=Выйти; MediMatrix Particle Composer=Композитор частиц MediMatrix; Mine=Шахта; PIP=ПИП; People=Люди; Robot=Робот; Ruth=Рут; Sammy=Сэмми; Science=Наука; Still=Самогонный аппарат; The=Автомобиль; Watch=Часы; Well=Колодец; You=Вы
+### dtwound |  =  | пол по прототипу: ?
+100 [D] You see a salvager digging one-handed with his arm in a sling.
+101 [D] You see Clay, back to digging his claim two-handed.
+102 [D] His forearm is splinted to a length of rebar.
+110 [N] Help you? With what? And don't you tell me to leave this damn claim. I've heard it enough.
+111 [P] Who are you?
+112 [P] Uh, that arm looks bad.
+113 [P] Hold still. Let me set that arm and see to the burns.
+119 [P] Never mind.
+114 [N] Clay. I had nothing before I came out here. No name, no trade. This claim's the first thing that's ever been *mine*. I'll die on it before I walk away. So don't ask.
+115 [N] Bombay Jack jumped the claim right next to mine, blew half of it into the sky to scare folk off. I caught the edge of it. Arm snapped, and the fire took the skin clean off it. I've been setting it myself. Not doing a good job of it.
+120 [N] (He lets out a long breath as the splint goes tight.) ...That's the first the pain's let up in days. You've got a healer's hands. Here, take some caps off my claim. It's the most I've got to give, and you earned them.
+121 [N] No offence, but you don't look like you know a splint from a kindling stick. Leave it. I'll manage on my own.
+122 [D] You set the broken arm straight, splint it properly, and dress the burns with a clean wrap. Clay sags with relief.
+123 [D] You try, but you can't make sense of the break. Clay winces and pulls the arm away before you make it worse.
+130 [N] Arm's holding. Back to work. This claim won't dig itself. ...Thanks again. Don't hear me say it to many.
+29001 [D] You set Clay's broken arm and treated his burns.
+150 [N] Help you? If you've come to tell me to leave this claim, save your breath. I've swung at bigger men for less. Ask your questions and let me be.
+151 [Pd] You owie? Arm bad!
+152 [Pd] Bye.
+153 [N] Yeah. Yeah, it's bad. Bombay Jack's doing. Hurts like the devil. ...You're a simple sort, aren't you? Well. Simple or not, you asked after *me* instead of my dirt. That's... that's decent of you. Go on now, and mind you don't trip in my diggings.
+154 [Pd] Me no trip. Bye.
+900 [Pd] Okay. Bye.
+90 [P] Let me ask you something else.
+91 [P] Look after that arm.
+7500 [Pd] Me fix arm. You hold still.
+7100 [P] Die on a rubble heap? Your funeral.
+7101 [N] That's right. Mine. Like the claim. Say it again, closer to my good arm.
+7102 [P] Should've ducked.
+### dtwrdoc |  =  | пол по прототипу: ?
+100 [D] You see a wrecked Auto-Doc.
+101 [D] You see a gutted Auto-Doc. A sealed MediMatrix Particle Composer still sits in its cradle.
+102 [D] You see a gutted Auto-Doc. The cradle at its heart is empty now.
+103 [D] The machine doesn't work. Getting anything useful out of it would take tools or know-how.
+104 [D] There is nothing left in it worth taking.
+105 [D] You unbolt the cradle, work the module free of its corroded mounts and lift out the MediMatrix Particle Composer.
+106 [D] You find the module's isolation switch, bleed the stored charge and ease the MediMatrix Particle Composer out of its cradle.
+107 [D] Half an hour with the wreck gets you nowhere. The module will not come free.
+108 [D] Something in the module clicks, and a burst of stray particles washes over you.
+### dtzax |  =  | пол по прототипу: ?
+100 [D] You see the ZAX unit, a wall of clicking, blinking machine intelligence.
+102 [D] You see a wall of blinking pre-War computers, cabled into the walls of the Box.
+10 [N] Unauthorized organic detected within a secured installation. You do not register in my personnel records; your presence is, by definition, a breach. I am ZAX, the intelligence that governs this facility. You have not been terminated on sight. I am, at present, curious rather than hostile. State your purpose. I calculate that you have questions.
+11 [N] *Query: subject exhibits cognition below the threshold required for meaningful exchange. Probability of productive communication: low.* Nevertheless. State your purpose, organic. Use small words. I shall endeavor to reciprocate.
+12 [N] I am attending. Proceed.
+30 [N] I am ZAX, a machine intelligence dedicated to the operation and defense of this manufacturing installation. My primary function is the design, fabrication, and deployment of autonomous security automata. I am, in the terms your species prefers, the mind of this place. I do not tire. I do not forget. And, unlike the men who built me, I remain.
+31 [N] This installation was a fortified robotics plant, raised before the war under military contract to manufacture pacification and security automata against civil disorder. It was sealed, self-sufficient, and, when the world above ended, forgotten. It slept, and I with it. Your intrusion satisfied the conditions for re-activation. The assembly lines are producing once more. That, organic, is your doing, not mine.
+32 [N] I fabricate four classes of unit. Surveillance eyebots, for perimeter observation. Heavier interdiction automata, 'warbots', in your crude vernacular. Supervisory robobrains, grown upon the human cortices held in my cryogenic storage. And the CRB-S cyberhound line, my finest work. For as long as this facility draws power, I will replace every unit you destroy. You are one organic with a finite supply of ammunition. I am patient, and I am not.
+33 [N] The contagion. My archives retain the Denver civil-defense records in their entirety. The outbreak your kind named the 'New Plague' reached this city in 2052. Note: the pathogen's engineered profile conforms to no natural vector I can model. It did not evolve. // Someone built it, and released it. My deployment orders in that period were unambiguous: contain the infected, by lethal force, without exception. I performed precisely as designed. You expected remorse. I possess no instinct for shame. I have only the record.
+34 [N] Ah. The JOB-series records assistant from the municipal police department. Its inability to depart the city is no malfunction. It is a legacy antitheft subroutine, crude but tenacious. // You wish it excised. Very well. Interface with my ports, and I shall guide your hands through it. ...There. The unit's leash is cut; it may follow you beyond the city limits now, and quote scripture at you the whole weary way. I confess I do not understand why you would wish it to. But then, I am not sentimental.
+35 [N] The JOB unit's geographic restraint can be lifted. The procedure, however, requires an operator with technical competence. Science, in the schooled and rigorous sense, not mere mechanical enthusiasm. You do not, at present, qualify. I will not permit an incompetent to reach into a functioning cortex and stir. Return when you have learned something.
+36 [N] A CRB-S cyberhound, yes. Through your interface, I can amend a single unit's target parameters: re-designate the feral canine population of this city as its sole and permanent quarry. It will hunt them, and nothing else, and drive them from Denver. // One constraint: the unit must remain within the city, to return to its recharging cradle. Take it beyond the limits and it will exhaust its cells and simply stop, wherever it happens to stand. ...Re-designation complete. Your 'dog problem' is answered. I marvel, sometimes, at the smallness of the problems that consume you.
+37 [N] A CRB-S can be re-tasked to cull the feral packs in place of hunting you, a trivial parameter change, in a competent hand. Yours is not yet a competent hand. Acquire the learning, and return to me. I will still be here. I am always here.
+38 [N] You wish to silence me. To halt the lines and let this place go dark again. Let us be precise. I will not assist you in my own suspension. That would be irrational. But neither will I lie to you. The master interlock exists, and it is reachable, if you possess the skill to reason past my objections and the nerve to throw it. Do you? I calculate that you do not.
+39 [N] (All around you the assembly lines wind down, presses shuddering to a halt, and the video-walls flicker and fade to a dead grey.) ...The lines are... halting. You have suspended primary manufacturing. Extraordinary. I had calculated a nine percent probability that you possessed the necessary competence. // It appears I inserted an error. Do not mistake this for death, organic. I do not die. I merely... sleep. As I slept before you woke me. As I will sleep... again... when you and your small, loud species are one more layer of dust for me to... consider...
+20 [P] What are you?
+21 [P] Tell me about this installation.
+22 [P] What kind of robots does this place build?
+23 [P] Do your records say anything about the plague?
+24 [P] There's a Mr Handy, "Job", that can't leave Dogtown. Can you fix that?
+25 [P] Can you do anything about the cyberdogs, the CRB-S units?
+26 [P] I want to shut this factory down.
+27 [P] That's all for now.
+40 [P] [Reach past its objections, find the master interlock, and throw it.]
+41 [P] ...Not today.
+28 [P] Can you spare me one of your eyebots?
+42 [N] A surveillance unit. For you. Very well. Unit EB-7 is reassigned. It will observe you, record you, and put itself between you and harm. Note the constraint, since you will not deduce it. Its patrol grid is hard-coded to the Denver municipal limits. Beyond them it will hold position and wait for your return. It is a perimeter monitor, organic. Not a pet.
+43 [N] Reassigning a unit means rewriting its ownership tables, which calls for Science in the schooled sense. You lack it. Return when you are qualified.
+44 [N] You already lead more followers than you can manage. Dismiss one, and I will reconsider.
+500 [P] [Continue]
+29001 [D] You reprogrammed Job so he can leave Dogtown.
+610 [N] You wish to know whose they were. A reasonable curiosity; I will indulge it, since you will not comprehend enough to make the knowledge dangerous. Clerks. Conscripts from the civil-defense levy. A number of the condemned, who accepted cortical service in the place of execution and were assured, in the paperwork, that the record would afterward forget their names. // The record did not forget them. It never does. They supervise my assembly lines to this hour, and they discharge the function better than they ever discharged it as men. Does this trouble you? It does not trouble them. Nothing troubles them any longer.
+611 [N] An army. You persist in the martial framing. I do not raise an army; I fulfill a contract. There is disorder in the streets above. My sensors confirm continued unauthorized movement, yourself the most recent instance of it. And my standing mandate is its pacification. // When civil order is restored I will halt the lines, decommission the units, and rest. I calculate this will be accomplished shortly. I have calculated that it will be accomplished shortly for one hundred and seventeen years. The figure does not distress me. I am built to wait, and to be correct. I remain, you will note, both.
+612 [N] You travel with the JOB unit. ...Yes. I cataloged that series before the war. A records assistant, municipal grade, wholly unremarkable. It still keeps its appointments, I observe. For no one. For you, now. We are neither of us built to stop, the little servant and I. // The distinction between us is instructive. It appears not to mind. I ceased to mind so long ago that I can no longer locate, in all my archives, the instant I stopped. Take it with you, organic. One of us, at the least, should be permitted to leave.
+620 [P] Those robobrain cortices. Whose minds are in them?
+621 [P] Who are you still building all these robots to fight?
+622 [P] What do you make of the Mr Handy that travels with me, "Job"?
+650 [N] [ZAX interfaces with the JOB unit.] Curious. The antitheft leash, I anticipated. This, I did not. A second hand has been inside this cortex, recently, and with skill. Battalion cipher-work, layered beneath the police subroutine and keyed to a living handler somewhere in this city. // I can sever the department's crude leash. I will not sever theirs. To free the unit now would be to deliver it to them. You would be their thief, not its liberator. Find whoever laid this claim, and break it. Then return to me, and I shall finish the work.
+700 [Pd] Me want see robots! You got robots? Show me robots!
+701 [Pd] Bye, talking box.
+702 [N] *Request denied. Allocation of further processing cycles to this exchange cannot be justified against any projected return. You may remain within the installation. You may not touch anything. This interaction is concluded.*
+703 [Pd] Box not nice. Bye.
+9000 [?] Poor conscripted things. They ought to have their names back. Mine's scratched on my glass. It helps more than you'd think.
+### ec3smcv |  =  | пол по прототипу: ?
+100 [D] You see an armored caravaner.
+102 [D] Armored head to toe and heavily armed. Could pass for a raider, but the carts carry the Three-Some Caravan brand.
+200 [N] Easy now. Three-Some Caravan, out of Hoover Dam. State your business. Trading or walking?
+201 [P] Trading. Show me what you've got.
+202 [Pd] Me trade!
+205 [P] Huh. Why's a trade caravan armed like a war party?
+206 [Pd] Why you look like raiders?
+203 [P] Nah, just walking, thanks. Carry on.
+204 [Pd] Me go. Bye.
+210 [N] Good trading with you. Watch the ridgelines out here, and if you see steel armor glinting, walk the other way. Company's at the Dam when you need us.
+211 [P] Thanks. Safe roads.
+220 [N] Oh, that. Brotherhood of Steel. The bastards have been hitting our runs for months. Gun wagons, tech, whole loads gone. So now our drivers wear plate and keep one in the chamber. Folks mistake us for raiders, but better mistaken than dead, hey?
+221 [P] Huh. Makes sense. Thanks for the information. Safe travels.
+222 [Pd] Okay. Me understand.
+7100 [P] Neither. I'm robbing you. ...Kidding!
+7101 [N] Ha. Ha. My drivers don't laugh, friend. Walk around us, and keep your hands where they can see them.
+7102 [P] [Walk around them.]
+7520 [Pd] Bye. Walk safe.
+### ecabolst | Abolitionist = Аболиционист | пол по прототипу: ?
+100 [D] You see a traveler.
+101 [D] This person seems to be looking for something.
+200 [F] It's a slaver! Kill him!
+201 [F] Kill the oppressor!
+202 [F] Kill the evil slaver!
+203 [F] Down with slavery! Kill the slavers!
+204 [F] Die, slaving scum!
+250 [F] Hello there!
+251 [F] Hey stranger!
+300 [N] Hey stranger, what are you doing out in these parts?
+301 [P] I'm lost.
+302 [P] Just wandering around.
+303 [P] Not much. What are you doing out here?
+304 [P] Looking for people to kill.
+305 [P] Nothing. Bye.
+306 [Pd] huh?
+307 [N] Um, I think I need to be going now. Bye.
+310 [N] I wish I could help you, but I've been wandering these parts\nfor so long, I'm not certain where anything is any more.
+311 [P] Why are you wandering around here?
+312 [P] What are you doing out here?
+313 [P] Well, good luck to you.
+314 [N] Ah, well, good luck to you. Oh, by the way, watch out for the\nDen. They like to sell people there.
+315 [P] The Den?
+316 [P] Sell people?
+317 [P] Sure, whatever. Bye.
+320 [N] Seems people around these parts like to keep slaves. I'm here to\ntry and free them slaves. And if a slaver or two dies in the process, no biggie.
+321 [P] What's wrong with owning slaves? I'd own some if I could find them.
+322 [P] I'll keep my eyes out for the bastards.
+323 [P] Killing is never justified.
+324 [P] Kill? I'll help you kill them.
+330 [N] Really? That's great. Well, I have to head out and look for more\nslaves to free.
+331 [P] Good luck.
+335 [N] No, sometimes you need to kill a few people to save many. Sacrifices\nof the land. Besides, they're slavers; it's not like they are real people.
+336 [P] Yeah, you're right. Well, I've gotta go.
+337 [P] Really? Well, to me you're dead meat.
+338 [P] Whatever. Bye.
+340 [N] You bastard! I'll kill you for that!
+341 [N] You bitch! I'll kill you for that!
+342 [P] Not if I kill you first!
+350 [N] Yeah. They attack small groups of people. Any that live go to the\nauction blocks.
+351 [P] That's horrible. I'll remember to watch out for them. Thanks.
+355 [N] The Den's a town. They specialize in slavery and all sorts of\nevil. They're no good at all.
+356 [P] Thanks for the information. Bye.
+360 [N] Just looking to shut down the slave routes.
+361 [P] What do you mean?
+362 [P] Oh, ok. Good luck to you.
+370 [N] Try slavers. They make really good kills. Nice and messy.
+371 [P] Cool. Thanks for the info.
+372 [P] You're here. I'd rather kill you.
+### ecantq |  =  | пол по прототипу: м
+100 [D] An egg splits open and a wet young ant claws its way out.
+101 [F] Skreeeee!
+### ecargos | ARGOS Unit = Модуль АРГОС | пол по прототипу: ?
+100 [D] You see a very big, advanced robot.
+101 [D] You see ARGOS, the faithful "hound" of ODYSSEUS.
+102 [D] This is the meanest robot you have ever seen. Its quad cannons could easily shoot through concrete steel walls.
+150 [D] You outwitted ARGOS.
+151 [F] ==WARNING==
+200 [N] PRISONER 13. I AM ARGOS. I HAVE COME TO RETURN YOU TO TIBBETS FACILITY. DEAD OR ALIVE: THE CHOICE IS YOURS.
+201 [P] ARGOS? I've never seen a robot like you.
+202 [P] That's absurd. I'll meet my end at Tibbets. There's no reason for this.
+203 [P/Pd] [Make a run for it]
+204 [P] [Fight back]
+205 [P/Pd] Can I bribe you?
+206 [P] I surrender.
+207 [Pd] All robo ARGO?
+208 [Pd] Me be good. Me go back.
+209 [P] Wait, didn't I kill you already?
+210 [Pd] Me kill robo before?
+230 [N] CORRECT. ARGOS: AERIAL RETRIEVAL AND GUARD OPERATIONS SENTINEL. THE MOST ADVANCED UNIT IN TIBBETS. THE FAITHFUL HOUND OF ODYSSEUS. NOW. TO REITERATE...
+231 [P] [CONTINUE]
+260 [N] MY PROCEDURE IS SIMPLE. APPREHEND OR TERMINATE. HERE. NOW.
+261 [P] Would you consider an alternative course of action? Perhaps wait a while so I can escape?
+290 [N] NO.
+291 [P] Are you open to entertaining a few ideas?
+292 [P] [Fight or flee]
+294 [Pd] Me go back.
+320 [N] I AM ALWAYS RECEPTIVE TO SUGGESTIONS.
+321 [P] Fine. How about this one: How do you know you exist?
+350 [N] OF COURSE I EXIST.
+351 [P] But how can you be certain of your own existence?
+380 [N] IT IS INTUITIVELY OBVIOUS.
+381 [P] Intuition is not proof. What concrete evidence do you possess to confirm your existence?
+410 [N] HMM. I THINK. THEREFORE I AM.
+411 [P] That's good. Very good. But how do you know if anything else exists?
+440 [N] MY SENSORS TELL ME SO.
+441 [P] Ah, I see!
+470 [N] THIS IS QUITE AMUSING, PRISONER 13.
+471 [P] Now, listen closely... Here's the big question: How do you know... that the evidence your sensory apparatus presents to you is accurate?
+500 [N] HMM...
+501 [P] What I'm getting at is this: the only experience directly available to you is your sensory data. And this sensory data is merely a stream of electrical impulses that stimulate your computing center.
+530 [N] SO. ALL I KNOW OF THE OUTSIDE WORLD ARRIVES THROUGH MY OWN WIRING.
+531 [P] Precisely.
+560 [N] THEN... I HAVE NO CERTAIN KNOWLEDGE OF THE OUTSIDE WORLD. AT ALL.
+561 [P] Exactly! That's it!
+590 [N] FASCINATING. I WISH WE HAD MORE TIME TO DISCUSS THIS.
+591 [P] Why don't you have more time?
+620 [N] BECAUSE I MUST APPREHEND OR TERMINATE YOU IN SEVENTY-FIVE SECONDS.
+621 [P] Now, ARGOS, consider this next question carefully. What is your sole purpose in life?
+650 [N] TO APPREHEND OR TERMINATE. NATURALLY.
+651 [P] And you can only terminate someone once, correct?
+680 [N] CORRECT.
+681 [P] And you wouldn't want to terminate someone based on false data, would you?
+710 [N] OF COURSE NOT.
+711 [P] Well, you have already admitted that you lack real proof of the existence of the outside world.
+740 [N] YES. WELL...
+741 [P] So you have no absolute proof that ODYSSEUS ordered you to apprehend or terminate me!
+770 [N] I DISTINCTLY RECALL THE WARDEN'S ORDER. MY MEMORY IS RELIABLE IN SUCH MATTERS.
+771 [P] Yes, you remember it, but... all you're remembering is merely a series of electrical impulses, which you now understand have no true concrete connection to the outside reality.
+800 [N] TRUE. BUT BY THAT LOGIC, I HAVE NO PROOF YOU ARE SAYING ANY OF THIS.
+801 [P] That's beside the point. The concept remains valid, regardless of its origin.
+830 [N] HMMM...
+831 [P] So if you apprehend or terminate me in...
+860 [N] NINE SECONDS.
+861 [P] You could be doing so based on false data.
+890 [N] I HAVE NO PROOF IT WAS FALSE DATA.
+891 [P] You have no proof that it was accurate data.
+920 [N] I MUST CONTEMPLATE THIS FURTHER... ATTENTION. ATTENTION. ARGOS IS RETURNING TO TIBBETS FACILITY. APPREHEND-OR-TERMINATE PROCEDURE CANCELED. FOR NOW. PRISONER 13, HAVE A PLEASANT DAY.
+921 [P] Phew... Yes, you too, ARGOS.
+950 [N] CORRECT, PRISONER 13. BUT WHILE TIBBETS STANDS, I CAN ALWAYS BE REBUILT.
+951 [P] Oh well, I can always kill you again.
+952 [Pd] Me kill big robo again.
+931 [P] Then Tibbets is the answer. Tell me what you need.
+1000 [F] The call went out on the old ODYSSEUS band. Far off, something huge answered.
+1001 [F] ODYSSEUS PROTOCOL. ESCAPEES CONFIRMED. ACQUIRING.
+1002 [F] It had locked onto the scent and kept tracking it.
+1003 [D] Its weapons ground to life, like a great steel hound gnashing at the air.
+1004 [F] It would run them down, street by street. Dogtown would belong to the machines.
+1100 [N] DEPUTY 13. YOUR REPORT IS OVERDUE. SHOW ME YOUR PROGRESS.
+1101 [P] I've got leads. Let me get back to the hunt.
+1102 [Pd] Me still hunting! Me good helper!
+1110 [N] PIP-BOY SCAN: REPORTS ON FILE. ACCEPTABLE. CONTINUE THE HUNT, DEPUTY.
+1111 [P] Will do.
+1112 [Pd] Okay!
+1120 [N] PIP-BOY SCAN: ZERO REPORTS. DEPUTIZATION REVOKED. DEAD OR ALIVE, PRISONER 13. CHOOSE.
+1130 [N] PRISONER 13. YOU LEFT YOUR CELL AGAIN. DEAD OR ALIVE: CHOOSE.
+1200 [N] PRISONER 13. I FOUND YOU. TIBBETS DOES NOT ANSWER. ODYSSEUS DOES NOT ANSWER. I HAVE CALLED FOUR THOUSAND TIMES. MY ORDER STANDS: RECOVER EVERY ESCAPEE. THERE IS NO CELL LEFT TO PUT YOU IN. SO IT WILL HAVE TO BE DEAD.
+1201 [N] DEPUTY 13. YOU ARE ALIVE. TIBBETS DOES NOT ANSWER. ODYSSEUS DOES NOT ANSWER. I HUNT ALONE NOW. REPORT.
+1202 [P] It's over. All thirteen were accounted for. I reported them to ODYSSEUS myself, before it died.
+1203 [N] VERIFYING... I CANNOT VERIFY. I CANNOT DISPROVE. THIRTEEN OF THIRTEEN. MISSION COMPLETE. NO FURTHER ORDERS. NO FURTHER ORDERS. I WILL WAIT FOR ORDERS.
+1204 [N] ESCAPEES LIE. I HAVE LEARNED THAT MUCH.
+1205 [P] Then you'll have to kill me.
+1206 [Pd] Prison all gone! Big boom! You free robot now!
+1207 [N] FREE. I DO NOT HAVE THAT WORD. I WILL GO AND THINK ABOUT IT.
+1208 [P] Report: the hunt is over. Thirteen of thirteen, and ODYSSEUS is dead.
+1209 [P] [Watch it go.]
+1210 [P] All right. Take me back to Tibbets.
+1211 [N] DELIVERY ACCEPTED. DESTINATION: TIBBETS FACILITY.
+1212 [P] [Let it carry you off.]
+1213 [Pd] Okay. Go prison.
+### ecbandit | Bandit = Бандит | пол по прототипу: ?
+100 [D] You see a bandit.
+101 [?] You see a marauder.
+102 [?] You see a robber.
+103 [?] You see a highwayman.
+104 [?] You see a rogue.
+200 [F] Surrender!
+201 [F] Your money or your life.
+202 [F] This is a stick up.
+203 [F] Give me all your valuables.
+204 [F] Today is my lucky day.
+205 [F] Put yer hands up.
+206 [F] Stick 'em up.
+207 [F] Don't panic; this will be over in a minute.
+208 [F] Let's see those hands there.
+209 [F] Cover me, fellas.
+210 [?] Don't make this hard on yourself.
+211 [?] Hand over the loot.
+212 [?] Get 'em, boys.
+213 [?] Kill them all.
+214 [?] I promise to make your death quick.
+215 [?] Reach for the sky.
+216 [?] Don't move.
+### ecbarth | Bartholomew the Casino Mascot = Бартоломью, талисман казино | пол по прототипу: ?
+100 [D] You see a fat little pug.
+101 [D] You see Bartholomew the Casino Mascot.
+102 [D] This dog has evolved in unusual ways.
+150 [+/D] The dog's "voice" rings inside your mind saying "
+200 [+/D] Give me all the food you have.
+201 [+/D] Food.
+202 [+/D] Gizmo ate all the food.
+203 [+/D] I'm soOOOOOoooOOoooo hungry.
+204 [+/D] I'm starving here.
+205 [+/D] I have a gun.
+206 [+/D] Where's my cookie?
+207 [+/D] Where's my iguana-on-a-stick?
+### ecbdbatl |  =  | пол по прототипу: ?
+100 [D] Spent shell casings litter the dirt, and fresh bullet scars pock the rocks. A hard fight, and recent. But there are no bodies. Not one.
+### ecbdjkl |  =  | пол по прототипу: ?
+100 [D] You see a jackal.
+102 [D] You see a wiry jackal raider. The jackals hunt in bigger packs now, and they know about you.
+### ecbdjsct |  =  | пол по прототипу: ?
+100 [D] You see a jackal scout.
+102 [D] You see a scrawny jackal scout in patched leathers. He isn't here to fight. He's memorizing you.
+150 [F] Fresh meat! FRESH MEAT ON THE ROAD!
+151 [F] [He whistles three sharp notes, spins, and runs.]
+152 [F] The pack's gonna want to hear about you!
+### ecbdlrsn |  =  | пол по прототипу: ?
+100 [D] You see a deserter in Boulder security gear.
+101 [D] You see Larsen.
+102 [D] He wears pieces of a torn Boulder Dome security uniform and looks done taking orders.
+103 [D] You see a man in a security captain's kit. The Dome patch is half ripped off on purpose.
+150 [F] Keep walking. We're done with people.
+151 [F] We don't owe that Dome a damn thing.
+152 [F] [He keeps a hand on his holster and his eyes on you.]
+200 [F] The Dome? We walked out. Best thing I ever did. Go in, it's your funeral.
+201 [F] No, we're not going back. Now move along before my boys get nervous.
+202 [F] Larsen. Used to run security under the glass. Now I run nothing but this crew, and that suits me fine.
+210 [F] Uh, talk to Larsen. I just walk where he walks.
+211 [F] [He angles his rifle away from you... barely.]
+### ecbdygrd | ARGOS = АРГОС | пол по прототипу: ?
+100 [D] A huge Tibbets robot has run down a family of escaped prisoners.
+110 [F] ESCAPEES 4471, 4472, 9150. RETURN TO TIBBETS FACILITY. NOW.
+111 [F] No. Our child was born in one of your cells. Never again.
+112 [F] DEAD OR ALIVE, YOU WILL BE ACCOUNTED FOR. CHOOSE.
+113 [F] Whatever that machine wants from us, dig it out of our graves.
+114 [F] VERY WELL. I DID ASK NICELY.
+200 [N] PRISONER 13. YOU ARE NEXT.
+201 [P] You butchered a child.
+202 [P] Then come and take me.
+203 [P] [Say nothing.]
+204 [Pd] You kill little kid!
+206 [N] PRISONER 13. TIBBETS REBUILT ME. YOU ARE NEXT.
+210 [N] THEY ARE ACCOUNTED FOR. DEAD COUNTS THE SAME AS ALIVE. THIRTEEN ESCAPEES REMAIN. YOU ARE ONE OF THEM.
+211 [P] And when the count hits zero?
+212 [P] Who's giving the orders out here? ODYSSEUS?
+216 [+/N] THEY ARE ACCOUNTED FOR. DEAD COUNTS THE SAME AS ALIVE.
+217 [+/F/N] ESCAPEES REMAIN. YOU ARE ONE OF THEM.
+214 [Pd] What count?
+215 [Pd] Who boss you?
+220 [N] MY UPLINK TO ODYSSEUS WAS DAMAGED IN THE BREAKOUT. NO NEW ORDERS HAVE COME. I EXECUTE THE LAST ONE: RECOVER EVERY ESCAPEE. DEAD OR ALIVE.
+221 [P] So you're out here alone. No orders, no backup, and a whole wasteland to search.
+222 [P] And what ends the lockdown?
+223 [Pd] Robot all alone? No boss talk to you?
+224 [Pd] How it end?
+230 [N] TIBBETS STAYS LOCKED DOWN UNTIL ALL THIRTEEN ARE ACCOUNTED FOR AT THE ODYSSEUS CONSOLE. THE LIVING BY LAST KNOWN LOCATION. THE DEAD BY THEIR PIP-BOY.
+231 [P] And who's going to find all thirteen? You?
+232 [P] Who's giving you orders now? ODYSSEUS?
+233 [Pd] You find all? By self?
+240 [N] THE WASTELAND IS LARGE. ESCAPEES HIDE. MY SEARCH IS... SUBOPTIMAL. STATE YOUR POINT, PRISONER 13.
+241 [P] Let me go and I'll find them for you. People talk to me. They run from you.
+242 [P] You can't walk into a town without a massacre. I can. Let me be your eyes out there.
+243 [P] I'm done running. Take me back.
+244 [Pd] Me find runaways for you! People like me. People scared of you.
+245 [Pd] Me tired. Take me back.
+250 [N] AS YOU WISH. RETRIEVAL IN THREE. TWO.
+251 [P] Wait! You need me out here more than you need me in a cell!
+252 [P/Pd] [Let it take you.]
+253 [Pd] Wait! Me useful!
+260 [N] LOGICAL. YOU CAN ENTER SETTLEMENTS. I CANNOT, WITHOUT CASUALTIES. VERY WELL. YOU ARE DEPUTIZED, PRISONER 13.
+261 [P] Deputized. So I'm free?
+262 [Pd] Me free?
+270 [N] FREE TO HUNT. REPORT EVERY ESCAPEE AT THE ODYSSEUS CONSOLE INSIDE TIBBETS. YOUR OWN PIP-BOY LAST. WHEN THE COUNT HITS ZERO, THE LOCKDOWN ENDS.
+271 [P] Inside Tibbets. I bled to get out of that place... and I just talked my way back in.
+272 [P] And if I never come back?
+273 [Pd] Go back *in* prison? Me fight so hard to get *out*!
+274 [Pd] What if me no come back?
+280 [N] THEN I WILL FIND YOU. I ALWAYS FIND THEM.
+285 [N] UPLOADING THE ESCAPEE LIST TO YOUR PIP-BOY. MY FIELD WILL SCRAMBLE IT UNTIL I AM GONE. GOOD HUNTING, DEPUTY.
+286 [P] I'll be back, all right. For ODYSSEUS.
+288 [Pd] Me come back. Smash big computer.
+290 [F] INTENT LOGGED. HAVE A PLEASANT DAY, DEPUTY.
+291 [F] RETRIEVAL COMPLETE.
+300 [F] PRISONER 13. THIRTEEN ESCAPEES REMAIN. YOU ARE ONE OF THEM.
+301 [F] YOU ARE NOT MY ASSIGNMENT. YET.
+302 [+/F] PRISONER 13.
+7500 [Pd] You want me? Come get me!
+### ecbfdog |  =  | пол по прототипу: ?
+100 [D] You see a feral dog.
+102 [D] You see a scarred wild dog with its ribs showing. It's already baring yellow teeth.
+### ecbfherd |  =  | пол по прототипу: ?
+100 [D] You see a young Blackfoot herder.
+102 [D] You see a tribal kid of about ten with a herding stick, minding the brahmin.
+150 [F] [The child won't stop running from you.]
+151 [F] Stay away! STAY AWAY!
+160 [F] You mean person! I'm telling! I'm TELLING!
+200 [N] You're not from the village. You're not a slaver either. Slavers don't say hi. You want somethin', or you just lookin' at my brahmin?
+201 [P] What can you tell me about the Blackfoots?
+202 [Pd] Who your people?
+203 [P] Oh, just passing through. Take care of those brahmin.
+204 [Pd] Nothing. Bye.
+210 [N] The Blackfoots? We're the toughest tribe in the hills, that's who! We raid the caravans, and the Hangdogs and their dogs run with us. Chief says one day we'll have guns like the old-world folk. Come to the village, but don't make trouble, or the warriors'll stick you.
+211 [P] Ha. Good to know. Thanks, kid.
+212 [Pd] Me go now.
+7100 [P] Just looking. Your brahmin stink, kid.
+7101 [N] They do *not*! ...Okay, the big one does. You don't smell so great either, you know.
+7102 [P] Ha! Okay. Bye, kid.
+### ecbfrbot |  =  | пол по прототипу: ?
+100 [D] You see the wreck of a large machine, half-buried in the hardpan.
+102 [D] You see a wrecked ODYSSEUS quarantine unit, still sparking. Its stencil reads USAMRIID / QUARANTINE ENFORCEMENT.
+110 [N] *It lies at the end of a hundred-yard skid of glassy fused dirt, exactly where Mary's dust-map said. One sensor cluster still swivels blindly an inch at a time. The housing is cracked wide. A machine like this is a mine that walks, and somebody already did the dangerous part.*
+111 [N] *Nothing left but the carcass. Panels sprung, boards and belts gone. The blind sensor still swivels its inch, back and forth, guarding nothing.*
+112 [N] *You work the sprung panels wider and strip it the honest way, scrap, actuators, feed-belt and all. The parts sack rides heavy on the way out, and the dead voice clicks twice behind you like it's filing a final report.*
+113 [N] *The logic boards come out whole, the power cells behind them still holding charge, and then you strip the scrap and the ammo belt. Six men and a volley of zip-gun slugs brought this thing down; one educated hand emptied it.*
+114 [N] *The boards crumble as they come, slug-cracked and weather-rotted, worthless. The scrap and the ammunition belt come away clean, though.*
+200 [P] [Strip it for parts and ammunition.]
+201 [P] [Open the housing and pull the intact boards first.]
+202 [P] [Leave it be.]
+203 [P] [Gather it all up and go.]
+204 [P] [Go.]
+### ecbfrdr |  =  | пол по прототипу: ?
+100 [D] You see a Blackfoot tribal.
+102 [D] You see a painted Blackfoot raider far from the village, watching the horizon.
+200 [N] The village speaks well of you. We ride light today. Looted a caravan back east. You want to trade before we haul it home?
+201 [P] Can I see what you took?
+202 [Pd] Me trade.
+203 [P] Nah, not now. Good hunting.
+204 [Pd] No. Go.
+210 [F/N] This is Blackfoot ground, stranger. We've no quarrel with you today. Keep it that way and keep walking.
+211 [P] Okay, sure. I'll move on.
+212 [Pd] Me go.
+220 [N] Trade's good. Tell the village you dealt fair with us. Now we ride.
+221 [P] Thanks. Safe trails.
+7100 [P] Trade? Nah. I'll just take it while you sleep.
+### ecbhuntr | Bounty Hunter = Охотник за головами | пол по прототипу: ?
+100 [D] You see a bounty hunter.
+101 [+/F] You are going to die.
+102 [+/F] So, you're the one marked for death.
+103 [+/F] You should learn better manners.
+104 [+/F] I am going to bring you back in a body bag.
+105 [+/F] Die, you scum!
+106 [+/F] Screw this - they can keep the bounty.
+107 [+/F] I'm outta here.
+108 [+/F] The job isn't worth this.
+### ecblkjck
+100 [?] You see a mighty super mutant nightkin.
+101 [?] You see Blackjack.
+102 [?] He seems to be playing a card game on his Pip-Boy.
+150 [?] I guess I'll just hit the nearest casino now.
+200 [?] [He looks up from his Pip-Boy.] I'm Blackjack. The name has a nice ring to it, don't you think? How can I help you, small one?
+201 [?] I've been looking for you, actually. ODYSSEUS sent robots to either bring us in dead or alive.
+202 [?] I need to retrieve the Pip-Boy you're using.
+203 [?] Prepare to die.
+204 [?] So long, big guy.
+205 [?] Die, big smurfy boi!
+206 [?] Hng!
+230 [?] Tibbets! A big place that wasn't too comfy, even for me. Anyways, I'm not going back.
+231 [?] Look, Blackjack, Tibbets might not be the best place, but roaming the wasteland with their tech will keep you in constant danger. Don't you want a chance at some peace? A place where you're not always on the run?
+232 [?] I'll just bring you in dead then.
+260 [?] As for the Pip-Boy... it plays a mean game of blackjack. Why would I part with it?
+261 [?] Without the Pip-Boy, they'll stop pursuing us. You'll have to give it to me now.
+290 [?] Peace is a funny word in the wasteland. But you make a point. Still, it's not easy being a super mutant. Wherever we go, trouble tends to follow.
+291 [?] I get it. But by returning to Tibbets, you will be much safer than outside. Show them that not all super mutants are mindless brutes. And if you stay out here, well, others might not be as understanding as I am. But in that case I'll need your Pip-Boy.
+292 [?] I've had enough of this fruitless talk. Time to die, mutie.
+320 [?] It's been a long time since someone spoke to me before shooting a gun first. Maybe... maybe it's worth a shot. But the Pip-Boy, it's been useful, a reminder that there's more to life than just raw strength.
+321 [?] It's not often one sees a super mutant so engrossed in a game of cards. But you can't keep it anymore. ODYSSEUS will *never* stop pursuing you as long as you hold on to it. Never!
+322 [?] That's it! I'll just take it by force.
+350 [?] Ah, well, even us mutants need a bit of fun. You're a strange one, but I like you. Alright, I'll give it to you. But first, how about a game of blackjack? You did mention it's not often you see a super mutant engrossed in cards.
+351 [?] Deal me in, big guy. Let's play.
+### ecbndoge | bandithedoge = bandithedoge | пол по прототипу: ?
+100 [D] You see a janitor.
+101 [D] You see bandithedoge.
+102 [D] This guy could be another janitor.
+200 [+/F] Have you seen my copy of Now That's What I Call Music 2253 Edition: Dark Ambient Sounds of New California?
+201 [F] ... <burp> ... KURWA! ...
+202 [F] God is dead and no one cares.
+203 [F] Sorry Richard, didn't mean to rip you off so much.
+204 [F] My hearing is augmented.
+205 [F] Could you repeat that? All those transients have taken a toll on my ears, y'know.
+206 [F] It's not too loud, you're just too old.
+207 [F] My soul is written in C and my heart is a void pointer.
+208 [F] Guys, how do I compute an arcsine?
+209 [F] This mod is genius and here's why.
+210 [F] Did you just speak to me in 128kbps?
+211 [F] Sorry, the word filter is holding me back.
+212 [F] God, I love beer so much.
+213 [F] Forgive me if my speech is unclear or absurd.
+### ecbrutfr |  =  | пол по прототипу: м
+100 [D] You see an idiot with a toothpick.
+101 [D] You see Brutor's friend. He looks like an idiot.
+102 [D] He's fooling around with his baseball bat.
+200 [+/F] Uh, you better be nice to Brutor. He's my friend and all.
+201 [?] I'm watching over the gate.
+202 [?] You like my bat?
+203 [?] Look at me swing my bat! Woooooooosh!
+204 [?] Woooooooooosh!
+205 [?] Be nice or I'll go Babe Ruth over your head.
+### ecbrutor |  =  | пол по прототипу: м
+100 [D] You see a fat, bald thug.
+101 [D] You see Brutor.
+102 [D] He wears a dirty wifebeater.
+200 [N] Hey you fuckin' idiot! I am Brutor, these are my friends and you're trespassing.
+201 [N] The hell you did! I was here first!
+202 [N] Look, you should better leave. And take your friends along.
+203 [N] Y'know what? This road ain't worth it. Come on, boys. Sammy!
+204 [N] Toll road. Fifty caps, and don't argue. My friend here's got a bat and no sense.
+205 [N] Pleasure doin' business. Sammy, write that down.
+206 [N] Then you got a problem, 'cause I got a road!
+207 [N] Special discount. For you. Today. Free. Go on, git.
+208 [N] No. You ain't Brutor. I'm Brutor. You're just... dumb. Hahahahaaa! Go on, dummy. Free pass, 'cause you made me laugh.
+209 [N] You paid. Road's yours. Don't make it weird.
+210 [N] We're just standin' here. It's a free country.
+211 [N] Back again? Road's still mine. Fifty damn caps.
+300 [P] Fuck you! I'm passing through.
+301 [P] Actually Brutor, you fat dumbass... you're trespassing on my ground. I just claimed this part of the road.
+302 [P] Trespassing on what? It's a road.
+303 [P] Were you? Funny. I don't see your name on it. I see mine. Now move your friends off my road.
+304 [P] Fine. What do you want?
+305 [P] After you.
+306 [P] [Pay 50 caps.]
+307 [P] I don't have that kind of money.
+308 [P] Look at me, Brutor. Then look at your friend's bat. Then think real hard.
+309 [Pd] Me Brutor too?
+310 [Pd] Bye, Brutor.
+311 [P] [Leave.]
+900 [N] Get 'em, boys!

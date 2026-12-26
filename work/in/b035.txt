@@ -1,0 +1,524 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Big Circle=Большой Круг; Bones=Кости; Booze=Выпивка; Can=Банка; Club=Дубинка; Corvega=Корвега; Deal=Сдать; Don't=Не пасс; Dusty=Дасти; Even=Чёт; Good=Хорош; Kelvo=Кельво; Lacey=Лейси; Leave=Выйти; Little Circle=Малый Круг; Long=Долгое; Mine=Шахта; More=Далее; Pass=Пасс; Rest=Отдых; Still=Самогонный аппарат; Stranger=Незнакомец; Sugar=Шугар; The Reservation=Резервация; The Trough=Корыто; The=Автомобиль; Well=Колодец; You=Вы
+### cjlacey |  =  | пол по прототипу: ж
+100 [D] You see a ghoulified woman in fine clothes.
+101 [D] You see Lacey, the pre-war madame of Club Seven Deadly's brothel.
+102 [D] She seems alert but occupied by her thoughts.
+22 [N] Ha! You ain't been out much, have ya, sugar? My girls entertain the clients. Keep 'em company. Only question is: can you pay?
+44 [N] After that we got bolder. Blackmailin' all sorts of greaseballs who thought they were untouchable. And then... then we landed ourselves a Vault-Tec exec with some real... particular tastes.
+46 [N] The kind of taste a powerful man'll pay a small fortune to keep quiet. Let's just leave it at that, shall we.
+59 [N] ...Turn it off. Please, turn it off. That's my girls. That's been my girls the whole time, ain't it? An' if that's them... then what in God's name am I?
+240 [P] What kind of tastes?
+244 [P] It's been <WARYEARS> years. The station's just an echo. No-one's coming.
+273 [P] Think it over. We'll talk when you're ready.
+274 [P] [Turn her own cameras on the girls' rooms and let her watch.]
+599 [P/Pd] [Leave]
+610 [P] So... are you taking customers these days?
+611 [N] Sweetheart, it's the one trade two hundred years couldn't kill. Eighty caps, house takes its cut, an' I promise you the rads gave me nothin' but good conversation. No offense taken if you walk.
+612 [P] [Pay 80 caps.] Deal.
+613 [P] Just checking in on you. Take care, Lacey.
+614 [N] [After.] You know, you're gentler than most of what walks in here. Come by again, sweetheart, an' tell Dusty the noo-cue-ler war stories are half price for you now.
+615 [P] [Take your leave.]
+700 [N] Now you listen here, sugar. I've had two-bit hustlers try an' rattle me with prettier talk than *that*, an' I showed every last one of 'em the stairs. It don't wash. Not with Lacey.
+701 [P] [Continue]
+705 [N] Well, I'll be. A real one, after all this time... Lord, honey, you took your sweet time.
+706 [P] What do you mean, 'took my sweet time'?
+900 [Pd] Me go now.
+29001 [D] You decided the fate of Lacey of Club Seven Deadly.
+400 [+/F] Where *are* all the clients tonight?
+401 [?] Any day now. Any day, and I'm outta here rich.
+402 [?] Girls! Look sharp, we got a big spender comin' in!
+403 [?] That machine's been awful quiet. Willow, is it plugged in?
+404 [N] You seen Willow around, sugar?
+405 [?] Two more weeks and I'll have enough to get us over the border.
+406 [?] Somebody oughta open a window in here. Smells like death.
+407 [?] I do declare, this place has seen better days.
+408 [?] Business is slow, but the wire never lies.
+409 [?] Rich. I'm gonna be so rich, honey.
+410 [?] Willow! *Willow*! Where are the guards?!
+411 [?] You get the hell outta my house!
+412 [F] Don't you touch my girls, you animal!
+413 [?] Somebody help me!
+414 [?] I survived the end of the damn world. I'll survive you!
+415 [?] Is this any way to treat a lady?!
+420 [+/F] <WARYEARS> years. <WARYEARS> years, gone.
+421 [?] No message is comin'. There was never gonna be one.
+422 [?] Look at us. Just look at what we became.
+423 [F] My poor girls. My poor, lost girls.
+424 [?] Willow's been dead two centuries and I kept settin' a place for her.
+425 [?] A ghoul. I'm a ghoul.
+426 [?] All that dirt on all those men, and every one of 'em's dust.
+427 [?] What do I even do now?
+430 [+/F] Any day now... the big payday.
+431 [?] Willow would've liked this setup.
+432 [?] They think they're untouchable. Not for long.
+433 [?] The signal's still broadcasting. Good.
+434 [?] Damn rich boys. Always dirty under the polish.
+435 [?] Vault-Tec's sins, neatly packaged. Just waiting.
+436 [?] My girls deserved better. They still do.
+437 [?] Who says a madame can't be a queen?
+438 [?] Bastards always slip up. Always.
+439 [?] The fat cats fall, and I rise. Soon enough.
+440 [N] Should've stayed outta my house, sugar.
+441 [?] This ain't my first fight, sweetheart.
+442 [?] I've buried better than you.
+443 [?] Get out, or get dead!
+444 [?] You want my secrets? Pay in blood!
+445 [?] Another dead fool in my club.
+450 [+/F] It's the mirrors, baby. They lie. They lie!
+451 [?] Not me. Not me. I was gonna get out. I was gonna be somebody.
+452 [?] I was beautiful. I was... wasn't I?
+453 [?] They still see me, don't they? My girls? They see me like I was.
+454 [?] No, no, no... just a bad dream, sugar. Just a bad dream... right?
+455 [?] This ain't... this ain't my face. It ain't my face!
+456 [?] I still got time. I still got... oh, sugar, I ain't got nothin'.
+457 [?] Ain't no mirror ever been cruel as time.
+460 [N] You killed my girls. They never done you no harm, not one of 'em. Get out of my house.
+461 [P] They came at me. They're ferals, lady. They've been ferals a long time.
+462 [N] I don't wanna hear it, sugar. Get out. I'm done talkin' to you.
+463 [Pd] Dey bited me!
+1000 [N] [This dark-haired female ghoul was probably strikingly attractive around the time her clothes were still in fashion, which by the looks of them was before the Great War. She looks you up and down with sharp, intelligent eyes].
+1001 [N] You lookin' for work, sugar, or you interested in sampling the girls yourself?
+1002 [N] The kind of work where you lay on yer back tryin' not to think about what's happening and who's doing it to ya, like all the other girls.
+1003 [N] No offense, but it looks like you got a bad case of what's goin' on with me an' the girls.
+1004 [N] Tonight's your lucky night, Einstein. You got money?
+1005 [N] So, good. We're in business. Any girl out there take your fancy?
+1006 [N] No green, no girls. Come back when you got mo-ney, okay? [She holds up a finger and thumb, rubbing them together].
+1007 [N] [She waves it away]. Just a dumb... I mean a stupid... I mean, it was a joke, okay? Look, you here for a girl or what?
+1008 [N] Not now honey. The club's closed for the day. If you want a girl, you'll just have to wait 'til the evening.
+1009 [N] That works for both of us, buster. Now get the fuck out of my room.
+1010 [N] You need to think before you speak, mister. But apology accepted. What brings you here anyway?
+1011 [N] You need to think before you speak, sister. But apology accepted. What brings you here anyway?
+1012 [N] No, we cannot 'try again'. I repeat: get the fuck out!
+1013 [N] Hello there, handsome. This about one of my girls, or have you tried the rest and you want the best?
+1014 [N] Ah shit, no! What in all the hells are you?!
+1015 [N] Who... you're calling *me* a mutant?!
+1016 [N] What on earth are you talking about, you great, green lump?
+1017 [N] Sure I have... I look a little peaky some days, but you are just the next level of ugly. Anyway, what are you trying to get at, here?
+1018 [N] You again. I hope you haven't been snooping around my machines again.
+1019 [N] Hello again, honey. I hope you haven't been snooping around my machines again.
+1020 [N] Like hell you will! Go interfere in someone else's business!
+1021 [N] Hi, stranger. There ain't no more rooms with talking Chinese machines or any some such. You've had all the secrets this tired ol' lump of bricks has to offer.
+1022 [N] Hi, sister. There ain't no more rooms with talking Chinese machines or any some such. You've had all the secrets this tired ol' lump of bricks has to offer.
+1023 [N] Sheesh. You ain't got any prettier since last time.
+1024 [N] Well, now, you may call me Lacey. I look after the girls who work at this establishment.
+1025 [N] [She gives a sharp, bitter laugh]. Ha! You ain't been out much sugar. My girls? They make your fantasies come true, that's their 'work'. Only question is, can you pay?
+1026 [N] [She gives a sharp, bitter laugh]. Ha! You ain't been out much sugar. My girls? They make a man's fantasies come true, sometimes a woman's, too. That's their 'work'.
+1027 [N] [If her tear ducts still worked, she would be crying]. Oh my god, no... but it explains everything... the darkness... the dreams... the faces...
+1028 [N] I don't know... sometimes I catch myself sitting here, staring. It could be hours... days... maybe more. I lose track of time, y'know?
+1029 [N] What d'you say I was? A 'ghoul'? There are some kinky S.O.B.s out there, but ain't no-one gonna pay a freakin' *ghoul* for it.
+1030 [N] A gal who fancies the sweeter sex, hmm? Don't worry honey. You're not the first. Price-wise, it depends on the girl. Have you seen one who takes your fancy?
+1031 [N] Price-wise, it depends on the girl. Have you seen one who takes your fancy?
+1032 [N] Now, you just look here, that's just plain rude. Not all of us are born looking like a million dollars, like you.
+1033 [N] Now, you just look here, that's just plain rude. Maybe you better take a look in the mirror yerself, sweetheart. You ain't exactly easy on the eyes yourself.
+1034 [N] What on earth are you talking about? There ain't no ghouls, ghosts, goblins or other such comic book clap-trap in this establishment. You been on the electro-caine or summin?
+1035 [N] Of course I have! Lady in my line of work needs to look her best at all times.
+1036 [N] I'll admit I look a little peaky, sure... look, what you trying to get at here?
+1037 [N] [She blinks a couple of times and looks around in confusion]. I... don't know what you're talking about. There's just me and my girls.
+1038 [N] [She squints, shakes her head, and then the sharp, clear look is back in her eyes]. So, you lookin' for a good time here? What's it to be?
+1039 [N] The hell I am! The hell we are!
+1040 [N] No, sweetie, I ain't their mom. But I do what I can to look after them.
+1041 [N] [She looks troubled]. What... what do you mean by that?
+1042 [N] [She sighs]. Mainly, I keep 'em safe from bad men. Try to, at least.
+1043 [N] That... Fuck... [she struggles to control her temper]. Look. I know you have difficulties and all, but you get out of here. *Right now*!
+1044 [N] No... no... it's just a sickness. You'll get better soon. I'll get better soon. All of us.
+1045 [N] It can't be... what's happened to us? Will I end up like the others?! God help me!
+1046 [N] Now, what in seven bales of dripping shit makes you think you can go snooping round my place of business like you own it?
+1047 [N] Is that right? Scram and look elsewhere!
+1048 [N] Not unless it's about how to use the door. Get out!
+1049 [N] Is that a fact? What d'you leave here?
+1050 [N] You got a sweetheart and you're trawling around a place like this? Your type make me sick. Take a hike, buster!
+1051 [N] That is the dumbest thing to be schlepping around this place, but whatever. I hope you find it.
+1052 [N] That is the dumbest thing to be schlepping around this place and I don't believe you. Get the fuck outta my place of business.
+1053 [N] The fuck?! I'll 'sass' who the hell I like, asshole. Now, fuck off!
+1054 [N] [She laughs. It sounds genuine]. Well, ain't that sweet? Listen, I hope you find it an' it brings you luck, sugar. God knows we could all use it.
+1055 [N] Caesar's who? They summin to do with the casino in Vegas?
+1056 [N] Just my luck the first visitor I have had in forever is crazy as they come. What nonsense are you speaking now?
+1057 [N] Riiigght. Sure they do, honey. Listen, I love crazy, so long as it's harmless. You gonna behave yourself around here, that right?
+1058 [N] That works for me.
+1059 [N] Ah'm not even gonna pretend I understood that. You just go right on ahead and do what you need to do, sugar.
+1060 [N] Sweet Jesus on a pimped-out haycart... it's you! You've finally come!
+1061 [N] What I mean is: I got a butt-load of data that Vault-Tec don't want you seeing now or ever. It's all right here, on holotape. You got the money?
+1062 [N] C'mon now, ain't no time for kidding around. The money your people sent you with for the material I have right here. Just don't tell me you done and spent it all on girls an' liquor!
+1063 [N] What? Oh. Ha! Good one. A comedian to boot. Anyhow, you took your damn, sweet time getting here!
+1064 [N] One-point-two million dollars U.S. Ah, I can smell 'em already.
+1065 [N] [She blinks a few times, then slumps in defeat]. It ain't you, is it? He ain't comin', or she or whatever. Not now, not ever.
+1066 [N] What about it?
+1067 [N] Since you found it, ain't much use bein' coy about it. Them's Chinese words. Chinese numbers, to be exact.
+1068 [N] Since you found it, ain't much use bein' coy about it. You're right, that is Chinese. It's a whole bunch of numbers, to be exact.
+1069 [N] Wait, you speak Chinese?
+1070 [N] Since you found the machine and you know what it was saying, don't suppose there's much point hiding the truth from you.
+1071 [N] Well, you can take your bad attitude and swan right the fuck out of here.
+1072 [N] If it was funny, I'd-a laughed. Now fuck off!
+1073 [N] No offense, honey, but ain't there some law against lettin' people like you wander around a place like this?
+1074 [N] Yeah, you know. Nothin' personal and all. Slow Joes. Johnny Try-Hards, such as yerself.
+1075 [N] Yeah, you know. Nothin' personal and all. Sally Simple. Janie Try-Hards, such as yerself.
+1076 [N] Don't you go worrying yerself about that old doohickey. That helps me talk to someone way across the sea.
+1077 [N] It's my story box. It's tellin' me a real long story, but it ain't at the good part yet.
+1078 [N] Ya gotta be kidding me, right? You never been to the coast?
+1079 [N] Well, you seen a river, right? Just you imagine that, but instead there ain't no bank on the other side. It just goes on and on.
+1080 [N] So you seen the sea, dummy!
+1081 [N] It's a fairy tale, sugar. About a poor girl who tricked all the kings and queens and walked away richer than any of 'em.
+1082 [N] Yeah, well, we've established thinking ain't your strong suit, honey. Just you trust your auntie Lacey and run along.
+1083 [N] Not to this one honey. Your Auntie Lacey has bin waiting for the last part for a loooong time, and there ain't no sign of it coming any time soon.
+1084 [N] [She laughs]. Sweet tooth, huh? Okay, you run along now. Just careful what machines you muck about with.
+1085 [N] It started out innocent enough. Well, innocent for us. One of the girls I was responsible for got roughed up by one of our "clients".
+1086 [N] It wasn't the first time this sort of thing had happened, but it was the last straw. Let a man get steamin' drunk then let him loose on a pretty girl... you see the worst of the other half of humanity.
+1087 [N] Just shut yer trap an' listen. I'm getting to it.
+1088 [N] I decided enough was enough. I was... involved with a security guard at the time. Willow, her name was. Worked here, at the club. She set up cameras in the girls' rooms and, to go with it, the surveillance suite you found.
+1089 [N] [She sighs]. There's a veil up here, [she taps the side of her head], separates sex from violence. Turns out it's pretty damn thin. Booze pretty much dissolves it outright.
+1090 [N] Another "john" got nasty with one of my girls. This time, it was real bad. No way she was gonna earn money as a hooker, after that. Sweet thing. Funny. I can see her face clear as yours, but I can't remember her name.
+1091 [N] That ain't none of your business, mister. Just involved enough that we trusted each other.
+1092 [N] Night after night, you get tired of men in this job. But you still need to feel love, see? It ain't rare for girls like us to look for that with each other. So, Willow and me? It wasn't nothin' unusual.
+1093 [N] This time, we got the asshole on camera. Audio and everything. Willow, she tells me to take it to the police. But the girl, she hears about it and begs me not to.
+1094 [N] I don't know... somehow it seems like so long ago... but at the same time, just like yesterday. [She looks around as if confused or troubled].
+1095 [N] So we corner this john. He ain't so big and tough when he's sobered up. We let him know we've got him on holotape and we blackmail him good.
+1096 [N] She came from a good family. You'd be surprised how many do. She'd managed to keep what she did to earn money a secret from her folks and wanted to keep it that way.
+1097 [N] By the time Willow 'n' me are done wringing him dry, we got enough money to make sure the girl who got hurt don't have to worry about cash for the rest of her days. There's even enough left over for me and Willow to get a taste of the action, too.
+1098 [N] What's this asshole going to do, go running to the cops? Nah, he's only got one choice to make. Pay up and he gets the holo. Don't pay up and his wife gets it.
+1099 [N] Then I start thinking bigger. When you screw a man in my line of work, he can leave himself open in a couple of ways. He can get you to do nasty shit he'd never tell anyone else about, or he opens up and starts talking, once the deed is done. Maybe both.
+1100 [N] Enough for the two of us to see the nicer side of life for a couple of months before having to come back to... well... this.
+1101 [N] Willow and me, we get more daring. Pretty soon, we're blackmailing all sorts of greaseballs. The money's good. One day, we get a Vault-Tec exec who likes to do bathroom stuff whilst he's doing bedroom stuff, if you catch my drift.
+1102 [N] [She gives you a look that can only be described as "ripe"]. Sex, honey. I'm talking about sex.
+1103 [N] We press him for cash. He buckles, but offers something juicier: dirt on people at the very top of the company.
+1104 [N] You don't... If I use the term "golden shower" does that... uh... make it any clearer?
+1105 [N] Turns out he's as good as his word. He delivers a holo with details of contract fraud, money laundering, hell, even experiments on human subjects, if you can believe that.
+1106 [N] That like the chief exec? Yup. The stink follows all the way to the top.
+1107 [N] It's gold dust. Toilet boy tells us the Chinese would pay out-of-this world bucks for a scoop like this and tells us how to get in touch with them. Turns out he was thinking of turning stool pigeon himself. Too bad he had to sell us his golden egg.
+1108 [N] Yeah, crazy stuff, like out of a comic. They even had plans to do experiments on people in those fallout shelters they're building.
+1109 [N] The machine you found? It's tuned into a numbers machine, or somesuch. When the time comes, a message'll come through, telling us when and where to meet their people. When that day comes, I'll be the richest woman in town.
+1110 [N] Don't start waving the stars and bars here. Once you know how high the rot goes, you ain't so much of a yankee-doodle diehard any more.
+1111 [N] Alright. Fine. A little patience wouldn't-a gone amiss but here's the jist: I got dirt on top Vault Tec executives on holotape. Worth a fortune. That machine? It's listening to a numbers station or something. Willow knows... knew... more about it all works.
+1112 [N] Any day now it's gonna tell me where to meet one of their agents. I take the tape, they gimme the cash. See ya later, suckers. I'm outta here.
+1113 [N] [She sobs and you can hear the desperate hope in her voice]. Really? Where's that?
+1114 [N] Hoover Dam? Like, out near Vegas? I know it. But that's hundreds of miles away. Something tells me the world ain't the same since I was last out there.
+1115 [N] That dam out near Vegas? Sure, I know it. 'Dusty's Desires' sure sounds like a brothel. Is it?
+1116 [N] Just downtown of here, huh? I guess I'll try my luck. Beats sitting here waiting for a message that will never come.
+1117 [N] Not sure how much I like the idea of cosying up to a bunch-a injuns. Still, beats moldering to dust up here.
+1118 [N] Ghouls, huh? It's gonna take me a while to get used to that word. Can't say I like it too much.
+1119 [N] Sheesh, that looks like a mighty long way.
+1120 [N] Sure, I hear ya. I got a few trinkets, but summin' tells me the bit I got saved up ain't gonna be worth much, these days.
+1121 [N] [She sighs]. Hard times all round, huh? Well, I'll just have to pray I'll make it in one piece.
+1122 [N] That supposed to be a joke?! Why not just go ahead and spit in my face while you're at it?!
+1123 [N] Fine! [She snatches the money]. Much good it will do me. Hey, maybe I'll afford a map big enough to find my own ass.
+1124 [N] Well, jeez. That's mighty generous of ya. I can travel in style on that fortune.
+1125 [N] I was being sarcastic, Uncle Greenbacks. I'll be lucky to make it to city limits on this pittance.
+1126 [N] I was being sarcastic, Auntie Greenbacks. I'll be lucky to make it to city limits on this pittance.
+1127 [N] Thanks, mister. It'll be tight, but I might even make it on that.
+1128 [N] Thanks, sister. It'll be tight, but I might even make it on that.
+1129 [N] Sheesh, that's a lotta scratch! Thanks a million, mister. There might be light at the end of the tunnel yet!
+1130 [N] Sheesh, that's a lotta scratch! Thanks a million, sister. There might be light at the end of the tunnel yet!
+1131 [N] What do you got lined up for me?
+1132 [N] Hi there, honey.
+1133 [N] Honestly? Not great. I get the feeling these injun-types don't like me too much. Still, it beats living in that pokey old club, I guess.
+1134 [N] We meet again. Sunny Hoover Dam. Not what I was expecting, I'll be honest.
+1135 [N] Considering I'm a ghoul prostitute living two hundred years after a nuclear war I knew nothing about and am on a giant dam in the middle of another war? Surprisingly well.
+1136 [N] She of Dusty's Desires? It's worth a try, I guess. I'll let you know how it goes.
+1137 [N] Hey, sweetheart. Good to see ya again. You lookin' for a good time?
+1138 [N] Hey, sweetheart. Good to see ya again. What brings you here?
+1139 [N] A whole lot new, since you ask. I've been learning a lot from the locals. I spent more time cooped up in that moldy old club in Circle Junction than I care to admit. You know there was a noo-cue-ler war some two hundred years ago?
+1140 [N] Then there was this Master feller, created all the mutants. Then the Enclave out to sea on some oil rig. What yer make of all that?
+1141 [N] Then there was this Master fella. Created all the mutants. Hey, did he create you, too?
+1142 [N] ...an' then there were these Enclave soldiers, all dressed up in robot armor or some such. Jeez, I missed out on a lot, and I mean *a lot*.
+1143 [N] [She laughs]. Can you believe it? Even a dried up old ghoul like me gets business in a place like this. We live in strange times.
+1144 [N] Best speak to Dusty, stud. She's big boss gal up in here.
+1145 [N] It's my favorite wastelander. How you doing, sugar?
+1146 [N] It's like you said. Place is full of ghouls. Kind of funny, but I've never felt more welcome.
+1147 [N] Oh, that? [She laughs]. They take good enough care of me here that I don't need to turn tricks. Besides [she leans in] they're kinda prudish about that sorta thing.
+1148 [N] A *hella* lot worse! The journey to get here was no bed of roses, lemme tell ya. It's nice and quiet here, and that's the way I like it.
+1149 [N] Since you asked so nice and all, be my guest.
+1200 [P] [More]
+1201 [P] What is the strange language coming from the room with all the machines in it?
+1202 [P] Why is there a machine speaking Chinese in the room with all the surveillance equipment?
+1203 [P] Why is one of the machines in the surveillance suite counting in Chinese?
+1204 [P] Who are you?
+1205 [P] What kind of work?
+1206 [P] Girls? Do you mean the ghouls crawling around up here?
+1207 [Pd] Wot dat machine do funny talkie in other room?
+1208 [Pd] Hoo you?
+1209 [P] If all your 'girls' look like you, I'll keep it in my pants.
+1210 [P] Alright, until evening. [Leave]
+1211 [Pd] Yuh, <DUDENAME> got money.
+1212 [Pd] Nuh. <DUDENAME> broke.
+1213 [Pd] Eyne-stine?
+1214 [Pd] Wot girl? Only ghoul here.
+1215 [Pd] 'Kay. 'Bye.
+1216 [P] Smell ya later, corpse-face.
+1217 [P] I'm not taking shit from a ghoul. [Attack]
+1218 [P] Wait, I'm sorry. I'm having a bad day. Can we try again?
+1219 [P] Whatever. [Leave]
+1220 [Pd] Heh heh. <DUDENAME> like girlies.
+1221 [P] Relax, lady. Speaking one mutant to another, I'm not going to harm you.
+1222 [P] Your worst and last nightmare. [Attack]
+1223 [P] Ask any normal human and, yes, we're both freaks alright.
+1224 [P] Have you taken a look in the mirror recently?
+1225 [P] Let's forget it. Can I ask you something else, instead?
+1226 [P] You're going to regret calling me ugly, ghoul witch. [Attack]
+1227 [P] Can I ask you a question?
+1228 [P] I'll snoop where I damn well want.
+1229 [Pd] Wot dey do doh?
+1230 [P] My business is the killing business. [Attack]
+1231 [P] Do you have time for a question?
+1232 [P] And you haven't gotten any less ignorant. Eat *this*. [Attack]
+1233 [P] I can't promise I'll look much better next time. [Leave]
+1234 [Pd] Why you here?
+1235 [Pd] Wot dat machine do funny talkie?
+1236 [Pd] Dat rude! <DUDENAME> make lady more uglier! [Attack]
+1237 [P] What kind of work do the girls do?
+1238 [P] How much to hire one of your girls?
+1239 [Pd] Mom?
+1240 [P] How long have you been here?
+1241 [P] What will you do now?
+1242 [P] I have an idea for where you would be more at home.
+1243 [P] There aren't any girls up here, but I've seen plenty of ghouls.
+1244 [P] I'm not saying your girls are ugly. I'm saying this floor is crawling with literal ghouls.
+1245 [P] Talking of mirrors, have you taken a look in one recently?
+1246 [P] How would you describe the flesh-eating zombies wandering around the wreck of this building?
+1247 [P] And?
+1248 [P] If that's the way you want to see it, maybe it's for the best.
+1249 [P] I'm sorry to inform you, but prolonged radiation exposure has resulted in irreversible cellular necrosis. You're now a ghoul, along with everyone else on this floor.
+1250 [P] I'm sorry, but you've been changed by radiation: you're a ghoul and so is everyone else on this floor of the building.
+1251 [P] No! You're a ghoul and the "girls" outside are all ghouls!
+1252 [P] I'm a ghoul. You're a ghoul. All your 'girls' are ghouls.
+1253 [Pd] <DUDENAME> not see girls. Lots ghouls, but no girl.
+1254 [Pd] Wot you do?
+1255 [Pd] Like <DUDENAME>! See, look. <DUDENAME> all rotty. Ha ha!
+1256 [Pd] You not know ghoul? Dat silly. All rotty. Look nasty. Like you!
+1257 [Pd] Wot <DUDENAME> say rong?
+1258 [Pd] You no shout at <DUDENAME>! <DUDENAME> strong! Squash rotty lady! [Attack]
+1259 [Pd] Dat silly. Ghoul not get better. Ghoul stay ghoul!
+1260 [Pd] It not so bad. Itchy. Tasty.
+1261 [P] No offense. I was just looking around and found it.
+1262 [P] I left something in the club last night and I was looking for it.
+1263 [P] I was checking to see if anyone was using it to get in touch with Caesar's Legion.
+1264 [P] I'm a technician and picked it up. It's a pretty archaic signal path. Still using a superhet architecture? No wonder you're getting so much local oscillator bleed.
+1265 [P] A big gun and a bad attitude, that's what.
+1266 [P] I speak a little Chinese. Ni hao! Wo jiào <DUDENAME>, hen gaoxìng rènshì ni! Ni jintian hao ma? Wo xiwàng ni guò de yúkuài!
+1267 [P] Can I ask you about something else, first?
+1268 [P] No ghoul gets to tell *me* to scram. [Attack]
+1270 [P] No ghoul gets to tell *me* to get out. [Attack]
+1271 [P] A silver pocket watch. It has an engraving of 'To my sweetheart' on it.
+1272 [P] An autographed picture of a radio star. It's really valuable.
+1273 [P] A money clip. It had my lucky $10 bill in it.
+1274 [P] You've got some nerve saying *I* make *you* sick, you rotting birch. [Attack]
+1275 [P] I'd still like to ask you about the machine I found.
+1276 [P] Can I ask you about something else?
+1277 [P] Don't you sass me, ghoul-woman.
+1278 [P] Fuck you. [Attack]
+1279 [P] Sass *this*. [Attack]
+1280 [P] That's the truth! See you around. [Leave]
+1281 [P] You've seriously never heard of the Legion? They have slavers right here in Circle Junction.
+1282 [P] Caesar's Legion. They rove the wasteland pretending to be the Roman Empire, taking slaves wherever they go and crucifying anyone who disagrees with them.
+1283 [P] I'm just your average wasteland explorer. I don't want trouble and I don't look for it.
+1284 [P] I'll behave myself just as I damn well like.
+1285 [P] See you later. [Leave]
+1286 [P] I need to ask you about the machine before I do.
+1287 [P] Off to work I go. [Leave]
+1288 [P] What do you mean?
+1289 [P] Is that what you usually say to your clients when you finish?
+1290 [P] Err... money?
+1291 [P] No thanks. You can keep those holotapes.
+1292 [P] Just remind me how much was agreed upon.
+1293 [P] I honestly have no idea what you are talking about.
+1294 [P] I have nowhere near that kind of cash, not that I'd spend it on dirty holotapes even if I did.
+1295 [P] I love seedy holotapes as much as the next man, but that's too rich for my blood.
+1296 [P] I love seedy holotapes as much as the next gal, but that's too rich for my blood.
+1297 [P] You're going to have to help me out, here.
+1298 [P] Why was there the sound of a foreign voice coming out of it?
+1299 [P] Why was there the sound of a Chinese voice coming out of it?
+1300 [P] Why was there the sound of a Chinese person speaking numbers coming out of it?
+1301 [P] Just enough to understand that the voice was repeating a string of numbers.
+1302 [P] Just a little. Ni hao! Wo jiào <DUDENAME>, hen gaoxìng rènshì ni! Ni jintian hao ma? Wo xiwàng ni guò de yúkuài!
+1303 [P] Can't you take a joke?
+1304 [P] Time to die, ghoulie. [Attack]
+1305 [P] Fuck off yourself! [Attack]
+1306 [Pd] Peepel like me?
+1307 [Pd] Wot dat talkie machine tho?
+1308 [Pd] <DUDENAME> not Johnny or Joe. <DUDENAME> called <DUDENAME>.
+1309 [Pd] <DUDENAME> not Sally or Janie. <DUDENAME> called <DUDENAME>.
+1310 [Pd] Wot about machine? Talkie machine?
+1311 [Pd] Dat rude! <DUDENAME> teech rude lady! [Attack]
+1312 [Pd] Wot a see?
+1313 [Pd] Talk 'bout wot?
+1314 [Pd] Wot story?
+1315 [Pd] <DUDENAME> t'ink you lying.
+1316 [Pd] Nuh-uh.
+1317 [Pd] Yuh-uh.
+1318 [Pd] Wot 'bout talkie machine?
+1319 [Pd] <DUDENAME> like story! <DUDENAME> lissen too?
+1320 [Pd] Sugar fairy. Mmm. Tasty.
+1321 [Pd] Aw. [Leave]
+1322 [Pd] No! <DUDENAME> kill liar lady!
+1323 [Pd] 'Kay. Bye bye. [Leave]
+1324 [Pd] 'Kay. [Leave]
+1325 [P] What has this got to do with the machine and the Chinese numbers?
+1326 [P] What sort of things would these men do?
+1327 [P] Okay, sorry.
+1328 [P] Do that.
+1329 [P] Involved? How?
+1330 [P] Why can't you remember her name?
+1331 [P] Why did the girl not want you to take the recording to the police?
+1332 [P] Anyway, you were saying about the machine.
+1333 [P] Isn't blackmail against the law?
+1334 [P] Just skip to the end and tell me what the machine does.
+1335 [P] How much was left over after you'd paid the girl?
+1336 [P] Is this "screw" as in con or have sex?
+1337 [P] I don't catch your drift.
+1338 [P] The CEO, you mean?
+1339 [P] [Stare blankly at her]
+1340 [P] Gross. I wish I hadn't asked.
+1341 [P] Tests on human subjects?
+1342 [P] You're prepared to sell out your own country?
+1343 [P] There's a place called Hoover Dam. They're friendly to ghouls there.
+1344 [P] Do you know a place called Hoover Dam? There's a place there called Dusty's Desires. I bet you could even find work there.
+1345 [P] Right here, in Circle Junction. The natives are friendly and it saves risking your life out in the wasteland.
+1346 [P] There's a place called The Reservation. They're ghoul friendly.
+1347 [P] Maybe it's not such a good idea. Can I speak to you about something else?
+1348 [P] Under the fucking ground. Rest in peace. [Attack]
+1349 [P] You're going to need money if you're going to make it.
+1350 [P] It's your best bet. Good luck. [Leave]
+1351 [P] It is. A woman of your experience and talent could start a new life there.
+1352 [P] Good luck. Next time I'm in town I'll check in to see how you're doing. [Leave]
+1353 [P] Don't be fooled by the name. The place is run by ghouls. They'll welcome you like nowhere else.
+1354 [P] Here, take a look at this. [Show her The Reservation on your L'il Pip]
+1355 [P] I hope you make it. Good luck. [Leave]
+1356 [P] I wish I could help you, but I'm not doing so great myself, either.
+1357 [P] Here, take $1.
+1358 [P] Here, take $10.
+1359 [P] Here, take $100.
+1360 [P] Here, take $1000.
+1361 [P] Best of luck. I hope you make it. [Leave]
+1362 [P] Take it or leave it. Your choice.
+1363 [P] It's all I can spare. Good luck with the journey. [Leave]
+1364 [P] You're welcome!
+1365 [P] I hope you make it. [Leave]
+1366 [P] If that's the gratitude I get, fuck you and I'll have my money back. [Attack]
+1367 [P] Best of luck with the journey. [Leave]
+1368 [P] Best of luck. Next time I'm in that part of the world, I'll check in. [Leave]
+1369 [P] I'll see you next time I'm there. Best of luck with the journey. [Leave]
+1370 [P] Hi Lacey, how are things now you've moved to Circle Junction proper?
+1371 [P] Good to see you, Lacey. [Leave]
+1372 [P] I have an idea for somewhere else you could go.
+1373 [P] Hopefully it will get easier. 'Bye for now. [Leave]
+1374 [P] How are you fitting in here?
+1375 [P] See you around, Lacey. [Leave]
+1376 [P] Glad to hear it. Have you tried speaking to Dusty about getting work there?
+1377 [P] It's a strange world. See you around. [Leave]
+1378 [P] A pro like you? You'll knock them dead. Good luck, Lacey. [Leave]
+1379 [P] I sure am!
+1380 [P] Good to see you too, Lacey. What's new?
+1381 [P] Did you manage to find work here?
+1382 [P] I heard one or two things about it.
+1383 [P] It's a long story.
+1384 [P] Sounds like you're caught up on most of it. See you around, Lacey. [Leave]
+1385 [P] What's new otherwise?
+1386 [P] It's nice to see you laughing. Take care, Lacey. [Leave]
+1387 [P] Have you managed to find work here?
+1388 [P] I'll do that. Thanks, Lacey. [Leave]
+1389 [P] Never better. How about you, Lacey?
+1390 [P] Pretty good. See you around. [Leave]
+1391 [P] How's "business"?
+1392 [P] Glad to hear you've found a new home. [Leave]
+1393 [P] Sounds like things could be a lot worse.
+1394 [P] I'm glad you're settling in. See you around. [Leave]
+1395 [P] I have a suggestion for where you might be happier.
+1396 [P] Actually, that's all for now. [Leave]
+7100 [P] Eighty caps to bed a ghoul? Pass.
+7101 [N] Your loss, sugar. Plenty of smoothskins said the same, an' every one of 'em came back.
+9000 [?] Is jus' a word, senora. At the Reservation nobody gonna say it like a curse. You see.
+### cjlcwarr |  =  | пол по прототипу: ?
+100 [+/F] My brother's still in that hotel.
+101 [?] Keep your spear close. The shining ones hunt by night.
+102 [?] Little Circle says we wait. So we wait.
+103 [?] Two days on dried meat and bad water.
+104 [?] I can still hear them screaming in The Trough.
+105 [?] When the tunnel clears, we go home.
+110 [D] You see an Iron Rivers warrior.
+111 [D] You see a gaunt tribal warrior glancing toward the tunnel, spear close.
+120 [+/F] Speak to Little Circle. He talks for us.
+121 [?] Little Circle leads us here. Ask him.
+122 [?] Not now. Little Circle's the one you want.
+200 [F] Stranger! Spears up!
+### cjlecheet |  =  | пол по прототипу: ж
+100 [D] You see a tribal woman among medical gear.
+101 [D] You see Le Cheete, the Iron Rivers' doctor.
+102 [D] You see a composed tribal healer with scrubbed hands, among salvaged surgical tools and medical books.
+9 [?] I know a hundred ways to mend a body. I know the other way too. Guards!
+10 [N] I mend the Iron Rivers, slaver. For your kind I keep a rather different set of tools. State your business.
+11 [N] Where does it hurt? Hold still, let me look. ...No, you're not sick, just simple. That's no illness, child. Sit, if you like.
+12 [N] Spirits! Look at you, limping in here half-broken. Sit down before you do yourself worse. I'm Le Cheete. Let me set those bones.
+13 [N] I'm Le Cheete. I keep this poor excuse for an infirmary, and the tribe's bones inside their skins. What ails you?
+14 [N] Back on your feet, I see. Good work. What do you need?
+20 [N] Le Cheete. The tribe calls me healer, though See-The-Sky would dispute the title. I learned it young. From books Long Walk brought back from the Followers, far to the west. *Her voice softens on the name.*
+21 [N] Oh, fourteen, I was. A hunt went wrong, and they brought me a boy bleeding his life out on my table. My hands shook, but they held. That boy? He grew up to be Big Circle, our chief.
+22 [N] Aye, sit. Broken bones I can mend. That's what sets me apart from the smoke-man. This'll hurt more than the breaking did, so bite down on something. Ready?
+23 [N] Broken? ...Hm. Nothing broken that I can find. Come back if you take a bad hit. Setting bones is my trade, and I don't charge friends of the tribe for it.
+24 [N] [She splints and binds the limb, and it answers you again.] There. Good as it'll get without the ancients' machines. I'll have them working again one day, mark me. Try not to break it twice.
+25 [N] A story? Ha! That old wanderer. On and off for more years than I'll admit to. Every parting makes it worse and better both. He keeps meaning to stop his rambling. I keep meaning to make him. And neither of us is getting any younger.
+26 [N] Listen to you. ...You're right. You're right, curse you! If we're truly staying, if these walls are to be a home, then I'll have him, before one more ramble takes him off for good. // I'll say yes the moment that fool finds the nerve to ask. Go on, go tell him to find his courage.
+27 [N] Marry? Mind your own hearth, traveller. When it's time, it'll be time.
+28 [N] Marry? And then what... chase him down the rails on our wedding night? No. If this tribe ever puts down roots, then perhaps. Not while we're one bad day from packing up and running again.
+29 [N] See-The-Sky? We tolerate one another. He thinks my books are hubris. I think his smoke is theater. We each mend what the other cannot. ...Though I'll grant him his anaesthetic. *She wets her lips, and her eyes drift to his hut.*
+30 [N] Bones and spirit. Perhaps a tribe needs both. Fine. Bring the old smoke-man round for once and I'll hear him out. The warriors will heal faster for it. That's your doing, traveller. Don't let it go to your head.
+31 [N] ...Yes. Yes. Bring me what you can, and I'll pay whatever you ask. [She gives you a fistful of caps.] Just... don't tell See-The-Sky. Don't tell any of them.
+32 [N] Kelvo... you found him? *Alive*? Bless you a thousand times over. Without his medicines I've been rationing scraps and praying. You've no idea what you've handed back to this tribe. To me.
+33 [N] Kelvo? Our trader. The only one who fetches me the common medicines I can't make myself. He was lost in the flight from the Legion.
+34 [N] Corvega? A good girl, and a far better skinner than she'll ever believe. Her own kin named her worthless. Slavers took her parents when she was small. // I gave her a blade and a purpose, and she gave me a daughter in all but blood. If she's underfoot in my infirmary, be gentle with her.
+35 [N] Hm. Relieved. A surgery needs walls and clean water. A dry place for the ancients' machines. I dreaded losing all that again. Staying... staying, I can build something that outlasts me.
+36 [N] Move again? ...A wise thought, that. Skill locked in one old head dies with that head. I'll take apprentices. Teach them the setting of bones, the cleaning of wounds. Thank you for the pushing, traveller.
+400 [+/F] Boil the water! Always boil the water.
+401 [?] If only I had Kelvo's medicines again.
+402 [?] These old machines could save so many, if I could only wake them.
+403 [?] Smoke and songs. Is that medicine?
+404 [?] Long Walk, you old fool, come home in one piece for once.
+405 [?] Another warrior refusing the anaesthetic to look brave. Idiots!
+406 [?] Hold still. This won't hurt. Much.
+420 [+/F] I've patients. Go.
+421 [?] Out of my infirmary.
+422 [?] I've no time for you.
+423 [?] Leave a healer to her work.
+424 [?] We're finished.
+425 [?] Go on, now.
+426 [N] No healer, am I? Then we're done. I've the sick to tend and no patience left for the likes of you. Out!
+200 [Pd] Hoo you?
+201 [Pd] Me got ouchies. You fix bones?
+203 [P] Who are you?
+204 [P] Can you set my broken bones?
+205 [P] You and Long Walk, there's a story there, I think.
+206 [P] How do you and See-The-Sky get along?
+207 [P] Do you know a trader named Kelvo?
+208 [P] Can you tell me about Corvega?
+209 [P] Now the tribe's settling here, how do you feel about it?
+210 [P] Oh, you learned all this young?
+211 [P] Do it. Set the bones.
+212 [P] You two should stop waiting and marry, before it's too late.
+213 [P] You'd both do better working together. Let me talk to him.
+214 [P] (His anaesthetic, you crave it, don't you? I could keep you well supplied...)
+215 [P] And if the tribe ever *did* have to move again?
+216 [P] This flea-pit's no infirmary, and you're no healer. Don't waste my time.
+399 [P] Nothing right now. [Leave]
+500 [N] I have set enough broken things to know a clumsy hand at my heart when I feel one. Long Walk is mine to wait on, not yours to push about like a chess-piece.
+9899 [Pd] Me go. You fix people.
+9901 [P] Let me work the infirmary a while.
+9902 [N] Le Cheete watches your hands the way her books taught her to, and by the end she is letting you set bones unsupervised. "The ancients wrote it down so it would not be lost," she says, pleased. "You are how it is not lost."
+9903 [N] A clumsy shift. She corrects you twice, patiently, the way she must have corrected herself out of those books with nobody to ask. It stings more than temper would.
+9904 [N] One of the tribe does not come back from your table. Le Cheete does not look away or comfort you. "The books do not have a page for this," she says. "I looked. For years, I looked."
+9905 [N] "Enough," Le Cheete says. "The bones I have are set. Tired hands set them crooked, and crooked is forever. Come again when you have slept."
+9906 [P] I learned healing from books. Where did you learn yours?
+9907 [N] Le Cheete is quiet for a moment. "I learned alone. From pages Long Walk carried back, in a language I had to work out as I went. For years I have set bones the way the pages said and hoped the pages were right." // She looks at you. "You can tell me whether I understood them. Ask me things. Ask me hard ones."
+9820 [N] The spirits did not save that one. *You* did, clean, sure, quick. My people will speak your name at the fire tonight. Take what is owed, healer. And our thanks with it.
+40 [N] [You hold out the ring you found in the ruins.] ...Where did you... No. Don't tell me. He'll have no excuse now. Give me till tomorrow to find my nerve, and I'll put this in his own hand. ...Thank you, traveller.
+7100 [P] I asked your name, not your life story.
+7101 [N] And you asked who I am, traveller. Ask a small question next time and you'll get a small answer.
+7102 [P] Fine. Something else.
+7103 [P] At your age? Hurry up before something falls off.
+7500 [P] Any idea where he'd be?
+7501 [N] I fear he's trapped somewhere down in that basement. If you go down into the dark... please. Look for him.
+219 [P] Where do you get your medicines out here?
+43 [N] Well, most I make myself, from what grows and what the books teach. The rest came from Kelvo, our trader. He was the only one who fetched me the common medicines I can't make. He was lost in the flight from the Legion.
+217 [P] Kelvo's been stung, and the glow's in him. Can you spare any Rad-Away?
+202 [Pd] Kelvo sick. Glowy sick. You got Rad-Way?
+41 [N] Then he's alive. Spirits be thanked. [She gives you a bag of Rad-Away.] My last one. Kelvo's the one who brings me more, so it may as well go to him. Tell him to come home.
+42 [N] Kelvo's alive? Oh, thank the spirits! [She gives you a bag of Rad-Away.] For Kelvo, not for you. Go on, quickly.
+218 [Pd] Me bite. You fix.
+9000 [?] He talks about her at the fires he comes home to, and pretends it's about the weather. That's how you know.
+9001 [?] Her own kin named her worthless. Mine looked down on me for reading the bones. Corvega and I should talk.

@@ -1,0 +1,669 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Aldo=Альдо; All=Все; Angela=Анджела; Back=Назад; Bad=Плох; Bone=Кость; Bones=Кости; Brother Abraham=Брат Авраам; Can=Банка; Croz=Кроз; Danika=Даника; Don't=Не пасс; Draw=Замена; Drowned Temple=Затопленный храм; Even=Чёт; Friend=Друг; Gabrielle=Габриэль; Good=Хорош; Junk=Хлам; Labs=Лаборатории; Leave=Выйти; Magik=Мэджик; Maurice=Морис; Medical Treatment Area=Медицинская зона; Molech=Молох; People=Люди; Rest=Отдых; Robb=Робб; Robot=Робот; Robots=Роботы; Slappy=Слэппи; Start=Старт; Sulik=Сулик; Tank=Бак; Temple=Храм; The=Автомобиль; Warden=Начальник тюрьмы; Water=Вода; Welcoming Committee Director=Директор приветственного комитета; Well=Колодец; You=Вы
+### ssoltrad |  =  | пол по прототипу: м
+100 [D] You see a thin man in a long coat sitting on a crate of sealed canisters.
+102 [D] He keeps one eye on you and the other on the street, as if he's expecting someone.
+200 [N] Buying? I don't sell to just anybody.
+201 [P] I'm looking for fuel. The heavy kind, in sealed canisters.
+202 [P] Uh, what do you sell?
+203 [P/Pd] Never mind.
+210 [N] For a machine, I'd guess. A big, hungry one. Three hundred caps a canister. No questions, either way.
+211 [P] Okay. Here are your caps.
+212 [P] I don't have that much.
+213 [P] Who else buys this stuff?
+215 [N] People with machines. Like you.
+220 [N] Pleasure. Don't drop it, and don't stand near a fire.
+221 [P/Pd] [Leave.]
+230 [N] Then you'd better find some.
+240 [N] Fuel. Nothing you'd want, unless you already know you want it.
+250 [F] We're done, you and me.
+300 [D] As you turn away, the trader waves over a boy and presses a folded note into his hand. The boy runs off without looking back.
+7500 [Pd] Me want fuel. Heavy kind, in cans.
+7501 [Pd] Here. Me give caps.
+7502 [Pd] Me no have that many caps.
+### ssoltrap |  =  | пол по прототипу: ?
+100 [D] A thin trip-wire is strung across the gate. It runs to a mine tucked in the rubble.
+101 [D] The mine erupts in a gout of flame and shrapnel!
+102 [D] Careful hands. You ease the wire free of the trigger. The trap is dead.
+103 [D] Your hand slips. The wire goes taut!
+104 [D] You can't find the release. Best to leave it and back away.
+105 [D] A trip-mine, wired to the gate. You've made it now. Step wide.
+106 [D] Scorched rubble and windblown ash choke the gate.
+107 [D] The mine goes off at the gate. The blast rolls down the empty street.
+### sssign | Bulletin Board = Доска объявлений | пол по прототипу: ?
+100 [?] You see a bulletin board.
+101 [?] You see a bulletin board with the posted laws of the NCR.
+102 [?] This is a typical bulletin board with several sheets of paper tacked to it. Prominent among the notices are the laws of the NCR.
+103 [?] Welcome to the New California Republic! Before entering our fair Republic please take a moment to familiarize yourself with the following rules and regulations. By order of the Governor, a nightly curfew is in effect at all gates: non-citizens will not be admitted between dusk and daybreak, no exceptions. Present proof of citizenship or NCR affiliation to pass after dark.
+104 [?] No weapons may be openly carried by civilians inside the Republic's borders.
+105 [?] Persons found under the influence of alcohol or drugs will be arrested.
+106 [?] Slavery, gambling, and prostitution are not permitted within the Republic's borders. [Someone scribbled "C U -> HD's Downtown XOXO" next to it.]
+107 [?] Ignorance of the law is no excuse. A dumbass will get his butt kicked just as fast as a smartass.
+108 [?] If you can't live by these laws - then get the hell out!
+109 [?] You better put your weapons away. We mean it.
+110 [?] Obeying the law is good citizenship.
+111 [?] [Back]
+112 [?] I've read enough of this.
+113 [?] This does not bode well for your recreational habits.
+114 [?] Good, there won't be any drunks or junkies pestering you for fix money.
+117 [?] Well, there goes a few profitable sidelines right down the porcelain pony!
+118 [?] Looks like they're trying to create a respectable, decent community for people to live in.
+121 [?] Pretty tough words. You may just have to see if you can get them to eat them.
+122 [?] Equality before the law is a good thing.
+125 [?] Teaching these guys some respect is gaining priority on your list of things to do.
+126 [?] It's a little blunt, but it does get the point across.
+130 [?] My head hurt. Too much readie.
+### sulik | Sulik = Сулик | пол по прототипу: ?
+100 [D] You see a tall man with facial tattoos and a large bone through his nose.
+101 [D] You see a tough-as-nails tribal.
+102 [D] You see a tall, muscular tribal with a bone through his nose, facial tattoos, and a confident, composed demeanor.
+103 [D] The dark water heaves. Something huge drags itself onto the shore.
+199 [?] Evil spirit is possessing us, fren. Chunks of hair be falling out! Sis? Is that you? Help me!
+200 [N] Evil spirit is possessing us, fren. Chunks of hair be falling out!
+201 [P] What in the hell is that thing?!
+202 [P] Sorry, dude. This seems way beyond my capabilities.
+203 [Pd] Wut that?!
+204 [Pd] Me run.
+230 [N] We and I've been in bad places before. This worse. The Winding Water tribe calls it Hydra, the Ancient God-Spirit. Others, the Molech. It lies dormant.
+231 [P] Are you poisoned? Your speech is strange.
+232 [P] Is there anything I can do to help?
+233 [Pd] Poison?
+234 [Pd] Need help?
+235 [P] Apologies, but I don't want to end up in a bad situation too.
+236 [Pd] Me no go bad place.
+260 [N] Grampy Bone say we should leave here.
+261 [P] The temple is empty!
+262 [P] Tell me about that creature trying to eat you.
+263 [P] Are you poisoned? What's wrong with you?
+264 [P] How can I assist you?
+265 [P] Just making sure you're still alive.
+266 [Pd] Temple empty!
+267 [Pd] Big ugly thing!
+268 [Pd] Sick?
+269 [Pd] Me help!
+270 [P] [Leave him to his fate.]
+290 [N] Talons of death are close.
+291 [P] [CONTINUE]
+320 [N] An empty shell rests below those that rest.
+321 [P] What are you trying to say?
+322 [P] It seems the poison has taken its toll. Your mind is deteriorating rapidly.
+323 [Pd] A riddle?
+324 [Pd] You sick in body first then mind too.
+350 [N] Spirits see two paths, joining others. Bad path goes to bad shadows in bright area. Good path goes to bright place that was born of shadows.
+351 [P] I'm leaving now, but I'll return for you later. Maybe.
+352 [Pd] Me go and me come back late. Maybe.
+380 [N] The head isn't with the body.
+381 [P] Here, drink the antidote.
+382 [P] I don't have an antidote with me.
+383 [Pd] Drink good water.
+384 [Pd] No good water.
+410 [N] Grampy Bone say things can be made good, but help needs come from outside. The Winding Water tribe hid spears of fire and eggs of hell inside the Drowned Temple.
+411 [P] I'll figure something out. Don't die on me.
+412 [Pd] Me think. You live.
+440 [N] We and my nose thanks you.
+441 [P] I expect a reward for my efforts.
+442 [P] Take care.
+443 [Pd] Give prize!
+444 [Pd] Be good.
+470 [N] Be needing some time off. A little smoke, a little think.
+471 [P] [END]
+449 [N] What's ours is yours, fren. But we and I lost all of our stuff!
+500 [N] What's ours is yours, fren. Take this torch gun. We and I like hammers better.
+501 [P] A laser gun? Not bad, fren.
+502 [Pd] Cutting gun kill good!
+530 [N] We be like a turtle, fren.
+531 [P] Rest now.
+532 [Pd] Rest.
+560 [N] We and I thank you. Name's Sulik. How can we repay?
+561 [P] Well, that was one hell of a fight. I wouldn't mind getting something in return.
+562 [P] Thanks, Sulik. I'm good.
+563 [Pd] Big fight! Big reward!
+564 [Pd] Me good.
+565 [P] You're name's Sulik? Your mom, Granny Spider, wants me to tell you that she thinks of you and your sister every day.
+590 [N] An act of kindness is rarely forgotten.
+620 [N] Seek a reflection of yourself. The pathway will open before you.
+621 [P] She's been ill.
+650 [N] A flower opens its petals to the sun. Seek that which is like the flower.
+651 [P] If you say so. About that repayment... Well, that was one hell of a fight. I wouldn't mind getting something in return.
+652 [P] OK, Sulik. About that repayment... I'm good.
+700 [N] ...Sis? Sis, that you? Bones. *Bones.* We and I been walking every road looking for you, and you come up behind our fren like a spirit out of the ground. We think slavers put you under the dirt long time. We think we the last one.
+701 [P] [Say nothing. Let them find each other.]
+702 [N] We never stop walking, sis. Never. You give we and I back our blood, fren. Whatever Sulik got, it yours now. Bones... we and I owe you the world and all the bones in it.
+703 [P] [Give them their moment. Leave.]
+705 [P] Your sister. I know where she is, and she's alive.
+706 [Pd] Me know where sister is. She alive!
+710 [N] Fort Abandon? The old soldier-fort? ...Then we walkabout, fren. Tonight. We and I walk till the legs quit. Tell her... tell her Sulik coming home to her.
+711 [N] The Blackfoot? Sis the boss there now, you say? Course she is. Always the strong one, our sis. ...We go to her, fren. All these years walking... we and I going home.
+712 [P] [Continue]
+720 [+/F] We and I no like this, fren. Slavers took our sis. Why we walk with the kind that took our blood?
+721 [?] Granny Spider spit on slavers. We and I walk with you... but we no forget what you are.
+722 [?] Every chain you sell, we hear our own people crying. Sit bad in the belly, this. Bad spirit.
+723 [+/F] You eat the dead. We and I seen sick spirits do this thing. Keep your cook-fire far from us, fren.
+724 [?] Who eats people carry a hungry spirit inside. Grampy Bone say sleep with one eye open now.
+725 [N] We and I know your smell. You the kind take people off the road and sell them down it. Slavers take our sister, long time gone. We walk every road looking for her face. And you... you make *more* of what took her. No, we and I don't walk with you. Not for caps, not for nothing. Get from our sight before we forget we looking for family, not blood.
+726 [P/Pd] [Leave.]
+### tbabe | Brother Abraham = Брат Авраам | пол по прототипу: ?
+100 [D] You see a weary old man. He's not wearing his prison jumpsuit.
+101 [D] You see Brother Abraham, yawning occasionally, seemingly disinterested in his surroundings.
+102 [D] This man seems out of place here. He should be working in the factory, but he's not.
+105 [+/F] Well... well, what have we here? Abe, you're hopeless.
+106 [+/F] Oh crap... you forgot to block the doorway.
+200 [+/F] You will face divine retribution for your actions against me, a holy man!
+201 [+/F] Ha ha! I bet you gained nothing from that.
+202 [+/F] And I allowed you to enter my cell...
+203 [+/F] Go consume some cyanide.
+230 [F] ...I don't want to work! Mommy, please...
+231 [F] Ahh... AH! Leave me alone... Shoo!
+232 [F] ...Just five more minutes...
+233 [F] Aaaah... Hrrrr... Hrrrrr...
+234 [F] *Zzzzzz*
+235 [F] ...Let's discuss God...
+236 [F] *fart*
+237 [F] *snore*
+260 [N] [He's snoring. A Vault-Tec factory access card hangs around his neck, bearing the name "Brother Abraham."]
+261 [P] Hey old man, are you sleeping? Wake up!
+262 [Pd] Get up from your slumber!
+263 [P] [Leave him be.]
+290 [N] [Familiar snoring fills the cell.]
+291 [P] Rise and shine!
+292 [Pd] Wakey-wakey!
+320 [N] *yawn*
+321 [P] Were you supposed to be working instead of napping?
+322 [P] How do you manage to avoid work?
+323 [P] So, how do you like your job here?
+324 [P] Oh, I almost forgot, they're showing "Gone with the Wind" tonight, a classic from the 20th century. I should check it out and see what the fuss is about.
+325 [Pd] You sleepy?
+326 [Pd] You sleep all day how? Tell.
+327 [Pd] You like? Work?
+328 [Pd] Bye!
+350 [N] [He slowly awakens.]
+351 [P] Start talking, slob, or you'll find my fists on your face.
+352 [P] Just making sure. See you later.
+353 [P] Hmm. Nice spot you've got here.
+354 [Pd] You sleep and no work?
+355 [Pd] Talk or eat fists!
+356 [Pd] Ha ha. Bye.
+357 [Pd] Me like you, good place.
+380 [N] Wha-where-oh, it's you! Everything's fine, you know, everything's fine.*Zzzz...*
+381 [P/Pd] How's work going?
+382 [P] Have you been productive?
+383 [P] Alright then, just checking. See you later, old man.
+384 [Pd] You work?
+385 [Pd] Blurgh! Me go.
+386 [P] You worked a lot?
+410 [N] Oh, you want me to say something?
+411 [P] Well, you can start by telling me about this cozy cell of yours.
+412 [P] Nah, keep sleeping. I have to go anyway.
+413 [Pd] Talky or fisty!
+414 [Pd] Your cell? I like.
+415 [Pd] Me go.
+440 [N] Why so hostile? Relax, my friend.
+441 [P] While other prisoners are toiling away in the factories, you're getting paid for, what, sleeping? And where is your jumpsuit?
+442 [P] Tell me how you manage to get away with it, and I might let you off the hook.
+443 [P] Enjoy your beauty sleep while it lasts because when the robots find out, things won't be pleasant for you. Goodbye.
+444 [Pd] You bad! You sleepy, you get caps! Where jump? Where suit?
+445 [Pd] Tell how sleepy and me no beat you.
+470 [N] *Yawn* Oh, hehe, yes, unfortunately, no place in this brig is safe. Brother Maurice is always watching, except when he's busy emptying his "holy" water flask.
+471 [P] How do you manage to get away with it?
+472 [P] Does Brother Maurice know about your hiding spot?
+473 [P] Not a bad setup you have here, but I have to go.
+474 [+/Pd] Tell
+475 [+/Pd] how to sleep.
+476 [Pd] Bro Mauri know you sleep?
+477 [Pd] Me like sleep, but me go work.
+500 [N] Thank you. I've been working hard, heh-heh, to make this "retreat" worth my while.
+501 [P] *yawn* Sleep is catching up to me too, and I'm too lazy to go back to my cell. Mind if I shut my eyes for 5 minutes here?
+502 [P] I'll see you around.
+503 [Pd] *yawn* Sleepy too!
+530 [N] Make yourself comfortable.
+531 [P] [Sleep.]
+532 [P] Maybe some other time. I'll leave you to it.
+534 [Pd] You sleep. Me go.
+560 [N] Ah that, I do stand out, don't I? Well, I initially became lax, and the result was a "gradual weight gain." Consequently, my jumpsuit started feeling snug. Nevertheless, let's contemplate the bigger picture.
+561 [P] What bigger picture?
+562 [P] Bigger picture? Man, you must be out of your mind. I'm leaving.
+563 [Pd] Picture?
+564 [+/Pd] Me no get it.
+565 [+/Pd] dizzy. Me go.
+590 [N] I just hide out here in my cozy cell for most of my shift, and if Maurice catches me sleeping, he gets angry, of course. But he's always angry anyway.
+591 [P] Don't you worry about getting fired?
+592 [P] *yawn* Can I take a nap too?
+593 [Pd] Robots fire you?
+594 [Pd] *yawn*  Me sleepy now.
+595 [Pd] Big balls. Me go.
+596 [P] You've got some cojones, my man. Anyway, good luck with your little operation.
+620 [N] Does anyone here work because they enjoy it? Your needs make you an easy target for exploitation. The robots know this and persuade prisoners like you and me to work in the factories.
+621 [P] Go on. Tell me more.
+622 [P] I don't need a lecture on Tibbets' socio-political climate right now. What I really want is some rest from it all.
+623 [P] Before you get all heated up about your causes, let me ask you something else.
+624 [Pd] Look, a roach! Oh, yeah... Hugh... Me hear Abe.
+625 [Pd] Shut it. Me go zzzz now.
+626 [Pd] Need more info.
+650 [N] They work you into the ground and get their tech like that during the last, what, 180 years?
+651 [P] Yeah? So?
+652 [P] What's your point?
+653 [Pd] Huh?
+654 [Pd] Point?
+680 [N] I sleep here, and I'm proud of it, brother. This is my small resistance against the robots and that hellspawn, the Warden. Plus, I stole some materials to make my cell more comfortable, as you can see, heh.
+681 [N] I sleep here, and I'm proud of it, sister. This is my small resistance against the robots and that hellspawn, the Warden. Plus, I stole some materials to make my cell more comfortable, as you can see, heh.
+682 [P] Aren't you afraid of getting fired?
+683 [P] I admire your cause, man. Can I join the revolution too?
+684 [P] We'll see how the robots react to this. Later.
+685 [Pd] Robo-men no fire you?
+686 [Pd] Hah! Me make zzzs too.
+687 [Pd] Me tell robo-men now.
+710 [N] Meh, for what they pay me, it would be more expensive to look for and train someone else. If they catch me, I only get half a shift's pay.
+711 [P] Tell me something else.
+712 [P] Alright. See you later.
+713 [Pd] Me have questions.
+714 [Pd] 'K, Abe. Bye.
+740 [N] Work?
+741 [P] Just kidding.
+742 [P] Never mind. I'll catch you later.
+743 [Pd] Me joke you.
+744 [Pd] Me go now.
+770 [N] No.
+771 [P] Well, you should be. "Thou shall not giveth to the pleasures of the flesh," He said... I think.
+772 [P] Yeah? We'll see how long you'll last when the robots find out.
+773 [P] I'd take a nap, but something else bugs me right now.
+774 [Pd] God tell you no, but you sleep?
+776 [Pd] Need questions and answers.
+800 [N] Got me!
+801 [P] Mind if I hide out here?
+802 [Pd] Me need zzzzs.
+830 [N] Sure thing, make yourself at home.
+831 [P/Pd] [Rest.]
+900 [Pd] M'kay. Bye.
+### tbadoc | Auto-Doc = Автодок | пол по прототипу: ?
+100 [D] You fine-tune the Auto-Doc's settings.
+101 [D] The Auto-Doc session finishes and you feel better already.
+102 [F] Hmmm... Dr. Dani use it only.
+103 [F] Hmmm... The biometric readings are locked to Dr. Danika.
+104 [D] You have lost -4 Max HP.
+105 [D] You have lost -2 Max HP.
+106 [D] You have gained +2 Max HP.
+107 [D] You have gained +4 Max HP.
+### tbaldo | Aldo = Альдо | пол по прототипу: ?
+100 [D] You see a sickly man.
+101 [D] You see Aldo, the Prison Greeter. You think you can smell his breath from here.
+102 [D] He is dressed in a very dirty prison jumpsuit.
+200 [N] Hello there, I haven't seen you before. I'm Aldo, the Prison Greeter. It's, *hic*, my job to welcome newcomers and answer any questions about our little brig. Welcome, *hic*, to Tibbets! Who might you be?
+201 [P] Uhh, I was born in Tibbets but thanks for the greeting. I'm just passing through.
+202 [+/P] My name's
+203 [+/P] . Thanks for the greeting.
+204 [+/P] the Big Bad Criminal. They call me Number 13.
+205 [P] You don't need to know my name or anything else about me. Go away, you filthy drunkard.
+206 [P] I doubt a state-of-the-art prison like Tibbets would have someone like you as an official Prison Greeter. Besides, what about the Welcoming Committee Director?
+300 [+/N] The Big Bad Criminal. Oh mighty
+301 [+/N] , you must be important and powerful. It's, *hic*, customary to tip the Prison, *urp*, Greeter.
+302 [P] Here's a tip for you - lay off the booze for a while.
+303 [P] I guess it's worth 5 caps to get you off my back.
+304 [P] Well, I wouldn't want to go against custom. Will 5 caps suffice?
+305 [P] You should give me a tip, or I might make your stay here less pleasant.
+306 [P] Sorry, but the Big Bad Criminal has no use for money.
+350 [+/N] Well, friend,
+351 [+/N] , *hic*, it's customary to tip the Prison Greeter before asking, *urp*, questions.
+355 [P] Sorry, I can't spare any caps for you.
+400 [N] Well stranger, you should, *hic*, know that it's customary to tip the Prison Greeter before asking, *urp*, questions.
+450 [N] Thanks for the money. I'll, *urp*, use it to get some medicine for my dry throat. Consider yourself greeted. Any questions about our fair, *urp*, penitentiary?
+451 [P] No thanks.
+452 [P] Actually, I have a few questions.
+453 [P] Aldo, I'm looking for an exit.
+500 [N] Ask away, oh benefactor of mine.
+501 [P] Do any prisoners work here?
+502 [P] Where can I trade or find healing?
+503 [P] Tell me about the robots.
+504 [P] Where do you buy your booze?
+505 [P] Thanks, I think that's all I need to know for now.
+506 [P] Do you know where I can find a gun?
+550 [N] Thanks for nothing. I hope your stay in prison is long. Damn locals, *hic*, like you are all the same.
+600 [N] Well, here in Tibbets, some prisoners work in factories, while others focus on education and raising, *urp*, families.
+601 [P] What factories are there?
+602 [P] Thanks, that's all I need to know.
+603 [P] That's interesting. I have another question.
+650 [N] There are a couple of factories down below. Run by Vault-Tec, far as I know. They maintain the prison and produce goods. The Warden claims they sell the products, but I'm skeptical.  The work, *hic*, is tough and dangerous, especially with the robot standards. I'd advise you to avoid it if you can.
+652 [P] Hmm, one more thing, Aldo.
+700 [N] Uh, you can trade at cell block 14 at Magik's, *hic*, or with anyone willing to trade. I hear some prisoners take the old tram network to a remote hospital, *hic*, for medicine. Never seen it myself. But, *urp*, be cautious.
+701 [P] Thanks, that's helpful.
+702 [P] A remote hospital? Interesting. I have another question.
+750 [N] I understand you couldn't spare any caps earlier, but maybe, *hic*, this time you're feeling more generous to be greeted?
+751 [P] I could spare 5 caps to keep you off my back.
+752 [P] Something was missing. Here's 5 caps for the official greeting.
+753 [P] No, thanks. I don't need your official greeting.
+754 [P] I think I'd rather have your insides greet my blade.
+800 [N] Hey there! Can you, *hic*, spare some caps for my medicine? My damn throat is getting worse. I'll, *urp*, throw in a greeting.
+801 [P] Sure, I can spare 5 caps for a friend's medicine.
+802 [P] Sorry, I can't spare any right now.
+803 [P] You should work and sweat that poison out of your system.
+810 [N] Thanks for nothing. How can you be so, *urp*, cruel to someone as unwell as myself? Damn prisoners! [Aldo spits on the ground at your feet.]
+820 [N] Your generosity, *hic*, will bring you good luck, my friend. I hope to see you again soon.
+830 [N] I could really use some money for medicine. If you *cough, cough* can't spare any *cough*, I understand. Maybe next time, if I'm still *cough* around.
+850 [N] Oh, you mean my much-needed medicine? I, *hic*, used to buy it at the Atom, but, *urp*, they won't sell it to me anymore. Doc said I have a serious, *hic*, alcohol problem. Luckily, I made my own medicine down in the Labs. Ask Slappy. He'll, *urp*, sell you some.
+851 [P] I'm glad you found a solution. That's all I need to know.
+852 [P] Interesting. Where are these Labs?
+853 [P] Thanks, Aldo. Tell me about something else.
+860 [N] Lemme think. The Labs, *urp*, are located a level down from the Medical Treatment Area. Can't, *hic*, miss 'em.
+861 [P] Thanks for the information, Aldo. That's all I need to know.
+862 [P] Glad you found a solution. Uh, could you breathe a bit more downwind? By the way, I have another question.
+870 [N] Hello there, friend. You, *hic*, look perplexed. What you need is a friend here in Tibbets. I'm Aldo, *hic*, the Prison Greeter.
+871 [+/Pd] Friend? Heh, heh,
+872 [+/Pd] like friend.
+873 [Pd] Urk, *sniff, sniff* bad smell. Go away now.
+880 [N] For 20 caps, I'll be your friend, *hic*, and everyone else will be too. That's how it works.
+881 [Pd] Toowa-eee-nty? Ook? Beeg Priiii-sn? Ook?
+882 [Pd] Give man pretty cap now?
+890 [N] A gun? Well, *hic*, you might want to join the Sheriff's company if you want one. Look for them in, *urp*, cell block 30. But be careful. The robots are gonna carve a big hole in your skull if you walk around packing heat without a good reason.
+900 [N] A way out of here, *urp*, huh? The only, *hic*, way out is by riding my rail baby, *hic*, "Lucky 17."
+901 [P] "Lucky 17?" Where can I find it?
+910 [N] I haven't seen her for a while. I'm, *hic*, not sure, *urp*, where she might be, but I think she's somewhere in Tibbets. Wait... maybe she's back, *hic*, in Circle Junction. It's all, *urp*, blurry to me right now. Me and "Lucky 17" were pretty, *hic*, thick. Heh, heh, heh. Get it? Oh, hell, I haven't lost my touch.
+911 [P] It's nice to know that no matter how low you sink, you can't lose something you never had. Let me ask you something else.
+912 [P] Thankfully, you're one-of-a-kind, Aldo. That's all I need to know.
+913 [P] Uh, Circle Junction? Where's that?
+914 [Pd] Circa Junk? Where that?
+920 [N] Hello again, *hic*, friend. Do you have another 20 caps, *urp*, to spare to strengthen our friendship?
+921 [Pd] Ook.
+922 [Pd] Me no share. Bye-e.
+950 [N] Ahh, Circle, yeah... that's... that's where I used to, uh, hang 'round... till they, *hic*, dragged me here. Real nice folks there, y'know? Real... *hic*, good people. Wait, wait, lemme... lemme show ya - show ya where it is. You gotta meet those folks. Real nice, they are... *hic*.
+951 [P] Thanks, Aldo.
+952 [Pd] Tank, Aldo.
+980 [N] Ahh, listen, if ya ever see my ol' Lucky 17... hic... say hi to her, yeah? She ain't comin' 'round any time soon. Nope, no sir. Would take, like... a whole dang *army* of mechanics, days - *days*, I tell ya - just to even think 'bout makin' her run again. Poor girl... *hic*.
+981 [P] Umm.. See you around.
+982 [Pd] Umm.. 'K. Bye!
+902 [Pd] Okay. Byee.
+960 [Pd] Where the lucky? Me want go to lucky place.
+923 [Pd] Me want out. How me get out?
+924 [?] Where the lucky place? Me want go there.
+925 [?] Thank, Aldo Maldo Daldo!
+9800 [Pd] You the boss man here?
+9801 [N] The Prison Greeter. Official, *urp*, capacity. Few ask it straight out. Which is why we are friends, friend. Twenty caps.
+9802 [Pd] Ook. Here cap.
+9803 [Pd] Me no got cap.
+9500 [P] Uhh, the robots already did the welcoming, but thanks for the greeting. I'm just passing through.
+983 [P] Is she locked up somewhere?
+984 [Pd] Lucky got lock?
+990 [N] Locked? Yeah, sure she is, *hic*. Big ol' padlock on the shed doors, out by the... *urp*... the warehouses. Here. Been carryin' the key this whole time. Couldn't, *hic*, bring myself to toss it. You take it. She'd like you.
+991 [P] Thanks, Aldo. I'll look after her.
+992 [Pd] Shiny! Tank, Aldo.
+993 [P] If I get her running, what does she burn?
+994 [Pd] What train eat?
+995 [N] Diesel, *hic*. I figure nobody's cooked any since the bombs. But she'll run on my fire water, if she's thirsty enough. Here, four jugs from my still behind the laundry. Guards never look there.
+996 [P] Oh, thanks, Aldo.
+### tbangela | Angela = Анджела | пол по прототипу: ?
+100 [D] You notice an incredibly attractive young woman.
+101 [D] Angela appears relaxed and comfortable.
+102 [D] She seems to be dealing with unwanted attention from some male patrons at the bar.
+200 [F] I could see that was going to spill over.
+201 [F] Great, now it'll take ages to clean up.
+202 [F] No, I won't do anything like that for money, no matter how many times you ask.
+203 [F] *Sigh* Robots...
+204 [F] Who was that jerk who just pinched me?
+205 [F] Don't you fellas ever think about anything else?
+206 [F] It's like the worst hangover I've ever had, but worse.
+207 [F] Gossip spreads faster than light.
+208 [F] I really need to get out of here.
+260 [F] I have nothing more to say to you.
+261 [F] What makes you think I want any more of your abuse?
+262 [F] Stay away from me, or I'll have my father deal with you.
+263 [F] Yeah, I can see you there.
+264 [F] Talk to the hand.
+265 [F] The face ain't listenin'.
+440 [F] Oops, sorry, honey. I didn't mean to block your path.
+441 [F] Where should I stand then? Over here?
+442 [F] Fineeeeee.
+443 [F] Oops!
+444 [F] I'm sure you could have squeezed past me. *Giggle*
+445 [F] Oh, I didn't realize you were trying to pass through here.
+650 [N] Hey there, welcome to the Atom.
+651 [+/P] Hi, I'm
+652 [+/P] . And you are?
+653 [P] What do you do around here?
+654 [+/Pd] I'm
+655 [+/Pd] . Who you?
+656 [Pd] What you do here?
+680 [+/N] I'm Angela. It's nice to meet you,
+681 [+/N] . I don't recall seeing you here before. Are you new?
+682 [P] I come from a Vault to the north, just getting to know this place.
+683 [P] A little bit of this and that. Can I ask you about something else?
+685 [+/Pd] from Vault 31.
+686 [+/Pd] traveler.
+687 [Pd] Me ask other thing.
+710 [N] I'm a regular here, a barfly! Haha! I chat with the patrons, have fun, you know, that sort of thing. So, where are you from?
+711 [P] I'm from outside; I'm just getting to know the place.
+740 [N] Outside, huh? You mean like one of those towns? Sorry for my ignorance, but I was born here. I've never seen a real town, only those in movies. By the way, I really like that scar you have. It adds character to your look.
+741 [P] Can I ask you about something else?
+770 [N] I'm Angela, Robb's daughter.
+771 [P] Who is Robb?
+772 [Pd] Who Robb?
+800 [N] Daddy works for the Sheriff. You can find him here sometimes if you want to speak to him.
+801 [P] What else can you tell me about him?
+802 [P] Where is your mother?
+803 [P] Thanks, I'll do that. Goodbye.
+804 [Pd] Tell more 'bout Robb.
+805 [Pd] Where momma?
+806 [P/Pd] [Leave]
+830 [N] Oh, you know, the usual barfly stuff. Wasting time, having fun.
+831 [P] Can you buy me a drink?
+832 [P] What's your name?
+833 [P] What's a fine piece of ass such as yourself doing in a dump like this?
+834 [P] Cool. Sorry to bother you.
+835 [Pd] What your name?
+836 [Pd] I like you, pretty girl.
+860 [N] Please, sir.
+861 [P] Not before you give me a kiss with those sweet-as-candy red lips of yours.
+862 [P] Whatever.
+863 [Pd] Me touch pretty girl.
+864 [Pd] Me go. Me sad.
+890 [N] Sir, if you don't stop, I'm gonna have to call my father out here.
+891 [P] I'll happily step over his body and everyone else's in here just to get to you.
+892 [+/Pd] Me no care.
+893 [+/Pd] want pretty girl.
+894 [Pd] No duddy. Me run.
+920 [N] DADDY! We got a troublemakeeeeeeeeer here!
+921 [P] Fuck!
+950 [N] Heh, the Atom ain't that kinda place. Robots monitor everything so you gotta self-service. If you want a drink, speak to the bartender behind the bar.
+951 [P] I thought you said you were a barfly.
+952 [P] Okay, sorry to bother you.
+980 [N] Being a barfly means having fun here all the time, you know? I'm not an employee or anything, although it might seem that way. The bar is over there.
+1010 [+/N] Hey,
+1011 [+/N] ! I thought I'd never see you 'round here again.
+1012 [P/Pd] Why do you say that?
+1013 [P] I know someone who's interested in going on a date with you.
+1014 [P] Your father asked me to give you some tips on dating men.
+1015 [P] What can you tell me about this place and what you do here?
+1016 [P] It slipped my mind. Goodbye for now.
+1017 [N] Hey, it's you! I thought I'd never see you 'round here again.
+1040 [N] Hey.
+1050 [N] Well, hey there. You're the one everyone's been whispering about, aren't you? ...I do like a person with a reputation. What can I do for you?
+1051 [N] You. I've heard about you, and none of it's the good kind. Don't get comfortable around me. What do you want?
+1070 [N] You again!
+1071 [P] Is something the matter?
+1100 [N] I don't know, it depends on whether you think everyone in Tibbets sniggering at you and calling you names behind your back is bad or not.
+1101 [P] Let me guess, you're being sarcastic.
+1102 [P] That's happening to you?
+1130 [N] Well, duh! Do you really think so?
+1131 [P] What are they saying about you?
+1160 [N] Weirdo. Crazy. Bitch. You name it. All thanks to you.
+1161 [P] I had no idea Tibbets was so prejudiced.
+1162 [P] What's it got to do with me?
+1190 [N] Yeah, well, where you come from, it might be okay for girls to be like I am. But not here.
+1220 [N] Don't play innocent with me! You're the only person who knew what I'm like. I thought I could trust you. You just went and ratted on me to the first person you spoke to!
+1221 [P] It wasn't like that, I promise.
+1222 [P] You shouldn't be ashamed of who you are, no matter how others respond.
+1223 [P] Welcome to the real world, Angela. The only person you can trust is yourself.
+1250 [N] What difference does it make? My life is ruined here now. The only way my daddy can look me in the eye is by telling himself that the rumors are lies.
+1251 [P] What do you plan to do?
+1280 [N] Oh, sure. Were you born yesterday? I mean, do you have any idea what life is like in an ass-end-of-the-wastes prison like this? I can't figure out if you're a bastard or just plain dumb.
+1281 [N] Oh, sure. Were you born yesterday? I mean, do you have any idea what life is like in an ass-end-of-the-wastes prison like this? I can't figure out if you're a bitch or just plain dumb.
+1282 [P] I certainly didn't mean for you to be hurt like this.
+1310 [N] Oh, right. So I'm supposed to be *grateful* for the lesson?
+1311 [P] Yes, but this one's free of charge.
+1312 [P] What doesn't kill you makes you stronger. Remember that.
+1340 [N] GET THE FUCK OUT OF HERE! I *never* want to see you again!
+1341 [P] And now the final lesson. Never shout at someone as crazy as me. [Draw weapon]
+1370 [N] I'm going to leave. I don't know where I'm going; I just have to get away from here.
+1371 [P] When are you leaving?
+1372 [P] Maybe you should come with me.
+1400 [N] Like I'm going to tell a blabbermouth like you. I don't want the prison knowing what I'm doing.
+1401 [P/Pd] [CONTINUE]
+1430 [N] God damn it! I'm doing it again! Why did I even tell you I'm leaving? I mean, who the hell are you, anyway?
+1460 [N] *snort* You're just one surprise after another. Why the hell should I come with you?
+1461 [P] I could use another pair of hands. You'd be safer with me too.
+1462 [P] Because, Angela... I think, no, I know... I want to be with you.
+1490 [N] What do you mean?
+1491 [P] Don't you get it, Angela? I love you, and I think you feel the same way. That's why you told me what you did.
+1492 [P] Forget it. The offer still stands, though. You're welcome to join me if you want.
+1520 [N] Oh my god. I had no idea. It makes so much sense, though.
+1550 [N] I'm sorry, though, I just don't feel the same way about you as you do about me.
+1551 [P] I think I'd better leave, then. Goodbye.
+1580 [N] Show me.
+1581 [P] [Go to bed with Angela.]
+1610 [N] [Angela helps you get dressed.] That was... I don't know how to describe it.
+1611 [P] Are you coming with me, then?
+1640 [N] Hold on. Let me get this straight. You want me to become a fugitive, ruin my life, and you expect me to want to go around with you?
+1641 [P] You can look at it like that if you want.
+1642 [P] You made the decision to leave; I'm just offering you protection and companionship.
+1670 [N] Okay, let me put this simply so even you can understand it: not if you were the last person on this whole goddamn planet.
+1671 [P] Suit yourself. Goodbye.
+1700 [N] Oh. Who's that, then?
+1701 [P] Magik.
+1702 [P] Croz.
+1703 [P] Gabrielle. Except not really, she just wants to be friends.
+1704 [P] Aldo.
+1705 [P] Me.
+1706 [P] Forget I said anything. Goodbye.
+1730 [N] Magik? Shoulda guessed. Listen, lemme let you in on a little family joke. Magik never stops hittin' on me, and there ain't no way I'm ever datin' him. Nuh-uh.
+1731 [P] Magik hits you?
+1732 [P] Are you dating someone else?
+1733 [P] Perhaps I should ask you about something else.
+1734 [P] I'd better leave you to it. Goodbye.
+1760 [N] What? No, you dolt, he never stops hitting *on* me. He never stops trying to pick me up, like on a date.
+1790 [N] Croz? Eww. What ever made you think I'd be interested in *him*?
+1791 [P] He seems very keen on you.
+1820 [N] Sure, keen like a dog in heat. Trust me, stranger, you've got work to do on your match-making skills.
+1821 [P] I take it you're not interested in Croz, then?
+1850 [N] Uh, yeah, you sure as hell can take it I'm not interested. And not to mention he's my dad's colleague. They're both Officers. My daddy would kill him.
+1880 [N] Gabrielle wants to be my friend? Aw, hell, that's sweet. I didn't even know she was old enough to think of me like that. I've known her since she was only this big. [She holds her hand at around her waist level]
+1881 [P] Is that a yes?
+1910 [N] Shoot, no. She should be looking for friends her own age. I always thought she looked up to me like a mommy. You just let her down gently, though, you hear?
+1940 [N] Aldo? Oh, no, I don't think that'd work...
+1941 [P] Why not? Is he too old or something?
+1970 [N] Too old... Sure, whatever.
+2000 [N] Oh. Well, look, I'm flattered and all, but I don't think it could work out between you and me.
+2001 [P] Why not? I'm not like the other losers in this prison. I've seen the world. Let me buy you a drink.
+2030 [N] You are kinda good-looking in that sort of way, I suppose. But, trust me, there's no way it could work.
+2060 [N] Sure, I suppose you've got a charming personality and all. But seriously, hell no.
+2061 [P] "A great personality?" Don't give me that patronizing shit.
+2090 [N] Now, look here. If you can't handle rejection, you ought not to go askin' in the first place. My Daddy will whoop you six ways from Sunday if you lose your temper with me, so you better calm down, got it?
+2091 [P] If you won't give yourself to me, I'll have you by force.
+2120 [N] No, I think I'm done talking to you. Scram.
+2121 [P] Fucking bitch. I'll beat some manners into you.
+2150 [N] Nope, I'm not dating anyone.
+2151 [P] I guess you're just waiting for the right guy to come along.
+2152 [P] I'll leave you to it. Goodbye.
+2180 [N] The right guy? Yeah, right. Huh.
+2181 [P] I assume you've been let down by men before.
+2210 [N] Not really, no.
+2211 [P/Pd] So what's stopping you?
+2240 [N] [Angela regards you carefully for a while]
+2270 [N] Maybe the right *man* ain't what I'm looking for.
+2271 [P/Pd] Go on.
+2300 [N] I guess I've always known I was kinda different. I never felt safe when I was a kid. Daddy used to say you can't trust other people, especially those from the outside. I always looked up to the Warden and robots because they made me feel safe.
+2301 [P] What does that have to do with anything?
+2302 [P] I have a feeling I know where this is going.
+2330 [N] Well, this girl, she still liked robots even after she grew up. Even when the boys started chasing after pretty girls.
+2331 [P/Pd] I'm not following.
+2332 [P] Are you saying you're a robo-lover?
+2360 [N] Aww... come on. I'm saying I like *robots*, not boys. My perfect guy looks like a boy, but he's a robot inside.
+2361 [Pd] Angela kiss robo?
+2362 [Pd] I want ask thing 'bout other thing.
+2390 [N] That's right. So you can see why I'm not interested in anything serious with any of the real men in Tibbets. Or anywhere else for that matter.
+2391 [P] Why don't you find yourself a "boyfriend?"
+2392 [P] Your perversion disgusts me.
+2393 [Pd] Why you not with robo?
+2394 [Pd] Ha ha! You said you robo-bitch!
+2420 [N] You have to be kidding me! And keep your voice down, will you? There's no way a girl like me could find... a robot that would like me in a place like this.
+2421 [P] Why not?
+2422 [P] Why do you want me to keep my voice down?
+2423 [Pd] Why it hard to get robo?
+2424 [+/Pd] Why you want
+2425 [+/Pd] talk quiet?
+2450 [N] Because. Tibbets ain't that sorta place. People and robots could... start acting difficult. I know my daddy won't like it. He's sure set on me bringing grandchildren into the world for him.
+2451 [P] Your father doesn't know you're a robo-lover?
+2452 [Pd] Angela doddie not know Angela robo kiss-kiss?
+2480 [N] No, and make sure you keep it that way. I'll tell him when the time is right, and that may never happen.
+2510 [N] What?
+2511 [P] You're sick, Angela. Only *real men* should have relationships with *real women.* You need help.
+2512 [Pd] Angela, robo-bitch! Angela, robo-bitch!
+2540 [N] I should have known better than to talk to you. Just... stay away from me.
+2541 [Pd] Hehe! Robo-bitch!
+2570 [N] No, really. I don't want you judging me anymore.
+2571 [P] I'll leave you then, goodbye.
+2600 [N] No offense, but I'd rather not discuss personal matters with people I don't really know.
+2601 [P] Come on, you can trust me. I won't tell a soul, I swear.
+2630 [N] Seriously, no.
+2660 [N] That's my daddy, alright. He never gives up on the whole damn grandchildren thing, huh?
+2661 [P] Are you already in a relationship?
+2662 [P] Would you prefer not to discuss it with me?
+2690 [N] Oh, don't get me wrong, it's sweet you took the time and all. But it ain't necessary, trust me.
+2720 [N] I'm a regular here, a barfly! Ha-ha! I chat with the patrons, have fun, you know, that sort of thing. Did I mention this before?
+2721 [N] I'm a regular here, a barfly! Ha-ha! I chat with the patrons, have fun, you know, that sort of thing. Did I already tell you, hon?
+2722 [P/Pd] No.
+2723 [P/Pd] Yes.
+2750 [N] I must be mistaking you for someone else, then.
+2780 [N] Anyway, my daddy, Robb, works with the Sheriff. He's out back if you want to speak to him.
+2781 [P] What can you tell me about your father?
+2782 [P] What can you tell me about your mother?
+2810 [N] Well, he's my daddy. He's always looked after me. Strong as hell. Don't mess with him, or he'll make you regret it!
+2811 [P] Is he an aggressive person?
+2812 [P] We'll see about that.
+2840 [N] Hell no! I'm just teasin' ya. As long as you treat him with respect, he'll be as good a friend to you as anyone. He knows his way around the prison, though. Picked up a few tricks along the way.
+2841 [P/Pd] Hmm...
+2870 [N] What was that?
+2871 [P] Nothing. Tell me more about your father.
+2900 [N] Before daddy was brought to this place, he would go hunting practically every day to bring something to eat. He never had to buy his own food. I reckon he still has some savings hidden somewhere.
+2901 [P] Your father is a skilled hunter?
+2930 [N] Well, he doesn't carry that big ol' knife and a gun of his around for decoration, you know.
+2960 [N] Mom ain't around anymore. *sniff*
+2961 [P] Where did she go?
+2962 [P] She's dead?
+2990 [N] Oh, she's ashes now. That's how everyone's story ends here.
+3020 [N] Yup. It happened about six years ago. Sad.
+3021 [P] How did it happen?
+3022 [P] I'm sorry to hear that.
+3050 [N] Cancer. Life after the bombs, I guess.
+3051 [P] How are you coping?
+3080 [N] Oh, you know. Life goes on. It shattered my world at the time, but you can't just give up. It's made life harder for me and my daddy, though.
+3110 [N] Yeah, sure, I could talk to you all day, hon.
+3140 [N] Because, well, I kinda like you.
+3141 [P/Pd] What kind of "like"?
+3200 [N] Forget it. What was it you wanted to talk to me about?
+3230 [N] Uh, yeah. I guess.
+3240 [N] Wait, how old *are* you? Oh no. No, no, no. I'm sorry, you're simply too young.
+3241 [P] [Leave.]
+5000 [Pd] Robb scary? He hurt me?
+5001 [Pd] Me not scared of duddy.
+5002 [Pd] Nothin'. Tell more 'bout duddy.
+5003 [Pd] Duddy good hunter?
+5004 [Pd] Where momma go?
+5005 [Pd] Momma dead?
+5006 [Pd] How momma die?
+5007 [Pd] Me sad for you.
+5008 [Pd] You okay now?
+5009 [Pd] Me from outside. Me new here.
+5010 [Pd] Me like you too. Bye-bye.
+5011 [Pd] Tell 'bout you momma and duddy.
+5012 [Pd] What you do here? Tell 'bout you.
+5013 [Pd] Angela sad? Me sorry.
+5014 [Pd] You go 'way? Bye Angela.
+5100 [N] Don't! I can hear you angling, and it's insulting. Whatever you were fishing for, you just lost it.
+5101 [P/Pd] [Continue]
+5120 [Pd] Robot-watch girl Gabrielle like you. She want be friend.
+5121 [Pd] So... yes?
+900 [Pd] Okay. Bye.
+901 [Pd] Me go now.
+9500 [P] Not new, just new to the Atom. I was born in Tibbets, down in cell block 13.
+9501 [+/Pd] from block 13. Me born here.
+9502 [P] Right here. I was born in Tibbets, cell block 13. I'm just getting to know the rest of the place.
+9503 [Pd] Me from block 13. Me born here.
+9504 [N] Block 13? A Tibbets kid, just like me! Funny we never ran into each other. Then again, Daddy never let me anywhere near the lower blocks. You'll have to tell me what it's like down there sometime. By the way, I really like that scar you have. It adds character to your look.
+9505 [N] Yeah, well, maybe down in your cell block it's okay for girls to be like I am. But not up here.
+9506 [P] Why not? I'm not like the other losers in this prison. I won't be stuck in here forever. Let me buy you a drink.

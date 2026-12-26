@@ -1,0 +1,209 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Caesar=Цезарь; Camp Mars' Glory=Лагерь Славы Марса; Can=Банка; Davis=Дэвис; Dog=Пёс; Don't=Не пасс; Done=Готово; Draw=Замена; Garcia=Гарсия; Good=Хорош; Greene=Грин; Hardin=Хардин; Jim=Джим; Leave=Выйти; Porter=Портер; Sharptooth=Острозуб; Slow Joe=Тормоз Джо; The=Автомобиль; Uncle Jim=Дядя Джим; Well=Колодец; You=Вы
+### dtgenertr |  =  | пол по прототипу: ?
+100 [D] You see a big, half-busted industrial generator.
+101 [D] You see the salvagers' generator, levered onto a scrap sled and ready to haul.
+102 [D] You see the salvagers' lost generator, still sound. With leverage, it could be dragged out.
+110 [?] It's too heavy to simply carry. You'd need to rig some way to drag it out.
+111 [D] You clear the wreckage, lever the generator onto a scrap-metal sled and lash together a harness of salvaged cable. It'll be brutal work dragging it back through the ruins, but it'll move.
+112 [D] You already hauled this back to the new camp. No sense dragging it around Dogtown twice.
+113 [D] The generator's rigged and ready. Now get it, and yourself, back to Porter in one piece.
+### dtgladtr |  =  | пол по прототипу: ?
+100 [?] You see a scarred arena fighter waiting for the gate to open.
+101 [?] Save your breath for the sand, wastelander.
+102 [?] A hard, scarred slave-fighter stripped to a loincloth and a gladius, his body a roadmap of the pit's past afternoons. He watches the gate, not you.
+103 [?] Not my bout. Yet.
+29001 [?] You became champion of the arena at Camp Mars' Glory.
+### dtgreene |  =  | пол по прототипу: м
+100 [D] You see a young NCR private.
+101 [D] You see Private Greene.
+102 [D] You see a depressed young man in NCR fatigues, a medic's armband pinned on crooked.
+110 [N] I can't talk right now, I have too much to do.
+111 [N] Hi. I'm Greene. Can I help you?
+112 [+/N] Hi,
+113 [+/N] . Can I help you?
+115 [+/N] . You're back! Can I help you?
+116 [N] H-hi. The s-sergeant said you stood up for me. N-nobody ever did that before. Can I help you?
+117 [N] Night watch. Every night, till we leave. W-worth it. Can I help you?
+118 [N] H-hi... C-can I help you?
+150 [+/P] Hey Greene, I'm
+151 [+/P] , what do you do here?
+152 [+/P] I'm
+153 [+/P] , say, what's been going on around here lately?
+154 [+/P] , I'll leave you to whatever it is you do...
+155 [+/Pd] Me
+156 [+/Pd] . Who you?
+157 [+/Pd] I is
+158 [+/Pd] . I help myself.
+160 [P] Hey Greene, how's things?
+161 [P] Hey Greene, say, how are things around here?
+162 [P] Uh, I'm alright, thanks...
+163 [P] Hey Greene, say, what's happening around here?
+200 [N] Uh, I'm the doc's assistant. I help him fix the men when they get chewed up by the dogs out on patrol, or get beaten up in a brawl. It's so damn boring. I'm so lonely. I wish I had some female companionship... or at the very least, some new material to look at...
+201 [N] I'm th... th... the doc's assistant. I help him f... fix the men when they get chewed up by the d... d... dogs out on patrol, or get beaten up in a brawl. You're re... re... really pretty.
+202 [+/N] ... You're the one who walked out of the dust storm... Wow. I'm the doc's assistant. I help him fix the men when they get chewed up by the dogs out on patrol, or get beaten up in a brawl. It's so boring. I'm so lonely. I wish I had some female companionship... or at the very least, some new material to look at... It's a pity I couldn't've asked you to get me some more magazines.
+203 [N] Er, I'm the doc's assistant. I help him heal the men when they get chewed up by the dogs out on patrol, or get beaten up in a brawl. It's really damn boring.
+204 [N] Boring. I'm so lonely. Did you manage to find some new Cat's Paws for me?
+205 [N] Bored. I'm so lonely. These new magazines should help though. Thanks.
+206 [N] Boring. I'm so lonely. These new magazines should help though. Thanks.
+210 [N] Oh, just the usual. Most of our casualties are from brawls with the salvagers, minor stuff, cuts and bruises, the odd broken bone here and there. Although, there has been a slow rise in casualties from the dogs, where a patrol runs into a pack and the salvagers' horns can't scare it off. The sergeant has to send a man in with a rifle. It's getting really bad.
+211 [N] Oh, just the usual. Most of our casualties are from brawls with the salvagers, minor stuff, cuts and bruises, the odd broken bone here and there. We used to get a lot of men chewed up on patrol, or hurt when the salvagers' horns failed; however, it seems the dogs keep off now.
+212 [N] Well, you wouldn't believe it... I've saved the lives of seventeen people today...
+220 [N] Oh... Err... Cat's Paw Magazine... I brought a few of them out with me from California, but the girls are just boring me now. I wish I had some new editions...
+221 [N] Really!!! That'd be great. I'll pay you for them. Wow, thanks man.
+222 [N] You did! That's awesome. Can I have a look?
+223 [N] Bummer. They mustn't have survived the war... What a downer...
+224 [N] These are great. Here you go, as promised, I will pay you.
+225 [N] Oh. Yeah, sure. Here you go. Now can I see them?
+230 [N] I have too much work to do. You should ask the doc.
+231 [N] Ce... ce... certainly... just lay down here...
+232 [N] Not a problem...
+233 [N] Re... re... really... OK!
+234 [N] Th... th... that was great...
+235 [N] I... I c-c-can't. The s-s-sergeant would have me on latrines till I'm f-f-forty. M-maybe... just the patching up?
+240 [N] I am Greene... I'm the doc's assistant... Can I help you?
+241 [N] No you're not. The doc is over there. Go and speak to him. I have things to do.
+242 [N] I help to heal the men hurt by the dogs or in brawls. Seems like you're beyond help though... Please, I have much to do.
+300 [P] I'm hurt. Can you fix me up?
+301 [P] What do you mean "new material"?
+302 [P] Hmm... Perhaps I can get you something while I'm out?
+303 [P] Interesting... So, what's going on around here?
+304 [P] Right... Well, I hope things pick up for you. I'll see you around...
+305 [P] You are such a sweet talker. I was wondering, could you fix me up? I'm a bit hurt.
+306 [P] Thank you... I think... Umm... So, what's been going on around here?
+307 [P] You're such a stud. Tell me, what's been going on around here?
+308 [P] Umm... I hate to disappoint you, but... I'm a lesbian... Bye!
+309 [P] I'll talk to you later, big boy...
+310 [P] What exactly do you do?
+311 [P] Well, it seems like you haven't got time to waste. I'll leave you to it.
+312 [P] In that case, I'd love it if you could fix me up a bit?
+313 [P] Wow, you are a hero. What is your actual job here?
+314 [P] Yeah sure!!! What's your job here?
+315 [P] Really!!! Well, I shouldn't keep you from saving lives. See you around.
+316 [P] Yeah, right. How stupid do I look? Loser...
+317 [P] So how's things?
+320 [P] Bummer. Anyway, what's been happening lately?
+321 [P] Hmm... I can see if I can find some while I'm out, if you like?
+322 [P] Damn. Well, I guess I'll leave you to it...
+323 [P] Not a problem, I'll see what I can find. On another note, what's been happening here lately?
+324 [P] Actually, I changed my mind. I won't have time to go gallivanting around to find porn for you. Tell me, what's been going on here?
+325 [P] Sure. I'll see what I can get. See you later.
+326 [P] Come to think of it, I won't have time to look for magazines for you. I'll see you around.
+330 [P] Ok. So, what exactly do you do?
+331 [P] Oh, right. Say, what's been going on around here lately?
+332 [P] Okay, thanks. I'll ask him then. I'll leave you to it. Later.
+333 [P] Thanks.
+334 [P] Only if you join me... *wink*
+335 [P] Actually, it's fine. Just tell me, what's been going on around here?
+336 [P] Ugh. Don't you dare touch me with those hands...
+337 [P] Actually, I don't really need it. Thanks anyway. I'll see you later.
+338 [P] Now, how about you join me on this cot?
+339 [P] Thanks. Tell me, what's been going on around here?
+340 [P] Thanks for your help... I'll see you around...
+341 [P] C'mon, big boy!
+342 [P] Actually, I changed my mind. Can you tell me what's been happening lately?
+343 [P] Actually, I've got a bit of a headache... maybe later...
+344 [P] Thank you. I'd best be off.
+345 [P] Meh... I've had better. See you later.
+346 [P] You are the worst screw I've ever had... UGH!!!
+347 [P] You weren't so bad yourself. So, what's been happening around here lately?
+350 [P] I don't care about those at the moment. I'm hurt. Can you fix me up?
+351 [P] ... So, what's going on around here?
+352 [P] Sure did.
+353 [P] See... The thing is, I couldn't find any...
+354 [P] I'm just getting them now...
+355 [P] Get your own damn porn! Haven't you got patients to attend to anyway?
+356 [P] Sure. [You hand over all of your Cat's Paw magazines.]
+357 [P] Hmm... I seem to recall you saying something about a payment.
+358 [P] Err... I didn't really find any.
+359 [P] Not right now. I want to know how things have been.
+360 [P] Not at the moment. Tell me, what's been going on?
+361 [P] No, you can't. I decided I want them for myself. See you.
+362 [P] Here you go. I gotta run. [You hand over all of your Cat's Paw magazines.]
+363 [P] Just kidding, I did find some.
+364 [P] Yeah, it looks that way. Tell me, how've things been?
+365 [P] I'm afraid so. Tell me, what's been going on?
+366 [P] Sorry. I'll catch you later.
+367 [P] It's not necessary, take them as a gift. So how are you?
+368 [P] I don't want your money, just update me. What's been going on?
+369 [P] Thanks. So how are you?
+370 [P] Cheers. So what's been going on?
+371 [P] Oh, it's not needed. I'll see you around.
+372 [P] Thanks. Catch you later.
+373 [P] Pleasure doing business with you. [You hand over all of your Cat's Paw magazines.] So how are you?
+374 [P] That's the way. [You hand over all of your Cat's Paw magazines.] So what's been going on?
+375 [P] Good to do business with you. [You hand over all of your Cat's Paw magazines.] I'll be on my way, then.
+376 [P] My pleasure. Tell me, what's been happening?
+377 [P] Not a problem. See you around.
+378 [P] I'm glad. Say, I'm hurt. Can you fix me up?
+381 [+/Pd] . I'm the doctor.
+383 [+/Pd] . What you do?
+384 [Pd] Oh. If he is doctor... what are you doing?
+385 [Pd] I am doctor. You are fired. Leave now.
+386 [Pd] Ok. Me speak to doctor.
+387 [Pd] Ok. I will help. I will go and injure people for you to fix.
+388 [Pd] I see. Bye bye.
+389 [P] Okay, just the patching up, then.
+390 [P] Suit yourself. Bye.
+391 [P] [Done.]
+900 [N] S-sergeant! SERGEANT!
+29001 [D] You brought Greene some new Cat's Paw magazines.
+392 [Pd] Me got paper with pretty ladies. You want?
+393 [N] Is that... Cat's Paw? New issues?! Oh wow. Oh, *wow*. Can I have them? I'll pay you, I swear.
+394 [Pd] You give shiny. Me give paper.
+395 [Pd] You take. Free.
+396 [Pd] Bye.
+9000 [?] *KZZKT* QUARRY CONFIRMED: FERAL CANINE. REQUESTING SWEEP AUTHORIZATION.
+### dthardin |  =  | пол по прототипу: ?
+100 [D] You see a lean, watchful man with a cigarette.
+101 [D] You see Hardin.
+102 [D] He looks hard-used, cigarette in his mouth. He doesn't hide the brand-scars on his forearm.
+1 [?] Say, you must be the mutie visitor. Shit, but look at the size of you. Bet you've seen a lot of action, eh, sport?
+2 [?] Now I know you. You're the one who got the brewery up and running again. Suppose I should thank you, 'cause I've got a head that feels like a pig shat in it and it's a *magnificent* sensation.
+3 [?] You're the one who took out Bombay Jack, eh? Guess the crazy bastard got what he deserved. I'm just glad he got taken care of before any of my boys got hurt.
+7 [?] So you're Porter's whipped dog. Heard how he had you running around all of Dogtown on his errands. Me, I'd have told him to shove it.
+200 [N] Don't believe we've met. I don't much like meeting people. What do you want?
+201 [N] You again. What.
+202 [N] Anything else, or you done wasting my smoke?
+220 [N] (He rolls up a sleeve and shows you the old brand.) NCR did that. Held me down and did worse besides, till I told 'em where the rest of my crew was hid. So don't come to me with damn speeches about honor. I don't back down, and I don't forget.
+221 [N] This place? This is a damn tomb, and Porter's got us all digging our own graves in it for scrip that don't spend. I want out. And yeah, since you'll hear it anyway, I moved some claim-markers around. Let Bombay Jack think Garcia and Davis were jumping his patch. Let the fools do your fighting for you.
+223 [N] My loyal idiots. Slow Joe, big and dim and always grinning, useful for the ugly work. Uncle Jim eggs me on, always wants the bigger risk. Scoby's got a scavenger's nose and no spine to speak of. Bean drinks more than he's worth. But they're mine, and out here that counts for more than smart.
+224 [N] Lowery. Porter's precious second. Only Lowery's the son of a bitch who sold the whole crew to the NCR, back in the day, and I'm the only one who knows it. So he does what I tell him. Whispers in Porter's ear. Nudges the old man toward the door.
+225 [N] You know what, I think I've had you figured wrong. You're not one of Porter's sheep. So let me lay it out plain: Porter won't leave, and while he breathes, none of us do. But someone with your talents, and me and my boys at your back... the old fool could have himself a real bad night. There's a cut of everything in it for you. What do you say?
+226 [N] I want him gone. Off the roof, in his sleep, however you like it, but dead's the cleanest kind of gone. No half-measures. You in, or do I pretend we never talked?
+240 [N] Good. Porter's a dead man walking, the bastard just don't know it yet. Here, a taste of what's coming, so you know I'm good for it. Wait for the signal, and when the shooting starts, you make sure the old man doesn't see morning. Welcome to the winning side, friend.
+241 [N] Suit yourself. But out here you're with me or you're with him, there's no third door. And him? Him's already finished. He just hasn't fallen down yet.
+250 [N] Well, if it ain't my partner in crime. Porter's loyal boys are still twitching in the corners, but the camp's mine now... ours. Stick around. There's spoils to divide, and I don't forget anyone who came through for me.
+260 [N] Big goddamn mistake, hero. Boys, put 'em down!
+4 [?] Enough to last a lifetime.
+5 [?] Don't let my size fool you. I try not to hurt others unless I have absolutely no other choice.
+210 [P] [Continue]
+211 [P] So what's your deal?
+212 [P] What are you really doing here in Dogtown?
+213 [P] Who do you run with out here?
+214 [P] I hear you've got Lowery by the throat. What's that about?
+215 [P] Porter's the only thing standing in your way, isn't he?
+216 [P] Nothing. We're done here.
+230 [P] I'm in. What do you need?
+231 [P] Huh. You want me to kill Porter.
+232 [P] Not a chance. Porter's a hard man, but he's a fair one.
+233 [P] [Draw on him.]
+500 [P] [Attack.]
+550 [N] One of the slow ones. Figures. Porter always did collect strays. I've got no work for an empty skull, and no smoke to waste on one. Go on. Get!
+551 [Pd] You mean man!
+552 [Pd] Uh. Bye.
+553 [N] Mean? Kid, you don't know the half of what mean is, and you're too goddamn simple to ever learn it. Now walk, before I decide you're more trouble breathing than you're worth.
+554 [Pd] [Leave.]
+7100 [P] Sang like a bird, huh? Tweet tweet, rat.
+7101 [P] You're just a sneak with a cigarette.
+7102 [N] Sneaks live. The honest ones end up under the claim-markers. Keep talking like that and find out which you are.
+7103 [P] Fine. Something else.
+### dthdhome | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] The crimson standards of Caesar's Legion lie torn and trampled in the mud. The Hangdogs' stolen home is a fortress no longer, only a killing-ground.
+101 [D] The camp is emptying. A crimson column of Legionaries winds out through the eastern gate with banners furled. Whatever you said to Valentinus, the Hangdogs' home is theirs to take back now, and not a drop of blood was spilled for it.
+102 [D] The place has changed. Dog-hide tents and drying-racks stand where the Legion barracks were, and everywhere there are dogs, threading between the legs of tribesfolk who have finally come home.
+103 [D] The Hangdogs have resettled the ground their fathers were driven from. A grey-muzzled elder catches your eye and touches two fingers to his brow. The debt is remembered.
+110 [D] The camp is in its cups. A legionary sings badly and no optio stops him, and masters ladle wine for their own slaves. This is the Saturnalia. Tonight these men are off their guard.
+111 [D] Morning. The Saturnalia is spent, and the sentries are red-eyed and short-tempered. Whatever chance the drunken night offered is gone.
+120 [D] The wall is lined with spears before the first Hangdog clears the treeline. The Legion was waiting. Sharptooth carried word to Caesar's men, and that is the price of the secret you chose to keep.
+121 [D] Something is wrong. The garrison isn't scrambling. Spears are set and lines formed, as if the Legion had read the hour of this attack off a page. Whatever ear Caesar keeps among the Hangdogs has been busy.
+122 [D] The alarm goes up ragged and late. Whatever eyes Caesar once kept among the Hangdogs have gone dark. The garrison musters thin and startled, and the dog-tribe is already through the gate.

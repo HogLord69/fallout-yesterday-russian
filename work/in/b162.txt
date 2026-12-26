@@ -1,0 +1,596 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Aldo=Альдо; All=Все; Angela=Анджела; Back=Назад; Blackjack=Блэкджек; Brotherhood=Братство; Can=Банка; Carmichael=Кармайкл; Chagas=Чагас; Crater=Кратер; Croz=Кроз; Cryogenic Cell Block=Блок криокамер; Daniel=Дэниел; Dome=Купол; Don't=Не пасс; Eugene=Юджин; Even=Чёт; Fool=Дурак; Fort Surrender=Форт Отречение; Ginger Flowers=Джинджер Флауэрс; Ginger=Джинджер; Good=Хорош; Hank=Хэнк; Initiate Knight=Рыцарь-послушник; Jillian=Джиллиан; Junktown=Джанктаун; Leave=Выйти; Lenny=Ленни; Lex=Лекс; Magik=Мэджик; Mallet McBride=Маллет Макбрайд; Mallet=Киянка; Martin=Мартин; More=Далее; Murder=Убийство; None=Нет; Officer Robb=Офицер Робб; Officer=Офицер; Pal=Пал; People=Люди; Rayze=Рэйз; Repository=Хранилище; Robb=Робб; Roberta=Роберта; Robots=Роботы; Rock=Камень; Security Hub=Центр безопасности; Straight=Число; The=Автомобиль; Warden=Начальник тюрьмы; Watch=Часы; Well=Колодец; You=Вы
+### tbrice | Rice-Rice = Райс-Райс | пол по прототипу: ?
+100 [D] You see a woman whose hands have been replaced with mechanical prosthetics.
+101 [D] You see Rice-Rice.
+102 [D] Her disheveled appearance and peculiar aroma suggest a need for a good wash.
+150 [+/F] Psst!
+151 [+/F] Hey, over here.
+152 [+/F] Approach me.
+153 [+/F] Their gaze is perpetual...
+154 [+/F] Unyielding surveillance...
+155 [+/F] I perceive them...
+156 [+/F] And they perceive me...
+200 [+/N] Psst! Hey,
+201 [+/N] , could you step closer?
+202 [P] Are we acquainted?
+203 [Pd] Me know?
+204 [P] [Choose to ignore her]
+230 [N] Of course we are! It's me, Rice-Rice.
+231 [P] Your name doesn't stir any memories.
+232 [P] How can I assist you, Rice-Rice?
+233 [Pd] Nope.
+234 [Pd] Me help?
+260 [N] Hmm... they've gotten to you faster than I anticipated.
+261 [P] Gotten to me? What are you implying? Who are "they?"
+262 [P] Did you require something?
+263 [Pd] They?
+264 [Pd] What rice need?
+290 [N] Observe them closely. The other inmates. Something about their movement... unnaturally... devoid of human warmth!
+291 [P] Weirdos?
+292 [P] I'll remain vigilant.
+293 [Pd] Weird-men?
+294 [Pd] Me watch.
+320 [+/N] Yes, them! The copycats,
+321 [+/N] , they're observing us, orchestrating our every action! It's the water!
+322 [P] What do you mean by "it's the water"?
+323 [P] How exactly are they manipulating us?
+324 [P] I believe it's time for me to depart. Your sanity seems questionable.
+325 [Pd] Walter?
+326 [Pd] Huh?
+327 [Pd] You loooooo-ney.
+350 [N] Who can say?! Drugs, chemicals, small robots? What other secrets are they withholding?
+351 [P] What leads you to believe that robots would engage in such actions?
+352 [P] Did you have a purpose in calling me over, Rice-Rice?
+353 [P] Quite a conspiracy theory...
+354 [Pd] Why robo-men do it?
+355 [Pd] 'K. What rice want?
+356 [Pd] Me go. Me go far away.
+380 [N] What makes you so sure they wouldn't?
+381 [P] Did you require something, Rice-Rice?
+410 [N] Yes! You'll converse with them, won't you? I need your eyes! Inform me of your observations.
+411 [P] What should I be keeping an eye out for?
+412 [P] Sorry, Rice-Rice, I can't commit to gathering intelligence for your delusions.
+413 [Pd] Wut look?
+414 [Pd] Me no look. You mad.
+440 [N] Perhaps... perhaps. Remain alert. Their watchful eyes are omnipresent...
+441 [P] You're crazy.
+442 [Pd] Mad rice.
+3000 [N] Of course we are! It's me, Rice-Rice. We spoke the night the robots wheeled you in. You were very sedated. I did most of the talking.
+3001 [N] Hmm... barely through the door and they've already scrubbed me out of your head. Faster than I anticipated.
+### tbrobb | Officer Robb = Офицер Робб | пол по прототипу: ?
+100 [D] You see a tough-looking man.
+101 [D] You see Officer Robb.
+102 [D] He has a knife tucked into his belt.
+200 [F] I wish Grace was still here.
+201 [F] I wish Angela wouldn't be so into this bar and its patrons.
+202 [F] This place doesn't run itself.
+203 [F] Yet more prisoner records to sift through. *Sigh*
+204 [F] I should check the cell blocks soon.
+205 [F] I hope we have enough space to accommodate any new newmugs.
+206 [F] Angela, the apple of my eye.
+230 [+/F] I've got nothing to say to you at the moment.
+231 [+/F] I hope you weren't the one spreading those... things about my daughter.
+232 [+/F] If Angela's a robo-slut, I'm a god-damned brahmin.
+233 [+/F] Come back later, okay?
+260 [+/F] I've got nothing to say to you.
+261 [+/F] You're bad news, stranger. Stay the hell away from me.
+262 [+/F] Oh, look. Here comes trouble.
+263 [+/F] I'm done taking shit from you.
+290 [+/F] *Sigh*
+291 [+/F] I can't believe it. I just... can't.
+292 [+/F] Why did this have to happen?
+293 [+/F] I've got no one. No one.
+320 [+/F] I'm not a bad man. Am I?
+321 [+/F] Angela, I didn't mean it. I'm still your daddy.
+322 [+/F] In a way, this is a relief. At least I don't have to pretend anymore.
+323 [+/F] No hangman's noose is going to be put around me, goddamn it.
+324 [+/F] How did it come to this?
+325 [+/F] If I could just go back and stop myself from doing what I did.
+350 [+/F] Take your "alternative lifestyle" elsewhere.
+351 [+/F] What you do isn't natural.
+352 [+/F] You've got problems.
+353 [+/F] Stay away from my Angela.
+354 [+/F] I don't want you putting ideas in my daughter's head.
+355 [+/F] Find someone else's daughter to prey on.
+410 [N] Hello?
+411 [+/P] Sorry to intrude, my name's
+413 [P/Pd] Hello.
+414 [P] Give me one reason why I shouldn't kill you.
+440 [N] I'm Robb, Officer Robb. How can I help you?
+441 [P] If you wouldn't mind, I'd like to know a bit about what you do around here.
+442 [P] I'll come back later.
+443 [Pd] What do you do in this place?
+444 [P/Pd] [Leave]
+470 [N] So, you want to tell me who you are and what you want?
+471 [+/Pd] Me
+500 [+/N] Good to see you again,
+501 [+/N] . What can I do for you?
+505 [+/N] Well, if it isn't
+506 [+/N] , the one everybody's talkin' up. Good to have folks like you on the right side of things. What can I do for you?
+507 [+/N] So.
+508 [+/N] . I've had my eye on you, and what I've seen I don't much care for. Keep your nose clean in my block. What do you want?
+502 [P] I've been speaking to Angela, and I think there's something you should know.
+503 [P] Would you mind telling me what you do around here?
+504 [P] Sorry, wrong prisoner. Goodbye.
+530 [N] What?
+531 [P] You heard. Or are you deaf as well as senile? Give me one reason why I shouldn't kill you.
+532 [P] Nothing. Wrong prisoner. Goodbye.
+533 [Pd] What do you do here?
+560 [N] What do you want now? I'm not in the mood for any of your smart mouth, in case you're planning to unleash it on the world.
+561 [P] Look, if I offended you before, I'd like to apologize for what I said.
+590 [N] Really? In that case, apology accepted. Be a little more careful with your choice of words in the future, though. So what can I do for you?
+591 [P] That was it. Goodbye for now.
+620 [N] You don't *look* too sorry. I'm busy, kid. I don't have time for this. Come back another time.
+650 [N] What? What the hell do you want?
+651 [P] Uh, are you all right? You seem upset.
+652 [P] I need to ask you a question about Angela's death.
+653 [P] Who rattled your cage?
+654 [P] Nothing. I'll come back at a better time.
+655 [Pd] Why you upset?
+680 [N] "Am I all right?" What the fuck do you think? My daughter's dead. I'm about as far from all right as it's possible to be.
+681 [P] I'm sorry, I had no idea. How did it happen?
+682 [P] I'll come back at another time.
+710 [N] Murder, they say. Carmichael has the killer locked up; I hope we blow up the bastard soon.
+740 [N] Just leave me alone.
+741 [P] Not before I put you out of your misery.
+770 [N] I don't need this. Look, kid, go play somewhere else, okay? Your Uncle Robb needs some time on his own. Please?
+800 [N] Mind? Hell, I wouldn't mind. It's good to talk; beats keeping an eye on other prisoners all day. I'm Officer Robb, one of the Sheriff's men.
+801 [P] Do you not get to talk to people as much as you'd like?
+802 [P] Why is there a Sheriff and deputies when there are robots here too?
+803 [P] Thanks for the information. Goodbye for now.
+830 [N] I'm Officer Robb.
+831 [Pd] Ofirobo?
+860 [N] Aw, I wish Grace were still here. She would be much better at dealing with these... slow types.
+861 [P/Pd] [CONTINUE]
+890 [N] Robb is a name, Officer is a job title, kid. You know what an officer is? I don't think you should even be in here.
+891 [Pd] Who Grace?
+892 [Pd] Me know Ofi. Me like crime.
+920 [N] Grace is my wife. Well, she was my wife; she died six years ago.
+921 [Pd] That sad. Me go.
+950 [N] They let you commit crimes? Hell, they're even more lenient than you are. Take care of yourself and don't let me catch you "liking crime."
+951 [Pd] Crime.
+980 [N] Heh. That's kind of a crude way of putting it, but, yeah, I guess that's about right.
+981 [P] I find it strange that an officer should yearn for conversation.
+982 [P] I can't say I blame people for avoiding a crusty old fart like you.
+1010 [N] Truth be told, I haven't been the same since Grace died six years ago. She was my best friend as well as my wife.
+1011 [P] I'm really sorry to hear that, Robb.
+1012 [P] Do you not like talking to the prison staff and prisoners?
+1013 [P] What's that got to do with anything?
+1014 [P] Do you not have any other family members?
+1040 [N] Well, Grace used to help a lot in making the time pass faster. We used to laugh more throughout the day. Without her around, I have to find the strength on my own every day.
+1070 [N] Thanks, I appreciate that.
+1100 [N] They're great, but I don't get much time to kick back and shoot the breeze with the guys up front like I used to.
+1130 [N] Usually, I'd let that slide. Just watch where you're treading, okay?
+1131 [P] "Usually you'd let that slide"? What's changed?
+1160 [N] A robot can't judge people as well. Even the ol' Warden has trouble. It's hard for them to earn trust and build connections too. Some of us think it's for the best, for all of us. There isn't just one reason, but many.
+1161 [P] Where can I find this Warden?
+1162 [P] How old is the Warden?
+1163 [P] Can I ask you about something else?
+1190 [N] Where can you find him? Hahahaha! That's a good one! Thanks for the laugh, it's been a while. Have you ever heard of a place called Cryogenic Cell Block 0, kid?
+1191 [P] Yes.
+1192 [P] No.
+1220 [N] Well, the story goes, before the bombs, the Warden was the first prisoner here. In a sense. Not that he committed any crime, but he can't ever leave. They even say the missing cell blocks, 0 to 12, were here on these levels too until he moved them. Yes, *moved*. Somehow, somewhere.
+1250 [N] Hell, from a long, long time before the war. I don't know much more about it, though.
+1280 [N] I only have one daughter, Angela. She's the apple of my eye. I'd do anything for her.
+1281 [P] What can you tell me about Angela?
+1310 [N] She's a great kid. Heh. She's not much of a kid these days, though. It's about time she found herself a good man and settled down.
+1311 [P] Is she single?
+1312 [P] Do you want her to start a family?
+1340 [N] Ho, I can see which part of you calls the shots. Cool your heels, stallion. Magik doesn't count, so yeah, she's single. She's also pretty picky.
+1341 [N] Magik doesn't count, so yeah, she's single.
+1342 [P] Who's Magik?
+1370 [N] No man likes to see his little girl grow up, but sure, I do. None of us are getting any younger; it would be good to hear the pitter-patter of tiny feet around these halls before my last trial by dynamite.
+1371 [P] I know how she feels. Decent men are rarer than a one-headed brahmin.
+1372 [P] Maybe I should meet her and see if we hit it off.
+1373 [P] Trial by dynamite?
+1400 [N] Maybe you should. Just treat her right, okay? Otherwise, you'll see a side of Robb you won't like.
+1401 [P] You've got yourself a deal. Where can I find her?
+1430 [N] She's usually over there, by the bar. Just remember what I said, though. And watch out for Magik. He won't be too happy about you muscling in.
+1460 [N] Uh... Angela's kind of choosy. Maybe you'd be better off with another girl.
+1461 [P] What are you saying? I'm the whole package.
+1490 [N] Yeah, sure you are. Hey, at least you're not Magik.
+1491 [P] I don't care for that smile much. I feel like wiping it off your face.
+1492 [P] I'm not hanging around here to be insulted. [Leave]
+1520 [N] Well, look, uh... seeing as you're a chick and all, maybe you could have a woman-to-woman talk with her? You know, tell her a few tricks of the trade or something. She might be happier talking about guy stuff with you.
+1521 [P] I'll see what I can do. Where can I find her?
+1522 [P] Your daughter's problems don't concern me.
+1550 [N] Thanks! She's usually over there, by the bar. Just make sure you don't convince her to go with Magik.
+1580 [N] No, you're right, stranger. I shouldn't be bothering you with my family's concerns. So, is there anything else I can help you with?
+1610 [N] Magik? Ah, he's this joker who thinks he's got a shot at winning Angela. Fat chance, though. Hah! That's my Angela. She knows a dud when she sees one.
+1611 [P] But you want Angela to settle down with someone, right?
+1640 [N] Really? What's she been up to now?
+1641 [P] There's no easy way to say this, but she's into robots.
+1642 [P] I've found out why she's been telling you that she isn't dating any of the men in Tibbets.
+1643 [P] She and I are dating each other.
+1670 [N] Well, this I have to hear. So tell me.
+1671 [P] The guy she's dating is a prisoner who only comes out of his cell rarely. Angela thinks you wouldn't approve of him.
+1672 [P] She's training to join the Rainmakers. She's abstaining from sex as part of her priesthood training.
+1673 [P] She is dating someone in Tibbets, but she thinks you won't approve of him.
+1674 [P] Maybe another time. Goodbye for now.
+1700 [N] Is that so? Tell me more about this guy.
+1701 [P] He's an ex-bounty hunter. Apparently, he earned a lot of money.
+1702 [P] He's an ex-caravanner. He worked the runs in the NCR.
+1703 [P] Actually, there is no guy. Angela likes robots.
+1704 [P] Actually, it's me. Angela and I are dating.
+1730 [N] To think I had no idea. I look forward to meeting him one of these days. Thanks, stranger. It's good to know Angela's getting on with her life.
+1731 [P] Glad I could help. Goodbye for now.
+1760 [N] Hmm... that doesn't sound like Angela's type of guy. And I have a feeling you're hiding something. What's the real story with my daughter?
+1761 [P] Goodbye for now.
+1790 [N] Those crazy cultists? I had no idea. Angela's so... down to earth. I guess there's a lot I don't know about my own daughter.
+1791 [P] I'm sorry you had to find out this way.
+1792 [P] What are you going to do about it?
+1820 [N] Look, I don't like it one bit. Hopefully, this is just a phase she's going through. I'll stand by her, of course, but the sooner she's through with these damn rain loonies, the better.
+1850 [N] Bullshit. Angela would never fall in with those wackos. You know something else. What are you hiding?
+1880 [N] Huh. I don't like to think I'm that judgmental. So who's she finally managed to snare?
+1881 [P] Actually, she hasn't snared any man. Angela likes robots.
+1882 [P] Croz.
+1883 [P] Magik.
+1884 [P] Aldo.
+1885 [P] A guy named Francis.
+1886 [P] Me.
+1910 [N] Croz? I don't believe it. If Angela was interested in him, I'd know about it. He's a regular patron down here and a fellow officer, after all. What are you really hiding?
+1911 [P] Angela and I are dating each other.
+1940 [N] Magik? Everyone in town knows Angela doesn't care a toss for him. If you're going to bullshit me, at least come up with someone believable. What's the real story here?
+1970 [N] What the hell? Aldo's a filthy drunkard. No woman in her right mind, let alone Angela, would touch him with a barge pole. What's the real story here?
+2000 [N] Francis? I don't know any Francis in Tibbets. There *isn't* any Francis in Tibbets. What's the real story with my daughter?
+2030 [N] *You*? Listen, buddy, I ain't a mean guy, but you ought to know that every branch hit you in the face when you fell outta the ugly tree. Tell me what you really know about my daughter.
+2031 [P] Who are you calling ugly, old man?
+2060 [N] Sorry, I don't mean to be cruel, but this is Angela we're talking about. You're not even in the same league as my daughter. So tell me, what's really going on?
+2061 [P] Fuck you. [Push him]
+2090 [N] I don't think so. Word gets around when a stranger comes into prison, and no one I've spoken to has said anything about you and Angela getting together. What do you really know about my daughter?
+2120 [N] Robots? What the hell do you mean, robots?
+2121 [P] Robots as in machines. She's a robo-lover.
+2150 [N] God damn it! I know what robo-lover means, you dirty bastard! What I mean is, who do you think you are, coming in here and saying such things about my daughter?
+2151 [N] God damn it! I know what robo-lover means, woman! What I mean is, who do you think you are, coming in here and saying such things about my daughter?
+2152 [P] I just thought you might like to know. Don't take it out on me.
+2153 [P] I'm sorry, Robb. I know the truth can be painful, but it's better that you know.
+2180 [N] GET OUT OF MY GOD DAMN SIGHT!
+2181 [P] I'm going, I'm going!
+2182 [P] Don't shoot the messenger, asshole. *This* messenger shoots back. [Fight him]
+2210 [N] Pardon me? How can that be possible? You're a woman, and I know Angela only likes men.
+2211 [P] Oops... Well, okay then. Open your eyes, Robb. Angela's into robots.
+2212 [P] Better to love women than robots, right?
+2213 [P] Better to love women than men, right?
+2240 [N] Not yet. This is important to me. Tell me what you know about Angela.
+2270 [N] What's to ask?
+2271 [P] Why do you think Angela left the bar so late at night?
+2272 [P] I found this book inside a packed bag in Angela's cell. What do you think its significance is?
+2273 [P] Why did you buy a doctor's bag from Eugene?
+2274 [P] When was the last time you saw Angela?
+2275 [P] There's no easy way to say this, but did you have anything to do with Angela's death?
+2300 [N] I reckon she'd been driven away by the foul rumors that had been started about her. Maybe she made a break at night to save having to explain herself to everyone.
+2301 [P] Which rumors were those?
+2302 [P] The rumors about her loving robots, you mean?
+2303 [P] I need to know something else about Angela's death.
+2330 [N] That's right. I hope you had nothing to do with them.
+2331 [P] Don't worry, I didn't have anything to do with them.
+2332 [P] They weren't rumors, though. Angela was a robo-lover. It wasn't her fault if Tibbets couldn't handle it.
+2360 [N] Good thing too because if I found out that you did, I'd... never mind.
+2361 [P] You'd what?
+2390 [N] I said never mind.
+2391 [P] Angela was a robo-lover, though. It wasn't her fault if Tibbets couldn't handle it.
+2420 [N] You know the ones. About her being a goddamn robo-bitch of all things.
+2450 [N] How DARE you? What makes you think you know my daughter any better than I do? Better than I *did*.
+2451 [P] She told me herself that she was into robots.
+2480 [N] You're a liar as well as a poisonous gossip-monger! Get out of here before you force me to do something I regret.
+2481 [P] Something like what? Kill me, like you killed Angela when you couldn't bear to hear the truth from her?
+2510 [N] I swear, boy, you are pushing me too far.
+2511 [N] I swear, girl, you are pushing me too far.
+2512 [P] I think I've heard all I need to hear. Goodbye for now.
+2540 [N] You've got some nerve, kid. Some nerve. I think you'd better leave right now.
+2570 [N] I don't know. Maybe she was planning a picnic or something. Who knows?
+2571 [P] You're her father. She didn't mention her plans to go anywhere to you at all?
+2600 [N] Don't be ridiculous. Come on, she was a grown woman, for pity's sake. You think she still came to me for permission to go anywhere?
+2630 [N] Like I already said, I have no idea why that bag was where you found it.
+2660 [N] What the hell has that got to do with what happened to my daughter?
+2661 [P] Eugene said you came to him recently, and that you seemed pretty badly hurt. I just wondered what happened.
+2690 [N] [Robb hasn't taken his hand away from his waist]
+2720 [N] Look, I've been having trouble sleeping at night since... since what happened to Angela. I thought the medicine might help.
+2721 [P] Does it help?
+2722 [P] Are you sure that's all it is? Can I have a look under your arm, there?
+2750 [N] Huh. I get to sleep all right. Doesn't stop the dreams, though.
+2751 [P] Can I have a look under your arm, there?
+2780 [N] No, you can't.
+2781 [P] Does the medicine help you get to sleep?
+2810 [N] It was at the bar on the day she... you know. On the day of what happened to her.
+2811 [P] Bartender told me you went after Angela when she left. Did you catch up with her?
+2812 [P] I found this book inside a packed bag in Angela's room. What do you think its significance is?
+2840 [N] No, I didn't. I spent a few hours looking for her, then came home to bed. Look, is this going somewhere?
+2870 [N] Of course, I didn't. I'm her father, aren't I? I'm the last person who would harm her.
+2871 [P] I'm beginning to think that you did kill her.
+2872 [P] Can I ask you another question about Angela's death?
+2900 [N] How can you accuse me of such a thing? I loved my daughter! I always gave her everything she ever wanted for.
+2930 [N] She was just waiting for the right man to come along, that's all. Someone to make her happy. But no, someone had to go and ruin it all.
+2931 [P] Someone like you. Someone for whom Angela being a robo-lover meant the end of all their dreams.
+2932 [P] I need to ask you another question about Angela's death.
+2960 [N] Sure, ask what you want.
+2961 [P] If you wouldn't mind, could you tell me a bit about what you do around here?
+2962 [P] I'll leave you to it. Goodbye.
+2990 [N] Not really, no. If you'll excuse me, I just want to be on my own.
+2991 [P] Wait, I need to ask you something else about Angela's death.
+3020 [N] Oh, a hot-head, eh? I've dealt with your sort more times than you've had hot dinners, boy.
+3021 [N] Now, really, what sort of talk is that from a nice young lady such as yourself?
+3022 [P] You're about to find out that my bite is worse than my bark, old man. [Attack him]
+3050 [N] Pay attention, kid. You might even learn something.
+3051 [P] [Fight]
+3080 [N] Forget I said anything. Ask the Sheriff; maybe he'll tell you more.
+3081 [P] I will. Goodbye.
+3100 [N] Don't try to play me. I've had smarter cons than you try that same thing, and I remember their mugs. Watch yourself!
+3101 [P] [Continue]
+900 [Pd] 'K. Bye.
+9500 [N] I don't think so. Word gets around in these halls, and no one I've spoken to has said anything about you and Angela getting together. What do you really know about my daughter?
+### tbrobrta | Roberta = Роберта | пол по прототипу: ?
+100 [D] You see a middle-aged woman, her once-dark hair now considerably gray.
+101 [D] You see Roberta.
+102 [D] A woman looks at you with a disturbing smirk on her face.
+150 [D] Without a second thought, Roberta dashes out the room and disappears; the metallic *twang* of her footsteps quickly fading into nothingness.
+151 [D] You suddenly feel quite dumb.
+200 [N] Please! You must have some task I can do. I need caps to feed my children.
+201 [P] What's your name?
+202 [P] Leave me alone, peasant.
+203 [Pd] [Give her a bottlecap.]
+204 [Pd] Hughn! [Shrug your shoulders.]
+230 [N] My name's Roberta.
+231 [P] Why don't you find a job, Roberta?
+232 [P] Nice to meet you, Roberta. Goodbye.
+260 [N] There are no available jobs around here, at least none for me. I've tried countless times, but they're all too messed up.
+261 [P] How have your children survived this long with you being broke? Aren't you provided with meals here like everyone else?
+262 [P] I don't care. Leave me alone, you filthy beggar.
+290 [N] Well, not all of them survived, to be honest. And the portions here are smaller than in prison. I used to work as a caravan guard, but that's no longer an option, obviously. There was a prisoner named Martin who offered me 50 caps to take out my own daughter, but I quickly spent that money.
+291 [P] Why not try something else?
+292 [P] I don't care. Go sell your sad story to someone else and leave me alone.
+293 [P] Excuse me? You did what?!
+294 [P] [Back away slowly.]
+295 [P] You monster! I'll make you pay for what you've done!
+320 [N] Well, I went on a few trips, and most were okay. But a couple of times, we were attacked by really aggressive tribes. I'm not good under fire - I froze up or ran and hid every time.
+321 [P] Let me guess...
+322 [P] I don't care. Get away from me, you bum.
+350 [N] After my last run with the Crimson Caravan, they told me not to bother signing up again because I was useless as a guard, and they wouldn't take me with them anymore.
+351 [P] I could take you along with me. I'll pay you 20 caps for each of my enemies you kill.
+352 [P] Boo hoo. Cry me a river. Speak to me again, and I'll kill you.
+380 [N] 20 caps each, huh? Well, that sounds fair! But I can't leave my two children here all alone. Who would feed them? Maybe if I got rid of them too, like I did with the eldest.
+381 [P] No, forget it. How else can you help me? I'm not staying here forever. I need to find a way out.
+382 [P] I don't know, and I don't care.
+383 [P] What the... Die, monster!
+410 [N] I can help you with that. You look like you have more important things to do than stand here all day talking. I can sell your belongings for you if you want.
+411 [P] What are you talking about?
+412 [P] Right. Belongings. How can I trust you not to run off with everything I own?
+440 [N] You're mean. I'll find someone else who can help me.
+441 [P] You're not getting away with this!
+442 [P] Whatever.
+470 [N] I'll stay here and sell your items for you, and you'll give me 10% of the profits. We both win. What do you say?
+471 [P] How can I trust you not to run off with everything I own?
+472 [P] No way. I don't trust you. Leave me alone.
+500 [N] You can trust me, I promise. I need a steady income for my children. If I run off with your belongings, sure, I'll have more money now, but in the long run, I'll only harm myself.
+501 [P] Alright. It's a deal, Roberta.
+530 [N] Really? Thank you so much. I'll take these from you now and find buyers right away. You won't regret this. We'll both profit from it. I have to hurry home, cell block 12, and tell the kids that Mommy has a job!
+531 [P] Sure thing. Just make sure not to damage the merchandise.
+532 [P] Wait, stop. I haven't noticed any elevator in the Security Hub that leads to cell block 12. You're lying. The deal's off.
+600 [N] All this damn fuss. Over people. I had a daughter once. Fifty caps a man offered me, and caps you can spend and daughters you cannot, so. You've got that look. Like you're deciding something about me. Everybody always is.
+601 [P] There's a procedure. It might give you back whatever's supposed to be in there. Hold still.
+602 [P] [There's nothing here to reach. Leave.]
+610 [N] ...Oh God. Oh God, my little girl. What did I... what did I DO? [She begins to scream, and does not stop.]
+611 [P] [Leave her to it.]
+900 [Pd] Okay. Bye.
+### tbrock | Rock = Камень | пол по прототипу: ?
+100 [D] You see a man.
+101 [D] You see Rock.
+102 [N] You might want to think about putting that gun away, son. The Crypts don't like it when people flash hardware that way.
+103 [P] Oh, really. I'll just go have a talk to them about it. Where are they?
+104 [P] Oh, ok. Where can I get a drink?
+105 [P] Who are the Crypts?
+106 [F] You look like you could use a cool drink.
+107 [?] [END]
+108 [N] Yeah, go to the big building just inside town, and tell 'em Rock sent you.
+109 [P] Ok.
+110 [N] The Crypts? They are the biggest, baddest crew around. Don't mess with them, if you want to leave Scrapheap in one piece.
+111 [P] Where are they?
+112 [N] They are in the big building just inside the gate. You looking for some steady work? Someplace to use that gun of yours?
+113 [P] No.
+114 [P] Yeah, sure am.
+115 [N] Then I suggest you turn right the hell back around and leave. Scrapheap is no place for those who ain't with the Crypts. If you want to go in, you can, but it's your life.
+117 [N] Great. Tell them Rock sent you, up at the big house.
+119 [N] Glad to hear that you are on the good side in Scrapheap. Welcome to the gang.
+120 [P] Thanks.
+121 [N] You made a mistake. A terrible, terrible mistake.
+122 [N] Welcome to Scrapheap, son. Don't be a fool, and you will do ok.
+123 [P] Thanks, what is this place?
+124 [P] Who's in charge here?
+125 [N] Huh. Scrapheap is the damn armpit of the desert. No better place to raise children, in my opinion. This place makes Junktown look like a living city of the ancients.
+127 [N] Well, there is a commune, run by Lex. But the real power is always behind the throne. In this case, the people not to mess around with are the Crypts.
+129 [N] Well, you sure do ask a lot of damn questions. I think you should just move along now.
+132 [N] You might want to think about putting that goddamn gun away, miss. The Crypts don't like it when people flash hardware that way.
+133 [N] Welcome to Scrapheap, miss. Don't be a fool, and you will do ok.
+150 [D] He watches you with suspicion, his leather armor is scratched and sun-faded.
+200 [+/F] Run, Fools, while you still have a chance to live.
+201 [+/F] Hey, Rayze, hunting season just opened, and Fools are on the list of dumb animals.
+202 [+/F] Hey guys, leave a Fool for me to kill.
+203 [+/F] The Crypts will bury you!
+204 [+/F] Fools got no reason to live.
+205 [+/F] The Foolish shall perish.
+206 [+/F] Look who got hit with the ugly stick.
+207 [+/F] You going to get buried, Fool!
+208 [+/F] I am going to kick some serious ass! I am ready to ruuummmblllle!
+209 [+/F] Crypts rule! And Fools drool!
+210 [+/F] We are the bringers of death!
+211 [+/F] Don't worry, it'll be quick and painful!
+212 [+/F] PURPLE BABOONS!
+213 [+/F] The Brahmin have more sense than a Fool.
+214 [+/F] The Fools are so weak, even Lex could beat them all up.
+215 [+/F] Haha! More fools to kill!!
+216 [+/F] The only thing you Fools will rule is a tombstone.
+217 [+/F] It's about time.  I've been waiting for this.
+218 [+/F] Even Lenny has better aim than you.
+219 [+/F] Eat lead, fools.
+220 [+/F] I'll mount your head on a spike.
+303 [Pd] Oh, really? Me go yap at 'em. Where they at?
+304 [Pd] Oh, ok-ay. Where drink?
+305 [Pd] Who Kraps?
+311 [Pd] Where they at?
+313 [Pd] Nuh.
+314 [Pd] Yeah, sure.
+316 [Pd] Ok-ay.
+320 [Pd] Thank.
+323 [Pd] Thank, what place this?
+324 [Pd] Who boss here?
+### tbrope3 | Rope = Верёвка | пол по прототипу: ?
+100 [+/F] I won't survive the fall unless I find a way to secure myself. I need to find a sturdy rope.
+101 [+/F] Me jump, me ded. Find big stringy.
+### tbrumor |  =  | пол по прототипу: ?
+100 [P] [Ask if they've seen any of the escaped Tibbets prisoners.]
+101 [P] [Heard anything else about them?]
+102 [P] [That's all, thanks.]
+103 [N] You mean somebody in a jumpsuit like the one you're wearing? Blue and orange, "Property of C.B.-13" on the back? Pal, you might *be* the prisoner.
+104 [Pd] Me look for bad prison people. Blue-orange clothes. You see?
+105 [Pd] More?
+106 [Pd] Okay.
+110 [N] Escaped cons? Nope, haven't seen any. Try a town with a bar. People talk more with a drink in them.
+111 [?] Blue-and-orange jumpsuits? I'd remember those. Nobody's come through here dressed like that.
+112 [?] Prisoners? Out here nobody asks where you came from. It gets you shot.
+113 [?] No idea. I mind my own business. You might try it sometime.
+114 [?] Some big tribal fella's been seen on the roads. Calls himself Chagas. Fights like a dog, they say. That's all I know.
+115 [?] Good for them, getting out. Don't expect me to help you drag 'em back.
+116 [?] Haven't heard a peep. If any of 'em came this way, they kept their heads down.
+117 [?] Sure, I've seen 'em. All thirteen, riding a two-headed brahmin into the sunset. ...No. I haven't seen anybody.
+118 [?] Haven't heard a thing. Runaways don't stop to introduce themselves.
+119 [?] Can't help you. But if I see somebody sneaking around in prison colors, I'll shoot first and tell you after.
+120 [?] Tibbets? That's a long way from here. Whoever got out, I doubt they came this far.
+121 [?] Nope. And if I had, why would I tell a stranger?
+122 [?] Heard one of 'em's a gambler with a lucky streak a mile long. Mesa Verde, maybe, or wherever there's cards.
+123 [?] There's a fella named McBride who'll fight anybody for a drink. Hoover Dam, last I heard. Could be one of yours.
+124 [?] Talk to the caravan masters. They see all the faces. I just see this one.
+125 [?] Hm. Nope. Sorry.
+200 [N] Yeah, there's one. Daniel. Wears a slave collar in the Legion camp. Didn't get very far, did he?
+201 [?] The Legion's got a slave who keeps saying he's from New Canaan. Prays a lot. Daniel, I think. Try their camp, if you're brave.
+202 [?] Escaped prisoners? In Dogtown? Look around. Everybody here escaped from something.
+203 [?] The Legion doesn't let a slave go for free. You want that Daniel kid, bring caps or bring a gun.
+204 [?] Nope, nobody new. Just the dogs, and they don't talk.
+220 [N] Blackjack? The gambler. Sits at the tables all day and wins way too much. The Ciphers can't stand him.
+221 [?] There's a card sharp calls himself Blackjack. Better hurry, though. That bounty hunter Alexandra's got her eye on him too.
+222 [?] Haven't seen any prisoners. Just Ciphers, and they all look guilty of something.
+223 [?] Follow the sound of somebody losing money. Blackjack's usually on the other side of the table.
+224 [?] Nope. Try somewhere with fewer goats.
+240 [N] Mallet McBride? Big drunk, picks fights for fun. Him and a redhead called Ginger drink together most days.
+241 [?] Ginger Flowers. Older gal, red hair, loud. Usually holding Mallet up at the bar. She ain't hard to find.
+242 [?] Two convicts at the dam, I heard. A brawler and his drinking buddy. Nobody's brave enough to tell 'em to leave.
+243 [?] Prisoners? Everybody in this town's got a record. You'll have to narrow it down.
+244 [?] Don't know any. Try the Rangers. Knowing who's trouble is their job.
+260 [N] Cutting? Jean-Baptiste? He's an Initiate Knight down here now. Foul mouth, short fuse. Don't let him pick you for weapons testing.
+261 [?] There's a young Knight who swears like a raider, and nobody knows where he came from. Jean-Baptiste. Could be your man.
+262 [?] The Brotherhood checks everybody at the door. If a convict got in here, he's wearing their armor by now.
+263 [?] I don't talk Brotherhood business with outsiders. Ask somebody else.
+264 [?] Nobody's seen any prisoners down here. We don't get visitors.
+280 [N] There's a smoothskin woman at Hank's. Jillian. He keeps her in a rad suit and won't let her out of his sight.
+281 [?] Jillian? She's Hank's. Captive, worker, who knows. Go ask Hank, if you can stand him.
+282 [?] A human hiding out in a ghoul town? She'd stick out like a fresh corpse. ...Oh. You mean Hank's girl, Jillian.
+283 [?] Nope. Strangers don't stay long around here.
+284 [?] Prisoners? We're ghouls, friend. Nobody bothers locking us up.
+300 [?] Akeisha? The Follower with the big gun and the cable in her head? She's one of yours?
+301 [?] Adrian Beyr. Followers scholar, spends all his time in the Repository with the old books. Never figured him for a convict.
+302 [?] Two of 'em, here? Akeisha and Adrian? They're the nicest people in the place. You sure about that list?
+303 [?] Don't know anything about prisoners. Akeisha might. She knows everybody who comes through.
+304 [?] Nope. Nobody new. The plants don't count.
+320 [N] Presper? He's locked in the inner dome with his soldiers. Talks to us through a screen. I've never seen him in person.
+321 [?] Pierce? Presper's captain. Mean man. Comes and goes with the soldiers, and nobody tells us where.
+322 [?] Presper's the head of the snake. Find him and his crew turns up with him.
+323 [?] Prisoners? We've got enough trouble with the ones already inside the dome.
+324 [?] No idea. Try one of the scientists. They think they know everything.
+340 [N] The breakout? Sure, everybody heard the sirens. Where they all ran is another question.
+341 [?] Word is one went to Mesa Verde, a gambler. Another's hiding with the Brotherhood at Maxson. That's all the gossip I got.
+342 [?] If ODYSSEUS can't find 'em, what makes you think I can?
+343 [?] Heard Presper's at the Boulder Dome now, running things. Tibbets never could hold that man.
+344 [?] Nope. And keep your voice down. The robots hear everything.
+360 [N] Prisoners? Talk to the sheriff. He hangs anybody who looks like one.
+361 [?] Haven't seen any. Folks out of Tibbets head for the big towns, Hoover Dam or Mesa Verde.
+362 [?] There's a big drunk at Hoover Dam who brags he broke out of somewhere. McBride, something like that.
+363 [?] Nope. Nobody comes to Jericho on purpose.
+364 [?] Can't help you. Unless you want a drink.
+380 [?] Escaped prisoners? You picked the wrong camp to go hunting runaways. Nobody here will help you.
+381 [?] Haven't seen any. We don't get many visitors.
+382 [?] Heard there's a tribal fella with the Hangdogs who did time. Chagas. Ask the dog people.
+383 [?] Nope. Try the towns down the mountain.
+384 [?] If one of 'em was up here, I wouldn't tell you.
+400 [N] Haven't seen any. If somebody's hiding in the canyon, though, they picked the right place. You could lose an army down here.
+401 [?] Prisoners? Out here it's tourists, salvagers and the Belly. Nobody I'd call a prisoner.
+402 [?] Haven't seen any prisoners. People vanish in the canyon, and nobody goes looking.
+403 [?] The Belly folk know everything that moves down here. They just won't tell *you*.
+404 [?] Nope. Watch your step out here.
+420 [?] Haven't seen any. Lots of men come through for the fights, though. Some of 'em sure look like jailbirds.
+421 [?] There's a giant called McBride who'd love our ring. Last I heard he was drinking at Hoover Dam.
+422 [?] Nope. Ask around the ring. Fighters gossip worse than old women.
+423 [?] Escaped convicts? Step in the ring and you'll meet plenty.
+424 [?] Can't say I have. Sorry.
+440 [N] Prisoners? We've had our fill of strangers, what with the Legion. Haven't seen any.
+441 [?] A tribal fella came through once, said he was going to the Hangdogs. Chagas, I think.
+442 [?] Nope. We keep to ourselves.
+443 [?] The only prisoners I know about are the ones the Legion took. Haven't seen 'em since.
+444 [?] Can't help.
+460 [N] Prisoners? Boss, if one walked in here, you'd hear about it first.
+461 [?] Haven't seen any. Caravans talk, though. Ask me again after the next one rolls in.
+462 [?] Nope. Just us and the work.
+463 [?] Nope. And if a convict wants honest work, Boss, I'd hire him. We're short of hands.
+464 [?] No idea. The guards see who comes in. Try them.
+480 [N] Chagas? The warrior with the chip on his shoulder? He's here. Don't call him a prisoner to his face.
+481 [?] There's one fella won't say where he came from. Chagas. Hates the NCR something fierce.
+482 [?] Tibbets? Never heard of it. Chagas came from somewhere far. That's all we know.
+483 [?] No other strangers here. The dogs would've smelled 'em.
+484 [?] Ask Chagas yourself. He likes a straight question. Or he'll bite your face off.
+500 [?] Prisoners? Nobody here's been to Tibbets. We don't leave the rim much.
+501 [?] Strangers come to the Crater for salvage, not for questions. Buy something or move on.
+502 [?] Nope. Strangers don't last long here. The glow gets 'em.
+503 [?] Can't help you. We keep our troubles to ourselves up here.
+504 [?] No. And nobody goes down in the hole. You shouldn't either.
+510 [?] Straight answer, then. Some nights you can hear boots marching down in the hole. Somebody's running an army down there.
+511 [?] Whatever's been taking our people works for somebody deep under the Crater. Somebody with soldiers. A general, folks whisper.
+512 [?] If your man's down in the Crater, leave him there. Nobody comes back up the same.
+513 [?] Nothing lives down there, they say. ...Except whatever's been taking our people.
+514 [?] Keep this to yourself. Folks up top don't talk about the hole to outsiders. You're not an outsider anymore.
+520 [N] Haven't seen any. But most caravans cross here. Try the trail bosses.
+521 [?] A drover swore he saw a tribal fella, Chagas, on the road toward the Hangdogs.
+522 [?] Convicts? We're a crossroads, not a jail. They pass through and keep going.
+523 [?] There's a gambler in Mesa Verde folks say broke out of somewhere. Blackjack. Never loses, they say.
+524 [?] Nope. Nothing.
+540 [N] Haven't seen any prisoners. We don't get many visitors out here, and the ones we get, Kyle checks.
+541 [?] Somebody said a Brotherhood Knight up at Maxson did time. Can't picture it, myself.
+542 [?] Nope. Try Hoover Dam. Everybody ends up there sooner or later.
+543 [?] Convicts? Ha. Most of the Hooks did time. You'll have to be more specific.
+544 [?] No idea, pal.
+560 [N] Prisoners? In Burham? We've got geckos and fires, and that's about it.
+561 [?] Nope. Traders say there's soldiers in good armor around lately. Not NCR, and I didn't ask whose.
+562 [?] Nope. And I see everybody who comes here for salvage.
+563 [?] Escaped convicts? Down a hole full of fire? They'd have to be crazy. Then again...
+564 [?] Can't help you there.
+580 [?] We lost a young man named Daniel. Folks say the Legion has him now, up in Dogtown. We pray for him.
+581 [?] We don't harbor criminals here.
+582 [?] Haven't seen any, and strangers are rare enough here that we'd notice.
+583 [?] If Daniel's on your list, you've got the wrong man. He's a good boy, whatever they say he did.
+584 [?] No. God keep you.
+600 [?] Haven't seen any. We don't trust strangers here, so they don't stay long.
+601 [?] Escaped prisoners? We just broke out of Hecate's pens ourselves. Can't say I blame 'em.
+602 [?] Nope. Sorry.
+603 [?] There was a prisoner in Hecate's junkyard jail once. A learned man, they say. Taken away before we got free. Nobody knows where.
+604 [?] Prisoners? Vipers don't take prisoners.
+620 [N] Prisoners? Everybody here's provided for. Nobody here needs to run.
+621 [?] Haven't seen any. Harvie would know. He writes everybody down in his Ledger.
+622 [?] Nope. And don't go poking around. The Provider doesn't like it.
+623 [?] Folks drift in here with nothing. Nobody asks where from.
+624 [?] Can't help you, sorry.
+640 [N] Outsiders? The goddess sees all who come here. None of them wore chains.
+641 [?] No convicts here. The tribe would have seen.
+642 [?] A warrior named Chagas passed near our lands once. He went toward the Hangdogs.
+643 [?] We know plenty of Legion prisoners, but none of yours.
+644 [?] We don't speak of such things with strangers.
+660 [?] Haven't seen any. People who come to Fort Surrender stop looking for anything.
+661 [?] Nope. Nobody asks questions here.
+662 [?] Heard there's a big drunk at Hoover Dam who did time. Picks fights, they say.
+663 [?] Escaped convicts? Sit down a while. You look tired.
+664 [?] Can't help you.
+680 [N] Haven't seen any. Strangers come here for healing, not hiding.
+681 [?] Nope. Folks on the water see everybody, and they haven't said a word.
+682 [?] Haven't heard of any. We don't get much news from far off.
+683 [?] No convicts here. We'd smell 'em.
+700 [N] Prisoners? Not on this road, and I'd know.
+701 [?] Haven't seen any. Out here you see dust, and more dust.
+702 [?] A caravan driver said there's a blackjack player in Mesa Verde who broke out of some prison.
+703 [?] Nope. And keep your voice down. Walls have ears here.
+704 [?] Can't say I have.

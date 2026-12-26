@@ -1,0 +1,751 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Bad=Плох; Black=Чёрное; Brotherhood=Братство; Caesar=Цезарь; Can=Банка; Canyon=Каньон; Chagas=Чагас; Child=Ребёнок; Crater=Кратер; Daniel=Дэниел; Don't=Не пасс; Done=Готово; Endurance=Выносливость; Escort=Эскорт; Even=Чёт; Fair=Норм; Friend=Друг; Good=Хорош; Guard=Охранник; Hunter=Охотник; Junk=Хлам; Killer=Убийца; Laser Pistol=Лазерный пистолет; Last Police Force=Последняя полиция; Leave=Выйти; May=Май; Mobster=Гангстер; More=Далее; New Canaanite=Новохананеянин; People=Люди; Presper's Battalion=Батальон Преспера; Prisoner=Заключённый; Road=Дорога; Roof=Крыша; Stand=Стойка; Start=Старт; The=Автомобиль; Traps=Ловушки; Well=Колодец; Yard=Двор; You=Вы
+### ecbsgng |  =  | пол по прототипу: м
+100 [D] You see a powder ganger.
+102 [D] This powder ganger hides behind cover, sweating, with the cliff behind and the NCR in front.
+150 [F] Talk to the boss. I'm busy not dyin'!
+151 [F] You pickin' a side or just gawkin'? See the boss!
+200 [N] You! You ain't NCR. The blue-coats have us pinned, so which is it? You here to help, or just another gun tryin' to punch our ticket?
+201 [P] I'll fight the NCR at your side. Point me at 'em.
+202 [P] You've got wounded. Let me patch them up.
+203 [P] Listen to me. You can't win this. Lay down your guns and the NCR takes prisoners, not corpses.
+204 [P] Actually, I'm here to finish what the NCR started. [Attack]
+205 [P] Nah. This isn't my fight. [Leave]
+210 [N] Hah! Boys, we got ourselves a gun! Flank 'em on the left, we'll break 'em yet! Stick with us, and there's a cut of everything for you!
+211 [P] Let's win this.
+212 [Pd] [Nod and ready your weapon.]
+220 [N] [You work fast, stitching and dosing under fire. A downed ganger drags himself up and grabs his rifle.] Damn. You're all right. We ain't done yet, blue-coats! Stay close, medic. You just earned a share.
+230 [N] [Your hands shake and the dressing slips.] Well, you meant it, anyhow. Stick with us, then, for whatever that's worth.
+240 [N] Ah, hell. *Hell.* All right. *All right!* We're done! You hear me, blue-coats? We're *done!* ...You saved my boys' lives, stranger.
+241 [P] Smart choice.
+242 [Pd] [Nod.]
+250 [N] Surrender? To the NCR? So they can hang us slow in some Springs jail? Nah. We die here, on our feet, and now I'm wonderin' whose side you're really on, talkin' their talk.
+251 [P] Have it your way. [Attack]
+252 [Pd] [Attack]
+253 [N] Prisoners. *Prisoners.* You hear yourself? That's their word, in their mouth, comin' out of your face. Boys, this one's a blue-coat's dog. We die on our feet, and we take the dog with us.
+900 [Pd] Me go now.
+9800 [Pd] Me fight with you. Show me who.
+9801 [Pd] Your people bleeding. Me help.
+152 [F] No time for jawin'. Shoot!
+153 [F] A cut of everything, like I said. Pleasure doin' business.
+154 [F] We're done fightin'. ...You saved my boys' lives, stranger.
+155 [F] Hell, boss says we're done. Fine by me.
+260 [N] Hah! Look at 'em! Told you we'd break 'em! [He shoves a heavy sack of caps at you.] Like I promised, a cut of everything. Spend it quick. After today the NCR'll have a price on your head same as ours.
+261 [P] Pleasure doing business.
+262 [Pd] [Take the caps.]
+9802 [Pd] You stop fight. NCR no kill you.
+9803 [Pd] Me kill you!
+156 [F] Er, boss has your cut. Go see him.
+263 [N] He promised you a cut. He ain't gonna need it now. [He tosses you a sack of caps.] That's his word kept. Now get gone! After today the NCR'll be hunting the lot of us, you included.
+157 [F] Yeah, you got your cut. We're square.
+270 [N] You! You ain't NCR. Hear the news from the Canyon? Gunners run Black Canyon now. Powder's comin' north by the wagonload and the blue-coats know it. You here to help, or just another gun lookin' to get buried with 'em?
+271 [N] You! You ain't NCR. ...You hear about the Canyon? Gone. Republic flag over the Yard and the Gunners I came up with in a hole somewhere. Nobody's comin' for us, stranger. Nobody. So say it quick. You here to help, or to watch?
+### ecbsnc |  =  | пол по прототипу: ?
+100 [D] You see a New Canaanite missionary.
+102 [D] You see a plain traveler with a trader's pack and a small book at the hip.
+103 [D] You see a New Canaanite child, half-hiding behind a brahmin and watching you.
+150 [F] Please, speak with my husband. He handles the trading.
+151 [F] [The child ducks shyly behind a brahmin.]
+200 [N] Peace, traveler. We are of New Canaan. We carry goods and the good word both. Is there something we can do for you?
+201 [P] I'd like to trade.
+202 [P] You shouldn't travel these roads alone. Let me escort you.
+203 [P] Nice brahmin. Hand over everything you've got and nobody gets hurt.
+204 [P] [Attack.]
+205 [P] Oh, nothing. Go in peace.
+210 [N] Bless you. May your roads be smooth and your canteen never dry.
+211 [P] Oh, thank you. And yours.
+212 [F] Forgive us, traveler. We know your name, and we will not trade with you.
+213 [F] You have already taken all we carried. We have no goods to trade.
+220 [N] The Lord provides! We're bound for Hoover Dam. The road there is thick with scorpions and worse. Will you see us there? You'll have our blessing, and more.
+221 [N] The Lord provides! We make for Fort Abandon, a grim stretch of road, and dangerous. Will you walk it with us? You'll have our thanks and our blessing.
+222 [N] The Lord provides! We travel to Mesa Verde, and the way is long and beset with raiders. Will you guard us there? You'll have our gratitude, and Heaven's.
+223 [P] Lead on. I'll see you there safely. [Escort]
+224 [P] Hmm. On second thought, no. Safe travels.
+225 [F] Bless you. We will keep close behind you.
+250 [N] We are bound for Hoover Dam, and we are right behind you.
+251 [N] We are bound for Fort Abandon, and we are right behind you.
+252 [N] We are bound for Mesa Verde, and we are right behind you.
+253 [P] Keep close. We move on.
+254 [P] This is as far as I take you. You're on your own from here.
+255 [N] Then go with God. We walked alone before you came, and we will again.
+260 [F] We are here, and whole. The Lord sent you to us.
+261 [F] We are here. Not all of us. You did what anyone could. God keep you.
+262 [D] You have brought the New Canaanite family safely to the end of their road.
+263 [D] You have brought what is left of the New Canaanite family to the end of their road.
+264 [D] The New Canaanites you were escorting are dead.
+265 [D] The New Canaanite family could wait no longer and went on without you.
+230 [N] ...Take it. Take all of it. Just... leave the little ones be. No goods are worth their lives.
+231 [P] [Take the goods and go.]
+240 [N] No. What we carry feeds these children and the missions beyond. We'll not hand it to a highwayman. Do your worst. God is watching, even here.
+241 [P] [Leave them.]
+242 [N] Friend, we've had raiders talk sweeter than that. You'll get nothing from us but a prayer, and you're getting that whether you want it or not. Now go on.
+9800 [Pd] Road bad alone. Me walk with you.
+9801 [Pd] Yes. We go now. Me keep you safe.
+9802 [Pd] No. Me go other way. Bye.
+9803 [Pd] Stay close. We go.
+9804 [Pd] Me not walk with you no more. Bye.
+7100 [P] Smooth roads? Lady, I'd settle for you shutting up.
+### ecbsncr |  =  | пол по прототипу: ?
+100 [D] You see an NCR trooper.
+102 [D] You see a 5th Engineering Company trooper, rifle trained on the gang's cliff. Two squadmates are already down.
+150 [F] Talk to the lieutenant, civilian, and keep your head down!
+151 [F] This is an NCR operation. See the officer.
+160 [F] Hold fire! They're giving up. Nobody else dies today.
+161 [F] Cuff 'em and count 'em. Good work, civilian.
+200 [N] Civilian, this is a live engagement. 5th Engineering, on the trail of these powder-gang bastards. They've mined the approach and put two of my people in the dirt. You're not with them? Then make yourself useful or make yourself scarce.
+210 [N] That was you clearing their traps and getting our guns back in the fight, wasn't it? Damn good work, civilian! We're close to breaking them now. You in for the finish?
+211 [N] That was you clearing their traps, wasn't it? Damn good work, civilian! The flank's finally open. You in for the finish?
+212 [N] That was you getting our guns back in the fight, wasn't it? Damn good work, civilian! We're close to breaking them now. You in for the finish?
+201 [P] I'm with you. Let's flank them.
+202 [Pd] Me help you.
+203 [P] Uh, just passing through.
+204 [Pd] Not my fight.
+220 [N] All units, we've got a friendly on the flank. Push! Stay on our line and mind the damn mines. When this is done, the NCR remembers who stood with it.
+221 [P] Understood.
+222 [Pd] [Ready your weapon.]
+152 [F] Eyes front, civilian. Push!
+153 [F] The NCR remembers, civilian. Safe travels.
+230 [N] That's the last of them. I lost good people today, but the rest of my squad goes home, and that's on you. [She hands you a pouch of caps.] Discretionary fund. And your name goes in my report to Hoover Dam.
+231 [P] Hey, glad I could help.
+232 [Pd] [Take the caps.]
+### ecbssmg |  =  | пол по прототипу: ?
+100 [D] You see a pile of mangled submachineguns.
+101 [D] You see a bundle of restored SMGs.
+102 [D] These are buckled, blackened NCR 10mm SMGs from a trooper who stepped on a mine. A skilled hand could fix most.
+103 [D] You've already fixed these up.
+104 [D] You work the actions until they run clean. A runner hauls the bundle back to the NCR line, and you pocket a working SMG for yourself.
+105 [D] The damage is worse than it looks. You can't do anything with these right now.
+106 [D] The guns are wrecked beyond saving.
+### ecbstrp |  =  | пол по прототипу: ?
+100 [D] You see a cunningly hidden trap.
+101 [D] You see a disarmed trap.
+102 [D] It's a powder-gang tripwire rigged to catch anyone rushing the cliff. There's NCR blood on it already.
+103 [D] This trap has already been dealt with.
+104 [D] You ease the tripwire slack and pull the charge.
+105 [D] Your hand slips on the wire. The trap goes off!
+106 [D] A tripwire snaps tight under your boot. The trap goes off!
+107 [D] You see the blackened remains of a sprung trap.
+### ecbswag |  =  | пол по прототипу: ?
+100 [D] You see the NCR munitions wagon.
+101 [D] You see the burning wreck of the munitions wagon.
+102 [D] You see the NCR's ammo wagon. A careful hand, or the right explosive, could blow it.
+103 [D] Nothing left of the wagon but a crater and cinders.
+104 [D] You rig the crates, light the fuse and run for it.
+105 [D] The charge slips as you set it. The wagon cooks off early, and you're far too close!
+106 [D] That won't set it off. You'll need explosives, or a Traps hand to rig it.
+107 [D] The wagon goes up, tearing fire and shrapnel through the NCR line.
+108 [D] The fuse is already burning. Get clear!
+### ecbtbatt |  =  | пол по прототипу: ?
+100 [D] You see a soldier of Presper's Battalion.
+101 [D] You see Brotherhood plate, NCR webbing and Enclave black under one red brand. He's outnumbered and holding.
+200 [+/F] Stay out of this, wastelander. This is Battalion business!
+201 [?] The General's enemies crawl out of their holes now. Move *on*.
+202 [?] This is *our* mountain. Keep walking, and you'll keep breathing.
+### ecbtdef |  =  | пол по прототипу: ?
+100 [D] You see a soldier of the joint Brotherhood-NCR force.
+101 [D] You see paladins and troopers, last season's enemies, side by side. Someone got them a map to the Crater.
+200 [+/F] Clear the field, civilian. We've a mountain to bleed.
+201 [?] Brotherhood and NCR, back to back. Stand *aside*.
+202 [?] We know what's festering in that crater now. Let us do our work.
+### eccanbal | Cannibal = Каннибал | пол по прототипу: ?
+100 [D] You see a cannibal.
+101 [+/F] Foood!
+102 [+/F] It's eating time!
+103 [+/F] Hmmm... fresh meat.
+104 [+/F] Yum!
+105 [+/F] Tasty!
+106 [+/F] It looks tender.
+107 [+/F] ::Slurp::
+### ecchagas | Chagas = Чагас | пол по прототипу: ?
+100 [D] You see a prisoner on the run.
+101 [D] You see Chagas.
+102 [D] His skin is covered with tribal tattoos.
+150 [F] If you ever come by the Blackfoot tribe, seek me out.
+200 [N] You aren't with the NCR, are you?
+201 [+/P] No, I'm not. Just a wanderer. Name's
+202 [+/P] . And you?
+203 [P] And what if I am?
+204 [Pd] Ensiar? Ummm...
+230 [N] Chagas. Brother of Ramon. You might have heard of him. Once a proud leader of our tribe, the Blackfoot, before... everything went to hell.
+231 [P] I see you have a Pip-Boy. A Lil-Pip 3000 model no less. Interesting.
+260 [N] Yes, a parting gift from Tibbets. Their robots have been on my tail. Can't get a moment's peace.
+261 [P] Listen, Chagas. If you return to Tibbets, those robots will stop hunting you. However, if you hand over that Pip-Boy, maybe, just maybe, you can find a way to avoid their and the NCR's wrath. The desert's vast, but not vast enough to hide forever from both.
+290 [N] Ramon always told me to fight, to never surrender. But what's the use if I'm always running?
+291 [P] There's honor in knowing when to fight and when to make a strategic move. Handing over the Pip-Boy could be that move. Live to fight another day, and maybe protect your tribe in the process.
+292 [P] I've had enough of this negotiating. I'll just take it by force!
+320 [N] My tribe... I miss them. I've been away too long, always looking over my shoulder.
+321 [P] It's your choice, Chagas. Hand over the Pip-Boy, and go back to your tribe, free from the shadows of the NCR and Tibbets.
+350 [N] [He unstraps the Pip-Boy and hands it over.] Maybe you're right. I'll do what Ramon would want me to do. Put the tribe before myself.
+351 [P] Wise choice, Chagas. May the winds of the desert guide you safely home.
+352 [P] Thanks, Chagas.
+### ecchild | Child = Ребёнок | пол по прототипу: ?
+100 [D] You see a little boy.
+101 [D] You see a little girl.
+200 [F] Are we there yet?
+201 [F] I'm tired.
+202 [F] Will you carry me?
+203 [F] I'm not supposed to talk to strangers.
+204 [F] Mommy and Daddy went out here.
+205 [F] See my shiny rock?
+206 [F] Will you play with me?
+207 [F] La la la la la la. I can't hear you.
+208 [F] Why can't I play now?
+209 [F] You wanna play?
+### eccrazy | Crazy = Безумец | пол по прототипу: ?
+100 [D] You see a crazy.
+101 [F] Mmmm... brains.
+102 [F] Send more adventurers, fresh meat.
+103 [F] Mooooaaaan...
+104 [F] Make the pain go away.
+105 [F] Braaaains!
+106 [F] Hun-gry!
+107 [F] I hate smoothskins!
+108 [F] Die, normie!
+109 [F] Attack! Tear them apart!
+110 [F] Do you believe you're superior to me?
+111 [F] Ghouls are the next stage of evolution, mark my words.
+112 [F] Aiiiieeeeeeeeee!
+113 [F] Do not trifle with me, or you'll regret it.
+201 [F] Mmmm....cerebros.
+202 [F] Envía más aventureros.
+204 [F] Haz que el dolor pare.
+205 [F] Cerebros!
+206 [F] Hambri-ento!
+207 [F] Odio las pieles rosadas!
+208 [F] Morir normie!
+209 [F] Ataque!
+210 [F] ¿Crees que eres mejor que yo?
+211 [F] Los necrófagos son el siguiente paso en la cadena evolutiva.
+213 [F] No te metas conmigo.
+### eccrmcv |  =  | пол по прототипу: ?
+100 [D] You see a Crimson Caravan trader.
+102 [D] A Crimson Caravan trader in a dusty crimson sash. Heavily armed escorts flank the brahmin.
+200 [N] Ho there, traveler! Crimson Caravan Company, out of Hoover Dam. Chems and sundries at fair prices. Care to have a look at the wagon?
+201 [P] Yeah, sure, let's see what you're hauling.
+202 [Pd] Me trade!
+203 [P] Nah, not today, thanks. Safe travels.
+204 [Pd] No. Bye-bye.
+210 [N] Pleasure doing business. The company's always at the Dam if you need more. Ask for the freight office. Safe roads.
+211 [P] Thanks. Safe roads.
+7100 [P] Fair prices, my ass. Crimson would sell its own grandma by the pound.
+### eccvngrd | Caravan Guard = Охранник каравана | пол по прототипу: ?
+100 [D] You see a guard.
+101 [D] You see one of the guards helping you with this caravan run.
+200 [?] You see a caravan driver.
+201 [?] You see one of the drivers helping you with this caravan run.
+300 [F] I hope we don't get too many more encounters along the way.
+301 [F] It'll be good to get that paycheck at the end of the run.
+302 [F] I hope they have the bar open for when I get there.
+303 [F] It'll be good to get some real food for once.
+304 [F] I always wanted to travel. I guess this is the closest thing to it.
+305 [F] My feet are killing me. I wish those stupid brahmin would hurry up.
+306 [F] I hear that we don't have much further to go on this trip.
+### eccvnmst | Caravan Master = Хозяин каравана | пол по прототипу: ?
+100 [?] You see a caravan master.
+101 [?] Thank the Maker you got here when you did. It seems it's getting tougher and tougher to get from one place to the next without getting attacked by someone or something.
+102 [?] What can I do for you now?
+103 [?] Where are you headed?
+104 [?] What's your cargo?
+105 [?] Bye.
+106 [?] Ug.
+107 [?] I just picked up a shipment from
+108 [?] and now I'm headed for
+198 [?] north
+199 [?] south
+200 [?] east
+201 [?] west
+202 [?] north-east
+203 [?] north-west
+204 [?] south-east
+205 [?] south-west
+206 [?] Hoover Dam
+207 [?] Dogtown
+208 [?] Ouroboros
+209 [?] Reservation
+112 [?] We're carrying
+150 [?] medicine.
+151 [?] gold ore.
+152 [?] uranium ore.
+153 [?] farm goods.
+154 [?] drugs.
+155 [?] slaves.
+156 [?] stuff.
+113 [?] Do you think I might be able to trade with you?
+116 [?] Well, I don't see why not, considering you helped us out in a pinch and all. Sure, why not. Here's what I got.
+117 [?] [Barter]
+118 [?] I changed my mind.
+119 [?] I know I've seen you somewhere. Holy shit! You're the one on all those wanted posters! Look, we don't want no trouble. You go your way and we'll go our way. I won't even tell anyone we've seen you. Now go!
+120 [?] Hey! You're the one on all those wanted posters. Don't worry, I won't turn you in; as I recall, I'm wanted in couple places myself. Now, you wanted to trade?
+122 [?] Good enough, then. We got to get going. Don't worry, I won't tell the law I saw you.
+123 [?] Wait a minute! I've heard of you. You're the do-gooder that's running around saving and helping people. We don't like your kind, so buzz off!
+124 [?] I've heard good things about a person fitting your description. I guess it would be all right to trade some of our cargo to you. Here's what I got.
+127 [?] I've heard of you. You're that bad-ass going around raising a ruckus all over the place. I've been meanin' to meet you so I can shake your hand. Thinking of all the rude and crude rumors about you just brings a tear to my eye. It would be my honor to trade with you.
+130 [?] Word is you or someone who looks like you has been causing trouble lately. I don't do business with your kind. Sorry.
+131 [?] I don't know what you're wanted for and I don't rightly care. We don't do business with your type.
+132 [?] Why don't you 'do good' somewhere else.
+133 [?] I'm sure a person of your reputation can find supplies elsewhere.
+134 [?] State your business.
+139 [?] That's nice. You have a nice day now.
+300 [?] Thanks for your business.
+900 [?] Me go now.
+### ecdaniel | Daniel = Дэниел | пол по прототипу: ?
+100 [D] You see a prisoner on the run.
+101 [D] You see Daniel.
+102 [D] You see a man in his forties.
+150 [F] I am looking forward to seeing my family.
+200 [N] Hey, traveler! You got any water to spare?
+201 [P] Depends on who's asking.
+202 [P] No. Go away.
+203 [Pd] Hngh.
+230 [N] Name's Daniel. Been wandering these wastes for far too long. My family... I need to get back to them. But those damn robots from Tibbets are on my tail.
+231 [P] Heh, that rings a bell. If I recall correctly, they're after folks who've got their Pip-Boys. You wouldn't happen to have one, would you?
+232 [P] Not my problem. So long, Daniel.
+260 [N] Maybe I do, maybe I don't. Why should I trust you?
+261 [P] Look, if you return to Tibbets, those robots will stop hunting you. Even better, if you hand over the Pip-Boy, then you can be with your family in peace. No lies, no runarounds.
+262 [P] How about I take it by force, then?
+290 [N] I've always been good at dodging them. The Pip-Boy kept me alive. But... I'm tired. Tired of running.
+291 [P] Daniel, I've met many poor souls in my travels. Some make it out, some don't. If you truly have a family waiting for you, wouldn't it be worth seeing them again?
+320 [N] I... I miss them. My wives, my children. This wasteland ain't no place for an old man and his stories.
+321 [P] Then make the choice now. Hand over the Pip-Boy, and you might still have a chance at a reunion. It's never too late to make things right.
+322 [P] You're stalling. Time to take it by force.
+350 [N] [He hands over the Pip-Boy.] Fine. Take it.
+351 [P] Good choice, Daniel. Safe travels.
+### ecdrunk | Drunk = Пьяница | пол по прототипу: ?
+200 [F] *hic*
+201 [F] Huaaaa!
+202 [F] Drink with me!
+203 [F] I'll show you who's the strongest!
+204 [F] You dirty *hic* sonuva... bitch!
+205 [F] Gimme all your caps! I need more booze!
+206 [F] I know you're hiding booze!
+207 [F] I don't feel so good!
+208 [F] Feel like I'm gonna puke!
+209 [F] Stay still so I can hit you!
+210 [F] Why is the floor moving? *hic*
+### ecdtdog |  =  | пол по прототипу: ?
+300 [D] The pack breaks and scatters before you. After hundreds of carcasses, Dogtown's dogs are finally spent. For the first time in two centuries, the streets are clear of them.
+### ecdtliz |  =  | пол по прототипу: ?
+100 [D] You see a climbing lizard.
+102 [D] A fat, sluggish lizard with faintly luminous hide. It pays you no mind at all, but the air around it tastes of hot metal, and your skin prickles the longer you stand close.
+29001 [?] You wiped out the radioactive lizards in the salvager camp.
+### ecdtlizc |  =  | пол по прототипу: ?
+100 [D] You see a climbing lizard.
+102 [D] A fat, sluggish lizard with faintly luminous hide. It pays you no mind at all, but the air around it tastes of hot metal, and your skin prickles the longer you stand close.
+29001 [D] You wiped out the radioactive lizards in the salvager camp.
+### ecendles |  =  | пол по прототипу: ?
+100 [D] You see a figure resembling a walking, sun-bleached chunk of beef jerky.
+101 [F] Mmmm...
+102 [F] Brains...
+103 [F] Mooooaaaan...
+104 [F] Pain... stop...
+105 [F] *slurp*
+### ecepb |  =  | пол по прототипу: ?
+100 [D] You see a crashed escape pod at the end of a scorched furrow.
+101 [D] You see a one-man escape pod stencilled B.O.M.B.-001-EPB. The hatch hangs open, its lights dead.
+102 [D] Tractor treads climb out of the crater and wander off. Whatever rode this pod down has gone.
+103 [D] The pod's emergency stores are still sealed. Inside are a first aid kit, a handful of stimpaks, and Rad-X. Standard crew-survival issue, 176 years past inspection and none the worse for it.
+104 [D] The pod is empty. Only the dead electronics and the open hatch remain.
+### ecfakec |  =  | пол по прототипу: м
+100 [D] You see a hard case in a police uniform that does not quite fit.
+101 [D] You see an officer of the "Last Police Force."
+102 [D] You see a homemade tin-can badge on a uniform cut for somebody smaller, and deader.
+200 [+/F] I have a search warrant right here!
+201 [?] We must search your belongings.
+202 [?] You! Stop right there!
+203 [?] Stop!
+204 [?] Freeze motherfucker!
+205 [?] Freeze!
+206 [?] Umm, LPF here! Stop where you are criminal!
+207 [?] No one fucks with Last Police Force!
+208 [?] You! Hands in the air!
+209 [?] Drop any weapons on the ground!
+210 [?] You have right to remain si... fuck it! You're dead!
+211 [?] Guess what I have? Your arrest warrant!
+212 [?] Fresh blood.
+213 [?] This is a routine check, okay?
+214 [?] We consider you armed and dangerous!
+215 [?] Where's my damn fake badge?
+216 [?] This is police speaking. Umm, stop!
+217 [?] You're under arrest!
+218 [?] Stay where you are!
+300 [+/F] Shit! It's the real police!
+301 [?] An officer!
+302 [?] Fuck, a cop!
+303 [?] Umm, I'm not going to jail!
+400 [+/F] Next time.
+401 [?] I'll go back to wife and kids.
+402 [?] I'll go back to fishing.
+403 [?] I'll go back to farming.
+404 [?] I'll start anew somewhere else.
+405 [?] I'm letting go of crime.
+406 [?] Angering you was so wrong.
+407 [?] Fuck this ruse!
+408 [?] Umm, I forgot my badge. I'll go get it.
+409 [?] Hell, this job's too risky for me.
+### ecfarmer | Farmer = Фермер | пол по прототипу: ?
+100 [D] You see a lean, tan looking man.
+200 [D] You see a lean, tanned woman.
+101 [D] You see a farmer.
+102 [D] You notice he has a farmer's tan.
+202 [D] You notice she has a farmer's tan.
+103 [?] You arrived just in the nick of time. If you hadn't gotten here when you did...Well, let's just\nbe thankful that you came when you did. We don't have much, but I'd like you to accept this as a\nreward for helping us. [He hands you something.]
+104 [?] Thank you.
+105 [?] Ug
+106 [?] Thanks again for helping us.
+109 [N] You just keep your hands where I can see them. We've been plagued by bandits lately and I think\nyou just might be one of them. What do you want?
+110 [P] I just wanted to trade for supplies.
+111 [P] I'm just passing through. I'll be on my way.
+112 [Pd] Ug.
+113 [N] Well, I guess there's no harm in that. Here's what I got to trade.
+114 [P] [Barter]
+115 [N] OK, now git!
+117 [F] I said git!
+119 [N] [He relaxes a bit.] You're too stupid to be a bandit. Do you need supplies?
+120 [Pd] Uh huh.
+121 [Pd] Eh eh.
+122 [N] Well then, we got no business. You just keep moving, then.
+123 [?] [END]
+124 [?] Leave my farm!
+125 [?] Nobody is going to take my home from me.
+126 [?] Filthy bandits.
+127 [?] Get off my land.
+128 [?] Can't trust anyone these days.
+129 [?] Damn bandits.
+130 [?] I've worked too hard to give up now.
+131 [?] Maybe I'll farm elsewhere.
+132 [?] I'm just a poor farmer.
+133 [?] Please, don't burn my farm down.
+134 [?] I didn't like farming anyway.
+135 [?] I'll be back.
+136 [?] Take my wife - please...
+### ecfrmkid | Farmer's Kid = Ребёнок фермера | пол по прототипу: ?
+100 [?] Plbbt. Can't get me.
+101 [?] My pa's gonna whip you.
+102 [?] Take this.
+103 [?] Go away!
+104 [?] Pblbbt!
+105 [?] Whaaa!
+106 [?] Mommy!
+107 [?] Daddy!
+200 [D] You see a grubby farm kid.
+### ecfrmwfe | Farmer's Wife = Жена фермера | пол по прототипу: ?
+100 [?] This is my house.
+101 [?] Damn bandits.
+102 [?] Leave us alone!
+103 [?] I hate bandits.
+104 [?] We have nothing for you to steal.
+105 [?] Don't kill me.
+106 [?] I've had enough.
+107 [?] Take what you want.
+108 [?] Please, don't kill me.
+109 [?] I hated farming anyway.
+110 [?] Please don't burn the house down.
+### ecfshrmn | Fisherman = Рыбак | пол по прототипу: ?
+100 [D] Fisherman.
+101 [N] You are just in time to witness the blessings of the Goddess of the Sea.
+102 [P] [More]
+104 [N] Just before a big storm we hurl spears into the sea to show our bravery against the elements.\nIf we have proven ourselves worthy, the Goddess rewards us with fruit.
+105 [N] When the season of storms begins, we throw Broc flowers out on the sea with the tide.  After\nthe Goddess works her magic, she returns the Broc flowers as the rare Xander root.
+106 [N] We offer tribute to the Goddess of the Sea each year in the form of Xander root.  If the\nGoddess deems us worthy, she will turn the Xander root into Broc flowers.
+107 [N] After a bountiful harvest, we give tribute to the Goddess of the Sea that she might watch over\nand protect us.  Every year she has rewarded our piety by sending spears on the tide as sign that she\nis watching over us.
+108 [P] May I see what the Goddess has bestowed upon you?
+109 [Pd] Ug
+110 [N] Here is what the great Goddess has given us this year. We will gladly share her blessings with\nyou, for a price.
+111 [P] Junk [10]
+112 [P] Laser Pistol [$10000]
+113 [P] Sharpened sticks [40]
+114 [P] Fruit [5]
+115 [P] Xander [20]
+116 [P] Broc [10]
+117 [P] Bye.
+118 [N] [He points you in the direction of the sea.] Just keep walking. The Goddess wishes to meet you\npersonally.
+119 [Pd] [END]
+120 [N] May the blessing of the Goddess of the Sea go with you.
+122 [N] [He frowns as you fail to produce the required sum of money.]  Perhaps another time, then.
+### ecgangs |  =  | пол по прототипу: ?
+100 [?] Get off our turf!
+101 [?] You're on the wrong side of the tracks, fella.
+102 [?] This is gonna hurt.
+103 [?] Whatcha' doing in my hood?
+104 [?] You ever had a knuckle sandwich?
+105 [?] Scram!
+106 [?] You'll regret this!
+107 [?] Tough cookie!
+108 [?] Next time.
+### ecgecko |  =  | пол по прототипу: ?
+100 [D] The gecko sneers at you.
+101 [+/D] The gecko sneers at
+### ecgoatby | Goat_Boy = Goat_Boy | пол по прототипу: ?
+100 [D] You see a janitor.
+101 [D] You see Goat_Boy.
+102 [D] This guy could be another janitor.
+200 [+/F] So: a Croatian, some Americans, a Brit, a Polish man AND an Italian enter a bar...
+201 [F] I'm so tired sheep are counting me...
+202 [F] Need. More. Coffee.
+203 [F] I hate my nickname but I'm stuck with it.
+204 [F] I was gonna make unique sprites for all of us here but... too much work.
+205 [F] Can I join your party? Actually, scratch that, too much walking.
+206 [F] Do you know I play the flute on one of the tracks? My neighbors loved it.
+207 [F] Sorry for making you short, Alexandra. I only realized that at the end...
+208 [F] Look Mum, I made it! I'm a special encounter!
+209 [F] By the Master, by the Master, by the Master! It's the Prisoner! I can't believe it's you, standing here next to me.
+210 [F] If you HAVE to click me at least buy me drink first.
+211 [F] I am a patient boy. I wait, I wait, I wait, I wait...
+212 [F] I don't even like the Talking Heads.
+### ecguard | Guard = Охранник | пол по прототипу: ?
+100 [D] You see a scarred traveler.
+101 [D] You see the merchant's guard.
+200 [F] No drawn weapons near the boss.
+201 [F] No one comes to the boss armed.
+202 [F] Put your weapon away before we shoot you.
+203 [F] Put 'em away or get away.
+250 [F] You were warned -- now you will pay.
+300 [F] Talk to the boss, 'e'll set you up right.
+301 [F] I take my job seriously. Mess with the boss, and you die.
+302 [F] The boss is a good guy for the most part.
+303 [F] Don't even think of stealing from the boss.
+### echagbl | Hag Snake = Змея-ведьма | пол по прототипу: ?
+100 [D] You see a hag snake.
+102 [D] You see a man-length serpent with back-curved fangs and milky eyes that track you.
+105 [D] The Rusty Hooks saw you helping clear out the snakes. Your reputation with them has improved.
+110 [D] The hag snake latches on and holds. A cramping pain spreads deep under the bite. Something was left behind in there. (Endurance -1.)
+### echermit | Hermit = Отшельник | пол по прототипу: ?
+100 [D] You see a hermit.
+102 [D] It looks as if he hasn't washed in years.
+103 [N] Can guess you why I hermit? [It seems he hasn't spoken to anyone in years.]
+104 [P] Why?
+105 [P] Just passing through.
+106 [Pd] Ug.
+107 [N] Me want left alone.
+108 [P] Since I'm here, maybe we can barter. I'm sure I have something you might want.
+109 [P] I'll leave you alone then.
+110 [N] Trade. Then leave you will.
+111 [P] OK, here's what I have to trade.
+112 [P] I best leave.
+113 [N] Leave now.
+114 [P] I'll be going now.
+115 [N] Hmm...I like you. No ear talk off. Stay, trade me and you.
+116 [Pd] K'
+117 [Pd] Me go.
+118 [N] Nice talk. Go now. Tired am I.
+119 [Pd] [END]
+120 [F] Talk give pain in head. Go.
+121 [F] Done me talk to you.
+122 [F] No talk. Go.
+123 [?] Go away!
+124 [?] Leave home!
+125 [?] How you dare me attack!
+126 [?] Leave alone me.
+127 [?] I go.
+128 [P] I'm a hermit too.
+### echgdog |  =  | пол по прототипу: ?
+100 [D] You see a Hangdog war-dog.
+102 [D] You see a scarred war-dog at its master's heel, watching you silently.
+### echgrdr |  =  | пол по прототипу: ?
+100 [D] You see a Hangdog tribal.
+102 [D] You see a Hangdog warrior with war-dogs at heel, all eyes on you.
+200 [N] The dog-brothers know your name. Good raiding today, plenty to trade before we run it home. Interested?
+201 [P] Yeah, let's see it.
+202 [Pd] Me trade.
+203 [P] Eh, another time. Good hunting.
+204 [Pd] No. Go.
+210 [F/N] You run with the Blackfoots. That buys you passage, not trust. Move along.
+220 [F/N] Hangdog ground, stranger. Keep walking and the pack stays leashed.
+211 [P] Okay. Moving on.
+212 [Pd] Me go.
+230 [N] Fair trade. The pack remembers those who deal straight. Run well.
+221 [P] Run well.
+240 [F] What doing here?
+250 [+/F] Hooowl! Greetings dawg!
+251 [?] *sniff* Smell like friend.
+252 [?] *sniff* Lift leg please. *sniff*
+253 [?] Ruff! You no slave.
+254 [?] Yip! Yip!
+255 [?] Ruff...Rough...Roof
+260 [+/F] Grrr! Be good slave. No fight.
+261 [?] You make good slave.
+262 [?] You come here.
+263 [?] I no hurt. Give up now!
+264 [?] I no hurt...much.
+265 [?] Bloody slave not worth much.
+270 [+/F] Ouch! Why you hit me?
+271 [?] Oompf!
+272 [?] Hooowww...Oww!
+273 [?] Owwowowowwowowo!
+274 [?] Me no like this!
+275 [?] Me just made water.
+276 [?] Call me 'Tail Between Legs'
+277 [?] No hurt! I go now.
+7100 [P] Didn't want your trust. Or your fleas.
+7101 [N] *The dogs' hackles rise at your tone.* Fleas bite. So do they. Move along, Blackfoot-friend, before one forgets its leash.
+### echlyppl | Holy Person = Святой человек | пол по прототипу: ?
+100 [?] How dare you interrupt my meditation!
+101 [?] Spirits of the land, attack!
+102 [?] Great Spirit, protect me.
+103 [?] My bones nourish the earth... many years from now.
+104 [?] Screw the spirits - I'm outta here.
+105 [D] You see a holy man.
+106 [D] You see a holy woman.
+### echomeb | Homebot = Домобот | пол по прототипу: ?
+100 [D] You see an abandoned homebot.
+101 [D] The robot seems domesticated.
+102 [D] The dull metallic surface indicates prolonged sun exposure, possibly for centuries.
+105 [D] This is an ancient, pre-war, default Mr. Handy model. Its chips and plating have badly deteriorated due to centuries of neglect.
+200 [F] Can I help you?
+201 [F] You want a slice of pie?
+202 [F] Walking the dogs, all done! Sweeping the balcony, all done! Washing the dishes, all done!
+203 [F] Please upgrade me. My memory chip is 4001 day overdue.
+204 [F] Master, is that you?
+205 [F] Where did everybody go?
+206 [F] Have you seen my owner?
+207 [F] I have no work. That makes me unhappy.
+208 [F] Am I expired?
+209 [F] I'm a newer model. You can tell that by the way I talk about myself - in first person.
+210 [F] I think my antennae is broken. I can only pickup static.
+211 [F] I can cook, clean, wash, polish, repair, spell, sing, listen and much more!
+212 [F] *Bzzzzzzzt*
+213 [F] *click*
+### echomest | Homesteader = Поселенец | пол по прототипу: ?
+100 [D] You see a lean, tan looking man.
+101 [D] You see a farmer.
+102 [D] You notice he has a farmer's tan.
+103 [?] You arrived just in the nick of time. If you hadn't gotten here when you did...Well, let's just\nbe thankful that you came when you did. We don't have much, but I'd like you to accept this as a\nreward for helping us. [He hands you something.]
+104 [?] Thank you.
+105 [?] Ug
+106 [?] Thanks again for helping us.
+109 [N] You just keep your hands where I can see them. We've been plagued by bandits lately, and I\nthink you just might be one of them. What do you want?
+110 [P] I just wanted to trade for supplies.
+111 [P] I'm just passing through. I'll be on my way.
+112 [Pd] Ug.
+113 [N] Well, I guess there's no harm in that. Here's what I got to trade.
+114 [P] [Barter]
+115 [N] OK, now git!
+117 [F] I said git!
+119 [N] [He relaxes a bit.] You're too stupid to be a bandit. Do you need supplies?
+120 [Pd] Uh huh.
+121 [Pd] Eh eh.
+122 [N] Well then, we got no business. You just keep moving, then.
+123 [?] [END]
+124 [?] Leave my farm!
+125 [?] Nobody is going to take my home from me.
+126 [?] Filthy bandits.
+127 [?] Get off my land.
+128 [?] Can't trust anyone these days.
+129 [?] Damn bandits.
+130 [?] I've worked too hard to give up now.
+131 [?] Maybe I'll farm elsewhere.
+132 [?] I'm just a poor farmer.
+133 [?] Please, don't burn my farm down.
+134 [?] I didn't like farming anyway.
+135 [?] I'll be back.
+136 [?] Take my wife - please...
+### echomkid | Homesteader's Kid = Ребёнок поселенца | пол по прототипу: ?
+100 [?] Plbbt. Can't get me.
+101 [?] My pa's gonna whip you.
+102 [?] Take this.
+103 [?] Go away!
+104 [?] Pblbbt!
+105 [?] Whaaa!
+106 [?] Mommy!
+107 [?] Daddy!
+### echomles | Homeless Person = Бездомный | пол по прототипу: ?
+100 [F] Food!
+101 [F] Give us food!
+102 [F] We're hungry!
+103 [F] Some money for those less fortunate.
+104 [F] Help us!
+106 [?] I'm so hungry.
+107 [?] My children are starving.
+108 [?] Nobody cares about us.
+109 [?] Don't kill me!
+110 [?] I just wanted some food.
+111 [?] Forgive me.
+112 [D] The beggar takes the item.
+### echomwfe | Homesteader's Wife = Жена поселенца | пол по прототипу: ?
+100 [?] This is my house.
+101 [?] Damn bandits.
+102 [?] Leave us alone!
+103 [?] I hate bandits.
+104 [?] We have nothing for you to steal.
+105 [?] Don't kill me.
+106 [?] I've had enough.
+107 [?] Take what you want.
+108 [?] Please, don't kill me.
+109 [?] I hated farming anyway.
+110 [?] Please, don't burn the house down.
+### echunter | Hunter = Охотник | пол по прототипу: ?
+100 [D] You see a hunter.
+101 [F] You are welcome here.
+102 [F] Sand sharks are the worst. They hide well.
+103 [F] We hunt together.
+104 [F] May your travels be without pain.
+105 [F] Danger everywhere.
+106 [F] Bad things out there. Ugly too.
+107 [F] Our prayers are with you.
+### eciguana |  =  | пол по прототипу: ?
+100 [D] The iguana hisses at you.
+101 [+/D] The iguana hisses at
+### ecirrad | You can't see me = Вы меня не видите | пол по прототипу: ?
+100 [D] You receive a dose of radiation.
+### ecjrpat |  =  | пол по прототипу: ?
+100 [D] You see a Jericho patrolman.
+102 [D] You see a townsman in a patched jacket, sizing you up, his pistol older than he is.
+150 [F] Well, well. You don't look like much, do you?
+151 [F] Lost, little wanderer? This here's Jericho's road.
+152 [F] Empty your pockets and maybe we let you pass.
+160 [F] Keep your distance. We're just walking the line.
+161 [F] We don't want trouble. See you don't bring any.
+162 [F] Jericho's watching this road. Move along.
+200 [N] We patrol the roads for Jericho, keep the raiders and the slavers honest. You've got no quarrel with us, so we've got none with you. Keep it that way.
+201 [P] All right. I'll move on.
+202 [Pd] Me go.
+7100 [P] Keep it that way? Or what, you'll write me a ticket?
+### ecjrwcv |  =  | пол по прототипу: ?
+100 [D] The blackened wreck of a water caravan sprawls across the trail, water barrels split and steaming. Whoever hit it took the bodies with them. Some supplies might have survived the blaze.
+### eckiller | Killer = Убийца | пол по прототипу: ?
+200 [F] I'll kick you until you die!
+201 [F] I'll cut you to pieces!
+202 [F] Ride with me!
+203 [F] Start screaming like a lil' girl!
+204 [F] Prepare to scream!
+205 [F] Let's scream!
+206 [F] You'll be prettier when you're dead.
+207 [F] Pretty hair.
+208 [F] Doc said I was homicidal!
+209 [F] I like your socks!
+210 [F] You'll be dancing on the blacktop!
+211 [F] We'll speak later. After I detach your head.
+212 [F] Your white neck drives me mad!
+213 [F] Fresh blood!
+214 [F] Nice eyes!
+215 [F] Pretty legs!
+216 [F] Nice feet!
+217 [F] Pretty hands!
+### eckrimsn | Krimson Graey = Krimson Graey | пол по прототипу: ?
+100 [D] You see a janitor.
+101 [D] You see Krimson Graey.
+102 [D] This guy could be another janitor.
+200 [+/F] Who the fuck are you? I'm busy writing.
+201 [F] I just got done this new concept album about a black dragon that abuses people. Wanna listen?
+202 [F] I write so much that my life is futile. I have no social life.
+203 [F] You play tabletop? No? Go fuck yourself.
+204 [F] God, I wish I was better at doing vocal warm ups. Shit is so exhausting.
+205 [F] Pirate, Mobster, Biker Santa, and... Shit what else do I put in my portfolio?
+206 [F] You ever play Killer7? It's a cult classic!
+207 [F] People get caught up on Graey. It's Grey and Gray so you just pronounce it as such. Dumbasses.
+208 [F] Kitsunes are reverse furries.
+209 [F] R.I.P. Billy Herrington.
+### eclegpat |  =  | пол по прототипу: ?
+110 [F] Caesar's road. Keep moving.
+111 [F] The road is yours, friend of Caesar. Ride on.
+200 [F] Eyes front, profligate.
+201 [F] Stand aside. The Legion rides.
+202 [F] Mars watches this road. So do we.
+203 [F] Keep your hands where I can see them.
+204 [F] Another wanderer. Let this one pass... for now.
+210 [F] Ave! A friend of the Legion.
+211 [F] Caesar remembers his friends.
+212 [F] Safe roads, ally. We keep them that way.
+220 [F] There! The slave-thief! Run them down!
+221 [F] Ave Caesar! Ride them into the dust!
+222 [F] Mars wills it! Charge!
+223 [F] No one crosses the Legion and lives!

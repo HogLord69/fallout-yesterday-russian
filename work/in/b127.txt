@@ -1,0 +1,445 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Betty=Бетти; Brotherhood=Братство; Can=Банка; Colonel Green=Полковник Грин; Combat Armor=Боевая броня; Don't=Не пасс; Earth=Земля; Fair=Норм; Fire=Огонь; Friend=Друг; Good=Хорош; Green=Зелёное; Hank=Хэнк; Horatio=Горацио; Jillian McKinley=Джиллиан Маккинли; Jillian=Джиллиан; Leave=Выйти; Long=Долгое; Measles=Мизлс; Name=Название; Necropolis=Некрополь; None=Нет; Nuclear Nellie=Атомная Нелли; Pass=Пасс; Post=Столбик; The Reservation=Резервация; The=Автомобиль; Trading Post=Торговый пост; Watch=Часы; Well=Колодец; You=Вы
+### regatgun |  =  | пол по прототипу: ?
+100 [F] The gunner on the tower does not answer. The barrel swings around until you are looking straight down it.
+101 [D] You see a gatling-gun tower.
+102 [D] You see a ghoul manning a hand-cranked gatling gun on a scrap tower. It covers the whole yard.
+### regguard |  =  | пол по прототипу: ?
+200 [F/N] Welcome to the Reservation. The town is off-limits, but you're welcome to trade. Have a pleasant day, señor.
+201 [F/N] Welcome to the Reservation. The town is off-limits, but you're welcome to trade. Have a pleasant day, señorita.
+202 [P] The Reservation? Where am I?
+203 [P] Thank you. Goodbye.
+204 [Pd] Huurgh.
+230 [N] The Reservation is a sanctuary for ghouls. We run things here our own way. Don't like it? Turn around and get the hell out.
+231 [P] What do you mean by "your way?"
+260 [N] Look around inside. You'll find more than goods changing hands here.
+261 [P] I'll have to investigate that then.
+290 [N] Oh, and I hope you've stocked up on anti-radiation medicine, or you won't last a week here. Have a pleasant day, señor.
+291 [N] Oh, and I hope you've stocked up on anti-radiation medicine, or you won't last a week here. Have a pleasant day, señorita.
+292 [P] [END]
+300 [+/F] Tu puta madre! Don't mess with Horatio's goddamn bike!
+205 [P] I want to get into the town.
+206 [P] Step aside, corpse. I'm walking in whether you like it or not. [Attack]
+310 [N] The ambassador, si. We were told to expect you. The town is open to you. Mind the doctor's rules, an' we will get along fine.
+311 [P] Well, much obliged.
+312 [N] Horatio's... friend. Si. He came up here himself an' told us, very clear. The town is open to you. An' please, do not tell him I kept you waitin'.
+320 [N] The town is closed to smoothskins. You have business inside, take it to Measles at the Trading Post. He speaks for the doctor on who comes an' goes. An' no goddamn bright ideas about this gate. Three gatling guns are sighted on the spot where you stand, an' we have more bullets than you have blood. Comprende?
+321 [P] Understood. Thanks for the information. I'll talk to Measles.
+322 [P] I'll take my chances. [Attack]
+400 [+/F] A super mutant. Big, and not of the Reservation. State your business, outsider!
+401 [?] *the guard's hand tightens on the rifle as the giant nears*
+402 [?] We tolerate much here. A goddamn walking tank is pushing it.
+405 [+/F] Hey, one of us, walking in free! Welcome, cousin.
+406 [?] The glow blessed you as it blessed us. Be at home in the Reservation.
+407 [?] Good to see a face like mine.
+410 [+/F] That giant yours? Keep it calm. We have trouble enough without it.
+411 [?] A super mutant on a leash. Bold, for a visitor to the Reservation.
+412 [?] *watches the big one, unblinking*
+413 [+/F] A machine that walks. The tinkers below would probably pay to pick that apart.
+414 [?] *regards the walking machine with a ghoul's patient stare*
+415 [+/F] Hm, a dog that still loves a living hand. Ours mostly ran off years ago.
+416 [?] Keep the hound close. Some down here are damn hungry enough to eye it.
+420 [+/F] So young, and still smooth-skinned. The Reservation is no playground, child.
+421 [?] A young one, unblemished. Enjoy that skin while the glow lets you keep it.
+422 [+/F] You aged the slow way, smoothskin. We aged all at once, in the flash.
+423 [?] Grey hairs, and human still. You have been lucky with the rads. So far.
+430 [+/F] A smoothskin woman walks the Reservation alone. Brave. Or lost.
+431 [?] *studies your unmarked face with something like envy*
+432 [+/F] Another smoothskin passing through the glow. Be gone by sundown.
+433 [?] *keeps a wary eye on the outsider*
+440 [+/F] The smoothskins nearly did it again, we hear. Second verse, same as the first. Somebody stopped the chorus.
+441 [?] Fire fell east. New ghouls being made out there right now, poor souls. The Reservation will take them.
+442 [?] Presper's finished. Willem preached on it for two damn hours. Short version, the glow keeps its own schedule.
+345 [?] Ghouls outlive grudges, but we *start* them just fine. We know your name.
+346 [?] Your name reached the Reservation before you did, and it arrived polished. Welcome.
+347 [?] Willem himself flagged you. Consider the eyes on this rock yours to carry.
+348 [?] Friend of the Reservation. Two hundred years from now we'll *still* owe you. Long memory.
+450 [+/F] Measles? The trade-boss, runnin' with a damn *outsider*? Willem will have questions about that.
+451 [?] Measles. Didn't reckon to see *you* on that side of the leash, brother.
+452 [+/F] Jillian? You walked out an' came back guardin' an outsider's back? Bold, girl. Bold.
+453 [?] Jillian. The Reservation remembers its own, whatever road brought you home. Welcome.
+454 [P] [Lean close to the rot-eaten guard and lower your voice.] Come on now. Surely a girl like me rates a little... exception. When's the last time anything this fresh asked you for a favor?
+455 [N] Nnh. Ohh, you play *dirty*, smoothskin. Go on. *Go* on, before Green sees. You were never here. An'... come tell ol' Cort about the outside sometime, yeah? A dead man gets to missin' the sun.
+456 [P] Thanks. You're a peach, Cort.
+457 [N] [He glances at the guard tower. "...Can't, girl. Can't. Green'd have my other ear. Go see the ambassador like everybody else."]
+460 [F] A slaver. We trade in flesh here same as salt. Keep it civil at my damn gate.
+461 [F] Eats people, that one. And I thought *my* diet turned stomachs.
+462 [F] Killer's eyes. The town's had its fill of those. Behave.
+463 [F] Light-fingered. Nothing at this gate's worth your trouble.
+464 [F] Chem-runner. This town's held together with worse shit. Move along.
+465 [F] Got a past, that one. So's everyone who washes up at our gate.
+370 [F] Bleedin', huh? Come inside. We got salve older'n your grandmother.
+371 [F] Poison? Sit down. We been poisoned two hundred years an' still talkin'.
+372 [F] Rad-sick? Hah! Round here that's just gettin' comfortable. You'll fit right in.
+373 [F] Drunk already? The Reservation respects a body that knows how to forget.
+374 [F] Busted up bad. Hell, half of us are missin' worse an' still shamblin'. You'll manage.
+375 [F] One o' yours is hurtin'. Bring 'em in. We don't turn away the wounded. Not us.
+445 [F] Word came down the road ahead of you. None of it good.
+446 [F] Oh, heard your name before I saw your face. For once that's a compliment.
+447 [F] This town's got no love for you. Walk soft at my gate.
+448 [F] The Reservation says your name kindly. Two hundred years, that don't happen often.
+466 [F] Well, rot my eyes. One of ours, back from the world up top. The Reservation don't forget its own, smoothskin or leather. Go on through. You're home.
+467 [F] You've got the ghoul-town look. Necropolis, Gecko, some place the counter clicks and nobody cares. You'll fit fine here. Pass.
+330 [N] Word came up from below, smoothskin. You're cast out. Doctor's orders. So here's how your visit goes. You turn around. You walk. And nobody has to hose your ass off the wire. That's your one warning.
+331 [P] I'm going.
+332 [P] Then you'd better be faster than me, corpse.
+333 [Pd] Okay okay. Going.
+470 [F] The gate is closed for the night. Come back at sunrise if you wanna trade, señor.
+471 [F] The gate is closed for the night. Come back at sunrise if you want to trade, señorita.
+472 [F] The gate stays shut until morning. The doctor's rules.
+473 [F] Nobody comes through after dark, amigo.
+474 [F] Come back when the sun is up.
+475 [F] The gate is shut for the night, but you may pass. Close it behind you, sí?
+9600 [Pd] Me go in town?
+9601 [Pd] Okay. Thanks.
+9602 [Pd] Measles. Okay.
+### reghoul |  =  | пол по прототипу: ?
+100 [D] You see a ghoul.
+102 [D] It seems to have been human once, or at least descended from humans.
+200 [F] Vete.
+201 [F] ¿Qué quieres?
+202 [F] Déjame solo.
+203 [F] ¿Qué?
+204 [F] No te metas en mis cosas.
+205 [F] Hola.
+206 [F] ¿Crees que eres mejor que yo?
+207 [F] Los necrófagos son el siguiente paso en la cadena evolutiva.
+208 [F] No te metas conmigo.
+300 [F] Go away.
+301 [F] What the hell do you want?
+302 [F] Leave me alone.
+303 [F] What?
+304 [F] Don't mess with my shit.
+305 [F] Hello.
+306 [F] Do you think you're better than me?
+307 [F] Ghouls are the next step in the evolutionary chain.
+308 [F] Don't mess with me, damn it.
+310 [N] Smooth. Look at you. All that good skin, goin' to *waste* on the wastes. Sebastian pays fine coin for stock like you, girl. Fine coin. He could make you *matter*.
+311 [P] I'm not for the table, friend, and if you're smart, you'll forget you saw me.
+312 [P] Crawl back in your hole before I put you down.
+313 [P] [Back away and go.]
+314 [N] [It thinks better of it and sinks back. "...Nnh. Suit yourself, girl. But you walk soft in this town. They *all* smell it on you: the fresh."]
+315 [P] Smart.
+316 [N] [It flinches back from your voice, but the muttering has already spread down the row. Head after ruined head turns to track you.]
+320 [F] Oh. Smooth-skin. *Two* of 'em. Where's a dead man buy luck like that?
+321 [F] Fresh. All that fresh, just... walkin' around. Sebastian oughta see this.
+322 [P] [Name a price.] The skin's for sale, ghoul, for *caps*, not the table. You want to feel something alive again, you pay like anyone.
+323 [N] [It digs into its rags for a fistful of caps. By the time you're done, there's a queue of ruined faces waiting, coin in hand.]
+324 [N] You'd let a dead man that close? For coin? Don't matter to us what you *are*, smooth-skin. Man, woman, you're *whole*. You're *warm*. How much?
+325 [P] Caps first. The living charge for being alive.
+326 [N] [It pays without haggling. Behind it, others are already shuffling closer, coin out.] Thank you. Come back through, smooth-skin. We remember who treated us like men.
+900 [N] Weeeell now. Aren't you a long drink of... [You beam at him and ask whether the big pipe over there is hot.] ...yeah. Yeah, it's hot. Don't touch the pipe.
+901 [Pd] Okay! Bye!
+327 [N] You have nothing left in you today. The dead drift back to their corners, still watching.
+29160 [N] ...Warm. So *warm*. Here. Take it all. I'll be tellin' the others about you.
+29161 [N] Huh. Over quick. Here's what I got. Ain't much.
+29162 [N] Pay? Pay for what? Go cry to the Colonel, smooth-skin.
+330 [F] La puerta está cerrada. Vuelve al amanecer.
+331 [F] De noche no entra nadie.
+332 [F] Cerrado. Duerme en la tierra.
+333 [F] ¿Estás sordo? Es de noche.
+340 [F] Gate's shut. Come back at sunrise.
+341 [F] Nobody comes in after dark.
+342 [F] Closed. Sleep in the dirt.
+343 [F] You deaf? It's night!
+### regreen |  =  | пол по прототипу: ?
+100 [D] You see a ghoul in old Combat Armor, every plate scrubbed clean.
+101 [D] You see Colonel Green, commander of the Reservation's ghoul guards.
+102 [D] You see an old soldier who wears his scarred Combat Armor like a dress uniform. He's watching you down the scope of a sniper rifle.
+200 [?] Eyes open. This damn gate doesn't watch itself.
+201 [?] Slack discipline gets ghouls killed.
+202 [?] Keep those rifles clean.
+203 [?] Adapt or die. Simple as that.
+300 [N] Something you need, smooth skin? I run the security detail here. Colonel Green. State your business.
+301 [N] Back again, smooth skin. What is it?
+29079 [N] Back again. Word around the Reservation runs in your favor. That buys you my ear. What is it?
+29080 [N] Back again. The people here don't care for you, smooth skin, and <WARYEARS> years has taught me to listen when a whole town agrees on something. State your business, and don't test my patience.
+29081 [N] Since the bombs I've fought for a wasteland with fewer monsters in it, and here you stand, proof it can be done. They call you a holy warrior. It is an honor. What do you need?
+29082 [N] Word of your good works has reached even the Reservation. There is little enough of it out there. You are welcome at my side any day. What is it?
+29083 [N] I have spent two centuries putting down things like you, smooth skin. You will keep your distance from my people, and you will keep this short, or I will add you to a very long list. What do you want?
+302 [N] Ambassador. You got something for me yet? Or are you just here for the armory?
+303 [N] What else, smooth skin?
+304 [N] What else, Ambassador?
+310 [P] I was told to see you about supplies.
+311 [P] I want to understand this place, and Dr. Willem Clark.
+312 [P] "Green," is it? No rank?
+313 [P] Nothing, thanks. Carry on, Colonel.
+320 [N] "Colonel" Green, to you, civilian. I earned that rank before your grandparents drew their first breath, and I still hold it. Mind it.
+321 [P] Noted, Colonel.
+330 [N] Ah, Dr. Clark. Our illustrious leader, the "holy savior" of the wastes. He's got a way with words, I'll give him that. But in my book, actions always speak louder.
+331 [P] Huh. You don't sound too fond of him. You disagree with his plans?
+332 [P] And what about his plans to claim the surface world?
+333 [P] You know I've been taking his trade proposals out to the human towns? Rails, honest dealing. Hoover Dam, New Canaan.
+385 [N] So you're his errand-boy to the smooth skins now. Rails. Trade. Willem dreams of wrapping his arms around the wasteland, and here you are laying the track for him to do it. I want us dug in, not tangled up in some damn tribe's markets a hundred miles off. But it's trade, not one of his bombs. So I'll hold my tongue. This time.
+386 [P] Understood, Colonel.
+340 [N] Willem's a dreamer, thinks he's the next evolution of mankind. Me, I see ghouls for what we are. Survivors, plain and simple. We're not holy, we're not unholy.
+341 [P] Then why not challenge his leadership?
+342 [P] Let me ask you something else.
+350 [N] Now *that* is where I've got a bone to pick with the good doctor. All this talk of taking the fight to the smooth skins, dirty bombs, the rotten business, I think it's a load of brahmin shit. We should be building our defenses, not marching out looking for trouble.
+351 [P] Is that why you formed the ghoul guards?
+360 [N] Precisely. The guards are here to protect. You might not know it to look at us, but we're every bit as good as any Enclave or Brotherhood outfit. Caravans and raiders who know this place know better than to test us. Cross us, and you'll regret it. Briefly.
+370 [N] Challenge him? That's a tricky one. I'm a soldier, not a messiah. These ghouls have bought into Willem's "Promised Earth" sermon down to their bones. I don't have the words to sway them. But believe me, if I could find a way to put the focus back on defense... I'd take it in a heartbeat.
+371 [P] It sounds like a delicate balance you're keeping, Colonel.
+372 [P] Maybe I could help you with that.
+380 [N] You could say that. But remember, smooth skin, out here it's adapt or die. And I intend to keep doing the former for as long as I'm able. Anything else?
+381 [P] Uh, a few things, yes.
+390 [N] Ambassador's privilege. Ammunition by the crate, rifles that shoot straight, and whatever the doctor's people can cook. Take your pick.
+391 [P] Thanks, Colonel.
+392 [N] Going rate, smooth skin. The armory isn't a damn charity. Earn some trust around here and the prices come down.
+393 [N] Caps for bullets. Fair trade. Point them away from my guards.
+500 [N] Hold it right there. You walked into the most secure compound in the wasteland, past three gatling guns and forty of my best, and strolled up to me like you own the place. I'm impressed. And somebody I'm impressed by is somebody I can use. So before I decide whether you're worth more talking than dead... sit. Let's deal.
+501 [P] Okay. I'm listening.
+502 [P] I don't deal. [Attack]
+510 [N] Here's how it lays out. Officially, you don't exist. A smooth skin who slipped my gate is an embarrassment I'd sooner bury than explain. But I could tell Willem I found him his ambassador.
+511 [P] Yeah, we do. You've got a deal.
+512 [P] What are you really after, Colonel?
+513 [P] No. Find another errand boy.
+530 [N] Smart. Willem and I want different worlds. He wants to march out and remake the wastes in his image, dirty bombs and all. I want a wall those wastes break against. Knowing his plans before he springs them is how I keep this place from following him off a cliff. Now, are you in, or are you a loose end?
+520 [N] Good. Welcome to the Reservation, ambassador. The gate's open to you now, day or night. Go make the doctor love you. And when he shows you his plans... you know where to find me. Dismissed.
+521 [P] Understood. Thank you, Colonel.
+540 [N] Wrong answer. A smooth skin who can slip my gate and won't be bought is a breach. And I don't leave breaches walking. Guards!
+543 [P] [Fight]
+541 [N] Hm. Pity, though cautious is more than most manage. The offer keeps. You know where I stand, ambassador.
+542 [P] I'll keep it in mind, Colonel.
+560 [N] Nothing solid yet, then. Get inside his confidence. Get down to the lower levels. That's where the truth of it sits, not in his sermons. Come back when you've seen it with your own eyes, and not before.
+561 [P] Okay, I'll keep digging, Colonel.
+562 [N] It's worse than I feared. The damn old fool truly means to do it. To bring the wasteland down on our heads and call it deliverance. You've done well, ambassador. This changes things. Keep your head down and your mouth shut. I'll send for you when it's time, and it's coming.
+563 [P] I'll be ready, Colonel.
+564 [N] It's in motion, ambassador. Say nothing, to anyone. When the moment comes to move against Willem, you will be the first I call.
+566 [N] Then there is no more room for doubt, and no man in this camp can tell me I moved on a rumor. You didn't just hear it, ambassador. You saw it. That is the kind of case that hangs a colonel. Keep your head down and your mouth shut. When I send for you, we finish this, and it's coming.
+567 [N] Burning them. Breeding them like stock and burning what's left. If he'll do that to the smooth skins under his own roof, he won't stop there, ambassador. This changes things. Keep your head down and your mouth shut. I'll send for you when it's time, and it's coming.
+315 [P] About Willem's plans...
+316 [P] The NCR is massing at Fort Abandon, an army, right on our doorstep.
+317 [P] When do we strike, Colonel?
+318 [P] So. It's over. Let's talk about what comes next.
+600 [N] An NCR army. At Fort Abandon. Then it's decided. Willem will see this as his excuse, and he'll want to throw Nellie at the smooth-skin towns to "make an example" before the NCR ever moves.
+601 [P] I'm with you, Colonel. Let's end him.
+602 [P] Sorry. That's your war, not mine.
+610 [N] Good. Then here's how it goes. We hit the main elevator at dawn, fight down through the levels, and finish it in Clark's own bunker. <WARYEARS> years, ambassador. Let's give the old man his reckoning.
+611 [P] I'll be ready. For the reckoning.
+620 [N] I won't beg anyone to bleed for a cause that isn't his. We'll do it without you, and we'll win, though more of my men die for your absence, and I'll have neither the leverage nor the mercy to spare Clark's slaves when it's done. The offer's still open, if your spine straightens. But don't wait too long. Willem's finger gets closer to that trigger by the day.
+622 [P] ...I'll think about it.
+630 [N] It's over, ambassador. All those years, and it comes down to one bad morning. We couldn't have taken the bottom without you. I'll not forget it, and neither will my men. Clark's dead, his loyalists are broken, and the Reservation is mine. Ask me anything.
+631 [P] Well, what happens to Nuclear Nellie now?
+632 [P] And the human slaves?
+633 [P] So what becomes of the Reservation?
+634 [P] Take care of yourself, Colonel. [Leave]
+641 [P] I understand, Colonel. There's more I want to ask.
+640 [N] Nellie? She'll do exactly one useful thing, and then she sleeps forever. We roll her out, we fire her once, on the NCR host at Fort Abandon, like I promised, and we buy this wasteland time to breathe before their war-machine grinds us all under. After that, no more. A weapon like that is for defense, or it's for madmen. I know which I am.
+650 [N] The slaves. God. They go free, all of them. We're giving them water, gear, and an escort past the crater. What Sebastian did down there... what we *all* let happen, looking the other way... there's no washing that out. But they walk out of here as free men and women, and that's a start. You made that possible, ambassador. You keep that.
+660 [N] We keep to ourselves now. Defense, not conquest. Trade with the smooth-skins where they'll have us, a wall and a rifle where they won't. Just ghouls trying to last, same as everyone else out here. Willem wanted to inherit the earth. I'll settle for keeping our little corner of it, and dying of old age instead of a smooth-skin's bullet.
+319 [P] The coup, Colonel. Did it happen... without me?
+670 [N] It happened. We moved without you, because somebody who says "maybe later" to a war is somebody you plan around, not with. Clark's dead. The Reservation is mine. We paid in blood you didn't spill.
+671 [P] [Say nothing.]
+680 [N] One of ours, and standing like you've held a line before. Good. I run the security detail here. Colonel Green. State your business, soldier.
+681 [N] A super mutant. Well. You'd go through half my detail before we dropped you, so let's neither of us find out. I'm Colonel Green, security. State your business.
+690 [N] Word travels fast in a place this size, civilian. They tell me you sold Measles a crate of enriched uranium. Do you have the faintest goddamn idea what the doctor does with fuel like that? I have spent the better part of two centuries arguing this town toward defense. And in one afternoon of easy caps you handed Willem Clark what his sermons were missing. You didn't sell him ore, soldier. You sold him the surface. I hope it was worth what he paid you.
+691 [P] It's fuel. What Clark builds with it is on him, not me.
+692 [P] [Say nothing, and let him finish.]
+29001 [D] You helped Colonel Green seize the Reservation from Willem Clark.
+29002 [D] You obtained the Hermes-XIII launch codes.
+900 [N] [He says it to the guard beside him, loud enough for you to hear.] Non-hostile. Won't hold a weapon, won't hold a grudge, won't hold a thought. Good lungs on it, though. Strong through the shoulders. [The guard says something you don't catch.] Not my call. Requisition goes through the doctor. [Then, to you, with a flick of two fingers:] Move along.
+901 [Pd] Okay, shouty man. Bye.
+902 [Pd] Okay. Bye.
+903 [Pd] Me go now.
+904 [Pd] Me helped. Is it done now? Me is tired.
+905 [?] Requisitions go through the doctor. Move along.
+906 [F] You've got nerve. Get out of my sight.
+9800 [Pd] Me got to go now.
+693 [N] I know what you are. I have spent my life on the other end of the chain you sell, pulling people off the block and back from the coffle roads. And here you stand in my town wearing the trade like a badge. State your business, slaver, and be quick. I have real work.
+694 [P] I didn't come for a sermon. Let's talk business.
+29078 [N] A lawman. A *real* one. Then you and I stand on the same side of the only line that matters. Every slaver you put in a cell or in the ground is one less collar in this world. Whatever you need here, you have it. Sit.
+710 [N] Colonel Green, head of security. And I know what you are. I have spent my life on the other end of the chain you sell, pulling people off the block and back from the coffle roads. And here you stand in my town wearing the trade like a badge. State your business, slaver, and be quick. I have real work.
+711 [N] A lawman. A *real* one. Colonel Green, head of security. Then you and I stand on the same side of the only line that matters. Every slaver you put in a cell or in the ground is one less collar in this world. Whatever you need here, you have it. Sit.
+712 [N] Colonel Green, head of security. Word travels fast in a place this size, civilian. They tell me you sold Measles a crate of enriched uranium. Do you have the faintest goddamn idea what the doctor does with fuel like that? I have spent the better part of two centuries arguing this town toward defense. And in one afternoon of easy caps you handed Willem Clark what his sermons were missing. You didn't sell him ore, soldier. You sold him the surface. I hope it was worth what he paid you.
+713 [N] Hold it right there. Colonel Green, head of security. You walked into the most secure compound in the wasteland, past three gatling guns and forty of my best, and strolled up to me like you own the place. I'm impressed. And somebody I'm impressed by is somebody I can use. So before I decide whether you're worth more talking than dead... sit. Let's deal.
+695 [N] One of ours, and standing like you've held a line before. Good. I run the security detail here. Colonel Green. ...Wait. That accent. Where were you when the bombs fell, soldier?
+696 [P] Moscow.
+697 [P] Shanghai.
+698 [N] Then you were the enemy once. The war's over and we both lost it. Don't make me regret saying that.
+9600 [Pd] Me want guns. And bullets.
+9601 [Pd] Okay. Me do it.
+9602 [Pd] Okay.
+7300 [P] His ambassador? What does that get me?
+7301 [N] That buys you the run of this town, day or night. In exchange, you do one small thing for me.
+7302 [P] What would you want from me?
+7303 [N] Get close to the doctor. He's been hunting a human face for his grand outreach. Let him have yours. Learn exactly what he means to send out into the world. Then you bring that back. To me. Quietly. Do we understand each other?
+7304 [Pd] What me get?
+7305 [Pd] What me do for you?
+7310 [P] And if he does?
+7311 [N] Hell, that's the end of us, ambassador. The moment a dirty bomb lands on a human town, every gun in the wastes turns on the Reservation.
+7312 [P] What do you mean to do?
+7313 [N] This is it. We move now! Take the town, take the levels, put Clark down, and turn Nellie where it belongs, on the NCR at Fort Abandon, before they roll over all of us.
+7314 [P] Will your men follow you against Willem?
+7315 [N] I've waited a long, long time for a reason my men would follow me over that old bastard. My men are loyal to the bone. But I'll not lie to you. It'll be a bloodbath. Will you stand with us?
+7320 [P] What about the gatling guns up top?
+7321 [N] The Trading Post is already mine. The gatling crews were always my men, they just never knew when I'd need them.
+7322 [P] Anything I should watch out for?
+7323 [N] Stay close to me and my men, and watch for Measles. If that born snake is at your side when we reach the bottom, he'll turn on you the instant he sees his master threatened.
+7330 [P] Anything else I should know?
+7331 [N] So here's how it is now. The slaves stay where they are. I've no bargaining chip to hand them their freedom, and no reason to spend more of my men on it.
+7332 [N] Last I heard, two of Sebastian's born snakes slipped the net in the fighting. Watch your back out there.
+7333 [N] I'll put Nellie on Fort Abandon like I promised.
+7334 [N] Reaching out to your human towns, trading, trusting? No. We keep to ourselves now, guns up, gates shut. That was always the smarter play. You just made sure it's the only one left to me.
+7100 [P] Ooh, drama. You two should just kiss already.
+7101 [P] Every bit as good as the Enclave? Sure, grandpa.
+7102 [N] Grandpa. Hm. Grandpa's men have their rifles on you right now, civilian. Say it again and find out how good they are.
+7103 [P] Whoa. Point taken, Colonel.
+7104 [P] So you want a spy. Too yellow to do it yourself?
+7105 [N] A yellow man doesn't hold this gate for two centuries. Willem knows my face. He doesn't know yours. That's the job. In, or out?
+### rehangra |  =  | пол по прототипу: ?
+100 [D] A helicopter hangar, mostly caved in. Its western face is charred black by a bomb that fell a mile away <WARYEARS> years ago. Somebody has dug through the rubble here and there and picked the choppers to the frame.
+### rehangrb |  =  | пол по прототипу: ?
+100 [D] The second hangar is the twin of the first, caved in and charred on the west side, except that this one has smoke. Up where the roof still holds, ghouls have made a warren, and they stop to watch a stranger pick a way through their scrap.
+### rehank | Hank = Хэнк | пол по прототипу: ?
+100 [D] You see a gangly ghoul.
+101 [D] You see Hank, the Reservation's fast-talking merchant.
+102 [D] A ghoul with a century-old gleam in his eye.
+200 [F] Best prices in the Reservation.
+201 [F] What I don't got, you don't need.
+202 [F] See anything you fancy?
+203 [F] Make me an offer.
+210 [+/F] *sigh* Jillian...
+211 [+/F] I miss my Jill..
+212 [+/F] Wish I could trade Betty for Jill. Would do it in a snap!
+213 [+/F] *sniff*
+214 [+/F] I'm not crying -  it's just my eye sockets oozing.
+215 [+/F] Jill...
+216 [+/F] Jillian...
+217 [+/F] Come back Jillian...
+218 [+/F] Wish I was a smoothskin again, then Jill would love me and never leave.
+260 [N] Howdy partner! Name's Hank, and this here's my little piece o' heaven. What can I do for you?
+261 [N] Howdy ma'am! Name's Hank, and this here's my little piece o' heaven. What can I do for you?
+262 [P] I'd like to take a look at your wares.
+263 [P] What is it you do around here, Hank?
+264 [P] Heaven indeed. I'll be going now.
+265 [Pd] What you got for sell?
+266 [Pd] What you do here?
+267 [P/Pd] Goodbye, Hank.
+290 [N] If it ain't my favorite customer. What can I do for you on this fine day?
+291 [P] Nothing for now. Goodbye.
+292 [Pd] Want barter.
+320 [N] Let's see what ol' Hank can do for ya.
+321 [P/Pd] Hmmm...
+350 [N] Anything else I can do you for, partner?
+351 [N] Anything else I can do you for, ma'am?
+352 [P] Tell me a bit more about what you do around here.
+353 [P] That did it, thanks. Goodbye for now.
+354 [Pd] What else you do here?
+380 [N] Ah, little of this, little of that. Mostly I keep folks around here in what they need between visits from Horatio's slavers.
+381 [P] I see. Can I look at your wares?
+382 [P] Who's Horatio?
+383 [P] How thoughtful. I'll be going now.
+384 [Pd] I want trade.
+385 [Pd] Who Hor-ati?
+410 [N] Well, ol' Horatio runs the slave trade outta that big tent. Not my favorite sort, but we'd be up the damn creek missin' a paddle without the workers, food an' supplies his slavers run to us.
+411 [P] You don't have your own food supply?
+412 [P] Good for him. I'll be going now.
+440 [N] Nope. Heh, last time me and Betty tried growing somethin' it damn near bit our heads off.
+441 [P] It tried to bite your head off?
+442 [P] Maybe the two of you should be a little more careful next time. I'll be going now.
+470 [N] Well, in a manner of speaking. Betty says there's too many of them radioactive i-si-topes an' what-not floatin' around to make the ground worth a damn. So Horatio's slavers bring in what we can't scavenge outta the wastes.
+471 [P] Sounds like a lot of work. Can I see your wares?
+472 [P] What makes the radiation here so much worse?
+473 [P] Doesn't sound like a very good deal to me.
+474 [P] Sounds rough. I need to be going.
+500 [N] Can't say for sure. Most folks round here'll tell you this part of the world got hit harder in the war than most. That can't have helped.
+501 [P] Slavery doesn't sound like something you should be proud off.
+502 [P] Sounds like a plan. I'll be heading that way now.
+529 [N] 'Course it's a shitty thing, but what can we do? Horatio's got our backs to the wall and he knows it. An' there's bigger players in the Reservation pullin' the strings. But enough of my troubles. You here to deal or what, ma'am?
+530 [N] 'Course it's a shitty thing, but what can we do? Horatio's got our backs to the wall and he knows it. An' there's bigger players in the Reservation pullin' the strings. But enough of my troubles. You here to deal or what, partner?
+531 [P] Sure am.
+532 [P] I have to be going.
+533 [P] You can talk to me, Hank. I'm no friend of whoever's pulling those strings. What's really eating at you?
+540 [N] You didn't hear this from me, friend. But Clark? He ain't just lookin' to protect us ghouls. He's got plans, big, ugly ones. Aims to be rid of every smoothskin left breathin'. Dirty bombs, salted good an' proper, so the land stays poison for humans an' just fine for us. Genocide, plain as I can say it.
+541 [P] God. And the rest of it?
+542 [N] The slaves they march down to the sub-levels, word is Clark's people are cuttin' on 'em. Experiments. Somethin' about makin' ghouls able to breed true again, usin' the smoothskins as... as raw material. I got no quarrel with keepin' slaves, mind, it's a hard world. But you feed 'em an' work 'em, you don't carve 'em up alive! That's where old Hank got off the wagon.
+543 [P] Then why does nobody say anything?
+544 [N] Oh, plenty of us don't care for it. Us newuns, mostly. But knowin' an' sayin' are two different animals.
+545 [P] What happens if you say something?
+546 [N] Uh, they strip you bare, caps an' all, an' walk you out that gate into the open waste. The Endless Walk, they call it. Out there a ghoul's life gets measured in hours, not years. So I keep my head down an' praise Willem Clark loud as the next fool. ...You keep this between us, y'hear? Please.
+547 [P] Your secret's safe with me, Hank.
+534 [P] Before that, what can you tell me about the weapons you sell?
+535 [N] Now you're talkin' my language! Point at anything on my table an' I'll tell you what it does an' how it kicks. Firearms are my trade an' my joy. You want the right tool for the right job, Hank's your ghoul.
+536 [P] Good to know. Now then...
+604 [P] That crazy woman Klik - she talks nothing but gibberish. Can you make any sense of it?
+605 [Pd] Weird lady talk funny. You know funny talk?
+600 [N] Ha! Run into ol' Klik and her Scaven-pickers, did ya? Crazy as a sack o' cats, that lot - but I been tradin' with 'em near forty years. You pick up their jabber after a spell. Want me to learn ya some?
+601 [P] Yes. Teach me their language.
+602 [P] What are the Scaven-pickers?
+603 [P] Eh, maybe some other time.
+610 [N] Scavengers, mostly. Live out at the hot end of the Post, pickin' through the ruins for scrap. Too much Rad-X an' Rad-Away's rotted their heads a touch, and they talk all chopped-up and backwards. Klik's their queen bee, near as anyone can tell. Understand her, and she'll take a shine to you.
+611 [P] Can you teach me their language, then?
+612 [P] Huh. Interesting. Never mind for now.
+620 [N] Ha! Quick study, you are. It's all in how they chop the words up an' stick 'em back together - head o' one word, tail o' the next. There. You'll follow most of what Klik says now.
+621 [N] Heh - well, you caught the gist. Enough to make out what Klik's on about, most times. The finer points'd take a sharper head, no offense, but you'll get by.
+622 [N] No offense, but I don't reckon there's room in there for it. Come back when you've got a few more thoughts rattlin' around, eh?
+623 [P] Thanks, Hank.
+624 [P] Thanks. Now let me see your wares.
+750 [P] Hank, let's talk about that slave of yours. Jillian.
+700 [N] Jillian? What about her? ...Betty put you up to this, didn't she? That meddlin' old busybody. What's she got to do with anything?
+701 [P] Come on, Hank. I've seen the way you look at Jillian. Why not just admit it?
+702 [P] Never mind Betty. I want to buy Jillian off you. Name your price.
+703 [P] Ah, forget it. Never mind.
+705 [N] Aw, hell. Is it that plain to see? Yeah. Yeah, I'm sweet on the girl. Have been since the day I bought her off Measles. But what's an old wreck like me gonna do - a young thing like that, an' me lookin' like a chewed boot? What's it to you, anyhow?
+706 [P] I'll be straight with you, Hank - I need Jillian. It's bigger than you know. There's a place called Tibbets, and she's caught up in it. That's all I can say.
+707 [P] Personal reasons, Hank - leave it there. But honest? You're wasting your heart on a girl who flinches when you come near. Betty's carried a torch for you for years. A woman like that won't wait forever.
+708 [N] Tibbets. Now there's a name I ain't heard spoke aloud in a long while. Look - I don't wanna know. Whatever you're tangled up in, you keep ol' Hank's name a thousand miles from it. But... maybe you got a point about the girl.
+709 [P] Then let Jillian go, Hank. It's the right thing - for you, and for Betty.
+710 [N] You know what? You're right. It ain't fair to her, it ain't fair to me, an' Betty... hell, Betty deserves better'n watchin' me mope. Take Jillian. But a man's gotta eat, friend - a thousand caps, an' she's yours. Fair's fair.
+711 [P] It's a deal. [Pay for Jillian.]
+712 [P] Hmm. Let me think it over. I'll be back.
+715 [N] My feelings ain't for sale, an' neither's my good sense. But the girl? Everything's got a price. You want Jillian, it'll run you four thousand caps. Take it or leave it.
+720 [N] *whistle* Pleasure doin' business. She's yours now. No papers, no fuss. Go on, tell her yourself. An'... you treat her right, y'hear? Now git, 'fore I go changin' my mind!
+721 [P] I will. Thank you. Take care, Hank.
+722 [N] Come back when your pockets are a sight heavier. Jillian ain't goin' anywhere.
+723 [P] I'll be back with the caps.
+780 [P] Hank. About Jillian, and about those opinions of yours I've been hearing.
+760 [N] I don't know what you mean by that. What opinions?
+761 [P] Don't play dumb. I've heard you badmouth the folks who run this place. Hand Jillian over to me, or the folks at the top find out exactly how their gun-smith really feels. Be a shame if they ran you out over a slave girl.
+762 [P] Uh, never mind. Forget I said anything.
+770 [N] ...You wouldn't. ...God. Fine. Take the girl an' get out of my sight. Just you keep my name out of your mouth, y'hear? [He jerks his head toward Jillian without looking at her.] Go on, girl. You go with this one now. God help the both of us.
+771 [P] A pleasure doing business, Hank.
+775 [N] Nah. Nah, I don't think so, friend. You go on an' tell Clark whatever you please. The ghouls on this rock all grumble into their cups. It's your word against mine, an' I been here a lot longer'n you. Now get the hell away from my counter.
+776 [P] We'll see about that, Hank.
+800 [N] Heard about Klik. Word travels, even out here. She was a piece of work, that one, feral as a cornered rat an' twice as mean. But she was *yours*, an' you were hers, an' that ain't nothin' in this world. For whatever it's worth from an old ghoul... I'm sorry, kid.
+801 [N] Heard what you did. Your own *wife*. Cut her down in her own camp. I taught you their tongue so you could *talk* to them, kid, so somebody finally would. Not for this. The pickers won't forget. An' I don't much care to look at you either. Do your business an' move along.
+802 [P] [Say nothing. Go.]
+803 [P] ...Thanks, Hank. It means something, coming from you.
+810 [N] So it was you. I figured it'd be somebody, sooner or later. I just didn't figure it'd be somebody I sold a gun to. They're stripping me at dawn. The Endless Walk. Naked into the glow, and no coming back. Funny. I never even got up the nerve to tell Jillian I... ah. Never mind. They're taking her down to the smiths. She'll last longer than me, at least. Go on, then. You got what you came for.
+811 [P] [Say nothing, and go.]
+812 [+/F] Shop's closed, kid. For good.
+830 [P] Somebody asked me to give you this. [Hand him the armor.]
+831 [Pd] Here. Present. For you.
+835 [N] Now that... that is fine work. Real fine. Somebody put their whole heart into this. Who'd go to all this trouble for an old wreck like me?
+836 [P] Hmm. Can't say. Somebody who figures you're worth keeping in one piece.
+837 [P] It's from Betty. She made it for you, with her own hands.
+838 [Pd] Secret. Can't say.
+839 [Pd] Betty make. For you.
+840 [N] A secret admirer, at my age. Well, I'll be. You tell 'em Hank says thank you, friend - an' that it fits like it was made for me. Guess it was.
+841 [P] Yeah, sure. I'll pass it on.
+842 [Pd] Okay. Bye.
+845 [N] Betty. ...All these years, three stalls over, cussin' at every smooth-skin that walks by. An' she made me this. *ahem* I oughta... I oughta go say somethin' to her. Somethin' proper. Soon as I figure out what.
+846 [P] You should. She's waited long enough.
+29001 [D] You learned the Scaven-pickers' language from Hank.
+29002 [D] You played matchmaker for Betty and Hank.
+29003 [D] You acquired Jillian McKinley from Hank.
+9800 [Pd] The kettle lady says things at me. Can you teach me her words?
+9801 [N] [Hank puts down the barrel he is wiping and gives you his whole attention, which he gives everybody.] // Klik! Ha. Sure, sure. I've had thirty years of her. It ain't so bad once you've got the hang of it. // [And he tries. He is patient about it, and goes slower than he needs to.] Right. KEK on its own is yes, or good, or go on. Kek-kek is no. RUSSA is a thing you want. Any thing, you point after it. VO is a question, an' VO on the end means she's waitin' on you. That's four words. Four words gets you further with her than most folk manage in a year. // Go on then. Yes. // [You say a word. It is not one of his.] // [He tries again. He does the hand movements. He says them in a row, then out of order, then in a row again, and he is kind about it the entire time. It is like pouring water into a sieve.] // [After a while he stops and scratches his head.] // ...No offense. But I don't reckon there's room in there for it. // Come back when you've got a few more thoughts rattlin' around, eh?
+9802 [Pd] Okay. Sorry. How much do me owe you for trying?
+9803 [N] [The rag stops moving.] // [Hank looks at you. Then at your pack. You already have it open, and everything you own is in it.] // Owe me. // [You hold the pack out so he can take the right amount. He has been nice to you.] // [Behind him a woman in a radiation suit stops working on a crate and watches. She says nothing. Her name is Jillian, and Hank owns her.] // [Hank does not look round at her. He reaches out, very carefully, and pushes your pack shut.] // Nothin'. It's nothin', partner. Wasn't a lesson, was it. Didn't take. // [He turns and starts wiping the barrel again, and he does not do it well.] // Go on. Buy somethin' or don't. // [And then, after you have gone three steps, not quite to you:] // ...An' if a man ever *does* take that pack off you, you come back here an' you tell me his name.
+9804 [Pd] Okay. You is a nice man, Hank.
+7380 [P] Newuns?
+7381 [N] Oh, that's the word for them of us been here less'n fifty years. We signed on thinkin' this place was Shangri-la. Safe walls an' our own kind all around. Then you catch wind of what Clark's really about, an' the shine comes off real quick.
+7100 [P] Heaven? This dump?
+7101 [N] Dump to you. Paradise to anybody needin' bullets. Funny how folks get polite once they see my prices.
+7102 [P] Favorite customer? Then gimme a discount, you old cheapskate.
+7103 [P] Slavers' gun-monkey. Bet Horatio pats your head.
+7104 [N] Gun-monkey. I'm the fella sells you your bullets, partner. Might pay to be sweeter to that fella.
+7105 [P] Point at anything? Okay. *That* one. Point it at your foot.
+7106 [N] Funny. The jokes are free. The guns ain't. You buyin', or just here to gripe?
+7107 [P] Just show me the guns.
+7108 [P] Learn ya? Learn yourself some grammar first.
+7109 [P] Quit stalling, old man.
+7110 [N] Stallin'? ...Fine. You wanna talk caps, we talk caps. Just don't expect ol' Hank to go easy on ya now.
+7111 [P] Then name it.
+7112 [P] Four thousand? Go to hell, Hank.

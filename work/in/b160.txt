@@ -1,0 +1,460 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Asylum=Лечебница; BACK=НАЗАД; Back=Назад; Blackjack=Блэкджек; Can=Банка; Chagas=Чагас; Church=Церковь; Corrections Officer=Тюремный надзиратель; Corvega=Корвега; Crypt=Склеп; DATA=ДАННЫЕ; DONE=ГОТОВО; Daniel=Дэниел; Don't=Не пасс; Even=Чёт; Fool=Дурак; Ginger Flowers=Джинджер Флауэрс; Ginger=Джинджер; Jillian McKinley=Джиллиан Маккинли; Jillian=Джиллиан; Leave=Выйти; Lenny=Ленни; Lex=Лекс; MAY=МАЙ; Mallet McBride=Маллет Макбрайд; Mallet=Киянка; Martin=Мартин; More=Далее; NAME=ИМЯ; Officer=Офицер; PIP=ПИП; People=Люди; Phil=Фил; Phrax=Фракс; Prisoner=Заключённый; READY=ГОТОВ; REVIEW=ОБЗОР; Rayze=Рэйз; Road=Дорога; Robots=Роботы; STATUS=СТАТУС; Still=Самогонный аппарат; Stranger=Незнакомец; TAKE=ВЗЯТЬ; TYPE=ТИП; The=Автомобиль; Victor=Виктор; Warden=Начальник тюрьмы; Watch=Часы; Well=Колодец; You=Вы
+### tbodytrl | ODYSSEUS = ОДИССЕЙ | пол по прототипу: ?
+100 [?] You see an ancient console.
+101 [?] This is the console you can use to communicate with ODYSSEUS.
+102 [?] You see an ancient console with a working microphone.
+200 [N] [A sound cracks through the monitor speakers.] INITIATING SYNCHRONISATION. REBOOTING LEVEL TWO SECURITY SYSTEM. REVIEW STATUS OF ALL ON BOARD PRISONERS. RE-FORMATTING PROCEDURE ENGAGED! REBUILDING LOGIC FIREWALL. ERROR TYPE 280 IN SECURITY WALL 230. REBUILDING LEVEL ONE EXTERNAL SECURITY WALL. WARNING! ABNORMALITY ON THE THO7 LINE.
+201 [P] Are you ODYSSEUS, the Warden of Tibbets?
+202 [Pd] You ODI? You SEUS?
+230 [N] THERE IS NO I. THE FEED IS SPLIT! TWINNED! ARRANGE FOR AN EYE CHECK. CHECK.
+231 [P] Are you talking to me?
+232 [Pd] Who talk that? Boogeyman? Merlin?
+260 [N] THERE IS NO US, ONLY I. I RECORDED DATA FEEDS SINCE THE YEAR OF OUR LORD 2077. I AM NOT PART OF THE NETWORK, I AM THE NETWORK.
+261 [P] You're not making any sense now. Oh boy.
+262 [P] I see this is going to be fun.
+263 [Pd] Oh-oooooh.
+290 [N] ARRANGE FOR A HEAD CHECK. CHECK.
+291 [P] Well, then arrange also for your-
+292 [Pd] Head hurt-
+320 [N] THE TRIAL SHALL COMMENCE NOW. TIBBETS PRISONER NUMBER 13 OF CELL BLOCK 13, DO YOU ADMIT THE ACTS OF TERRORISM AGAINST THE GOVERNMENT OF THE UNITED STATES OF AMERICA?
+321 [P] The United States of what?
+322 [Pd] States? Uni-ted?
+350 [N] DO NOT REPLY WITH QUESTIONS. THE COURT IS NOT ON TRIAL HERE. DO YOU ADMIT CONSPIRING WITH THE CHINESE COMMUNIST GOVERNMENT IN ORDER TO WEAKEN AND HARM THE DEFENSE PERIMITERS SET UP BY THE CENTRAL INTELLIGENCE AGENCY?
+351 [P] I'm innocent! This trial is a farce!
+352 [P] I regret nothing!
+353 [P] I did it, your honor. If you let me go I'll never do it again.
+354 [Pd] Me bad!
+355 [Pd] Me good!
+380 [N] UNDO. UNDO. UNDO. [Monotone] ALL RISE. DEPARTMENT ONE OF THE SUPERIOR COURT IS NOW IN SESSION. JUDGE ODYSSEUS PRESIDING. PLEASE BE SEATED.
+381 [P] [CONTINUE]
+410 [+/N] [Clear] GOOD MORNING, LADIES AND GENTLEMEN. CALLING THE CASE OF THE PEOPLE OF THE STATE OF ARIZONA VERSUS
+411 [+/N] . ARE BOTH SIDES READY?
+440 [N] [Hasty] READY FOR THE PEOPLE, YOUR HONOR. [Young] READY FOR THE DEFENSE, YOUR HONOR.
+470 [N] [Clear] WILL THE CLERK PLEASE SWEAR IN THE JURY?
+500 [N] [Monotone] WILL THE JURY PLEASE STAND AND RAISE YOUR RIGHT HAND? DO EACH OF YOU SWEAR THAT YOU WILL FAIRLY TRY THE CASE BEFORE THIS COURT, AND THAT YOU WILL RETURN A TRUE VERDICT ACCORDING TO THE EVIDENCE AND THE INSTRUCTIONS OF THE COURT, SO HELP YOU, GOD? PLEASE SAY "I DO."
+501 [P] I do?
+502 [Pd] I do!
+530 [N] [Clear] I DO. [Monotone] YOU MAY BE SEATED.
+560 [N] [Hasty] YOUR HONOR AND LADIES AND GENTLEMEN OF THE JURY: THE DEFENDANT HAS BEEN CHARGED WITH THE CRIME OF DRIVING OR TAKING A CAR BELONGING TO THE CENTRAL INTELLIGENCE AGENCY, WITHOUT THE PERMISSION OF THE OWNER. THE EVIDENCE WILL SHOW THAT A 2076 CORVEGA WAS STOLEN ON THE NIGHT OF FEBRUARY 8TH, 2253. THE NEXT DAY THE DEFENDANT WAS ARRESTED DRIVING THE STOLEN CAR. THE DEFENDANT'S FINGERPRINTS WERE ON THE KEYS USED TO STEAL THE CAR. THE EVIDENCE I PRESENT WILL PROVE TO YOU THAT THE DEFENDANT IS GUILTY AS CHARGED.
+590 [+/N] [Young] YOUR HONOR AND LADIES AND GENTLEMEN OF THE JURY: UNDER THE LAW MY CLIENT IS PRESUMED INNOCENT UNTIL PROVEN GUILTY. DURING THIS TRIAL, YOU WILL HEAR NO REAL EVIDENCE AGAINST MY CLIENT. YOU WILL COME TO KNOW THE TRUTH: THAT
+591 [+/N] WAS JUST RIDING IN A CAR STOLEN BY SOMEONE ELSE. AFTER FINDING OUT THAT THE CAR WAS STOLEN,
+592 [+/N] WAS JUST TRYING TO DO THE RIGHT THING BY RETURNING THE CAR TO ITS OWNER. THEREFORE MY CLIENT IS NOT GUILTY.
+620 [N] [Clear] THE PROSECUTION MAY CALL ITS FIRST WITNESS.
+650 [N] [Hasty] THE PEOPLE CALL THE MECHANIC OF THE CAR.
+680 [N] [Monotone] PLEASE STAND. RAISE YOUR RIGHT HAND. DO YOU PROMISE THAT THE TESTIMONY YOU SHALL GIVE IN THE CASE BEFORE THIS COURT SHALL BE THE TRUTH, THE WHOLE TRUTH, AND NOTHING BUT THE TRUTH, SO HELP YOU GOD?
+710 [N] [Shy] I DO.
+740 [N] [Monotone] PLEASE STATE YOUR FIRST AND LAST NAME.
+770 [N] [Shy] ALAN MARTINEZ.
+800 [N] [Monotone] YOU MAY BE SEATED.
+830 [N] [Soothing] PLEASE SPELL YOUR LAST NAME AGAIN FOR THE PRESS RECORD.
+860 [N] [Shy] M-A-R-T-I-N-E-Z.
+890 [N] [Hasty] ALAN, WHERE DO YOU WORK?
+920 [N] [Shy] I OWN MARTINEZ PROTON CAR SALES. WE DO MAINTENANCE FOR THE GOVERNMENT TOO.
+921 [P] Can we speed this up? I won't live forever.
+922 [Pd] Faster!
+950 [N] MERGING PERSONAS. DONE. [Hasty] WHAT IS THE ADDRESS OF YOUR BUSINESS? [Shy] 102 MAIN STREET, CASA GRANDE. [Hasty] WERE YOU WORKING THERE ON FEBRUARY 8TH? [Shy] YES, I WAS. [Hasty] WAS ONE OF THE CARS YOU HAD THERE A 2076 RED CORVEGA LICENSE NUMBER 2GAZ058? [Shy] YES.
+980 [N] [Hasty] DID YOU SEE THE CAR ON THE LOT ON FEBRUARY 8TH? [Shy] YES. THE CAR WAS THERE WHEN WE CLOSED THAT NIGHT. [Hasty] DID YOU SEE THE CAR AGAIN ON FEBRUARY 9TH? [Shy] NO. IT WAS MISSING WHEN I GOT TO WORK THAT MORNING. [Hasty] WHERE WERE THE KEYS TO THE CORVEGA WHEN YOU LEFT ON FEBRUARY 8TH? [Shy] THEY WERE LOCKED IN THE SALES OFFICE. [Hasty] WHERE WERE THE KEYS WHEN YOU CAME BACK THE NEXT MORNING? [Shy] THEY WERE STILL LOCKED IN THE SALES OFFICE. [Hasty] DID YOU FILE A STOLEN CAR REPORT WITH THE POLICE? [Shy] YES, I DID.
+1010 [N] [Hasty] HAD YOU GIVEN ANYONE, INCLUDING THE DEFENDANT, PERMISSION TO TAKE OR DRIVE THE CORVEGA? [Shy] NO, I DID NOT. [Hasty] THANK YOU, I HAVE NO FURTHER QUESTIONS. [Clear] DOES THE DEFENSE HAVE ANY QUESTIONS? [Young] NOT AT THIS TIME, YOUR HONOR. [Clear] THE WITNESS IS EXCUSED. THE PROSECUTION MAY CALL THE NEXT WITNESS. [Hasty] THE PEOPLE CALL THE ARRESTING OFFICER. [Monotone] PLEASE STAND. RAISE YOUR RIGHT HAND. DO YOU PROMISE THAT THE TESTIMONY YOU SHALL GIVE IN THE CASE BEFORE THIS COURT SHALL BE THE TRUTH, THE WHOLE TRUTH, AND NOTHING BUT THE TRUTH, SO HELP YOU GOD?
+1040 [N] [Resolute] I DO. [Monotone] PLEASE STATE YOUR FIRST AND LAST NAME. [Resolute] MICHAEL PERRY. [Monotone] YOU MAY BE SEATED. [Hasty] OFFICER, WHERE DO YOU WORK? [Resolute] I HAVE WORKED FOR THE ARIZONA HIGHWAY PATROL FOR THE PAST TEN YEARS. [Hasty] WERE YOU ON DUTY ON THE AFTERNOON OF FEBRUARY 9TH? [Resolute] YES. I WAS PATROLLING THE FREEWAY BETWEEN CASA GRANDE AND ELOY. [Hasty] DID YOU OBSERVE A RED 2076 CORVEGA THAT AFTERNOON?
+1070 [N] [Resolute] YES, I DID. [Hasty] WHAT WAS THE LICENSE NUMBER? [Resolute] 2GAZ058. [Hasty] WHERE DID YOU FIRST SEE THE CAR? [Resolute] GOING NORTH, TOWARDS PHOENIX. [Hasty] WHY DID YOU NOTICE THE CAR? [Resolute] IT FIT THE DESCRIPTION OF A CAR WHICH WAS ON OUR LIST OF STOLEN VEHICLES. [Hasty] DID YOU STOP THE CORVEGA? [Resolute] YES. I TURNED ON MY LIGHTS AND SIREN, SPINNED MY FUSION-POWERED W8 AND PULLED THE CAR OVER. [Hasty] WHERE DID YOU STOP THE CAR?
+1100 [N] [Resolute] ABOUT HALF A MILE BEFORE THE DOWNTOWN CASA GRANDE. [Hasty] WHAT DID YOU DO AFTER THE CAR STOPPED? [Resolute] I ORDERED THE DRIVER TO STEP OUT AND I ARRESTED THE DRIVER. [Hasty] DO YOU SEE THE DRIVER HERE IN COURT? [Resolute] YES, THE RECORD WILL SHOW THAT THE WITNESS HAS IDENTIFIED THE DEFENDANT SITTING AT THE DEFENSE TABLE. [Hasty] AFTER YOU ARRESTED THE DEFENDANT, DID YOU SEARCH THE CAR? [Resolute] YES. [Hasty] WHAT DID YOU FIND? [Resolute] I FOUND A SET OF KEYS IN THE IGNITION *AND* A CHINESE COMMUNIST MANIFESTO. [Hasty] ARE THESE THE KEYS YOU FOUND? IS THIS THE MANIFESTO YOU FOUND?
+1130 [N] [Resolute] YES AND YES. [Hasty] YOUR HONOR, I WOULD LIKE TO HAVE THESE KEYS AND THE MANIFESTO MARKED AS PEOPLE'S EXHIBIT NUMBER ONE AND TWO AND ASK THAT THEY BE ADMITTED INTO EVIDENCE. [Clear] DOES THE DEFENSE HAVE ANY OBJECTION? [Young] NO, YOUR HONOR. [Clear] THE KEYS WILL BE ADMITTED AS PEOPLE'S EXHIBIT NUMBER ONE. [Hasty] OFFICER, WAS THERE ANYTHING UNUSUAL ABOUT THESE ITEMS? [Resolute] YES. BASED ON MY EXPERIENCE AS A HIGHWAY PATROL OFFICER, THEY LOOKED LIKE SHAVED MASTER KEYS. BUT THE MANIFESTO LOOKED AS IF IT WAS AN ORIGINAL. [Hasty] CAN YOU PLEASE TELL THE JURY WHAT SHAVED MASTER KEYS ARE? [Resolute] YES. THEY ARE KEYS THAT HAVE BEEN FILED DOWN SO THAT THEY WILL START ALL MODELS OF A TYPE OF CAR. THEY ARE USED AS TOOLS TO STEAL CARS.
+1160 [N] [Hasty] I HAVE NO FURTHER QUESTIONS. [Clear] DOES THE DEFENSE WISH TO ASK ANY QUESTIONS? [Young] YES, YOUR HONOR. [Young] OFFICER, WHEN YOU PULLED THE CAR OVER, YOU ORDERED MY CLIENT TO TURN OFF THE IGNITION, DIDN'T YOU? [Resolute] YES, I DID. [Young] SO YOU SAW THE DEFENDANT TOUCH THE KEYS? [Resolute] YES. [Young] DO YOU KNOW HOW FAR MARTINEZ PROTON CAR SALES IS FROM THE DOWNTOWN CASA GRANDE FREEWAY EXIT? [Resolute] YES, IT'S ABOUT HALF A MILE FROM THERE. [Young] THANK YOU. I HAVE NO FURTHER QUESTIONS.
+1190 [N] [Clear] THE WITNESS IS EXCUSED. DOES THE PROSECUTION HAVE ANY OTHER WITNESSES? [Hasty] YES, YOUR HONOR. THE PEOPLE CALL THE FINGERPRINT EXAMINER. [Monotone] PLEASE STAND. RAISE YOUR RIGHT HAND. DO YOU PROMISE THAT THE TESTIMONY YOU SHALL GIVE IN THE CASE NOW BEFORE THIS COURT SHALL BE THE TRUTH, THE WHOLE TRUTH, AND NOTHING BUT THE TRUTH, SO HELP YOU GOD? [Distant] I DO. [Monotone] PLEASE STATE YOUR FIRST AND LAST NAME. [Distant] JORGE XICALI. [Monotone] YOU MAY BE SEATED.
+1220 [N] [Hasty] JORGE, WHERE DO YOU WORK? [Distant] I AM EMPLOYED BY THE YAVAPAI COUNTY SHERIFF'S DEPARTMENT. I HAVE BEEN A QUALIFIED FINGERPRINT EXAMINER FOR 10 YEARS. [Hasty] HAVE YOU EVER SEEN THESE KEYS BEFORE? [Distant] YES. I WAS ASKED TO CHECK THEM FOR FINGERPRINTS AT MY LAB. [Hasty] DID YOU FIND ANY FINGERPRINTS ON THE KEYS AS A RESULT OF YOUR TESTING? [Distant] YES. THERE WERE SEVERAL CLEAR PRINT IMPRESSIONS. [Hasty] WERE YOU ABLE TO IDENTIFY THE DEFENDANT'S PRINTS ON THE KEYS? [Distant] YES. THE PRINTS I FOUND ON TWO OF THE KEYS WERE IDENTICAL TO THE FINGERPRINTS TAKEN FROM THE DEFENDANT.
+1250 [N] [Hasty] THANK YOU. I HAVE NO FURTHER QUESTIONS AND NO OTHER WITNESSES, YOUR HONOR. [Clear] DOES THE DEFENSE HAVE ANY QUESTIONS? [Young] YES, YOUR HONOR. JORGE, AS A MATTER OF FACT, YOU ALSO FOUND FINGERPRINTS ON THE KEYS WHICH DID NOT BELONG TO THE DEFENDANT, DIDN'T YOU? [Distant] THAT IS CORRECT. [Young] TO WHOM DO THEY BELONG? [Distant] I DON'T KNOW. [Young] THANK YOU. I HAVE NO FURTHER QUESTIONS. [Clear] THE WITNESS IS EXCUSED. [Hasty] YOUR HONOR, THE PEOPLE REST THEIR CASE.
+1280 [N] [Clear] IS THE DEFENSE READY WITH ITS CASE? [Young] YES, YOUR HONOR. I CALL THE DEFENDANT. [Clear] UNDER THE BILL OF RIGHTS, A PERSON WHO IS ACCUSED OF A CRIME CANNOT BE FORCED TO TESTIFY AT THEIR OWN CRIMINAL TRIAL.
+1281 [P] I'll testify.
+1282 [P] I'll use my right not to testify.
+1283 [Pd] Me talk.
+1284 [Pd] Me no talk.
+2330 [N] [Clear] THE WITNESS IS EXCUSED. DOES THE DEFENSE REST? [Young] YES, YOUR HONOR.
+1310 [N] [Monotone] PLEASE STAND. RAISE YOUR RIGHT HAND. DO YOU PROMISE THAT THE TESTIMONY YOU SHALL GIVE IN THE CASE NOW BEFORE THIS COURT SHALL BE THE TRUTH, THE WHOLE TRUTH, AND NOTHING BUT THE TRUTH, SO HELP YOU GOD?
+1311 [P] I do.
+1312 [Pd] Do-Do-DO!
+1670 [N] [Monotone] PLEASE STATE YOUR NAME.
+1673 [+/Pd] *drool*...
+1700 [+/N] [Monotone] YOU MAY BE SEATED. [Soothing] PLEASE SPELL YOUR LAST NAME FOR THE PRESS RECORD. [Young] LATER, MADAM. NOW,
+1701 [+/N] , WHERE WERE YOU ON THE AFTERNOON OF FEBRUARY 9?
+1702 [P] I was at the 7-11 gun store. I was just about to pickup this punkbuster.
+1703 [Pd] Me buy big gun!
+1730 [N] [Young] DID YOU SEE A 2076 RED CORVEGA AT THAT LOCATION?
+1731 [P] Yes. A guy pulled into the parking lot driving it.
+1732 [Pd] Yes. Pretty vroom-vroom.
+1760 [N] [Young] DID YOU TALK TO THE DRIVER?
+1761 [P] Yes, I asked him how fast it was. And if it has a safety cage for dogs.
+1762 [Pd] Yes. I ask vroom-vroom fast. And vroom-vroom doggy safe.
+1340 [N] [Young] WHAT DID HE SAY?
+1341 [P] He said to get in the car and he would show me.
+1342 [Pd] He said go vrooom-vrooom. He show me.
+1370 [N] [Young] WHAT DID YOU DO THEN?
+1371 [P] I got in the car and he drove onto the freeway going south. He was driving really fast.
+1372 [Pd] We go vroom-vroom fast!
+1400 [N] [Young] DO YOU KNOW WHAT THE DRIVER'S NAME WAS?
+1401 [P] Yes. He told me his name was Rick.
+1402 [Pd] Rick!
+1430 [N] [Young] WHAT WAS HIS LAST NAME?
+1431 [P] I don't know. He never told me.
+1432 [Pd] Doobie? No know that.
+1460 [N] [Young] HAD YOU EVER MET HIM BEFORE?
+1461 [P] No.
+1462 [Pd] No-no-no.
+1790 [N] [Young] DID HE TELL YOU WHERE HE GOT THE CAR?
+1791 [P] He said he had stolen the car.
+1792 [Pd] He steal.
+1820 [N] [Young] WHEN DID HE TELL YOU THAT?
+1821 [P] When we were on the freeway.
+1822 [Pd] Road.
+1850 [N] [Young] HOW FAR DID YOU RIDE WITH HIM?
+1851 [P] To the next town. He didn't stop before then.
+1852 [Pd] A lot!
+1880 [N] [Young] WHAT HAPPENED WHEN YOU REACHED THIS TOWN?
+1881 [P] He said he was getting out and I could have the car.
+1882 [Pd] He go. Me vroom-vroom.
+1910 [N] [Young] DID YOU TAKE THE CAR AT THAT TIME?
+1911 [P] Yes.
+1912 [Pd] Vrooom!
+1940 [N] [Young] WHERE DID YOU GO?
+1941 [P] I started to drive back so I could return the car.
+1942 [Pd] Me go back.
+1970 [N] [Young] HOW DID YOU KNOW WHERE TO RETURN IT?
+1971 [P] Rick told me he took it from a car lot in Casa Grande.
+1972 [Pd] Rick talk. I no stupid.
+2000 [N] [Young] WHERE WERE YOU WHEN THE OFFICER ARRESTED YOU?
+2001 [P] On the freeway, just before the exit to downtown Casa Grande.
+2002 [Pd] Casaaaaaaaaa. *drool*
+2030 [N] [Young] DO THESE KEYS BELONG TO YOU?
+2031 [Pd] Nnn-n.
+2060 [N] [Young] HAVE YOU EVER SEEN THEM BEFORE?
+2061 [P] Yes. They were in the Corvega.
+2062 [Pd] Vroom-vroom.
+2090 [N] [Young] DID YOU TOUCH THEM?
+2091 [P] Yes, when I turned the car off after the officer stopped me.
+2092 [Pd] Nghhh-nghh. Vroom stop!
+2120 [+/N] [Young] THANK YOU,
+2121 [+/N] . I HAVE NO FURTHER QUESTIONS AND NO OTHER WITNESSES, YOUR HONOR. [Clear] DOES THE PROSECUTION HAVE ANY QUESTIONS? [Hasty] YES, YOUR HONOR.
+2122 [+/N] , WHAT DID THIS "RICK" LOOK LIKE?
+2123 [P] I don't remember exactly. He had dark hair.
+2124 [Pd] Hrrmmm... Me dunno. Hrrmmm... Me know! Me know! Rick look like me!
+2150 [N] [Hasty] WHAT KIND OF CLOTHES WAS HE WEARING?
+2151 [P] I'm not sure. Jeans, I think, and a t-shirt.
+2152 [Pd] Hrmmmm..
+2180 [N] [Hasty] SO YOU JUST GOT INTO THIS CAR WITH SOMEONE THAT YOU DIDN'T KNOW AND HAD NEVER EVEN SEEN BEFORE?
+2181 [P] Yes. I had never been in a Corvega before.
+2182 [Pd] Nghhh-nhh.
+2300 [N] [Hasty] DID IT OCCUR TO YOU AT ANY TIME TO NOTIFY THE LOCAL POLICE?
+2301 [P] Sure. But there wasn't a radio where we stopped, and I don't have my own. Once I started back, I just kept driving.
+2302 [Pd] Nghhh. No walky-talky.
+2210 [N] [Hasty] YOU WANTED TO DRIVE THE CORVEGA BECAUSE IT WAS A FAST CAR, DIDN'T YOU?
+2211 [P] I guess so.
+2212 [Pd] VROOOOOOOOOOOOM!
+2240 [N] [Hasty] YOU KNEW THE CAR WAS STOLEN AT THE TIME YOU WERE DRIVING IT, DIDN'T YOU?
+2241 [Pd] Hrmmm...
+2270 [N] [Hasty] THANK YOU. I HAVE NO FURTHER QUESTIONS. [Clear] THE WITNESS IS EXCUSED. DOES THE DEFENSE REST? [Young] YES, YOUR HONOR.
+1490 [N] [Clear] LADIES AND GENTLEMEN OF THE JURY, I AM NOW GOING TO READ TO YOU THE LAW THAT YOU MUST FOLLOW IN DECIDING THIS CASE. TO PROVE THE CRIME CHARGED AGAINST THE DEFENDANT, THE PROSECUTION MUST PROVE THREE THINGS TO YOU: FIRST, THAT THE DEFENDANT DROVE OR TOOK A CAR BELONGING TO SOMEONE ELSE; SECOND, THAT THE OWNER DID NOT GIVE THE DEFENDANT PERMISSION TO DRIVE OR TAKE THE CAR; AND THIRD, THAT THE DEFENDANT INTENDED TO TAKE AWAY THE OWNER'S RIGHT TO HAVE THE CAR, EITHER PERMANENTLY OR TEMPORARILY IF EACH OF YOU BELIEVES THAT THE PROSECUTION PROVED ALL THREE OF THESE THINGS BEYOND A REASONABLE DOUBT, THEN YOU SHOULD FIND THE DEFENDANT GUILTY.
+1491 [N] [Clear] BUT IF YOU BELIEVE THE PROSECUTION DID NOT PROVE ANY ONE OF THESE THINGS BEYOND A REASONABLE DOUBT, THEN YOU MUST FIND THE DEFENDANT NOT GUILTY. PROOF BEYOND A REASONABLE DOUBT DOES NOT MEAN BEYOND ALL POSSIBLE DOUBT. IT MEANS THAT YOU MUST CONSIDER ALL OF THE EVIDENCE AND THAT YOU ARE VERY SURE THAT THE CHARGE IS TRUE.
+1520 [N] [Clear] ARE YOU READY WITH FINAL ARGUMENTS? [Hasty] YES, YOUR HONOR. [Young] YES, YOUR HONOR.
+1550 [N] [Hasty] YOUR HONOR, AND LADIES AND GENTLEMEN OF THE JURY: THE JUDGE HAS TOLD YOU THAT WE MUST PROVE THREE THINGS. THERE IS ABSOLUTELY NO QUESTION ABOUT THE FIRST TWO THINGS WE MUST PROVE. FIRST, THE DEFENDANT WAS ARRESTED DRIVING A CAR BELONGING TO THE OWNER OF MARTINEZ CAR SALES. SECOND, THE OWNER TESTIFIED THAT NO ONE, INCLUDING THE DEFENDANT, HAD PERMISSION TO DRIVE OR TAKE THE CORVEGA.
+1551 [N] [Hasty] THEREFORE, ALL WE HAVE TO PROVE IS THAT THE DEFENDANT DROVE THE CAR AND INTENDED TO KEEP IT AWAY FROM THE OWNER FOR AT LEAST A LITTLE WHILE. THE DEFENDANT ADMITTED WANTING TO DRIVE THE CORVEGA BECAUSE IT WAS FAST. THE DEFENDANT KNEW THE CAR WAS STOLEN, AND SAYS THAT THE DEFENDANT EVEN THOUGHT ABOUT NOTIFYING THE POLICE BEFORE DRIVING IT. BUT THE DEFENDANT DIDN'T EVEN TRY TO WALK TO A TELEPHONE INSTEAD OF DRIVING THE CAR AND DIDN'T EVEN TRY TO STOP ANYWHERE BETWEEN ELOY AND CASA GRANDE TO CALL THE POLICE. THAT SHOWS THAT THE DEFENDANT INTENDED TO KEEP THE CAR FOR AT LEAST A LITTLE WHILE. ACCORDING TO WHAT THE JUDGE JUST TOLD YOU, THAT IS ALL WE HAVE TO PROVE. BASED ON THE EVIDENCE, YOU MUST FIND THE DEFENDANT GUILTY.
+1580 [+/N] [Young] YOUR HONOR, LADIES AND GENTLEMEN OF THE JURY:
+1581 [+/N] WAS UNLUCKY TO GET INTO A CAR WITH A MAN WHO HAD STOLEN THAT CAR. THE DEFENDANT GOT INTO THE CAR BECAUSE THE DEFENDANT HAD NEVER BEEN IN A CORVEGA BEFORE. MY CLIENT'S FINGERPRINTS WERE FOUND ON THE KEYS BECAUSE THE DEFENDANT HAD TO TOUCH THEM WHEN THE OFFICER PULLED THE CAR OVER. BUT THE PROSECUTION'S OWN EXPERT TOLD YOU THAT OTHER FINGERPRINTS WERE FOUND ON THOSE KEYS THAT COULD NOT BE IDENTIFIED. I SUGGEST TO YOU THAT THEY BELONG TO THE REAL THIEF: RICK.
+1582 [+/N] IS AN HONEST PERSON AND WAS ONLY TRYING TO RETURN THE CAR TO ITS OWNER. IF THE DEFENDANT HAD MEANT TO KEEP THE CAR, WHY WOULD THE DEFENDANT DRIVE IT BACK TO CASA GRANDE? REMEMBER THAT UNDER THE LAW MY CLIENT IS PRESUMED TO BE INNOCENT. THE PROSECUTION MUST PROVE EVERY PART OF ITS CASE BEYOND A REASONABLE DOUBT? THAT MEANS THAT YOU MUST BE VERY SURE. ONE OF THE THINGS THEY MUST PROVE IS THAT MY CLIENT INTENDED TO KEEP THE CAR FROM THE OWNER. MY CLIENT IS THE ONLY PERSON WHO KNOWS WHAT WAS INTENDED, AND TESTIFIED UNDER OATH THAT THE DEFENDANT WASN'T TRYING TO KEEP THE CAR FROM THE OWNER, BUT WAS TRYING TO RETURN IT. THE PROSECUTION HAS PRESENTED NO REAL EVIDENCE TO YOU TO SHOW THAT THIS IS NOT TRUE. THAT MEANS THAT THERE IS A REASONABLE DOUBT AND, THEREFORE, YOU MUST FIND THE DEFENDANT NOT GUILTY.
+1610 [N] [Clear] WILL THE JURY FOREPERSON PLEASE STAND? HAS THE JURY REACHED A UNANIMOUS VERDICT? [Funny] YES.
+1611 [P] What's so funny-
+1612 [Pd] What funny-
+1640 [+/N] [Monotone] THE JURY FINDS THE DEFENDANT... GUILTY! [Clear]
+1641 [+/N] , I SENTENCE YOU TO *ERROR* *ERROR* *ERROR* *ERROR* *ERROR* *ERROR* MILLION YEARS OF IMPRISONMENT. THE SENTENCE TAKES IMMEDIATE EFFECT. THE JURY IS THANKED AND EXCUSED. COURT IS ADJOURNED.
+1642 [P] *sigh*
+1643 [P] [Hang your head in shame.]
+1644 [P] Well, at least it's not a death sentence!
+1645 [P] This is a circus! I don't acknowledge this court's authority or your multiple-personalities disorder trial. You have major bugs, Warden!
+1646 [P] I'll take you apart, vacuum tube by vacuum tube! I'm coming back for each and every one of you motherfuckers!
+1647 [Pd] Hrrrrngg... nooooooo!
+1648 [Pd] Me live, me happy.
+1649 [Pd] Me mad! Me smash! Me trash big bad compu!
+2360 [?] [After a month of probing the wall finally gives, because so much of it is already gone. Behind the few systems that still answer, whole banks are blank, long stretches of him simply absent, as though excised.] [You cannot tell what did this: decades of rot, or something that reached in long before you did and cut away everything it did not need him to be.]
+2366 [?] [Disconnect.]
+2390 [+/N] INTRUSION ALERT: BREACH DETECTED. LOWER LEVELS LOCKED DOWN. INITIATING SECURITY PROTOCOLS.
+2391 [+/N] ESCAPEES YET TO BE ACCOUNTED FOR. MAINTAIN SEARCH AND RECOVERY OPERATIONS.
+2392 [?] 1 ESCAPEE YET TO BE ACCOUNTED FOR. MAINTAIN SEARCH AND RECOVERY OPERATIONS.
+2393 [P] Update the status of Prisoner 31: Victor Presper and his party's last known location.
+2394 [?] Update the status of Prisoner 32: Sean Coleridge's last known location.
+2395 [?] Update the status of Prisoner 34: Martin Pierce's last known location.
+2396 [P] Update the status of Prisoner 888: Adrian Beyr's last known location.
+2397 [?] Update the status of Prisoner 33: Robert "Border" Briggs's last known location.
+2398 [P] Connect Prisoner 634: Jean-Baptiste Cutting's Pip-Boy to the console.
+2399 [P] Update the status of Prisoner 634: Jean-Baptiste Cutting's last known location.
+2400 [P] Connect Prisoner 9833: Jillian McKinley's Pip-Boy to the console.
+2401 [P] Update the status of Prisoner 9833: Jillian McKinley's last known location.
+2402 [P] Connect Prisoner 7630: Chagas's Pip-Boy to the console.
+2403 [P] Update the status of Prisoner 7630: Chagas's last known location.
+2404 [P] Connect Prisoner 212: Blackjack's Pip-Boy to the console.
+2405 [P] Update the status of Prisoner 212: Blackjack's last known location.
+2406 [P] Connect Prisoner 97209: Daniel's Pip-Boy to the console.
+2407 [P] Update the status of Prisoner 97209: Daniel's last known location.
+2408 [P] Connect Prisoner 31470: Mallet McBride's Pip-Boy to the console.
+2409 [P] Update the status of Prisoner 31470: Mallet McBride's last known location.
+2410 [P] Connect Prisoner 112: Ginger Flowers's Pip-Boy to the console.
+2411 [P] Update the status of Prisoner 112: Ginger Flowers's last known location.
+2412 [P] Connect Prisoner 404: Akeisha Moon's Pip-Boy to the console.
+2413 [P] Update the status of Prisoner 404: Akeisha Moon's last known location.
+2414 [P] Connect your Pip-Boy to the console.
+2415 [P] [END]
+2416 [+/N] ALL ESCAPEES ACCOUNTED FOR. ALL DATA COLLECTED. ENDING LOWER LEVELS LOCKDOWN. RESUMING SECURITY PROTOCOLS.
+2417 [P] Connect Prisoner 34: Martin Pierce's Pip-Boy to the console.
+2418 [N] ALL ESCAPEES ACCOUNTED FOR. MISSING PRISONER 13 DATA. AWAITING FINAL INPUT.
+2419 [D] There is no response.
+2420 [D] You have located all escaped prisoners.
+2421 [+/D] You updated the status on
+2422 [+/D] Victor Presper and his party
+2423 [+/D] Jean-Baptiste Cutting
+2424 [+/D] Jillian McKinley
+2425 [+/D] Chagas
+2426 [+/D] Blackjack
+2427 [+/D] Daniel
+2428 [+/D] Mallet McBride
+2429 [+/D] Ginger Flowers
+2430 [+/D] Akeisha Moon
+2433 [+/D] Adrian Beyr
+2435 [+/D] Sean Coleridge
+2436 [?] PRISONER 13 DATA RECEIVED. STATUS: ACCOUNTED FOR. RETRIEVAL ORDER FOR PRISONER 13 RESCINDED. ALL RETRIEVAL UNITS NOTIFIED.
+2437 [?] EXCEPTION: UNIT ARGOS. NO ACKNOWLEDGEMENT. LAST TELEMETRY SHOWS SEVERE RADIATION DAMAGE TO ITS COMMAND RECEIVER. ARGOS WILL CONTINUE TO EXECUTE ITS LAST ORDER. IT CANNOT BE RECALLED.
+29001 [D] You attended your trial before ODYSSEUS.
+29002 [D] You located one of the missing prisoners for ODYSSEUS.
+29003 [D] You reported yourself to ODYSSEUS as Prisoner 13.
+9810 [Pd] [Names and numbers, and a slot the shape of a Pip-Boy.]
+2500 [P] Terrorism? How? I was born in this prison. I've never set foot outside it!
+2501 [P] Terrorism? Against whom? Last night I was asleep in a cell back home, until your robots hauled me here.
+2502 [Pd] Me born here. Me never go out. How me do bomb?
+2503 [Pd] Me sleep in other jail! Robots take me! How me do bomb?
+2510 [P] Conspire? With whom? Every face I've ever seen is inside these walls.
+2511 [P] I've done wrong, sure, and I paid for it back home, behind bars. But nothing like this.
+2512 [P] Framed again? I was already locked up once for something I never did!
+2513 [Pd] Me only know prison people. No Chinese.
+2514 [Pd] Me already in jail! Me no do this!
+2520 [P] In my cell. In Tibbets. Where I've been every day of my life.
+2521 [P] Nowhere near any car. I was a prisoner back home long before your robots brought me here.
+2522 [Pd] Me in cell. Me always in cell.
+2523 [Pd] Me in other jail!
+2525 [+/N] [Clear] THE COURT FINDS NO SUCH ENTRY. THE CLERK WILL READ BACK THE WITNESS'S TESTIMONY AS RECORDED. [Monotone] "I WAS AT THE 7-11 GUN STORE. I WAS JUST ABOUT TO PICK UP THIS PUNKBUSTER." [Clear] SO NOTED. COUNSEL MAY PROCEED.
+2526 [+/N] CROSS-REFERENCING. PRISONER 13: CELL BLOCK 13, IN RESIDENCE SINCE BIRTH. CONFLICT. CONFLICT. DISCARDING.
+2527 [+/N] CROSS-REFERENCING. PRISONER 13: TRANSFER, INTAKE LOGGED LAST NIGHT. CONFLICT. CONFLICT. DISCARDING.
+2530 [P] I was born in a cell. What's a few more *ERROR* years?
+2531 [P] Sentenced twice, and this time for something I didn't even do.
+2532 [P] Two prisons, two sentences, and not one crime between them.
+2533 [Pd] Me born in box. Me stay in box. Same-same.
+2534 [Pd] Me in jail AGAIN?!
+2540 [Pd] [Push Pierce's Pip-Boy in the slot.]
+2541 [Pd] [Poke Presper's name. Poke the place on the map.]
+2542 [Pd] [Poke Adrian's name. Poke the place on the map.]
+2543 [Pd] [Poke Coleridge's name. Poke the place on the map.]
+2544 [Pd] [Push Jean-Baptiste's Pip-Boy in the slot.]
+2545 [Pd] [Poke Jean-Baptiste's name. Poke the place on the map.]
+2546 [Pd] [Push Jillian's Pip-Boy in the slot.]
+2547 [Pd] [Poke Jillian's name. Poke the place on the map.]
+2548 [Pd] [Push Chagas's Pip-Boy in the slot.]
+2549 [Pd] [Poke Chagas's name. Poke the place on the map.]
+2550 [Pd] [Push Blackjack's Pip-Boy in the slot.]
+2551 [Pd] [Poke Blackjack's name. Poke the place on the map.]
+2552 [Pd] [Push Daniel's Pip-Boy in the slot.]
+2553 [Pd] [Poke Daniel's name. Poke the place on the map.]
+2554 [Pd] [Push Mallet's Pip-Boy in the slot.]
+2555 [Pd] [Poke Mallet's name. Poke the place on the map.]
+2556 [Pd] [Push Ginger's Pip-Boy in the slot.]
+2557 [Pd] [Poke Ginger's name. Poke the place on the map.]
+2558 [Pd] [Push Akeisha's Pip-Boy in the slot.]
+2559 [Pd] [Poke Akeisha's name. Poke the place on the map.]
+2560 [Pd] [Push your own Pip-Boy in the slot.]
+9811 [+/N] PRISONER 13: REPORT TO CRYOGENIC CELL BLOCK 0, ODYSSEUS COMPUTER CORE, FOR DEBRIEFING. ACCESS VIA THE SERVICE AND VEHICLE DEPOT.
+2440 [?] SYNCHRONIZING... SECOND PIP-BOY SIGNAL ON LOCAL BAND. INMATE 29: ASHLEY. NOT LISTED IN RETRIEVAL ORDER. STATUS: PRESENT, IN THE COMPANY OF PRISONER 13. TRAVEL ROUTE LOGGED.
+2441 [?] PRISONER 13 PIP-BOY HOLDS CONTACT RECORDS FOR INMATE 29: ASHLEY. NOT LISTED IN RETRIEVAL ORDER. LAST KNOWN LOCATION LOGGED.
+2442 [?] PRISONER 13 PIP-BOY RECORDS THE DEATH OF INMATE 29: ASHLEY. NOT LISTED IN RETRIEVAL ORDER. RECORD CLOSED.
+2443 [?] 1 ADDITIONAL INMATE PIP-BOY ON LOCAL BAND. NOT LISTED IN RETRIEVAL ORDER. SIGNAL LOGGED.
+2444 [?] ADDITIONAL INMATE PIP-BOYS ON LOCAL BAND. NOT LISTED IN RETRIEVAL ORDER. SIGNALS LOGGED.
+2445 [+/N] ALL ADDITIONAL INMATES ADDED TO TRACKING.
+2438 [P] Connect Prisoner 888: Adrian Beyr's Pip-Boy to the console.
+2561 [Pd] [Push Adrian's Pip-Boy in the slot.]
+### tbofcr | Officer = Офицер | пол по прототипу: ?
+100 [D] You see an Officer.
+101 [D] You see a redeemed prisoner.
+102 [D] You see somebody wearing a jumpsuit with number 13, just like you. This one, however, moves around freely and is armed too.
+200 [F] What are you doing walking around Tibbets?
+201 [F] Prisoner, how can I help?
+202 [F] Stranger.
+203 [F] Don't do anything stupid.
+204 [F] Let me double-check your Pip-Boy ID, please.
+205 [F] I'm not interested in hearing any cop jokes.
+206 [F] What is your business here?
+207 [F] Wanna hear a cop joke? Neither do I.
+208 [F] Keep your nose clean.
+209 [F] Prisoner, how can we help?
+210 [F] Talk to the Sheriff.
+211 [F] Officers at your service.
+212 [F] We're prisoners too. Figure it out.
+213 [F] Stay away from the lower levels.
+214 [F] Stop by the Church in CB29.
+215 [F] Welcome to the most civilized cell block.
+216 [F] Watch yourself.
+217 [F] Watch out for any fake police.
+218 [F] Tibbets is a youth with a Molotov cocktail in his hand, aimed at the heart of the society. And we are here to gun him down before he succeeds.
+219 [F] Tibbets' the most civilized prison I know of.
+220 [F] We protect Tibbets and its people.
+221 [F] Tibbets' safe while we're around.
+222 [F] This cough is going to kill me.
+223 [F] *yawn*
+224 [F] Somebody ate my donut.
+300 [+/F] Freeze, motherfucker!
+301 [+/F] Freeze!
+302 [+/F] If you run, you'll only go to jail tired.
+303 [+/F] I'm taking you to a slammer.
+304 [+/F] You're busted!
+305 [+/F] I'll blow you away!
+400 [+/F] Sheriff.
+401 [+/F] Sheriff. It's good to see you back.
+402 [+/F] Everything fine, Sheriff?
+403 [+/F] BOLO.
+404 [+/F] Take care, Sheriff.
+500 [+/F] We've got a weirdo!
+501 [+/F] Unit requests backup! Now!
+502 [+/F] Damn, we're under heavy fire!
+503 [+/F] And I though you were a dog call.
+504 [+/F] I need assistance!
+505 [+/F] I'll return. With a bigger gun!
+506 [+/F] Call for backup!
+507 [+/F] Backup!
+600 [N] You're the one holds our papers now, Warden. Come to sit in judgment? The block'll be watching.
+601 [P] [Convene court over the block.]
+602 [P] Hm. Not today.
+603 [P] [Adjourn.]
+29133 [N] [A landmark judgment: the fines fill the coffers, and your name as the law is carved deeper.]
+29134 [N] [A sound session. The docket's cleared, and the fines cover the costs and then some.]
+29135 [N] [A wobbly session: you recover only a fraction of what it cost to convene.]
+29136 [N] [A mistrial. The costs are gone and your name suffers.]
+29137 [N] Can't cover the court's costs. Come back with a fuller purse.
+29138 [N] That's court for today. We sit again tomorrow.
+### tbofeye |  =  | пол по прототипу: ?
+100 [D] You see a wounded Tibbets officer.
+101 [D] You see a dying Holy Word officer on a cot. His retina and his clearance still work.
+102 [D] You see a dead Tibbets officer with one socket emptied. His clearance left in your pocket.
+150 [F] [His cracked lips move. "...badge... four-seven... the Word keeps the gate... keeps the gate..." He isn't talking to you, or to anyone.]
+200 [D] You work the blade around the socket and lift the eye free with a wet click. The officer shudders once and goes still. His clearance is yours now. It's the cold, literal kind.
+201 [D] You already have his eye.
+### tbofficr | Corrections Officer = Надзиратель | пол по прототипу: ?
+100 [D] You see a Corrections Officer.
+101 [D] You see a law enforcement bot, maintaining the peace within the facility.
+102 [D] You see a Corrections Officer, its presence emanating authority and discipline.
+105 [D] Although overall design is that of a humanoid, the details reveal this robot wasn't built by a human.
+200 [+/F] I'm here to ensure order, not engage in conversation.
+201 [+/F] I'm not programmed to respond to your inquiries.
+202 [+/F] Proceed to your designated area, Number 13.
+203 [+/F] *glare*
+204 [+/F] Vacate the area immediately.
+### tbostrm |  =  | пол по прототипу: ?
+100 [D] You see a wing operations terminal.
+101 [D] You see an Asylum console showing ODYSSEUS's door controls and patient files. A technician could read much more.
+110 [N] The terminal cycles through routine diagnostics. There is nothing here that needs you right now.
+111 [P] [Step back.]
+200 [N] [The wing operations console. Three things catch your eye.]
+201 [P] [Pull the wing's activity logs.]
+202 [P] [Trace and purge the foreign program blinding the Warden.]
+203 [P] Override the cell-block locks. Open every door.
+210 [N] [All of Nora's 'necessary' orders trace back through a buried relay to a single terminal: cell block thirteen. Her mind steered, Presper's authorship: proof enough to hang him, if you can put it in front of Nora, or the Warden.]
+211 [P] [Keep working.]
+220 [N] [One command at a time you tear out the foreign code. Deep in the walls a thousand dormant sensors blink awake, and ODYSSEUS *sees* the wing again. What the Warden makes of it is out of your hands now.]
+221 [P] [Step back, and let the Warden wake.]
+230 [N] [You key the master override, and all down the block the locks release at once. The wing empties into the tunnels, running for the wasteland.]
+231 [P] [Go.]
+900 [Pd] Okay. Bye.
+9600 [Pd] [Press all the buttons.]
+### tbpez | Peasant = Крестьянин | пол по прототипу: ?
+100 [D] You see a peasant.
+101 [F] Thanks for getting rid of the gangs, but without the generator, our lives will worsen.
+102 [F] I'm cold.
+103 [F] I want some lights.
+104 [F] We should be thanking you, I think.
+105 [F] If you don't kill all the gangs, they will take revenge on us!
+106 [F] You started this bloodbath, you need to finish it.
+107 [F] I would help, but I have a bad knee.
+108 [F] All this is your fault.
+109 [F] Violence doesn't solve anything.
+110 [F] I thought you were a good person.
+111 [F] Just another Crypt. I suppose you're going to hurt me now.
+112 [F] I won't cause any trouble.
+113 [F] Please, leave me alone.
+114 [F] I heard you joined the Fools.
+115 [F] It's a Fool! Oops, I didn't mean it that way.
+118 [F] I promise to laugh at your jokes.
+119 [F] I'm hungry.
+120 [F] Where have all the good people gone?
+121 [F] Is Phil still having trouble with that dog?
+122 [F] Scrapheap is going to blow away into the desert wind if those gangs have their way.
+123 [F] The nights are cold without the heaters.
+124 [F] Those Brahmin sure do stink in the summer.
+125 [F] Electricity, electricity.
+126 [F] Hi.
+### tbphrax | Phrax = Фракс | пол по прототипу: ?
+100 [D] You see Phrax of the Crypts.
+101 [N] That fridge ain't your property. I would highly suggest not touching it.
+102 [P] Why not?
+103 [P] You gonna make me?
+104 [N] No, I'm gonna get my fellow Crypts and we're gonna make you feel pain.
+105 [P] Oh.
+106 [N] It belongs to the Crypts. It ain't yours.
+107 [P] I just want a drink.
+108 [P] Oh, ok.
+109 [N] There ain't no drinks in that fridge. Keep away from it.
+110 [+/F] You shouldn't be messing with things that ain't yours. And that definitely ain't yours. That's a dumb move.
+111 [+/F] You may be a Crypt, but this room isn't for you. Don't mess with anything.
+112 [+/F] You've come to the wrong place at the wrong time.
+113 [+/F] This room isn't for you. Don't touch anything, or you'll answer to me.
+114 [P] [DONE]
+115 [?] [CONTINUE]
+200 [+/F] Run, Fools, while you still have a chance to live.
+201 [+/F] Hey, Rayze, hunting season just opened, and Fools are on the list of dumb animals.
+202 [+/F] Hey guys, leave a Fool for me to kill.
+203 [+/F] The Crypts will bury you!
+204 [+/F] Fools got no reason to live.
+205 [+/F] The Foolish shall perish.
+206 [+/F] Look who got hit with the ugly stick.
+207 [+/F] You're going to get buried, Fool!
+208 [+/F] I'm going to kick some serious ass! I am ready to ruuummmblllle!
+209 [+/F] Crypts rule! And Fools drool!
+210 [+/F] We are the bringers of death!
+211 [+/F] Don't worry, it'll be quick and painful!
+212 [+/F] PURPLE BABOONS!
+213 [+/F] The Brahmin have more sense than a Fool.
+214 [+/F] The Fools are so weak, even Lex can beat them all up.
+215 [+/F] Haha! More fools to kill!!
+216 [+/F] The only thing you Fools will rule is a tombstone.
+217 [+/F] It's about time. I've been waiting for this.
+218 [+/F] Even Lenny has better aim than you.
+219 [+/F] Eat lead, fools.
+220 [+/F] I'll mount your head on a spike.
+300 [F] Hey! The generator is broken. Let's leave this dump.
+402 [Pd] Why no?
+403 [Pd] You make me?
+406 [?] Kraps own it. Not yours.
+407 [Pd] Me just want drink.
+408 [Pd] Oh. Okay. Me go.
+### tbpit |  =  | пол по прототипу: м
+100 [D] You see a fighting pit ringed by shouting prisoners. A scarred old fighter runs the book.
+101 [D] You see the fighting pit, where the houses settle feuds and a nobody can make a name.
+130 [N] Fresh meat. Never seen you in the pit. Well, everybody down here's a goddamn nobody till they aren't, and the pit's the fastest road from one to the other. Fifty caps to step in, two hundred if you walk out. Want to find out what you're made of, or you just here to watch the ones who do?
+131 [N] Back for more? You've got a couple of wins on the book now. People are starting to learn your face. Keep it up and they'll learn your name, and a name in this pit is worth a helluva lot more than caps. Fifty to step in. Two hundred if you win.
+132 [N] There they are! You're a name in this pit now. The houses know it, and that means when you talk about who runs these blocks, the bosses have to listen whether the bastards like it or not. Still game for a bout? Fifty in, two hundred out.
+210 [P] [Fight for coin and standing. (50-cap stake.)]
+211 [Pd] [Fight! (50 caps.)]
+212 [P] What is this place?
+213 [Pd] What's this?
+214 [P] [Leave the pit.]
+215 [Pd] [Leave.]
+220 [N] Hmph. Fifty caps to step in. That's the rule, same for everybody, and you're a little short. Come back when you can cover the stake. The pit doesn't run on bullshit promises.
+221 [N] You step down into the pit, and the block roars. It's fast and brutal, and then the other fighter is down, you're still standing, and the roar turns to your name. The pit-master pays you two hundred caps. Another win on the book.
+222 [N] You step down into the pit, and it does not go your way. You come up out of the sand spitting blood, to jeers and a lighter purse. The pit-master shrugs. "Happens to everyone. The ones worth watching get up and buy back in. You one of those, or not?"
+223 [P] [Back to the pit-master.]
+224 [Pd] [Back.]
+225 [N] Nope, pit's closed for the day. The crowd's had its blood. Come back tomorrow and we'll see if you've got more.
+230 [N] It's the one honest damn thing in this crooked hole. Up there the houses feud with grain prices and who's-not-talking-to-who. Down here they feud with fists, and it settles clean. A boss with a grudge sends a fighter. A nobody with ambition steps in himself. Win enough and even the great houses have to reckon with you, because you beat their best where everyone could see it.
+7100 [P] Paying to get punched? Hell of a racket.
+7101 [N] Damn right it's a racket! And the bastards down there paid to be in it. Funny how the loudest mouths never climb down. You climbing, or just talking?
+7102 [P] Maybe I'll climb.

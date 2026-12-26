@@ -1,0 +1,462 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): Advanced Power Armor=Улучшенная силовая броня; Ailis=Эйлис; All=Все; Back=Назад; Betty=Бетти; Bob=Боб; Can=Банка; Candice=Кэндис; Canyon=Каньон; Clean=Чист; Don't=Не пасс; Done=Готово; Emma=Эмма; Enzo=Энцо; Good=Хорош; Guido=Гвидо; Ice=Лёд; Leave=Выйти; Mallet=Киянка; None=Нет; Officer=Офицер; People=Люди; READY=ГОТОВ; Rim=Колёсный диск; Stu=Стю; Stuart Little=Стюарт Литтл; Sugar=Шугар; The=Автомобиль; Vinnie=Винни; Watch=Часы; Well=Колодец; You=Вы
+### hdstulit | Stuart Little = Стюарт Литтл | пол по прототипу: ?
+100 [+/D] You see a cute "little person."
+101 [?] You see Stuart Little.
+150 [D] You see a midget in children's clothes. He is chewing on a toothpick and studying you.
+151 [D] You see Stuart Little, the midget boxing agent. He is chewing on a toothpick and studying you.
+152 [D] You see Stuart Little, the midget boxing agent. He looks so cute. Like a smelly, red-haired teddy bear.
+200 [F] Kid, I knew you'd do good, but I didn't know you were gonna save the world, too. Good job.
+201 [F] You done me proud, kid.
+202 [F] You went the distance, kid. You done Stuart proud.
+210 [F] I wish I coulda seen you put your fist through the Battalion.
+211 [F] That battle 'gainst the Battalion musta been something else. Damn.
+212 [F] Ha! Ever thought of using that energy o' yours in the RING rather than savin' the world?
+220 [?] How's it hanging, champ?
+221 [?] Looking good, fella.
+222 [?] Fists like gold is what you have.
+223 [?] Ya eat lightning and crap thunder, kid.
+224 [?] You dropped that sonuvabitch like a bad habit. Good job.
+225 [?] Glad I took the chance on you, sweetheart.
+226 [?] Looking good, darling.
+230 [F] Need some new talent...
+231 [F] Sorry lead asses...
+232 [F] If I was just a little taller...
+233 [F] These guys all fight like bums...
+240 [+/N] [The midget studies you as you walk up.]
+241 [+/N] Yeah, whatta YOU want, big guy?
+242 [?] What can I do for you, honey?
+243 [+/N] Hey there, hero. What can I do for you?
+244 [Pd] Hunh?
+245 [Pd] Why you soooo small?
+246 [Pd] [Wander off.]
+247 [P] Who are you?
+248 [P] Nothing. I was just looking around.
+250 [N] [Makes a shooing motion.] Buzz off, asshead. Yer wasting my time.
+251 [Pd] Bzzzzzzz-bzzzzzz...
+260 [N] [Sighs, looks like he is about to say something, then pauses as he studies your frame.] You fight at all? You\nlook pretty fit.
+261 [Pd] Me fight a LOT. Me fight u?
+262 [Pd] Me no look pretty. U like men? Me willing.
+270 [N] No, no... fight in the RING! You know, the ring? [Points at the boxing ring, makes jabbing motions in the air.]\nThat something you might be interested in?
+271 [Pd] [Punch the tiny man in the face and take his caps.]
+272 [Pd] Uh-huh.
+273 [Pd] Can I get ice cream if fight?
+274 [Pd] Nuh-uh.
+275 [Pd] Me married to advenshure me leave.
+280 [N] [Jumps back.] Whoa there, asshead! Save it for the ring. Now look: you in or you out?
+281 [Pd] I'm an innie.
+283 [Pd] I'm an outtie.
+290 [N] All right, it's a done deal. Name's Stuart, most call me Stuart Little, but that's only cause... well, all YOU\nneed to know is I'm big in all the important ways. You got a name, asshead?
+291 [+/Pd] Me
+292 [Pd] Me... uh... me...
+293 [Pd] Me Big Stu
+296 [Pd] [Wander away in search of adventure.]
+300 [N] Me-a-me, huh? "Miami..." I LIKE it. I LIKE it. All right then, let's go do some damage.
+301 [N] Wise-ass, huh? Hmmph... can't get no respect in this town. [Shrugs.] All right then, let's go do some\ndamage.
+302 [+/N] , huh? All right then,
+1302 [+/N] let's go do some damage.
+305 [Pd] [Run away and hide.]
+310 [N] [Puffs up indignantly.] Look. Just because I'm not of so-called "average height" does not mean I have to receive my thrills\nvicariously.
+311 [P] Is that so?
+320 [+/N] Get outta my sight, asshead. No hope for you in this town. Beat it!
+321 [?] I NEVER should have taken a risk on you, what a friggin' disappointment. Now get outta here! Beat it!
+322 [+/Pd] ME
+1322 [+/Pd] NOT ASS HEAD ME KILL YOU KILL YOU KILL Y--
+323 [Pd] What about ice cream?
+324 [Pd] [Run off crying.]
+326 [P/Pd] [Smile calmly, nod, then attack him.]
+327 [P] Give me another chance, Stuart. Come on, just ONE more chance. I can go the distance!
+328 [P] [Leave.]
+329 [+/N] [Stuart looks disgusted as you're hauled out of the ring.]
+330 [+/N] What, Mallet bite your ears off, boy?!
+331 [?] What, Mallet bite your ears off, girl?!
+332 [+/N] I said BEAT it! Get outta here!
+333 [Pd] [Kick the loud little red man.]
+334 [Pd] [Tromp out angrily.]
+336 [P] [Hit the road.]
+337 [+/N] [Turns red.]
+340 [+/N] One more chance. I get 75%, no arguments.
+341 [?] One more chance. I still get 75%, no arguments.
+342 [P] Done. I'm ready to fight again right now. Lead on, Stuart.
+343 [P] Done. Give me a little time to rest up, and I'll be ready to fight again.
+344 [P] Nothing's worth this much grief.
+345 [+/N] [Stuart simmers down.] Awright.
+346 [+/N] Screw up again, yer outta here.
+350 [+/N] [Stuart is smiling like a jackal.] Damn fine performance up there,
+1350 [+/N] ...you doing all right, feeling all right? Let me know when you're ready for your next match.
+351 [Pd] Me ready now READY TO DO SOME DAMAGE NOW NOW.
+352 [Pd] Me take brief nap then me ready to fight again.
+353 [Pd] Me want some ice cream.
+355 [P] I'm ready. Let's get down to business.
+356 [P] Let me rest a little, then I'll be ready.
+357 [P] I think I'm done with this, Stuart... I saw my death up there in that ring, and it has me spooked. I'm hanging up the gloves.
+360 [N] [The midget blinks, then frowns.] Ice... what?
+361 [Pd] I scream, you scream, everybody screams for ice cream.
+362 [Pd] Uh-uh. Ice CREAM.
+363 [Pd] [Wander off in search of adventure.]
+370 [+/N] [The midget smiles uneasily.]
+371 [+/N] Well, I can get you some cream, pal... mostly of the whore or drug variety... but that's about it.
+372 [?] Well, I can get you some cream, honey... mostly of the gigolo or drug variety... but that's about it.
+373 [+/N] Now you wanna fight or what?
+374 [Pd] Okay.
+375 [Pd] Me want to rest a bit first.
+376 [Pd] Naw.
+380 [N] Well, I ain't gonna force you, but it could have been a sweet deal, a rocket road to the top, a jackpot in the\nsky... come back if you change your mind. You're gold, kid.
+390 [N] All right then! Let's get this circus on the road!
+391 [P/Pd] [Follow him.]
+400 [+/N] Wha... you ain't HEARD of me? Stuart, Stuart Little? Milko's cousin? Biggest agent in all of New Reno *and* Hoover Dam?
+401 [+/N] Someone's done you a disservice not telling you about me, pal.
+402 [?] Someone's done you a disservice not telling you about me, darling.
+404 [N] Hmmmph. So. What's your name?
+405 [+/P] I'm
+1406 [+/P] , I'm looking to box. Can you help me out?
+407 [P] You ever worked in a circus, Stuart?
+408 [P] "Stuart Little?"
+409 [P] There's a little more to me than my legs, Stuart. So be polite, or else you're going to have even more trouble getting\na date in this town, all right?
+410 [P] Actually, I was just looking around. Catch you later, Stuart.
+411 [+/N] [Chews the toothpick.] Got a name?
+412 [?] [Looks you up and down.] Got a name to go with those legs?
+420 [+/N] [Stuart nods.]
+421 [+/N] Awright,
+1421 [+/N] . Nice ta meet ya.
+1422 [+/N] ... I like that. Pretty name. Well, it's a pleasure to meet you,
+423 [+/N] What can I do for you?
+424 [P] I'm looking to box. Can you help me out?
+430 [N] Hey, hero! Heard about what you did. Congratulations! What's up?
+431 [+/N] [Stuart nods as you approach.] Heeeey,
+1431 [+/N] ! What's up? Ready to get back in the ring?
+432 [+/N] [Stuart sneers as you approach.] Well, if it ain't "
+1432 [+/N] ." What brings you back around?
+433 [Pd] Me wanta fight more
+434 [Pd] Th'sky. Byeee
+435 [P] I'm reeeeeeady to rumble.
+436 [P] Give me another chance, Stuart. I can GO the distance! C'mon...
+437 [P] Nothing. Just looking around.
+440 [N] You wanna BOX? Uh... awright, let me level with you, kid. You just don't look like you\nhave the frame for it.
+441 [N] You wanna BOX? Awright, now I've heard it all. Look, most job opportunities in the Dam for women are... hmmm.\nWell, from the looks of it, maybe those jobs weren't cut out for you.
+442 [N] You wanna BOX? Awright, now I've heard it all. Look, not to be mean or nothing, it's just that boxing is an\nUGLY sport... and it makes people in it ugly, too. In your case, that would be a damn shame.
+444 [P] Give me a chance, and I'll forget that LITTLE crack you just made.
+445 [P] Give me a chance, Stuart.
+446 [P] Oh, forget this brahmin shit. I'm out of here.
+450 [N] No, sorry, honey, too much of a risk... chances are, they wouldn't even let you fight. Now get\non home, 'kay?
+451 [?] No, sorry, pal, too much of a risk... it'd be a massacre. Now get on home, 'kay?
+452 [P] There aren't any woman boxers, Stuart, and that's my point. You'll be the first agent sponsoring a woman boxer. People will\ncome in DROVES to see it.
+453 [?] But that's just it, Stu... I can call you Stu, can't I?...it WOULD be a massacre. Do you know how much attention that would\ngrab? It'd be like going to see an execution!
+454 [P] Oh, this is brahmin shit. I'm out of here.
+461 [?] No, sorry, pal, it wouldn't even be an entertaining massacre. Now get on home, 'kay?
+462 [P] It's a risk, sure... but you know, Stuart, I could *dress down* a little in the ring. Might draw more of a crowd than you're\nused to...
+470 [N] Hmmmmm... awright, I'll give you a chance... but I ain't promising anything. This hurts business,\neven a little, and you're out. [Puts his hands on hips.] My take is half the winnings, no arguments.
+471 [?] Hmmmmm... I'll give you a chance... but I ain't promising anything; I'm doing you a favor\ntaking some unknown under my wing. My take is half the winnings... no arguments.
+472 [P] Done.
+473 [P] Cut your take down to 25%, and we got a deal.
+480 [N] [Stuart's frown deepens. He looks like he is about to protest, then he shakes his head with a smirk.] All right already!\nNow if yer ALL done whittling away my livelihood, let's talk management.
+481 [P] Okay...
+490 [?] Awright... [Stuart looks you over.] Yer gonna need a name, y'know, a handle. Something that sounds tough. Mean. Like
+1490 [?] the Hurricane,
+2490 [?] the Brawler, y'know.
+500 [N] [The midget frowns.] Didn't he die against that one guy way back when? Aw, whatever. Shall we hit the ring?
+501 [N] [The midget smirks.] Looks like you and Mallet will be getting along just fine. Just don't bite too much. Well... shall we hit the ring?
+502 [N] [The midget smirks.] You don't look like a foreigner. But whatever works for you... shall we hit the ring?
+503 [N] [The midget smirks.] Well, okay... let's hope your career goes somewhere. Shall we head to the ring?
+504 [N] [The midget smirks.] Bob... -o, huh? "Bobo," "Bobo..." Heh-heh. I like it... Shall we head to the ring?
+505 [+/N] [The midget nods.]
+2505 [+/N] ... not bad, not bad. It fits. [Nods at the ring.] Shall we get to it, then? You ready?
+506 [P] Let's do it.
+510 [N] No dice. Fifty-fifty or NOTHING. If you don't like that, walk.
+511 [P] Fine. Though I wasn't aware vampires came in your size.
+512 [P] Okay. 50/50. What's next?
+513 [P] Did I say 25/75? I MEANT 50/50. We'll split the profit right down the middle. No problems here.
+514 [P] [Walk.]
+520 [N] Yeah, yeah, I know, "Stuart Little." My Mom liked it. Now, you got a name?
+521 [N] Hmmpph. You got a name?
+526 [P] Nice meeting you, Stu. I don't have time to talk right now. Catch you later.
+530 [N] And what makes you think I've ever spectated a circus, much less been enslaved by one?
+531 [P] Uh... well, I know that some of the citizens of Hoover Dam act like they came out of a circus, and I thought...
+540 [N] YOU thought because I'm a person of short stature, the only career I could procure would be confined to the so-called 'big top.'
+541 [P] Uh... well, now...
+550 [N] You took one glance at me and thought you could deduce my entire life. It would never have occurred to you that a\nperson of my height could have obtained a career in *Boxing Management.*
+551 [P] I'm sorry, I meant no offense.
+560 [N] Why should I take offense? Just because it seems to be the habit of everyone in this world to make instantaneous judgments\nof others based solely on their physical appearance?
+561 [P] Well, I don't know about an INSTANTANEOUS judgment...
+570 [N] Why, I've done the same thing to you, for example.
+571 [P] Oh?
+580 [N] [Looks at you pityingly.] But do you see the TRAGEDY here? I have mistakenly reduced you to a stereotype, a caricature,\na generic persona, instead of regarding you as a specific, unique individual.
+581 [P] Uh, but Stuart, I AM a specific, unique individual. In fact, I approached you earlier, not the other way around.
+590 [N] Not all women are attracted to barrel-chested, overly muscled male models. You'd be surprised how many women\nfind my size intriguingly ALLURING!
+591 [P] And you'd be surprised how many men do as well.
+600 [N] I've taken in your ridiculously overly-muscled physique, your gritty road warrior wanna-be demeanor, your unimaginative\nhaircut and concluded you are a poser.
+601 [?] I've taken in your large breasts, your ridiculous sashay when you walk, your unimaginative haircut\nand concluded you are an amazon wannabe... a "poser."
+602 [P] I...
+610 [N] You are nothing more than a typical 'poser,' if you will, one of MANY such posers that seems to fill our\nworld in droves.
+612 [P] Well...
+3500 [N] Save the sweet-talk for the marks, champ. I've heard smoother pitches outta a busted slot machine. We're done dancin'! Here's how it lays.
+3501 [P] [Continue]
+### hdthug | Drunk Caravanner = Пьяный караванщик | пол по прототипу: ?
+100 [D] You see a drunk caravanner.
+101 [D] You see a sleazy, sweaty guy.
+150 [?] I surrender, please don't hurt me
+200 [F] Looks like you're just in for the party!
+201 [F] Bend over fella!
+202 [F] You're not my type but what the hell
+203 [F] It's a guy, no big deal
+204 [F] I've never done a guy before!
+205 [F] Can you dress up as a lady?
+206 [F] I'm a scum angel
+207 [F] Can I call you Emma?
+208 [F] Let's get over with it
+209 [F] You're fucking ugly but what the hell
+300 [F] Watcha wearing under that skirt?
+301 [F] Come to papa
+302 [F] Nice, very nice
+303 [F] Let me show you something, sugar
+304 [F] I saved something for you
+305 [F] I'm on fire!
+306 [F] I'm on fire! Heeeeeeeeyaaaa!
+307 [F] A gift for me!
+308 [F] Call me Daddy!
+309 [F] I'm a scum angel!
+310 [F] What's a beautiful girl like you doing here, all alone?
+311 [F] Where's your boyfriend?
+400 [N] The tension hangs thick in the air, the thugs poised to strike at the super mutant bouncer at any moment. You realize time is running out. One of them spots your approach.
+401 [P] Hey! The cops are on their way.
+402 [P] Apologies, I've seen nothing and I know nothing. I'll just be on my way, fellas.
+403 [N] Oh, really? And how the hell do you figure that? By the time they arrive, we'll have dealt with both the green thing here *and* you.
+404 [+/P] [Reveal your radio.]
+405 [+/P] [Show your Pip-Boy.]
+406 [+/P] The cops are on their way here. You're done for, imbeciles.
+407 [N] Damn it! Time to scram.
+408 [N] That ain't no radio. It's one of them Vault gizmos... whatever you call it. Anyways, it was a mistake thinking we'd fall for your bluff.
+409 [N] Ha! You hear this damn clown? Wavin' a busted-up toy around like it will whistle up the NCR. Nobody's comin', and now you have gone and wasted the last breath you had left.
+410 [P] [Continue]
+420 [N] Ohhh, look at this. Look what wandered in. It's alright, boys. This one ain't gonna be tellin' nobody nothin'.
+421 [Pd] [You don't follow the words. You do follow that the big green fella is outnumbered, and that these men are bad.] ME SMASH BAD MEN!
+422 [Pd] [Too many. Too loud. Too scary.] Me... me go now.
+### hdtrog | Trog = Трог | пол по прототипу: ж
+100 [D] You see a pale humanoid figure in the darkness.
+101 [D] You see a trog.
+102 [D] This hillbilly troglodyte seems to have taken up residence in Baseline in exchange for maintaining the working generators.
+103 [F] Brayn...  Fresh brayn...  Yup, nothing ken beat fresh fried rat brayn.
+104 [F] Huh?
+105 [F] Ay wonduurr how ol' Pappy's a-doin'.
+106 [F] Ay ken cook rats.
+107 [F] Damn rarsh...
+108 [F] Ay'm allergik ta sunlaheet.
+109 [F] Ay'm a-thinkin' av a-goin' outside...
+110 [F] Ay must be a-lookin' funny ta y'all!
+111 [F] Actually, ay enjoy a-bein' ayy trog.
+112 [F] Naw rush.  We flow like thay ...uhh watuurr unduurr thay...uhh dam...
+113 [F] If ay was like ya waste-walkuurr, ay'd probably be dead by now.
+114 [F] Youngun, ay done watched the EN-SI-AR a-bein' done built...
+115 [F] Ay think Cat's Paw waste-walkin' layies are nahwt that there darn good a-lookin'...
+116 [F] When you a-lookin' this here darn good. Oh, nevermaand.
+117 [F] What do y'all want, waste-walkuurr?
+118 [F] Ay'm ayy trog, thay...uhh awful bad ayn' thay...uhh ugly...
+119 [F] Done got any sunscreen ta spare? Ay done thought nahwt!
+120 [F] Take it awful easy with us trogs, some ov us like ayy awful dark joke now ayn' then.
+121 [F] If y'all was ayy child ov the night, y'all'd have ayy awful dark sense ov humour too.
+122 [F] Ya done got ayy spare toothpik?
+123 [F] Ay hope we rule thay...uhh Dam one day...
+124 [F] The earth belly protects us trogs.
+### hdtrogrf |  =  | пол по прототипу: ?
+100 [D] You see a trog.
+101 [D] You see a gaunt, chalk-pale figure huddled in the shadows, watching you.
+102 [D] You see a Canyon trog refugee, big-framed but starved down to bone.
+200 [+/F] Uh... don't hurt us. We ain't done nothin'.
+201 [?] Waste-walker! Hsst... everyone still!
+202 [?] We just want to be left be.
+203 [?] Sugar does the talkin'. Talk to Sugar.
+204 [?] The dark's safe. The dark's always been safe.
+300 [D] Sugar talks for the kin. We don't talk so good to waste-walkers.
+301 [D] The Canyon was home since the great burning. Then the ore ran thin an' the bellies ran thinner. Sugar joined us on the road. She says there's a place for us here. She talks so pretty to the up-there folk.
+210 [+/F] Sugar weren't... Sugar weren't *kin*?
+211 [?] She talked so pretty. Pappy always said pretty talk hides teeth.
+212 [?] Who speaks for us now? Who *speaks* for us?
+220 [+/F] The metal-hat soldiers ain't come. You done that, waste-walker. Kin remembers.
+221 [?] Maybe the up-there folk ain't all teeth after all.
+230 [+/F] Pappy Billy-Bob says we're kin now. Kin! In the deep-down dark an' everything!
+231 [?] Baseline's got lights that hum you to sleep. It's beautiful.
+310 [D] You knew. You knew what she was an' we didn't. The kin owes you, waste-walker, an' the kin is ashamed.
+311 [D] [The trog holds out a scrap of rag stitched with hard-folk marks.] This was sewn in her skin-clothes. You found it, an' you brought it. Steel-words. Sugar was never kin. Sugar was a knife the up-there folk pointed at us, an' we sang her name. The kin owes you, waste-walker.
+### hdtrogwr |  =  | пол по прототипу: ?
+200 [+/F] Ain't no time fer jawin', waste-walkuurr. Mah kin's bleedin'!
+201 [+/F] Y'all brung this on yer own selves!
+202 [+/F] Come on, ya sun-burnt cowards! Come git some!
+203 [+/F] This here's fer Mary-Jo!
+210 [+/F] Fer Pappy!
+211 [+/F] Ya hurt our kin, we hurt yours!
+212 [+/F] Back to the dark with ya!
+213 [+/F] Kin! Stay close an' hit hard!
+220 [D] Billy-Bob falls in the street outside Dusty's and doesn't get up.
+221 [D] The last of Billy-Bob's kin goes down. The shooting stops.
+### hdtubppl |  =  | пол по прототипу: ?
+100 [F] Clean water. Out of a pipe. Imagine that.
+101 [F] It tastes like nothing. That's the whole point.
+102 [F] Took them long enough to fix that filter.
+103 [F] My kids grew up on river mud.
+104 [F] Don't you dare spit in it.
+105 [F] Fill up. There's enough for everybody now.
+200 [+/D] You see a local filling a dented jug at the tub.
+201 [?] A local, drinking straight from cupped hands.
+### hdturret | Turret = Турель | пол по прототипу: ?
+100 [D] You see a turret.
+101 [D] It's a tall Hoover Dam turret.
+102 [D] The turret is actively scanning the perimeter.
+150 [D] The turret cannot speak.
+151 [D] This is a highly advanced Dual Bozar Turret. It is built using an NCR technology.
+152 [D] You didn't learn anything new about this turret.
+153 [+/D] 's bozar cannon.
+### hdvbhome |  =  | пол по прототипу: ?
+100 [D] You see a data terminal.
+101 [D] You see a working data terminal with a Pip-Boy port, by the blackboard.
+102 [D] You see the Tibbets Boy hologram.
+103 [D] The Tibbets Boy hologram stands by the blackboard in his MP cap, helping Candice keep order.
+110 [N] The uplink port fits your Pip-Boy, and the system has room to spare. This could be the new home Tibbets Boy asked you to find him, a place he's never been, with a class full of kids to look after.
+111 [P] [Install the Tibbets Boy hologram here.]
+112 [P] [Not just now.]
+113 [Pd] [Push Pip-Boy into plug-hole.]
+120 [N] The Tibbets Boy hologram shimmers by the blackboard. Half the class is copying down his safety rules, the other half is trying to touch him.
+121 [P] [Leave.]
+130 [N] An old but working data terminal with a Pip-Boy uplink port. There's nothing to install right now.
+140 [N] An old but working data terminal with a Pip-Boy uplink port. Tibbets Boy already has a home somewhere else.
+150 [N] The uplink port fits your Pip-Boy. But the school stays shut until the war is over, and there's no class here for him to teach.
+155 [N] The uplink port fits your Pip-Boy. But with Candice gone, the school has closed, and there's no one left for him to help.
+200 [N] [You jack your Pip-Boy into the port and upload the database. Light blooms above the terminal and resolves into a gorilla in an MP cap. The class gasps.] Good morning, class! Officer Tibbets Boy, reporting for duty. Ma'am, it's an honor. I can't thank you enough. Leave these youngsters to me and Miss Morris!
+300 [+/F] Good morning, class! Who remembers rule number one? That's right. No climbing on the turbines!
+301 [+/F] Hands up before you speak, citizen!
+302 [+/F] *salute*
+303 [+/F] A good citizen helps the teacher. A great citizen does his homework!
+304 [+/F] Look both ways before you cross the dam!
+305 [+/F] Hey, no fair poking through me! That tickles!
+306 [+/F] Who wants to hear about my days in the movies?
+307 [+/F] ~Doo da doo da dum dee dee doodly doo~
+308 [+/F] Gosh, what a swell class!
+309 [+/F] If a stranger offers you chems, say no and tell Miss Morris!
+### hdvbird |  =  | пол по прототипу: ?
+100 [F] A vertibird drops out of the sky and settles over the ridge. Its turbines flatten the weeds.
+101 [F] The ramp drops, and someone in Advanced Power Armor steps down. The Enclave Remnants have landed.
+102 [F] A male figure of familiar stride is among them.
+### hdvinnie | Vinnie = Винни | пол по прототипу: ?
+100 [D] You see a towering figure in a sharp suit and fedora. His size makes you wonder if he's more mutant than man.
+101 [D] You see Vinnie, the youngest of the Giordano triplets.
+102 [D] A small pin featuring a monkey covering its ears and the name "Kikazaru" below it catches your eye on his attire.
+103 [F] *snore*
+150 [+/F] You piece of chicken shit! I'll break every bone in your body!
+151 [+/F] You piece of shit!
+152 [+/F] THIS is for trying to double-cross 3-Some Caravan!
+153 [+/F] THIS is for trying to double-cross Enzo!
+154 [+/F] THIS is for trying to double-cross Guido!
+155 [+/F] And THIS is for trying to double-cross ME!
+156 [+/F] Next time I see your sorry ass around our office, you'll be FLYING off this very ledge!
+160 [?] You fiefe of fhifken fhit! I'll bfeak efefy fone in youf fody!
+161 [?] You fiefe of fhit!
+162 [?] FHIS is fof tfying fo foufle-foff 3-Fome Fafafan!
+163 [?] FHIS is fof tfying fo foufle-foff Enfo!
+164 [?] FHIS is fof tfying fo foufle-foff Fuido!
+165 [?] And FHIS is fof tfying to foufle-foff ME and FUFTING my feefh!
+166 [?] Nef fime I fee youf foffy ass afound ouf offife, you'll be FLYING off fhif vefy fedge!
+170 [F] What the hell is going on there? Is that Vinnie?
+171 [F] Hmm, it seems you are still alive. Come visit me at my office if you're looking for work.
+172 [F] Enemy of my enemy is my friend. Here's my business card. Get well soon.
+200 [N] Hey there. I'm Vinnie, your go-to guy for all things boxing. What's your name, and what brings you here?
+201 [+/P] I'm
+202 [+/P] , and I'm itching for a bout in the ring.
+203 [P] Enzo suggested we stage a "fake" fight.
+204 [P] I've got some questions.
+205 [P] No business with you. Farewell.
+230 [N] Welcome back. Ready for a chat or a spar?
+231 [P] I'm eager to try my luck in the ring.
+232 [P] Neither. Catch you later.
+260 [N] Ah, that idea. Picture this: we head behind the office, throw some insults, exchange a few punches, with me showing you the dirt, face down. Ailis catches the whole show. What do you say?
+261 [P] Alright, sounds like a plan. Let's do it.
+262 [P] Is that the best you've got?
+290 [N] Come on, it's foolproof. Don't chicken out on me now.
+291 [P] I'm no chicken, just don't break anything.
+320 [N] Chat with Stuart over at the NCR Army's gym. He'll set you up, and then we can throw some punches. I usually take bets, but not today.
+321 [P] Alright, I'll talk to Stuart. So long.
+350 [N] Hi. My name is Finnie.. fait, I knof you fom the fing. You fusted out my feefh. Fhat did you fome here? I fon't fant any mofe fouble.
+380 [N] Hi fhamp. You fusted out my feefh. Fhat did you fome hefe? I fon't fant any mofe fouble.
+410 [N] Ah fhaf, yes, I fas fhinking of us foinf fehind fhe office, efchanfinf a few foud infulfs and funches, fith me ficfing youf ass of coufse and feafing you fying face fown to eaf some dift. Hof does fhaf sound? Fe'll do fhaf fhen Ailis fasses by so she can see it fifst fand.
+411 [P] Ah, a revenge match for the previous boxing loss, huh?
+440 [N] Cofe on, if's foinf fo fofk. Fon't chicfen ouf on fe nof.
+441 [P] I'm no chicken, just don't break anything. Or else!
+470 [N] Fantastic, but I'm not the one with answers. Talk to Guido about that, and avoid Enzo like the plague.
+471 [P] Got it, Guido it is.
+500 [N] Fhaf's gfeat buf I don'f fave fhe ansfefs. Falk fo Guido afouf fhaf, fon't efen tfy fifh Enfo.
+510 [N] Well, I'll be damned. Usually I'm the biggest thing in any room I walk into. Hey there! Vinnie, your go-to guy for all things boxing. And buddy, the purses we could draw with you on the card... What's your name, and what brings you here?
+511 [N] Hey there! No offense, pal, but you look like you already went twelve rounds with the wasteland. I'm Vinnie. Boxing's my game. What's your name, and what brings you here?
+512 [N] A lady mutant. A *lady* mutant. Do you know what the Rim would pay to see you work? We'd need a bigger board for the odds. Vinnie. Boxing's my game, and you, madam, are the main event I've dreamed of. Your name?
+600 [N] Well would you *look* at the size of you. Ha! Enzo sent you back here, didn't he. 'Course he did, he's got no damn eye for talent. You wanna hit somethin', big'un? 'Cause that's all the job is. No thinkin' required, and don't let nobody tell you different.
+601 [Pd] Me punch *good*! Look! [You throw a great whistling haymaker at nothing at all.]
+602 [Pd] Bye, punchy man.
+603 [N] Ho ho! That's a real punch, that is! You'd drop an ox with that, you would. Listen, you come back and see Vinnie any time, you hear? Any time at all. In this town everybody wants somethin' clever off you. Back here, you just gotta hit.
+604 [Pd] Me strong! Me come back! Bye!
+### hdwardef |  =  | пол по прототипу: ?
+200 [F] Get off the street, damn it!
+201 [F] Not now! Find cover!
+202 [F] They're coming out of the dark. Keep your head down.
+210 [F] Clear. Get the wounded off the street.
+211 [F] That's the last of them. What set them off like that?
+212 [F] Street's clear. Check the bodies for anything that still moves.
+### hdwhis | Old Watchman = Старый сторож | пол по прототипу: ?
+100 [D] You see a wiry old watchman eyeing the gate.
+101 [D] You see the old watchman.
+102 [D] You see a wiry old scout watching everyone through the gate, especially the armed ones.
+150 [N] Help you with something? No? Then move your ass along. I'm working.
+151 [P] [Leave him to it.]
+200 [N] That one. The friendly one with the rifle. Gannon. Word of advice from an old man who's watched this gate thirty years. Your new gun doesn't add up.
+201 [P] Uh, doesn't add up how?
+202 [P] He's a caravan hand. Nothing more. [Leave.]
+210 [N] Caravan hand. Listen, I soldiered for the NCR before there was an NCR to soldier for. I know how a drifter moves, and I know how a trained man does, and your friend is the second one wearing the first one's coat.
+211 [P] [Note it.] Thanks for the tip. I'll be back.
+300 [N] Been asking around, quiet-like. Found a caravan master who ran the western routes, swears he saw your Gannon two years back, out past the old holdings, wearing armor no caravan hand ever owned. Called him "the quiet one." Said the men around him saluted. [He hands you a scrap of paper: a name, a place, a date.] It's real, whatever it is. But I've had the feeling these last few days that the digging's being noticed. Watch your back. And maybe I'll watch mine.
+301 [P] Who's noticing you?
+302 [P] Thank you. Be careful. [Leave.]
+400 [N] You. Don't... don't stand so close. I was right, wasn't I? About your friend. I can see it on you. Two men came asking about *me* yesterday. Polite, and no names. A man doesn't get to be old on this gate by not knowing what that means. Whatever he is, whatever you do about it, you leave my name the hell out of it. I'd like to stay the kind of loose end nobody bothers to tie off.
+401 [P] You have my word. [Leave.]
+410 [N] It was you. Don't bother denying it. A man came asking about me, the polite kind, and then he just... didn't, anymore. Word is he met something sharper than he was. I'd made my peace with the river. Had the stone picked out. So here it is, no looking over my shoulder this time. The name I burned, the routes, the nights the log lied. Everything I know about your quiet friend. You earned it twice over.
+500 [N] Huh. Well. Ain't you somethin'.
+501 [Pd] [You don't say anything. You're not very good at saying things. But you're very good at waiting, so you wait.]
+502 [Pd] Bye, tired old man.
+503 [N] [And then he tells you all of it: thirty years of gate duty, the trucks that came through on nights the log says nothing came through, the name he wrote down once and burned. He talks for a long time. He never checks whether you're following.] Thirty years. Thirty years, and I finally said it. To you. No offense meant, friend. None at all. You might be the only honest ear in this whole damned place.
+504 [Pd] [You didn't understand any of it. But he was sad the whole time, and now he seems less sad, and that seems like a good thing that happened.] Me not know words. But old man sad. [You pat his arm, very gently, the way you'd pat a dog.] Bye.
+7300 [P] What gives him away?
+7301 [N] His kit's too damn clean. He knows the old military sites from the inside. And he asked questions about a place called Bloomfield that nobody out here's supposed to have heard of.
+7302 [P] So what do I do about him?
+7303 [N] Hell, I don't know what he is. Watch him. And come back and see me. I'm going to keep looking.
+7100 [P] Go to hell, grandpa.
+7101 [P] Mind your own business, old man.
+7102 [N] Thirty years this gate's been my business. Fine. Walk off. Just don't say nobody told you.
+7103 [P] [Walk off.]
+### hdwrk | Ranch Hand = Батрак на ранчо | пол по прототипу: ?
+100 [D] You see a person in worn dusty robes, leaning on a shovel.
+101 [D] One of the hardworking ranch hands.
+102 [D] Could be just a ranch hand, but could be a hired killer, too. Certainly looks ready for trouble.
+103 [F] Are you lost, stranger? You're not supposed to be wandering around here.
+104 [F] If you're looking for work, talk to someone else. I'm not the one to ask.
+105 [F] I'm so tired of dealing with these damn brahmin all the time!
+106 [F] Have you heard about the Mad Brahmin Disease? It seems to be spreading lately.
+107 [F] It's a shame horses went extinct. I always dreamt of building my own ranch and raising them.
+108 [F] Ignore the smell. I've been working in the fields.
+109 [F] Someone's got to shovel all this crap. Looks like it's my turn again.
+110 [F] That's Lucile right over there. And there's Betty. Hmm, where did Klara go?
+111 [F] These brahmin are two heads of trouble, but only one of 'em ever listens.
+112 [F] Brahmin: the only beast where you can't tell if it's coming or going.
+113 [F] The best part about brahmin? Two heads for petting, but just one rear end for kicking when they're stubborn.
+114 [F] Every day on the brahmin ranch is a lesson in patience.
+115 [F] Herdin' brahmin is more about understanding than about strength.
+116 [F] Sunrise to sunset, it's just me, the wind, and the two-headed beasts.
+117 [F] One brahmin, two minds, a hundred different moods.
+118 [F] Brahmin may have two heads, but they've got one heart.
+119 [F] In the dust and heat, we learn to respect the brahmin's endurance.
+120 [F] Brahmin and man, together we weather the Wasteland.
+121 [F] Workin' with brahmin ain't glamorous, but it's honest.
+### hdwsil |  =  | пол по прототипу: ?
+100 [F] You should have kept counting sheep, old man. Not soldiers.
+101 [F] I know what he is. I know what you are. Thirty years on this gate, you think I didn't see you coming?
+102 [F] Then you die less surprised than most.
+103 [F] [The killer slips back into the crowd, and no one at the gate will admit seeing anything.]
+104 [F] [The old watchman lies where he fell. A loose end, tied off.]
+### hdwtub |  =  | пол по прототипу: ?
+100 [D] You see a bone-dry stock tank. The pipe feeds the fields now.
+101 [D] The tub brims with clear, odorless water from Otto's purifier.
+102 [D] You work the valve. The spout coughs up rust and dust. Nothing to drink here.
+103 [D] You cup your hands and drink. It's cold and has no taste, for once.

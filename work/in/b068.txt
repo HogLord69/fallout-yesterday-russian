@@ -1,0 +1,464 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Box=Коробка; Brotherhood=Братство; Can=Банка; Captain Davidson=Капитан Дэвидсон; Chrissy=Крисси; Club=Дубинка; Coyle=Койл; Den=Дыра; Dome=Купол; Don't=Не пасс; Done=Готово; Even=Чёт; Friend=Друг; General=Генерал; Good=Хорош; Kim=Ким; Leave=Выйти; Quartermaster=Квартирмейстер; Raiders=Рейдеры; Repair=Ремонт; Rest=Отдых; Science=Наука; Sign=Указатель; Stand=Стойка; Star=Звезда; Still=Самогонный аппарат; The Reservation=Резервация; The=Автомобиль; Toby=Тоби; Well=Колодец; You=Вы
+### fscoyle |  =  | пол по прототипу: м
+100 [D] You see a scarred raider in stolen armor, the butcher of the east road.
+101 [D] You see Coyle: lean, scarred, quick-eyed, in gear picked from a dozen dead caravans.
+102 [D] You see Coyle, bound and disarmed. He waits for the door to swing open.
+110 [F] "Enjoy it while it lasts, hero."
+120 [N] Ha! Well now. The Republic finally scraped up a damn patrol. Two whole bodies. And one's the little corporal who's been crying wolf to command all season. They send you out here to die pretty, sweetheart? Or just to die?
+121 [P] Down. On your knees. Now.
+122 [P] Who's your buyer, Coyle?
+123 [P] [No more talk. End him.]
+124 [P] [Take him.]
+125 [P] [Then bleed.]
+126 [P] [Done.]
+130 [N] Buyer. Some soft voice out of that shithole fort of yours. The Quartermaster, the boys call him. Pays in caps and coordinates, points us at the fat wagons, takes the pick of what we bring back and the bodies worth selling. Never seen his face. Never cared to.
+140 [N] "...All right. All *right*. Easy, now." He lets the blade fall and laces his hands behind his head. "They said a girl crying wolf, back at that fort. Cryin' for attention. They didn't say she'd come out here and take it off me herself. You remember I was the hired edge, corporal, not the hand, when it's rope time."
+141 [N] Ha! Kneel? For a dead post and a girl playing soldier? Come and take it, then!
+150 [N] You put him down and his crew loses its spine right along with him. Chrissy binds his wrists herself, hard. "You'll answer for the east road," she tells him. Then, to you: "Good work. Alive, he's a rope *and* a witness. Now, the man who bought him is still back at the fort, wearing a friend's face. Let's go collect him."
+160 [N] "Then *bleed* for it, goddamn it!" He goes for the blade.
+9810 [Pd] Down. On knees. *Now*.
+7300 [P] Out of the fort? Where?
+7301 [N] He ain't out *here*, corporal. He's back there, behind your own wall, and he's a damn sight cleverer than you.
+### fsraidclue |  =  | пол по прототипу: ?
+100 [D] You see the raiders' leavings, and something among them that doesn't belong.
+101 [D] You see a brass requisition tag stamped by the fort's own quartermaster. Raiders shouldn't have one.
+102 [D] You turn the requisition tag over. Fort-issue, quartermaster-stamped. However these marauders are choosing their targets, the thread runs straight back through Fort Surrender's own gate.
+### fsraidsv |  =  | пол по прототипу: ?
+100 [D] You see a gut-shot caravan guard propped on a wrecked wagon. He is barely breathing.
+101 [D] He's young, in caravan leathers with a brand on the shoulder. The belly wound is mortal.
+102 [D] You see the guard gone still against the wreck. He said what he had to.
+110 [F] (He's past words now, past hearing. There's nothing more he can tell you.)
+120 [N] "NCR...? No. Nobody's NCR out here." A wet cough. "They took the whole run. Kesler, the drivers, the load. Meds and machine parts. They went straight for the *fat* wagon, like they had it drawn on a map. They *knew* us. Knew Kesler'd swing wide of the wadi. Knew there'd be no patrol till dusk. Raiders don't *know* things. Some bastard sold us the second we rolled out that gate."
+121 [P] Hmm. Who could have told them?
+122 [P] Easy. Rest now.
+140 [N] "Who sees the manifests. Who sets the patrol book. Somebody with the gate at his back and his hand in the till. Ask at the fort. Ask who's gotten fat while the rest of us count coffins." He sags against the wood. "...I'm cold. That's a new one."
+125 [P] [Stay with him.]
+150 [N] You kneel with him while it happens. He talks a little, about a woman in Redding and a debt he'd meant to clear, and then he doesn't talk anymore. You close his eyes. Somewhere past the wadi, the ones who did this are counting their take.
+126 [P] [Rise.]
+9810 [Pd] Who hurt you? You know them?
+9811 [Pd] Shh. You rest now. Me stay.
+### fyalms |  =  | пол по прототипу: ?
+100 [D] There's no one here in particular need of your charity.
+200 [+/D] A battered, iron-banded poor box. Its coin slot is worn smooth.
+201 [?] A gaunt beggar sits against the wall and holds a chipped bowl out in both hands.
+202 [?] A relief basket sits among the refugee tents, half-filled with caps and dry goods.
+203 [?] A shallow offering bowl rests on a stone before the shrine, dark with old smoke.
+204 [?] A collection jar stands on the clinic counter, a hand-lettered card propped up behind it.
+205 [?] A stout collection chest sits amid the scaffolding. Its lid is slotted for coin.
+220 [+/D] A public alms box. What is dropped in is shared out among the town's poor.
+221 [?] One of the town's destitute, hoping for the kindness of a passing stranger.
+222 [?] A collection for the war refugees camped outside the walls: food, water, a little coin.
+223 [?] An offering bowl. The devout leave what they can before the spirits kept here.
+224 [?] The healers' fund: medicine, clean bandages, and care for those who cannot pay.
+225 [?] A fund for putting the town back together: timber, nails, and a wage for the work.
+240 [N] The poor box waits by the door. Give what you can spare; it is shared among those in this town who have the least.
+241 [?] The beggar lifts the bowl a little higher as you come near, and says nothing.
+242 [?] The refugees' relief basket sits by the cook-fire. Whatever you leave here buys bread and water for people who fled with nothing.
+243 [?] The offering bowl waits before the shrine. The keepers spend what's left here on the sick and the grieving.
+244 [?] The clinic's collection jar waits on the counter. What you give becomes medicine and clean water for the sick who cannot pay the healer.
+245 [?] The rebuilding fund's chest sits among the scaffolding. A cap here is a nail, a plank, a day's wage toward putting this place right again.
+300 [P] [Give a few caps. -- 100]
+301 [P] [Give a good handful. -- 500]
+302 [P] [Give a generous gift. -- 2000]
+303 [P] [Give nothing.]
+310 [N] You haven't that much on you.
+311 [P] [Reconsider.]
+320 [N] You let the caps fall in among the rest. Someone nearby marks the kindness, and word of it will get around.
+321 [N] This town already thinks as well of you as it can. But coin is coin, and it will go to those who still need it.
+322 [N] The caps are as good as any pilgrim's, and they will do real good in real hands. Whether they count against the rest of your accounts is a question the coins cannot answer.
+330 [P] [Give again.]
+331 [P] [Step away.]
+7500 [Pd] [Give 100 caps.] Me give caps.
+7501 [Pd] Me go.
+### fyjukbox |  =  | пол по прототипу: ?
+100 [D] You see a jukebox.
+101 [D] You see a big pre-war jukebox with chrome rusting at the seams. It takes one bottle cap a song.
+110 [D] The coin slot wants a bottle cap, and you haven't got one to spare.
+111 [D] You feed it a cap and punch the button. The machine rattles and coughs, but no music plays.
+150 [N] The jukebox buzzes under your hand. Its selection wheel waits. A cap a song.
+151 [P] 1. Club Dizzy
+152 [P] 2. Dreamstate
+153 [P] 3. Fruit Salad
+154 [P] 4. In A Mood
+155 [P] 5. Rainy Day
+156 [P] 6. Stolen Heart
+157 [P] 7. Strange Apple
+158 [P] 8. The Heights
+159 [P] 9. The Poolside
+160 [P] 10. Thoughtful Sunday
+161 [P] [Stop the music.]
+162 [P] [Step away.]
+170 [+/D] Now playing:
+171 [?] Club Dizzy
+172 [?] Dreamstate
+173 [?] Fruit Salad
+174 [?] In A Mood
+175 [?] Rainy Day
+176 [?] Stolen Heart
+177 [?] Strange Apple
+178 [?] The Heights
+179 [?] The Poolside
+180 [?] Thoughtful Sunday
+190 [D] The record lifts and the music stops.
+191 [D] The jukebox isn't playing.
+### fyncrmap |  =  | пол по прототипу: ?
+100 [D] You pore over the NCR quartermaster's map and commit the Republic's hidden field-cache drop sites to memory. You'll know one when you cross it.
+101 [D] You already know every cache site marked on the map.
+### fyqrf |  =  | пол по прототипу: ?
+100 [F] We're not here to talk. Point us at it.
+101 [F] Speak to your own chain of command, not to me.
+### fyradio |  =  | пол по прототипу: ?
+101 [D] You thumb the set on and walk the dial from end to end. Carrier hiss, and a faint signal that turns out to be weather. Nothing else.
+102 [D] Vic's old set. It still smells of the Den, of solder and stale smoke. You turn the dial out of habit and get nothing but static.
+103 [D] A cheap transistor set, the kind that came free with a subscription. The case rattles. It picks up static in three flavors and nothing else, but the guts inside are sound.
+104 [D] You key the set and get a flat wall of noise. No carrier, not even the hiss of an empty band. Something here is eating the signal, or there's too much rock between you and the sky.
+130 [N] Two channels answer when you key the set, the command net and the rail line's dispatch frequency.
+131 [P] [Raise command.]
+132 [P] [Raise rail dispatch.]
+133 [P] Neither. [Lower the set.]
+140 [N] You key the mike and give your call-sign. A pause, then the duty operator comes back through the static, bored: "Copy. Nothing for you at this time. Net stays open."
+141 [N] You key the mike and give your call-sign. The reply comes at once, through a helmet speaker: "Acknowledged. Hold this frequency. Command has nothing for you at present."
+149 [P] Understood. [Lower the set.]
+150 [P] [You are already in it. There is no time to call anyone.]
+151 [P] [The detachment that answered your last call is still in the field.]
+152 [P] Request immediate reinforcement.
+160 [N] A long pause. When the operator comes back, the boredom is gone. "Negative. Every unit is committed. There is nobody to send you." The carrier drops before you can answer.
+161 [P] [Lower the set.]
+162 [N] "Understood. Hold your position and stay off this frequency until they reach you." You can hear someone else in the background already reading off a unit designation.
+163 [P] Do it. [Hold position and wait for them.]
+164 [P] Belay that. Nothing yet. [Lower the set.]
+165 [D] Boots on gravel. Your reinforcements have arrived.
+153 [P] I have something to report.
+170 [N] "Go ahead with your report." Somewhere behind the operator a typewriter starts up.
+171 [P] That's everything. Send it up the chain.
+172 [P] Belay that. I'll file it later. [Lower the set.]
+173 [N] The typing stops. "Copy all. That goes to the Governor's staff tonight." A pause. "Good work out there."
+174 [N] "Logged and encrypted." The helmet speaker clicks. "The Elders will hear this. You have done the Brotherhood a service."
+180 [P] Somebody is selling to both armies at once.
+181 [P] The profiteer's ledger is in the right hands now.
+182 [P] There is a third party working inside the Brotherhood.
+183 [P] I have located where they meet.
+184 [P] The profiteer and the third party are the same operation.
+185 [P] An army's supply line has been interfered with.
+186 [P] Morale in the field has been worked on.
+187 [P] Their intelligence picture has been poisoned.
+188 [P] A field commander is dead.
+189 [P] I have a quartermaster's cache map.
+190 [P] This war has a shape, and I can describe it.
+191 [P] Enemy patrol schedule, off their own frequency.
+154 [P] Anything for me?
+155 [P] Reporting in. Mission complete.
+156 [P] Confirm my orders.
+300 [N] "Stand by." Paper moves on the other end. "Let's see what's open."
+301 [P] I'm listening.
+303 [N] "Go ahead."
+304 [P] It's done.
+305 [P] Understood. Out.
+306 [N] A pause. "Logged. That'll go in the daily. Stay on this frequency."
+310 [N] "Your orders stand. Get forward and push the line. Command wants ground, not paperwork."
+311 [N] "Your orders stand. Build out our picture. Anything you learn, you file."
+312 [N] "Your orders stand. Find out who is selling to both armies at once."
+313 [N] "Your orders stand. There is a third party working inside the Brotherhood. Find it."
+314 [N] "Your orders stand. The profiteer and the third party. Prove they are one operation."
+315 [N] "Nothing for you at this time. The war will still be here tomorrow. Check back."
+316 [P] I've got nothing more to file. Give me something else.
+317 [N] "Understood. That order is withdrawn. Stand by."
+320 [N] "Then here it is. Get forward and push the line. Engage what you find in the contested ground and make it hurt. We will know when the front moves."
+321 [N] "Then here it is. We are running blind out there. Go and learn things, and file them. Two solid pieces, minimum."
+322 [N] "Then here it is. Somebody is selling to both armies at once and getting rich on the bodies. Find out who."
+323 [N] "Then here it is. There is a third hand working inside the Brotherhood, not ours, not theirs. Identify it."
+324 [N] "Then here it is. You have named the profiteer and you have named the third hand. Now prove to me they are the same operation."
+157 [P] Tune across and listen to theirs.
+330 [N] You come off your own net and start walking the dial down into the bands nobody is supposed to be using. Somewhere in there, the other army is talking to itself.
+331 [+/P] [Science
+332 [+/P] [Repair
+333 [+/P] %] Work the dial and listen.
+340 [N] You find them mid-sentence, and the sentence is a loading list. Both delegations are bringing far more to the parley than either admitted, and one of them is bringing it early. Whatever that meeting is supposed to be, it is not a meeting.
+341 [N] Two voices, neither using names, arranging a handover. They settle a place, a time, and a phrase about "the ledger and the other thing" going in the same bag. Whoever is arming this war isn't doing it alone. The two halves of it are talking to each other.
+342 [N] A quartermaster reading off consignment codes in the clear. You copy them down. They are not military codes. They are a caravan company's.
+343 [N] A patrol dispatcher, working through the night's rotation of sectors, times and relief points. You take it all down. Command will want this.
+344 [N] You work the dial for a long while. Nothing but carrier hiss and, once, somebody counting numbers in a flat voice until the signal dies.
+350 [N] You find their casualty net. Whoever is reading the returns has stopped bothering to sound like a soldier. He is just reading names, one after another, until someone off-mike tells him to stop and start again with the ones that matter. They are being taken apart.
+351 [N] Their casualty net is busy. Too busy. The clerk reading the returns keeps losing his place and starting the column over, and nobody corrects him.
+352 [N] Their casualty net is steady. A column of numbers, neither long nor short, in a voice with nothing in it at all. Whatever is happening out there is happening to both of you equally.
+353 [N] Their casualty returns are short tonight, and the man reading them sounds like he has somewhere better to be. Somewhere behind him, people are laughing.
+354 [N] Their traffic barely mentions casualties. What you get instead is unhurried movement orders, read out by someone who plainly expects to be obeyed. They are winning, and they know it.
+158 [P] Re-key this set.
+159 [P] Any word on the Battalion?
+360 [N] The acknowledgement comes back fast and correct... and wrong. The call-sign is last month's. Whoever just accepted your request for reinforcements is not your command, and something is already moving toward your position.
+361 [P] [Let them come anyway.]
+362 [P] Break off. Say nothing more. [Lower the set.]
+363 [N] You have the report ready when you catch it. The operator asked you to confirm using a challenge that was retired weeks ago. He is waiting, patiently, for you to keep talking.
+364 [P] [Send it anyway.]
+365 [P] Say nothing. Lower the set slowly. [Keep it to yourself.]
+366 [N] You file everything. The operator thanks you in your own army's phrasing, signs off with your own army's sign-off, and the carrier drops. Only afterwards do you understand. You have just briefed the enemy. Somewhere out there a staff officer is redrawing a map with your work on it.
+370 [N] You get the back off the set. The crystal and the code-wheel are where the call-signs live; change them and whoever has been listening is left talking to nobody. Get it wrong and you will be a day putting it back together.
+372 [+/P] %] Re-key it.
+373 [P] Leave it. [Lower the set.]
+374 [N] You cut the old crystal out, seat the spare, and walk the code-wheel to a setting nobody has written down. When you key the mike again the net answers clean. Your own operator, your own challenge.
+375 [N] It comes apart more easily than it goes together. You spend the better part of a day with the guts of the set spread on a cloth before you get a carrier back at all, and it is the same compromised frequency you started on.
+200 [N] You raise the set and key it. Static, then the fort's operator, waiting on your word. There's nobody in the train's cab. Somebody at the fort could go and run her for you.
+201 [P] Put someone from the fort on the train.
+202 [P] Nothing right now. [Lower the set.]
+210 [N] The line answers busy: your train's already out working a freight run. It'll have to finish that before it can run anywhere else.
+212 [N] You could put someone on the train, but nobody at the fort is free for it. Everyone there is busy running something, or there's no one to send.
+220 [N] Who goes? They'll leave the fort, take the cab, and stay with the train until you send them home.
+221 [P] On second thought, no one. [Back.]
+230 [+/P] Send
+231 [+/P] to run the train.
+240 [N] Where do you want her brought? The farther the station, the longer she's on the rail.
+241 [P] Never mind. [Back.]
+250 [+/P] Jericho -- ~
+252 [+/P] Circle Junction -- ~
+253 [+/P] Boulder Dome -- ~
+254 [+/P] Dogtown -- ~
+255 [+/P] Fort Abandon -- ~
+251 [+/P] day(s) out.
+261 [+/N] signs off, and somewhere down the line a whistle answers. The train pulls out for the station, about
+262 [+/N] days until she arrives.
+263 [P] We'll wait here for it. [Let time pass.]
+264 [P] We've got things to do. [Lower the set.]
+265 [N] You find a place to hole up and let the days roll past. The crew calls the mileposts in over the static.
+270 [+/N] RAIL DISPATCH -- INBOUND.
+271 [+/N] has her on the rail, running her in, about
+272 [+/N] days out.
+273 [+/N] RAIL DISPATCH -- INBOUND. The train's on the rail; about
+274 [P] Wait here for it to arrive. [Let time pass.]
+275 [P] Leave it running. [Lower the set.]
+276 [N] (The talky-box crackles and hisses. So many little buttons. So many WORDS. Words are the hard kind of thing. You cannot make the choo-choo train come with a box of words. Too hard.)
+277 [Pd] Box too noisy. Bye box.
+900 [Pd] Okay. Bye.
+134 [P] Raise Fort Abandon. [The relay.]
+135 [N] Three channels answer when you key the set. The command net, the rail line's dispatch frequency, and a constant carrier out of Fort Abandon, where a machine keeps the channel open.
+700 [N] A half-second of carrier, then a flat synthetic voice: "FORT ABANDON RELAY. This unit confirms your call-sign. Station report available. Specify: population, works, or anomalies."
+701 [P] Population.
+702 [P] The works.
+703 [P] Anomalies.
+704 [P] [Sign off.]
+709 [P] [Back to the report menu.]
+710 [N] "POPULATION: SPARSE. The fort counts its people without needing to round. This unit recommends recruitment. It also notes the quiet is excellent for radio work."
+711 [N] "POPULATION: GROWING. New arrivals logged. Cookfires: multiple. The well line in the morning now qualifies as a queue. This unit files this under: progress."
+712 [N] "POPULATION: THRIVING. The courtyard is loud, the corral is spoken for, and someone has asked this unit to play music through the tower. Request denied. Morale: high anyway."
+713 [N] "WORKS: NONE OPERATING. The fort has walls, people, and potential energy. This unit suggests converting some of it to the kinetic kind."
+714 [N] "WORKS: LIMITED. One or two concerns operating inside the walls. Revenue: modest. Foot traffic: measurable. This unit rates the trend as favorable."
+715 [N] "WORKS: MULTIPLE. Forge and trade operating. On some frequencies this unit can hear the market over the static. It does not consider this a malfunction."
+720 [N] "ANOMALIES: NONE. Walls intact. Gates closed at dark. Static nominal. This unit has nothing to report and considers that the finest sentence in its vocabulary."
+721 [N] "ANOMALY: PRIORITY. Battalion signals inside the wire - armed traffic on military bands, close. The fort is contested. This unit advises: return armed."
+722 [N] "ANOMALY: PRIORITY. A war party is at the walls - dogs and braves in numbers this unit declines to round down. Advise haste."
+723 [N] "ANOMALY: The boy Toby is down the cellar shaft. Rescue: not yet effected. This unit's chassis does not fit the opening, and it files this limitation under: distressing."
+724 [N] "ANOMALY: Domestic distress logged in the settler quarters - the woman Kim. Unresolved. This unit records what the walls hear. It would prefer an operator resolved it."
+725 [N] "ANOMALY: One NCR ranger, waiting, polite, armed. She carries a claim with the Republic's seal on it. She has asked twice when you will return. This unit logged both askings."
+400 [?] The operator riffles through paper. "Battalion sightings, latest we have.
+401 [?] "Stand by." A pause. "Presper's army, current positions as logged.
+410 [?] Fort Abandon: enemy garrison, fortified.
+411 [?] Hoover Dam: recruiters working the garrison.
+412 [?] Hoover Dam: desertions heavy, garrison compromised.
+413 [?] Bloomfield: launch facility under enemy control.
+414 [?] Dogtown: a cell in the ruins, paying off the scavengers.
+415 [?] Dogtown: they're buying up all the salvage.
+416 [?] New Canaan: a cell courting the elders.
+417 [?] New Canaan: they hold the gate.
+418 [?] Jericho: buyers at the water plant.
+419 [?] Jericho: the plant's whole output is theirs.
+420 [?] The Reservation: a cell among the slave traders.
+421 [?] The Reservation: they run the slave pens.
+430 [?] Nothing logged on the Battalion.
+431 [+/N] End of list."
+432 [P] Copy. [Back.]
+500 [+/N] The train answers.
+501 [+/N] is in the cab, waiting on your word.
+502 [+/N] The fort answers.
+503 [+/N] is still on the road to the train, about
+505 [P] Send the train to a station.
+507 [+/P] home to the fort.
+511 [+/N] climbs into the cab. The train is ready to roll.
+513 [+/N] sets out from the fort to reach the train, about
+514 [+/N] day(s) on foot.
+515 [N] Nobody answers at the fort. Whoever you picked isn't there anymore.
+521 [+/N] climbs down from the cab and heads back to the barracks.
+523 [+/N] takes the train home to the fort, about
+524 [+/N] day(s) on the rail.
+525 [+/N] The line to the fort is out.
+526 [+/N] leaves the train where it stands and sets off home on foot, about
+527 [+/N] day(s) of walking.
+529 [+/N] turns back before reaching the train and heads home to the fort.
+530 [P] She's at the platform here. Climb aboard.
+531 [D] You climb up into the cab. The diesel rumbles up and the train rolls out onto the rails.
+532 [Pd] Choo-choo is RIGHT THERE. Get on choo-choo!
+533 [D] The train's tank is dry. She won't move without diesel, or fuel canisters to pour in.
+136 [Pd] Talk to choo-choo box.
+534 [N] There isn't enough diesel in her tank for that run. She stays where she is.
+535 [+/N] Her tank's too dry for the run home.
+### fyvbhome |  =  | пол по прототипу: ?
+100 [D] You see a data terminal.
+101 [D] An old but working data terminal, with a Pip-Boy uplink port on its face.
+102 [D] You see the Tibbets Boy hologram.
+103 [D] The Tibbets Boy hologram stands above his terminal in his MP cap, keeping an eye on the clinic.
+110 [N] The uplink port fits your Pip-Boy, and the system has room to spare. The patients in their beds have nothing to do but stare at the ceiling. This could be the new home Tibbets Boy asked for, a place he's never been, with a crowd that could use some cheering up.
+111 [P] [Install the Tibbets Boy hologram here.]
+112 [P] [Not just now.]
+113 [Pd] [Push Pip-Boy into plug-hole.]
+120 [N] The Tibbets Boy hologram shimmers above the terminal, lecturing a patient on the importance of finishing his medicine.
+121 [P] [Leave.]
+130 [N] An old but working data terminal with a Pip-Boy uplink port. There's nothing to install right now.
+140 [N] An old but working data terminal with a Pip-Boy uplink port. Tibbets Boy already has a home somewhere else.
+150 [N] The uplink port fits your Pip-Boy. But Fort Abandon isn't yours anymore, and neither is its clinic.
+200 [N] [You jack your Pip-Boy into the port and upload the database. Light glows above the terminal and becomes a gorilla in an MP cap.] Greetings, citizens! As you were, as you were. A new home, and a full house on opening night! I can't thank you enough. Leave these folks to me. I'll hold down the fort! Get it?
+300 [+/F] Rise and shine, citizens! Medicine first, then breakfast!
+301 [+/F] No running in the clinic! Safety first!
+302 [+/F] *salute*
+303 [+/F] Who wants to hear about my days in the movies?
+304 [+/F] Wash your hands, eat your greens, and always listen to the doctor!
+305 [+/F] Hey, no fair poking through me! That tickles!
+306 [+/F] Remember, citizens: a clean clinic is a healthy clinic!
+307 [+/F] ~Doo da doo da dum dee dee doodly doo~
+308 [+/F] Gosh, what a swell crowd!
+309 [+/F] Found a funny-looking pill? Don't take it! Ask the doctor first!
+### fyvbschl |  =  | пол по прототипу: ?
+100 [D] You see a data terminal.
+101 [D] You see a working data terminal with a Pip-Boy port. It faces rows of salvaged benches.
+102 [D] You see the Tibbets Boy hologram.
+103 [D] The Tibbets Boy hologram stands at the front of the schoolhouse in his MP cap, very strict.
+110 [N] The uplink port fits your Pip-Boy, and the system has room to spare. The benches are empty, and Cricket's kids hang around the doorway. This could be the new home Tibbets Boy asked you to find him. A place he's never been, and a schoolhouse that needs a teacher.
+111 [P] [Install the Tibbets Boy hologram here.]
+112 [P] [Not just now.]
+113 [Pd] [Push Pip-Boy into plug-hole.]
+120 [N] The Tibbets Boy hologram shimmers at the front of the schoolhouse. Every bench is full, and for once nobody's picking anybody's pocket.
+121 [P] [Leave.]
+130 [N] An old but working data terminal with a Pip-Boy uplink port. There's nothing to install right now.
+140 [N] An old but working data terminal with a Pip-Boy uplink port. Tibbets Boy already has a home somewhere else.
+150 [N] The uplink port fits your Pip-Boy. But Fort Abandon isn't yours anymore, and neither is its schoolhouse.
+200 [N] [You jack your Pip-Boy into the port and upload the database. Light blooms above the terminal and resolves into a gorilla in an MP cap. Cricket's kids freeze in the doorway.] Well, don't just stand there, citizens! Find a bench! Class is in session! A schoolhouse of my very own... I can't thank you enough.
+300 [+/F] Class is in session! Find a bench, citizens!
+301 [+/F] Today's lesson: what's yours is yours, and what's his is *his*!
+302 [+/F] *salute*
+303 [+/F] Who can spell "discipline"? Anybody?
+304 [+/F] Wash your hands, eat your greens, and always tell the truth!
+305 [+/F] Hey, no fair poking through me! That tickles!
+306 [+/F] Who wants to hear about my days in the movies?
+307 [+/F] ~Doo da doo da dum dee dee doodly doo~
+308 [+/F] Gosh, what a swell class!
+309 [+/F] Found something shiny in somebody's pocket? Give it back!
+### gcacoly |  =  | пол по прототипу: ?
+100 [D] You see a trog wearing a necklace of blown fuses.
+101 [D] The trog keeps wiping down the same panel. Its gums are bleeding.
+200 [F] Keep your hands off the star, up-there folk.
+201 [F] Don't touch nothin'. It feels it.
+202 [F] Hush. I'm countin' its breaths.
+203 [F] Talk to the Keeper. I just do the wipin'.
+204 [F] My tooth come out this mornin'. Star must like me.
+205 [F] Step soft in here.
+210 [F] Keeper says ya can pass.
+211 [F] Go on to the heart. Wipe your feet.
+212 [F] Tell it I kept its pipes clean.
+220 [F] Ya got Belly in ya. I can smell it.
+221 [F] How's the Belly, kin? I ain't been back.
+222 [F] They still mad at us down there?
+230 [F] It's awake! The star's awake!
+231 [F] That ain't singin'. That's screamin'.
+232 [F] What'd ya do to it?
+### gcadopt | Coty Caretaker = Смотритель семьи Коти | пол по прототипу: ?
+100 [D] You see a Coty caretaker with hands scarred from tending the sick.
+101 [D] One of the Coty healers, the kin who sit with the dying and the turning.
+110 [F] That one of yours, the canyon's got a hand on 'em. Bring 'em to me 'fore it's too late.
+200 [N] [The caretaker takes your companion's face in both hands, tilts it to the light, and sighs, not surprised, only sad.] The deep's in their blood now. Ya know it. Ya watched it come on. Hair first, then the skin, then the rest of 'em.
+210 [P] ...Take them. Keep them safe.
+211 [N] [The caretaker nods and takes your companion gently by the arm. Your companion looks back at you once, and there's already something in the eyes that isn't quite them anymore, something that's started to belong here. Then they turn, and let themselves be led into the warm dark of the kin, and they don't look back again.\nThe canyon took its due. You go on without them.]
+220 [P] No. They're coming with me. I'll find a cure.
+221 [N] Then be quick, an' stay shallow. Rad-Away, if ya got the caps. Every hour deeper's an hour ya might not get 'em back from. An' if they turn, ya'll have to do the turnin'-away your own self. I done it, more'n once.
+230 [P] Uh... I need to think.
+240 [N] The ones ya left with us are kin now. Changed, but safe, the only way this place allows. When the light's low they sit at the shore an' look east, toward where they come from. But they don't grieve it. The canyon takes the wantin', too.
+250 [N] Ya carry nobody the deep's marked. Good. Keep it that way, if the canyon lets ya... an' mostly it don't.
+251 [P] [Leave the caretaker to their work.]
+300 [P] You sit with the dying and the turning here. Can I help with that?
+301 [N] Help? Most as come to the lip wanna look, or fight. Ain't many wanna *help*. Takes water an' cloth an' chems to dull the worst o' the change, an' none of it grows on the rock. Ya got caps to spare, I'll turn 'em into a softer passin' for somebody. Only trade I know worth a damn.
+302 [N] Ya done enough for the kin already. Keep yer caps. Dyin's everywhere. Find some closer to yer road.
+303 [P] [A little for the sick. -- 100 caps]
+304 [P] [For the dyin' and the turnin'. -- 500 caps]
+305 [P] [All the pallets could need. -- 2,000 caps]
+306 [P] (Not now.)
+307 [N] [They tip the caps into a battered tin.] Then some soul passes easier for it. Or turns softer. They won't know yer name. Dyin' folk don't hold names good. But they'll know the ease of it, right at the end. Ya done right by the Belly's forgot.
+308 [N] I sat with enough at the end to know the ones as sent others there early. It's on ya, friend, plain as a scar. [They pocket the caps anyhow.] The canyon judges harder'n I ever could, an' it'll come for ya in its own time. Till then, yer caps ease real sufferin'. Just that.
+309 [N] Ya ain't got that to give. Don't promise the dyin' more'n yer hands can hold.
+310 [P] [Reconsider.]
+311 [P] [Give again.]
+312 [P] (That's all I can spare.)
+900 [N] [The caretaker holds your friend's face to the light, then looks at you.] [You understand: your friend is going wrong inside, the way these people went wrong once. Your friend can stay here with them, or come with you.]
+901 [Pd] [These people know what's happening. You don't.] Friend stay here. You look after friend.
+902 [Pd] [Your friend is *your* friend. That settles it.] No. Friend come with me.
+903 [Pd] Me go now.
+904 [Pd] Me help sick people? Me got caps.
+7300 [P] Um, what happens if it goes on?
+7301 [P] Can you do anything for them?
+7302 [N] A little further down an' they stop bein' who they was, an' what's left won't want to go home with ya. It'll want to hunt.
+7303 [N] We can take 'em. Here, with us. We was all somebody's once, 'fore the canyon made us kin. They'd live, changed, but livin', an' never by their lonesome. They just wouldn't leave. Or ya keep 'em, an' ya gamble. Your call.
+7100 [P] Why pay for folks who'll die anyway?
+7101 [N] Everybody's dyin' anyway, friend. Some just do it slower an' meaner. Keep yer caps, then. I'll keep what I think o' ya.
+7102 [P] Fine. Maybe a few caps.
+### gcadrift |  =  | пол по прототипу: ?
+100 [D] You see a squat iron steam launch wallowing in the green goo. Her boiler went cold a long time ago.
+101 [D] The launch is sound now. You'll need to find a line through the glare to pole her.
+102 [D] You see the launch, stuck in the goo with a sprung hull plate. She needs patching before she'll answer the pole.
+110 [D] Nothing's wrong with the launch that a wrench would help. She answers the pole fine.
+111 [D] You clear the fouling and spring the plate back true. The launch rides clean again, and answers the pole.
+112 [D] It won't come right, not this pass. Try again.
+113 [D] This is a job for a mechanic, or a clever hand to jury-rig it.
+200 [N] The launch is fouled and dead under you. Until you patch the hull the pole's no use, but the current still runs shoreward, if you let it take you.
+201 [N] You're adrift on the Shine. The wreck lies somewhere out in the glare; the dock, somewhere behind. Pole for one or the other, or sit here and let the sea cook you.
+210 [P] Let the current carry you back to the dock.
+211 [P] [Read the current and pole for the far shore.]
+212 [P] [Give it up. Pole back to the dock.]
+220 [N] [You read the swell true and pole the launch for the far shore. You've made it across.]
+230 [N] [A rotted plate shears, or the pole snaps, and the launch slews dead in the water. She won't answer again until you patch her.]
+231 [P] Let the current take you back to the dock instead.
+240 [N] [The goo splits, and something long and pale hauls itself up out of the Shine and comes for you.]
+250 [N] [You lose the line. The current turns the launch and the rads gnaw at you. Still adrift.]
+260 [N] [You let the current push you shoreward. The dock rises out of the haze behind you.]
+299 [P] [Sit tight and wait.]
+900 [Pd] Me stay on boat.
+920 [Pd] Me push boat that way.
+921 [Pd] Me go back.
+### gcback |  =  | пол по прототипу: ?
+100 [D] You see a slope of broken rock climbing the canyon wall.
+101 [D] A faint goat trail threads up a spill of broken rock on the canyon wall.
+102 [D] A goat trail climbs out of sight of the mouth. A quiet, sure-footed walker could slip around below.
+110 [D] Your eye catches a goat trail twisting up the rock spill near where you came up, out of sight of the canyon mouth, if you're sure-footed and quiet enough to take it.
+120 [D] Just a scramble of broken rock. Nothing up there you need.
+121 [D] Not with a war-frame's guns trained on you.
+122 [D] You pick a few yards up the trail and freeze. Loose scree and a long drop, in full view of the mouth. You'd need a better eye for ground, or a quieter step, to get up there unseen.
+130 [D] You go up the goat trail on hands and knees while the war-frame's servos whine below you, sweeping the mouth. An hour later you drop down on the far side of the wall. Behind you, Presper's lieutenants are still watching a canyon you have already left.
+131 [D] You go up the goat trail on hands and knees. The rim above is empty. Renner's false trail has the Battalion's spotters combing the north. An hour later you drop down on the far side of the wall, and the war-frame is still sweeping a canyon mouth you never walked through.
+### gcbatt | Battalion Trooper = Боец батальона | пол по прототипу: ?
+100 [D] You come across a soldier clad in unfamiliar advanced armor.
+101 [D] You spot a soldier in an enigmatic suit of advanced armor, adorned with an unfamiliar insignia on the breastplate.
+102 [D] The combat armor being worn boasts impressive features like gas and radiation filtration, along with enhanced night vision goggles.
+103 [+/F] HOLSTER YOUR WEAPON IMMEDIATELY!
+104 [+/F] Stop sneaking around!
+105 [+/F] I warned you, idiot!
+106 [+/F] Your shadiness doesn't sit well with me!
+200 [F] You! It's your kind that brought ruin upon this once great nation.
+201 [F] You've been expected.
+202 [F] Captain Davidson is a badass.
+203 [F] Got a light? Oh, never mind. I've got one.
+204 [F] Who the...? *zzzztt*
+205 [F] Apologies, no time for idle talk.
+206 [F] Have you met the General yet?
+207 [F] *zzzztt*
+208 [F] Nothing personal, but I don't trust your face.
+209 [F] When in doubt, just empty the magazine.
+210 [F] We're not known for our tidiness.
+211 [F] You can never have too much ammo.
+212 [F] Even smart bombs have their bad days.
+213 [F] Nothing that an airstrike couldn't solve.
+214 [F] *zzzztt* Copy, over. *zzzztt*
+### gcbeach |  =  | пол по прототипу: ?
+100 [D] You see the steam launch you crossed in, run up into the goo at the edge of the shore.
+101 [D] She sits nose-up in the shallows, sound enough. The dock lies back across the Shine.
+200 [N] The launch sits where you ran her in. Back across the Shine lies the dock, and the current sets that way. Going back is the easy half.
+210 [P] [Pole back to the dock.]
+211 [P] [Leave her for now.]
+220 [N] [You shove off and let the current carry you. The wreck sinks into the haze behind you, and the dock rises out of it ahead.]
+920 [Pd] Me take boat back.
+921 [Pd] Me stay.
+### gcbmb2ex |  =  | пол по прототипу: ?
+100 [D] The ground shakes. All along the shore, things are coming out of the goo.

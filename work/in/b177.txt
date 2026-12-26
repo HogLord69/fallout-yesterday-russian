@@ -1,0 +1,361 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Back=Назад; Bishop Mordecai=Епископ Мардохей; Can=Банка; Captain Davidson=Капитан Дэвидсон; City=Город; DATA=ДАННЫЕ; David=Дэвид; Don't=Не пасс; Done=Готово; Exit=Выход; Future=Будущее; Good=Хорош; High=Высокий; James O'Hagan=Джеймс О'Хаган; James=Джеймс; Leave=Выйти; Lesser One=Младший; Library=Библиотека; Long=Долгое; Mark=Марк; More=Далее; Mountain City=Горный город; People=Люди; Rest=Отдых; Start=Старт; Still=Самогонный аппарат; Stranger=Незнакомец; The=Автомобиль; VACCS=ВАККС; Victor=Виктор; You=Вы
+### v70ffld |  =  | пол по прототипу: ?
+100 [D] You see an active forcefield.
+102 [D] A forcefield seals the vault's inner door. It doesn't answer to you.
+### v70mord |  =  | пол по прототипу: ?
+100 [D] You see Bishop Mordecai.
+102 [D] You see Bishop Mordecai, gaunt from the road, standing in the vault's blue light.
+110 [N] A face from the world above. You've come a long way down, traveler, to a place that was a secret before the world ended. New Canaan is gone. You'll have heard, or you'll not have cared. What's left of it is here, in the holy dark. What do you want here?
+111 [N] You. The traveler from the road south. We made it, as you see, fewer than set out, but the doors answered to us, same as they answered our fathers. Stay a while, if you've a mind to. There's water, and there's dust, and a great deal of both.
+112 [N] The one who was kind to us out there, when kindness cost you, and bought you nothing. I told you there would be a place that remembered your name. This is it. Whatever you'd ask of an old man and a broken vault, ask it.
+114 [N] Still with us. What is it?
+115 [N] Ask, then. An old man has little left down here but time to answer.
+200 [P] How are your people faring down here?
+201 [P] Er, how will you live, in a dead city?
+202 [P] Is there anything your settlement needs?
+203 [P] What can you tell me about Vault 70?
+204 [P] Go with God.
+205 [P] Let me ask something else.
+300 [N] We are alive, which on the road I'd not have wagered a cap upon. The water reclamation still runs, a mercy of the old world we scarcely earned. We've laid our dead to rest in the sub-levels and coaxed the first grain into the hydroponics the ancestors left us. It is a beginning.
+310 [N] By *making*, not by taking. Jeremiah's people went east, and they will bleed Jericho white and call it providence. We will not. We will restore this vault's old life, harvest what the Great Salt Lake still gives, salvage the twin dead cities honestly, and trade what little we can spare. Self-reliance is our oldest doctrine. It is all we brought down the stairs with us.
+311 [N] By *making*, not by taking. Jeremiah is in his grave, but the waste has no shortage of men who'd bleed a water caravan white and call it providence. We will not. We will restore this vault's old life, harvest what the Great Salt Lake still gives, salvage the twin dead cities honestly, and trade what little we can spare. Self-reliance is our oldest doctrine. It is all we brought down the stairs with us.
+320 [N] Vault Seventy. Before there was a New Canaan, before even New Jerusalem, our fathers sealed themselves down here against the end of the world. A hundred years of fire and fallout, and the doors held. We came up out of it two lifetimes ago, so certain we would never need it again. So we are back, the prodigal congregation, home in the place that made us.
+330 [N] Help us? We'll not refuse it. Pride is a sin we can no longer afford. Caps, medicine, tools, clean seed. Anything the world above can spare buys a family another week down here. But give only what you'll not miss. We've taken enough from too many already.
+331 [N] Bless you, traveler. It goes into the common store, and it will be remembered in this vault long after you and I are both dust. There's a lamp lit for you down here, whenever your road turns dark.
+332 [N] Bless you. It goes into the common store, all of it, and there are children down here who will sleep tonight without the ache. There's a lamp lit for you down here, whenever your road turns dark.
+333 [P] Take these, for the common store.
+334 [P] Hmm. Another time, perhaps.
+336 [P] Take this food for the common store.
+700 [N] Welcome, child. Sit, if you're weary. There's water down here, and a roof of good stone over your head.
+701 [N] Back again? Come in out of the dust.
+710 [Pd] Me give caps. For babies.
+711 [Pd] What this place?
+712 [Pd] Bye, old man.
+713 [Pd] Me give food. For babies.
+720 [N] Our home. Long ago our fathers hid down here when the fire fell, and the doors held. We left, and the world was cruel to us. So we came home. Some stories are short.
+### v70surv |  =  | пол по прототипу: ?
+100 [?] You see a New Canaan survivor.
+102 [D] You see a New Canaan survivor, worn thin by the long road south.
+103 [D] You see a New Canaan child, wide-eyed in the vault's blue light.
+112 [D] You see one of Mordecai's people making the dead vault livable, gaunt from long travel.
+114 [D] You see a gaunt New Canaan survivor, already at work making Vault 70 livable.
+113 [D] A child of the New Canaan exodus, treating the old vault like an adventure.
+140 [?] We came up out of this vault two lifetimes ago. Now we come back down. The Lord's humor is a long one.
+141 [?] There's clean air on the lower levels, they say, and room enough to begin a third time.
+142 [?] Mind the dust. A hundred years sealed, and we've a hundred years of sweeping ahead of us.
+143 [?] Bishop Mordecai kept the old maps in his head the whole walk south. Everyone here owes him the breath they're drawing.
+144 [?] We buried more than we brought. But we are here, and the doors held. That is enough to build on.
+145 [?] The Bishop is gone. We say his name at every meal, and we keep the vault the way he'd want it kept.
+146 [F] You killed the Bishop. Don't speak to us.
+150 [?] Are you from up top? Momma says it's all fire up top now.
+151 [?] It's dark down here. But the Bishop says the dark kept our great-grandparents safe, so I'm not scared. Mostly.
+152 [?] I found a room full of blinky lights! Papa says don't touch them. I didn't. Much.
+153 [?] We walked *so* far. My feet still hurt. But there's a whole vault to explore now!
+154 [F] [The child runs to find a grown-up.]
+155 [?] Momma says the Bishop is in heaven now. I bet heaven has better lights than this.
+156 [F] Momma said if the bad one comes, we go down to the lower levels. Bye!
+157 [F] [The child goes very still and won't look at you.]
+200 [N] So. The Scourge of God walks even into our last refuge. Have you come to finish it? You killed the Bishop. You killed nearly everyone we ever loved. There are children on the lower levels, butcher. I won't lift a hand to you; I haven't the strength left to hate you properly. Ask what you must, and then leave us to our dark.
+201 [N] You again. Say it, and be gone.
+202 [N] Sorry. Tell it to the graves on the road north. There are enough of them to hear you.
+210 [P] I'm sorry.
+211 [P] I'll go.
+212 [Pd] Me go.
+### vault1 | Vault 1 = Убежище 1 | пол по прототипу: ?
+100 [D] You have entered Vault 1. The air is hot and the power seems to be running low.
+105 [D] Descending into the depths of Vault 1, the vault dweller is greeted by the familiar scent of metal. Home sweet home.
+106 [D] Lying on the ground, the eyebot twitches. It looks at the vault dweller with its large electro-optical sensor, as if pleading for assistance.
+107 [D] As the realization dawns that life support is offline, the vault dweller's face becomes a portrait of mild panic. Breathing is, after all, a feature most of us take for granted.
+108 [D] Flipping the final switch, the vault dweller restores life support to the Vault. A heroic moment, slightly ruined by the realization that the Overseer is not here to witness it.
+109 [D] Stepping into the private quarters, the vault dweller pauses, momentarily stunned by the view. The untouched bed, neatly folded sheets, perfectly aligned furniture, and, unsettlingly, only one type of jumpsuit hangs in the closet.
+110 [?] The generator lies in shambles, its exposed wires and blinking lights screaming, "Fix me!"
+111 [D] With a combination of ingenuity, duct tape, and probably a bit of swearing, the generator starts back up.
+112 [D] With a few clanks, sparks, and a prayer to the god of machines, the eye bot whirs back to life.
+113 [D] With the press of a button, the jukebox might roar to life, filling the Vault with scratchy tunes. For a brief moment, the horrors of war could seem just a little less grim.
+### vault69 | Map Script = Скрипт карты | пол по прототипу: ?
+100 [D] You stumble upon the remnants of a Vault obliterated by a direct hit from a nuclear missile.
+### vcapos |  =  | пол по прототипу: ?
+100 [D] You see a Lesser One whose eyes are too awake.
+102 [D] He's the one the others shun as the Apostate. Their faces are slack with devotion. His is sharp.
+200 [N] You. You are not one of them. Not a child. Not the Father. You still have your own eyes. Good. Then listen, while I can still make the words hold their shape.
+201 [P] What did you see?
+202 [P] You're not like the others. Why?
+203 [P] Uh-huh. You're raving. [Leave.]
+210 [N] Apostate. Yes, because I stopped singing. The Father sharpened my mind like a lens, and a lens gathers light until the thing beneath it burns. So I saw. And once you have seen, you cannot kneel. The others still kneel. Poor children. They think he is coming back to lift them up.
+211 [P] And he isn't?
+220 [N] He is coming back to sweep the board clean. A second sun, hung in the daylight sky by his own hand. The children called home. All of them, everyone, home to the fire. He brings a gift for the whole wide table, and the gift is meant to end the guests. That is his cure. That is his garden. Do you understand? No. Good. Understanding it is what broke me.
+221 [P] Where is the Father now?
+222 [P] Is there still time to stop it?
+223 [P] [Say nothing. Leave.]
+230 [N] Out there. High and low at once. A fort full of the faithful, and a cold place above the clouds where his second sun sleeps. He is patient, but the waiting has a bottom to it. A day is set. It began the hour he walked out that door and left us to rot in his name.
+231 [P] [Let him breathe.]
+240 [N] Time? The clock started ticking the hour he abandoned us. How long its hands are, I cannot tell you. That mercy the vision withheld. Only that they move. Only that at the end of them there is fire, and a silence, and the Father calling it good. If anyone is to reach him before then, it will have to be someone with their own eyes. Someone like you.
+300 [N] You came back, and the words still hold. So few do. Ask what you must, while the lens still gathers.
+301 [P] Tell me again what you saw.
+302 [P] What should be done with the others: the Lesser Ones?
+303 [P] Oh, sorry, another time.
+310 [N] The others? Let them go, however you can. Their devotion is a cage the Father built and then forgot to unlock. If you cannot free them, then at least do not leave them here to wait for a savior who is bringing the end in his arms. Mercy is a door too. I have made my peace with that one.
+311 [P] I'll do what I can.
+900 [Pd] Me go now.
+9800 [Pd] You is shaking. Are you all right?
+9801 [N] [Apo stops, and looks down at his own hands. They are shaking.] // Am I all right. // No. No, I am not all right. The Father put the knives in my head himself. That was the *work*: to sharpen us. With me it went past the place where a mind is supposed to stop. // On the other side of that place there was a thing waiting to be seen, and I saw it. I have not stopped seeing it since. Not once, in four years. // They think it is madness. It would be a mercy if it were madness. // You are going to want to hear it, and you are not going to be able to hold it, and that is the first good news I have had since the day it came.
+9802 [Pd] Okay. You can tell me.
+9803 [Pd] [He is frightened. Sit down next to him.]
+9804 [N] [You do not understand any of it. You caught the sun part, because a second sun is a thing you can picture, and it is bad.] // [So you sit down on the floor next to him, because he is shaking.] // You are not asking me how I know. // Four years. The flock put their hands over their ears and named me Apostate. The clever ones, there was one with a Pip-Boy, months ago, ask me *how*, and *when*, and they write it down and they go. // Nobody sat down. // Take it with you. When the sky does what I have seen it do, you will remember that somebody said so. And you will know it is not the world going mad. // Go on. And be kind to the Faithful. He is not lying to them. He believes it. That is worse.
+9805 [Pd] Me will remember the second sun. Bye, shaky man.
+7500 [Pd] Tell sun thing again?
+7100 [P] Still seeing things, or just still crazy?
+7101 [N] Both, outsider. The mad see what is there and cannot look away. The sane look away and call it sight. Ask, or go.
+### vcbeaut | Beautiful Stranger = Прекрасная незнакомка | пол по прототипу: ?
+102 [D] You see someone strikingly handsome.
+200 [N] [Before you stands a policeman with an angel's face. He seems more focused on guarding you than the surrounding area.]
+201 [P/Pd] Are you an angel?
+202 [P/Pd] Where did you come from?
+203 [P] Can't a man have some peace, even when trying to get some sleep in this damn desert?
+204 [P] Can't a woman have some peace, even when trying to get some sleep in this damn desert?
+205 [P] Wow, I am captivated by your striking features.
+207 [P] Flee.
+208 [P] [Attack him.]
+209 [P] How can I open the blast door? I, um... I'm looking for a safe place to rest.
+210 [Pd] Hnng!
+230 [N] Perhaps.
+231 [P/Pd] Take me to paradise.
+260 [N] If you have to ask, you may not be ready to know.
+290 [N] You can rest assured that I will protect you from any harm.
+320 [N] Perhaps, in due time. When you are prepared.
+350 [N] He smiles knowingly, revealing a set of perfect white teeth.
+380 [N] I don't know you. But I'm not going to deny you safety. Use the entry code 834-946.
+381 [P] Thank you.
+400 [P] [Something about him is not right.] Look closer.
+410 [N] [He turns to you and waits.]
+411 [P] Do you feel anything at all?
+412 [P] What are you, really?
+413 [P] The Father's own logs named you. You're Captain Mitchell.
+414 [P] You don't have to stand here forever. You could stop. Rest.
+416 [P] [Step back.]
+420 [N] Feel? I keep the peace. I keep you safe. I am well. Is that not the same thing?
+430 [N] I am the officer on duty. The Father made me correct. The parts that ached, he took away. The parts that doubted. What is left does not need much. Only its post, and someone to guard. You will do nicely.
+440 [N] I do not know that name. But you may use it, if it comforts you.
+450 [N] Stop? There is nothing here to stop. Only the post, and the duty. It does not hurt. Do not grieve for me, friend. There is no one in here to grieve for. Now. Can I help you find somewhere safe to rest?
+9800 [Pd] Me just want wash. Go away.
+211 [Pd] Me want in big door. Need sleep.
+7100 [P] So he built a guard dog with a pretty face.
+7101 [N] A dog is faithful. Thank you. I will guard you all the same. Shall I find you somewhere safe to rest?
+7102 [P] No. I'm leaving.
+### vccomp | Computer = Компьютер | пол по прототипу: ?
+100 [D] It's broken.
+105 [D] You manage to unlock the console.
+106 [D] You fail to unlock the console.
+107 [D] The lockdown timer has run out. The console blinks back to its logon screen.
+200 [N] The screen displays the message: "Please insert your keycard for logon credentials. Awaiting keycard insertion..."
+201 [P] Insert the blue keycard.
+202 [P] Insert the red keycard.
+203 [P] Insert the yellow keycard.
+204 [P] Smash the console.
+205 [P] [Try to hack the console.]
+206 [P] Leave.
+230 [N] A large red ALERT sign begins to flash urgently in front of you, and the console enters lockdown mode.
+231 [P] Oops!
+260 [N] Welcome. Please select a program.
+261 [P] 1) VACCS
+262 [P] 2) G.E.C.K.
+263 [P] 3) Chess
+264 [P] 4) Log off
+265 [P] [Attempt to hack the program list.] There may be more hidden options to discover...
+290 [N] You strike the console, but it causes you some discomfort.
+291 [P] Ouch!
+320 [N] You hit the console, causing the screen to flicker briefly.
+321 [P] [More]
+350 [N] You strike the console, causing a few keyboard letters to dislodge and fall down.
+380 [N] You forcefully crack the keyboard panel, rendering it non-functional.
+381 [P] Oh no!
+410 [N] You successfully reset and deactivate the computer's security system.
+440 [N] Welcome to SpaceChess 2000! Please enter your name and embark on a space opera adventure, Zoronax!
+441 [+/P] [Enter your name
+442 [+/P] and press Start]
+470 [+/N] Greetings, King
+471 [+/N] Greetings, Queen
+472 [+/N] ! Your arch-nemesis, King Gada, awaits you on the treacherous swamps of Moon Jandior. Victory in this battle brings you one step closer to defeating his ruthless empire and liberating the universe!
+473 [P] [Begin the game]
+500 [+/N] Congratulations, King
+501 [+/N] Congratulations, Queen
+502 [+/N] ! King Gada has been vanquished, dead and defeated - a triumphant victory! The universe is free, and the kingdom of Zoronax reigns supreme once more! Your rank is now 22nd on the Top Scores list.
+503 [P] [Exit]
+530 [N] After an hour of relentless struggle, you are defeated. The screen shows your character imprisoned in a sinister dungeon.
+531 [P] [Restart the game]
+560 [N] You lose almost instantly. The screen displays the skeletal remains of your character in a desolate desert.
+590 [N] Victory! Shall we continue the battle to save the universe?
+591 [P] [Yes]
+592 [P] [No]
+620 [N] After extensive hacking and data searching, you uncover obscure entries titled: Vault-Tec Maps v0.1.7 alpha and Project "Ultra Sapiens".
+621 [P] 5) Access Vault-Tec Maps
+622 [P] 6) Explore Project "Ultra Sapiens"
+650 [N] A brief list emerges on the screen: Vault 29 and Vault 70.
+651 [P] Mark the location of Vault 29 on your Pip-Boy.
+652 [P] Mark the location of Vault 70 on your Pip-Boy.
+653 [P] Delete the maps, so no one else can find these vaults.
+680 [N] Coordinates uploaded to Pip-Boy. Task completed!
+681 [P] [Back]
+710 [N] Erasing Vault-Tec Maps... Vault 29: Complete! Vault 70: Complete! [Whoever pulls data from this terminal next, raider or Battalion scout, will find no vaults on the list.]
+740 [N] Welcome to Future-Tec's G.E.C.K. databank! What would you like to access?
+741 [P] 1) Library
+742 [P] 2) Schematics
+743 [P] 3) Tutorials
+744 [P] 4) Exit
+770 [N] You invest some time engrossed in the intriguing material within the computer's extensive library.
+800 [N] You dedicate several hours to dissecting the forcefield emitter schematic, gaining valuable insights.
+830 [N] You immerse yourself for a few hours in learning innovative ways to deconstruct your Vault to create a neighborhood.
+860 [N] After an extensive search, you come to the disappointing realization that it was all a futile endeavor.
+861 [P] [End]
+890 [N] Log Entry 2 - Genetic Refinement. Date: [Date Redacted] Initiating the preliminary phase of genetic manipulation, I have meticulously isolated and modified critical genetic loci, intending to eradicate physical and cognitive imperfections. Early subjects display promising results, yet unexpected variations manifest, inducing a degree of systemic instability.
+920 [N] Log Entry 3 - Cognitive Enhancement. Date: [Date Redacted] Efforts to enhance cognitive abilities proved challenging. While initial results for some subjects showed promising neuron spike detection, they suffered from severe emotional instability. Perfection cannot be achieved through intellect alone.
+950 [N] Log Entry 4 - Emotional Stability. Date: [Date Redacted] Addressing emotional stability is proving difficult. Attempts to suppress negative emotions often lead to robotic, lifeless individuals. Striking the right balance remains elusive.
+980 [N] Log Entry 5 - Physical Perfection. Date: [Date Redacted] The pursuit of physical perfection has resulted in grotesque deformities. My attempts to sculpt the ideal form have led to mutations and loss of mobility in some subjects. A setback, to say the least.
+1010 [N] Log Entry 6 - Ethical Dilemmas. Date: [Date Redacted] The deeper I go into this experiment, the worse my conscience gets. Am I playing God? My hubris may have led me astray. I must tread carefully.
+1040 [N] Log Entry 7 - Failed Breakthrough. Date: [Date Redacted] A catastrophic failure today. A group of subjects exhibited uncontrollable aggression, leading to a violent outbreak. Lives were lost, and the facility sustained damage. My dream of perfection has cost dearly.
+1070 [N] Log Entry 9 - Abandonment. Date: [Date Redacted] I ran out of time. The perfect human I created, Captain Davidson, will rejoin the Battalion. His inferior brother, Captain Mitchell, will remain here and guard the facility. I have left behind the remnants of my experiments, the Lesser Ones, in hopes that they may find meaning in their existence. I must disappear from their lives and focus on more pressing matters. Dr. Victor Presper out.
+1100 [N] The Vault-Tec Atomic City Construction Set, often abbreviated as VACCS, is a critical technological marvel that plays a pivotal role in the efforts to rebuild and reconstruct society. VACCS represents one of the many innovative creations of the Vault-Tec Corporation.
+1130 [N] At its core, VACCS is a store of essential building materials and blueprints, intended to be used together with the Garden of Eden Creation Kit, or G.E.C.K.
+1160 [N] The G.E.C.K., often heralded as the ultimate survival tool, is a device capable of initiating terraforming and advanced agriculture, providing clean water, and even jump-starting the growth of flora and fauna in desolate wastelands. However, the G.E.C.K.'s full potential can only be harnessed when it is paired with VACCS. These two technological marvels are inseparable partners in the monumental task of rebuilding society.
+1190 [N] VACCS stores a vast array of building block materials, ranging from construction-grade metals and concrete to specialized components like wiring, plumbing, and structural support systems. These materials are carefully cataloged and organized within VACCS facilities, so that survivors can quickly find what they need. In addition, the facility itself can be recycled for parts and dozens of robotic units are provided to help with manual labor and security.
+1220 [N] The blueprint aspect of VACCS is just as important. Within its vast database are meticulously designed plans for a wide variety of structures, from simple shanties to complex, self-sustaining settlements. These blueprints take into account factors such as structural integrity, energy efficiency, and defensive capabilities, enabling survivors to make informed decisions about how to rebuild their communities.
+1250 [N] A blank list emerges on the screen.
+1280 [N] You learn nothing new.
+1310 [N] Log Entry 1 - [TITLE CORRUPTED]. Date: [Date Redacted] [DATA CORRUPTED. 0 OF 2,048 BLOCKS RECOVERABLE.]
+1340 [N] Log Entry 8 - [ENTRY DELETED]. Date: [Date Redacted] [This record was erased by user PRESPER, V. Recovery not possible.]
+### vccpi | Door Entry Terminal = Терминал входной двери | пол по прототипу: ?
+100 [D] You enter the correct door entry key combination.
+101 [D] You see the VACCS 1 blast door entry computer.
+102 [D] You coax the entry computer into a maintenance shell and read the door code straight out of its memory. The blast door rolls open.
+103 [D] You pry the keypad cover off and bridge the release contacts. The blast door rolls open.
+104 [D] Half an hour with the entry computer gets you nowhere. The blast door stays shut.
+105 [D] You've already tried everything you know on the entry computer. You'd need to know more before another try.
+### vcdri |  =  | пол по прототипу: ?
+100 [D] This door is too large to open manually. Use the entry terminal.
+### vcfaith |  =  | пол по прототипу: ?
+100 [D] You see a Lesser One who meets your eyes.
+101 [D] You see the Faithful, the one the others look to. He's as sick as the rest.
+102 [D] This one still has his words. The Father's work on him was... thorough, but incomplete.
+200 [N] Welcome, traveler, to the house of the Father's children. Do not mind our coughing. Our spirits are well. Have you come with word of him? Does the Father return to us at last?
+201 [P] Can you tell me about the Father?
+202 [P] You're all dying in here. Doesn't that shake your faith?
+203 [P] He isn't coming back to save you.
+204 [P] [Leave.]
+210 [N] The Father made us. He reached into the very stuff of us and tried to make us perfect. That we fell short is our failing, never his. He did not abandon us. He set us here to wait, to be ready when he comes to lift us into the life he promised. And he will come. He must.
+211 [P] [Back.]
+220 [N] The body suffers so the spirit may be tested. The cough, the ones who do not wake in the morning. These are the trials he set for us. To doubt them is to doubt him. I will not. I cannot. If I doubt him, then all of this was for nothing. Do you see? I cannot afford to see.
+230 [N] Do not say such things here. The others hear everything, and hope is all they have.
+231 [P] Listen to me. He isn't coming to lift you up. He's coming to end you... all of you. I've read his own words.
+232 [P] Then hear it in his own words: "I have left behind the remnants of my experiments... I must disappear from their lives." He wrote that. Then he left you.
+240 [N] ...I know. I have known longer than I could say. I kept the faith because faith was the only roof over their heads. But you have said it aloud, and now I cannot un-hear it. So. What becomes of my children?
+241 [P] I can end their suffering. Cleanly. Gently.
+242 [P] I can take you somewhere you'll be cared for. Come with me.
+243 [P] I'm sorry. There is nothing I can do for you.
+250 [N] No. No, you are one of the Father's tests too, sent to make me stumble at the very end. I will not stumble. I *will not*. Leave us. Leave us!
+252 [P] Have it your way.
+260 [N] Yes. Do it kindly, and do it for all of them, so that none is left to wait alone. And tell them, at the end, that the Father loved them. It will be a lie... but let it be the last thing they hear. Thank you. You are more merciful than our maker.
+261 [P] [It is done.]
+270 [N] You would take them in? Broken as they are? Then I will make even the ones who cling hardest go. I will tell them the Father sent you to lead them home. One more lie, and the kindest I have ever told. Where would you take my children?
+271 [P] To the Followers of the Apocalypse, at Hoover Dam.
+272 [P] Hmm. To the Thousand Greens.
+273 [P] To Motherlode.
+280 [N] Then we go. [He gathers the flock with a single word, and they follow him.] Whatever you told them of the Father... let them keep it. It is the only warm thing they own. Go now, before I lose my nerve, or they lose theirs.
+281 [P] [Lead them out.]
+290 [N] Then we are exactly what he made us, and exactly what he left us. Nothing, waiting for nothing. You could at least have let me keep the lie. Go. There is only the waiting now, and it is a great deal colder than it was.
+291 [P] I'm sorry.
+300 [N] You came back to the ruin you made of us. We do not sing anymore. We still wait, but we no longer pretend to know for what. Was your truth worth this, traveler? I hope, wherever it takes you, it costs you something too.
+301 [P] I shouldn't have come back.
+320 [N] [He has slid down against the wall, his breathing slow and shallow. He is past hearing you now.]
+321 [N] [He is at the door already, counting the flock as they shuffle through.]
+310 [N] [You say it too loud, and the room hears you. Behind him a Lesser One begins to keen, and the sound spreads through the ward.] *Look* what you have done. You did not come here to free anyone. You came to be *right*, and you have been right at the top of your voice in a house of dying children. Whatever you know, you will not say it here again.
+311 [P] [Wait for the keening to stop.]
+9800 [Pd] Hello. Me is like you, me thinks. Me is slow too.
+9801 [N] [The Faithful turns, very carefully, and looks at you for a long time.] // You are not of the flock. // [No. But you have been told all your life that you are slow, the same as him, and you also cannot do the sums.] // We are not broken. We are the Lesser Ones, and it is not suffering, it is only *waiting*. The Father made us and the Father went away and the Father will return and finish the work. Until then we do not complain, because complaining is doubt, and doubt would... // [He stops. His hands are shaking, and he folds them.] // [He looks past you at the door you came in through. It is open. It has been open for a very long time.] // ...How did you come here?
+9802 [Pd] Me walked. Me walk everywhere. Me been lots of places.
+9803 [N] Places. // [You tell him about them, and you get the order wrong twice. A town with a big wall where a woman gave you a comb. A canyon with a fixing-lady. A garden with grass in it. A big grey man who was sad about boxes.] // [The sharp one who came before proved to him that the Father is not coming, and left him alone with the proof. You prove nothing. You are what he is, and outside, and all right.] // ...I have taught them that it is bearable because He is coming. But you are bearing it and no one is coming for you. // Then it is bearable. It is bearable *anyway*. // I have kept them in this room for eleven years. Not by locking it. By telling them the outside was for the finished. // [He looks at the open door again.] // Could they go? Would there be somewhere, for ones like us? // Would you take them?
+9804 [Pd] The doctor people at the big dam. They is kind.
+9805 [Pd] The green place. It is quiet and there is grass.
+9806 [Pd] Yes. Me will take them somewhere good.
+9807 [Pd] Me got to think. Me come back.
+7100 [P] Cough on me and I'll shoot you.
+7101 [P] Your Father sounds like a real bastard.
+7102 [N] Do not say that. Not where they can hear. He made us. If he is not good, then we are only... no. He is coming. He is.
+7103 [P] Then wait for him until you rot.
+### vcless | Lesser One = Младший | пол по прототипу: ?
+100 [D] You see a sickly person.
+101 [D] You see a Lesser One.
+102 [D] Medical experiments were conducted on this individual on a significant scale.
+200 [F] Our radiant creator, shall grace us with his wisdom once more.
+201 [F] In the Father's absence, we thrive, for we are his devoted children.
+202 [F] Each moment without the Father is a heartbeat in our eternal devotion.
+203 [F] His vision guides us, the Lesser Ones, through the wasteland's darkness.
+204 [F] While the world decays, our faith in the Father remains unshaken.
+205 [F] In the shadow of the Father's genius, we Lesser Ones find purpose.
+206 [F] His return will herald a new era of enlightenment for us all.
+207 [F] We are the Lesser Ones, awaiting our creator's triumphant return.
+208 [F] The wasteland may wither, but our devotion to the Father endures.
+209 [F] In the Father's name, we shall endure, for he is our salvation.
+210 [F] *cough*
+211 [F] *sniff*
+212 [F] This cough is going to kill me.
+213 [F] It hurts.
+214 [F] Let me out.
+215 [F] Make it stop.
+216 [F] Kill me now.
+217 [F] Aaargh!
+218 [F] Help.
+219 [F] The horror.
+### xvnotes |  =  | пол по прототипу: ?
+200 [N] *O'Hagan's notes, still in your pack. The method, in a neat physician's hand. They haven't stopped whispering.*
+210 [P/Pd] [Put them away.]
+211 [P] [Done.]
+### xvohagan |  =  | пол по прототипу: м
+100 [D] You see a well-fed man in the only clean coat in town. He weighs vials on a brass scale.
+101 [D] You see James O'Hagan.
+102 [D] He's the healthiest man for a hundred miles, soft-handed and smiling, with shelves of amber vials behind him.
+199 [P] [Say nothing.]
+150 [D] James O'Hagan's operation is broken. The serum is yours to make right.
+160 [D] The townsfolk come for James O'Hagan. He is still explaining himself when they take him out into the street.
+161 [D] With nobody paying them, O'Hagan's hired guns slip away.
+200 [N] Ah. You look like you've been doing arithmetic. Go on, then. Let's hear it. I do so enjoy a visitor who's read the fine print.
+201 [N] Welcome, welcome. You look healthy, a rare thing in the City these days, and, I'm afraid, a perishable one. James O'Hagan, physician and pharmacist. Whatever ails you, or someone you love, I can very likely help. For a fair consideration.
+210 [N] My serum. It answers the fever, not every time, I make no dishonest guarantees, but more often than prayer, which is your only competitor out here. The price? Whatever you have. Caps, a claim, a wedding band. I don't set the price. Desperation sets it. I merely... collect it. Everything's for sale, friend. Especially tomorrow.
+211 [N] A doctor... of a sort. The kind of credentials that don't survive close inspection, but out here, who the hell's inspecting? I came in on the last wagon before the pass closed. Fortunate timing. I have a nose for a market that's about to open.
+220 [N] Mm. Yes. That's all essentially correct. You expected me to bluster? Weep? I'm a businessman. Ask me your real question.
+221 [N] "Murdered." Such a courtroom word. I gave a dying, played-out nowhere a *reason* to spend what it had before the desert took it for free. The fever was going to find this town eventually. Everything does. I simply arranged the timing, and made sure that when it came, so did the cure. // Reever opened the crates; I never laid a finger on a soul. And I honored my end: I always have serum for a paying man. If it didn't save his daughter, well. That's biology. Not a breach of contract. I don't sell certainties. I sell the only chance in town, and I price it honestly, at exactly what it's worth to a person to not die.
+230 [?] The town. You'll tell the... A town that merely fears me is a market. A town that *knows* is a mob. That's the one price I can't meet. *You empty his shelves of serum into your pack. For once, he says nothing.*
+231 [?] *He is still explaining the reasonableness of it all when you decide the town has heard enough. It's over quickly. You take the serum from his shelves and his research from his coat, the recipe, in a neat physician's hand.*
+232 [?] *Tam Reever went through the door ahead of you, exactly as he swore he would. He didn't stop, and somewhere in the noise of it he spent the last of himself on the man who'd used his dead girl as a lever. When it's over he's on the floor. He got what he asked you for, an ending that meant something.*
+233 [?] *He hands over the serum and the notes like a man buying his own life. Already, you can see, he's pricing the next cut-off town.* A pleasure doing business. You're leaving me to them? ...Generous. Or cruel. Hard to say, with your sort.
+234 [+/N] *And now it's in your hands. O'Hagan's research, front to back. How the strain was cut, cultured, seeded. A recipe for a plague any patient hand could build again. What do you do with a thing like this?*
+235 [N] *You burn it, page by page, until there's nothing left but a smell and a smear of ash.*
+236 [N] *You fold the notes away into your pack. A weapon's a weapon, and only a fool throws one away. You know exactly what you're carrying now.*
+237 [?] *You'll give it to Hefley. The same notes that seed the plague hold the cure. In a huckster's hands it was a market. In a real doctor's, it's medicine, and the knowledge to fight the next one.*
+238 [+/N] *It's done. The serum's already in Hefley's hands, and the sick are getting it. Mountain City is going to live... most of it.*
+239 [+/N] *The serum is yours now, the real thing or the seed of it. Get it to Hefley and to your chemist, and turn this man's poison back into medicine.*
+240 [N] *Whatever's left of James O'Hagan's little empire, it isn't selling anyone their own life back anymore.*
+241 [?] *Tam Reever went through the door ahead of you, exactly as he swore he would. O'Hagan's hired guns were waiting for whoever came first, and he made sure it was him. By the time it's quiet he's on the floor, and the man who used his dead girl as a lever is still standing, because you chose that. He asked you for an ending that meant something. This is the one he got.*
+310 [P] You seeded this plague to sell the cure. I can prove it.
+311 [P] Tell me about your... cure.
+312 [P] Who are you?
+313 [P] You murdered this whole town for a market.
+320 [P] The town is going to know exactly what you did.
+321 [P] You don't leave this room alive.
+322 [P] Give me the formula and the serum. Then you answer to them, not to me.
+330 [P] Burn it. Nobody ever makes this again.
+331 [P] [Keep it.] A weapon's a weapon.
+332 [P] To Hefley. The cure lives in it too. Let a real doctor have it.
+9800 [Pd] People down the road is sick. Can we have some of the medicine?
+9801 [N] Of course. Of course you can. That is precisely what I am for. *He sets an amber bottle on the counter between you, and does not let go of it.* // Now. As to the consideration. // *He waits. You look at the bottle, then back at him, waiting to be told how many caps. He works here. He would know.* // ...I'm sorry. You want me to say a number. // You want *me* to say it.
+9802 [Pd] Yes. How much? Me got forty caps and a knife.
+9803 [Pd] [Kill him.]
+9804 [Pd] [Take the bottles off the shelf and walk toward the door.]
+9805 [Pd] [Burn the paper. It makes the sick.]
+162 [D] Tam Reever lies dead at O'Hagan's door. He went in with the fighting, the way he swore he would.
+242 [+/N] *The serum is yours now, the real thing or the seed of it. There's no doctor left in the town to carry it to, only David in the ward. Get it to your chemist, then to him, and turn this man's poison back into medicine.*
+243 [+/N] *The serum is yours now, the real thing or the seed of it. Hefley won't let you near her, but David will take it from your hand in the ward. Get it to your chemist, then to him, and turn this man's poison back into medicine.*
+244 [+/N] *The serum is yours now, the real thing or the seed of it. But Hefley is gone, and so is David. There's no one left in the town to take it from your hand, and no one to carry it to the sick.*
+7500 [N] *He looks at the caps, and at the knife, and for once he has no figure ready.* Forty caps. For a life. ...Do you know, nobody asks me what it *costs*? They always tell me what it's worth.
+7100 [P] You're a leech in a clean coat.
+7101 [N] *He laughs, delighted.* Oh, I like you. Nobody insults me anymore. They're too busy paying. Leeches were medicine once, you know.
+7102 [P] Something else, then.

@@ -1,0 +1,1 @@
+{100}{}{You discover an old space center. It seems someone lives here.}

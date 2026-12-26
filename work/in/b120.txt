@@ -1,0 +1,72 @@
+#### ИМЕНА ИЗ ИНТЕРФЕЙСА (подсказка; обычные слова здесь могут не подходить): All=Все; Ash=Зола; Back=Назад; Odell=Оделл; Raiders=Рейдеры; Still=Самогонный аппарат; The=Автомобиль; You=Вы
+### ncsquat |  =  | пол по прототипу: м
+100 [D] You see a gaunt man in a patched coat, watching you from a cook-fire.
+101 [D] You see Odell, who speaks for the refugees camped outside the walls.
+102 [D] You see a gaunt man of middle years, all sharp bones and careful eyes.
+110 [N] Easy. We're no trouble, just tired folk with nowhere else to be. Name's Odell. I speak for this camp. You come from inside those walls? Tell the Bishop we're not thieves, and we're not staying a day longer than we have to.
+111 [N] Back again. What is it?
+113 [N] What else can I tell you?
+200 [P] Where did you all come from?
+201 [P] Listen to me. You need to move on. This town won't have you, and you're wearing out your welcome.
+202 [P] Let me point you somewhere better than a ditch outside a locked gate.
+203 [P] Hold on. I'll see to it you're looked after, right here.
+150 [P] Uh, nothing, thanks. Stay warm.
+120 [N] Uh... west of here. Our town was small, and it's ash now. Raiders took what they wanted and burned the rest, and we ran with the clothes on our backs. We heard New Canaan takes people in. // And they do, some, the ones who'll kneel and take their baptism. The rest of us wait out here on that woman Emma's soup, and a gate that stays shut. We're not asking for much. Just a wall between us and the next set of raiders.
+121 [N] Ah, same story as everybody out here. Burned out west, walked east, found a shut gate. But I'll tell you what's changed. The *water*. Barrels of it come down from the town every morning since the Jericho plant came right. // No more queueing half a day for a cup that tastes of rust. Folk here still want through that gate. But once you've drunk your fill you can wait on God's time without hating anybody. Whoever set that plant right... you tell them it mattered out here.
+205 [P] Let me ask something else.
+130 [N] Fine. *Fine.* We'll break camp at first light. Didn't figure a place full of preachers would send someone like you to do their turning-out. I hope that soup sits well with you. Go on. Get.
+131 [N] Ha. Move on to *where*? You point at the horizon like there's a soft bed just past it. We came from the west. There's nothing back there but the ash we started as. So tell me true, where is it you'd have us go?
+207 [P] Not a horizon. A place. I hold Fort Abandon, out past the mountains. There's room inside the walls, water, and work for anyone who wants it.
+206 [P] There are settling towns out on the plains, Hoover, the Dam country, that need hands and don't ask what god you pray to. You'll do better as free laborers there than as beggars at a shut gate. I'll mark you the road.
+132 [N] The Dam country. Free work, no kneeling. It's more than we've been offered since the fire. All right. I'll tell the others. Better to walk out on our own feet than be dragged. Thank you for treating us like men, at least.
+135 [N] A fort. Walls that don't shut us out. Not a horizon this time. We've got a name, and a road to it. All right. We'll go, on our own feet. Thank you for giving us somewhere to walk to.
+133 [N] Pretty words, but you don't believe them any more than I do. There's no road that doesn't end in another damn ditch. No. We'll take our chances here.
+250 [N] No. And spare me the pretty map next time. I've had a damn bellyful of clever folk aiming a starving man at the horizon just to be shut of him. You're no better than the ones at the gate; you only say it kinder. We'll take our chances right here, friend, and you can tell your town you tried.
+134 [N] You'd... speak for us? To the Bishop, to the Prophet? *cough* We can feed ourselves if they'll only let us stay near the water and the wall. We'll work. We'll dig and haul, the jobs no saint wants. I... God keep you, stranger. Nobody's stood on our side of this gate before. Nobody.
+140 [N] We're going. You made that plenty clear.
+141 [N] Still here, but not for long. We're gathering what we have for the road west to the Dam. On our own feet, thanks to you.
+142 [N] Still here, and starting to believe we might stay. There's talk of letting us dig the new drainage. Work. Imagine that. We won't forget who spoke for us.
+143 [N] Still here, but not for long. We're packing what we have for the road to your fort. Walls that let us in, for once. On our own feet, thanks to you.
+144 [N] Look at this. A wall, and we're on the inside of it. The young ones haven't stopped grinning. We'll pull our weight here, you'll see. Anything you need hauled or dug, you ask Odell.
+29001 [D] You decided the fate of the refugee camp outside New Canaan.
+700 [N] Shove up, Tam, make a space. There. That's yours now, that bit of log. It's not much and the soup's Emma's not ours, but nobody here'll take it off you and nobody here'll move you on. Wall's got a gate in it and they won't open it. Out here we don't do gates.
+701 [Pd] Thank you. Me sit here now.
+702 [Pd] Okay. Bye.
+7500 [Pd] You go away! Bishop say go!
+7501 [Pd] Me got big fort. You come live there?
+7502 [Pd] You stay. Me tell Bishop you good people.
+7100 [P] Ash and raiders. Yawn. Got anything worth stealing?
+7101 [N] Stealing? We've got nothing, and more mouths than you to feed with it. You asked, friend. Next time don't.
+### nuranim |  =  | пол по прототипу: ?
+100 [D] You see a powerful animal padding toward you.
+101 [D] You see your CGE-grown companion.
+102 [D] You see a strong, gentle beast grown in the Nursery. It knows you as its own.
+110 [?] The grizzly bear lumbers up on all fours, huffs once, and falls in at your side. It's yours now.
+111 [?] The great lynx flows out of cover and pads to your side without a sound. It's yours now.
+112 [?] The dire wolf lopes in, circles you once, and settles at your heel. It's yours now.
+113 [?] The honey badger trots up fearlessly, snorts, and plants itself beside you. It's yours now.
+120 [+/F] [The grizzly bear rumbles deep in its chest and swings its great head toward you.]
+121 [?] The lynx chirrs softly and rubs its flank against your leg.
+122 [?] The dire wolf lifts its muzzle and gives a low, contented huff.
+123 [?] The honey badger snuffles at the ground, then looks up at you and snorts.
+130 [F] [Wounded to the edge of death, the grizzly bear roars and hurls itself into a killing rage!]
+131 [F] [The grizzly's worst wounds have closed, and the red rage bleeds out of its eyes. It fights on, calmer now.]
+140 [F] [The honey badger latches onto its attacker and rakes with both sets of claws, utterly without care!]
+150 [D] The gate guards bar the way, weapons up. No beast like that comes into a place full of people. Your companion lopes back out to wait beyond the walls.
+151 [D] "Leash that animal or leave it outside," a gate guard warns. Your companion slips back out to wait beyond the walls.
+152 [D] Clear of the settlement, your companion bounds back to your side.
+153 [F] [You clip the leash onto your companion.]
+154 [F] [You slip the leash off your companion.]
+1700 [?] [The grizzly bear stops short of the crowd at your side and sits back on its haunches to wait. There is no room for it yet.]
+1701 [?] [The lynx eyes the crowd at your side from cover, tail twitching, and comes no closer. There is no room for it yet.]
+1702 [?] [The dire wolf circles wide of the crowd at your side and lies down to wait. There is no room for it yet.]
+1703 [?] [The honey badger glares at the crowd at your side, snorts, and plants itself where it is. There is no room for it yet.]
+1704 [D] Clear of the settlement, your companion hangs back beyond the crowd at your side. It will come when there is room.
+### nurclone |  =  | пол по прототипу: ?
+100 [D] You see a Dark Reflection of yourself wrapped in cold shadow.
+101 [?] Dark Reflection
+102 [D] You see your shadow-double. Its face is made of smoke. It means to kill you.
+200 [D] The last Dark Reflection comes apart without a sound, and the anchor pulls in what's left of it. The cold light over the altar goes out. The Seal is within reach.
+### nurkyhd |  =  | пол по прототипу: ?
+101 [D] You've already downloaded the contents of this holodisk to your Pip-Boy.
+102 [D] You download the contents of the holodisk to your Pip-Boy.
