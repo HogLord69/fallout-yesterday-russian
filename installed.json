@@ -1772,7 +1772,12 @@
 "text/russian/game/quests.msg",
 "text/russian/game/relations.msg",
 "text/russian/game/scrname.msg",
-"text/russian/game/worldmap.msg"
+"text/russian/game/worldmap.msg",
+"premade/combat.bio",
+"premade/diplomat.bio",
+"premade/science.bio",
+"premade/stealth.bio",
+"scripts/b1crank.int"
 ],
 "replaced": [
 "addictions.json",

@@ -1,5 +1,5 @@
 """work/out + ui_overrides.json + files/ -> build/data (UTF-8, laid out as the game's data folder)."""
-import glob,os,json,re,sys,shutil,fymsg,check,strays
+import glob,os,json,re,sys,shutil,fymsg,check,strays,harmony
 sys.stdout.reconfigure(encoding='utf8')
 P=strays.P; B=P+'build/data/'
 tr={}; miss=0
@@ -17,11 +17,17 @@ for f in glob.glob(P+'source/text/english/dialog/*.msg'):
         r=tr.get(n,{}).get(i) or by.get(c)
         if r is None: miss+=1; continue
         by.setdefault(c,r); lead=s[:len(s)-len(s.lstrip())]; tail=s[len(s.rstrip()):]
-        o+=[t[pos:a],lead+r.strip().replace('\\n','\n')+tail]; pos=b; nl+=1
+        r=harmony.fix('D',n,i,c,r); o+=[t[pos:a],lead+r.strip().replace('\\n','\n')+tail]; pos=b; nl+=1
     put('text/russian/dialog/'+os.path.basename(f),''.join(o)+t[pos:])
 U=json.load(open(P+'ui_overrides.json',encoding='utf8')); extra=P+'ui_edits.json'
 if os.path.exists(extra):
     for f,d in json.load(open(extra,encoding='utf8')).items(): U.setdefault(f,{}).update(d)
+for g in glob.glob(P+'source/text/russian/game/*.msg'):
+    f=os.path.basename(g); en={i:x for i,_,x,_,_ in fymsg.read(P+'source/text/english/game/'+f)[1]} if os.path.exists(P+'source/text/english/game/'+f) else {}
+    for i,_,x,_,_ in fymsg.read(g)[1]:
+        old=U.get(f,{}).get(str(i),x); new=harmony.fix('U',f,i,en.get(i,''),old)
+        if new!=x: U.setdefault(f,{})[str(i)]=new
+if harmony.unused: print('edits unused',harmony.unused)
 for f,d in U.items():
     if '*' in d: put('text/russian/cuts/'+f,d['*']); continue
     t,E=fymsg.read(P+'source/text/russian/game/'+f); o=[];pos=0
